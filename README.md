@@ -8,7 +8,7 @@ Open the [parts and modeling register](bom/README.md) for all ten catalog groups
 
 ![Center floor, tunnel, crossmember, lower firewall and longitudinal members](docs/center.png)
 
-**R01 is a partial, estimated chassis study.** It is unsuitable for fabrication, lifting or alignment. The register includes unavailable and unmodeled parts. The availability notes below apply to the original project listings.
+**R01 is a partial, estimated chassis study.** 
 
 ## Original project notes
 

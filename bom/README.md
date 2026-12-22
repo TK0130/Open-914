@@ -25,18 +25,174 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | Row | Catalog number | Part or reference | State |
 |---|---|---|---|
 | P291-03 | 914 501 937 11 | [C01 Front cabin pan · PP344  /  C02 Rear cabin pan · PP345](../cad/center.step) | Study |
+| P291-04 | 914 501 938 11 | [F01 Front pan and raised rack shelf · 801-05/2 + RD PP337 repair region](../cad/front.step) | Study |
+| P291-06 | 914 501 059 00 | [F10L Cross-tube seat insert L · 801-05/3, interface proxy  /  F10R Cross-tube seat insert R · 801-05/3, interface proxy](../cad/front.step) | Study |
+| P291-10 | 914 501 057 00 | [F08L A-arm front reinforcement L · RD PP337A, simplified bosses  /  F08R A-arm front reinforcement R · RD PP337A, simplified bosses](../cad/front.step) | Study |
+| P291-13 | 914 501 531 10 | [F12 Front towing lug · PP337D two apertures](../cad/front.step) | Study |
 | P291-14 | 914 501 062 13 | [C03 Center tunnel · PET 801-05 / 6](../cad/center.step) | Study |
 | P291-16 | 914 501 109 10 | [C04 Seat crossmember · PP355](../cad/center.step) | Study |
-| P294-03 | 914 501 435 10 | [C06L Inner longitudinal L · PP352L / cabin section](../cad/center.step) | Study |
-| P294-11 | 914 501 436 12 | [C06R Inner longitudinal R · PP352R / cabin section](../cad/center.step) | Study |
+| P291-40 | 914 501 164 10 | [F09L Cross-tube mounting saddle L · PP335C form, right ID unresolved](../cad/front.step) | Study |
+| P291-43 |  | [F09R Cross-tube mounting saddle R · PP335C form, right ID unresolved](../cad/front.step) | Study |
+| P291-61 | 914 504 912 10 | [C12 Rear tunnel access lid · PET 801-05 rear](../cad/center.step) | Study |
+| P292-01 | 914 504 025 10 | [C11 Front tunnel access lid · PET 801-05 front](../cad/center.step) | Study |
+| P292-07 | 914 501 408 10 | [F11 Tow lug saddle · 801-05/21 through MY74](../cad/front.step) | Study |
+| P294-03 | 914 501 435 10 | [C06L Inner longitudinal L · PP352L / cabin section  /  R06L Rising box section L · 801-10/1 rear continuation / PP351  /  R10L Engine sealing shelf L · RD PP319L shape, PET side precedence](../cad/chassis.step) | Study |
+| P294-11 | 914 501 436 12 | [C06R Inner longitudinal R · PP352R / cabin section  /  R06R Rising box section R · 801-10/1 rear continuation / PP351  /  R10R Engine sealing shelf R · RD PP319R shape, PET side precedence](../cad/chassis.step) | Study |
+| P294-19 | 914 501 044 11 | [R07R Inner trailing-arm console R · PP318 form, mirror provisional  /  R08R Outer console mounting pad R · Body-side three-hole support, PET 501-00/2 interface](../cad/rear.step) | Study |
+| P294-23 | 914 501 017 10 | [R07L Inner trailing-arm console L · PP318 form, mirror provisional  /  R08L Outer console mounting pad L · Body-side three-hole support, PET 501-00/2 interface](../cad/rear.step) | Study |
+| P294-27 | 914 501 183 10 | [R09L Engine carrier seat L · 801-10/3](../cad/rear.step) | Study |
+| P294-30 | 914 501 184 10 | [R09R Engine carrier seat R · 801-10/3](../cad/rear.step) | Study |
+| P294-42 | 914 501 825 10 | [R11L Engine seal channel L · PP350  /  R11R Engine seal channel R · PP350](../cad/rear.step) | Study |
+| P294-49 | 914 507 015 10 | [R02 US rear luggage floor · 801-10/(10) US / PP335 region  /  R03 Forward trunk closing wall · Raised trunk front and seal ledge](../cad/rear.step) | Study |
+| P294-61 | 914 501 077 10 | [R12L Upper shock tower L · 801-10/15 tower and reinforcement study](../cad/rear.step) | Study |
+| P295-01 | 914 501 078 10 | [R12R Upper shock tower R · 801-10/15 tower and reinforcement study](../cad/rear.step) | Study |
+| P295-12 | 914 501 594 11 | [R05 Underslung heat shield · 801-10/17](../cad/rear.step) | Study |
+| P297-05 | 914 501 033 10 | [F05L Front wheelhouse L · 801-15/2 integrated cheek, arch and wing rail  /  F06L Upper strut seat L · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
+| P297-06 | 914 501 034 10 | [F05R Front wheelhouse R · 801-15/2 integrated cheek, arch and wing rail  /  F06R Upper strut seat R · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
+| P297-07 | 914 502 031 12 | [F03 Front closing panel · 801-15/3, through MY74](../cad/front.step) | Study |
+| P297-16 | 914 501 051 10 | [F04 Strut bulkhead and top return · 801-15/4, through MY74](../cad/front.step) | Study |
+| P297-24 | 914 502 041 11 | [F07L Headlamp pocket L · 801-15/5, estimated piercing and rim](../cad/front.step) | Study |
+| P297-27 | 914 502 042 11 | [F07R Headlamp pocket R · 801-15/5, estimated piercing and rim](../cad/front.step) | Study |
+| P297-36 | 914 501 903 10 | [U05L Lower A-pillar and hinge face L · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
+| P297-37 | 914 501 904 10 | [U05R Lower A-pillar and hinge face R · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
+| P297-38 | 914 502 425 10 | [U06L Cowl corner tie L · 801-15/8, approximate corner return  /  U06R Cowl corner tie R · 801-15/8, approximate corner return](../cad/upper.step) | Study |
+| P297-45 | 914 502 011 11 | [R01 Upper cabin back panel · 801-15/10  /  U09 Rear window inner panel · 801-15/10, upper continuation  /  U10 Rear window seat and return · 801-15/10, folded aperture edge](../cad/chassis.step) | Study |
 | P297-53 | 914 501 119 14 | [C05 Lower engine firewall · PP326](../cad/center.step) | Study |
+| P297-60 | 914 501 941 11 | [R13L Luggage side wall and gutter L · 801-15/13, aft return  /  R14L Engine bay side closing panel L · PP331 region / 801-15/13  /  U14L Rear wheelhouse crown and arch lip L · 801-15/13, estimated wheel envelope  /  U15L Rear inner arch cheek and tie flanges L · 801-15/13, forward ports and aft return  /  U16L Sail base closing return L · 801-15/13, estimated wheelhouse to sail joint](../cad/chassis.step) | Study |
+| P298-08 | 914 501 944 11 | [R13R Luggage side wall and gutter R · 801-15/13, aft return  /  R14R Engine bay side closing panel R · PP331 region / 801-15/13  /  U14R Rear wheelhouse crown and arch lip R · 801-15/13, estimated wheel envelope  /  U15R Rear inner arch cheek and tie flanges R · 801-15/13, forward ports and aft return  /  U16R Sail base closing return R · 801-15/13, estimated wheelhouse to sail joint](../cad/chassis.step) | Study |
+| P298-15 | 914 502 035 10 | [U13L Ribbed sail reinforcement L · 801-15/14, fan beads](../cad/upper.step) | Study |
+| P298-18 | 914 502 036 10 | [U13R Ribbed sail reinforcement R · 801-15/14, fan beads](../cad/upper.step) | Study |
+| P298-21 | 914 502 033 10 | [U08 Targa bar inner closing plate · 801-15/15](../cad/upper.step) | Study |
+| P298-25 | 914 502 243 10 | [U17L Upper sail corner tie L · 801-15/16, corner joint study](../cad/upper.step) | Study |
+| P298-27 | 914 502 244 10 | [U17R Upper sail corner tie R · 801-15/16, corner joint study](../cad/upper.step) | Study |
+| P298-29 | 914 501 030 10 | [R17L Rear lid hinge cup L · PP312 / PET 801-15 item 17, mapping tentative  /  R17R Rear lid hinge cup R · PP312 / PET 801-15 item 17, mapping tentative](../cad/rear.step) | Study |
 | P298-36 | 914 501 013 10 | [C07L Sill closure L · PP301L](../cad/center.step) | Study |
 | P298-38 | 914 501 014 10 | [C07R Sill closure R · PP301R](../cad/center.step) | Study |
+| P298-40 | 914 501 089 10 | [C10L Door sill L · PET 801-15 / 19](../cad/center.step) | Study |
+| P298-43 | 914 501 090 10 | [C10R Door sill R · PET 801-15 / 19](../cad/center.step) | Study |
+| P298-54 | 914 501 587 10 | [R16 Battery tray · PP316](../cad/rear.step) | Study |
+| P298-55 | 914 501 073 10 | [R15 Battery pedestal · PP317](../cad/rear.step) | Study |
 | P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
 | P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
+| P301-05 | 914 501 195 10 | [U02 Fresh air trough · 801-20/1, estimated underside  /  U03 Windshield header and inclined A-pillars · 801-20/1, hollow formed surround  /  U04 Recessed windshield seating flange · 801-20/1, aperture subregion  /  U18 Front bulkhead and cowl lower shelf · 801-20/1, footwell envelope and service ports](../cad/upper.step) | Study |
+| P301-08 | 914 503 057 10 | [U01 Cowl grille and hood seal channel · 801-20/2, intake and wiper pockets](../cad/upper.step) | Study |
+| P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3](../cad/rear.step) | Study |
+| P301-16 | 914 503 903 11 | [U11L Lock pillar and sail foot L · 801-20/4, jamb region only  /  U12L Outer sail panel L · 801-20/4, sail region only  /  E02L Rear quarter outer panel L · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
+| P301-20 | 914 503 904 11 | [U11R Lock pillar and sail foot R · 801-20/4, jamb region only  /  U12R Outer sail panel R · 801-20/4, sail region only  /  E02R Rear quarter outer panel R · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
+| P301-30 | 914 503 603 10 | [U07 Targa bar outer crown · 801-20/5, open roof cap](../cad/upper.step) | Study |
+| P302-16 | 914 503 307 10 | [E07L Pop-up headlamp cover L · 801-20/9, closed position](../cad/exterior.step) | Study |
+| P302-19 | 914 503 308 10 | [E07R Pop-up headlamp cover R · 801-20/9, closed position](../cad/exterior.step) | Study |
+| P302-23 | 914 503 125 10 | [B11L Outer rocker cover L · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
+| P302-24 | 914 503 126 10 | [B11R Outer rocker cover R · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
+| P302-25 | 914 559 267 10 | [B12L Jack aperture cap L · 801-20/10-1, see S16  /  B12R Jack aperture cap R · 801-20/10-1, see S16](../cad/trim.step) | Study |
+| P302-47 | 914 503 044 10 | [B16R Fixed engine side cover R · 801-20/21](../cad/engine-lid.step) | Study |
+| P302-50 | 914 503 043 10 | [B16L Fixed engine side cover L · 801-20/21](../cad/engine-lid.step) | Study |
+| P304-03 | 914 503 023 10 | [B02 Front rubber top · 802-00/1](../cad/trim.step) | Study |
+| P304-15 | 914 503 027 10 | [B06 Rear rubber top · 802-00/5](../cad/trim.step) | Study |
+| P304-23 | 914 503 121 10 | [B09 Front valance, standard · 802-00/9](../cad/trim.step) | Study |
+| P305-05 | 914 505 084 10 | [B01 Front bumper, chrome · 802-00/15, through MY74](../cad/trim.step) | Study |
+| P305-36 | 914 505 063 10 | [B03L Front guard L · 802-00/27, US](../cad/trim.step) | Study |
+| P305-38 | 914 505 064 10 | [B03R Front guard R · 802-00/27, US](../cad/trim.step) | Study |
+| P305-49 | 914 503 009 10 | [B10 Rear valance, left exhaust relief · 802-00/31](../cad/trim.step) | Study |
+| P306-04 | 914 505 092 10 | [B05 Rear bumper, chrome · 802-00/38, MY74](../cad/trim.step) | Study |
+| P306-15 | PCG 722 107 10 | [B08 Tow socket plug · 802-00/43](../cad/trim.step) | Study |
+| P306-27 | 914 505 085 10 | [B07L Rear guard L · 802-00/44, US](../cad/trim.step) | Study |
+| P306-28 | 914 505 086 10 | [B07R Rear guard R · 802-00/44, US](../cad/trim.step) | Study |
+| P314-03 | 914 511 001 10 | [E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts  /  E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes](../cad/exterior.step) | Study |
+| P317-03 | 914 512 022 10 | [B13 Engine compartment lid · 803-05/1, five flanged openings](../cad/engine-lid.step) | Study |
+| P317-08 | 914 504 013 10 | [B14 Center engine grille · 803-05/4, coarse mesh](../cad/engine-lid.step) | Study |
+| P317-10 | 914 504 111 10 | [B15 Grille leading edge strip · 803-05/5](../cad/engine-lid.step) | Study |
+| P317-16 | 914 504 011 10 | [B17L Lateral engine grille L · 803-05/9, coarse mesh](../cad/engine-lid.step) | Study |
+| P317-18 | 914 504 012 10 | [B17R Lateral engine grille R · 803-05/9, coarse mesh](../cad/engine-lid.step) | Study |
+| P317-20 | 914 504 107 10 | [B18L Lateral grille piping L · 803-05/10](../cad/engine-lid.step) | Study |
+| P317-21 | 914 504 108 10 | [B18R Lateral grille piping R · 803-05/10](../cad/engine-lid.step) | Study |
+| P317-56 | 914 512 139 10 | [B21L Lid hinge leaf L · 803-05/28, static](../cad/engine-lid.step) | Study |
+| P317-59 | 914 512 140 10 | [B21R Lid hinge leaf R · 803-05/28, static](../cad/engine-lid.step) | Study |
+| P318-17 | 914 512 189 10 | [B19 Rain tray · 803-05/34, four-cylinder cars](../cad/engine-lid.step) | Study |
+| P318-25 | 914 559 231 10 | [B20L Rain drain funnel L · 803-05/37  /  B20R Rain drain funnel R · 803-05/37](../cad/engine-lid.step) | Study |
+| P320-03 | 914 512 001 10 | [E08 Rear trunk lid skin · 803-10/1, crowned outer sheet  /  E09 Rear lid inner pressing · 803-10/1, rolled return and lock drilling](../cad/exterior.step) | Study |
+| P320-07 | 914 512 191 10 | [R18L Rear lid shoulder bolt L · PET 803-10 item 3, plain shank  /  R18R Rear lid shoulder bolt R · PET 803-10 item 3, plain shank](../cad/rear.step) | Study |
 | P321-38 | 914 512 263 11 | [Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
+| P324-06 | 914 531 167 10 | [E03L Door skin with folded hems L · 804-00/1, skin region  /  E04L Pierced inner door pressing L · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
+| P324-08 | 914 531 168 10 | [E03R Door skin with folded hems R · 804-00/1, skin region  /  E04R Pierced inner door pressing R · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
+| P325-61 | 914 531 813 11 | [G36L Outer door perimeter seal L · 804-00/33](../cad/glazing.step) | Study |
+| P326-02 | 914 531 814 11 | [G36R Outer door perimeter seal R · 804-00/33](../cad/glazing.step) | Study |
+| P326-04 | 914 531 821 10 | [G35L Inner door seal L · 804-00/34](../cad/glazing.step) | Study |
+| P326-06 | 914 531 822 10 | [G35R Inner door seal R · 804-00/34](../cad/glazing.step) | Study |
+| P326-17 |  | [G37L Forward sail seal L · 804-00/36, 1974 on](../cad/glazing.step) | Study |
+| P326-23 |  | [G37R Forward sail seal R · 804-00/36, 1974 on](../cad/glazing.step) | Study |
+| P329-06 | 914 542 043 10 | [G21L Winder mounting bridge L · 804-05/2, regulator subcomponent  /  G22L Pierced toothed sector L · 804-05/2, regulator subcomponent  /  G23L Long lift arm L · 804-05/2, regulator subcomponent  /  G24L Cross arm L · 804-05/2, regulator subcomponent  /  G25L Cross pivot L · 804-05/2, regulator subcomponent  /  G26L Sector pivot L · 804-05/2, regulator subcomponent  /  G27L Crank spindle and drive boss L · 804-05/2, regulator subcomponent  /  G28L Forward sash roller L · 804-05/2, regulator subcomponent  /  G29L Rear sash roller L · 804-05/2, regulator subcomponent  /  G30L Guide roller L · 804-05/2, regulator subcomponent](../cad/regulators.step) | Study |
+| P329-07 | 914 542 044 10 | [G21R Winder mounting bridge R · 804-05/2, regulator subcomponent  /  G22R Pierced toothed sector R · 804-05/2, regulator subcomponent  /  G23R Long lift arm R · 804-05/2, regulator subcomponent  /  G24R Cross arm R · 804-05/2, regulator subcomponent  /  G25R Cross pivot R · 804-05/2, regulator subcomponent  /  G26R Sector pivot R · 804-05/2, regulator subcomponent  /  G27R Crank spindle and drive boss R · 804-05/2, regulator subcomponent  /  G28R Forward sash roller R · 804-05/2, regulator subcomponent  /  G29R Rear sash roller R · 804-05/2, regulator subcomponent  /  G30R Guide roller R · 804-05/2, regulator subcomponent](../cad/regulators.step) | Study |
+| P329-08 | 914 542 185 10 | [G31L Fixed roller track L · 804-05/3](../cad/regulators.step) | Study |
+| P329-09 | 914 542 186 10 | [G31R Fixed roller track R · 804-05/3](../cad/regulators.step) | Study |
+| P329-12 | 914 531 957 10 | [G19L Outer window scraper L · 804-05/5  /  G19R Outer window scraper R · 804-05/5](../cad/glazing.step) | Study |
+| P329-13 | 914 531 958 10 | [G18L Outer scraper retainer L · 804-05/6](../cad/glazing.step) | Study |
+| P329-14 | 914 531 959 10 | [G18R Outer scraper retainer R · 804-05/6](../cad/glazing.step) | Study |
+| P329-15 | 914 531 939 10 | [G20L Inner belt felt L · 804-05/7  /  G20R Inner belt felt R · 804-05/7](../cad/glazing.step) | Study |
+| P329-19 | 321 837 581 | [G33L Window crank L · 804-05/10  /  G33R Window crank R · 804-05/10](../cad/regulators.step) | Study |
+| P329-23 | 111 837 595 | [G34L Crank escutcheon L · 804-05/12  /  G34R Crank escutcheon R · 804-05/12](../cad/regulators.step) | Study |
+| P331-46 | 914 542 013 11 | [G14L Divider guide L · 804-10/15](../cad/glazing.step) | Study |
+| P331-48 | 914 542 014 11 | [G14R Divider guide R · 804-10/15](../cad/glazing.step) | Study |
+| P331-50 | 914 542 029 12 | [G16L Rear guide L · 804-10/16](../cad/glazing.step) | Study |
+| P331-52 | 914 542 030 12 | [G16R Rear guide R · 804-10/16](../cad/glazing.step) | Study |
+| P331-54 | 914 542 161 12 | [G15L Front glass run L · 804-10/17  /  G15R Front glass run R · 804-10/17](../cad/glazing.step) | Study |
+| P331-56 | 914 542 171 14 | [G17L Rear glass run L · 804-10/18  /  G17R Rear glass run R · 804-10/18](../cad/glazing.step) | Study |
+| P334-02 | 914 542 023 10 | [G10L Fixed triangle L · 805-00/1, clear](../cad/glazing.step) | Study |
+| P334-07 | 914 542 024 10 | [G10R Fixed triangle R · 805-00/1, clear](../cad/glazing.step) | Study |
+| P334-12 | PCG 542 017 10 | [G13L Divider end cap L · 805-00/2  /  G13R Divider end cap R · 805-00/2](../cad/glazing.step) | Study |
+| P334-27 | 914 541 101 10 | [G01 Clear laminated windshield · 805-00/8, GA and EC occurrence P334-30](../cad/glazing.step) | Study |
+| P334-30 |  | [G01 Clear laminated windshield · 805-00/8, GA and EC occurrence P334-30](../cad/glazing.step) | Study |
+| P334-43 | 914 541 213 11 | [G03L Windshield upper reveal L · 805-00/9](../cad/glazing.step) | Study |
+| P334-47 | 914 541 214 11 | [G03R Windshield upper reveal R · 805-00/9](../cad/glazing.step) | Study |
+| P334-49 | 914 541 215 10 | [G04 Windshield lower reveal · 805-00/10](../cad/glazing.step) | Study |
+| P334-54 | 914 541 217 11 | [G05L Lower reveal joint L · 805-00/11  /  G05R Lower reveal joint R · 805-00/11](../cad/glazing.step) | Study |
+| P334-58 | 914 541 219 11 | [G06 Upper reveal joint · 805-00/12](../cad/glazing.step) | Study |
+| P334-59 | 477 898 011 A | [G02 Windshield bonding bead · 805-00, seal set bead only](../cad/glazing.step) | Study |
+| P334-62 |  | [G08 Backlight bonding bead · 805-00, repair kit bead only](../cad/glazing.step) | Study |
+| P335-06 | 914 545 103 10 | [G07 Clear rear window · 805-00/14, unheated](../cad/glazing.step) | Study |
+| P335-11 | 914 541 907 10 | [G09L Rear setting block L · 805-00/15  /  G09R Rear setting block R · 805-00/15](../cad/glazing.step) | Study |
+| P335-15 | 914 542 325 10 | [G12L Triangle setting rubber L · 805-00/17](../cad/glazing.step) | Study |
+| P335-16 | 914 542 326 10 | [G12R Triangle setting rubber R · 805-00/17](../cad/glazing.step) | Study |
+| P335-17 | 914 542 039 12 | [G11L Raised door window L · 805-00/18, late clear pane  /  G32L Glass clamp and sash rail L · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
+| P335-25 | 914 542 040 12 | [G11R Raised door window R · 805-00/18, late clear pane  /  G32R Glass clamp and sash rail R · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
 | P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
 | P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
+| P364-08 | 914 559 103 10 | [G44 Rear targa bright strip · 810-00/1](../cad/glazing.step) | Study |
+| P364-14 |  | [G41L Curved sail moulding L · 810-00/3, optional anodised](../cad/glazing.step) | Study |
+| P364-18 |  | [G41R Curved sail moulding R · 810-00/3, optional anodised](../cad/glazing.step) | Study |
+| P364-49 |  | [G42L Sail base moulding L · 810-00/13](../cad/glazing.step) | Study |
+| P364-51 |  | [G42R Sail base moulding R · 810-00/13](../cad/glazing.step) | Study |
+| P364-63 | 914 559 257 10 | [B04L Horn grille L · No auxiliary lamp, item 18](../cad/trim.step) | Study |
+| P365-08 | 914 559 258 10 | [B04R Horn grille R · No auxiliary lamp, item 18](../cad/trim.step) | Study |
+| P366-13 |  | [G43 Targa bar covering · 810-00/39](../cad/glazing.step) | Study |
+| P366-16 |  | [G40L Textured sail facing L · 810-00/40](../cad/glazing.step) | Study |
+| P366-18 |  | [G40R Textured sail facing R · 810-00/40](../cad/glazing.step) | Study |
+| P368-07 | 914 563 901 11 | [E10 Removable targa panel · 811-00/1, late panel with perimeter lip](../cad/roof.step) | Study |
+| P368-15 | 914 563 321 13 | [E11 Roof inner lining · 811-00/2, late lining envelope, check GA applicability](../cad/roof.step) | Study |
+| P368-38 | 914 563 039 10 | [G38 Windshield frame top seal · 811-00/9, upper run only  /  G45L Windshield pillar seal run L · 811-00/9, same seal as G38  /  G45R Windshield pillar seal run R · 811-00/9, same seal as G38](../cad/glazing.step) | Study |
+| P368-57 |  | [G39 Rear roof seal · 811-00/14, late roll bar](../cad/glazing.step) | Study |
+| P369-02 | 914 563 203 10 | [E12L Roof lateral attachment strip L · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
+| P369-06 | 914 563 204 10 | [E12R Roof lateral attachment strip R · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
+| P369-25 | 914 531 185 10 | [E13L Roof side seal L · 811-00/20, uncompressed section](../cad/roof.step) | Study |
+| P369-27 | 914 531 186 10 | [E13R Roof side seal R · 811-00/20, uncompressed section](../cad/roof.step) | Study |
+
+## Supplemental studies
+
+These entries cover repair regions, hardware kits and panels awaiting confirmation of a catalog number. They are excluded from the PET totals.
+
+| ID | Study | CAD members | Survey note |
+|---|---|---|---|
+| S01 | [Front cabin floor repair section](../cad/center.step) | C01 | Part of the combined floor in PET. Check pedal recess and drain centers. |
+| S02 | [Rear cabin floor repair section](../cad/center.step) | C02 | Verify actual overlap with the front half and aft edge contour. |
+| S03 | [Floor hinge support brackets](../cad/center.step) | C14LI C14LO C14RI C14RO | Count per RD kit H. Check handedness and spacing. |
+| S04 | [Seat hinges](../cad/center.step) | C15LI C15LO C15RI C15RO C16LI C16LO C16RI C16RO C17LI C17LO C17RI C17RO | Count per RD kit H. Record pin axis and travel. |
+| S05 | [Seat reinforcements, kit units](../cad/center.step) | C13LI C13LO C13RI C13RO | Kit H lists two units. Two strips assumed per unit. Verify against a car. |
+| S16 | [Jack opening caps](../cad/trim.step) | B12L B12R | Same pair as P302-25. Verify latch and aperture against the accessory listing. |
+| S22 | [Rear trunk repair section](../cad/rear.step) | R02 | Non-additive area of the US pan. Compare the repair boundaries and rear reinforcement. |
+| S23 | [Front trunk repair section](../cad/front.step) | F01 | Front region only. Confirm interface with the center floor and nose. See F11 and F12 for the towing lug study. |
+| S24 | [Spare wheel hold-down bridge](../cad/front.step) | F02 | Estimate from repair part photo. Verify thread and center height. |
+| S25 | [Front fender left, US narrow body](../cad/exterior.step) | E01L | Confirm the 1974 service number. The catalog restricts P301-33 to earlier model codes. Check side-marker and indicator apertures. |
+| S26 | [Front fender right, US narrow body](../cad/exterior.step) | E01R | Confirm the 1974 service number. The catalog restricts P301-41 to earlier model codes. Check side-marker and indicator apertures. |
 
 ## Illustration checklist
 

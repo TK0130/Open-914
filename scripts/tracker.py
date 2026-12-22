@@ -16,7 +16,12 @@ def emit(path, text):
 rows=[json.loads(line) for i in range(10) for line in (B/f"{i}.jsonl").read_text(encoding="utf-8").splitlines()]
 plates=read("bom/plates.json")
 progress=read("bom/progress.json")
-manifest=read("cad/manifest.json")
+manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")+read("cad/upper-manifest.json")+read("cad/exterior-manifest.json")+read("cad/trim-manifest.json")+read("cad/glazing-manifest.json")
+def assembly(key):
+    if key.startswith(("E10","E11","E12","E13")):return "cad/roof.step"
+    if key.startswith("B") and int(key[1:3])>=13:return "cad/engine-lid.step"
+    if key.startswith("G") and int(key[1:3]) in (*range(21,32),33,34):return "cad/regulators.step"
+    return "cad/"+{"G":"glazing","B":"trim","E":"exterior","F":"front","C":"center","R":"rear","U":"upper"}[key[0]]+".step"
 supp=read("bom/supplement.json")
 idmap={r["id"]:r for r in rows}
 assert len(idmap)==len(rows) and len(plates)==138
@@ -32,10 +37,17 @@ assert all((ROOT/"cad"/f).stat().st_size>10000 for f in ["center.step","center.F
 assert len(set(obj["key"] for obj in manifest))==len(manifest)
 byid=defaultdict(list)
 for obj in manifest:
+    if obj["row"].startswith("S"):
+        assert any(s[0]==obj["row"] and obj["key"] in s[5].split() for s in supp)
+        continue
     assert obj["row"] in idmap and idmap[obj["row"]]["scope"]!="outside"
-    byid[obj["row"]].append(obj)
+    for row in [obj["row"],*obj.get("also",[])]:
+        assert row in idmap and idmap[row]["scope"]!="outside"
+        byid[row].append(obj)
 for k,parts in byid.items():
-    progress.setdefault(k,dict(state="Study",path="cad/center.step",
+    paths={assembly(a["key"]) for a in parts}
+    link=next(iter(paths)) if len(paths)==1 else "cad/chassis.step"
+    progress.setdefault(k,dict(state="Study",path=link,
         note=" | ".join(a["key"]+" "+a["name"]+" · "+a["reference"] for a in parts)))
 for k,v in progress.items():
     assert k in idmap and (ROOT/v["path"]).exists()
@@ -51,12 +63,13 @@ for r in rows:
                   a.get("state","Unmodeled"),r["remark"],r["model"],r["detail"],a.get("path",""),
                   a.get("note",""),r["basis"],finishes,r["kind"]])
 links={"S13":"Stock parts/Mechanical/Interior/Seats/Driver Seat/3Dscans/3D Scans.md",
-       "S14":"Stock parts/Mechanical/Climate/readme.md","S15":"Stock parts/Mechanical/Interior/Visors/readme.md",
-       "S16":"Accessories/Covers and plugs/readme.md"}
+       "S14":"Stock parts/Mechanical/Climate/readme.md","S15":"Stock parts/Mechanical/Interior/Visors/readme.md"}
 for k,plate,name,qty,ref,member,note in supp:
     assert plate in plates
-    if member: assert member in [a["key"] for a in manifest]
-    link="cad/center.step" if member else links.get(k,"")
+    if member:
+        assert all(key in {a["key"] for a in manifest} for key in member.split())
+        assert len({assembly(key) for key in member.split()})==1
+    link=assembly(member) if member else links.get(k,"")
     if link:assert (ROOT/link).exists()
     items.append([k,plate,"","",name,qty,"supplement","Study" if member else "Reference" if link else "Unmodeled",
                   ref,"","",link,(member+" "+note).strip(),"planning estimate","","supplement"])
@@ -81,6 +94,12 @@ summary.extend([f"| **Total** | **{c['EC']}** | **{c['GA']}** | **{c['EC+GA']}**
     "| Row | Catalog number | Part or reference | State |","|---|---|---|---|"])
 for k,v in sorted(progress.items()):
     summary.append(f"| {k} | {idmap[k]['number']} | [{v['note'].replace('|',' / ')}](../{v['path'].replace(' ','%20')}) | {v['state']} |")
+summary+=["","## Supplemental studies","",
+    "These entries cover repair regions, hardware kits and panels awaiting confirmation of a catalog number. They are excluded from the PET totals.","",
+    "| ID | Study | CAD members | Survey note |","|---|---|---|---|"]
+for key,plate,name,qty,ref,member,note in supp:
+    if member:
+        summary.append(f"| {key} | [{name}](../{assembly(member)}) | {member} | {note} |")
 summary+=["","## Illustration checklist","","The page links point to the first table page for each illustration in the US catalog. For the drawing, go back one page.","","| Plate | Page | Subject | Working lines | Outside |","|---|---:|---|---:|---:|"]
 for key,title in plates.items():
     local=[r for r in rows if r["plate"]==key]

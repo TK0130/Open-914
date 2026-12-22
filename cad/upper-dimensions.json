@@ -1,0 +1,21 @@
+{
+  "units": "mm",
+  "workshop": {
+    "f_roof_gap": 638, "h_door_gap": 1039, "i_pillar_pitch": 1503,
+    "l_screen_center": 689, "m_roof_width": 1171,
+    "o_backlight_diagonal": 1280, "p_backlight_height": 243
+  },
+  "unassigned": {
+    "g_screen_height": 788, "k_screen_diagonal": 1373, "n_bar_to_lock": 1433,
+    "w_body_height": 578, "x_roof_diagonal": 1337, "y_cabin_diagonal": 1976
+  },
+  "study": {
+    "sheet": 1.2, "post_sheet": 1.6, "cowl_front_z": 610,
+    "screen_base_x": 34, "screen_base_z": 637, "screen_rake_from_horizontal_deg": 34,
+    "screen_section_depth": 26, "screen_bottom_margin": 41, "screen_top_margin": 51,
+    "screen_lower_half": 655, "hinge_face_x": 100,
+    "rear_glass_sill_z": 688, "sail_lean_deg": 16,
+    "arch_center_x": 1940, "arch_center_z": 160, "arch_radius": 372,
+    "arch_inner_y": 691, "arch_outer_y": 806
+  }
+}

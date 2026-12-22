@@ -1,0 +1,29 @@
+{
+  "units": "mm",
+  "workshop": {
+    "q_floor_run": 778,
+    "r_opening_width": 1359,
+    "s_opening_diagonal": 1588,
+    "underbody_c_unassigned": 846,
+    "underbody_c_projection": 182
+  },
+  "study": {
+    "tail_x": 2740,
+    "high_floor_z": 436,
+    "low_floor_z": 312,
+    "slope_start_x": 2180,
+    "slope_end_x": 2320,
+    "rear_lip_z": 612,
+    "arch_landing_y": 608,
+    "rail_inner_y": 500,
+    "shelf_z": 314,
+    "pivot_x": 1616,
+    "pivot_z": 74,
+    "tower_x": 2071,
+    "tower_y": 558,
+    "tower_height": 148,
+    "sheet": 1.2,
+    "longitudinal_gauge": 1.6,
+    "console_gauge": 2.5
+  }
+}

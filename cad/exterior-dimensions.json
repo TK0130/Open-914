@@ -1,0 +1,13 @@
+{
+  "units": "mm",
+  "workshop": { "door_gap": 4 },
+  "study": {
+    "sheet": 1.0, "outer_y": 826, "belt_z": 638, "shoulder_radius": 53,
+    "bottom_z": 166, "front_radius": 3550, "front_cut_x": -1215,
+    "front_lip_radius": 337, "front_arch_z": 145, "rear_lip_radius": 369,
+    "door_inner_y": 686, "deck_crown": 17, "deck_half_width": 701,
+    "hood_half_width": 680, "hood_crown": 13, "lid_gap": 4,
+    "roof_front_x": 663, "roof_back_x": 1345, "roof_half_width": 650,
+    "roof_edge_z": 1072, "roof_crown": 25, "roof_thickness": 5
+  }
+}

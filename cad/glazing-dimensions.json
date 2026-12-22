@@ -1,0 +1,11 @@
+{
+  "units": "mm",
+  "study": {
+    "laminate": 6, "windshield_bow": 12, "rear_glass": 5,
+    "door_glass": 4, "glass_y": 749, "glass_z": 640, "side_lean": 16,
+    "divider_x": 495, "rear_guide_x": 1105, "drop_below_belt": 90,
+    "crank_x": 313, "crank_z": 485, "sector_x": 430, "sector_z": 446,
+    "scissor_span": 500, "scissor_rise": 76, "sash_inset": 100,
+    "moulding_thickness": 1.5, "sail_facing": 0.9
+  }
+}

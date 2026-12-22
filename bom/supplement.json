@@ -1,9 +1,9 @@
 [
   ["S01","801-05","Front cabin floor repair section","1","PP344","C01","Part of the combined floor in PET. Check pedal recess and drain centers."],
   ["S02","801-05","Rear cabin floor repair section","1","PP345","C02","Verify actual overlap with the front half and aft edge contour."],
-  ["S03","801-05","Floor hinge support brackets","4","PP313","","Count per RD kit H. Check handedness and spacing."],
-  ["S04","801-05","Seat hinges","4","PP347","","Count per RD kit H. Record pin axis and travel."],
-  ["S05","801-05","Seat reinforcements, kit units","2","PP341","","Kit H lists two units. Verify pieces per unit."],
+  ["S03","801-05","Floor hinge support brackets","4","PP313","C14LI C14LO C14RI C14RO","Count per RD kit H. Check handedness and spacing."],
+  ["S04","801-05","Seat hinges","4","PP347","C15LI C15LO C15RI C15RO C16LI C16LO C16RI C16RO C17LI C17LO C17RI C17RO","Count per RD kit H. Record pin axis and travel."],
+  ["S05","801-05","Seat reinforcements, kit units","2","PP341","C13LI C13LO C13RI C13RO","Kit H lists two units. Two strips assumed per unit. Verify against a car."],
   ["S06","801-05","Handbrake cable guide","1","PP311","","Confirm location on tunnel."],
   ["S07","801-05","Pedal support","1","PP357","","RD kit I. Survey the steering column and master cylinder interfaces."],
   ["S08","801-05","Front locating cups","2","PP348F","","Check whether the locating features coincide with workshop dimension e."],
@@ -14,12 +14,15 @@
   ["S13","808-00","Driver seat shell and foam","1","Existing scans","","Scan reference only. Compare rail locations before surfacing."],
   ["S14","813-00","Heater fan duct, 60 mm","TBD","Climate README","","Existing third-party reference. Check material and connection ends."],
   ["S15","809-05","Center visor pivot support","1","Visors README","","Existing third-party reference. Confirm mounting pitch."],
-  ["S16","801-15","Jack opening caps","2","Accessories README","","Existing accessory reference. Verify latch and aperture."],
+  ["S16","801-20","Jack opening caps","2","Accessories README","B12L B12R","Same pair as P302-25. Verify latch and aperture against the accessory listing."],
   ["S17","902-10","Harness terminals, housings and boots","TBD","Vehicle survey","","Break each harness into connectors, cavities, wire lengths and splices."],
   ["S18","801-00","Body seams, adhesives and plugs","TBD","Vehicle survey","","Survey by zone. Track spot weld count, sealer paths and drain plugs separately."],
   ["S19","604-05","Rigid brake pipe bends and end forms","TBD","Vehicle survey","","Survey routing and fittings for each distinct line. Safety review required."],
   ["S20","201-10","Fuel and vapor line routing","TBD","Vehicle survey","","Capture grommets, hose transitions and pump configuration. Check emissions label."],
   ["S21","601-05","Road and spare tires","5","Vehicle survey","","Planning count includes spare. Capture sidewall data and wheel option."],
-  ["S22","803-10","Rear trunk repair section","1","PP335","","Partial repair region. Compare with US rear floor variant before CAD."],
-  ["S23","801-05","Front trunk repair section","1","PP337","","Measure spare wheel recess, tow hook and front suspension reinforcement interfaces."]
+  ["S22","801-10","Rear trunk repair section","1","PP335","R02","Non-additive area of the US pan. Compare the repair boundaries and rear reinforcement."],
+  ["S23","801-05","Front trunk repair section","1","PP337","F01","Front region only. Confirm interface with the center floor and nose. See F11 and F12 for the towing lug study."],
+  ["S24","801-05","Spare wheel hold-down bridge","1","PP337H","F02","Estimate from repair part photo. Verify thread and center height."],
+  ["S25","801-20","Front fender left, US narrow body","1","PET 801-20 item 6 and 1974 photos","E01L","Confirm the 1974 service number. The catalog restricts P301-33 to earlier model codes. Check side-marker and indicator apertures."],
+  ["S26","801-20","Front fender right, US narrow body","1","PET 801-20 item 6 and 1974 photos","E01R","Confirm the 1974 service number. The catalog restricts P301-41 to earlier model codes. Check side-marker and indicator apertures."]
 ]

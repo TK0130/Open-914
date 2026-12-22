@@ -1,0 +1,565 @@
+[
+  {
+    "key": "G01",
+    "name": "Clear laminated windshield",
+    "row": "P334-27",
+    "reference": "805-00/8, GA and EC occurrence P334-30",
+    "volume_mm3": 5179739.16,
+    "also": [
+      "P334-30"
+    ]
+  },
+  {
+    "key": "G02",
+    "name": "Windshield bonding bead",
+    "row": "P334-59",
+    "reference": "805-00, seal set bead only",
+    "volume_mm3": 312770.14
+  },
+  {
+    "key": "G03L",
+    "name": "Windshield upper reveal L",
+    "row": "P334-43",
+    "reference": "805-00/9",
+    "volume_mm3": 25451.55
+  },
+  {
+    "key": "G03R",
+    "name": "Windshield upper reveal R",
+    "row": "P334-47",
+    "reference": "805-00/9",
+    "volume_mm3": 25451.55
+  },
+  {
+    "key": "G04",
+    "name": "Windshield lower reveal",
+    "row": "P334-49",
+    "reference": "805-00/10",
+    "volume_mm3": 30821.54
+  },
+  {
+    "key": "G05L",
+    "name": "Lower reveal joint L",
+    "row": "P334-54",
+    "reference": "805-00/11",
+    "volume_mm3": 704.23
+  },
+  {
+    "key": "G05R",
+    "name": "Lower reveal joint R",
+    "row": "P334-54",
+    "reference": "805-00/11",
+    "volume_mm3": 704.23
+  },
+  {
+    "key": "G06",
+    "name": "Upper reveal joint",
+    "row": "P334-58",
+    "reference": "805-00/12",
+    "volume_mm3": 790.44
+  },
+  {
+    "key": "G07",
+    "name": "Clear rear window",
+    "row": "P335-06",
+    "reference": "805-00/14, unheated",
+    "volume_mm3": 1673632.11
+  },
+  {
+    "key": "G08",
+    "name": "Backlight bonding bead",
+    "row": "P334-62",
+    "reference": "805-00, repair kit bead only",
+    "volume_mm3": 95614.09
+  },
+  {
+    "key": "G09L",
+    "name": "Rear setting block L",
+    "row": "P335-11",
+    "reference": "805-00/15",
+    "volume_mm3": 746.2
+  },
+  {
+    "key": "G09R",
+    "name": "Rear setting block R",
+    "row": "P335-11",
+    "reference": "805-00/15",
+    "volume_mm3": 746.2
+  },
+  {
+    "key": "G10L",
+    "name": "Fixed triangle L",
+    "row": "P334-02",
+    "reference": "805-00/1, clear",
+    "volume_mm3": 156128.55
+  },
+  {
+    "key": "G10R",
+    "name": "Fixed triangle R",
+    "row": "P334-07",
+    "reference": "805-00/1, clear",
+    "volume_mm3": 156128.55
+  },
+  {
+    "key": "G11L",
+    "name": "Raised door window L",
+    "row": "P335-17",
+    "reference": "805-00/18, late clear pane",
+    "volume_mm3": 1293554.28
+  },
+  {
+    "key": "G11R",
+    "name": "Raised door window R",
+    "row": "P335-25",
+    "reference": "805-00/18, late clear pane",
+    "volume_mm3": 1293554.28
+  },
+  {
+    "key": "G12L",
+    "name": "Triangle setting rubber L",
+    "row": "P335-15",
+    "reference": "805-00/17",
+    "volume_mm3": 80057.36
+  },
+  {
+    "key": "G12R",
+    "name": "Triangle setting rubber R",
+    "row": "P335-16",
+    "reference": "805-00/17",
+    "volume_mm3": 80057.36
+  },
+  {
+    "key": "G13L",
+    "name": "Divider end cap L",
+    "row": "P334-12",
+    "reference": "805-00/2",
+    "volume_mm3": 4477.29
+  },
+  {
+    "key": "G13R",
+    "name": "Divider end cap R",
+    "row": "P334-12",
+    "reference": "805-00/2",
+    "volume_mm3": 4477.29
+  },
+  {
+    "key": "G14L",
+    "name": "Divider guide L",
+    "row": "P331-46",
+    "reference": "804-10/15",
+    "volume_mm3": 65640.83
+  },
+  {
+    "key": "G14R",
+    "name": "Divider guide R",
+    "row": "P331-48",
+    "reference": "804-10/15",
+    "volume_mm3": 65640.83
+  },
+  {
+    "key": "G15L",
+    "name": "Front glass run L",
+    "row": "P331-54",
+    "reference": "804-10/17",
+    "volume_mm3": 93080.0
+  },
+  {
+    "key": "G15R",
+    "name": "Front glass run R",
+    "row": "P331-54",
+    "reference": "804-10/17",
+    "volume_mm3": 93080.0
+  },
+  {
+    "key": "G16L",
+    "name": "Rear guide L",
+    "row": "P331-50",
+    "reference": "804-10/16",
+    "volume_mm3": 39540.83
+  },
+  {
+    "key": "G16R",
+    "name": "Rear guide R",
+    "row": "P331-52",
+    "reference": "804-10/16",
+    "volume_mm3": 39540.83
+  },
+  {
+    "key": "G17L",
+    "name": "Rear glass run L",
+    "row": "P331-56",
+    "reference": "804-10/18",
+    "volume_mm3": 55704.8
+  },
+  {
+    "key": "G17R",
+    "name": "Rear glass run R",
+    "row": "P331-56",
+    "reference": "804-10/18",
+    "volume_mm3": 55704.8
+  },
+  {
+    "key": "G18L",
+    "name": "Outer scraper retainer L",
+    "row": "P329-13",
+    "reference": "804-05/6",
+    "volume_mm3": 65798.94
+  },
+  {
+    "key": "G18R",
+    "name": "Outer scraper retainer R",
+    "row": "P329-14",
+    "reference": "804-05/6",
+    "volume_mm3": 65798.94
+  },
+  {
+    "key": "G19L",
+    "name": "Outer window scraper L",
+    "row": "P329-12",
+    "reference": "804-05/5",
+    "volume_mm3": 20366.0
+  },
+  {
+    "key": "G19R",
+    "name": "Outer window scraper R",
+    "row": "P329-12",
+    "reference": "804-05/5",
+    "volume_mm3": 20366.0
+  },
+  {
+    "key": "G20L",
+    "name": "Inner belt felt L",
+    "row": "P329-15",
+    "reference": "804-05/7",
+    "volume_mm3": 49170.0
+  },
+  {
+    "key": "G20R",
+    "name": "Inner belt felt R",
+    "row": "P329-15",
+    "reference": "804-05/7",
+    "volume_mm3": 49170.0
+  },
+  {
+    "key": "G21L",
+    "name": "Winder mounting bridge L",
+    "row": "P329-06",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 33133.82
+  },
+  {
+    "key": "G21R",
+    "name": "Winder mounting bridge R",
+    "row": "P329-07",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 33133.82
+  },
+  {
+    "key": "G22L",
+    "name": "Pierced toothed sector L",
+    "row": "P329-06",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 33979.66
+  },
+  {
+    "key": "G22R",
+    "name": "Pierced toothed sector R",
+    "row": "P329-07",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 33979.66
+  },
+  {
+    "key": "G23L",
+    "name": "Long lift arm L",
+    "row": "P329-06",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 43155.17
+  },
+  {
+    "key": "G23R",
+    "name": "Long lift arm R",
+    "row": "P329-07",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 43155.17
+  },
+  {
+    "key": "G24L",
+    "name": "Cross arm L",
+    "row": "P329-06",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 22832.06
+  },
+  {
+    "key": "G24R",
+    "name": "Cross arm R",
+    "row": "P329-07",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 22832.06
+  },
+  {
+    "key": "G25L",
+    "name": "Cross pivot L",
+    "row": "P329-06",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 1985.49
+  },
+  {
+    "key": "G25R",
+    "name": "Cross pivot R",
+    "row": "P329-07",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 1985.49
+  },
+  {
+    "key": "G26L",
+    "name": "Sector pivot L",
+    "row": "P329-06",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 6584.78
+  },
+  {
+    "key": "G26R",
+    "name": "Sector pivot R",
+    "row": "P329-07",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 6584.78
+  },
+  {
+    "key": "G27L",
+    "name": "Crank spindle and drive boss L",
+    "row": "P329-06",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 11455.82
+  },
+  {
+    "key": "G27R",
+    "name": "Crank spindle and drive boss R",
+    "row": "P329-07",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 11455.82
+  },
+  {
+    "key": "G28L",
+    "name": "Forward sash roller L",
+    "row": "P329-06",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 4586.73
+  },
+  {
+    "key": "G28R",
+    "name": "Forward sash roller R",
+    "row": "P329-07",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 4586.73
+  },
+  {
+    "key": "G29L",
+    "name": "Rear sash roller L",
+    "row": "P329-06",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 4900.88
+  },
+  {
+    "key": "G29R",
+    "name": "Rear sash roller R",
+    "row": "P329-07",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 4900.88
+  },
+  {
+    "key": "G30L",
+    "name": "Guide roller L",
+    "row": "P329-06",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 4586.73
+  },
+  {
+    "key": "G30R",
+    "name": "Guide roller R",
+    "row": "P329-07",
+    "reference": "804-05/2, regulator subcomponent",
+    "volume_mm3": 4586.73
+  },
+  {
+    "key": "G31L",
+    "name": "Fixed roller track L",
+    "row": "P329-08",
+    "reference": "804-05/3",
+    "volume_mm3": 24238.15
+  },
+  {
+    "key": "G31R",
+    "name": "Fixed roller track R",
+    "row": "P329-09",
+    "reference": "804-05/3",
+    "volume_mm3": 24238.15
+  },
+  {
+    "key": "G32L",
+    "name": "Glass clamp and sash rail L",
+    "row": "P335-17",
+    "reference": "805-00/18, glass assembly subregion",
+    "volume_mm3": 183422.88
+  },
+  {
+    "key": "G32R",
+    "name": "Glass clamp and sash rail R",
+    "row": "P335-25",
+    "reference": "805-00/18, glass assembly subregion",
+    "volume_mm3": 183422.88
+  },
+  {
+    "key": "G33L",
+    "name": "Window crank L",
+    "row": "P329-19",
+    "reference": "804-05/10",
+    "volume_mm3": 37322.64
+  },
+  {
+    "key": "G33R",
+    "name": "Window crank R",
+    "row": "P329-19",
+    "reference": "804-05/10",
+    "volume_mm3": 37322.64
+  },
+  {
+    "key": "G34L",
+    "name": "Crank escutcheon L",
+    "row": "P329-23",
+    "reference": "804-05/12",
+    "volume_mm3": 5064.25
+  },
+  {
+    "key": "G34R",
+    "name": "Crank escutcheon R",
+    "row": "P329-23",
+    "reference": "804-05/12",
+    "volume_mm3": 5064.25
+  },
+  {
+    "key": "G35L",
+    "name": "Inner door seal L",
+    "row": "P326-04",
+    "reference": "804-00/34",
+    "volume_mm3": 146660.53
+  },
+  {
+    "key": "G35R",
+    "name": "Inner door seal R",
+    "row": "P326-06",
+    "reference": "804-00/34",
+    "volume_mm3": 146660.53
+  },
+  {
+    "key": "G36L",
+    "name": "Outer door perimeter seal L",
+    "row": "P325-61",
+    "reference": "804-00/33",
+    "volume_mm3": 134298.48
+  },
+  {
+    "key": "G36R",
+    "name": "Outer door perimeter seal R",
+    "row": "P326-02",
+    "reference": "804-00/33",
+    "volume_mm3": 134298.48
+  },
+  {
+    "key": "G37L",
+    "name": "Forward sail seal L",
+    "row": "P326-17",
+    "reference": "804-00/36, 1974 on",
+    "volume_mm3": 72312.0
+  },
+  {
+    "key": "G37R",
+    "name": "Forward sail seal R",
+    "row": "P326-23",
+    "reference": "804-00/36, 1974 on",
+    "volume_mm3": 72312.0
+  },
+  {
+    "key": "G38",
+    "name": "Windshield frame top seal",
+    "row": "P368-38",
+    "reference": "811-00/9, upper run only",
+    "volume_mm3": 91640.32
+  },
+  {
+    "key": "G39",
+    "name": "Rear roof seal",
+    "row": "P368-57",
+    "reference": "811-00/14, late roll bar",
+    "volume_mm3": 127000.0
+  },
+  {
+    "key": "G40L",
+    "name": "Textured sail facing L",
+    "row": "P366-16",
+    "reference": "810-00/40",
+    "volume_mm3": 127055.86
+  },
+  {
+    "key": "G40R",
+    "name": "Textured sail facing R",
+    "row": "P366-18",
+    "reference": "810-00/40",
+    "volume_mm3": 127055.86
+  },
+  {
+    "key": "G41L",
+    "name": "Curved sail moulding L",
+    "row": "P364-14",
+    "reference": "810-00/3, optional anodised",
+    "volume_mm3": 31679.0
+  },
+  {
+    "key": "G41R",
+    "name": "Curved sail moulding R",
+    "row": "P364-18",
+    "reference": "810-00/3, optional anodised",
+    "volume_mm3": 31679.0
+  },
+  {
+    "key": "G42L",
+    "name": "Sail base moulding L",
+    "row": "P364-49",
+    "reference": "810-00/13",
+    "volume_mm3": 15850.0
+  },
+  {
+    "key": "G42R",
+    "name": "Sail base moulding R",
+    "row": "P364-51",
+    "reference": "810-00/13",
+    "volume_mm3": 15850.0
+  },
+  {
+    "key": "G43",
+    "name": "Targa bar covering",
+    "row": "P366-13",
+    "reference": "810-00/39",
+    "volume_mm3": 165735.0
+  },
+  {
+    "key": "G44",
+    "name": "Rear targa bright strip",
+    "row": "P364-08",
+    "reference": "810-00/1",
+    "volume_mm3": 64770.0
+  },
+  {
+    "key": "G45L",
+    "name": "Windshield pillar seal run L",
+    "row": "P368-38",
+    "reference": "811-00/9, same seal as G38",
+    "volume_mm3": 94656.0
+  },
+  {
+    "key": "G45R",
+    "name": "Windshield pillar seal run R",
+    "row": "P368-38",
+    "reference": "811-00/9, same seal as G38",
+    "volume_mm3": 94656.0
+  }
+]

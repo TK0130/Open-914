@@ -1,0 +1,128 @@
+[
+  {
+    "key": "F01",
+    "name": "Front pan and raised rack shelf",
+    "row": "P291-04",
+    "reference": "801-05/2 + RD PP337 repair region",
+    "volume_mm3": 1039670.22
+  },
+  {
+    "key": "F02",
+    "name": "Spare wheel hold-down bridge",
+    "row": "S24",
+    "reference": "RD PP337H",
+    "volume_mm3": 23688.73
+  },
+  {
+    "key": "F11",
+    "name": "Tow lug saddle",
+    "row": "P292-07",
+    "reference": "801-05/21 through MY74",
+    "volume_mm3": 29748.22
+  },
+  {
+    "key": "F12",
+    "name": "Front towing lug",
+    "row": "P291-13",
+    "reference": "PP337D two apertures",
+    "volume_mm3": 30442.54
+  },
+  {
+    "key": "F03",
+    "name": "Front closing panel",
+    "row": "P297-07",
+    "reference": "801-15/3, through MY74",
+    "volume_mm3": 503296.3
+  },
+  {
+    "key": "F04",
+    "name": "Strut bulkhead and top return",
+    "row": "P297-16",
+    "reference": "801-15/4, through MY74",
+    "volume_mm3": 486581.69
+  },
+  {
+    "key": "F05L",
+    "name": "Front wheelhouse L",
+    "row": "P297-05",
+    "reference": "801-15/2 integrated cheek, arch and wing rail",
+    "volume_mm3": 912320.26
+  },
+  {
+    "key": "F06L",
+    "name": "Upper strut seat L",
+    "row": "P297-05",
+    "reference": "Part of wheelhouse, slot pattern provisional",
+    "volume_mm3": 155950.59
+  },
+  {
+    "key": "F07L",
+    "name": "Headlamp pocket L",
+    "row": "P297-24",
+    "reference": "801-15/5, estimated piercing and rim",
+    "volume_mm3": 168850.54
+  },
+  {
+    "key": "F08L",
+    "name": "A-arm front reinforcement L",
+    "row": "P291-10",
+    "reference": "RD PP337A, simplified bosses",
+    "volume_mm3": 82285.67
+  },
+  {
+    "key": "F09L",
+    "name": "Cross-tube mounting saddle L",
+    "row": "P291-40",
+    "reference": "PP335C form, right ID unresolved",
+    "volume_mm3": 115135.11
+  },
+  {
+    "key": "F10L",
+    "name": "Cross-tube seat insert L",
+    "row": "P291-06",
+    "reference": "801-05/3, interface proxy",
+    "volume_mm3": 25531.72
+  },
+  {
+    "key": "F05R",
+    "name": "Front wheelhouse R",
+    "row": "P297-06",
+    "reference": "801-15/2 integrated cheek, arch and wing rail",
+    "volume_mm3": 912320.26
+  },
+  {
+    "key": "F06R",
+    "name": "Upper strut seat R",
+    "row": "P297-06",
+    "reference": "Part of wheelhouse, slot pattern provisional",
+    "volume_mm3": 155950.59
+  },
+  {
+    "key": "F07R",
+    "name": "Headlamp pocket R",
+    "row": "P297-27",
+    "reference": "801-15/5, estimated piercing and rim",
+    "volume_mm3": 168850.54
+  },
+  {
+    "key": "F08R",
+    "name": "A-arm front reinforcement R",
+    "row": "P291-10",
+    "reference": "RD PP337A, simplified bosses",
+    "volume_mm3": 82285.67
+  },
+  {
+    "key": "F09R",
+    "name": "Cross-tube mounting saddle R",
+    "row": "P291-43",
+    "reference": "PP335C form, right ID unresolved",
+    "volume_mm3": 115135.11
+  },
+  {
+    "key": "F10R",
+    "name": "Cross-tube seat insert R",
+    "row": "P291-06",
+    "reference": "801-05/3, interface proxy",
+    "volume_mm3": 25531.72
+  }
+]

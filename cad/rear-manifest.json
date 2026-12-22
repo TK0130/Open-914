@@ -1,0 +1,205 @@
+[
+  {
+    "key": "R01",
+    "name": "Upper cabin back panel",
+    "row": "P297-45",
+    "reference": "801-15/10",
+    "volume_mm3": 620425.02
+  },
+  {
+    "key": "R02",
+    "name": "US rear luggage floor",
+    "row": "P294-49",
+    "reference": "801-10/(10) US / PP335 region",
+    "volume_mm3": 1327570.67
+  },
+  {
+    "key": "R03",
+    "name": "Forward trunk closing wall",
+    "row": "P294-49",
+    "reference": "Raised trunk front and seal ledge",
+    "volume_mm3": 387276.81
+  },
+  {
+    "key": "R04",
+    "name": "Rear cross panel and lamp apertures",
+    "row": "P301-09",
+    "reference": "PP334 / 801-20/3",
+    "volume_mm3": 749130.87
+  },
+  {
+    "key": "R05",
+    "name": "Underslung heat shield",
+    "row": "P295-12",
+    "reference": "801-10/17",
+    "volume_mm3": 468886.99
+  },
+  {
+    "key": "R06L",
+    "name": "Rising box section L",
+    "row": "P294-03",
+    "reference": "801-10/1 rear continuation / PP351",
+    "volume_mm3": 1003788.59
+  },
+  {
+    "key": "R07L",
+    "name": "Inner trailing-arm console L",
+    "row": "P294-23",
+    "reference": "PP318 form, mirror provisional",
+    "volume_mm3": 188573.4
+  },
+  {
+    "key": "R08L",
+    "name": "Outer console mounting pad L",
+    "row": "P294-23",
+    "reference": "Body-side three-hole support, PET 501-00/2 interface",
+    "volume_mm3": 137793.52
+  },
+  {
+    "key": "R09L",
+    "name": "Engine carrier seat L",
+    "row": "P294-27",
+    "reference": "801-10/3",
+    "volume_mm3": 52194.2
+  },
+  {
+    "key": "R10L",
+    "name": "Engine sealing shelf L",
+    "row": "P294-03",
+    "reference": "RD PP319L shape, PET side precedence",
+    "volume_mm3": 111177.91
+  },
+  {
+    "key": "R11L",
+    "name": "Engine seal channel L",
+    "row": "P294-42",
+    "reference": "PP350",
+    "volume_mm3": 18096.01
+  },
+  {
+    "key": "R12L",
+    "name": "Upper shock tower L",
+    "row": "P294-61",
+    "reference": "801-10/15 tower and reinforcement study",
+    "volume_mm3": 264733.03
+  },
+  {
+    "key": "R13L",
+    "name": "Luggage side wall and gutter L",
+    "row": "P297-60",
+    "reference": "801-15/13, aft return",
+    "volume_mm3": 275313.39
+  },
+  {
+    "key": "R17L",
+    "name": "Rear lid hinge cup L",
+    "row": "P298-29",
+    "reference": "PP312 / PET 801-15 item 17, mapping tentative",
+    "volume_mm3": 14854.98
+  },
+  {
+    "key": "R18L",
+    "name": "Rear lid shoulder bolt L",
+    "row": "P320-07",
+    "reference": "PET 803-10 item 3, plain shank",
+    "volume_mm3": 8656.42
+  },
+  {
+    "key": "R14L",
+    "name": "Engine bay side closing panel L",
+    "row": "P297-60",
+    "reference": "PP331 region / 801-15/13",
+    "volume_mm3": 221522.61
+  },
+  {
+    "key": "R06R",
+    "name": "Rising box section R",
+    "row": "P294-11",
+    "reference": "801-10/1 rear continuation / PP351",
+    "volume_mm3": 1003788.59
+  },
+  {
+    "key": "R07R",
+    "name": "Inner trailing-arm console R",
+    "row": "P294-19",
+    "reference": "PP318 form, mirror provisional",
+    "volume_mm3": 188573.4
+  },
+  {
+    "key": "R08R",
+    "name": "Outer console mounting pad R",
+    "row": "P294-19",
+    "reference": "Body-side three-hole support, PET 501-00/2 interface",
+    "volume_mm3": 137793.52
+  },
+  {
+    "key": "R09R",
+    "name": "Engine carrier seat R",
+    "row": "P294-30",
+    "reference": "801-10/3",
+    "volume_mm3": 52194.2
+  },
+  {
+    "key": "R10R",
+    "name": "Engine sealing shelf R",
+    "row": "P294-11",
+    "reference": "RD PP319R shape, PET side precedence",
+    "volume_mm3": 110499.33
+  },
+  {
+    "key": "R11R",
+    "name": "Engine seal channel R",
+    "row": "P294-42",
+    "reference": "PP350",
+    "volume_mm3": 18096.01
+  },
+  {
+    "key": "R12R",
+    "name": "Upper shock tower R",
+    "row": "P295-01",
+    "reference": "801-10/15 tower and reinforcement study",
+    "volume_mm3": 264733.03
+  },
+  {
+    "key": "R13R",
+    "name": "Luggage side wall and gutter R",
+    "row": "P298-08",
+    "reference": "801-15/13, aft return",
+    "volume_mm3": 275313.39
+  },
+  {
+    "key": "R17R",
+    "name": "Rear lid hinge cup R",
+    "row": "P298-29",
+    "reference": "PP312 / PET 801-15 item 17, mapping tentative",
+    "volume_mm3": 14854.98
+  },
+  {
+    "key": "R18R",
+    "name": "Rear lid shoulder bolt R",
+    "row": "P320-07",
+    "reference": "PET 803-10 item 3, plain shank",
+    "volume_mm3": 8656.42
+  },
+  {
+    "key": "R14R",
+    "name": "Engine bay side closing panel R",
+    "row": "P298-08",
+    "reference": "PP331 region / 801-15/13",
+    "volume_mm3": 221522.61
+  },
+  {
+    "key": "R15",
+    "name": "Battery pedestal",
+    "row": "P298-55",
+    "reference": "PP317",
+    "volume_mm3": 114142.35
+  },
+  {
+    "key": "R16",
+    "name": "Battery tray",
+    "row": "P298-54",
+    "reference": "PP316",
+    "volume_mm3": 82284.02
+  }
+]

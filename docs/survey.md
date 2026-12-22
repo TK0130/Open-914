@@ -47,5 +47,19 @@ Photograph each side with a scale in the same plane. Record at least two perpend
 | C08, C09 | Handed offsets, tube section, engagement depth, doubler thickness and tie-in | | |
 | Front structure | Underbody a, b, g and h per the specified workshop procedure, tower and mount XYZ | | |
 | Rear structure | Underbody c per workshop setup, pivot axes, tower centers, mounts and console backing | | |
+| U01–06, U18 | Hood channel, intake bank, wiper holes, A-pillar profiles, windshield rake, bond ledge depths, h and i endpoints | | |
+| U07–13, U17 | Cap crown, bar and header gap f, roof diagonals x, rear glass o and p, latch axes, untrimmed sail profiles | | |
+| U14–16 | Arch centers relative to pivots, full bump and droop, inner section at five angles, lip and baffle profile by VIN | | |
+| E01–02 | US marker hole patterns, transverse shoulder and arch sections, lower trim holes, sail and tail closures, VIN and original part stamps | | |
+| E03–04 | Gap at six stations per door, hem stack, bare apertures, intrusion reinforcement, lock axis, seal seat and glass clearance | | |
+| E05–09 | Lid centerlines, transverse crowns, headlamp arc, inner frame depth, latch stack and hinge sweep at both sides | | |
+| E10–13 | Header and targa bar contact, corner heights with latches set, liner and side channel part numbers, seal compression and trunk stowage | | |
+| B01–10 | Bumper bends and crowns, cap profiles, guard and bracket holes, rear recess, tow socket, grille type and exhaust position | | |
+| B11–12 | End fits, sill rivets, lower slots, receiver center, plug retention and actual wall gauges | | |
+| B13–21 | Hinges and swing, aperture dimensions, fixed side covers, mesh pitch and open area, drain paths, spring and latch travel | | |
+| G01–09 | Glass markings, crown at five stations, laminate thickness, backlight corner templates, bond depth and trim clip pitch | | |
+| G10–20, G32 | Triangle template, sash alignment, guide bend, waist slot, glass contour and thickness at three heights | | |
+| G21–31, G33–34 | Crank axis, arm centers, sector pitch, spring wind, roller diameters, adjustment and full sweep | | |
+| G35–45 | Uncompressed and fitted seal profiles, corner joints, sail trim sections, coverings and fastener locations | | |
 
 For each accepted change, record the BOM ID, CAD revision, evidence file, signed deviation, fit result and unresolved discrepancies. Review structural work with a qualified body specialist before any repair.

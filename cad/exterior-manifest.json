@@ -1,0 +1,142 @@
+[
+  {
+    "key": "E01L",
+    "name": "US front fender L",
+    "row": "S25",
+    "reference": "801-20/6, model-year service number unresolved",
+    "volume_mm3": 535655.89
+  },
+  {
+    "key": "E01R",
+    "name": "US front fender R",
+    "row": "S26",
+    "reference": "801-20/6, model-year service number unresolved",
+    "volume_mm3": 535655.89
+  },
+  {
+    "key": "E02L",
+    "name": "Rear quarter outer panel L",
+    "row": "P301-16",
+    "reference": "801-20/4, narrow body and tail lamp return",
+    "volume_mm3": 717437.68
+  },
+  {
+    "key": "E02R",
+    "name": "Rear quarter outer panel R",
+    "row": "P301-20",
+    "reference": "801-20/4, narrow body and tail lamp return",
+    "volume_mm3": 717437.68
+  },
+  {
+    "key": "E03L",
+    "name": "Door skin with folded hems L",
+    "row": "P324-06",
+    "reference": "804-00/1, skin region",
+    "volume_mm3": 567859.78
+  },
+  {
+    "key": "E03R",
+    "name": "Door skin with folded hems R",
+    "row": "P324-08",
+    "reference": "804-00/1, skin region",
+    "volume_mm3": 567859.78
+  },
+  {
+    "key": "E04L",
+    "name": "Pierced inner door pressing L",
+    "row": "P324-06",
+    "reference": "804-00/1, five service openings and R08 winder pressing",
+    "volume_mm3": 617848.37
+  },
+  {
+    "key": "E04R",
+    "name": "Pierced inner door pressing R",
+    "row": "P324-08",
+    "reference": "804-00/1, five service openings and R08 winder pressing",
+    "volume_mm3": 617848.37
+  },
+  {
+    "key": "E05",
+    "name": "Front lid outer skin",
+    "row": "P314-03",
+    "reference": "803-00/1, double crown and two headlamp cutouts",
+    "volume_mm3": 1348361.86
+  },
+  {
+    "key": "E06",
+    "name": "Front lid inner perimeter",
+    "row": "P314-03",
+    "reference": "803-00/1, estimated return depth and hinge holes",
+    "volume_mm3": 293956.26
+  },
+  {
+    "key": "E07L",
+    "name": "Pop-up headlamp cover L",
+    "row": "P302-16",
+    "reference": "801-20/9, closed position",
+    "volume_mm3": 83184.02
+  },
+  {
+    "key": "E07R",
+    "name": "Pop-up headlamp cover R",
+    "row": "P302-19",
+    "reference": "801-20/9, closed position",
+    "volume_mm3": 83184.02
+  },
+  {
+    "key": "E08",
+    "name": "Rear trunk lid skin",
+    "row": "P320-03",
+    "reference": "803-10/1, crowned outer sheet",
+    "volume_mm3": 1151237.59
+  },
+  {
+    "key": "E09",
+    "name": "Rear lid inner pressing",
+    "row": "P320-03",
+    "reference": "803-10/1, rolled return and lock drilling",
+    "volume_mm3": 346848.39
+  },
+  {
+    "key": "E10",
+    "name": "Removable targa panel",
+    "row": "P368-07",
+    "reference": "811-00/1, late panel with perimeter lip",
+    "volume_mm3": 4818405.6
+  },
+  {
+    "key": "E11",
+    "name": "Roof inner lining",
+    "row": "P368-15",
+    "reference": "811-00/2, late lining envelope, check GA applicability",
+    "volume_mm3": 1899602.78
+  },
+  {
+    "key": "E12L",
+    "name": "Roof lateral attachment strip L",
+    "row": "P369-02",
+    "reference": "811-00/15-16, late retaining channel",
+    "volume_mm3": 32363.34
+  },
+  {
+    "key": "E12R",
+    "name": "Roof lateral attachment strip R",
+    "row": "P369-06",
+    "reference": "811-00/15-16, late retaining channel",
+    "volume_mm3": 32363.34
+  },
+  {
+    "key": "E13L",
+    "name": "Roof side seal L",
+    "row": "P369-25",
+    "reference": "811-00/20, uncompressed section",
+    "volume_mm3": 133444.0
+  },
+  {
+    "key": "E13R",
+    "name": "Roof side seal R",
+    "row": "P369-27",
+    "reference": "811-00/20, uncompressed section",
+    "volume_mm3": 133444.0
+  }
+]

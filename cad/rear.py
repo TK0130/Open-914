@@ -1,4 +1,4 @@
-"""Rear structure and full registered body study. Run inside FreeCAD's Python."""
+"""Rear structure and lower body interface checks. Run inside FreeCAD's Python."""
 import json, math, itertools, sys
 from pathlib import Path
 import FreeCAD as App
@@ -315,33 +315,10 @@ print("Intersections",hits,flush=True)
 assert not hits
 doc.saveAs(str(HERE/"rear.FCStd"))
 export_checked(HERE/"rear.step",parts)
-export_checked(HERE/"chassis.step",existing+parts)
-# One self-contained native assembly, with no external links to resolve after download.
-full=App.newDocument("Open914")
-full.Label="Open-914 | 1974 US | R04 | Unmeasured body study"
-for title,objects in [("FrontModule",f.Trunk.Group+f.Arches.Group+f.Mounts.Group),
-                      ("CenterModule",c.Panels.Group),("RearModule",parts)]:
-    group=full.addObject("App::DocumentObjectGroup",title)
-    for source in objects:
-        part=full.addObject("Part::Feature",source.Name)
-        part.Shape=source.Shape.copy()
-        part.Label=source.Label
-        for field in ("Tracker","Reference","Maturity","Revision","SourceFile"):
-            part.addProperty("App::PropertyString",field,"Open914")
-            setattr(part,field,getattr(source,field))
-        group.addObject(part)
-full.recompute()
-full.saveAs(str(HERE/"chassis.FCStd"))
-App.closeDocument(full.Name)
-native=App.openDocument(str(HERE/"chassis.FCStd"))
-for a in existing+parts:
-    obj=native.getObject(a.Name)
-    assert obj.Tracker==a.Tracker and obj.Label==a.Label and obj.Shape.isValid()
-    assert len(obj.Shape.Solids)==1 and abs(obj.Shape.Volume-a.Shape.Volume)<.01
-App.closeDocument(native.Name)
+# upper.py builds the complete four-module assembly.
 App.closeDocument(doc.Name)
 read=App.openDocument(str(HERE/"rear.FCStd"))
 assert all(read.getObject(a["key"]).Shape.isValid() for a in manifest)
 save(HERE/"rear-manifest.json",manifest)
 save(HERE/"rear-checks.json",spans)
-print("Rear complete",len(parts),len(existing+parts))
+print("Rear complete",len(parts))

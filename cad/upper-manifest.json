@@ -1,0 +1,191 @@
+[
+  {
+    "key": "U01",
+    "name": "Cowl grille and hood seal channel",
+    "row": "P301-08",
+    "reference": "801-20/2, intake and wiper pockets",
+    "volume_mm3": 352801.36
+  },
+  {
+    "key": "U02",
+    "name": "Fresh air trough",
+    "row": "P301-05",
+    "reference": "801-20/1, estimated underside",
+    "volume_mm3": 165319.19
+  },
+  {
+    "key": "U03",
+    "name": "Windshield header and inclined A-pillars",
+    "row": "P301-05",
+    "reference": "801-20/1, hollow formed surround",
+    "volume_mm3": 617810.25
+  },
+  {
+    "key": "U04",
+    "name": "Recessed windshield seating flange",
+    "row": "P301-05",
+    "reference": "801-20/1, aperture subregion",
+    "volume_mm3": 69468.83
+  },
+  {
+    "key": "U05L",
+    "name": "Lower A-pillar and hinge face L",
+    "row": "P297-36",
+    "reference": "801-15/7, switch and hinge references",
+    "volume_mm3": 457339.8
+  },
+  {
+    "key": "U05R",
+    "name": "Lower A-pillar and hinge face R",
+    "row": "P297-37",
+    "reference": "801-15/7, switch and hinge references",
+    "volume_mm3": 457339.8
+  },
+  {
+    "key": "U06L",
+    "name": "Cowl corner tie L",
+    "row": "P297-38",
+    "reference": "801-15/8, approximate corner return",
+    "volume_mm3": 37451.57
+  },
+  {
+    "key": "U06R",
+    "name": "Cowl corner tie R",
+    "row": "P297-38",
+    "reference": "801-15/8, approximate corner return",
+    "volume_mm3": 37451.57
+  },
+  {
+    "key": "U18",
+    "name": "Front bulkhead and cowl lower shelf",
+    "row": "P301-05",
+    "reference": "801-20/1, footwell envelope and service ports",
+    "volume_mm3": 729957.01
+  },
+  {
+    "key": "U07",
+    "name": "Targa bar outer crown",
+    "row": "P301-30",
+    "reference": "801-20/5, open roof cap",
+    "volume_mm3": 347307.1
+  },
+  {
+    "key": "U08",
+    "name": "Targa bar inner closing plate",
+    "row": "P298-21",
+    "reference": "801-15/15",
+    "volume_mm3": 392675.28
+  },
+  {
+    "key": "U09",
+    "name": "Rear window inner panel",
+    "row": "P297-45",
+    "reference": "801-15/10, upper continuation",
+    "volume_mm3": 227934.61
+  },
+  {
+    "key": "U10",
+    "name": "Rear window seat and return",
+    "row": "P297-45",
+    "reference": "801-15/10, folded aperture edge",
+    "volume_mm3": 86167.37
+  },
+  {
+    "key": "U11L",
+    "name": "Lock pillar and sail foot L",
+    "row": "P301-16",
+    "reference": "801-20/4, jamb region only",
+    "volume_mm3": 386199.63
+  },
+  {
+    "key": "U11R",
+    "name": "Lock pillar and sail foot R",
+    "row": "P301-20",
+    "reference": "801-20/4, jamb region only",
+    "volume_mm3": 386199.63
+  },
+  {
+    "key": "U12L",
+    "name": "Outer sail panel L",
+    "row": "P301-16",
+    "reference": "801-20/4, sail region only",
+    "volume_mm3": 236184.96
+  },
+  {
+    "key": "U12R",
+    "name": "Outer sail panel R",
+    "row": "P301-20",
+    "reference": "801-20/4, sail region only",
+    "volume_mm3": 236184.96
+  },
+  {
+    "key": "U13L",
+    "name": "Ribbed sail reinforcement L",
+    "row": "P298-15",
+    "reference": "801-15/14, fan beads",
+    "volume_mm3": 227536.16
+  },
+  {
+    "key": "U13R",
+    "name": "Ribbed sail reinforcement R",
+    "row": "P298-18",
+    "reference": "801-15/14, fan beads",
+    "volume_mm3": 227536.16
+  },
+  {
+    "key": "U17L",
+    "name": "Upper sail corner tie L",
+    "row": "P298-25",
+    "reference": "801-15/16, corner joint study",
+    "volume_mm3": 5473.01
+  },
+  {
+    "key": "U17R",
+    "name": "Upper sail corner tie R",
+    "row": "P298-27",
+    "reference": "801-15/16, corner joint study",
+    "volume_mm3": 5473.01
+  },
+  {
+    "key": "U14L",
+    "name": "Rear wheelhouse crown and arch lip L",
+    "row": "P297-60",
+    "reference": "801-15/13, estimated wheel envelope",
+    "volume_mm3": 179897.82
+  },
+  {
+    "key": "U14R",
+    "name": "Rear wheelhouse crown and arch lip R",
+    "row": "P298-08",
+    "reference": "801-15/13, estimated wheel envelope",
+    "volume_mm3": 179897.82
+  },
+  {
+    "key": "U15L",
+    "name": "Rear inner arch cheek and tie flanges L",
+    "row": "P297-60",
+    "reference": "801-15/13, forward ports and aft return",
+    "volume_mm3": 381014.89
+  },
+  {
+    "key": "U15R",
+    "name": "Rear inner arch cheek and tie flanges R",
+    "row": "P298-08",
+    "reference": "801-15/13, forward ports and aft return",
+    "volume_mm3": 381014.89
+  },
+  {
+    "key": "U16L",
+    "name": "Sail base closing return L",
+    "row": "P297-60",
+    "reference": "801-15/13, estimated wheelhouse to sail joint",
+    "volume_mm3": 55024.82
+  },
+  {
+    "key": "U16R",
+    "name": "Sail base closing return R",
+    "row": "P298-08",
+    "reference": "801-15/13, estimated wheelhouse to sail joint",
+    "volume_mm3": 55024.82
+  }
+]

@@ -16,9 +16,9 @@ def emit(path, text):
 rows=[json.loads(line) for i in range(10) for line in (B/f"{i}.jsonl").read_text(encoding="utf-8").splitlines()]
 plates=read("bom/plates.json")
 progress=read("bom/progress.json")
-manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")
+manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")+read("cad/upper-manifest.json")
 def assembly(key):
-    return "cad/"+{"F":"front","C":"center","R":"rear"}[key[0]]+".step"
+    return "cad/"+{"F":"front","C":"center","R":"rear","U":"upper"}[key[0]]+".step"
 supp=read("bom/supplement.json")
 idmap={r["id"]:r for r in rows}
 assert len(idmap)==len(rows) and len(plates)==138

@@ -53,10 +53,18 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P297-16 | 914 501 051 10 | [F04 Strut bulkhead and top return · 801-15/4, through MY74](../cad/front.step) | Study |
 | P297-24 | 914 502 041 11 | [F07L Headlamp pocket L · 801-15/5, estimated piercing and rim](../cad/front.step) | Study |
 | P297-27 | 914 502 042 11 | [F07R Headlamp pocket R · 801-15/5, estimated piercing and rim](../cad/front.step) | Study |
-| P297-45 | 914 502 011 11 | [R01 Upper cabin back panel · 801-15/10](../cad/rear.step) | Study |
+| P297-36 | 914 501 903 10 | [U05L Lower A-pillar and hinge face L · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
+| P297-37 | 914 501 904 10 | [U05R Lower A-pillar and hinge face R · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
+| P297-38 | 914 502 425 10 | [U06L Cowl corner tie L · 801-15/8, approximate corner return  /  U06R Cowl corner tie R · 801-15/8, approximate corner return](../cad/upper.step) | Study |
+| P297-45 | 914 502 011 11 | [R01 Upper cabin back panel · 801-15/10  /  U09 Rear window inner panel · 801-15/10, upper continuation  /  U10 Rear window seat and return · 801-15/10, folded aperture edge](../cad/chassis.step) | Study |
 | P297-53 | 914 501 119 14 | [C05 Lower engine firewall · PP326](../cad/center.step) | Study |
-| P297-60 | 914 501 941 11 | [R13L Luggage side wall and gutter L · 801-15/13, aft return  /  R14L Engine bay side closing panel L · PP331 region / 801-15/13](../cad/rear.step) | Study |
-| P298-08 | 914 501 944 11 | [R13R Luggage side wall and gutter R · 801-15/13, aft return  /  R14R Engine bay side closing panel R · PP331 region / 801-15/13](../cad/rear.step) | Study |
+| P297-60 | 914 501 941 11 | [R13L Luggage side wall and gutter L · 801-15/13, aft return  /  R14L Engine bay side closing panel L · PP331 region / 801-15/13  /  U14L Rear wheelhouse crown and arch lip L · 801-15/13, estimated wheel envelope  /  U15L Rear inner arch cheek and tie flanges L · 801-15/13, forward ports and aft return  /  U16L Sail base closing return L · 801-15/13, estimated wheelhouse to sail joint](../cad/chassis.step) | Study |
+| P298-08 | 914 501 944 11 | [R13R Luggage side wall and gutter R · 801-15/13, aft return  /  R14R Engine bay side closing panel R · PP331 region / 801-15/13  /  U14R Rear wheelhouse crown and arch lip R · 801-15/13, estimated wheel envelope  /  U15R Rear inner arch cheek and tie flanges R · 801-15/13, forward ports and aft return  /  U16R Sail base closing return R · 801-15/13, estimated wheelhouse to sail joint](../cad/chassis.step) | Study |
+| P298-15 | 914 502 035 10 | [U13L Ribbed sail reinforcement L · 801-15/14, fan beads](../cad/upper.step) | Study |
+| P298-18 | 914 502 036 10 | [U13R Ribbed sail reinforcement R · 801-15/14, fan beads](../cad/upper.step) | Study |
+| P298-21 | 914 502 033 10 | [U08 Targa bar inner closing plate · 801-15/15](../cad/upper.step) | Study |
+| P298-25 | 914 502 243 10 | [U17L Upper sail corner tie L · 801-15/16, corner joint study](../cad/upper.step) | Study |
+| P298-27 | 914 502 244 10 | [U17R Upper sail corner tie R · 801-15/16, corner joint study](../cad/upper.step) | Study |
 | P298-29 | 914 501 030 10 | [R17L Rear lid hinge cup L · PP312 / PET 801-15 item 17, mapping tentative  /  R17R Rear lid hinge cup R · PP312 / PET 801-15 item 17, mapping tentative](../cad/rear.step) | Study |
 | P298-36 | 914 501 013 10 | [C07L Sill closure L · PP301L](../cad/center.step) | Study |
 | P298-38 | 914 501 014 10 | [C07R Sill closure R · PP301R](../cad/center.step) | Study |
@@ -66,7 +74,12 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P298-55 | 914 501 073 10 | [R15 Battery pedestal · PP317](../cad/rear.step) | Study |
 | P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
 | P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
+| P301-05 | 914 501 195 10 | [U02 Fresh air trough · 801-20/1, estimated underside  /  U03 Windshield header and inclined A-pillars · 801-20/1, hollow formed surround  /  U04 Recessed windshield seating flange · 801-20/1, aperture subregion  /  U18 Front bulkhead and cowl lower shelf · 801-20/1, footwell envelope and service ports](../cad/upper.step) | Study |
+| P301-08 | 914 503 057 10 | [U01 Cowl grille and hood seal channel · 801-20/2, intake and wiper pockets](../cad/upper.step) | Study |
 | P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3](../cad/rear.step) | Study |
+| P301-16 | 914 503 903 11 | [U11L Lock pillar and sail foot L · 801-20/4, jamb region only  /  U12L Outer sail panel L · 801-20/4, sail region only](../cad/upper.step) | Study |
+| P301-20 | 914 503 904 11 | [U11R Lock pillar and sail foot R · 801-20/4, jamb region only  /  U12R Outer sail panel R · 801-20/4, sail region only](../cad/upper.step) | Study |
+| P301-30 | 914 503 603 10 | [U07 Targa bar outer crown · 801-20/5, open roof cap](../cad/upper.step) | Study |
 | P320-07 | 914 512 191 10 | [R18L Rear lid shoulder bolt L · PET 803-10 item 3, plain shank  /  R18R Rear lid shoulder bolt R · PET 803-10 item 3, plain shank](../cad/rear.step) | Study |
 | P321-38 | 914 512 263 11 | [Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
 | P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |

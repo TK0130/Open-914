@@ -2,7 +2,7 @@
 
 [Combined FreeCAD document](chassis.FCStd) · [Named STEP assembly](chassis.step) · [Model register](../bom/README.md) · [Rebuild all modules](rear.md#build-order)
 
-Open the native document and use **Fit all**. Expand FrontModule, CenterModule or RearModule. Select a part and press the space bar to hide it. The Data tab carries the catalog or supplement ID, source, revision and maturity. The three individual documents also include hidden inspection lines. The combined document is a self-contained snapshot of 84 solids. Regenerate it after changing a module.
+Open the native document and use **Fit all**. Expand FrontModule, CenterModule, RearModule or UpperModule. Select a part and press the space bar to hide it. The Data tab carries the catalog or supplement ID, source, revision and maturity. The four individual documents also include hidden inspection lines. The combined document is a self-contained snapshot of 111 solids including the [R05 upper body](upper.md). Regenerate it after changing a module.
 
 ## Seat mounts
 

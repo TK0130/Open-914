@@ -1,0 +1,137 @@
+[
+  {
+    "key": "Screen_l",
+    "start": [
+      73.02327660599343,
+      0.0,
+      652.4655708893052
+    ],
+    "end": [
+      644.2301640964172,
+      0.0,
+      1037.74948138065
+    ],
+    "mm": 689,
+    "interpretation": "Opening along inclined centerline at bond ledge"
+  },
+  {
+    "key": "Roof_m",
+    "start": [
+      594.4879097431146,
+      -585.5,
+      1004.197907172405
+    ],
+    "end": [
+      594.4879097431146,
+      585.5,
+      1004.197907172405
+    ],
+    "mm": 1171.0,
+    "interpretation": "Upper side tangencies used as roof edge proxies"
+  },
+  {
+    "key": "Pillars_i",
+    "start": [
+      100.0,
+      -751.5,
+      246.0
+    ],
+    "end": [
+      100.0,
+      751.5,
+      246.0
+    ],
+    "mm": 1503.0,
+    "interpretation": "Lower outer hinge holes used as assumed pair"
+  },
+  {
+    "key": "Roof_f",
+    "start": [
+      696.017359655727,
+      0.0,
+      1052.174680724222
+    ],
+    "end": [
+      1334.017359655727,
+      0.0,
+      1052.174680724222
+    ],
+    "mm": 638,
+    "interpretation": "Horizontal separation of projected header and forward cap planes"
+  },
+  {
+    "key": "Rear_p",
+    "start": [
+      1359.9997461928679,
+      0.0,
+      688.0
+    ],
+    "end": [
+      1359.9997461928679,
+      0.0,
+      931.0
+    ],
+    "mm": 243,
+    "interpretation": "Center height of rear window seat"
+  },
+  {
+    "key": "Rear_o_L",
+    "start": [
+      1359.9997461928679,
+      -628.3611620716226,
+      688.0
+    ],
+    "end": [
+      1359.9997461928679,
+      628.3611620716226,
+      931.0
+    ],
+    "mm": 1280,
+    "interpretation": "Opposite virtual corners before filleting"
+  },
+  {
+    "key": "Rear_o_R",
+    "start": [
+      1359.9997461928679,
+      628.3611620716226,
+      688.0
+    ],
+    "end": [
+      1359.9997461928679,
+      -628.3611620716226,
+      931.0
+    ],
+    "mm": 1280,
+    "interpretation": "Opposite virtual corners before filleting"
+  },
+  {
+    "key": "Door_h_L",
+    "start": [
+      100.0,
+      -723.0,
+      386.0
+    ],
+    "end": [
+      1139.0,
+      -723.0,
+      386.0
+    ],
+    "mm": 1039,
+    "interpretation": "Switch and striker reference planes"
+  },
+  {
+    "key": "Door_h_R",
+    "start": [
+      100.0,
+      723.0,
+      386.0
+    ],
+    "end": [
+      1139.0,
+      723.0,
+      386.0
+    ],
+    "mm": 1039,
+    "interpretation": "Switch and striker reference planes"
+  }
+]

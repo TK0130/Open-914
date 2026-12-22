@@ -47,5 +47,8 @@ Photograph each side with a scale in the same plane. Record at least two perpend
 | C08, C09 | Handed offsets, tube section, engagement depth, doubler thickness and tie-in | | |
 | Front structure | Underbody a, b, g and h per the specified workshop procedure, tower and mount XYZ | | |
 | Rear structure | Underbody c per workshop setup, pivot axes, tower centers, mounts and console backing | | |
+| U01–06, U18 | Hood channel, intake bank, wiper holes, A-pillar profiles, windshield rake, bond ledge depths, h and i endpoints | | |
+| U07–13, U17 | Cap crown, bar and header gap f, roof diagonals x, rear glass o and p, latch axes, untrimmed sail profiles | | |
+| U14–16 | Arch centers relative to pivots, full bump and droop, inner section at five angles, lip and baffle profile by VIN | | |
 
 For each accepted change, record the BOM ID, CAD revision, evidence file, signed deviation, fit result and unresolved discrepancies. Review structural work with a qualified body specialist before any repair.

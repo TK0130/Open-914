@@ -12,7 +12,7 @@ The rear module uses the same centerline, front floor locating reference and nom
 
 | Members | Construction | Reference and open issues |
 |---|---|---|
-| R01 | Upper engine firewall with folded header and four recessed fields | [US PET 801-15, item 10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=296). Rear window frame and roof structure not included. |
+| R01 | Upper engine firewall with folded header and four recessed fields | [US PET 801-15, item 10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=296). See [U07–10](upper.md) for the targa crown and rear window surround. |
 | R02, R03 | Two-level luggage floor, inclined step, stamped ribs, circular drain lands and front wall | [US PET 801-10, item (10)](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=293) lists 914 507 015 10 for the US through MY74. [PP335](https://www.restoration-design.com/store/product/PP335) is a repair region with a different supplier cross-reference. The cut boundary remains open. |
 | R04 | Rear cross panel, light apertures, lock opening and lower pressings | PET 801-20, item 3 and [PP334](https://www.restoration-design.com/store/product/PP334). Check rear bumper attachment stack and lamp flange depth on a US shell. |
 | R05 | Ribbed heat shield under trunk | PET 801-10, item 17. Attachment tabs, air clearance and exhaust envelope need a survey. |
@@ -21,7 +21,7 @@ The rear module uses the same centerline, front floor locating reference and nom
 | R09 L/R | Engine carrier brackets with side webs and mounting bores | PET 801-10, item 3. Record the actual mounting stack before adding the engine bar. |
 | R10, R11 L/R | Asymmetric engine shelves and seal channels | [PP319L](https://www.restoration-design.com/store/product/PP319L), [PP319R](https://www.restoration-design.com/store/product/PP319R) and [PP350](https://www.restoration-design.com/store/product/PP350). Supplier side labels and cross-references differ from PET. The register uses vehicle sides from PET and treats the shelf as a region of the assembly. |
 | R12 L/R | Tapered shock tower study with crown, opening and reinforcement | PET 801-10, item 15. Model extends the reinforcement into a provisional tower. Top seat inclination, underside relief and rail continuity need measurement. |
-| R13, R14 L/R | Trunk sides, gutters and engine side closures | PET 801-15, item 13. The 73-on US baffle entries are provisionally associated with GA. Verify the EC panel suffix. The full outer quarters and complete rear wheel tubs remain open. |
+| R13, R14 L/R | Trunk sides, gutters and engine side closures | PET 801-15, item 13. The 73-on US baffle entries are provisionally associated with GA. Verify the EC panel suffix. [U14–16](upper.md) extend the wheel tubs. Full outer quarters remain open. |
 | R15, R16 | Right battery pedestal, cutout, raised floor, folded tray lips and holes | PET 801-15, items 23 and 22. [PP317](https://www.restoration-design.com/store/product/PP317) and [PP316](https://www.restoration-design.com/store/product/PP316). Verify clamp location and clearance to the engine lid. |
 
 The [Martin Mid Engine 1972 restoration](https://www.martinmidengine.com/1972-porsche-914-17l) informed relative placement and sheet shapes only. The [2019 repair catalog](https://www.restoration-design.com/pdf/RestorationDesign-Catalogue.pdf#page=23) identifies photographed repair parts. No third-party photos are included.
@@ -36,14 +36,15 @@ Underbody c = 846 is a gauge-head distance with 182 mm projection per sheet 18.1
 
 ## Build order
 
-Use FreeCAD 1.1's Python for each generator, then a Python environment with the [preview dependencies](../scripts/requirements.txt) and Node for the tracker checks. Run from the repository root. The last generator reads the saved front and center documents and exports the combined STEP and FreeCAD assembly. Each generator replaces its own outputs.
+Use FreeCAD 1.1's Python for each generator, then a Python environment with the [preview dependencies](../scripts/requirements.txt) and Node for the tracker checks. Run from the repository root. The last generator reads the saved front, center and rear documents and exports the combined STEP and FreeCAD assembly. Each generator replaces its own outputs.
 
 ```powershell
 $fc = 'C:\Program Files\FreeCAD 1.1\bin\python.exe'
 & $fc cad/center.py
 & $fc cad/front.py
 & $fc cad/rear.py
-foreach ($view in 'center','front','underbody','rear','consoles','seat','chassis') { python scripts/preview.py $view }
+& $fc cad/upper.py
+foreach ($view in 'center','front','underbody','rear','consoles','seat','upper','cowl','targa','arches','chassis') { python scripts/preview.py $view }
 python scripts/tracker.py
 python scripts/verify.py
 ```

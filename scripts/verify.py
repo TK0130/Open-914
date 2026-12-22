@@ -61,13 +61,28 @@ with zipfile.ZipFile(ROOT/"cad/rear.FCStd") as z:
         if a["key"].endswith("L") and not a["key"].startswith("R10"):
             mate=next(b for b in rear if b["key"]==a["key"][:-1]+"R")
             assert abs(a["volume_mm3"]-mate["volume_mm3"])<.02
+upper=json.loads((ROOT/"cad/upper-manifest.json").read_text())
+uc=json.loads((ROOT/"cad/upper-checks.json").read_text())
+all_parts=parts+front+rear+upper
+assert len(upper)==27 and len({a["key"] for a in all_parts})==111
+assert len(uc)==9 and {a["key"]:a["mm"] for a in uc}==dict(Screen_l=689,Roof_m=1171,Pillars_i=1503,
+    Roof_f=638,Rear_p=243,Rear_o_L=1280,Rear_o_R=1280,Door_h_L=1039,Door_h_R=1039)
+assert all(abs(dist(a["start"],a["end"])-a["mm"])<1e-6 for a in uc)
+with zipfile.ZipFile(ROOT/"cad/upper.FCStd") as z:
+    assert z.testzip() is None
+    names={a.get("name") for a in ElementTree.fromstring(z.read("Document.xml")).findall("./Objects/Object")}
+    for a in upper:
+        assert a["key"] in names and a["volume_mm3"]>0
+        if a["key"].endswith("L"):
+            mate=next(b for b in upper if b["key"]==a["key"][:-1]+"R")
+            assert abs(a["volume_mm3"]-mate["volume_mm3"])<.02
 with zipfile.ZipFile(ROOT/"cad/chassis.FCStd") as z:
     assert z.testzip() is None
     doc=ElementTree.fromstring(z.read("Document.xml"))
     names={o.get("name") for o in doc.findall("./Objects/Object") if o.get("type")=="Part::Feature"}
-    assert names=={a["key"] for a in parts+front+rear}
-for path,assembly in [("front",front),("rear",rear),("chassis",parts+front+rear)]:
+    assert names=={a["key"] for a in all_parts}
+for path,assembly in [("front",front),("rear",rear),("upper",upper),("chassis",all_parts)]:
     body=(ROOT/"cad"/(path+".step")).read_text()
     for a in assembly:
         assert body.count(f"PRODUCT('{a['key']}  {a['name']}'")==1,(path,a["key"])
-print("Source, index, links, four native documents, 84 STEP products, mirror pairs and 13 front/rear references passed.")
+print("Source, index, links, five native documents, 111 STEP products, mirror pairs and 22 front/rear/upper references passed.")

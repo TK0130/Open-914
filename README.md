@@ -39,6 +39,7 @@ The rear module adds rising longitudinals, inner and outer console regions, engi
 [Center module · FreeCAD](cad/center.FCStd) · [Center module · STEP](cad/center.step) · [Center dimensions](cad/README.md) · [Modeling plan](docs/method.md) · [Measurement record](docs/survey.md)
 
 **The assemblies are estimated studies.** They are unsuitable for fabrication, lifting, drilling or alignment. The nominal inspection spans alone cannot locate suspension pickups. The register includes unavailable and unmodeled parts. The availability notes below apply to the original project listings.
+**R01 is a partial, estimated chassis study.** 
 
 ## Original project notes
 

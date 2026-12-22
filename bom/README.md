@@ -1,0 +1,184 @@
+# 1974 US 914-4 · modeling register
+
+Open [BOM.html](../BOM.html) from a local checkout to search numbers, model codes, plates and CAD status. Expand a row to see notes and its catalog page. This file is generated. See [the workflow](../docs/method.md) for edits.
+
+**3,590 working lines** cover 2,521 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
+
+| PET group | EC only | GA only | Both indicated | Review | Working lines | Outside |
+|---|---:|---:|---:|---:|---:|---:|
+| [0 · Tools & labels](0.jsonl) | 0 | 2 | 9 | 12 | 23 | 125 |
+| [1 · Engine](1.jsonl) | 99 | 107 | 40 | 509 | 755 | 1053 |
+| [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | 287 |
+| [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | 367 |
+| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 16 | 170 | 186 | 116 |
+| [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | 17 |
+| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 40 | 126 | 177 | 140 |
+| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | 209 |
+| [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | 403 |
+| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | 400 |
+| **Total** | **162** | **241** | **477** | **2710** | **3590** | **3117** |
+
+EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
+
+## Work on file
+
+| Row | Catalog number | Part or reference | State |
+|---|---|---|---|
+| P291-03 | 914 501 937 11 | [C01 Front cabin pan · PP344  /  C02 Rear cabin pan · PP345](../cad/center.step) | Study |
+| P291-14 | 914 501 062 13 | [C03 Center tunnel · PET 801-05 / 6](../cad/center.step) | Study |
+| P291-16 | 914 501 109 10 | [C04 Seat crossmember · PP355](../cad/center.step) | Study |
+| P294-03 | 914 501 435 10 | [C06L Inner longitudinal L · PP352L / cabin section](../cad/center.step) | Study |
+| P294-11 | 914 501 436 12 | [C06R Inner longitudinal R · PP352R / cabin section](../cad/center.step) | Study |
+| P297-53 | 914 501 119 14 | [C05 Lower engine firewall · PP326](../cad/center.step) | Study |
+| P298-36 | 914 501 013 10 | [C07L Sill closure L · PP301L](../cad/center.step) | Study |
+| P298-38 | 914 501 014 10 | [C07R Sill closure R · PP301R](../cad/center.step) | Study |
+| P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
+| P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
+| P321-38 | 914 512 263 11 | [Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
+| P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
+| P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
+
+## Illustration checklist
+
+The page links point to the first table page for each illustration in the US catalog. For the drawing, go back one page.
+
+| Plate | Page | Subject | Working lines | Outside |
+|---|---:|---|---:|---:|
+| 001-00 | [13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=13) | Tool · Jack | 11 | 98 |
+| 001-05 | [19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=19) | Stickers · Badge | 9 | 27 |
+| 002-00 | [23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=23) | Snow chains · Ski rack | 3 | 0 |
+| 101-05 | [25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=25) | Crankcase · Left | 0 | 61 |
+| 101-10 | [28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=28) | Crankcase · Right | 0 | 61 |
+| 102-00 | [31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=31) | Crankshaft | 0 | 84 |
+| 103-00 | [36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=36) | Cylinder head · Cylinder with piston | 0 | 42 |
+| 103-05 | [39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=39) | Chain case · Camshaft housing | 0 | 51 |
+| 103-10 | [43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=43) | Valve control · Left | 0 | 62 |
+| 103-15 | [46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=46) | Valve control · Right | 0 | 65 |
+| 104-00 | [50](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=50) | Engine lubrication | 0 | 68 |
+| 104-05 | [54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=54) | Oil supply · for | 0 | 38 |
+| 105-00 | [57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=57) | Air cooling | 0 | 20 |
+| 105-05 | [59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=59) | Air guide | 0 | 25 |
+| 105-10 | [61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=61) | Engine cover · Air guide | 0 | 17 |
+| 106-00 | [63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=63) | Air cleaner system | 0 | 16 |
+| 107-00 | [65](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=65) | Carburettor | 0 | 61 |
+| 107-05 | [68](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=68) | Carburettor · Repair material | 0 | 85 |
+| 107-20 | [72](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=72) | Vacuum system · for | 0 | 23 |
+| 111-00 | [74](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=74) | Replacement engine · Complete | 7 | 15 |
+| 111-05 | [77](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) | Crankcase | 84 | 5 |
+| 112-00 | [83](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) | Crankshaft | 62 | 1 |
+| 112-05 | [87](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87) | Cylinder with piston | 7 | 6 |
+| 113-00 | [89](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) | Cylinder head | 33 | 8 |
+| 113-05 | [92](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=92) | Camshaft · Valves | 30 | 9 |
+| 114-00 | [96](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=96) | Engine lubrication · Oil pump | 32 | 1 |
+| 114-05 | [99](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=99) | Engine lubrication · Filler neck | 26 | 6 |
+| 114-10 | [102](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=102) | Engine lubrication · Oil cooler | 17 | 0 |
+| 115-00 | [104](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=104) | Air cooling | 37 | 12 |
+| 115-05 | [107](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=107) | Engine cover · Air guide | 39 | 13 |
+| 115-10 | [111](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=111) | Cooling air control | 27 | 0 |
+| 116-00 | [113](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=113) | Air cleaner | 0 | 19 |
+| 116-05 | [115](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=115) | Air cleaner | 39 | 23 |
+| 117-05 | [119](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=119) | Intake connection · Intake pipe | 0 | 28 |
+| 117-10 | [121](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121) | Injection system | 92 | 27 |
+| 117-15 | [126](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=126) | Injection system | 20 | 16 |
+| 118-00 | [129](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=129) | Exhaust gas recirculation · Air injection | 0 | 66 |
+| 119-00 | [132](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=132) | Engine carrier | 19 | 11 |
+| 198-00 | [134](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) | Gasket set · Repair kits | 184 | 8 |
+| 201-00 | [144](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=144) | Fuel tank | 0 | 78 |
+| 201-05 | [148](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=148) | Fuel tank | 64 | 8 |
+| 201-10 | [152](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=152) | Fuel line | 63 | 30 |
+| 201-15 | [156](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=156) | Fuel line | 0 | 34 |
+| 202-00 | [158](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=158) | Exhaust system · Heating air supply | 0 | 58 |
+| 202-05 | [161](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=161) | Exhaust system · Exhaust silencer | 20 | 25 |
+| 202-10 | [165](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=165) | Emission control | 0 | 21 |
+| 202-15 | [167](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=167) | Exhaust system · Heat exchanger | 60 | 33 |
+| 298-00 | [172](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=172) | Gasket set | 20 | 0 |
+| 301-00 | [174](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=174) | Clutch | 0 | 5 |
+| 301-05 | [176](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=176) | Clutch | 8 | 0 |
+| 301-10 | [178](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=178) | Clutch release | 13 | 0 |
+| 302-00 | [180](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=180) | Replacement transmission · Transmission case | 60 | 14 |
+| 302-05 | [184](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=184) | Transmission cover · Transmission suspension | 33 | 17 |
+| 303-00 | [187](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=187) | Gear wheel sets · for | 6 | 3 |
+| 303-05 | [189](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=189) | Gears and shafts · Gear wheel sets | 53 | 1 |
+| 304-00 | [192](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=192) | Shift rods · shift forks | 0 | 26 |
+| 304-05 | [194](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=194) | Shift rods · shift forks | 30 | 0 |
+| 305-00 | [197](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197) | Differential · Manual transmission | 34 | 5 |
+| 305-05 | [200](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) | Limited-slip differential | 34 | 0 |
+| 307-00 | [202](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=202) | Clutch release | 0 | 33 |
+| 307-05 | [204](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=204) | Converter · Converter housing | 0 | 46 |
+| 308-00 | [207](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=207) | Transmission case | 0 | 105 |
+| 309-00 | [212](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=212) | Gear wheel sets | 0 | 5 |
+| 309-05 | [214](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=214) | Gears and shafts · Gear wheel sets | 0 | 50 |
+| 310-00 | [217](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=217) | Shift rods · shift forks | 0 | 56 |
+| 398-00 | [220](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) | Gasket set | 37 | 1 |
+| 401-00 | [223](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=223) | Front axle · Stabiliser | 47 | 8 |
+| 402-00 | [226](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) | Shock absorber strut · Lubricants | 47 | 26 |
+| 403-00 | [230](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) | Steering gear · Steering linkage | 42 | 22 |
+| 403-05 | [233](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=233) | Steering shaft · Steering wheel | 0 | 36 |
+| 403-07 | [236](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=236) | Steering shaft · Steering wheel | 0 | 21 |
+| 403-10 | [238](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=238) | Steering shaft · Steering wheel | 20 | 3 |
+| 403-15 | [240](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=240) | Steering gear · Repair material | 30 | 0 |
+| 501-00 | [242](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=242) | Rear axle | 37 | 12 |
+| 502-00 | [245](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) | Vibration damper · Stabiliser | 35 | 5 |
+| 601-00 | [248](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=248) | Wheels | 0 | 36 |
+| 601-05 | [251](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=251) | Wheels | 29 | 5 |
+| 602-00 | [254](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=254) | Disc brake · Front | 17 | 47 |
+| 603-00 | [258](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) | Disc brake · Rear | 31 | 14 |
+| 604-00 | [261](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) | Brake fluid reservoir · Brake master cylinder | 32 | 7 |
+| 604-05 | [264](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=264) | Brake lines | 44 | 26 |
+| 698-00 | [268](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268) | Repair kits | 24 | 5 |
+| 701-00 | [271](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=271) | Transmission control | 0 | 77 |
+| 701-05 | [274](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=274) | Transmission control | 53 | 0 |
+| 701-10 | [277](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) | Handbrake · Manual throttle | 53 | 37 |
+| 702-00 | [281](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281) | Pedals · for cars with | 95 | 27 |
+| 702-05 | [286](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=286) | Pedals | 0 | 68 |
+| 801-00 | [289](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=289) | Body in white | 0 | 3 |
+| 801-05 | [291](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=291) | Frame · Front | 28 | 5 |
+| 801-10 | [294](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=294) | Frame · Rear | 29 | 4 |
+| 801-15 | [297](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=297) | Interior panelling | 41 | 10 |
+| 801-20 | [301](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=301) | Exterior panelling | 44 | 4 |
+| 802-00 | [304](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=304) | Bumper · Front and rear | 71 | 6 |
+| 802-05 | [308](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=308) | Bumper · Front | 0 | 51 |
+| 802-10 | [311](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=311) | Bumper · Rear | 0 | 33 |
+| 803-00 | [314](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=314) | Lid · Front | 35 | 2 |
+| 803-05 | [317](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=317) | Lid · Engine compartment | 52 | 4 |
+| 803-10 | [320](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320) | Lid · Rear | 64 | 5 |
+| 804-00 | [324](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324) | Door · with installation parts | 74 | 28 |
+| 804-05 | [329](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=329) | Door · with installation parts | 14 | 0 |
+| 804-10 | [331](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=331) | Door glass frame | 23 | 13 |
+| 805-00 | [334](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=334) | window glazing | 31 | 7 |
+| 807-00 | [337](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=337) | Interior equipment · Front | 47 | 17 |
+| 807-05 | [342](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=342) | Interior equipment · Rear | 40 | 34 |
+| 807-10 | [347](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347) | Sound absorber | 28 | 4 |
+| 808-00 | [350](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=350) | Seat | 60 | 45 |
+| 809-00 | [358](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=358) | Dashboard · Door mirror | 50 | 16 |
+| 809-05 | [361](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) | Interior mirror · Glove compartment | 32 | 9 |
+| 810-00 | [364](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364) | Decorative fittings | 52 | 28 |
+| 811-00 | [368](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=368) | Roof | 44 | 13 |
+| 812-00 | [372](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=372) | Seat belt · with | 15 | 45 |
+| 813-00 | [376](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=376) | Ventilation · Heating | 51 | 9 |
+| 813-05 | [379](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=379) | Ventilation · Heating | 15 | 1 |
+| 898-00 | [381](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=381) | Number plate · Mount | 12 | 7 |
+| 901-00 | [383](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383) | Regulator · Generator | 37 | 18 |
+| 901-05 | [386](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=386) | Electrical equipment · Engine | 71 | 29 |
+| 901-10 | [391](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=391) | Engine electrics | 0 | 45 |
+| 901-15 | [394](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=394) | Engine electrics | 54 | 14 |
+| 902-00 | [399](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=399) | Battery · Fuse box | 26 | 11 |
+| 902-05 | [402](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) | Generator · Single parts | 55 | 12 |
+| 902-10 | [407](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=407) | Wiring harnesses | 50 | 26 |
+| 902-15 | [412](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=412) | Wiring harnesses | 0 | 51 |
+| 903-00 | [416](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=416) | Switch · Dashboard trim | 26 | 18 |
+| 903-05 | [419](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=419) | Switch · Relay | 37 | 18 |
+| 903-10 | [423](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=423) | Steering column switch | 0 | 8 |
+| 903-15 | [425](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=425) | Steering column switch | 0 | 34 |
+| 903-20 | [428](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) | Steering column switch | 21 | 0 |
+| 903-25 | [430](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=430) | Steering column switch | 0 | 19 |
+| 904-00 | [432](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=432) | Windscreen wiper system | 0 | 33 |
+| 904-05 | [435](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=435) | Windscreen wiper system | 29 | 0 |
+| 904-10 | [438](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=438) | Windscreen washer system | 0 | 12 |
+| 904-15 | [440](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=440) | Windscreen washer system | 14 | 0 |
+| 904-20 | [442](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=442) | Headlight washer system | 25 | 4 |
+| 905-00 | [444](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=444) | Headlamp | 109 | 5 |
+| 905-05 | [450](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) | Lights | 66 | 9 |
+| 906-00 | [454](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=454) | Instruments | 22 | 15 |
+| 909-00 | [457](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=457) | Catalytic converter · Counter switch | 0 | 16 |
+| 998-00 | [459](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) | Accessories · Radio | 47 | 3 |

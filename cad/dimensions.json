@@ -1,0 +1,17 @@
+{
+  "units": "mm",
+  "manual": {
+    "body_u_inner_span": 1228,
+    "underbody_d_diagonal": 1760,
+    "underbody_e_front_span": 1184,
+    "underbody_f_rear_span": 1272
+  },
+  "estimated": {
+    "floor_gauge": 1.0, "rail_gauge": 1.5, "panel_gauge": 1.2,
+    "front_extension": 232, "rear_extension": 80, "split": 550,
+    "rail_width": 116, "rail_height": 158, "corner_radius": 188,
+    "tunnel_half_base": 106, "tunnel_height": 86, "cross_x": 592,
+    "jack_x_from_rear": 75, "firewall_height": 258,
+    "drain_radius": 46, "rib_rise": 6, "rib_width": 28
+  }
+}

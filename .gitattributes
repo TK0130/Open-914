@@ -1,0 +1,5 @@
+*.FCStd binary
+cad/*.step binary
+*.jsonl text eol=lf
+*.py text eol=lf
+*.html text eol=lf

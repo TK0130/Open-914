@@ -1,0 +1,37 @@
+# From catalog entry to measured part
+
+## Vehicle definition
+
+This branch covers the left-hand-drive US 1974 four-cylinder 914. Keep EC 1.8 L and GA 2.0 L as parallel configurations. The transmission baseline is the five-speed 914.300.12. Porsche's US PET, [pages 3–7](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=3), distinguishes EC from the 1.8V AN and GA from the non-US GB and later GC. Its production tables start the 1974 GA at 006766 and the next EC model year at 037552. Part-specific limits take precedence. A replacement engine, transaxle or converted fuel system can differ from the chassis year.
+
+Record the VIN prefix and production month, engine and gearbox stampings, emissions label, injection equipment, wheel package, sway bars, trim, options and prior repairs before selecting a car-specific subset. Keep personal records and complete serials off public branches. Verify California equipment and mid-year changes independently. The [1974 US brochure](https://www.ifixit.com/Document/j2ZeLM2WtAlppDwA/Porsche_US-914_1974.pdf) gives the vehicle envelope and equipment context. The 2,450 mm wheelbase does not locate the floor in space.
+
+## What the register counts
+
+The primary index is the [Porsche US PET 570, dated 24 July 2017](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf), already in this repository. Its SHA-256 matches the published file. The parser covers all 311 parts tables across 138 illustrations, after 11 introductory pages. It retains alternative numbers, unnumbered positions, kit contents, finish codes, flags, repeated uses and raw quantity marks. These are service catalog records. The catalog does not enumerate every factory weldment, clip, harness terminal, material or cut length. The [supplement](../bom/supplement.json) is the gap list for those surveys and non-additive repair panels.
+
+* Open **BOM.html** from a local copy. Start with the working list, select a system, then narrow by engine or status. Select the part name for details. Search compact or spaced part numbers, drawing numbers, row IDs, or a repair reference such as PP345. Try **Entire index** for an excluded part. **Repair & survey** shows supplemental records separately.
+* The files `bom/0.jsonl` through `bom/9.jsonl` contain one record per position or quantity-bearing subline. A key like `P291-14` means PDF page 291 and body text line 14 in this edition. It is a stable occurrence key within the pinned edition. Use the plate and printed position for visual lookup. Parentheses designate a similar item, a dash indicates no illustration, and an empty number remains unresolved. Finishes are nested under the preceding position. Never invent a new suffix or discard a finish for ordering.
+* **EC**, **GA** and **EC+GA** are automatic screening results. **Review** covers unspecified engines and ambiguous rows. Both engine filters include Review. **Outside** retains negative matches for audit. Plate, year, market, engine limits and model tokens inform screening. Headings, options, VIN ranges, alternative kits, supersessions, page breaks and kit inheritance still require visual checks. The parser cannot establish installation. A blank number can refer to a component sold only as part of a kit. A missing quantity displays as an em dash. Keep X and * literal until the source context is checked.
+* Before ordering, resolve the exact variant and choose among alternatives at each position. Check the unit of supply and installed count. Do not add a replacement assembly and its children, or count a repair half as an extra factory floor. Repeated hardware shares geometry only after dimensions, grade, thread and finish match.
+
+## How to update the tracker
+
+1. Work on a branch. Find the occurrence ID and compare the PDF illustration, table and continuation page. Save original geometry under the existing part folder or a documented assembly folder. Add a neutral STEP and editable source when permitted. Keep unpublished and third-party material off the branch.
+2. Edit [progress.json](../bom/progress.json) by ID. Use `state`, a repository-relative `path` and a useful `note`. The default is **Unmodeled**. **Reference** is a scan or photo, **Listed externally** records a listing, **In progress** is active work, **Study** means estimated geometry, and **CAD on file** records an existing model with validation pending. **Measured** requires traceable dimensions. **Verified** additionally requires an `evidence` file with revision, datum scheme, uncertainty, tolerances, interface and independent fit checks. Record safety-critical engineering review separately.
+3. The center assembly defaults to Study from [manifest.json](../cad/manifest.json). A progress entry overrides that default. Do not promote the full floor or longitudinal merely because a repair region exists. For corrections to PET screening, update the source rules in `scripts/extract.py` and review the regenerated diff. The supplement uses arrays ordered by ID, related plate, description, planning quantity, reference, optional CAD member, and survey note.
+4. From the checkout root run `python scripts/tracker.py`, then `python scripts/tracker.py --check` and `node scripts/test-tracker.cjs`. Python 3.10+ and Node 18+ suffice for these steps. Commit the source changes and the generated index together. Only a new extraction needs pdfplumber and `python scripts/extract.py`. Review an edition change before migrating keys.
+
+## Build sequence
+
+| Stage | Scope and starting plates | Evidence required to close the stage |
+|---|---|---|
+| 1 · Center floor | 801-05, 801-10 and 801-15. Survey each locating cup, tunnel, sill, console and bulkhead seam. | Record XYZ on both sides of a braced shell. Check the two diagonals independently. Measure gauge, returns, overlaps, bead depth and access holes. |
+| 2 · Front tub | 801-05 and 801-15. Spare well, wheelhouses, cross panels, strut supports, headlight boxes and front reinforcements. | Register workshop underbody checks a, b, g and h to actual features. Survey suspension interfaces in 3D before axle placement. |
+| 3 · Engine bay and tail | 801-10 through 801-20. Rear rails, suspension consoles, engine bar supports, battery shelf, rear floor and shock towers. | Locate the trailing arm pivots, engine carrier and transaxle mounts independently. Check rear opening width, length and diagonals. |
+| 4 · Upper shell | Hinge posts, windshield frame, roll bar, doors, lids, roof, glass, latches and seals. | Capture openings, latch axes, seal compression, hinge travel and panel gaps with the shell supported. |
+| 5 · Running gear | 401–403, 501–502 and 601–698. Front and rear suspension, steering, brakes, wheels and lines. | Validate joints, full travel, hose clearance, alignment and specified hardware. Require qualified review of load-bearing and braking parts. |
+| 6 · Drivetrain | 111–119, 198, 201–202, 298 and 301–398. Separate EC and GA induction, fuel, exhaust and electrical interfaces. | Reconcile casting numbers, serial splits, cooling tin, cable and shift linkage travel, heat clearances and drivetrain service access. |
+| 7 · Completion | 701–702, body fittings, HVAC, seat rails, restraints, wiring, switches, instruments, tools and labels. | Reconcile optional parts and consumables to a physical teardown by zone. Link photos and counts to each occurrence and release only reviewed files. |
+
+The branch leaves the existing README's release policy in place. CAD availability and permission to redistribute are separate questions.

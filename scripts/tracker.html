@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open-914 | 1974 US parts register</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f6;font:15px/1.45 "Segoe UI",sans-serif;color:#132e41}main,header>div{width:min(1450px,94%);margin:auto}
+header{background:#102e40;color:white;padding:28px 0 30px}header>div,nav,.stats,.controls,.foot{display:flex;align-items:center;gap:16px;flex-wrap:wrap}header>div,.foot{justify-content:space-between}
+h1{font-size:clamp(24px,3.4vw,38px);margin:5px 0;letter-spacing:-1px}small,code,.eyebrow{font:14px/1.4 Consolas,monospace}small{display:block;color:#546d7d;font-size:13px}.eyebrow{letter-spacing:2px;color:#a2dfd7}header a{color:#fff;text-underline-offset:6px}a{color:#116569}
+.stats{gap:0;padding:22px 0 17px}.stats div{padding:0 33px;border-left:1px solid #cad8de}.stats div:first-child{padding-left:0;border:none}b.count{font-size:27px;display:block;font-weight:600}
+.controls{gap:12px;background:#fff;padding:17px;border:1px solid #d8e0e4;border-radius:7px;align-items:end}label{display:flex;flex-direction:column;font-size:13px;font-weight:600;gap:5px;flex:1}label:first-child{flex:2}button,input,select{font:inherit;color:inherit;border-radius:4px;border:1px solid #bccbd2;background:white;padding:10px;font-size:14px;height:42px;max-width:100%}select,input{font-weight:400}button{cursor:pointer;font-weight:600}button:hover{background:#e8f5f1}button:disabled{opacity:.4}.foot{margin:16px 0}.foot button{padding:4px 14px;height:35px}.notice{font-size:14px;color:#455e6e;margin:0 0 18px}.table{overflow:auto;background:white;border:1px solid #d8e0e4;border-radius:6px;margin-bottom:28px}table{border-collapse:collapse;width:100%;text-align:left;min-width:940px}th,td{padding:11px 13px;border-bottom:1px solid #e0e7ec}th{background:#e3edef;font-size:13px;white-space:nowrap}tr.item:hover{background:#f5fafb}td:nth-child(2),td:last-child{white-space:nowrap}td button{height:auto;padding:0;border:none;background:none;color:#0f6266;text-align:left}.tag{font-size:13px;background:#ecf1f3;color:#476170;padding:4px 8px;border-radius:5px}.study{background:#fff0d9;color:#84481a}.other{background:#d8efea;color:#12554e}.detail{background:#eef5f5;overflow-wrap:anywhere}.detail td{white-space:normal;line-height:1.75}.detail a{display:inline-block;margin-right:20px;font-weight:600}footer{padding-bottom:26px} @media(max-width:800px){.stats div{padding:0 12px}.stats{row-gap:12px}.controls label{min-width:145px}.stats div:first-child{padding-left:12px}.stats div{min-width:45%}nav{gap:12px}}
+</style>
+<header><div><div><div class="eyebrow">OPEN / 914 &nbsp; · &nbsp; 1974 US</div><h1>Parts &amp; CAD register</h1></div><nav><a href="docs/center.png">Chassis preview</a><a href="cad/center.FCStd">FreeCAD</a><a href="cad/center.step">STEP</a><a href="Stock%20parts/KAT570_USA_914_76_KATALOG.pdf">US catalog</a></nav></div></header>
+<main><div class="stats" id="stats"></div>
+<p class="notice">EC 1.8 L and GA 2.0 L are preliminary catalog matches. “Review” keeps unmarked parts in both searches. Quantities apply to each listed position, including alternatives. No chassis study is approved for fabrication or lifting.</p>
+<div class="controls">
+<label>Find a part<input id="query" type="search" placeholder="Number, description, plate or ID"></label>
+<label>System<select id="sys"><option value="">All systems</option></select></label>
+<label>Applicability<select id="scope"><option value="work">1974 working list</option><option value="EC">1.8 L + review</option><option value="GA">2.0 L + review</option><option value="matched">Engine indicated</option><option value="review">Review only</option><option value="supplement">Repair &amp; survey</option><option value="outside">Outside 1974 scope</option><option value="all">Entire index</option></select></label>
+<label>CAD status<select id="status"><option value="">All statuses</option><option value="started">CAD or reference</option></select></label><button id="reset">Reset</button>
+</div>
+<div class="foot"><span id="result" aria-live="polite"></span><nav><button id="back">Previous</button><button id="more">Next</button></nav></div>
+<div class="table"><table><thead><tr><th>Plate / position</th><th>Part number</th><th>Part · select for details</th><th>Qty</th><th>Scope</th><th>CAD status</th></tr></thead><tbody id="body"></tbody></table></div>
+<footer class="notice">Catalog 570 · July 2017 &nbsp; / &nbsp; Select a part for the source page, usage notes and available files. Repair and survey tasks are tracked separately. Update the repository’s progress register to publish a status change.</footer></main>
+<script>
+/*DATA*/
+const $=id=>document.getElementById(id),esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const norm=v=>v.toLowerCase().replace(/[\s.,/-]/g,'');
+const keys=records.map(r=>norm(r.join(' ')+plates[r[1]]));
+groups.forEach((n,i)=>$('sys').add(new Option(i+' · '+n,i)));
+[...new Set(records.map(r=>r[7]))].sort().forEach(v=>$('status').add(new Option(v,v)));
+const working=r=>!['supplement','outside'].includes(r[6]), pool=records.filter(working);
+$('stats').innerHTML=[[pool.length,'working lines'],[new Set(pool.map(r=>r[3]).filter(Boolean)).size,'distinct part numbers'],[pool.filter(r=>r[6]==='review').length,'fitment reviews'],[pool.filter(r=>r[7]==='Study').length,'PET lines in study'],[pool.filter(r=>r[7]==='CAD on file').length,'existing CAD line']].map(([n,t])=>'<div><b class="count">'+n.toLocaleString('en-US')+'</b>'+t+'</div>').join('');
+let page=0, size=50, list=[];
+function filter(){
+const scope=$('scope').value,sys=$('sys').value,status=$('status').value,terms=$('query').value.toLowerCase().split(/\s+/).map(norm);
+list=records.filter((r,i)=>{
+if(sys && sys!==r[1][0])return false;
+if(status && !(status==='started'?r[7]!=='Unmodeled':status===r[7]))return false;
+if(!terms.every(t=>keys[i].includes(t)))return false;
+if(scope==='all')return true;
+if(scope==='work')return working(r);
+if(scope==='matched')return working(r)&&r[6]!=='review';
+if(['EC','GA'].includes(scope))return r[6].includes(scope)||r[6]==='review';
+return scope===r[6]});
+page=0;render()}
+function render(){
+const start=page*size,end=Math.min(start+size,list.length);
+$('back').disabled=!page;$('more').disabled=end>=list.length;
+$('result').textContent=list.length?(start+1)+'–'+end+' of '+list.length.toLocaleString('en-US')+' lines':'No matches. Try Entire index or clear filters.';
+$('body').innerHTML=list.slice(start,end).map((raw,i)=>{
+let [id,plate,pos,pn,name,qty,scope,state,remark,model,detail,path,note,basis,finish,kind]=raw.map(esc);
+const pg=Number(id.slice(1,4)),pet='Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=';
+return '<tr class="item"><td><code>'+plate+' / '+(pos||'—')+'</code><small>'+id+'</small></td><td><code>'+(pn||'—')+'</code></td><td><button aria-expanded="false" data-row="'+i+'">'+name+' ＋</button><small>'+esc(plates[plate])+'</small></td><td>'+qty+'</td><td>'+scope+'</td><td><span class="tag '+(state==='Study'?'study':state==='Unmodeled'?'':'other')+'">'+state+'</span></td></tr>'+
+'<tr class="detail" hidden id="row'+i+'"><td colspan="6"><b>'+name+'</b> '+detail+'<br>Selection basis · '+basis+' &nbsp; / &nbsp; '+kind+' &nbsp; / &nbsp; Model · '+(model||'—')+' &nbsp; / &nbsp; Remarks · '+(remark||'—')+(finish?'<br>Finish codes · '+finish:'')+(note?'<br>'+note:'')+'<br>'+(path?'<a href="'+path+'">Open file</a>':'')+(id.startsWith('P')?'<a href="'+pet+pg+'">Catalog p. '+pg+'</a>':'')+'</td></tr>';
+}).join('')}
+$('body').onclick=e=>{let b=e.target.closest('button');if(!b)return;let tr=$('row'+b.dataset.row);tr.hidden=!tr.hidden;b.setAttribute('aria-expanded',String(!tr.hidden));b.textContent=b.textContent.slice(0,-1)+(tr.hidden?'＋':'−')};
+for(let id of ['query','sys','scope','status'])$(id).oninput=filter;
+$('reset').onclick=()=>{$('query').value=$('sys').value=$('status').value='';$('scope').value='work';filter()};
+$('back').onclick=()=>{page--;render()};$('more').onclick=()=>{page++;render()};filter();
+</script></html>

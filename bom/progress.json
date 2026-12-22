@@ -1,0 +1,17 @@
+{
+  "P321-38": {
+    "state": "CAD on file",
+    "path": "Stock parts/Mechanical/Trunk Roller Bushing/Trunk roller bearing.step",
+    "note": "Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using."
+  },
+  "P353-61": {
+    "state": "Listed externally",
+    "path": "Stock parts/Mechanical/Interior/Seats/Driver Seat/readme.md",
+    "note": "Left rail in the seat assembly. Listing references this number. No released solid in this checkout."
+  },
+  "P353-62": {
+    "state": "Listed externally",
+    "path": "Stock parts/Mechanical/Interior/Seats/Driver Seat/readme.md",
+    "note": "Right rail in the seat assembly. Listing references this number. No released solid in this checkout."
+  }
+}

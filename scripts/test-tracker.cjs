@@ -1,0 +1,23 @@
+// Offline smoke test for embedded data, selection logic, pagination and file links. Node 18+.
+const fs=require('node:fs'), assert=require('node:assert/strict'), vm=require('node:vm');
+const html=fs.readFileSync('BOM.html','utf8');
+const elements={};
+for(const [,id] of html.matchAll(/ id="([a-z]+)"/g)){
+  elements[id]={value:id==='scope'?'work':'',innerHTML:'',add(){}};
+}
+const ctx={document:{getElementById:id=>elements[id]},Option:function(){},assert};
+vm.runInNewContext(html.split('<script>')[1].split('</script>')[0]+[
+  'assert(list.length>3000 && list.every(working))',
+  "$('more').onclick();assert.equal(page,1);$('back').onclick();assert.equal(page,0)",
+  "$('query').value='914-501-119-14';filter();assert.equal(list.length,1);assert.equal(list[0][0],'P297-53')",
+  "assert($('body').innerHTML.includes('#page=297'));assert($('body').innerHTML.includes('cad/center.step'))",
+  "$('reset').onclick();$('status').value='Study';filter();assert.equal(list.length,10)",
+  "$('reset').onclick();$('scope').value='EC';filter();assert(list.some(r=>r[6]==='EC'));assert(!list.some(r=>r[6]==='GA'))",
+  "$('reset').onclick();$('scope').value='GA';filter();assert(list.some(r=>r[6]==='GA'));assert(!list.some(r=>r[6]==='EC'))",
+  "$('reset').onclick();$('sys').value='0';filter();assert(list.length && list.every(r=>r[1][0]==='0'))",
+  "$('reset').onclick();$('scope').value='supplement';filter();assert(list.length>=23)",
+  "$('reset').onclick();$('query').value='91451226311';filter();assert.equal(list[0][7],'CAD on file')",
+  "$('query').value='no-such-part';filter();assert.equal(list.length,0)",
+  "$('reset').onclick();$('scope').value='all';filter();assert.equal(list.length,records.length)"
+].join(';\n'),ctx);
+console.log('Tracker passed search, status, EC/GA, links, system, pagination, supplement and reset tests.');

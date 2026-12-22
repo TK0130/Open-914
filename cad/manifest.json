@@ -1,0 +1,93 @@
+[
+  {
+    "key": "C01",
+    "name": "Front cabin pan",
+    "row": "P291-03",
+    "reference": "PP344",
+    "volume_mm3": 912538.06
+  },
+  {
+    "key": "C02",
+    "name": "Rear cabin pan",
+    "row": "P291-03",
+    "reference": "PP345",
+    "volume_mm3": 996189.88
+  },
+  {
+    "key": "C03",
+    "name": "Center tunnel",
+    "row": "P291-14",
+    "reference": "PET 801-05 / 6",
+    "volume_mm3": 697674.0
+  },
+  {
+    "key": "C04",
+    "name": "Seat crossmember",
+    "row": "P291-16",
+    "reference": "PP355",
+    "volume_mm3": 315350.4
+  },
+  {
+    "key": "C05",
+    "name": "Lower engine firewall",
+    "row": "P297-53",
+    "reference": "PP326",
+    "volume_mm3": 393743.39
+  },
+  {
+    "key": "C06L",
+    "name": "Inner longitudinal L",
+    "row": "P294-03",
+    "reference": "PP352L / cabin section",
+    "volume_mm3": 778652.19
+  },
+  {
+    "key": "C07L",
+    "name": "Sill closure L",
+    "row": "P298-36",
+    "reference": "PP301L",
+    "volume_mm3": 327895.34
+  },
+  {
+    "key": "C08L",
+    "name": "Jack receiver tube L",
+    "row": "P299-02",
+    "reference": "PP303",
+    "volume_mm3": 72107.04
+  },
+  {
+    "key": "C09L",
+    "name": "Jack receiver reinforcement L",
+    "row": "P298-62",
+    "reference": "PP302",
+    "volume_mm3": 39055.01
+  },
+  {
+    "key": "C06R",
+    "name": "Inner longitudinal R",
+    "row": "P294-11",
+    "reference": "PP352R / cabin section",
+    "volume_mm3": 778652.19
+  },
+  {
+    "key": "C07R",
+    "name": "Sill closure R",
+    "row": "P298-38",
+    "reference": "PP301R",
+    "volume_mm3": 327895.34
+  },
+  {
+    "key": "C08R",
+    "name": "Jack receiver tube R",
+    "row": "P299-02",
+    "reference": "PP303",
+    "volume_mm3": 72107.04
+  },
+  {
+    "key": "C09R",
+    "name": "Jack receiver reinforcement R",
+    "row": "P298-62",
+    "reference": "PP302",
+    "volume_mm3": 39055.01
+  }
+]

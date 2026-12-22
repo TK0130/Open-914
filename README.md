@@ -1,4 +1,17 @@
 # Open-914
+
+## 1974 US 914-4 · engineering register
+
+Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.
+
+[FreeCAD center assembly](cad/center.FCStd) · [Named STEP](cad/center.step) · [Dimensions and sources](cad/README.md) · [Modeling plan and contribution workflow](docs/method.md) · [Measurement record](docs/survey.md)
+
+![Center floor, tunnel, crossmember, lower firewall and longitudinal members](docs/center.png)
+
+**R01 is a partial, estimated chassis study.** It is unsuitable for fabrication, lifting or alignment. The register includes unavailable and unmodeled parts. The availability notes below apply to the original project listings.
+
+## Original project notes
+
 Soon to be open source library of mechanical parts compatible with the Porsche 914. The goal is to make it easier to work on this car and to give information on any oddball parts that may not be clearly documented elsewhere.
 
 As I restore my porsche 914 I will be uploading any parts I design here for others to use. I do plan to monetize the models at first to recover my NRE costs but once that is done I will be open sourcing all the models.

@@ -56,21 +56,6 @@ def along(shape,origin,axis,angle):
     shape.rotate(v(),axis,angle)
     shape.translate(origin)
     return shape
-def arc_panel(points,depth):
-    # Each tuple pair denotes the via and end point of a circular edge.
-    edges=[]
-    start=last=v(*points[0])
-    for a in points[1:]:
-        if isinstance(a[0],tuple):
-            mid,nxt=map(lambda q:v(*q),a)
-            edges.append(Part.Arc(last,mid,nxt).toShape())
-        else:
-            nxt=v(*a)
-            edges.append(Part.makeLine(last,nxt))
-        last=nxt
-    if (last-start).Length>1e-7:edges.append(Part.makeLine(last,start))
-    return Part.Face(Part.Wire(edges)).extrude(depth)
-
 # Cowl in its own sloped plane. Separate scuttle box below the punched intake.
 nose=f["study"]["nose_x"]+f["workshop"]["body_d_front_length"]
 half=f["workshop"]["body_c_rear_opening"]/2
@@ -120,14 +105,7 @@ def screen(shape):
 def point(u,y,n=0):
     return v(sx+u*math.cos(ang)-n*math.sin(ang),y,sz+u*math.sin(ang)+n*math.cos(ang))
 def rim(a,n,h):
-    # Radiused corners with a crowned upper edge and bowed lower glass bed.
-    top,base=hi+a,lo-a
-    w,b=narrow+a,wide+a
-    return arc_panel([(base+45,-b+35,n),((base,0,n),(base+45,b-35,n)),
-        ((base+57,b-7,n),(base+84,b,n)),(top-60,w,n),
-        ((top-33,w-9,n),(top-20,w-37,n)),((top,0,n),(top-20,-w+37,n)),
-        ((top-33,-w+9,n),(top-60,-w,n)),(base+84,-b,n),
-        ((base+57,-b+7,n),(base+45,-b+35,n))],Z*h)
+    return screen_blank(lo,hi,narrow,wide,a,n,h)
 def outline(a,n,h):
     w=narrow+p["screen_top_margin"]-a
     b=wide+54-a

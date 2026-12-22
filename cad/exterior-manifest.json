@@ -45,15 +45,15 @@
     "key": "E04L",
     "name": "Pierced inner door pressing L",
     "row": "P324-06",
-    "reference": "804-00/1, late door study with five service openings",
-    "volume_mm3": 617294.44
+    "reference": "804-00/1, five service openings and R08 winder pressing",
+    "volume_mm3": 617848.37
   },
   {
     "key": "E04R",
     "name": "Pierced inner door pressing R",
     "row": "P324-08",
-    "reference": "804-00/1, late door study with five service openings",
-    "volume_mm3": 617294.44
+    "reference": "804-00/1, five service openings and R08 winder pressing",
+    "volume_mm3": 617848.37
   },
   {
     "key": "E05",

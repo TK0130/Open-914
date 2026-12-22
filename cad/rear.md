@@ -36,7 +36,7 @@ Underbody c = 846 is a gauge-head distance with 182 mm projection per sheet 18.1
 
 ## Build order
 
-Use FreeCAD 1.1's Python for each generator, then a Python environment with the [preview dependencies](../scripts/requirements.txt) and Node for the tracker checks. Run from the repository root. The last generator reads the saved front, center, rear, upper and exterior documents and exports the combined STEP and FreeCAD assembly. Each generator replaces its own outputs.
+Use FreeCAD 1.1's Python for each generator, then a Python environment with the [preview dependencies](../scripts/requirements.txt) and Node for the tracker checks. Run from the repository root. The last generator reads the saved front, center, rear, upper, exterior and trim documents and exports the combined STEP and FreeCAD assembly. Each generator replaces its own outputs.
 
 ```powershell
 $fc = 'C:\Program Files\FreeCAD 1.1\bin\python.exe'
@@ -46,7 +46,8 @@ $fc = 'C:\Program Files\FreeCAD 1.1\bin\python.exe'
 & $fc cad/upper.py
 & $fc cad/exterior.py
 & $fc cad/trim.py
-foreach ($view in 'center','front','underbody','rear','consoles','seat','upper','cowl','targa','arches','structure','exterior','door','lids','roof','open','chassis','tail','engine','bumpers','rockers') { python scripts/preview.py $view }
+& $fc cad/glazing.py
+foreach ($view in 'center','front','underbody','rear','consoles','seat','upper','cowl','targa','arches','structure','exterior','door','lids','roof','open','chassis','tail','engine','bumpers','rockers','windshield','backlight','door-glass','regulator') { python scripts/preview.py $view }
 python scripts/tracker.py
 python scripts/verify.py
 ```

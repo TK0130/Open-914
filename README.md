@@ -4,9 +4,11 @@
 
 Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.
 
-### R07 · Bumpers, valances, rockers and engine lid
+### R08 · Glass, manual regulators, seals and exterior trim
 
-[Combined FreeCAD](cad/chassis.FCStd) · [Combined STEP · 162 solids](cad/chassis.step) · [Detail guide](cad/detail.md)
+[Combined FreeCAD](cad/chassis.FCStd) · [Combined STEP · 242 solids](cad/chassis.step) · [Detail guide](cad/detail.md)
+
+[R08 guide and photo sources](cad/glazing.md) · [Glazing FreeCAD](cad/glazing.FCStd) · [Glazing STEP](cad/glazing.step) · [Regulators STEP](cad/regulators.step)
 
 [R07 guide and photo sources](cad/trim.md) · [FreeCAD module](cad/trim.FCStd) · [Module STEP](cad/trim.step) · [Engine lid and grilles STEP](cad/engine-lid.step)
 
@@ -18,9 +20,11 @@ Open the [parts and modeling register](bom/README.md) for all ten catalog groups
 
 [Front module guide](cad/front.md) · [Front module · FreeCAD](cad/front.FCStd) · [Front module · STEP](cad/front.step) · [Suspension references and underside](cad/front.md)
 
-![R07 body with US bumpers and removable roof](docs/chassis.png)
+![R08 body with glass and exterior trim](docs/chassis.png)
 
-The assembly contains **162 solids** across six modules. R07 adds 31 parts across 29 catalog rows. See the [rear view](docs/tail.png), [front and rear bumpers](docs/bumpers.png), [rocker and jack cover](docs/rockers.png) and [exploded engine lid](docs/engine.png). The modeled car has chrome bumpers, US guards, full slat horn grilles and the standard front apron.
+The assembly contains **242 solids** across seven modules. R08 adds 80 solids covering 50 catalog rows. The six clear panes include a laminated windshield, an unheated rear window and two fixed triangles. The manual scissor lifts are shown with both windows raised. See the [windshield stack](docs/windshield.png), [rear window and targa trim](docs/backlight.png), [right door assembly](docs/door-glass.png) and [regulator detail](docs/regulator.png).
+
+R07 added 31 parts across 29 catalog rows. See the [rear view](docs/tail.png), [front and rear bumpers](docs/bumpers.png), [rocker and jack cover](docs/rockers.png) and [exploded engine lid](docs/engine.png). The modeled car has chrome bumpers, US guards, full slat horn grilles and the standard front apron.
 
 Toggle **EngineLidModule** to expose the engine bay while leaving the side grilles installed. See the [underlying structure](docs/structure.png). Open the complete FreeCAD file and toggle **RemovableRoofModule** to remove the top. See [the shell with lids, doors and roof hidden](docs/open.png), [inside the door](docs/door.png), [both lid undersides](docs/lids.png) and [the exploded roof](docs/roof.png).
 
@@ -30,7 +34,7 @@ The upper body includes the [slotted cowl, windshield surround and A-pillars](do
 
 The [upper-body guide](cad/upper.md) separates workshop dimensions from photo-based estimates. The [exploded seat hinge](docs/seat.png) shows one of four assemblies. [Detail notes](cad/detail.md) cover the new sill stampings, removable tunnel lids, tow point, console and shock reinforcements, lamp returns and rear lid pivots.
 
-The rear module adds rising longitudinals, inner and outer console regions, engine carrier seats, asymmetric engine shelves, the right battery support, rear shock towers and a stepped luggage pan. Glazing, bumper supports, most closure hardware and moving suspension parts remain open.
+The rear module adds rising longitudinals, inner and outer console regions, engine carrier seats, asymmetric engine shelves, the right battery support, rear shock towers and a stepped luggage pan. Bumper supports, most closure hardware and moving suspension parts remain open.
 
 [Center module · FreeCAD](cad/center.FCStd) · [Center module · STEP](cad/center.step) · [Center dimensions](cad/README.md) · [Modeling plan](docs/method.md) · [Measurement record](docs/survey.md)
 

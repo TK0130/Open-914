@@ -168,6 +168,16 @@ for points in windows:
 for x,z,rad in [(209,319,11),(215,356,3.8),(631,327,6),(630,349,5),(630,299,4),
                 (955,338,12),(567,199,3),(263,65,4),(950,125,4),(136,412,5),(719,412,5)]:
     panel=panel.cut(cyl(x0+x,dy-5,bottom+z,rad,19,Y))
+# R08 hand-winder boss and vertical adjusting slots in the waist rail.
+# Blind recesses on the back preserve the pressing's nominal sheet gauge.
+wc=load("glazing-dimensions.json")["study"]
+cx,cz=wc["crank_x"],wc["crank_z"]
+panel=panel.fuse(cyl(cx,dy-5,cz,20,5,Y))
+panel=panel.cut(cyl(cx,dy-5+t,cz,20-t,8,Y))
+panel=panel.cut(cyl(cx,dy-7,cz,11,11,Y))
+panel=panel.cut(cyl(cx-18,dy-7,cz+11,3.2,12,Y))
+for x in [wc["divider_x"],wc["rear_guide_x"]]:
+    panel=panel.cut(rounded(x-5,699,bottom+444,10,21,9,4))
 for x in range(40,1000,109):
     for z in [21,429]:
         panel=panel.cut(cyl(x0+x,dy-4,bottom+z,2.5,12,Y))
@@ -183,7 +193,7 @@ for z in [246,496]:
 panel=panel.cut(rounded(x1-12,708,360,20,48,61,10,X))
 for xx in [x0+95,x0+490,x1-95]:
     panel=panel.cut(rounded(xx-18,775,bottom+3,36,9,9,4))
-pair(doors,"E04","Pierced inner door pressing",door_ids,"804-00/1, late door study with five service openings",panel,"#739ba6")
+pair(doors,"E04","Pierced inner door pressing",door_ids,"804-00/1, five service openings and R08 winder pressing",panel,"#739ba6")
 
 
 # Lid skins carry a transverse crown. Sweeping about Y gives the hood the same

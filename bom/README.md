@@ -113,14 +113,64 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P320-03 | 914 512 001 10 | [E08 Rear trunk lid skin · 803-10/1, crowned outer sheet  /  E09 Rear lid inner pressing · 803-10/1, rolled return and lock drilling](../cad/exterior.step) | Study |
 | P320-07 | 914 512 191 10 | [R18L Rear lid shoulder bolt L · PET 803-10 item 3, plain shank  /  R18R Rear lid shoulder bolt R · PET 803-10 item 3, plain shank](../cad/rear.step) | Study |
 | P321-38 | 914 512 263 11 | [Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
-| P324-06 | 914 531 167 10 | [E03L Door skin with folded hems L · 804-00/1, skin region  /  E04L Pierced inner door pressing L · 804-00/1, late door study with five service openings](../cad/exterior.step) | Study |
-| P324-08 | 914 531 168 10 | [E03R Door skin with folded hems R · 804-00/1, skin region  /  E04R Pierced inner door pressing R · 804-00/1, late door study with five service openings](../cad/exterior.step) | Study |
+| P324-06 | 914 531 167 10 | [E03L Door skin with folded hems L · 804-00/1, skin region  /  E04L Pierced inner door pressing L · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
+| P324-08 | 914 531 168 10 | [E03R Door skin with folded hems R · 804-00/1, skin region  /  E04R Pierced inner door pressing R · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
+| P325-61 | 914 531 813 11 | [G36L Outer door perimeter seal L · 804-00/33](../cad/glazing.step) | Study |
+| P326-02 | 914 531 814 11 | [G36R Outer door perimeter seal R · 804-00/33](../cad/glazing.step) | Study |
+| P326-04 | 914 531 821 10 | [G35L Inner door seal L · 804-00/34](../cad/glazing.step) | Study |
+| P326-06 | 914 531 822 10 | [G35R Inner door seal R · 804-00/34](../cad/glazing.step) | Study |
+| P326-17 |  | [G37L Forward sail seal L · 804-00/36, 1974 on](../cad/glazing.step) | Study |
+| P326-23 |  | [G37R Forward sail seal R · 804-00/36, 1974 on](../cad/glazing.step) | Study |
+| P329-06 | 914 542 043 10 | [G21L Winder mounting bridge L · 804-05/2, regulator subcomponent  /  G22L Pierced toothed sector L · 804-05/2, regulator subcomponent  /  G23L Long lift arm L · 804-05/2, regulator subcomponent  /  G24L Cross arm L · 804-05/2, regulator subcomponent  /  G25L Cross pivot L · 804-05/2, regulator subcomponent  /  G26L Sector pivot L · 804-05/2, regulator subcomponent  /  G27L Crank spindle and drive boss L · 804-05/2, regulator subcomponent  /  G28L Forward sash roller L · 804-05/2, regulator subcomponent  /  G29L Rear sash roller L · 804-05/2, regulator subcomponent  /  G30L Guide roller L · 804-05/2, regulator subcomponent](../cad/regulators.step) | Study |
+| P329-07 | 914 542 044 10 | [G21R Winder mounting bridge R · 804-05/2, regulator subcomponent  /  G22R Pierced toothed sector R · 804-05/2, regulator subcomponent  /  G23R Long lift arm R · 804-05/2, regulator subcomponent  /  G24R Cross arm R · 804-05/2, regulator subcomponent  /  G25R Cross pivot R · 804-05/2, regulator subcomponent  /  G26R Sector pivot R · 804-05/2, regulator subcomponent  /  G27R Crank spindle and drive boss R · 804-05/2, regulator subcomponent  /  G28R Forward sash roller R · 804-05/2, regulator subcomponent  /  G29R Rear sash roller R · 804-05/2, regulator subcomponent  /  G30R Guide roller R · 804-05/2, regulator subcomponent](../cad/regulators.step) | Study |
+| P329-08 | 914 542 185 10 | [G31L Fixed roller track L · 804-05/3](../cad/regulators.step) | Study |
+| P329-09 | 914 542 186 10 | [G31R Fixed roller track R · 804-05/3](../cad/regulators.step) | Study |
+| P329-12 | 914 531 957 10 | [G19L Outer window scraper L · 804-05/5  /  G19R Outer window scraper R · 804-05/5](../cad/glazing.step) | Study |
+| P329-13 | 914 531 958 10 | [G18L Outer scraper retainer L · 804-05/6](../cad/glazing.step) | Study |
+| P329-14 | 914 531 959 10 | [G18R Outer scraper retainer R · 804-05/6](../cad/glazing.step) | Study |
+| P329-15 | 914 531 939 10 | [G20L Inner belt felt L · 804-05/7  /  G20R Inner belt felt R · 804-05/7](../cad/glazing.step) | Study |
+| P329-19 | 321 837 581 | [G33L Window crank L · 804-05/10  /  G33R Window crank R · 804-05/10](../cad/regulators.step) | Study |
+| P329-23 | 111 837 595 | [G34L Crank escutcheon L · 804-05/12  /  G34R Crank escutcheon R · 804-05/12](../cad/regulators.step) | Study |
+| P331-46 | 914 542 013 11 | [G14L Divider guide L · 804-10/15](../cad/glazing.step) | Study |
+| P331-48 | 914 542 014 11 | [G14R Divider guide R · 804-10/15](../cad/glazing.step) | Study |
+| P331-50 | 914 542 029 12 | [G16L Rear guide L · 804-10/16](../cad/glazing.step) | Study |
+| P331-52 | 914 542 030 12 | [G16R Rear guide R · 804-10/16](../cad/glazing.step) | Study |
+| P331-54 | 914 542 161 12 | [G15L Front glass run L · 804-10/17  /  G15R Front glass run R · 804-10/17](../cad/glazing.step) | Study |
+| P331-56 | 914 542 171 14 | [G17L Rear glass run L · 804-10/18  /  G17R Rear glass run R · 804-10/18](../cad/glazing.step) | Study |
+| P334-02 | 914 542 023 10 | [G10L Fixed triangle L · 805-00/1, clear](../cad/glazing.step) | Study |
+| P334-07 | 914 542 024 10 | [G10R Fixed triangle R · 805-00/1, clear](../cad/glazing.step) | Study |
+| P334-12 | PCG 542 017 10 | [G13L Divider end cap L · 805-00/2  /  G13R Divider end cap R · 805-00/2](../cad/glazing.step) | Study |
+| P334-27 | 914 541 101 10 | [G01 Clear laminated windshield · 805-00/8, GA and EC occurrence P334-30](../cad/glazing.step) | Study |
+| P334-30 |  | [G01 Clear laminated windshield · 805-00/8, GA and EC occurrence P334-30](../cad/glazing.step) | Study |
+| P334-43 | 914 541 213 11 | [G03L Windshield upper reveal L · 805-00/9](../cad/glazing.step) | Study |
+| P334-47 | 914 541 214 11 | [G03R Windshield upper reveal R · 805-00/9](../cad/glazing.step) | Study |
+| P334-49 | 914 541 215 10 | [G04 Windshield lower reveal · 805-00/10](../cad/glazing.step) | Study |
+| P334-54 | 914 541 217 11 | [G05L Lower reveal joint L · 805-00/11  /  G05R Lower reveal joint R · 805-00/11](../cad/glazing.step) | Study |
+| P334-58 | 914 541 219 11 | [G06 Upper reveal joint · 805-00/12](../cad/glazing.step) | Study |
+| P334-59 | 477 898 011 A | [G02 Windshield bonding bead · 805-00, seal set bead only](../cad/glazing.step) | Study |
+| P334-62 |  | [G08 Backlight bonding bead · 805-00, repair kit bead only](../cad/glazing.step) | Study |
+| P335-06 | 914 545 103 10 | [G07 Clear rear window · 805-00/14, unheated](../cad/glazing.step) | Study |
+| P335-11 | 914 541 907 10 | [G09L Rear setting block L · 805-00/15  /  G09R Rear setting block R · 805-00/15](../cad/glazing.step) | Study |
+| P335-15 | 914 542 325 10 | [G12L Triangle setting rubber L · 805-00/17](../cad/glazing.step) | Study |
+| P335-16 | 914 542 326 10 | [G12R Triangle setting rubber R · 805-00/17](../cad/glazing.step) | Study |
+| P335-17 | 914 542 039 12 | [G11L Raised door window L · 805-00/18, late clear pane  /  G32L Glass clamp and sash rail L · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
+| P335-25 | 914 542 040 12 | [G11R Raised door window R · 805-00/18, late clear pane  /  G32R Glass clamp and sash rail R · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
 | P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
 | P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
+| P364-08 | 914 559 103 10 | [G44 Rear targa bright strip · 810-00/1](../cad/glazing.step) | Study |
+| P364-14 |  | [G41L Curved sail moulding L · 810-00/3, optional anodised](../cad/glazing.step) | Study |
+| P364-18 |  | [G41R Curved sail moulding R · 810-00/3, optional anodised](../cad/glazing.step) | Study |
+| P364-49 |  | [G42L Sail base moulding L · 810-00/13](../cad/glazing.step) | Study |
+| P364-51 |  | [G42R Sail base moulding R · 810-00/13](../cad/glazing.step) | Study |
 | P364-63 | 914 559 257 10 | [B04L Horn grille L · No auxiliary lamp, item 18](../cad/trim.step) | Study |
 | P365-08 | 914 559 258 10 | [B04R Horn grille R · No auxiliary lamp, item 18](../cad/trim.step) | Study |
+| P366-13 |  | [G43 Targa bar covering · 810-00/39](../cad/glazing.step) | Study |
+| P366-16 |  | [G40L Textured sail facing L · 810-00/40](../cad/glazing.step) | Study |
+| P366-18 |  | [G40R Textured sail facing R · 810-00/40](../cad/glazing.step) | Study |
 | P368-07 | 914 563 901 11 | [E10 Removable targa panel · 811-00/1, late panel with perimeter lip](../cad/roof.step) | Study |
 | P368-15 | 914 563 321 13 | [E11 Roof inner lining · 811-00/2, late lining envelope, check GA applicability](../cad/roof.step) | Study |
+| P368-38 | 914 563 039 10 | [G38 Windshield frame top seal · 811-00/9, upper run only  /  G45L Windshield pillar seal run L · 811-00/9, same seal as G38  /  G45R Windshield pillar seal run R · 811-00/9, same seal as G38](../cad/glazing.step) | Study |
+| P368-57 |  | [G39 Rear roof seal · 811-00/14, late roll bar](../cad/glazing.step) | Study |
 | P369-02 | 914 563 203 10 | [E12L Roof lateral attachment strip L · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
 | P369-06 | 914 563 204 10 | [E12R Roof lateral attachment strip R · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
 | P369-25 | 914 531 185 10 | [E13L Roof side seal L · 811-00/20, uncompressed section](../cad/roof.step) | Study |

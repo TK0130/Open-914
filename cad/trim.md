@@ -40,6 +40,6 @@ The six holes per upper flange follow C10. The jack aperture center comes from C
 
 [Build order](rear.md#build-order) · [Generator](trim.py) · [Study dimensions in mm](trim-dimensions.json) · [Survey record](../docs/survey.md)
 
-Run `cad/trim.py` last using FreeCAD Python. Use `--check` to test intersections without replacing CAD, or `--mesh` for preview data only. The full build compares 31 new solids with one another and with the 131 earlier members. It checks STEP labels, count, shape validity, volumes and centroids, then reopens the native assembly. See [numerical limits](detail.md).
+Run `cad/trim.py` in FreeCAD Python before [glazing.py](glazing.py). Use `--check` to test intersections without replacing CAD, or `--mesh` for preview data only. The full build compares 31 new solids with one another and with the 131 earlier members. It checks STEP labels, count, shape validity, volumes and centroids, then reopens the native module. See [numerical limits](detail.md).
 
 The 31 members map to 29 distinct PET rows. The plugs and funnels each use a quantity-two row. All R07 dimensions are estimates or inherited layout references. Photos informed shape only. The models omit production compound curvature, some supports and attachment details. No fit, structural, impact, airflow or fabrication validation has been performed.

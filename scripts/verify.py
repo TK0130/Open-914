@@ -111,6 +111,26 @@ with zipfile.ZipFile(ROOT/"cad/trim.FCStd") as z:
     for key,volume in volumes.items():
         assert volume>0
         if key.endswith("L"):assert abs(volume-volumes[key[:-1]+"R"])<.02
+glazing=json.loads((ROOT/"cad/glazing-manifest.json").read_text())
+groups={"FixedGlass":range(1,10),"DoorGlass":[10,11,13,14,16,32],
+        "Regulators":[*range(21,32),33,34],"Weatherstrips":[12,15,17,19,20,35,36,37,38,39,45],
+        "Brightwork":[18,40,41,42,43,44]}
+regulators=[a for a in glazing if int(a["key"][1:3]) in groups["Regulators"]]
+assert len(glazing)==80 and len(regulators)==26
+assert len({k for a in glazing for k in [a["row"],*a.get("also",[])]})==50
+all_parts+=glazing
+assert len({a["key"] for a in all_parts})==len(all_parts)==242
+def check_glazing(tree,suffix):
+    for name,nums in groups.items():
+        path=f"./ObjectData/Object[@name='{name+suffix}']/Properties/Property[@name='Group']/LinkList/Link"
+        assert {a.get("value") for a in tree.findall(path)}=={a["key"] for a in glazing if int(a["key"][1:3]) in nums}
+with zipfile.ZipFile(ROOT/"cad/glazing.FCStd") as z:
+    assert z.testzip() is None
+    check_glazing(ElementTree.fromstring(z.read("Document.xml")),"")
+    volumes={a["key"]:a["volume_mm3"] for a in glazing}
+    for key,volume in volumes.items():
+        assert volume>0
+        if key.endswith("L"):assert abs(volume-volumes[key[:-1]+"R"])<.02
 with zipfile.ZipFile(ROOT/"cad/chassis.FCStd") as z:
     assert z.testzip() is None
     doc=ElementTree.fromstring(z.read("Document.xml"))
@@ -118,8 +138,9 @@ with zipfile.ZipFile(ROOT/"cad/chassis.FCStd") as z:
     assert names=={a["key"] for a in all_parts}
     check_roof_group(doc,"RemovableRoofModule")
     check_trim(doc,"Module")
-for path,assembly in [("front",front),("rear",rear),("upper",upper),("exterior",exterior),("roof",roof),("trim",trim),("engine-lid",engine),("chassis",all_parts)]:
+    check_glazing(doc,"Module")
+for path,assembly in [("front",front),("rear",rear),("upper",upper),("exterior",exterior),("roof",roof),("trim",trim),("engine-lid",engine),("glazing",glazing),("regulators",regulators),("chassis",all_parts)]:
     body=(ROOT/"cad"/(path+".step")).read_text()
     for a in assembly:
         assert body.count(f"PRODUCT('{a['key']}  {a['name']}'")==1,(path,a["key"])
-print("Source, index, links, seven native documents, 162 STEP products, mirror pairs and 22 front/rear/upper references passed.")
+print("Source, index, links, eight native documents, 242 STEP products, mirror pairs and 22 front/rear/upper references passed.")

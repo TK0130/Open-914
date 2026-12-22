@@ -16,11 +16,12 @@ def emit(path, text):
 rows=[json.loads(line) for i in range(10) for line in (B/f"{i}.jsonl").read_text(encoding="utf-8").splitlines()]
 plates=read("bom/plates.json")
 progress=read("bom/progress.json")
-manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")+read("cad/upper-manifest.json")+read("cad/exterior-manifest.json")+read("cad/trim-manifest.json")
+manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")+read("cad/upper-manifest.json")+read("cad/exterior-manifest.json")+read("cad/trim-manifest.json")+read("cad/glazing-manifest.json")
 def assembly(key):
     if key.startswith(("E10","E11","E12","E13")):return "cad/roof.step"
     if key.startswith("B") and int(key[1:3])>=13:return "cad/engine-lid.step"
-    return "cad/"+{"B":"trim","E":"exterior","F":"front","C":"center","R":"rear","U":"upper"}[key[0]]+".step"
+    if key.startswith("G") and int(key[1:3]) in (*range(21,32),33,34):return "cad/regulators.step"
+    return "cad/"+{"G":"glazing","B":"trim","E":"exterior","F":"front","C":"center","R":"rear","U":"upper"}[key[0]]+".step"
 supp=read("bom/supplement.json")
 idmap={r["id"]:r for r in rows}
 assert len(idmap)==len(rows) and len(plates)==138
@@ -40,7 +41,9 @@ for obj in manifest:
         assert any(s[0]==obj["row"] and obj["key"] in s[5].split() for s in supp)
         continue
     assert obj["row"] in idmap and idmap[obj["row"]]["scope"]!="outside"
-    byid[obj["row"]].append(obj)
+    for row in [obj["row"],*obj.get("also",[])]:
+        assert row in idmap and idmap[row]["scope"]!="outside"
+        byid[row].append(obj)
 for k,parts in byid.items():
     paths={assembly(a["key"]) for a in parts}
     link=next(iter(paths)) if len(paths)==1 else "cad/chassis.step"

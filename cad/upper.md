@@ -26,7 +26,7 @@ The upper module adds 27 solids. In FreeCAD expand Scuttle, Targa or Wheelhouses
 |---|---|
 | U07, U08 | The crowned skin and inner closing panel are separate, following PET 801-20 item 5 and 801-15 item 15. The pierced inner web has upturned walls under the crown. Measure the roof attachment and weatherstrip sections before modeling the latches. |
 | U09, U10 | The upper rear wall continues R01 to a radiused window opening. The glass seat has a separate folded lip. Confirm how the inner panel is supplied before counting the parts against PET item 10. |
-| U11–13, U17 | The bare-shell photos from [Martin Mid Engine](https://www.martinmidengine.com/rust-repair) and the [PET drawings](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=296) inform the curved sail outline, inclined faces and diverging reinforcement beads. Separate lock-pillar, sail, inner reinforcement and upper tie studies represent regions of 801-20 item 4 and 801-15 items 14 and 16. Exterior quarter panels, doors and removable roof remain open. |
+| U11–13, U17 | The bare-shell photos from [Martin Mid Engine](https://www.martinmidengine.com/rust-repair) and the [PET drawings](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=296) inform the curved sail outline, inclined faces and diverging reinforcement beads. Separate lock-pillar, sail, inner reinforcement and upper tie studies represent regions of 801-20 item 4 and 801-15 items 14 and 16. See [R06 exterior panels](exterior.md) for the quarter skins, doors and removable roof. |
 
 ## Rear wheelhouses
 
@@ -54,4 +54,4 @@ These are construction constraints. They do not independently validate the recon
 
 ## Rebuild
 
-Follow the [four-module build order](rear.md#build-order). With the lower native files already present, running `cad/upper.py` in FreeCAD Python updates this module and both combined documents. The `--check` option tests candidate intersections without replacing the released CAD. The scripts check one solid per member, intersections above 0.01 mm³, STEP names, volumes and centroids, and native readback. They do not test seam continuity, seal compression, road loads or physical clearances.
+Follow the [five-module build order](rear.md#build-order). With the lower native files already present, running `cad/upper.py` in FreeCAD Python updates this module. Run `cad/exterior.py` last to regenerate the combined documents. The `--check` option tests candidate intersections without replacing the released CAD. The scripts check one solid per member, intersections above 0.01 mm³, STEP names, volumes and centroids, and native readback. They do not test seam continuity, seal compression, road loads or physical clearances.

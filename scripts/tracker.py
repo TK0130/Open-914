@@ -16,9 +16,10 @@ def emit(path, text):
 rows=[json.loads(line) for i in range(10) for line in (B/f"{i}.jsonl").read_text(encoding="utf-8").splitlines()]
 plates=read("bom/plates.json")
 progress=read("bom/progress.json")
-manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")+read("cad/upper-manifest.json")
+manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")+read("cad/upper-manifest.json")+read("cad/exterior-manifest.json")
 def assembly(key):
-    return "cad/"+{"F":"front","C":"center","R":"rear","U":"upper"}[key[0]]+".step"
+    if key.startswith(("E10","E11","E12","E13")):return "cad/roof.step"
+    return "cad/"+{"E":"exterior","F":"front","C":"center","R":"rear","U":"upper"}[key[0]]+".step"
 supp=read("bom/supplement.json")
 idmap={r["id"]:r for r in rows}
 assert len(idmap)==len(rows) and len(plates)==138
@@ -90,6 +91,12 @@ summary.extend([f"| **Total** | **{c['EC']}** | **{c['GA']}** | **{c['EC+GA']}**
     "| Row | Catalog number | Part or reference | State |","|---|---|---|---|"])
 for k,v in sorted(progress.items()):
     summary.append(f"| {k} | {idmap[k]['number']} | [{v['note'].replace('|',' / ')}](../{v['path'].replace(' ','%20')}) | {v['state']} |")
+summary+=["","## Supplemental studies","",
+    "These entries cover repair regions, hardware kits and panels awaiting confirmation of a catalog number. They are excluded from the PET totals.","",
+    "| ID | Study | CAD members | Survey note |","|---|---|---|---|"]
+for key,plate,name,qty,ref,member,note in supp:
+    if member:
+        summary.append(f"| {key} | [{name}](../{assembly(member)}) | {member} | {note} |")
 summary+=["","## Illustration checklist","","The page links point to the first table page for each illustration in the US catalog. For the drawing, go back one page.","","| Plate | Page | Subject | Working lines | Outside |","|---|---:|---|---:|---:|"]
 for key,title in plates.items():
     local=[r for r in rows if r["plate"]==key]

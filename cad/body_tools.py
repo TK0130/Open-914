@@ -21,14 +21,18 @@ def export_checked(path,objects):
     content=path.read_text()
     assert all(a.Label in content for a in objects)
     body=Part.read(str(path))
-    remaining=list(body.Solids)
+    # Compute each integral once. Re-evaluating it for every possible pair
+    # makes verification of large crowned panels disproportionately expensive.
+    remaining=[(q.CenterOfMass,q.Volume) for q in body.Solids]
     assert body.isValid() and len(remaining)==len(objects)
     errors=[]
     for a in objects:
         s=a.Shape.Solids[0]
-        b=min(remaining,key=lambda q:(q.CenterOfMass-s.CenterOfMass).Length+abs(q.Volume-s.Volume)*.001)
-        dv,dc=abs(s.Volume-b.Volume),(s.CenterOfMass-b.CenterOfMass).Length
+        center,volume=s.CenterOfMass,s.Volume
+        index=min(range(len(remaining)),key=lambda i:
+                  (remaining[i][0]-center).Length+abs(remaining[i][1]-volume)*.001)
+        point,size=remaining.pop(index)
+        dv,dc=abs(volume-size),(center-point).Length
         if dv>.1 or dc>.001:errors.append((a.Name,dv,dc))
-        remaining.remove(b)
     print(path.name,len(objects),"solids. Deviations over limits:",errors,flush=True)
     assert not errors and not remaining

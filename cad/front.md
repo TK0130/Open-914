@@ -16,7 +16,7 @@ This assembly uses the [center tub coordinate frame](README.md). X increases rea
 | F02 | Folded spare wheel hold-down bridge with a plain bore | [PP337H](https://www.restoration-design.com/store/product/PP337H), supplemental record S24. Verify thread, pad height and actual attachment. |
 | F03 | Forward closing sheet, latch relief, returns and local stiffening | [PET 801-15, pos. (3)](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=296), 914 502 031 12 through MY74. Ports and folds are estimates. Front bumper attachments are incomplete. See [F11–12](detail.md) for the separate towing hardware. |
 | F04 | Sloping ribbed strut bulkhead separating the trunk and tank bay | PET 801-15, pos. 4, 914 501 051 10. Upper return and four formed fields approximate the visible panel. The lower seam needs measurement. |
-| F05L/R | Inner walls, curved wheel tubs, upper landings and longitudinal outer edges | PET 801-15, pos. 2/(2), 914 501 033 10 and 034 10. Constant-radius arcs approximate the stampings. See [U01–06](upper.md) for the cowl and hinge posts. Outer fenders and rear closures remain open. |
+| F05L/R | Inner walls, curved wheel tubs, upper landings and longitudinal outer edges | PET 801-15, pos. 2/(2), 914 501 033 10 and 034 10. Constant-radius arcs approximate the stampings. See [U01–06](upper.md) for the cowl and hinge posts. See [E01](exterior.md) for the outer fenders. |
 | F06L/R | Hollow upper seat regions, central access openings and three adjustment slots per side | Part of the corresponding wheelhouse for tracking. Separate CAD objects allow replacement after measuring the crown. Bore, slot pattern, rake and tower axes are placeholders. No strut bearing assembly is included. |
 | F07L/R | Open headlamp boxes with rear returns, service and drainage openings | PET 801-15, pos. (5), 914 502 041 11 and 042 11. Verify side-specific differences and moving headlamp clearance. |
 | F08L/R | Front lower A-arm reinforcements with three simplified captive bosses each | PET 801-05, pos. 4, 914 501 057 00. [PP337A](https://www.restoration-design.com/store/product/PP337A) shows the triangular pattern. Threads and welded joints are omitted. |
@@ -51,13 +51,14 @@ For each underbody distance, the solver uses the negative X solution of ΔX² = 
 
 ## Reproduce
 
-With the checked-in center file, run the FreeCAD command below to generate the native front document and module STEP. Use [the upper generator](upper.md) last to export the combined chassis. Rebuild the center first if its inputs change or if the center preview mesh is absent. See [the center instructions](README.md) for prerequisites.
+With the checked-in center file, run the FreeCAD command below to generate the native front document and module STEP. Use [the exterior generator](exterior.md) last to export the combined chassis. Rebuild the center first if its inputs change or if the center preview mesh is absent. See [the center instructions](README.md) for prerequisites.
 
 ```powershell
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/center.py
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/front.py
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/rear.py
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/upper.py
+& 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/exterior.py
 python scripts/preview.py front
 python scripts/preview.py underbody
 python scripts/preview.py chassis

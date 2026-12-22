@@ -50,5 +50,9 @@ Photograph each side with a scale in the same plane. Record at least two perpend
 | U01–06, U18 | Hood channel, intake bank, wiper holes, A-pillar profiles, windshield rake, bond ledge depths, h and i endpoints | | |
 | U07–13, U17 | Cap crown, bar and header gap f, roof diagonals x, rear glass o and p, latch axes, untrimmed sail profiles | | |
 | U14–16 | Arch centers relative to pivots, full bump and droop, inner section at five angles, lip and baffle profile by VIN | | |
+| E01–02 | US marker hole patterns, transverse shoulder and arch sections, lower trim holes, sail and tail closures, VIN and original part stamps | | |
+| E03–04 | Gap at six stations per door, hem stack, bare apertures, intrusion reinforcement, lock axis, seal seat and glass clearance | | |
+| E05–09 | Lid centerlines, transverse crowns, headlamp arc, inner frame depth, latch stack and hinge sweep at both sides | | |
+| E10–13 | Header and targa bar contact, corner heights with latches set, liner and side channel part numbers, seal compression and trunk stowage | | |
 
 For each accepted change, record the BOM ID, CAD revision, evidence file, signed deviation, fit result and unresolved discrepancies. Review structural work with a qualified body specialist before any repair.

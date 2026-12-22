@@ -21,7 +21,7 @@ The rear module uses the same centerline, front floor locating reference and nom
 | R09 L/R | Engine carrier brackets with side webs and mounting bores | PET 801-10, item 3. Record the actual mounting stack before adding the engine bar. |
 | R10, R11 L/R | Asymmetric engine shelves and seal channels | [PP319L](https://www.restoration-design.com/store/product/PP319L), [PP319R](https://www.restoration-design.com/store/product/PP319R) and [PP350](https://www.restoration-design.com/store/product/PP350). Supplier side labels and cross-references differ from PET. The register uses vehicle sides from PET and treats the shelf as a region of the assembly. |
 | R12 L/R | Tapered shock tower study with crown, opening and reinforcement | PET 801-10, item 15. Model extends the reinforcement into a provisional tower. Top seat inclination, underside relief and rail continuity need measurement. |
-| R13, R14 L/R | Trunk sides, gutters and engine side closures | PET 801-15, item 13. The 73-on US baffle entries are provisionally associated with GA. Verify the EC panel suffix. [U14–16](upper.md) extend the wheel tubs. Full outer quarters remain open. |
+| R13, R14 L/R | Trunk sides, gutters and engine side closures | PET 801-15, item 13. The 73-on US baffle entries are provisionally associated with GA. Verify the EC panel suffix. [U14–16](upper.md) extend the wheel tubs. See [E02](exterior.md) for the outer quarters. |
 | R15, R16 | Right battery pedestal, cutout, raised floor, folded tray lips and holes | PET 801-15, items 23 and 22. [PP317](https://www.restoration-design.com/store/product/PP317) and [PP316](https://www.restoration-design.com/store/product/PP316). Verify clamp location and clearance to the engine lid. |
 
 The [Martin Mid Engine 1972 restoration](https://www.martinmidengine.com/1972-porsche-914-17l) informed relative placement and sheet shapes only. The [2019 repair catalog](https://www.restoration-design.com/pdf/RestorationDesign-Catalogue.pdf#page=23) identifies photographed repair parts. No third-party photos are included.
@@ -36,7 +36,7 @@ Underbody c = 846 is a gauge-head distance with 182 mm projection per sheet 18.1
 
 ## Build order
 
-Use FreeCAD 1.1's Python for each generator, then a Python environment with the [preview dependencies](../scripts/requirements.txt) and Node for the tracker checks. Run from the repository root. The last generator reads the saved front, center and rear documents and exports the combined STEP and FreeCAD assembly. Each generator replaces its own outputs.
+Use FreeCAD 1.1's Python for each generator, then a Python environment with the [preview dependencies](../scripts/requirements.txt) and Node for the tracker checks. Run from the repository root. The last generator reads the saved front, center, rear and upper documents and exports the combined STEP and FreeCAD assembly. Each generator replaces its own outputs.
 
 ```powershell
 $fc = 'C:\Program Files\FreeCAD 1.1\bin\python.exe'
@@ -44,7 +44,8 @@ $fc = 'C:\Program Files\FreeCAD 1.1\bin\python.exe'
 & $fc cad/front.py
 & $fc cad/rear.py
 & $fc cad/upper.py
-foreach ($view in 'center','front','underbody','rear','consoles','seat','upper','cowl','targa','arches','chassis') { python scripts/preview.py $view }
+& $fc cad/exterior.py
+foreach ($view in 'center','front','underbody','rear','consoles','seat','upper','cowl','targa','arches','structure','exterior','door','lids','roof','open','chassis') { python scripts/preview.py $view }
 python scripts/tracker.py
 python scripts/verify.py
 ```

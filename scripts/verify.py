@@ -76,13 +76,32 @@ with zipfile.ZipFile(ROOT/"cad/upper.FCStd") as z:
         if a["key"].endswith("L"):
             mate=next(b for b in upper if b["key"]==a["key"][:-1]+"R")
             assert abs(a["volume_mm3"]-mate["volume_mm3"])<.02
+exterior=json.loads((ROOT/"cad/exterior-manifest.json").read_text())
+roof=[a for a in exterior if a["key"].startswith(("E10","E11","E12","E13"))]
+all_parts+=exterior
+assert len(exterior)==20 and len(roof)==6 and len({a["key"] for a in all_parts})==131
+def check_roof_group(tree,name):
+    path=f"./ObjectData/Object[@name='{name}']/Properties/Property[@name='Group']/LinkList/Link"
+    assert {a.get("value") for a in tree.findall(path)}=={a["key"] for a in roof}
+with zipfile.ZipFile(ROOT/"cad/exterior.FCStd") as z:
+    assert z.testzip() is None
+    tree=ElementTree.fromstring(z.read("Document.xml"))
+    names={a.get("name") for a in tree.findall("./Objects/Object")}
+    check_roof_group(tree,"RemovableRoof")
+    assert {"RemovableRoof","Wings","Doors","Lids"}<=names
+    for a in exterior:
+        assert a["key"] in names and a["volume_mm3"]>0
+        if a["key"].endswith("L"):
+            mate=next(b for b in exterior if b["key"]==a["key"][:-1]+"R")
+            assert abs(a["volume_mm3"]-mate["volume_mm3"])<.02
 with zipfile.ZipFile(ROOT/"cad/chassis.FCStd") as z:
     assert z.testzip() is None
     doc=ElementTree.fromstring(z.read("Document.xml"))
     names={o.get("name") for o in doc.findall("./Objects/Object") if o.get("type")=="Part::Feature"}
     assert names=={a["key"] for a in all_parts}
-for path,assembly in [("front",front),("rear",rear),("upper",upper),("chassis",all_parts)]:
+    check_roof_group(doc,"RemovableRoofModule")
+for path,assembly in [("front",front),("rear",rear),("upper",upper),("exterior",exterior),("roof",roof),("chassis",all_parts)]:
     body=(ROOT/"cad"/(path+".step")).read_text()
     for a in assembly:
         assert body.count(f"PRODUCT('{a['key']}  {a['name']}'")==1,(path,a["key"])
-print("Source, index, links, five native documents, 111 STEP products, mirror pairs and 22 front/rear/upper references passed.")
+print("Source, index, links, six native documents, 131 STEP products, mirror pairs and 22 front/rear/upper references passed.")

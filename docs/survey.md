@@ -1,0 +1,51 @@
+# 914 center structure · measurement record
+
+Copy this form for each reference car. Keep unredacted identifying photographs and complete serials private. Use mm. Blank cells mean unobserved. Do not populate measured columns with CAD estimates.
+
+| Record | Observation |
+|---|---|
+| Anonymous car ID, production month, market | |
+| Engine and gearbox codes, emissions package, options | |
+| Operator, independent reviewer and dates | |
+| Support condition, shell loading, doors and roof installed | |
+| Corrosion and prior repairs by zone | |
+| Instrument, calibration, uncertainty and temperature | |
+| Origin, plane fit, axis transform and residuals | |
+
+## Establish reference points
+
+Locate endpoints from workshop group 8, sheets 18.1-2/3 and 18.1-3/1. Record each point in the same measured coordinate frame. Independently check the diagonals. Never force an asymmetric or repaired car to match the model. Record the height of each recess and indicate whether the datum is a center, tangent, edge or surface.
+
+| Point | X | Y | Z | Repeat spread | Photograph or scan reference |
+|---|---:|---:|---:|---:|---|
+| Front left recess | | | | | |
+| Front right recess | | | | | |
+| Rear left recess | | | | | |
+| Rear right recess | | | | | |
+| Inner sill left, front / middle / rear | | | | | |
+| Inner sill right, front / middle / rear | | | | | |
+
+| Independent span | Manual nominal | First | Repeat | Deviation | Disposition |
+|---|---:|---:|---:|---:|---|
+| e · front pair | 1184 | | | | |
+| f · rear pair | 1272 | | | | |
+| d · front left to rear right | 1760 | | | | |
+| d · front right to rear left, symmetry check | 1760 | | | | |
+| u · inner walls, front / middle / rear | 1228 | | | | |
+
+## Component observations
+
+Photograph each side with a scale in the same plane. Record at least two perpendicular views. Keep a third measurement independent of the dimensions used to fit a photo. Record the source and uncertainty for each feature. Never infer material grade, sheet gauge, bend radius or a hidden flange from the silhouette alone.
+
+| Member | Required observations | Values and source | Reviewer |
+|---|---|---|---|
+| C01, C02 | Gauge away from seams, trim edges, overlap, drain centers, emboss heights, pedal pad | | |
+| C03 | Base and crown at three stations, access cutouts, cable tubes and tabs | | |
+| C04 | End stations, bridge rise, flange width, seat pivots and bracket pattern | | |
+| C05 | Firewall rake, tunnel opening, outlet centers, upper and lower seams | | |
+| C06, C07 | Box sections every 150 mm and at transitions, closing panels, heater openings | | |
+| C08, C09 | Handed offsets, tube section, engagement depth, doubler thickness and tie-in | | |
+| Front structure | Underbody a, b, g and h per the specified workshop procedure, tower and mount XYZ | | |
+| Rear structure | Underbody c per workshop setup, pivot axes, tower centers, mounts and console backing | | |
+
+For each accepted change, record the BOM ID, CAD revision, evidence file, signed deviation, fit result and unresolved discrepancies. Review structural work with a qualified body specialist before any repair.

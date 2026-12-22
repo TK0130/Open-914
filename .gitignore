@@ -1,0 +1,6 @@
+/reference-local/
+/build/
+__pycache__/
+*.FCBak
+*.FCStd[0-9]*
+*.pyc

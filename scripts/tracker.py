@@ -1,0 +1,91 @@
+"""Generate the offline tracker and GitHub summary. Python 3.10+, standard library only."""
+from pathlib import Path
+from collections import Counter,defaultdict
+import json, sys
+from extract import ROOT, GROUPS
+B = ROOT/"bom"
+def read(path):
+    return json.loads((ROOT/path).read_text(encoding="utf-8"))
+def emit(path, text):
+    f=ROOT/path
+    if "--check" in sys.argv:
+        assert f.read_text(encoding="utf-8")==text, f"Stale {path}. Run python scripts/tracker.py"
+    else:
+        f.write_text(text,encoding="utf-8",newline="\n")
+
+rows=[json.loads(line) for i in range(10) for line in (B/f"{i}.jsonl").read_text(encoding="utf-8").splitlines()]
+plates=read("bom/plates.json")
+progress=read("bom/progress.json")
+manifest=read("cad/manifest.json")
+supp=read("bom/supplement.json")
+idmap={r["id"]:r for r in rows}
+assert len(idmap)==len(rows) and len(plates)==138
+assert set(plates)==set(r["plate"] for r in rows)
+assert sum(bool(r["number"])+len(r.get("finishes",[])) for r in rows)==6415
+assert all(r["scope"] in ("EC","GA","EC+GA","review","outside") for r in rows)
+assert all(r["name"] for r in rows)
+assert {r["id"] for r in rows if not r["qty"]}=={"P089-02","P376-25"}
+assert all(r["scope"]=="outside" for r in rows if r["plate"] in ("802-05","802-10","304-00"))
+assert idmap["P297-53"]["scope"]=="EC+GA"
+assert idmap["P291-14"]["number"]=="914 501 062 13"
+assert all((ROOT/"cad"/f).stat().st_size>10000 for f in ["center.step","center.FCStd"])
+assert len(set(obj["key"] for obj in manifest))==len(manifest)
+byid=defaultdict(list)
+for obj in manifest:
+    assert obj["row"] in idmap and idmap[obj["row"]]["scope"]!="outside"
+    byid[obj["row"]].append(obj)
+for k,parts in byid.items():
+    progress.setdefault(k,dict(state="Study",path="cad/center.step",
+        note=" | ".join(a["key"]+" "+a["name"]+" · "+a["reference"] for a in parts)))
+for k,v in progress.items():
+    assert k in idmap and (ROOT/v["path"]).exists()
+    assert v["state"] in ("Study","CAD on file","Listed externally","Measured","Verified","In progress","Reference")
+    assert v["note"].strip()
+    if v["state"]=="Verified":assert v.get("evidence") and (ROOT/v["evidence"]).is_file()
+items=[]
+for r in rows:
+    key=r["id"]
+    a=progress.get(key,{})
+    finishes=" ".join(f"{n} {v} (p.{j})" for n,v,j in r.get("finishes",[]))
+    items.append([key,r["plate"],r["pos"],r["number"],r["name"],r["qty"] or "—",r["scope"],
+                  a.get("state","Unmodeled"),r["remark"],r["model"],r["detail"],a.get("path",""),
+                  a.get("note",""),r["basis"],finishes,r["kind"]])
+links={"S13":"Stock parts/Mechanical/Interior/Seats/Driver Seat/3Dscans/3D Scans.md",
+       "S14":"Stock parts/Mechanical/Climate/readme.md","S15":"Stock parts/Mechanical/Interior/Visors/readme.md",
+       "S16":"Accessories/Covers and plugs/readme.md"}
+for k,plate,name,qty,ref,member,note in supp:
+    assert plate in plates
+    if member: assert member in [a["key"] for a in manifest]
+    link="cad/center.step" if member else links.get(k,"")
+    if link:assert (ROOT/link).exists()
+    items.append([k,plate,"","",name,qty,"supplement","Study" if member else "Reference" if link else "Unmodeled",
+                  ref,"","",link,(member+" "+note).strip(),"planning estimate","","supplement"])
+assert len({a[0] for a in items})==len(items)
+def dump(obj):
+    return json.dumps(obj,ensure_ascii=False,separators=(",",":")).replace("</",r"<\/")
+payload="const groups="+dump(GROUPS)+", plates="+dump(plates)+", records=[\n"+",\n".join(map(dump,items))+"\n];"
+template=(ROOT/"scripts/tracker.html").read_text(encoding="utf-8")
+emit("BOM.html",template.replace("/*DATA*/",payload))
+active=[a for a in items if a[6] not in ("supplement","outside")]
+c=Counter(a[6] for a in items)
+summary=["# 1974 US 914-4 · modeling register","",
+    "Open [BOM.html](../BOM.html) from a local checkout to search numbers, model codes, plates and CAD status. Expand a row to see notes and its catalog page. This file is generated. See [the workflow](../docs/method.md) for edits.","",
+    f"**{len(active):,} working lines** cover {len(set(a[3] for a in active if a[3])):,} distinct nonblank catalog numbers. {sum(not a[3] for a in active)} lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.","",
+    "| PET group | EC only | GA only | Both indicated | Review | Working lines | Outside |",
+    "|---|---:|---:|---:|---:|---:|---:|"]
+for i,title in enumerate(GROUPS):
+    g=Counter(a[6] for a in items if a[1][0]==str(i) and a[6]!="supplement")
+    summary.append(f"| [{i} · {title}]({i}.jsonl) | {g['EC']} | {g['GA']} | {g['EC+GA']} | {g['review']} | {sum(g.values())-g['outside']} | {g['outside']} |")
+summary.extend([f"| **Total** | **{c['EC']}** | **{c['GA']}** | **{c['EC+GA']}** | **{c['review']}** | **{len(active)}** | **{c['outside']}** |","",
+    "EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.","","## Work on file","",
+    "| Row | Catalog number | Part or reference | State |","|---|---|---|---|"])
+for k,v in sorted(progress.items()):
+    summary.append(f"| {k} | {idmap[k]['number']} | [{v['note'].replace('|',' / ')}](../{v['path'].replace(' ','%20')}) | {v['state']} |")
+summary+=["","## Illustration checklist","","The page links point to the first table page for each illustration in the US catalog. For the drawing, go back one page.","","| Plate | Page | Subject | Working lines | Outside |","|---|---:|---|---:|---:|"]
+for key,title in plates.items():
+    local=[r for r in rows if r["plate"]==key]
+    pg=int(local[0]["id"][1:4])
+    n=sum(r["scope"]=="outside" for r in local)
+    summary.append(f"| {key} | [{pg}](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page={pg}) | {title} | {len(local)-n} | {n} |")
+emit("bom/README.md","\n".join(summary)+"\n")
+print(c,Counter(r[7] for r in active),len(active),"working lines")

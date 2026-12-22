@@ -7,7 +7,7 @@ h1{font-size:clamp(24px,3.4vw,38px);margin:5px 0;letter-spacing:-1px}small,code,
 .stats{gap:0;padding:22px 0 17px}.stats div{padding:0 33px;border-left:1px solid #cad8de}.stats div:first-child{padding-left:0;border:none}b.count{font-size:27px;display:block;font-weight:600}
 .controls{gap:12px;background:#fff;padding:17px;border:1px solid #d8e0e4;border-radius:7px;align-items:end}label{display:flex;flex-direction:column;font-size:13px;font-weight:600;gap:5px;flex:1}label:first-child{flex:2}button,input,select{font:inherit;color:inherit;border-radius:4px;border:1px solid #bccbd2;background:white;padding:10px;font-size:14px;height:42px;max-width:100%}select,input{font-weight:400}button{cursor:pointer;font-weight:600}button:hover{background:#e8f5f1}button:disabled{opacity:.4}.foot{margin:16px 0}.foot button{padding:4px 14px;height:35px}.notice{font-size:14px;color:#455e6e;margin:0 0 18px}.table{overflow:auto;background:white;border:1px solid #d8e0e4;border-radius:6px;margin-bottom:28px}table{border-collapse:collapse;width:100%;text-align:left;min-width:940px}th,td{padding:11px 13px;border-bottom:1px solid #e0e7ec}th{background:#e3edef;font-size:13px;white-space:nowrap}tr.item:hover{background:#f5fafb}td:nth-child(2),td:last-child{white-space:nowrap}td button{height:auto;padding:0;border:none;background:none;color:#0f6266;text-align:left}.tag{font-size:13px;background:#ecf1f3;color:#476170;padding:4px 8px;border-radius:5px}.study{background:#fff0d9;color:#84481a}.other{background:#d8efea;color:#12554e}.detail{background:#eef5f5;overflow-wrap:anywhere}.detail td{white-space:normal;line-height:1.75}.detail a{display:inline-block;margin-right:20px;font-weight:600}footer{padding-bottom:26px} @media(max-width:800px){.stats div{padding:0 12px}.stats{row-gap:12px}.controls label{min-width:145px}.stats div:first-child{padding-left:12px}.stats div{min-width:45%}nav{gap:12px}}
 </style>
-<header><div><div><div class="eyebrow">OPEN / 914 &nbsp; · &nbsp; 1974 US</div><h1>Parts &amp; CAD register</h1></div><nav><a href="docs/center.png">Chassis preview</a><a href="cad/center.FCStd">FreeCAD</a><a href="cad/center.step">STEP</a><a href="Stock%20parts/KAT570_USA_914_76_KATALOG.pdf">US catalog</a></nav></div></header>
+<header><div><div><div class="eyebrow">OPEN / 914 &nbsp; · &nbsp; 1974 US</div><h1>Parts &amp; CAD register</h1></div><nav><a href="docs/chassis.png">Chassis preview</a><a href="cad/front.FCStd">Front CAD</a><a href="cad/center.FCStd">Center CAD</a><a href="cad/chassis.step">Combined STEP</a><a href="Stock%20parts/KAT570_USA_914_76_KATALOG.pdf">US catalog</a></nav></div></header>
 <main><div class="stats" id="stats"></div>
 <p class="notice">EC 1.8 L and GA 2.0 L are preliminary catalog matches. “Review” keeps unmarked parts in both searches. Quantities apply to each listed position, including alternatives. No chassis study is approved for fabrication or lifting.</p>
 <div class="controls">
@@ -4288,9 +4288,9 @@ const groups=["Tools & labels","Engine","Fuel, exhaust & heat","Clutch & transax
 ["P289-03","801-00","-","914 501 004 12","Body in white","1","outside","Unmodeled","75-","","Not for (USA), (J)","","","market or model","","line"],
 ["P289-06","801-00","-","914 501 779 13","Body in white","1","outside","Unmodeled","75- (J) (USA)","914-1,8V/2,0","","","","year","","line"],
 ["P291-03","801-05","1","914 501 937 11","Floorpan","1","review","Study","","","","cad/center.step","C01 Front cabin pan · PP344 | C02 Rear cabin pan · PP345","no specific engine","","line"],
-["P291-04","801-05","2","914 501 938 11","Floorpan","1","review","Unmodeled","","","Front part","","","no specific engine","","line"],
-["P291-06","801-05","3","914 501 059 00","Mounting","2","review","Unmodeled","","","for Cross tube Front axle","","","no specific engine","","line"],
-["P291-10","801-05","4","914 501 057 00","Reinforcement","2","review","Unmodeled","/V","","for Axle mounting","","","no specific engine","","line"],
+["P291-04","801-05","2","914 501 938 11","Floorpan","1","review","Study","","","Front part","cad/front.step","F01 Front pan and raised rack shelf · 801-05/2 + RD PP337 repair region","no specific engine","","line"],
+["P291-06","801-05","3","914 501 059 00","Mounting","2","review","Study","","","for Cross tube Front axle","cad/front.step","F10L Cross-tube seat insert L · 801-05/3, interface proxy | F10R Cross-tube seat insert R · 801-05/3, interface proxy","no specific engine","","line"],
+["P291-10","801-05","4","914 501 057 00","Reinforcement","2","review","Study","/V","","for Axle mounting","cad/front.step","F08L A-arm front reinforcement L · RD PP337A, simplified bosses | F08R A-arm front reinforcement R · RD PP337A, simplified bosses","no specific engine","","line"],
 ["P291-13","801-05","5","914 501 531 10","Towing lug","1","review","Unmodeled","/V","","","","","no specific engine","","line"],
 ["P291-14","801-05","6","914 501 062 13","Tunnel","1","review","Study","","","","cad/center.step","C03 Center tunnel · PET 801-05 / 6","no specific engine","","line"],
 ["P291-15","801-05","7","914 501 643 10","Connecting piece","1","review","Unmodeled","","","","","","no specific engine","","line"],
@@ -4301,8 +4301,8 @@ const groups=["Tools & labels","Engine","Fuel, exhaust & heat","Clutch & transax
 ["P291-25","801-05","10/1","914 507 011 10","Separator","1","outside","Unmodeled","/L 75-","914-1,8/2,0","for Wheel housing Cross panel Front","","","year","","line"],
 ["P291-30","801-05","10","914 501 116 10","Separator","1","review","Unmodeled","/R","","for Wheel housing Cross panel Front","","","no specific engine","","line"],
 ["P291-35","801-05","10/1","914 507 012 10","Separator","1","outside","Unmodeled","/R 75-","914-1,8/2,0","for Wheel housing Cross panel Front","","","year","","line"],
-["P291-40","801-05","11","914 501 164 10","Mounting","1","review","Unmodeled","/H /L","","for Axle mounting","","","no specific engine","","line"],
-["P291-43","801-05","(11)","","Mounting","1","review","Unmodeled","/H /R","","for Axle mounting","","","no specific engine","","line"],
+["P291-40","801-05","11","914 501 164 10","Mounting","1","review","Study","/H /L","","for Axle mounting","cad/front.step","F09L Cross-tube mounting saddle L · PP335C form, right ID unresolved","no specific engine","","line"],
+["P291-43","801-05","(11)","","Mounting","1","review","Study","/H /R","","for Axle mounting","cad/front.step","F09R Cross-tube mounting saddle R · PP335C form, right ID unresolved","no specific engine","","line"],
 ["P291-46","801-05","12","914 559 247 10","Lid","1","review","Unmodeled","","","","","","no specific engine","","line"],
 ["P291-47","801-05","13","914 559 243 10","Stopper","1","outside","Unmodeled","-73","914-4/1,7 914-2,0","for Oil hose And Water drain sleeve","","","year","","line"],
 ["P291-52","801-05","13","","Stopper","2","outside","Unmodeled","-73","914-6","for Oil hose And Water drain sleeve","","","year","","line"],
@@ -4356,15 +4356,15 @@ const groups=["Tools & labels","Engine","Fuel, exhaust & heat","Clutch & transax
 ["P297-02","801-15","1","914 501 901 10","Body front section","1","outside","Unmodeled","/V -71","914-6/4","","","","year","","line"],
 ["P297-03","801-15","1","914 501 901 11","Body front section","1","review","Unmodeled","/V 72-74","","","","","no specific engine","","line"],
 ["P297-04","801-15","1","914 501 901 13","Body front section","1","outside","Unmodeled","75-","914-1,8/2,0","","","","year","","line"],
-["P297-05","801-15","2","914 501 033 10","Wheel housing","1","review","Unmodeled","/L /V","","","","","no specific engine","","line"],
-["P297-06","801-15","(2)","914 501 034 10","Wheel housing","1","review","Unmodeled","/R /V","","","","","no specific engine","","line"],
-["P297-07","801-15","(3)","914 502 031 12","Cross panel","1","review","Unmodeled","/V -74","","","","","no specific engine","","line"],
+["P297-05","801-15","2","914 501 033 10","Wheel housing","1","review","Study","/L /V","","","cad/front.step","F05L Front wheelhouse L · 801-15/2 integrated cheek, arch and wing rail | F06L Upper strut seat L · Part of wheelhouse, slot pattern provisional","no specific engine","","line"],
+["P297-06","801-15","(2)","914 501 034 10","Wheel housing","1","review","Study","/R /V","","","cad/front.step","F05R Front wheelhouse R · 801-15/2 integrated cheek, arch and wing rail | F06R Upper strut seat R · Part of wheelhouse, slot pattern provisional","no specific engine","","line"],
+["P297-07","801-15","(3)","914 502 031 12","Cross panel","1","review","Study","/V -74","","","cad/front.step","F03 Front closing panel · 801-15/3, through MY74","no specific engine","","line"],
 ["P297-08","801-15","(3)","914 502 031 13","Cross panel","1","outside","Unmodeled","/V 75-","914-1,8/2,0","POS. 3 See technical information NR 13. GR 8","","","year","","line"],
 ["P297-12","801-15","3/1","914 502 919 10","Spacer","2","EC+GA","Unmodeled","","914-1,7/1,8 914-2,0","for Cross panel 914.502.031.12","","","model","","line"],
-["P297-16","801-15","4","914 501 051 10","Cross panel","1","review","Unmodeled","-74","","for Shock absorber Front","","","no specific engine","","line"],
+["P297-16","801-15","4","914 501 051 10","Cross panel","1","review","Study","-74","","for Shock absorber Front","cad/front.step","F04 Strut bulkhead and top return · 801-15/4, through MY74","no specific engine","","line"],
 ["P297-20","801-15","(4)","914 501 051 11","Cross panel","1","outside","Unmodeled","75-","914-1,8V/1,8 914-2,0","for Shock absorber Front","","","year","","line"],
-["P297-24","801-15","(5)","914 502 041 11","Headlamp casing","1","review","Unmodeled","/L","","for Pop-up headlight","","","no specific engine","","line"],
-["P297-27","801-15","(5)","914 502 042 11","Cover plate","1","review","Unmodeled","/R","","for Pop-up headlight","","","no specific engine","","line"],
+["P297-24","801-15","(5)","914 502 041 11","Headlamp casing","1","review","Study","/L","","for Pop-up headlight","cad/front.step","F07L Headlamp pocket L · 801-15/5, envelope only","no specific engine","","line"],
+["P297-27","801-15","(5)","914 502 042 11","Cover plate","1","review","Study","/R","","for Pop-up headlight","cad/front.step","F07R Headlamp pocket R · 801-15/5, envelope only","no specific engine","","line"],
 ["P297-30","801-15","6","914 502 429 10","Water drain tube","2","review","Unmodeled","","","for Pop-up headlight","","","no specific engine","","line"],
 ["P297-33","801-15","6","914 502 429 11","Water drain tube","2","review","Unmodeled","","","for Water drain tube","","","no specific engine","","line"],
 ["P297-36","801-15","7","914 501 903 10","Hinge pillar","1","review","Unmodeled","/L","","","","","no specific engine","","line"],
@@ -6750,7 +6750,8 @@ const groups=["Tools & labels","Engine","Fuel, exhaust & heat","Clutch & transax
 ["S20","201-10","","","Fuel and vapor line routing","TBD","supplement","Unmodeled","Vehicle survey","","","","Capture grommets, hose transitions and pump configuration. Check emissions label.","planning estimate","","supplement"],
 ["S21","601-05","","","Road and spare tires","5","supplement","Unmodeled","Vehicle survey","","","","Planning count includes spare. Capture sidewall data and wheel option.","planning estimate","","supplement"],
 ["S22","803-10","","","Rear trunk repair section","1","supplement","Unmodeled","PP335","","","","Partial repair region. Compare with US rear floor variant before CAD.","planning estimate","","supplement"],
-["S23","801-05","","","Front trunk repair section","1","supplement","Unmodeled","PP337","","","","Measure spare wheel recess, tow hook and front suspension reinforcement interfaces.","planning estimate","","supplement"]
+["S23","801-05","","","Front trunk repair section","1","supplement","Study","PP337","","","cad/front.step","F01 Front region only. Confirm interface with the center floor and nose. Tow hook pending.","planning estimate","","supplement"],
+["S24","801-05","","","Spare wheel hold-down bridge","1","supplement","Study","PP337H","","","cad/front.step","F02 Estimate from repair part photo. Verify thread and center height.","planning estimate","","supplement"]
 ];
 const $=id=>document.getElementById(id),esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const norm=v=>v.toLowerCase().replace(/[\s.,/-]/g,'');

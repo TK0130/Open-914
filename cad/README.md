@@ -1,5 +1,7 @@
 # Center tub · R01
 
+[Front structure and mount references · R02](front.md) · [Combined STEP](chassis.step)
+
 ![Oblique view of the 13 solid center assembly](../docs/center.png)
 
 [Native FreeCAD model](center.FCStd) · [STEP assembly](center.step) · [Part mapping](manifest.json) · [Dimension inputs](dimensions.json)
@@ -52,4 +54,4 @@ The preview script requires NumPy and Pillow. The first command regenerates the 
 
 ## Measurement handoff
 
-Use [the survey form](../docs/survey.md) on an intact reference shell before refining geometry. Establish a datum transform from independent observations. Identify corrosion, previous repairs and asymmetry before accepting any measurements. Next, close the forward wheelhouse interfaces and trailing-arm console positions. Keep structural checks independent of the modeled geometry.
+Use [the survey form](../docs/survey.md) on an intact reference shell before refining geometry. Establish a datum transform from independent observations. Identify corrosion, previous repairs and asymmetry before accepting any measurements. The [front module](front.md) now includes wheelhouse studies. Confirm the front seams and trailing-arm console positions on a reference car. Keep structural checks independent of the modeled geometry.

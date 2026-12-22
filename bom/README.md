@@ -25,10 +25,21 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | Row | Catalog number | Part or reference | State |
 |---|---|---|---|
 | P291-03 | 914 501 937 11 | [C01 Front cabin pan · PP344  /  C02 Rear cabin pan · PP345](../cad/center.step) | Study |
+| P291-04 | 914 501 938 11 | [F01 Front pan and raised rack shelf · 801-05/2 + RD PP337 repair region](../cad/front.step) | Study |
+| P291-06 | 914 501 059 00 | [F10L Cross-tube seat insert L · 801-05/3, interface proxy  /  F10R Cross-tube seat insert R · 801-05/3, interface proxy](../cad/front.step) | Study |
+| P291-10 | 914 501 057 00 | [F08L A-arm front reinforcement L · RD PP337A, simplified bosses  /  F08R A-arm front reinforcement R · RD PP337A, simplified bosses](../cad/front.step) | Study |
 | P291-14 | 914 501 062 13 | [C03 Center tunnel · PET 801-05 / 6](../cad/center.step) | Study |
 | P291-16 | 914 501 109 10 | [C04 Seat crossmember · PP355](../cad/center.step) | Study |
+| P291-40 | 914 501 164 10 | [F09L Cross-tube mounting saddle L · PP335C form, right ID unresolved](../cad/front.step) | Study |
+| P291-43 |  | [F09R Cross-tube mounting saddle R · PP335C form, right ID unresolved](../cad/front.step) | Study |
 | P294-03 | 914 501 435 10 | [C06L Inner longitudinal L · PP352L / cabin section](../cad/center.step) | Study |
 | P294-11 | 914 501 436 12 | [C06R Inner longitudinal R · PP352R / cabin section](../cad/center.step) | Study |
+| P297-05 | 914 501 033 10 | [F05L Front wheelhouse L · 801-15/2 integrated cheek, arch and wing rail  /  F06L Upper strut seat L · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
+| P297-06 | 914 501 034 10 | [F05R Front wheelhouse R · 801-15/2 integrated cheek, arch and wing rail  /  F06R Upper strut seat R · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
+| P297-07 | 914 502 031 12 | [F03 Front closing panel · 801-15/3, through MY74](../cad/front.step) | Study |
+| P297-16 | 914 501 051 10 | [F04 Strut bulkhead and top return · 801-15/4, through MY74](../cad/front.step) | Study |
+| P297-24 | 914 502 041 11 | [F07L Headlamp pocket L · 801-15/5, envelope only](../cad/front.step) | Study |
+| P297-27 | 914 502 042 11 | [F07R Headlamp pocket R · 801-15/5, envelope only](../cad/front.step) | Study |
 | P297-53 | 914 501 119 14 | [C05 Lower engine firewall · PP326](../cad/center.step) | Study |
 | P298-36 | 914 501 013 10 | [C07L Sill closure L · PP301L](../cad/center.step) | Study |
 | P298-38 | 914 501 014 10 | [C07R Sill closure R · PP301R](../cad/center.step) | Study |

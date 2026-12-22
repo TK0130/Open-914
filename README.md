@@ -4,11 +4,17 @@
 
 Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.
 
-[FreeCAD center assembly](cad/center.FCStd) · [Named STEP](cad/center.step) · [Dimensions and sources](cad/README.md) · [Modeling plan and contribution workflow](docs/method.md) · [Measurement record](docs/survey.md)
+### R02 · Front and center body
 
-![Center floor, tunnel, crossmember, lower firewall and longitudinal members](docs/center.png)
+[Combined STEP · 29 solids](cad/chassis.step) · [Front module · FreeCAD](cad/front.FCStd) · [Front module · STEP](cad/front.step) · [Suspension references and underside](cad/front.md)
 
-**R01 is a partial, estimated chassis study.** It is unsuitable for fabrication, lifting or alignment. The register includes unavailable and unmodeled parts. The availability notes below apply to the original project listings.
+![Front trunk, wheelhouses, upper strut seats and center tub](docs/chassis.png)
+
+The new front module adds 16 named solids. The front pan, headlamp pockets, bulkhead and wheelhouses share the coordinate system of the center floor. The rear shell, cowl and moving suspension parts are still open.
+
+[Center module · FreeCAD](cad/center.FCStd) · [Center module · STEP](cad/center.step) · [Center dimensions](cad/README.md) · [Modeling plan](docs/method.md) · [Measurement record](docs/survey.md)
+
+**The assemblies are estimated studies.** They are unsuitable for fabrication, lifting, drilling or alignment. The nominal inspection spans alone cannot locate suspension pickups. The register includes unavailable and unmodeled parts. The availability notes below apply to the original project listings.
 
 ## Original project notes
 

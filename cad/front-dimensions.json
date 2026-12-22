@@ -1,0 +1,28 @@
+{
+  "units": "mm",
+  "workshop": {
+    "body_a_fender_gap": 1277,
+    "body_b_headlamp_gap": 776,
+    "body_c_rear_opening": 1380,
+    "body_d_front_length": 1074,
+    "body_e_diagonal_check_only": 1724,
+    "underbody_a_to_bolt_head": 895,
+    "underbody_a_projection": 104,
+    "underbody_b_to_cross_tube": 473,
+    "underbody_g_unassigned": 590,
+    "underbody_h_cross_tube_span": 726
+  },
+  "study": {
+    "panel": 1.2, "mount_plate": 2.2,
+    "nose_x": -1210, "floor_z": 46, "shelf_z": 158,
+    "ramp_start_x": -650, "ramp_end_x": -545, "shelf_end_x": -310,
+    "well_center_x": -942, "well_radius": 111, "well_depth": 17,
+    "arch_x": -510, "arch_z": 88, "arch_radius": 430, "arch_flat_drop": 42,
+    "tower_x": -441, "tower_y": 532, "tower_z": 557,
+    "tower_outer_radius": 90, "top_opening_radius": 41,
+    "headlight_back_x": -962, "nose_height": 360,
+    "partition_base_x": -534, "partition_top_x": -447,
+    "front_outer_y": 354, "front_mount_drop": 23,
+    "cross_mount_drop": 43
+  }
+}

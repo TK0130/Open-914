@@ -21,5 +21,6 @@
   ["S20","201-10","Fuel and vapor line routing","TBD","Vehicle survey","","Capture grommets, hose transitions and pump configuration. Check emissions label."],
   ["S21","601-05","Road and spare tires","5","Vehicle survey","","Planning count includes spare. Capture sidewall data and wheel option."],
   ["S22","803-10","Rear trunk repair section","1","PP335","","Partial repair region. Compare with US rear floor variant before CAD."],
-  ["S23","801-05","Front trunk repair section","1","PP337","","Measure spare wheel recess, tow hook and front suspension reinforcement interfaces."]
+  ["S23","801-05","Front trunk repair section","1","PP337","F01","Front region only. Confirm interface with the center floor and nose. Tow hook pending."],
+  ["S24","801-05","Spare wheel hold-down bridge","1","PP337H","F02","Estimate from repair part photo. Verify thread and center height."]
 ]

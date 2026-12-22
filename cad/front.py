@@ -1,4 +1,4 @@
-"""Open-914 R02. Generate front module and registered center + front assembly in FreeCAD."""
+"""Open-914 R04. Generate front module and registered center + front assembly in FreeCAD."""
 import json, math, itertools
 from pathlib import Path
 import FreeCAD as App
@@ -28,7 +28,7 @@ cx,cz,R=p["arch_x"],p["arch_z"],p["arch_radius"]
 tx,ty,tz,tr=p["tower_x"],p["tower_y"],p["tower_z"],p["tower_outer_radius"]
 top=p["nose_height"]
 doc=App.newDocument("FrontBody")
-doc.Label="Open-914 | R02 | front structure study"
+doc.Label="Open-914 | R04 | front structure study"
 def group(key,name):
     a=doc.addObject("App::DocumentObjectGroup",key)
     a.Label=name
@@ -45,7 +45,7 @@ def put(folder,key,name,row,ref,shape,col):
     a.Shape=shape
     a.Label=key+"  "+name
     for field,val in dict(Tracker=row,Reference=ref,Maturity="Study only / not measured",
-                          Revision="R02",SourceFile="cad/front.py").items():
+                          Revision="R04",SourceFile="cad/front.py").items():
         a.addProperty("App::PropertyString",field,"Open914")
         setattr(a,field,val)
     folder.addObject(a)
@@ -133,6 +133,23 @@ profile=[(-85,0),(-56,0),(-35,27),(35,27),(56,0),(85,0),(85,g),(57,g),
 br=prism([(well-24,y,z+dz) for y,dz in profile],48*X)
 br=br.fuse(cyl(well,0,z+16,11,11)).cut(cyl(well,0,z+12,5,24))
 put(trunk,"F02","Spare wheel hold-down bridge","S24","RD PP337H",br,"#e49a45")
+# Underside tow point. The saddle and the two-eyed plate are separate catalog items.
+z0=deck-t
+xc=nose+58
+saddle=rounded(xc-56,-38,z0-3,112,76,3,9)
+for k in [-1,1]:
+    saddle=saddle.fuse(prism([(xc+x,y,z0+z) for x,y,z in
+        [(-49,2.5*k,-3),(49,2.5*k,-3),(28,2.5*k,-19),(-31,2.5*k,-19)]],Y*(k*2)))
+    for xx in [xc-36,xc+36]:
+        saddle=saddle.cut(cyl(xx,k*25,z0-5,4,8))
+put(trunk,"F11","Tow lug saddle","P292-07","801-05/21 through MY74",saddle,"#8c5e46")
+lug=prism([(xc+x,-2.5,z0+z) for x,z in [(-48,-3),(48,-3),(33,-78),(-33,-78)]],5*Y)
+lug=lug.fuse(cyl(xc,-2.5,z0-78,33,5,Y))
+lug=lug.cut(cyl(xc,-5,z0-78,22,10,Y)).cut(cyl(xc,-5,z0-30,13,10,Y))
+for sign in [-1,1]:
+    lip=cyl(xc,sign*2.5,z0-78,25,2,sign*Y)
+    lug=lug.fuse(lip.cut(cyl(xc,-6,z0-78,22,12,Y)))
+put(trunk,"F12","Front towing lug","P291-13","PP337D two apertures",lug,"#dca25e")
 # Front closing panel, return at the upper edge and central latch relief.
 face=prism([(nose-t,-outer,deck-t),(nose,-outer,deck-t),(nose,-outer,top-t),
             (nose+16,-outer,top-t),(nose+16,-outer,top),(nose-t,-outer,top)],2*outer*Y)
@@ -185,6 +202,13 @@ for hand,k in [("L",-1),("R",1)]:
     outerwall=prism([(x,outer,z) for x,z in edge],Y*t).cut(underside)
     outerwall=outerwall.cut(cyl(-169,outer-2,446,31,8,Y))
     outerwall=outerwall.cut(cyl(-169,outer-2,365,20,8,Y))
+    # Folded fender ledge following the sloping upper edge of the wheelhouse.
+    ledge=edge[4:]
+    flange=prism([(x,outer+t,z) for x,z in ledge]+
+                 [(x,outer+t,z-t) for x,z in reversed(ledge)],Y*17)
+    for xx in [-1146,-1016,-886,-756,-626,-496,-366,-236,-131]:
+        flange=flange.cut(cyl(xx,outer+10,310,3.1,290))
+    outerwall=outerwall.fuse(flange)
     skin=inner.fuse(arch).fuse(outerwall)
     pair(arches,"F05","Front wheelhouse",wheel,"801-15/2 integrated cheek, arch and wing rail",skin,"#618eaa")
     # A hollow, drafted cup sits on the flat landing with an open underside.
@@ -197,6 +221,10 @@ for hand,k in [("L",-1),("R",1)]:
         slot=rounded(tx+57,ty-16,tz-8,12,32,16,5.9)
         slot.rotate(v(tx,ty,0),Z,angle)
         cup=cup.cut(slot)
+    # Rolled opening and lower landing rim, kept clear of the three slots.
+    inside=p["top_opening_radius"]
+    cup=cup.fuse(cyl(tx,ty,tz,inside+4,4).cut(cyl(tx,ty,tz-1,inside,6)))
+    cup=cup.fuse(cyl(tx,ty,base,tr+16,g).cut(cyl(tx,ty,base-1,tr+14,g+2)))
     pair(arches,"F06","Upper strut seat",wheel,"Part of wheelhouse, slot pattern provisional",cup,"#d88a3b")
     # Lamp box open at top. Inboard walls referenced to body b.
     x0=nose+16
@@ -210,7 +238,14 @@ for hand,k in [("L",-1),("R",1)]:
     tray=tray.cut(cyl(back-5,538,268,47,12,X))
     # Upper return on the back of the formed bucket.
     tray=tray.fuse(box(back-t,lamp,top,t,outer-lamp,t))
-    pair(trunk,"F07","Headlamp pocket",["P297-24","P297-27"],"801-15/5, envelope only",tray,"#6a9eac")
+    # Raised rim on the lamp wiring opening and two rainwater drains.
+    tray=tray.fuse(cyl(-1064,536,floor_z+t,36,5).cut(cyl(-1064,536,floor_z,33,9)))
+    for yy in [446,604]:
+        tray=tray.cut(cyl(-1151,yy,floor_z-3,6,8))
+    tray=tray.fuse(box(x0,lamp,top,back-x0-t,13,t))
+    for xx in [x0+36,back-36]:
+        tray=tray.cut(cyl(xx,lamp+7,top-3,2.7,8))
+    pair(trunk,"F07","Headlamp pocket",["P297-24","P297-27"],"801-15/5, estimated piercing and rim",tray,"#6a9eac")
     # Formed triangular plate and simplified captive bosses, following the PP337A photo.
     tri=[(-89,-43),(-37,-104),(18,-104),(29,-93),(29,18),(16,27),(-34,27),(-89,-29)]
     basez=deck-t
@@ -276,4 +311,4 @@ assert all(read.getObject(a["key"]).Shape.isValid() for a in manifest)
 for data,path in [(manifest,"front-manifest.json"),(spans,"front-checks.json")]:
     (HERE/path).write_text(json.dumps(data,indent=2)+"\n",newline="\n")
 (TMP/"front-mesh.json").write_text(json.dumps(meshes))
-print("R02 done",len(parts),len(spans))
+print("R04 done",len(parts),len(spans))

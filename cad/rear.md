@@ -1,6 +1,6 @@
-# R03 · Rear structure
+# R04 · Rear structure
 
-[Rear FreeCAD document](rear.FCStd) · [Rear STEP](rear.step) · [Complete chassis study](chassis.step) · [Member map](rear-manifest.json) · [Dimensions](rear-dimensions.json) · [Check endpoints](rear-checks.json)
+[Rear FreeCAD document](rear.FCStd) · [Rear STEP](rear.step) · [Combined STEP](chassis.step) · [Combined native file](chassis.FCStd) · [Hinge cups, hardware and formed details](detail.md) · [Member map](rear-manifest.json) · [Dimensions](rear-dimensions.json) · [Check endpoints](rear-checks.json)
 
 ![Rear trunk and engine compartment](../docs/rear.png)
 
@@ -36,14 +36,14 @@ Underbody c = 846 is a gauge-head distance with 182 mm projection per sheet 18.1
 
 ## Build order
 
-Use FreeCAD 1.1's Python for each generator, then a Python environment with the [preview dependencies](../scripts/requirements.txt) and Node for the tracker checks. Run from the repository root. The last generator reads the saved front and center documents and exports the combined STEP. Each generator replaces its own outputs.
+Use FreeCAD 1.1's Python for each generator, then a Python environment with the [preview dependencies](../scripts/requirements.txt) and Node for the tracker checks. Run from the repository root. The last generator reads the saved front and center documents and exports the combined STEP and FreeCAD assembly. Each generator replaces its own outputs.
 
 ```powershell
 $fc = 'C:\Program Files\FreeCAD 1.1\bin\python.exe'
 & $fc cad/center.py
 & $fc cad/front.py
 & $fc cad/rear.py
-foreach ($view in 'center','front','underbody','rear','consoles','chassis') { python scripts/preview.py $view }
+foreach ($view in 'center','front','underbody','rear','consoles','seat','chassis') { python scripts/preview.py $view }
 python scripts/tracker.py
 python scripts/verify.py
 ```

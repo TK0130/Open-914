@@ -3,6 +3,7 @@ from pathlib import Path
 import math, json, itertools
 import FreeCAD as App
 import Part, Import
+import interior
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -24,7 +25,7 @@ r = p["corner_radius"]
 doc = App.newDocument("CenterTub")
 doc.Label = "Open-914 | 1974 US | provisional center structure"
 group = doc.addObject("App::DocumentObjectGroup","Panels")
-group.Label = "R01 | Estimated panels | NOT FOR FABRICATION"
+group.Label = "R04 | Estimated panels | NOT FOR FABRICATION"
 parts, meshes, manifest = [], [], []
 def put(key,name,pid,rd,shape,color):
     shape = shape.removeSplitter()
@@ -33,7 +34,7 @@ def put(key,name,pid,rd,shape,color):
     obj.Label = key+"  "+name
     obj.Shape = shape
     for field,value in dict(Tracker=pid,Reference=rd,Maturity="Unverified approximation",
-                            Revision="R01",SourceFile="cad/center.py").items():
+                            Revision="R04",SourceFile="cad/center.py").items():
         obj.addProperty("App::PropertyString",field,"Open914")
         setattr(obj,field,value)
     group.addObject(obj)
@@ -84,7 +85,7 @@ for i,(x0,x1) in enumerate([(start,split),(split,end)]):
     for sign in [-1,1]:
         holex=split+0.53*(end-split) if i else start+0.32*(split-start)
         holey=sign*(344 if i else 296)
-        pan=pan.cut(bore(holex,holey,-3*t,p["drain_radius"],6*t))
+        pan=interior.draw_drain(pan,holex,holey,p["drain_radius"],t)
         if i:
             stations=[(q,399) for q in [.17,.27,.37,.69,.79,.89]]
             stations.extend([(.53,108),(.531,-106)])
@@ -106,6 +107,7 @@ profile=[(-b-14,0),(-b,0),(-b+14,top-14),(-b+28,top),(b-28,top),(b-14,top-14),(b
 tunnel=prism([(start,y,z) for y,z in profile],X*(end-start))
 for x,a,c in [(start+100,126,94),(start+367,116,86),(end-118,158,102)]:
     tunnel=tunnel.cut(slot(x,0,top-4,a,c,12))
+tunnel=interior.covers(put,tunnel,start,end,top+s)
 put("C03","Center tunnel","P291-14","PET 801-05 / 6",tunnel,"#e6a051")
 # A single bent seat crosspiece, raised above the tunnel. Section follows the bridge.
 def hat(y,z):
@@ -114,6 +116,11 @@ def hat(y,z):
         (27+s,51+s),(-27-s,51+s),(-36-s,s),(-56,s)]])
 cross=Part.makeLoft([hat(y,z) for y,z in [(-B,0),(-b-30,0),(-b+4,top+s+2),
      (b-4,top+s+2),(b+30,0),(B,0)]],True,True)
+for sign in (-1,1):
+    for y in (220,470):
+        for dx in (-15,15):
+            cross=cross.cut(bore(p["cross_x"]+dx,sign*y,48,3.5,7))
+    cross=cross.cut(roundbox(p["cross_x"]-12,sign*344-52,47,24,104,9,11))
 put("C04","Seat crossmember","P291-16","PP355",cross,"#cf8034")
 
 # Lower firewall with service ports and a top return. The upper backwall is a separate part.
@@ -138,11 +145,13 @@ for j,(side,sign) in enumerate([("L",-1),("R",1)]):
     for x in [x0+357,end-570]:
         rail=rail.cut(box(x-10,B-3,62,20,9,20))
     put("C06"+side,"Inner longitudinal "+side,["P294-03","P294-11"][j],"PP352"+side+" / cabin section",handed(rail),"#296278")
-    # Flat outer closure with jacking aperture. No exterior rocker cover in this assembly.
+    # Pressed outer closure with jacking aperture. No exterior rocker cover in this assembly.
     cx=end-p["jack_x_from_rear"]
     y=B+w
     sill=box(x0,y-g,-t,span,g,h+t)
     sill=sill.cut(roundbox(cx-20,y-5,56,40,12,40,4,Y))
+    sill=interior.outer(sill,x0,y,g)
+    put("C10"+side,"Door sill "+side,["P298-40","P298-43"][j],"PET 801-15 / 19",handed(interior.threshold(x0,end,y,h)),"#7cb2b1")
     put("C07"+side,"Sill closure "+side,["P298-36","P298-38"][j],"PP301"+side,handed(sill),"#457d8f")
     tube=roundbox(cx-19,B+8,57,38,w+60,38,4,Y).cut(roundbox(cx-16,B+5,60,32,w+70,32,2,Y))
     put("C08"+side,"Jack receiver tube "+side,"P299-02","PP303",handed(tube),"#9b5736")
@@ -152,6 +161,8 @@ for j,(side,sign) in enumerate([("L",-1),("R",1)]):
     plate=plate.cut(Part.makeLoft([frame(y-1,65),frame(y+26,28)],True,True))
     plate=plate.cut(roundbox(cx-20,y-1,56,40,35,40,4,Y))
     put("C09"+side,"Jack receiver reinforcement "+side,"P298-62","PP302",handed(plate),"#e3a354")
+
+interior.seats(put,1135,t)
 
 # A separate datum network, deliberately absent from solid STEP and part counts.
 refs=doc.addObject("App::DocumentObjectGroup","Checks")
@@ -173,11 +184,8 @@ for a,c in itertools.combinations(parts,2):
 print("Volume clashes",clashes,flush=True)
 assert not clashes, clashes
 doc.saveAs(str(HERE/"center.FCStd"))
-Import.export(parts,str(HERE/"center.step"))
-assert all(a.Label in (HERE/"center.step").read_text() for a in parts)
-check=Part.read(str(HERE/"center.step"))
-assert check.isValid() and len(check.Solids)==len(parts)
-assert abs(check.Volume-sum(a.Shape.Volume for a in parts)) < 0.1
+from body_tools import export_checked
+export_checked(HERE/"center.step",parts)
 App.closeDocument(doc.Name)
 readback=App.openDocument(str(HERE/"center.FCStd"))
 assert len(readback.Panels.Group)==len(parts)

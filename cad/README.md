@@ -1,8 +1,8 @@
-# Center tub · R01
+# Center tub · R04
 
-[Rear structure · R03](rear.md) · [Front structure and mount references · R02](front.md) · [Combined STEP](chassis.step)
+[Rear structure · R04](rear.md) · [Front structure and mount references · R04](front.md) · [Combined STEP](chassis.step)
 
-![Oblique view of the 13 solid center assembly](../docs/center.png)
+![Oblique view of the 37 solid center assembly](../docs/center.png)
 
 [Native FreeCAD model](center.FCStd) · [STEP assembly](center.step) · [Part mapping](manifest.json) · [Dimension inputs](dimensions.json)
 
@@ -31,12 +31,14 @@ Use [the catalog in this repository](../Stock%20parts/KAT570_USA_914_76_KATALOG.
 
 | Member | Source | Features and open questions |
 |---|---|---|
-| C01, C02 | PET 801-05 pos. 1, [PP344](https://www.restoration-design.com/store/product/PP344), [PP345](https://www.restoration-design.com/store/product/PP345) | Front corner reliefs, pedal notch, two openings per half, transverse formed ribs. The chosen butt split approximates repair coverage. Verify overlaps, recesses and stamped contours. The front trunk portion of the factory pan is absent. |
+| C01, C02 | PET 801-05 pos. 1, [PP344](https://www.restoration-design.com/store/product/PP344), [PP345](https://www.restoration-design.com/store/product/PP345) | Front corner reliefs, pedal notch, two openings per half, transverse formed ribs. The chosen butt split approximates repair coverage. Verify overlaps, recesses and stamped contours. See F01 in the front module for the trunk region. |
 | C03, C04 | PET 801-05 pos. 6 and 8, [PP355](https://www.restoration-design.com/store/product/PP355) | Open-bottom flanged tunnel and hat-section seat crossmember with raised bridge. Check shifter opening, cable conduits, seat mounts and actual section transitions. |
-| C05 | PET 801-15 pos. (12), [PP326](https://www.restoration-design.com/store/product/PP326) | Lower outer wall with top return, passages and stiffening forms. The separate inner and upper walls are absent. |
-| C06L/R | PET 801-10 pos. (1)/1, [PP352L](https://www.restoration-design.com/store/product/PP352L) | Passenger-cell portions only. The openings and returns are estimates. Preserve PET handedness. The supplier's number identifies a repair region. No rising rear rail or suspension console yet. |
+| C05 | PET 801-15 pos. (12), [PP326](https://www.restoration-design.com/store/product/PP326) | Lower outer wall with top return, passages and stiffening forms. R01 in the rear module supplies the upper wall. The inner wall remains open. |
+| C06L/R | PET 801-10 pos. (1)/1, [PP352L](https://www.restoration-design.com/store/product/PP352L) | Passenger-cell portions only. The openings and returns are estimates. Preserve PET handedness. The supplier's number identifies a repair region. R06–08 in the rear module cover the rail continuation and consoles. |
 | C07L/R | PET 801-15 pos. 18/(18), [PP301L](https://www.restoration-design.com/store/product/PP301L) | Simplified outer closures of the boxed sills. Survey the stampings, heater passage and end caps. Exterior rocker covers are separate. |
 | C08L/R, C09L/R | PET 801-15 pos. 26 and 25, [PP303](https://www.restoration-design.com/store/product/PP303), [PP302](https://www.restoration-design.com/store/product/PP302) | Hollow rounded rectangular receivers and drawn support plates. Gaps are provisional. No load path, weld schedule or jack specification has been validated. |
+
+See the [R04 detail guide](detail.md) and [interior generator](interior.py) for C10–17, the formed drains, covers, thresholds and seat hinge assemblies.
 
 ## Rebuild and inspection
 
@@ -50,7 +52,7 @@ python scripts/tracker.py --check
 node scripts/test-tracker.cjs
 ```
 
-The preview script requires NumPy and Pillow. The first command regenerates the native file, named STEP, manifest and an ignored preview mesh. The native objects are individual static Part features. Edit the generator and inputs for parametric changes. Manual edits to generated files will be replaced. Use **Fit all** in FreeCAD after opening. The generator requires one valid positive-volume solid per member, checks each intersecting bounding-box pair for common volume above 0.01 mm³, tests four spans, checks exported product names, reopens STEP and compares the solid count and total volume to within 0.1 mm³, then reopens the native document. These numerical thresholds control software checks only.
+The preview script requires NumPy and Pillow. The first command regenerates the native file, named STEP, manifest and an ignored preview mesh. The native objects are individual static Part features. Edit the generator and inputs for parametric changes. Manual edits to generated files will be replaced. Use **Fit all** in FreeCAD after opening. The generator requires one valid positive-volume solid per member, checks each intersecting bounding-box pair for common volume above 0.01 mm³, tests four spans, checks exported product names, reopens STEP and compares the count, individual volumes to within 0.1 mm³ and centroids to within 0.001 mm, then reopens the native document. These numerical thresholds control software checks only.
 
 ## Measurement handoff
 

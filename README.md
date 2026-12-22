@@ -4,13 +4,17 @@
 
 Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.
 
-### R03 · Rear structure and registered chassis
+### R04 · Front, center and rear chassis
 
-[Combined STEP · 54 solids](cad/chassis.step) · [Rear FreeCAD](cad/rear.FCStd) · [Rear STEP](cad/rear.step) · [Rear module and references](cad/rear.md)
+[Combined FreeCAD](cad/chassis.FCStd) · [Combined STEP · 84 solids](cad/chassis.step) · [Detail guide](cad/detail.md)
+
+[Rear assembly preview](docs/rear.png) · [Rear FreeCAD](cad/rear.FCStd) · [Rear STEP](cad/rear.step) · [Rear module and references](cad/rear.md)
 
 [Front module guide](cad/front.md) · [Front module · FreeCAD](cad/front.FCStd) · [Front module · STEP](cad/front.step) · [Suspension references and underside](cad/front.md)
 
 ![Front, center and rear structure](docs/chassis.png)
+
+The assembly contains **18 front, 37 center and 29 rear solids**. Each carries a register ID. The [exploded seat hinge](docs/seat.png) shows one of four assemblies. [Detail notes](cad/detail.md) cover the new sill stampings, removable tunnel lids, tow point, console and shock reinforcements, lamp returns and rear lid pivots.
 
 The rear module adds rising longitudinals, inner and outer console regions, engine carrier seats, asymmetric engine shelves, the right battery support, rear shock towers and a stepped luggage pan. The upper shell, cowl, external skins and moving suspension parts remain open.
 

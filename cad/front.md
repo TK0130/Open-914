@@ -1,6 +1,6 @@
-# Front structure · R02
+# Front structure · R04
 
-[FreeCAD front module](front.FCStd) · [16-piece STEP](front.step) · [Combined chassis STEP](chassis.step) · [Part map](front-manifest.json) · [Inputs](front-dimensions.json) · [Coordinate checks](front-checks.json)
+[FreeCAD front module](front.FCStd) · [18-piece STEP](front.step) · [Combined chassis STEP](chassis.step) · [Part map](front-manifest.json) · [Inputs](front-dimensions.json) · [Coordinate checks](front-checks.json)
 
 ![Front compartment with wheelhouses, headlamp pockets, spare-wheel stamping, strut seats and divider](../docs/front.png)
 
@@ -8,13 +8,13 @@
 
 ## What the module represents
 
-This assembly uses the [center tub coordinate frame](README.md). X increases rearward, Y toward vehicle right and Z upward. Dimensions are in mm. F01 meets the R01 front edge at X = −232. The combined STEP retains each named part in vehicle coordinates. The two native documents contain generated solids with part IDs, source information and revision properties. Modify [front.py](front.py) and [front-dimensions.json](front-dimensions.json) to regenerate the front study.
+This assembly uses the [center tub coordinate frame](README.md). X increases rearward, Y toward vehicle right and Z upward. Dimensions are in mm. F01 meets the center front edge at X = −232. The combined STEP retains each named part in vehicle coordinates. The native documents contain generated solids with part IDs, source information and revision properties. Modify [front.py](front.py) and [front-dimensions.json](front-dimensions.json) to regenerate the front study.
 
 | Key | Part and coverage | Identification and shape evidence |
 |---|---|---|
 | F01 | Front pan, depressed spare center, radial beads, two smaller depressions, side ribs and the raised shelf above the rack | [PET 801-05, pos. 2](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=290), 914 501 938 11. [PP337](https://www.restoration-design.com/store/product/PP337) and [PP337B](https://www.restoration-design.com/store/product/PP337B) show the repair region. PP337 references the larger pos. 1 floor. The panels overlap in coverage and cannot be counted as two installed floors. |
 | F02 | Folded spare wheel hold-down bridge with a plain bore | [PP337H](https://www.restoration-design.com/store/product/PP337H), supplemental record S24. Verify thread, pad height and actual attachment. |
-| F03 | Forward closing sheet, latch relief, returns and local stiffening | [PET 801-15, pos. (3)](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=296), 914 502 031 12 through MY74. Ports and folds are estimates. Front bumper attachments and tow hook are incomplete. |
+| F03 | Forward closing sheet, latch relief, returns and local stiffening | [PET 801-15, pos. (3)](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=296), 914 502 031 12 through MY74. Ports and folds are estimates. Front bumper attachments are incomplete. See [F11–12](detail.md) for the separate towing hardware. |
 | F04 | Sloping ribbed strut bulkhead separating the trunk and tank bay | PET 801-15, pos. 4, 914 501 051 10. Upper return and four formed fields approximate the visible panel. The lower seam needs measurement. |
 | F05L/R | Inner walls, curved wheel tubs, upper landings and longitudinal outer edges | PET 801-15, pos. 2/(2), 914 501 033 10 and 034 10. Constant-radius arcs approximate the stampings. Outer fenders, cowl, hinge pillars and rear closures are absent. |
 | F06L/R | Hollow upper seat regions, central access openings and three adjustment slots per side | Part of the corresponding wheelhouse for tracking. Separate CAD objects allow replacement after measuring the crown. Bore, slot pattern, rake and tower axes are placeholders. No strut bearing assembly is included. |
@@ -56,6 +56,7 @@ With the checked-in center file, run the FreeCAD command below to generate the n
 ```powershell
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/center.py
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/front.py
+& 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/rear.py
 python scripts/preview.py front
 python scripts/preview.py underbody
 python scripts/preview.py chassis

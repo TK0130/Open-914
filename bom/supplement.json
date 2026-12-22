@@ -1,9 +1,9 @@
 [
   ["S01","801-05","Front cabin floor repair section","1","PP344","C01","Part of the combined floor in PET. Check pedal recess and drain centers."],
   ["S02","801-05","Rear cabin floor repair section","1","PP345","C02","Verify actual overlap with the front half and aft edge contour."],
-  ["S03","801-05","Floor hinge support brackets","4","PP313","","Count per RD kit H. Check handedness and spacing."],
-  ["S04","801-05","Seat hinges","4","PP347","","Count per RD kit H. Record pin axis and travel."],
-  ["S05","801-05","Seat reinforcements, kit units","2","PP341","","Kit H lists two units. Verify pieces per unit."],
+  ["S03","801-05","Floor hinge support brackets","4","PP313","C14LI C14LO C14RI C14RO","Count per RD kit H. Check handedness and spacing."],
+  ["S04","801-05","Seat hinges","4","PP347","C15LI C15LO C15RI C15RO C16LI C16LO C16RI C16RO C17LI C17LO C17RI C17RO","Count per RD kit H. Record pin axis and travel."],
+  ["S05","801-05","Seat reinforcements, kit units","2","PP341","C13LI C13LO C13RI C13RO","Kit H lists two units. Two strips assumed per unit. Verify against a car."],
   ["S06","801-05","Handbrake cable guide","1","PP311","","Confirm location on tunnel."],
   ["S07","801-05","Pedal support","1","PP357","","RD kit I. Survey the steering column and master cylinder interfaces."],
   ["S08","801-05","Front locating cups","2","PP348F","","Check whether the locating features coincide with workshop dimension e."],
@@ -21,6 +21,6 @@
   ["S20","201-10","Fuel and vapor line routing","TBD","Vehicle survey","","Capture grommets, hose transitions and pump configuration. Check emissions label."],
   ["S21","601-05","Road and spare tires","5","Vehicle survey","","Planning count includes spare. Capture sidewall data and wheel option."],
   ["S22","801-10","Rear trunk repair section","1","PP335","R02","Non-additive area of the US pan. Compare the repair boundaries and rear reinforcement."],
-  ["S23","801-05","Front trunk repair section","1","PP337","F01","Front region only. Confirm interface with the center floor and nose. Tow hook pending."],
+  ["S23","801-05","Front trunk repair section","1","PP337","F01","Front region only. Confirm interface with the center floor and nose. See F11 and F12 for the towing lug study."],
   ["S24","801-05","Spare wheel hold-down bridge","1","PP337H","F02","Estimate from repair part photo. Verify thread and center height."]
 ]

@@ -4,17 +4,21 @@ from PIL import Image,ImageDraw,ImageFont,ImageFilter
 import numpy as np, math,json,os,sys
 ROOT=Path(__file__).resolve().parents[1]
 mode=sys.argv[1] if len(sys.argv)>1 else "center"
-assert mode in ("center","front","underbody","chassis","rear","consoles")
+assert mode in ("center","front","underbody","chassis","rear","consoles","seat")
 geo=[]
-if mode in ("center","chassis"):geo+=json.loads((ROOT/"build/mesh.json").read_text())
+if mode in ("center","chassis","seat"):geo+=json.loads((ROOT/"build/mesh.json").read_text())
 if mode in ("front","underbody","chassis"):geo+=json.loads((ROOT/"build/front-mesh.json").read_text())
 if mode in ("rear","chassis","consoles"):geo+=json.loads((ROOT/"build/rear-mesh.json").read_text())
 if mode=="consoles":geo=[q for q in geo if q[0] in ("R06R","R07R","R08R","R09R","R10R","R11R")]
+if mode=="seat":
+    offsets={"C14LI":[0,0,-40],"C15LI":[0,0,0],"C16LI":[-43,0,27],"C17LI":[0,-76,0]}
+    geo=[q for q in geo if q[0] in offsets]
+    for q in geo:q[3]=np.asarray(q[3])+offsets[q[0]]
 W,H=3000,1920
 buf=np.full((H,W),-1e6,dtype=np.float32)
 rgb=np.full((H,W,3),[245,247,247],dtype=np.uint8)
 def unit(a):return a/np.linalg.norm(a)
-normal=unit(np.array({"center":[-.9,1.28,1.25],"front":[-1.05,.72,1.88],
+normal=unit(np.array({"seat":[-.8,-1.1,.96],"center":[-.9,1.28,1.25],"front":[-1.05,.72,1.88],
     "underbody":[-.6,.67,-1.65],"chassis":[-.78,1.45,1.53],"rear":[1.28,1,2.28],"consoles":[-.76,-1.7,-.9]}[mode]))
 right=unit(np.cross([0,0,1],normal))
 right=-right
@@ -74,8 +78,8 @@ def label(x,y,s,size,font="segoeui",fill=ink):
     d.text((x,y),s,font=ImageFont.truetype(str(name),size),fill=fill)
 print(np.where(occupied)[1].min(),np.where(occupied)[1].max(),np.where(occupied)[0].min(),np.where(occupied)[0].max())
 label(90,53,"OPEN  /  914     +     TYPE  914-4     /     MY 1974    US",33,"consolab","#186373")
-label(83,95,{"center":"Center body structure","front":"Front trunk and wheelhouses","underbody":"Front suspension supports","chassis":"Three-module chassis study","rear":"Rear trunk and engine bay","consoles":"Right rear suspension console"}[mode],78,"segoeuib")
-label(2450,90,("R01" if mode=="center" else "R02" if mode in ("front","underbody") else "R03")+f"    /    {len(geo)} SOLIDS",34,"consolab")
+label(83,95,{"seat":"Seat hinge  /  exploded view","center":"Center body structure","front":"Front trunk and wheelhouses","underbody":"Front suspension supports","chassis":"Three-module chassis study","rear":"Rear trunk and engine bay","consoles":"Right rear suspension console"}[mode],78,"segoeuib")
+label(2450,90,"R04"+f"    /    {len(geo)} SOLIDS",34,"consolab")
 d.line((90,225,2910,225),fill="#c9d3d6",width=3)
 label(2495,410,"ASSEMBLY",33,"consolab","#3b6e77")
 legend=[("#89a6b7","Cabin floor halves"),("#e6a051","Center tunnel"),("#cf8034","Seat crossmember"),("#598b93","Lower firewall"),("#296278","Inner longitudinals"),("#457d8f","Sill closures"),("#9b5736","Jack tubes"),("#e3a354","Jack supports")]
@@ -87,14 +91,19 @@ if mode=="rear":
     legend=[("#9bbbc8","Luggage floor"),("#527e91","Rear panel"),("#58839a","Side gutters"),("#db944b","Shock towers"),("#497f8d","Upper firewall"),("#74a7a8","Engine shelves"),("#30667c","Longitudinals"),("#a7bfc6","Battery tray")]
 if mode=="consoles":
     legend=[("#30667c","Box section"),("#d69046","Inner ear"),("#c27237","Outer pad"),("#e8ac62","Engine carrier"),("#74a7a8","Engine shelf"),("#284f60","Seal channel")]
+if mode=="seat":
+    legend=[("#447d8d","C14   Saddle"),("#aa643d","C15   Fixed fork"),("#efb55b","C16   Moving leaf"),("#385469","C17   Pin")]
+if mode=="center":
+    legend[-2:]=[("#7cb2b1","Door sills"),("#efb55b","Seat hinges")]
+if mode=="underbody":legend[1]=("#dca25e","Towing lug")
 for i,(c,tx) in enumerate(legend):
     y=496+78*i
     d.rectangle((2496,y+9,2528,y+41),fill=c)
     label(2550,y,tx,36)
-guide={"center":("BODY   /   u","1,228 mm","Between inner walls","of the longitudinals"),
+guide={"seat":("LEFT   /   INBOARD","S03 + S04","Exploded spacing","for visibility only"),"center":("BODY   /   u","1,228 mm","Between inner walls","of the longitudinals"),
        "front":("BODY   /   b","776 mm","Between headlamp","pocket references"),
        "underbody":("UNDERBODY   /   h","726 mm","Cross-tube seat","center spacing"),
-       "chassis":("SCOPE   /   R03","3 modules","Upper shell and","cowl still open"),
+       "chassis":("SCOPE   /   R04","3 modules","Upper shell and","cowl still open"),
        "rear":("BODY   /   r","1,359 mm","Rear opening","width reference"),
        "consoles":("DETAIL   /   RH","R07 + R08","Pivot position","not measured")}[mode]
 label(2495,1220,guide[0],31,"consolab","#3b6e77")
@@ -102,6 +111,6 @@ label(2490,1270,guide[1],61,"segoeuib")
 label(2495,1364,guide[2],35)
 label(2495,1412,guide[3],35)
 d.line((90,1800,2910,1800),fill="#c9d3d6",width=3)
-label(90,1828,{"rear":"REAR  /  LOWER RIGHT","consoles":"INBOARD VIEW  /  RIGHT SIDE"}.get(mode,"FRONT  /  LOWER LEFT"),32,"consolab")
+label(90,1828,{"seat":"DETAIL   /   SEAT MOUNT","rear":"REAR  /  LOWER RIGHT","consoles":"INBOARD VIEW  /  RIGHT SIDE"}.get(mode,"FRONT  /  LOWER LEFT"),32,"consolab")
 label(1670,1828,"ESTIMATED GEOMETRY    /    NOT FOR FABRICATION OR LIFTING",32,"consolab","#924531")
 im.resize((1500,960),Image.Resampling.LANCZOS).save(ROOT/"docs"/(mode+".png"))

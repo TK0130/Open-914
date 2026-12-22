@@ -35,7 +35,7 @@ assert len(set(obj["key"] for obj in manifest))==len(manifest)
 byid=defaultdict(list)
 for obj in manifest:
     if obj["row"].startswith("S"):
-        assert any(s[0]==obj["row"] and s[5]==obj["key"] for s in supp)
+        assert any(s[0]==obj["row"] and obj["key"] in s[5].split() for s in supp)
         continue
     assert obj["row"] in idmap and idmap[obj["row"]]["scope"]!="outside"
     byid[obj["row"]].append(obj)
@@ -62,7 +62,9 @@ links={"S13":"Stock parts/Mechanical/Interior/Seats/Driver Seat/3Dscans/3D Scans
        "S16":"Accessories/Covers and plugs/readme.md"}
 for k,plate,name,qty,ref,member,note in supp:
     assert plate in plates
-    if member: assert member in [a["key"] for a in manifest]
+    if member:
+        assert all(key in {a["key"] for a in manifest} for key in member.split())
+        assert len({assembly(key) for key in member.split()})==1
     link=assembly(member) if member else links.get(k,"")
     if link:assert (ROOT/link).exists()
     items.append([k,plate,"","",name,qty,"supplement","Study" if member else "Reference" if link else "Unmodeled",

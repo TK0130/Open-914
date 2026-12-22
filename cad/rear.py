@@ -45,7 +45,7 @@ def put(folder,key,name,row,ref,shape,col):
     obj=doc.addObject("Part::Feature",key)
     obj.Label=key+"  "+name
     obj.Shape=shape
-    for field,val in dict(Tracker=row,Reference=ref,Maturity="Unmeasured study",SourceFile="cad/rear.py",Revision="R03").items():
+    for field,val in dict(Tracker=row,Reference=ref,Maturity="Unmeasured study",SourceFile="cad/rear.py",Revision="R04").items():
         obj.addProperty("App::PropertyString",field,"Open914")
         setattr(obj,field,val)
     folder.addObject(obj)
@@ -148,10 +148,15 @@ put(trunk,"R03","Forward trunk closing wall","P294-49","Raised trunk front and s
 face=prism([(x,-W-43,z) for x,z in [(tail,202),(tail+t,202),(tail+t,lip),
            (tail-17,lip),(tail-17,lip-t),(tail,lip-t)]],Y*(2*W+86))
 for k in (-1,1):
-    face=face.cut(rounded(tail-5,k*542-117,482,15,234,105,8,X))
+    # Rear-facing lamp recess with a narrow return into the luggage compartment.
+    rim=rounded(tail-7,k*542-118.2,480.8,7,236.4,107.4,9.2,X)
+    face=face.fuse(rim).cut(rounded(tail-9,k*542-117,482,15,234,105,8,X))
     for y,z,rad in [(631,243,9),(631,343,9),(163,446,8),(412,534,4),(671,534,4)]:
         face=face.cut(cyl(tail-4,k*y,z,rad,12,X))
-face=face.cut(cyl(tail-4,0,541,17,12,X))
+face=face.fuse(rounded(tail-3,-47,509,3,94,64,17,X))
+face=face.cut(cyl(tail-6,0,541,17,12,X))
+for yy in (-32,32):
+    face=face.cut(cyl(tail-6,yy,541,3.5,12,X))
 for z,wd,ht in [(264,1030,24),(411,1300,20)]:
     face=face.fuse(rounded(tail+t,-wd/2,z,8,wd,ht,8,X))
     face=face.cut(rounded(tail-2,-wd/2+t,z+t,10,wd-2*t,ht-2*t,6,X))
@@ -183,6 +188,11 @@ for hand,k in [("L",-1),("R",1)]:
     web=web.fuse(box(px-70,404+h,251,131,A-404-2*h,h))
     for x in [-52,47]:
         web=web.cut(cyl(px+x,402,225,4,12,Y))
+    for startx in [px-38,px+30]:
+        web=web.cut(rounded(startx-1,431,155,h+2,43,72,17,X))
+    for yy in (394,421):
+        collar=cyl(px,yy,pz,15,3,Y).cut(cyl(px,yy-1,pz,8,5,Y))
+        web=web.fuse(collar)
     pair(mounts,"R07","Inner trailing-arm console",cid,"PP318 form, mirror provisional",web,"#d69046")
     # Outer console has a three-hole mounting pad and folded ribs. No adjustable carrier fitted.
     outer=prism([(px+x,y,97) for x,y in [(-72,B),(68,B),(68,688),(40,723),(-48,723),(-72,695)]],Z*h)
@@ -192,6 +202,9 @@ for hand,k in [("L",-1),("R",1)]:
     for xx,yy in [(-40,639),(38,639),(0,690)]:
         outer=outer.fuse(cyl(px+xx,yy,97+h,13,12))
         outer=outer.cut(cyl(px+xx,yy,94,5.5,24))
+    for xx in [px-70,px+62]:
+        outer=outer.cut(cyl(xx-1,B+27,146,14,h+2,X))
+    outer=outer.cut(rounded(px-14,621,92,28,40,12,12))
     pair(mounts,"R08","Outer console mounting pad",cid,"Body-side three-hole support, PET 501-00/2 interface",outer,"#c27237")
     # Engine carrier seats forward of the suspension console.
     mount=box(1493,A-77,82,50,77,h).fuse(box(1493,A-h,82+h,50,h,109))
@@ -215,6 +228,11 @@ for hand,k in [("L",-1),("R",1)]:
     tower=Part.makeCone(94,62,th,v(tx,ty,high)).cut(Part.makeCone(94-h,62-h,th-h,v(tx,ty,high)))
     tower=tower.fuse(cyl(tx,ty,high+th,45,5)).cut(cyl(tx,ty,high+th-15,15,27))
     tower=tower.fuse(cyl(tx,ty,high,99,h).cut(cyl(tx,ty,high,93,h)))
+    seat=Part.makeCone(32,26,4,v(tx,ty,high+th+5))
+    tower=tower.fuse(seat.cut(cyl(tx,ty,high+th+4,18,8)))
+    for deg in range(0,360,60):
+        a=math.radians(deg)
+        tower=tower.cut(cyl(tx+96*math.cos(a),ty+96*math.sin(a),high-1,1.8,h+2))
     pair(mounts,"R12","Upper shock tower",["P294-61","P295-01"],"801-10/15 tower and reinforcement study",tower,"#db944b")
     # Trunk side returns and vertical weatherstrip wall.
     side=prism([(x,W,z) for x,z in stations]+[(tail,W,lip),(wall,W,lip)],Y*t)
@@ -226,13 +244,34 @@ for hand,k in [("L",-1),("R",1)]:
     for xx in (2380,2530,2688):
         side=side.fuse(rounded(xx,W+t,354,22,8,196,8,Y))
         side=side.cut(rounded(xx+t,W-2,354+t,22-2*t,10,196-2*t,6,Y))
+    for xx in [2012,2140,2280,2420,2560,2700]:
+        side=side.cut(cyl(xx,W+12,lip-5,3,10))
     pair(trunk,"R13","Luggage side wall and gutter",wid,"801-15/13, aft return",side,"#58839a")
+    # Hinge cup with drawn recess and a separate shouldered fit bolt.
+    hx,hz=2246,536
+    pad=rounded(hx-52,W-g,hz-38,104,g,76,13,Y)
+    pad=pad.fuse(Part.makeCone(34,23,16,v(hx,W-g,hz),-Y))
+    pad=pad.cut(Part.makeCone(33,22,16,v(hx,W,hz),-Y))
+    pad=pad.cut(cyl(hx,W-25,hz,6.2,30,Y))
+    for xx in [hx-42,hx+42]:
+        for zz in [hz-24,hz+24]:
+            pad=pad.cut(cyl(xx,W-4,zz,3,6,Y))
+    pair(trunk,"R17","Rear lid hinge cup",["P298-29"]*2,"PP312 / PET 801-15 item 17, mapping tentative",pad,"#7ab3b2")
+    y0=W-g-16
+    bolt=cyl(hx,y0,hz,5.8,14,Y).fuse(cyl(hx,y0-16,hz,9,16,Y))
+    bolt=bolt.fuse(cyl(hx,y0-18,hz,12,2,Y))
+    bolt=bolt.fuse(prism([(hx+11*math.cos(i*math.pi/3),y0-25,hz+11*math.sin(i*math.pi/3))
+                          for i in range(6)],7*Y))
+    pair(trunk,"R18","Rear lid shoulder bolt",["P320-07"]*2,"PET 803-10 item 3, plain shank",bolt,"#dfaa63")
     # Side closure over each rising rail, with the upper trunk hinge region.
     pane=prism([(x,B,z) for x,z in [(x0,314),(1690,314),(1890,high),(wall,high),
                 (wall,lip-t),(x0,lip-t)]],t*Y)
     pane=pane.fuse(box(x0,B+t,lip-2*t,wall-x0,36,t))
     for x,z,r in [(1451,403,24),(1507,405,13),(1844,526,31),(1905,551,11)]:
         pane=pane.cut(cyl(x,B-4,z,r,10,Y))
+    for xx in [1551,1608,1665,1722,1779]:
+        pane=pane.fuse(rounded(xx-10,B+t,420,20,7,145,9,Y))
+        pane=pane.cut(rounded(xx-10+t,B-1,420+t,20-2*t,8,145-2*t,7,Y))
     pair(bay,"R14","Engine bay side closing panel",wid,"PP331 region / 801-15/13",pane,"#497889")
 
 # Right battery stand, relieved side web and shallow press-formed tray.
@@ -263,7 +302,7 @@ if "--mesh" in sys.argv:sys.exit(0)
 c=App.openDocument(str(HERE/"center.FCStd"))
 f=App.openDocument(str(HERE/"front.FCStd"))
 existing=c.Panels.Group+f.Trunk.Group+f.Arches.Group+f.Mounts.Group
-assert len(existing)==29
+assert len(existing)==len(load("manifest.json"))+len(load("front-manifest.json"))
 hits=[]
 for i,a in enumerate(parts):
     for b in parts[i+1:]+existing:
@@ -277,6 +316,29 @@ assert not hits
 doc.saveAs(str(HERE/"rear.FCStd"))
 export_checked(HERE/"rear.step",parts)
 export_checked(HERE/"chassis.step",existing+parts)
+# One self-contained native assembly, with no external links to resolve after download.
+full=App.newDocument("Open914")
+full.Label="Open-914 | 1974 US | R04 | Unmeasured body study"
+for title,objects in [("FrontModule",f.Trunk.Group+f.Arches.Group+f.Mounts.Group),
+                      ("CenterModule",c.Panels.Group),("RearModule",parts)]:
+    group=full.addObject("App::DocumentObjectGroup",title)
+    for source in objects:
+        part=full.addObject("Part::Feature",source.Name)
+        part.Shape=source.Shape.copy()
+        part.Label=source.Label
+        for field in ("Tracker","Reference","Maturity","Revision","SourceFile"):
+            part.addProperty("App::PropertyString",field,"Open914")
+            setattr(part,field,getattr(source,field))
+        group.addObject(part)
+full.recompute()
+full.saveAs(str(HERE/"chassis.FCStd"))
+App.closeDocument(full.Name)
+native=App.openDocument(str(HERE/"chassis.FCStd"))
+for a in existing+parts:
+    obj=native.getObject(a.Name)
+    assert obj.Tracker==a.Tracker and obj.Label==a.Label and obj.Shape.isValid()
+    assert len(obj.Shape.Solids)==1 and abs(obj.Shape.Volume-a.Shape.Volume)<.01
+App.closeDocument(native.Name)
 App.closeDocument(doc.Name)
 read=App.openDocument(str(HERE/"rear.FCStd"))
 assert all(read.getObject(a["key"]).Shape.isValid() for a in manifest)

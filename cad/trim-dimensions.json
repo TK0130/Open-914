@@ -1,0 +1,14 @@
+{
+  "units": "mm",
+  "study": {
+    "bumper_sheet": 1.8, "bumper_outer_y": 844, "bend_radius": 119,
+    "front": {"depth": 116, "wrap": 119, "base": 171, "height": 166, "pad": 47, "guard_y": 390},
+    "rear": {"depth": 119, "wrap": 128, "base": 209, "height": 182, "pad": 56, "guard_y": 667},
+    "grille_y": 566, "grille_width": 232, "grille_height": 132,
+    "apron_sheet": 1, "exhaust_y": -585, "tow_y": 467,
+    "rocker_start": -146, "rocker_end": 1546, "rocker_y": 823, "rocker_sheet": 1,
+    "engine_front": 1385, "engine_gap": 5, "lid_half_width": 577,
+    "engine_skin_z": 648, "engine_sheet": 1, "vent_length": 222, "side_outer_y": 689,
+    "mesh_pitch": 30, "mesh_rows": 7, "tray_floor": 570
+  }
+}

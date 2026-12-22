@@ -94,14 +94,32 @@ with zipfile.ZipFile(ROOT/"cad/exterior.FCStd") as z:
         if a["key"].endswith("L"):
             mate=next(b for b in exterior if b["key"]==a["key"][:-1]+"R")
             assert abs(a["volume_mm3"]-mate["volume_mm3"])<.02
+trim=json.loads((ROOT/"cad/trim-manifest.json").read_text())
+engine=[a for a in trim if int(a["key"][1:3])>=13]
+all_parts+=trim
+assert len(trim)==31 and len(engine)==14 and len({a["row"] for a in trim})==29
+assert len({a["key"] for a in all_parts})==len(all_parts)==162
+def check_trim(tree,suffix):
+    for group,ids in [("Bumpers",range(1,11)),("Rockers",[11,12]),("EngineLid",[13,14,15,19,20,21]),("SideGrilles",[16,17,18])]:
+        path=f"./ObjectData/Object[@name='{group+suffix}']/Properties/Property[@name='Group']/LinkList/Link"
+        assert {a.get("value") for a in tree.findall(path)}=={a["key"] for a in trim if int(a["key"][1:3]) in ids}
+with zipfile.ZipFile(ROOT/"cad/trim.FCStd") as z:
+    assert z.testzip() is None
+    tree=ElementTree.fromstring(z.read("Document.xml"))
+    check_trim(tree,"")
+    volumes={a["key"]:a["volume_mm3"] for a in trim}
+    for key,volume in volumes.items():
+        assert volume>0
+        if key.endswith("L"):assert abs(volume-volumes[key[:-1]+"R"])<.02
 with zipfile.ZipFile(ROOT/"cad/chassis.FCStd") as z:
     assert z.testzip() is None
     doc=ElementTree.fromstring(z.read("Document.xml"))
     names={o.get("name") for o in doc.findall("./Objects/Object") if o.get("type")=="Part::Feature"}
     assert names=={a["key"] for a in all_parts}
     check_roof_group(doc,"RemovableRoofModule")
-for path,assembly in [("front",front),("rear",rear),("upper",upper),("exterior",exterior),("roof",roof),("chassis",all_parts)]:
+    check_trim(doc,"Module")
+for path,assembly in [("front",front),("rear",rear),("upper",upper),("exterior",exterior),("roof",roof),("trim",trim),("engine-lid",engine),("chassis",all_parts)]:
     body=(ROOT/"cad"/(path+".step")).read_text()
     for a in assembly:
         assert body.count(f"PRODUCT('{a['key']}  {a['name']}'")==1,(path,a["key"])
-print("Source, index, links, six native documents, 131 STEP products, mirror pairs and 22 front/rear/upper references passed.")
+print("Source, index, links, seven native documents, 162 STEP products, mirror pairs and 22 front/rear/upper references passed.")

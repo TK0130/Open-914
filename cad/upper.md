@@ -54,4 +54,4 @@ These are construction constraints. They do not independently validate the recon
 
 ## Rebuild
 
-Follow the [five-module build order](rear.md#build-order). With the lower native files already present, running `cad/upper.py` in FreeCAD Python updates this module. Run `cad/exterior.py` last to regenerate the combined documents. The `--check` option tests candidate intersections without replacing the released CAD. The scripts check one solid per member, intersections above 0.01 mm³, STEP names, volumes and centroids, and native readback. They do not test seam continuity, seal compression, road loads or physical clearances.
+Follow the [six-module build order](rear.md#build-order). With the lower native files already present, running `cad/upper.py` in FreeCAD Python updates this module. Run `cad/exterior.py` followed by `cad/trim.py` to regenerate the combined documents. The `--check` option tests candidate intersections without replacing the released CAD. The scripts check one solid per member, intersections above 0.01 mm³, STEP names, volumes and centroids, and native readback. They do not test seam continuity, seal compression, road loads or physical clearances.

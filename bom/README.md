@@ -82,7 +82,34 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P301-30 | 914 503 603 10 | [U07 Targa bar outer crown · 801-20/5, open roof cap](../cad/upper.step) | Study |
 | P302-16 | 914 503 307 10 | [E07L Pop-up headlamp cover L · 801-20/9, closed position](../cad/exterior.step) | Study |
 | P302-19 | 914 503 308 10 | [E07R Pop-up headlamp cover R · 801-20/9, closed position](../cad/exterior.step) | Study |
+| P302-23 | 914 503 125 10 | [B11L Outer rocker cover L · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
+| P302-24 | 914 503 126 10 | [B11R Outer rocker cover R · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
+| P302-25 | 914 559 267 10 | [B12L Jack aperture cap L · 801-20/10-1, see S16  /  B12R Jack aperture cap R · 801-20/10-1, see S16](../cad/trim.step) | Study |
+| P302-47 | 914 503 044 10 | [B16R Fixed engine side cover R · 801-20/21](../cad/engine-lid.step) | Study |
+| P302-50 | 914 503 043 10 | [B16L Fixed engine side cover L · 801-20/21](../cad/engine-lid.step) | Study |
+| P304-03 | 914 503 023 10 | [B02 Front rubber top · 802-00/1](../cad/trim.step) | Study |
+| P304-15 | 914 503 027 10 | [B06 Rear rubber top · 802-00/5](../cad/trim.step) | Study |
+| P304-23 | 914 503 121 10 | [B09 Front valance, standard · 802-00/9](../cad/trim.step) | Study |
+| P305-05 | 914 505 084 10 | [B01 Front bumper, chrome · 802-00/15, through MY74](../cad/trim.step) | Study |
+| P305-36 | 914 505 063 10 | [B03L Front guard L · 802-00/27, US](../cad/trim.step) | Study |
+| P305-38 | 914 505 064 10 | [B03R Front guard R · 802-00/27, US](../cad/trim.step) | Study |
+| P305-49 | 914 503 009 10 | [B10 Rear valance, left exhaust relief · 802-00/31](../cad/trim.step) | Study |
+| P306-04 | 914 505 092 10 | [B05 Rear bumper, chrome · 802-00/38, MY74](../cad/trim.step) | Study |
+| P306-15 | PCG 722 107 10 | [B08 Tow socket plug · 802-00/43](../cad/trim.step) | Study |
+| P306-27 | 914 505 085 10 | [B07L Rear guard L · 802-00/44, US](../cad/trim.step) | Study |
+| P306-28 | 914 505 086 10 | [B07R Rear guard R · 802-00/44, US](../cad/trim.step) | Study |
 | P314-03 | 914 511 001 10 | [E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts  /  E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes](../cad/exterior.step) | Study |
+| P317-03 | 914 512 022 10 | [B13 Engine compartment lid · 803-05/1, five flanged openings](../cad/engine-lid.step) | Study |
+| P317-08 | 914 504 013 10 | [B14 Center engine grille · 803-05/4, coarse mesh](../cad/engine-lid.step) | Study |
+| P317-10 | 914 504 111 10 | [B15 Grille leading edge strip · 803-05/5](../cad/engine-lid.step) | Study |
+| P317-16 | 914 504 011 10 | [B17L Lateral engine grille L · 803-05/9, coarse mesh](../cad/engine-lid.step) | Study |
+| P317-18 | 914 504 012 10 | [B17R Lateral engine grille R · 803-05/9, coarse mesh](../cad/engine-lid.step) | Study |
+| P317-20 | 914 504 107 10 | [B18L Lateral grille piping L · 803-05/10](../cad/engine-lid.step) | Study |
+| P317-21 | 914 504 108 10 | [B18R Lateral grille piping R · 803-05/10](../cad/engine-lid.step) | Study |
+| P317-56 | 914 512 139 10 | [B21L Lid hinge leaf L · 803-05/28, static](../cad/engine-lid.step) | Study |
+| P317-59 | 914 512 140 10 | [B21R Lid hinge leaf R · 803-05/28, static](../cad/engine-lid.step) | Study |
+| P318-17 | 914 512 189 10 | [B19 Rain tray · 803-05/34, four-cylinder cars](../cad/engine-lid.step) | Study |
+| P318-25 | 914 559 231 10 | [B20L Rain drain funnel L · 803-05/37  /  B20R Rain drain funnel R · 803-05/37](../cad/engine-lid.step) | Study |
 | P320-03 | 914 512 001 10 | [E08 Rear trunk lid skin · 803-10/1, crowned outer sheet  /  E09 Rear lid inner pressing · 803-10/1, rolled return and lock drilling](../cad/exterior.step) | Study |
 | P320-07 | 914 512 191 10 | [R18L Rear lid shoulder bolt L · PET 803-10 item 3, plain shank  /  R18R Rear lid shoulder bolt R · PET 803-10 item 3, plain shank](../cad/rear.step) | Study |
 | P321-38 | 914 512 263 11 | [Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
@@ -90,6 +117,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P324-08 | 914 531 168 10 | [E03R Door skin with folded hems R · 804-00/1, skin region  /  E04R Pierced inner door pressing R · 804-00/1, late door study with five service openings](../cad/exterior.step) | Study |
 | P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
 | P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
+| P364-63 | 914 559 257 10 | [B04L Horn grille L · No auxiliary lamp, item 18](../cad/trim.step) | Study |
+| P365-08 | 914 559 258 10 | [B04R Horn grille R · No auxiliary lamp, item 18](../cad/trim.step) | Study |
 | P368-07 | 914 563 901 11 | [E10 Removable targa panel · 811-00/1, late panel with perimeter lip](../cad/roof.step) | Study |
 | P368-15 | 914 563 321 13 | [E11 Roof inner lining · 811-00/2, late lining envelope, check GA applicability](../cad/roof.step) | Study |
 | P369-02 | 914 563 203 10 | [E12L Roof lateral attachment strip L · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
@@ -108,6 +137,7 @@ These entries cover repair regions, hardware kits and panels awaiting confirmati
 | S03 | [Floor hinge support brackets](../cad/center.step) | C14LI C14LO C14RI C14RO | Count per RD kit H. Check handedness and spacing. |
 | S04 | [Seat hinges](../cad/center.step) | C15LI C15LO C15RI C15RO C16LI C16LO C16RI C16RO C17LI C17LO C17RI C17RO | Count per RD kit H. Record pin axis and travel. |
 | S05 | [Seat reinforcements, kit units](../cad/center.step) | C13LI C13LO C13RI C13RO | Kit H lists two units. Two strips assumed per unit. Verify against a car. |
+| S16 | [Jack opening caps](../cad/trim.step) | B12L B12R | Same pair as P302-25. Verify latch and aperture against the accessory listing. |
 | S22 | [Rear trunk repair section](../cad/rear.step) | R02 | Non-additive area of the US pan. Compare the repair boundaries and rear reinforcement. |
 | S23 | [Front trunk repair section](../cad/front.step) | F01 | Front region only. Confirm interface with the center floor and nose. See F11 and F12 for the towing lug study. |
 | S24 | [Spare wheel hold-down bridge](../cad/front.step) | F02 | Estimate from repair part photo. Verify thread and center height. |

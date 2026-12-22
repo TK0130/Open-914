@@ -16,10 +16,11 @@ def emit(path, text):
 rows=[json.loads(line) for i in range(10) for line in (B/f"{i}.jsonl").read_text(encoding="utf-8").splitlines()]
 plates=read("bom/plates.json")
 progress=read("bom/progress.json")
-manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")+read("cad/upper-manifest.json")+read("cad/exterior-manifest.json")
+manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")+read("cad/upper-manifest.json")+read("cad/exterior-manifest.json")+read("cad/trim-manifest.json")
 def assembly(key):
     if key.startswith(("E10","E11","E12","E13")):return "cad/roof.step"
-    return "cad/"+{"E":"exterior","F":"front","C":"center","R":"rear","U":"upper"}[key[0]]+".step"
+    if key.startswith("B") and int(key[1:3])>=13:return "cad/engine-lid.step"
+    return "cad/"+{"B":"trim","E":"exterior","F":"front","C":"center","R":"rear","U":"upper"}[key[0]]+".step"
 supp=read("bom/supplement.json")
 idmap={r["id"]:r for r in rows}
 assert len(idmap)==len(rows) and len(plates)==138
@@ -59,8 +60,7 @@ for r in rows:
                   a.get("state","Unmodeled"),r["remark"],r["model"],r["detail"],a.get("path",""),
                   a.get("note",""),r["basis"],finishes,r["kind"]])
 links={"S13":"Stock parts/Mechanical/Interior/Seats/Driver Seat/3Dscans/3D Scans.md",
-       "S14":"Stock parts/Mechanical/Climate/readme.md","S15":"Stock parts/Mechanical/Interior/Visors/readme.md",
-       "S16":"Accessories/Covers and plugs/readme.md"}
+       "S14":"Stock parts/Mechanical/Climate/readme.md","S15":"Stock parts/Mechanical/Interior/Visors/readme.md"}
 for k,plate,name,qty,ref,member,note in supp:
     assert plate in plates
     if member:

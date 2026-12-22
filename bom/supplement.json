@@ -14,7 +14,7 @@
   ["S13","808-00","Driver seat shell and foam","1","Existing scans","","Scan reference only. Compare rail locations before surfacing."],
   ["S14","813-00","Heater fan duct, 60 mm","TBD","Climate README","","Existing third-party reference. Check material and connection ends."],
   ["S15","809-05","Center visor pivot support","1","Visors README","","Existing third-party reference. Confirm mounting pitch."],
-  ["S16","801-15","Jack opening caps","2","Accessories README","","Existing accessory reference. Verify latch and aperture."],
+  ["S16","801-20","Jack opening caps","2","Accessories README","B12L B12R","Same pair as P302-25. Verify latch and aperture against the accessory listing."],
   ["S17","902-10","Harness terminals, housings and boots","TBD","Vehicle survey","","Break each harness into connectors, cavities, wire lengths and splices."],
   ["S18","801-00","Body seams, adhesives and plugs","TBD","Vehicle survey","","Survey by zone. Track spot weld count, sealer paths and drain plugs separately."],
   ["S19","604-05","Rigid brake pipe bends and end forms","TBD","Vehicle survey","","Survey routing and fittings for each distinct line. Safety review required."],

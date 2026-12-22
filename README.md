@@ -4,9 +4,11 @@
 
 Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.
 
-### R06 · Exterior panels and removable roof
+### R07 · Bumpers, valances, rockers and engine lid
 
-[Combined FreeCAD](cad/chassis.FCStd) · [Combined STEP · 131 solids](cad/chassis.step) · [Detail guide](cad/detail.md)
+[Combined FreeCAD](cad/chassis.FCStd) · [Combined STEP · 162 solids](cad/chassis.step) · [Detail guide](cad/detail.md)
+
+[R07 guide and photo sources](cad/trim.md) · [FreeCAD module](cad/trim.FCStd) · [Module STEP](cad/trim.step) · [Engine lid and grilles STEP](cad/engine-lid.step)
 
 [Exterior guide and photo sources](cad/exterior.md) · [Exterior FreeCAD](cad/exterior.FCStd) · [Exterior STEP](cad/exterior.step) · [Roof only](cad/roof.step)
 
@@ -16,9 +18,11 @@ Open the [parts and modeling register](bom/README.md) for all ten catalog groups
 
 [Front module guide](cad/front.md) · [Front module · FreeCAD](cad/front.FCStd) · [Front module · STEP](cad/front.step) · [Suspension references and underside](cad/front.md)
 
-![R06 chassis with narrow-body panels and removable roof](docs/chassis.png)
+![R07 body with US bumpers and removable roof](docs/chassis.png)
 
-The assembly contains **131 solids** across five modules. R06 adds 20 exterior parts to the previous [body structure](docs/structure.png). Open the complete FreeCAD file and toggle **RemovableRoofModule** to remove the top. See [the shell with lids, doors and roof hidden](docs/open.png), [inside the door](docs/door.png), [both lid undersides](docs/lids.png) and [the exploded roof](docs/roof.png).
+The assembly contains **162 solids** across six modules. R07 adds 31 parts across 29 catalog rows. See the [rear view](docs/tail.png), [front and rear bumpers](docs/bumpers.png), [rocker and jack cover](docs/rockers.png) and [exploded engine lid](docs/engine.png). The modeled car has chrome bumpers, US guards, full slat horn grilles and the standard front apron.
+
+Toggle **EngineLidModule** to expose the engine bay while leaving the side grilles installed. See the [underlying structure](docs/structure.png). Open the complete FreeCAD file and toggle **RemovableRoofModule** to remove the top. See [the shell with lids, doors and roof hidden](docs/open.png), [inside the door](docs/door.png), [both lid undersides](docs/lids.png) and [the exploded roof](docs/roof.png).
 
 The [BOM](bom/README.md) includes links to individual modules and the combined assembly. The 1974 US front fenders are supplement items S25 and S26 pending part-number confirmation.
 
@@ -26,7 +30,7 @@ The upper body includes the [slotted cowl, windshield surround and A-pillars](do
 
 The [upper-body guide](cad/upper.md) separates workshop dimensions from photo-based estimates. The [exploded seat hinge](docs/seat.png) shows one of four assemblies. [Detail notes](cad/detail.md) cover the new sill stampings, removable tunnel lids, tow point, console and shock reinforcements, lamp returns and rear lid pivots.
 
-The rear module adds rising longitudinals, inner and outer console regions, engine carrier seats, asymmetric engine shelves, the right battery support, rear shock towers and a stepped luggage pan. Glazing, the engine cover, bumpers, closure hardware and moving suspension parts remain open.
+The rear module adds rising longitudinals, inner and outer console regions, engine carrier seats, asymmetric engine shelves, the right battery support, rear shock towers and a stepped luggage pan. Glazing, bumper supports, most closure hardware and moving suspension parts remain open.
 
 [Center module · FreeCAD](cad/center.FCStd) · [Center module · STEP](cad/center.step) · [Center dimensions](cad/README.md) · [Modeling plan](docs/method.md) · [Measurement record](docs/survey.md)
 

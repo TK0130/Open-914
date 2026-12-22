@@ -1,4 +1,4 @@
-"""R06 exterior panels and detachable top. Run last in FreeCAD Python."""
+"""R06 exterior panels and detachable top. Run before trim.py in FreeCAD Python."""
 import json, math, sys
 from pathlib import Path
 from body_tools import *
@@ -300,30 +300,7 @@ assert not hits
 if "--check" in sys.argv:sys.exit()
 doc.saveAs(str(HERE/"exterior.FCStd"))
 export_checked(HERE/"exterior.step",parts)
-modules.extend((g.Name+"Module",g.Group) for g in [wings,doors,lids,roof])
 export_checked(HERE/"roof.step",roof.Group)
-export_checked(HERE/"chassis.step",existing+parts)
-full=App.newDocument("Open914")
-full.Label="Open-914 | 1974 US | R06 | Unmeasured body study"
-for title,objects in modules:
-    group=full.addObject("App::DocumentObjectGroup",title)
-    for source in objects:
-        part=full.addObject("Part::Feature",source.Name)
-        part.Shape=source.Shape.copy()
-        part.Label=source.Label
-        for field in ("Tracker","Reference","Maturity","Revision","SourceFile"):
-            part.addProperty("App::PropertyString",field,"Open914")
-            setattr(part,field,getattr(source,field))
-        group.addObject(part)
-full.recompute()
-full.saveAs(str(HERE/"chassis.FCStd"))
-App.closeDocument(full.Name)
-native=App.openDocument(str(HERE/"chassis.FCStd"))
-for a in existing+parts:
-    obj=native.getObject(a.Name)
-    assert obj.Tracker==a.Tracker and obj.Label==a.Label and obj.Shape.isValid()
-    assert len(obj.Shape.Solids)==1 and abs(obj.Shape.Volume-a.Shape.Volume)<.01
-App.closeDocument(native.Name)
 App.closeDocument(doc.Name)
 read=App.openDocument(str(HERE/"exterior.FCStd"))
 assert all(read.getObject(a["key"]).Shape.isValid() for a in manifest)

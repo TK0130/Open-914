@@ -1,0 +1,219 @@
+[
+  {
+    "key": "B01",
+    "name": "Front bumper, chrome",
+    "row": "P305-05",
+    "reference": "802-00/15, through MY74",
+    "volume_mm3": 694801.54
+  },
+  {
+    "key": "B02",
+    "name": "Front rubber top",
+    "row": "P304-03",
+    "reference": "802-00/1",
+    "volume_mm3": 6695547.53
+  },
+  {
+    "key": "B03L",
+    "name": "Front guard L",
+    "row": "P305-36",
+    "reference": "802-00/27, US",
+    "volume_mm3": 835989.22
+  },
+  {
+    "key": "B03R",
+    "name": "Front guard R",
+    "row": "P305-38",
+    "reference": "802-00/27, US",
+    "volume_mm3": 835989.22
+  },
+  {
+    "key": "B04L",
+    "name": "Horn grille L",
+    "row": "P364-63",
+    "reference": "No auxiliary lamp, item 18",
+    "volume_mm3": 129495.26
+  },
+  {
+    "key": "B04R",
+    "name": "Horn grille R",
+    "row": "P365-08",
+    "reference": "No auxiliary lamp, item 18",
+    "volume_mm3": 129495.26
+  },
+  {
+    "key": "B09",
+    "name": "Front valance, standard",
+    "row": "P304-23",
+    "reference": "802-00/9",
+    "volume_mm3": 355707.41
+  },
+  {
+    "key": "B05",
+    "name": "Rear bumper, chrome",
+    "row": "P306-04",
+    "reference": "802-00/38, MY74",
+    "volume_mm3": 908899.1
+  },
+  {
+    "key": "B06",
+    "name": "Rear rubber top",
+    "row": "P304-15",
+    "reference": "802-00/5",
+    "volume_mm3": 6506995.89
+  },
+  {
+    "key": "B07L",
+    "name": "Rear guard L",
+    "row": "P306-27",
+    "reference": "802-00/44, US",
+    "volume_mm3": 918350.5
+  },
+  {
+    "key": "B07R",
+    "name": "Rear guard R",
+    "row": "P306-28",
+    "reference": "802-00/44, US",
+    "volume_mm3": 918350.5
+  },
+  {
+    "key": "B08",
+    "name": "Tow socket plug",
+    "row": "P306-15",
+    "reference": "802-00/43",
+    "volume_mm3": 11334.87
+  },
+  {
+    "key": "B10",
+    "name": "Rear valance, left exhaust relief",
+    "row": "P305-49",
+    "reference": "802-00/31",
+    "volume_mm3": 353735.45
+  },
+  {
+    "key": "B11L",
+    "name": "Outer rocker cover L",
+    "row": "P302-23",
+    "reference": "801-20/10, C10 clip pattern",
+    "volume_mm3": 494948.02
+  },
+  {
+    "key": "B11R",
+    "name": "Outer rocker cover R",
+    "row": "P302-24",
+    "reference": "801-20/10, C10 clip pattern",
+    "volume_mm3": 494948.02
+  },
+  {
+    "key": "B12L",
+    "name": "Jack aperture cap L",
+    "row": "P302-25",
+    "reference": "801-20/10-1, see S16",
+    "volume_mm3": 23756.13
+  },
+  {
+    "key": "B12R",
+    "name": "Jack aperture cap R",
+    "row": "P302-25",
+    "reference": "801-20/10-1, see S16",
+    "volume_mm3": 23756.13
+  },
+  {
+    "key": "B13",
+    "name": "Engine compartment lid",
+    "row": "P317-03",
+    "reference": "803-05/1, five flanged openings",
+    "volume_mm3": 563499.78
+  },
+  {
+    "key": "B14",
+    "name": "Center engine grille",
+    "row": "P317-08",
+    "reference": "803-05/4, coarse mesh",
+    "volume_mm3": 229711.92
+  },
+  {
+    "key": "B15",
+    "name": "Grille leading edge strip",
+    "row": "P317-10",
+    "reference": "803-05/5",
+    "volume_mm3": 35278.0
+  },
+  {
+    "key": "B16L",
+    "name": "Fixed engine side cover L",
+    "row": "P302-50",
+    "reference": "801-20/21",
+    "volume_mm3": 54068.44
+  },
+  {
+    "key": "B16R",
+    "name": "Fixed engine side cover R",
+    "row": "P302-47",
+    "reference": "801-20/21",
+    "volume_mm3": 54068.44
+  },
+  {
+    "key": "B17L",
+    "name": "Lateral engine grille L",
+    "row": "P317-16",
+    "reference": "803-05/9, coarse mesh",
+    "volume_mm3": 23501.69
+  },
+  {
+    "key": "B17R",
+    "name": "Lateral engine grille R",
+    "row": "P317-18",
+    "reference": "803-05/9, coarse mesh",
+    "volume_mm3": 23501.69
+  },
+  {
+    "key": "B18L",
+    "name": "Lateral grille piping L",
+    "row": "P317-20",
+    "reference": "803-05/10",
+    "volume_mm3": 6665.0
+  },
+  {
+    "key": "B18R",
+    "name": "Lateral grille piping R",
+    "row": "P317-21",
+    "reference": "803-05/10",
+    "volume_mm3": 6665.0
+  },
+  {
+    "key": "B19",
+    "name": "Rain tray",
+    "row": "P318-17",
+    "reference": "803-05/34, four-cylinder cars",
+    "volume_mm3": 831772.26
+  },
+  {
+    "key": "B20L",
+    "name": "Rain drain funnel L",
+    "row": "P318-25",
+    "reference": "803-05/37",
+    "volume_mm3": 8636.1
+  },
+  {
+    "key": "B20R",
+    "name": "Rain drain funnel R",
+    "row": "P318-25",
+    "reference": "803-05/37",
+    "volume_mm3": 8636.1
+  },
+  {
+    "key": "B21L",
+    "name": "Lid hinge leaf L",
+    "row": "P317-56",
+    "reference": "803-05/28, static",
+    "volume_mm3": 17563.46
+  },
+  {
+    "key": "B21R",
+    "name": "Lid hinge leaf R",
+    "row": "P317-59",
+    "reference": "803-05/28, static",
+    "volume_mm3": 17563.46
+  }
+]

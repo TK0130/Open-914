@@ -31,7 +31,7 @@ The [workshop manual](https://documents.cdn.ifixit.com/aAOKKbQxSVbGeMVx.pdf), se
 
 E05–07 use [PET 803-00](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=313) and 801-20 position 9. The front skin follows the fender sweep and a second transverse arc. A separate perimeter section steps around the two pop-up lamp recesses. The curved lamp covers are shown closed. Confirm the headlamp sweep, brow clearances and hinge slots.
 
-E08–09 use [PET 803-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=319) and this [1974 rear trunk photograph](https://topclassiccarsforsale.com/porsche/698201-1974-porsche-914-20-27797-miles-zambezi-green-ac-5-speed-center-console-ww.html). The transverse crown sits over a recessed frame with a central opening and provisional hinge, latch and access holes. The rear lid follows the R03 seal stations. Engine-bay cover and grilles are a separate assembly on 803-05 and remain open.
+E08–09 use [PET 803-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=319) and this [1974 rear trunk photograph](https://topclassiccarsforsale.com/porsche/698201-1974-porsche-914-20-27797-miles-zambezi-green-ac-5-speed-center-console-ww.html). The transverse crown sits over a recessed frame with a central opening and provisional hinge, latch and access holes. The rear lid follows the R03 seal stations. The [engine-bay cover and grilles](trim.md) are a separate assembly on 803-05.
 
 ## Removable top
 
@@ -43,8 +43,8 @@ A 6 mm upward adjustment from the first 1,066 mm trial edge height removes a mod
 
 ## Reproduction and limits
 
-Use [the full build sequence](rear.md#build-order). [exterior.py](exterior.py) reads [the R06 inputs](exterior-dimensions.json) and the earlier module data. Its final export regroups the existing native features and checks each imported STEP solid against its original. The four structural documents remain independently usable. Run the generator with `--check` for an interference test without replacing CAD outputs.
+Use [the full build sequence](rear.md#build-order). [exterior.py](exterior.py) reads [the R06 inputs](exterior-dimensions.json) and the earlier module data. The [R07 generator](trim.md) runs last, regroups the existing native features and checks each imported STEP solid against its original. The four structural documents remain independently usable. Run the generator with `--check` for an interference test without replacing CAD outputs.
 
-All dimensions except the stated door gap and referenced earlier constraints are working estimates. The basic sections use circular sweeps and nominal wall offsets. Small curved trim boundaries use short straight chords, including the rear lid piercings. The model omits local compound surfacing, production hem stacks, spot welds, most hardware, lights, glass and bumper assemblies. Published photos informed shape and placement and are linked only.
+All dimensions except the stated door gap and referenced earlier constraints are working estimates. The basic sections use circular sweeps and nominal wall offsets. Small curved trim boundaries use short straight chords, including the rear lid piercings. The model omits local compound surfacing, production hem stacks, spot welds, most hardware, lights and glass. See [R07](trim.md) for the bumper assemblies. Published photos informed shape and placement and are linked only.
 
 Use the [survey sheet](../docs/survey.md) to record independent measurements. Positive-volume overlap checks cannot verify panel contact, moving clearances or fit. Do not fabricate, drill, order parts or select repair cuts from these studies.

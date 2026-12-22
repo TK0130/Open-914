@@ -54,5 +54,8 @@ Photograph each side with a scale in the same plane. Record at least two perpend
 | E03–04 | Gap at six stations per door, hem stack, bare apertures, intrusion reinforcement, lock axis, seal seat and glass clearance | | |
 | E05–09 | Lid centerlines, transverse crowns, headlamp arc, inner frame depth, latch stack and hinge sweep at both sides | | |
 | E10–13 | Header and targa bar contact, corner heights with latches set, liner and side channel part numbers, seal compression and trunk stowage | | |
+| B01–10 | Bumper bends and crowns, cap profiles, guard and bracket holes, rear recess, tow socket, grille type and exhaust position | | |
+| B11–12 | End fits, sill rivets, lower slots, receiver center, plug retention and actual wall gauges | | |
+| B13–21 | Hinges and swing, aperture dimensions, fixed side covers, mesh pitch and open area, drain paths, spring and latch travel | | |
 
 For each accepted change, record the BOM ID, CAD revision, evidence file, signed deviation, fit result and unresolved discrepancies. Review structural work with a qualified body specialist before any repair.

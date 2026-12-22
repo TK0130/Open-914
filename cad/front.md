@@ -51,7 +51,7 @@ For each underbody distance, the solver uses the negative X solution of ΔX² = 
 
 ## Reproduce
 
-With the checked-in center file, run the FreeCAD command below to generate the native front document and module STEP. Use [the exterior generator](exterior.md) last to export the combined chassis. Rebuild the center first if its inputs change or if the center preview mesh is absent. See [the center instructions](README.md) for prerequisites.
+With the checked-in center file, run the FreeCAD command below to generate the native front document and module STEP. Use [the R07 generator](trim.md) last to export the combined chassis. Rebuild the center first if its inputs change or if the center preview mesh is absent. See [the center instructions](README.md) for prerequisites.
 
 ```powershell
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/center.py
@@ -59,6 +59,7 @@ With the checked-in center file, run the FreeCAD command below to generate the n
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/rear.py
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/upper.py
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/exterior.py
+& 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/trim.py
 python scripts/preview.py front
 python scripts/preview.py underbody
 python scripts/preview.py chassis

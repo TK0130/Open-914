@@ -51,8 +51,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P297-06 | 914 501 034 10 | [F05R Front wheelhouse R · 801-15/2 integrated cheek, arch and wing rail  /  F06R Upper strut seat R · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
 | P297-07 | 914 502 031 12 | [F03 Front closing panel · 801-15/3, through MY74](../cad/front.step) | Study |
 | P297-16 | 914 501 051 10 | [F04 Strut bulkhead and top return · 801-15/4, through MY74](../cad/front.step) | Study |
-| P297-24 | 914 502 041 11 | [F07L Headlamp pocket L · 801-15/5, estimated piercing and rim](../cad/front.step) | Study |
-| P297-27 | 914 502 042 11 | [F07R Headlamp pocket R · 801-15/5, estimated piercing and rim](../cad/front.step) | Study |
+| P297-24 | 914 502 041 11 | [F07L Headlamp pocket L · 801-15/5, R09 drive register and adjusting slots](../cad/front.step) | Study |
+| P297-27 | 914 502 042 11 | [F07R Headlamp pocket R · 801-15/5, R09 drive register and adjusting slots](../cad/front.step) | Study |
 | P297-36 | 914 501 903 10 | [U05L Lower A-pillar and hinge face L · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
 | P297-37 | 914 501 904 10 | [U05R Lower A-pillar and hinge face R · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
 | P297-38 | 914 502 425 10 | [U06L Cowl corner tie L · 801-15/8, approximate corner return  /  U06R Cowl corner tie R · 801-15/8, approximate corner return](../cad/upper.step) | Study |
@@ -76,12 +76,12 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
 | P301-05 | 914 501 195 10 | [U02 Fresh air trough · 801-20/1, estimated underside  /  U03 Windshield header and inclined A-pillars · 801-20/1, hollow formed surround  /  U04 Recessed windshield seating flange · 801-20/1, aperture subregion  /  U18 Front bulkhead and cowl lower shelf · 801-20/1, footwell envelope and service ports](../cad/upper.step) | Study |
 | P301-08 | 914 503 057 10 | [U01 Cowl grille and hood seal channel · 801-20/2, intake and wiper pockets](../cad/upper.step) | Study |
-| P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3](../cad/rear.step) | Study |
+| P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3, R09 rear lamp lands](../cad/rear.step) | Study |
 | P301-16 | 914 503 903 11 | [U11L Lock pillar and sail foot L · 801-20/4, jamb region only  /  U12L Outer sail panel L · 801-20/4, sail region only  /  E02L Rear quarter outer panel L · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
 | P301-20 | 914 503 904 11 | [U11R Lock pillar and sail foot R · 801-20/4, jamb region only  /  U12R Outer sail panel R · 801-20/4, sail region only  /  E02R Rear quarter outer panel R · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
 | P301-30 | 914 503 603 10 | [U07 Targa bar outer crown · 801-20/5, open roof cap](../cad/upper.step) | Study |
-| P302-16 | 914 503 307 10 | [E07L Pop-up headlamp cover L · 801-20/9, closed position](../cad/exterior.step) | Study |
-| P302-19 | 914 503 308 10 | [E07R Pop-up headlamp cover R · 801-20/9, closed position](../cad/exterior.step) | Study |
+| P302-16 | 914 503 307 10 | [E07L Pop-up headlamp cover L · 801-20/9, R09 relieved hinge edge](../cad/exterior.step) | Study |
+| P302-19 | 914 503 308 10 | [E07R Pop-up headlamp cover R · 801-20/9, R09 relieved hinge edge](../cad/exterior.step) | Study |
 | P302-23 | 914 503 125 10 | [B11L Outer rocker cover L · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
 | P302-24 | 914 503 126 10 | [B11R Outer rocker cover R · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
 | P302-25 | 914 559 267 10 | [B12L Jack aperture cap L · 801-20/10-1, see S16  /  B12R Jack aperture cap R · 801-20/10-1, see S16](../cad/trim.step) | Study |
@@ -157,6 +157,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P335-25 | 914 542 040 12 | [G11R Raised door window R · 805-00/18, late clear pane  /  G32R Glass clamp and sash rail R · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
 | P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
 | P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
+| P358-34 | 914 731 039 10 | [L23L Mirror foot and pivot arm L · 809-00/7, late stem  /  L24L Pressed mirror housing L · 809-00/7, ruled shoulder sections  /  L25L Glass retaining lip L · 809-00/7, black insert  /  L26L Flat mirror glass L · 809-00/7, driver](../cad/lighting.step) | Study |
+| P358-35 | 914 731 040 10 | [L23R Mirror foot and pivot arm R · 809-00/7, late stem  /  L24R Pressed mirror housing R · 809-00/7, ruled shoulder sections  /  L25R Glass retaining lip R · 809-00/7, black insert  /  L26R Convex mirror glass R · 809-00/7, optional, radius unknown](../cad/lighting.step) | Study |
+| P358-37 | 914 731 116 10 | [L22L Mirror base pad L · 809-00/8, second pad for optional RH mirror  /  L22R Mirror base pad R · 809-00/8, second pad for optional RH mirror](../cad/lighting.step) | Study |
 | P364-08 | 914 559 103 10 | [G44 Rear targa bright strip · 810-00/1](../cad/glazing.step) | Study |
 | P364-14 |  | [G41L Curved sail moulding L · 810-00/3, optional anodised](../cad/glazing.step) | Study |
 | P364-18 |  | [G41R Curved sail moulding R · 810-00/3, optional anodised](../cad/glazing.step) | Study |
@@ -175,6 +178,33 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P369-06 | 914 563 204 10 | [E12R Roof lateral attachment strip R · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
 | P369-25 | 914 531 185 10 | [E13L Roof side seal L · 811-00/20, uncompressed section](../cad/roof.step) | Study |
 | P369-27 | 914 531 186 10 | [E13R Roof side seal R · 811-00/20, uncompressed section](../cad/roof.step) | Study |
+| P444-16 | 914 631 011 10 | [L03L Pierced aiming bucket L · 905-00/2](../cad/headlights-closed.step) | Study |
+| P444-18 | 914 631 012 10 | [L03R Pierced aiming bucket R · 905-00/2](../cad/headlights-closed.step) | Study |
+| P444-24 | 914 750 131 10 | [L05L Hinged carrier and cross tube L · 905-00/3, folded webs](../cad/headlights-closed.step) | Study |
+| P444-26 | 914 750 132 10 | [L05R Hinged carrier and cross tube R · 905-00/3, folded webs](../cad/headlights-closed.step) | Study |
+| P444-34 |  | [L11L Outer hinge bracket L · 905-00/6-7, post-1970  /  L11R Outer hinge bracket R · 905-00/6-7, post-1970](../cad/headlights-closed.step) | Study |
+| P444-38 |  | [L10L Inner hinge bracket L · 905-00/6-7, post-1970  /  L10R Inner hinge bracket R · 905-00/6-7, post-1970](../cad/headlights-closed.step) | Study |
+| P444-58 | 111 941 261 B | [L01L US sealed beam L · 905-00/12, 60/50 W. J571d Fig 1 envelope  /  L01R US sealed beam R · 905-00/12, 60/50 W. J571d Fig 1 envelope](../cad/headlights-closed.step) | Study |
+| P445-13 | 914 031 107 20 | [L02L Sealed beam retaining ring L · 905-00/16, through MY74  /  L02R Sealed beam retaining ring R · 905-00/16, through MY74](../cad/headlights-closed.step) | Study |
+| P445-19 | 914 750 225 11 | [L04L Headlamp surround L · 905-00/18, black](../cad/headlights-closed.step) | Study |
+| P445-20 | 914 750 226 11 | [L04R Headlamp surround R · 905-00/18, black](../cad/headlights-closed.step) | Study |
+| P445-32 | 914 750 185 11 | [L07L Headlight push rod L · 905-00/25  /  L07R Headlight push rod R · 905-00/25](../cad/headlights-closed.step) | Study |
+| P445-33 | 914 750 189 10 | [L08L Rod sleeve lower L · 905-00/26  /  L08R Rod sleeve lower R · 905-00/26  /  L09L Rod sleeve upper L · 905-00/26  /  L09R Rod sleeve upper R · 905-00/26](../cad/headlights-closed.step) | Study |
+| P445-41 | 914 624 113 11 | [L12R Lift motor and gearbox R · 905-00/29, exterior envelope](../cad/headlights-closed.step) | Study |
+| P445-44 | 914 624 114 11 | [L12L Lift motor and gearbox L · 905-00/29, exterior envelope](../cad/headlights-closed.step) | Study |
+| P445-47 | 914 624 115 00 | [L06L Output crank L · 905-00/30  /  L06R Output crank R · 905-00/30](../cad/headlights-closed.step) | Study |
+| P445-53 | 914 624 117 00 | [L13L Manual lift knob L · 905-00/33  /  L13R Manual lift knob R · 905-00/33](../cad/headlights-closed.step) | Study |
+| P450-02 | 914 631 401 11 | [L14L Turn signal reflector pan L · 905-05/1, two-screw flange  /  L14R Turn signal reflector pan R · 905-05/1, two-screw flange](../cad/lighting.step) | Study |
+| P450-03 | 914 631 934 11 | [L15L Amber turn signal lens L · 905-05/2, US  /  L15R Amber turn signal lens R · 905-05/2, US](../cad/lighting.step) | Study |
+| P450-04 | 914 631 957 10 | [L16L Signal base gasket L · 905-05/3  /  L16R Signal base gasket R · 905-05/3](../cad/lighting.step) | Study |
+| P450-20 | 914 631 405 00 | [L17L Side marker base L · 905-05/11](../cad/lighting.step) | Study |
+| P450-21 | 914 631 408 00 | [L17R Side marker base R · 905-05/11](../cad/lighting.step) | Study |
+| P450-22 |  | [L18L Amber side marker lens L · 905-05/12](../cad/lighting.step) | Study |
+| P450-23 | 914 631 946 00 | [L18R Amber side marker lens R · 905-05/12](../cad/lighting.step) | Study |
+| P450-31 | 914 631 403 14 | [L19L Rear lamp housing and dividers L · 905-05/17, four studs](../cad/lighting.step) | Study |
+| P450-32 | 914 631 404 14 | [L19R Rear lamp housing and dividers R · 905-05/17, four studs](../cad/lighting.step) | Study |
+| P450-33 | 914 631 939 11 | [L20L Reverse lens zone L · 905-05/18, clear inboard section  /  L21L US wraparound red lens L · 905-05/18, red outboard section](../cad/lighting.step) | Study |
+| P450-34 | 914 631 940 11 | [L20R Reverse lens zone R · 905-05/18, clear inboard section  /  L21R US wraparound red lens R · 905-05/18, red outboard section](../cad/lighting.step) | Study |
 
 ## Supplemental studies
 

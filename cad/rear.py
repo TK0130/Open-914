@@ -151,7 +151,12 @@ for k in (-1,1):
     # Rear-facing lamp recess with a narrow return into the luggage compartment.
     rim=rounded(tail-7,k*542-118.2,480.8,7,236.4,107.4,9.2,X)
     face=face.fuse(rim).cut(rounded(tail-9,k*542-117,482,15,234,105,8,X))
-    for y,z,rad in [(631,243,9),(631,343,9),(163,446,8),(412,534,4),(671,534,4)]:
+    # R09. Four rear lamp studs per housing, recessed lands beside the flange.
+    for yy in [412,671]:
+        for zz in [498,571]:
+            face=face.fuse(cyl(tail-2,k*yy,zz,8.5,2,X))
+            face=face.cut(cyl(tail-3,k*yy,zz,3.6,8,X))
+    for y,z,rad in [(631,243,9),(631,343,9),(163,446,8)]:
         face=face.cut(cyl(tail-4,k*y,z,rad,12,X))
 face=face.fuse(rounded(tail-3,-47,509,3,94,64,17,X))
 face=face.cut(cyl(tail-6,0,541,17,12,X))
@@ -160,7 +165,7 @@ for yy in (-32,32):
 for z,wd,ht in [(264,1030,24),(411,1300,20)]:
     face=face.fuse(rounded(tail+t,-wd/2,z,8,wd,ht,8,X))
     face=face.cut(rounded(tail-2,-wd/2+t,z+t,10,wd-2*t,ht-2*t,6,X))
-put(trunk,"R04","Rear cross panel and lamp apertures","P301-09","PP334 / 801-20/3",face,"#527e91")
+put(trunk,"R04","Rear cross panel and lamp apertures","P301-09","PP334 / 801-20/3, R09 rear lamp lands",face,"#527e91")
 # Shaped engine heat shield beneath the high trunk region.
 shield=prism([(x,-437,z) for x,z in [(wall+11,364),(wall+60,409),(s0-10,409),(s1-13,278),
  (s1+88,278),(s1+88,278+t),(s1-13,278+t),(s0-10,409+t),(wall+60,409+t),(wall+11,364+t)]],Y*874)

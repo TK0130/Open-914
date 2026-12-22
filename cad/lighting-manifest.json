@@ -1,0 +1,366 @@
+[
+  {
+    "key": "L01L",
+    "name": "US sealed beam L",
+    "row": "P444-58",
+    "reference": "905-00/12, 60/50 W. J571d Fig 1 envelope",
+    "volume_mm3": 1187052.96
+  },
+  {
+    "key": "L01R",
+    "name": "US sealed beam R",
+    "row": "P444-58",
+    "reference": "905-00/12, 60/50 W. J571d Fig 1 envelope",
+    "volume_mm3": 1187052.96
+  },
+  {
+    "key": "L02L",
+    "name": "Sealed beam retaining ring L",
+    "row": "P445-13",
+    "reference": "905-00/16, through MY74",
+    "volume_mm3": 12330.92
+  },
+  {
+    "key": "L02R",
+    "name": "Sealed beam retaining ring R",
+    "row": "P445-13",
+    "reference": "905-00/16, through MY74",
+    "volume_mm3": 12330.92
+  },
+  {
+    "key": "L03L",
+    "name": "Pierced aiming bucket L",
+    "row": "P444-16",
+    "reference": "905-00/2",
+    "volume_mm3": 102800.79
+  },
+  {
+    "key": "L03R",
+    "name": "Pierced aiming bucket R",
+    "row": "P444-18",
+    "reference": "905-00/2",
+    "volume_mm3": 102800.79
+  },
+  {
+    "key": "L04L",
+    "name": "Headlamp surround L",
+    "row": "P445-19",
+    "reference": "905-00/18, black",
+    "volume_mm3": 76137.03
+  },
+  {
+    "key": "L04R",
+    "name": "Headlamp surround R",
+    "row": "P445-20",
+    "reference": "905-00/18, black",
+    "volume_mm3": 76137.03
+  },
+  {
+    "key": "L05L",
+    "name": "Hinged carrier and cross tube L",
+    "row": "P444-24",
+    "reference": "905-00/3, folded webs",
+    "volume_mm3": 48214.47
+  },
+  {
+    "key": "L05R",
+    "name": "Hinged carrier and cross tube R",
+    "row": "P444-26",
+    "reference": "905-00/3, folded webs",
+    "volume_mm3": 48214.47
+  },
+  {
+    "key": "L06L",
+    "name": "Output crank L",
+    "row": "P445-47",
+    "reference": "905-00/30",
+    "volume_mm3": 5179.31
+  },
+  {
+    "key": "L06R",
+    "name": "Output crank R",
+    "row": "P445-47",
+    "reference": "905-00/30",
+    "volume_mm3": 5179.31
+  },
+  {
+    "key": "L07L",
+    "name": "Headlight push rod L",
+    "row": "P445-32",
+    "reference": "905-00/25",
+    "volume_mm3": 13163.9
+  },
+  {
+    "key": "L07R",
+    "name": "Headlight push rod R",
+    "row": "P445-32",
+    "reference": "905-00/25",
+    "volume_mm3": 13163.9
+  },
+  {
+    "key": "L08L",
+    "name": "Rod sleeve lower L",
+    "row": "P445-33",
+    "reference": "905-00/26",
+    "volume_mm3": 370.75
+  },
+  {
+    "key": "L08R",
+    "name": "Rod sleeve lower R",
+    "row": "P445-33",
+    "reference": "905-00/26",
+    "volume_mm3": 370.75
+  },
+  {
+    "key": "L09L",
+    "name": "Rod sleeve upper L",
+    "row": "P445-33",
+    "reference": "905-00/26",
+    "volume_mm3": 370.75
+  },
+  {
+    "key": "L09R",
+    "name": "Rod sleeve upper R",
+    "row": "P445-33",
+    "reference": "905-00/26",
+    "volume_mm3": 370.75
+  },
+  {
+    "key": "L10L",
+    "name": "Inner hinge bracket L",
+    "row": "P444-38",
+    "reference": "905-00/6-7, post-1970",
+    "volume_mm3": 13694.33
+  },
+  {
+    "key": "L10R",
+    "name": "Inner hinge bracket R",
+    "row": "P444-38",
+    "reference": "905-00/6-7, post-1970",
+    "volume_mm3": 13694.33
+  },
+  {
+    "key": "L11L",
+    "name": "Outer hinge bracket L",
+    "row": "P444-34",
+    "reference": "905-00/6-7, post-1970",
+    "volume_mm3": 17451.85
+  },
+  {
+    "key": "L11R",
+    "name": "Outer hinge bracket R",
+    "row": "P444-34",
+    "reference": "905-00/6-7, post-1970",
+    "volume_mm3": 17451.85
+  },
+  {
+    "key": "L12L",
+    "name": "Lift motor and gearbox L",
+    "row": "P445-44",
+    "reference": "905-00/29, exterior envelope",
+    "volume_mm3": 404365.12
+  },
+  {
+    "key": "L12R",
+    "name": "Lift motor and gearbox R",
+    "row": "P445-41",
+    "reference": "905-00/29, exterior envelope",
+    "volume_mm3": 404365.12
+  },
+  {
+    "key": "L13L",
+    "name": "Manual lift knob L",
+    "row": "P445-53",
+    "reference": "905-00/33",
+    "volume_mm3": 8144.37
+  },
+  {
+    "key": "L13R",
+    "name": "Manual lift knob R",
+    "row": "P445-53",
+    "reference": "905-00/33",
+    "volume_mm3": 8144.37
+  },
+  {
+    "key": "L14L",
+    "name": "Turn signal reflector pan L",
+    "row": "P450-02",
+    "reference": "905-05/1, two-screw flange",
+    "volume_mm3": 44325.86
+  },
+  {
+    "key": "L14R",
+    "name": "Turn signal reflector pan R",
+    "row": "P450-02",
+    "reference": "905-05/1, two-screw flange",
+    "volume_mm3": 44325.86
+  },
+  {
+    "key": "L15L",
+    "name": "Amber turn signal lens L",
+    "row": "P450-03",
+    "reference": "905-05/2, US",
+    "volume_mm3": 34552.29
+  },
+  {
+    "key": "L15R",
+    "name": "Amber turn signal lens R",
+    "row": "P450-03",
+    "reference": "905-05/2, US",
+    "volume_mm3": 34552.29
+  },
+  {
+    "key": "L16L",
+    "name": "Signal base gasket L",
+    "row": "P450-04",
+    "reference": "905-05/3",
+    "volume_mm3": 8730.69
+  },
+  {
+    "key": "L16R",
+    "name": "Signal base gasket R",
+    "row": "P450-04",
+    "reference": "905-05/3",
+    "volume_mm3": 8730.69
+  },
+  {
+    "key": "L17L",
+    "name": "Side marker base L",
+    "row": "P450-20",
+    "reference": "905-05/11",
+    "volume_mm3": 17834.63
+  },
+  {
+    "key": "L17R",
+    "name": "Side marker base R",
+    "row": "P450-21",
+    "reference": "905-05/11",
+    "volume_mm3": 17834.63
+  },
+  {
+    "key": "L18L",
+    "name": "Amber side marker lens L",
+    "row": "P450-22",
+    "reference": "905-05/12",
+    "volume_mm3": 20522.29
+  },
+  {
+    "key": "L18R",
+    "name": "Amber side marker lens R",
+    "row": "P450-23",
+    "reference": "905-05/12",
+    "volume_mm3": 20522.29
+  },
+  {
+    "key": "L19L",
+    "name": "Rear lamp housing and dividers L",
+    "row": "P450-31",
+    "reference": "905-05/17, four studs",
+    "volume_mm3": 376968.02
+  },
+  {
+    "key": "L19R",
+    "name": "Rear lamp housing and dividers R",
+    "row": "P450-32",
+    "reference": "905-05/17, four studs",
+    "volume_mm3": 376968.02
+  },
+  {
+    "key": "L20L",
+    "name": "Reverse lens zone L",
+    "row": "P450-33",
+    "reference": "905-05/18, clear inboard section",
+    "volume_mm3": 32646.95
+  },
+  {
+    "key": "L20R",
+    "name": "Reverse lens zone R",
+    "row": "P450-34",
+    "reference": "905-05/18, clear inboard section",
+    "volume_mm3": 32646.95
+  },
+  {
+    "key": "L21L",
+    "name": "US wraparound red lens L",
+    "row": "P450-33",
+    "reference": "905-05/18, red outboard section",
+    "volume_mm3": 152551.54
+  },
+  {
+    "key": "L21R",
+    "name": "US wraparound red lens R",
+    "row": "P450-34",
+    "reference": "905-05/18, red outboard section",
+    "volume_mm3": 152551.54
+  },
+  {
+    "key": "L22L",
+    "name": "Mirror base pad L",
+    "row": "P358-37",
+    "reference": "809-00/8, second pad for optional RH mirror",
+    "volume_mm3": 4787.81
+  },
+  {
+    "key": "L22R",
+    "name": "Mirror base pad R",
+    "row": "P358-37",
+    "reference": "809-00/8, second pad for optional RH mirror",
+    "volume_mm3": 4787.81
+  },
+  {
+    "key": "L23L",
+    "name": "Mirror foot and pivot arm L",
+    "row": "P358-34",
+    "reference": "809-00/7, late stem",
+    "volume_mm3": 23747.31
+  },
+  {
+    "key": "L23R",
+    "name": "Mirror foot and pivot arm R",
+    "row": "P358-35",
+    "reference": "809-00/7, late stem",
+    "volume_mm3": 23747.31
+  },
+  {
+    "key": "L24L",
+    "name": "Pressed mirror housing L",
+    "row": "P358-34",
+    "reference": "809-00/7, ruled shoulder sections",
+    "volume_mm3": 39834.68
+  },
+  {
+    "key": "L24R",
+    "name": "Pressed mirror housing R",
+    "row": "P358-35",
+    "reference": "809-00/7, ruled shoulder sections",
+    "volume_mm3": 39834.68
+  },
+  {
+    "key": "L25L",
+    "name": "Glass retaining lip L",
+    "row": "P358-34",
+    "reference": "809-00/7, black insert",
+    "volume_mm3": 10511.36
+  },
+  {
+    "key": "L25R",
+    "name": "Glass retaining lip R",
+    "row": "P358-35",
+    "reference": "809-00/7, black insert",
+    "volume_mm3": 10511.36
+  },
+  {
+    "key": "L26L",
+    "name": "Flat mirror glass L",
+    "row": "P358-34",
+    "reference": "809-00/7, driver",
+    "volume_mm3": 34054.41
+  },
+  {
+    "key": "L26R",
+    "name": "Convex mirror glass R",
+    "row": "P358-35",
+    "reference": "809-00/7, optional, radius unknown",
+    "volume_mm3": 34049.51
+  }
+]

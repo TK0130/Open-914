@@ -233,9 +233,17 @@ for hand,k in [("L",-1),("R",1)]:
     tray=tray.fuse(box(x0,lamp,floor_z+t,back-x0,t,top-floor_z-t))
     tray=tray.fuse(box(back-t,lamp+t,floor_z+t,t,outer-lamp-t,top-floor_z-t))
     tray=tray.cut(cyl(-1064,536,floor_z-4,33,9))
-    for x,z0,rr in [(-1119,231,29),(-1032,267,12),(-1048,330,5)]:
+    for x,z0,rr in [(-1119,231,29),(-1010,241,12)]:
         tray=tray.cut(cyl(x,lamp-3,z0,rr,7,Y))
     tray=tray.cut(cyl(back-5,538,268,47,12,X))
+    # Drive register and three radial adjustment slots in the inboard cheek.
+    lift=json.loads((HERE/"lighting-dimensions.json").read_text())["study"]
+    mx,mz=lift["crank_x"],lift["crank_z"]
+    tray=tray.cut(cyl(mx,lamp-2,mz,16,8,Y))
+    for angle in [0,120,240]:
+        blank=rounded(mx+lift["motor_mount_pitch_radius"]-3.5,lamp-3,mz-7,7,8,14,3,Y)
+        blank.rotate(v(mx,0,mz),Y,angle)
+        tray=tray.cut(blank)
     # Upper return on the back of the formed bucket.
     tray=tray.fuse(box(back-t,lamp,top,t,outer-lamp,t))
     # Raised rim on the lamp wiring opening and two rainwater drains.
@@ -245,7 +253,7 @@ for hand,k in [("L",-1),("R",1)]:
     tray=tray.fuse(box(x0,lamp,top,back-x0-t,13,t))
     for xx in [x0+36,back-36]:
         tray=tray.cut(cyl(xx,lamp+7,top-3,2.7,8))
-    pair(trunk,"F07","Headlamp pocket",["P297-24","P297-27"],"801-15/5, estimated piercing and rim",tray,"#6a9eac")
+    pair(trunk,"F07","Headlamp pocket",["P297-24","P297-27"],"801-15/5, R09 drive register and adjusting slots",tray,"#6a9eac")
     # Formed triangular plate and simplified captive bosses, following the PP337A photo.
     tri=[(-89,-43),(-37,-104),(18,-104),(29,-93),(29,18),(16,27),(-34,27),(-89,-29)]
     basez=deck-t

@@ -4,9 +4,9 @@ from PIL import Image,ImageDraw,ImageFont,ImageFilter
 import numpy as np, math,json,os,sys
 ROOT=Path(__file__).resolve().parents[1]
 mode=sys.argv[1] if len(sys.argv)>1 else "center"
-assert mode in ("center","front","underbody","chassis","rear","consoles","seat","upper","cowl","targa","arches","structure","exterior","door","roof","lids","open","tail","bumpers","engine","rockers","windshield","regulator","door-glass","backlight")
+assert mode in ("center","front","underbody","chassis","rear","consoles","seat","upper","cowl","targa","arches","structure","exterior","door","roof","lids","open","tail","bumpers","engine","rockers","windshield","regulator","door-glass","backlight","raised","lift","headlamp","signals","tail-lamp","mirror")
 geo=[]
-r08=mode in ("windshield","regulator","door-glass","backlight","chassis","tail","open")
+r08=mode in ("windshield","regulator","door-glass","backlight","chassis","tail","open","raised")
 if r08:
     for a in json.loads((ROOT/"build/glazing-mesh.json").read_text()):
         key=a[0]
@@ -28,7 +28,7 @@ if r08:
     if mode=="backlight":
         for a in json.loads((ROOT/"build/upper-mesh.json").read_text()):
             if a[0][:3] in ("U07","U08","U09","U10","U12","U13"):geo.append(a)
-assembly=mode in ("chassis","structure","open","tail")
+assembly=mode in ("chassis","structure","open","tail","raised")
 if assembly or mode in ("center","seat"):geo+=json.loads((ROOT/"build/mesh.json").read_text())
 if assembly or mode in ("front","underbody"):geo+=json.loads((ROOT/"build/front-mesh.json").read_text())
 if assembly or mode in ("rear","consoles"):geo+=json.loads((ROOT/"build/rear-mesh.json").read_text())
@@ -37,7 +37,7 @@ if assembly or mode in ("upper","cowl","targa","arches"):
     limits={"cowl":(1,6),"targa":(7,13),"arches":(14,16)}
     low,high=limits.get(mode,(1,99))
     geo+=[a for a in upper if low<=int(a[0][1:3])<=high or (mode,a[0][:3]) in (("cowl","U18"),("targa","U17"))]
-r07=mode in ("chassis","tail","open","bumpers","engine","rockers")
+r07=mode in ("chassis","tail","open","raised","bumpers","engine","rockers")
 if r07:
     for a in json.loads((ROOT/"build/trim-mesh.json").read_text()):
         n=int(a[0][1:3])
@@ -58,7 +58,7 @@ if mode=="rockers":
         if a[0] in ("C07R","C08R","C09R","C10R"):
             a[3]=np.asarray(a[3])+[0,-325,0]
             geo.append(a)
-r06=mode in ("chassis","exterior","roof","door","lids","open","tail")
+r06=mode in ("chassis","raised","exterior","roof","door","lids","open","tail")
 if r06:
     for a in json.loads((ROOT/"build/exterior-mesh.json").read_text()):
         n=int(a[0][1:3])
@@ -71,6 +71,32 @@ if r06:
         if mode=="roof" and n in (11,12,13):
             a[3]=np.asarray(a[3])+[0,0,{11:-124,12:-90,13:-165}[n]]
         geo.append(a)
+r09=mode in ("chassis","open","tail","raised","lift","headlamp","signals","tail-lamp","mirror")
+if r09:
+    lights=json.loads((ROOT/"build/lighting-mesh.json").read_text())
+    if mode in ("raised","lift","headlamp"):
+        up=json.loads((ROOT/"build/raised-mesh.json").read_text())
+        keys={a[0] for a in up}
+        geo=[a for a in geo if a[0] not in keys]
+        lights=[a for a in lights if a[0] not in keys]+up
+    for a in lights:
+        k=a[0]
+        n=int(k[1:3])
+        if mode=="open" and n>=22:continue
+        if mode=="lift" and (not k.endswith("R") or k[0]!="L" or n>13):continue
+        if mode=="headlamp":
+            if not k.endswith("R") or k[0]=="F" or (k[0]=="L" and n>5):continue
+            a[3]=np.asarray(a[3])+([0,0,98] if k[0]=="E" else [{1:-118,2:-203,3:0,4:-268,5:48}[n],0,0])
+        if mode=="signals":
+            if not k.endswith("R") or not 14<=n<=18:continue
+            a[3]=np.asarray(a[3])+{14:[0,0,-38],15:[-16,0,62],16:[0,0,0],17:[0,0,0],18:[0,47,0]}[n]
+        if mode=="tail-lamp":
+            if not k.endswith("R") or not 19<=n<=21:continue
+            if n!=19:a[3]=np.asarray(a[3])+[156,0,13]
+        if mode=="mirror":
+            if not k.endswith("R") or n<22:continue
+            a[3]=np.asarray(a[3])+{22:[0,-14,-15],23:[0,0,0],24:[0,0,0],25:[44,-8,0],26:[92,-18,0]}[n]
+        geo.append(a)
 if mode=="consoles":geo=[q for q in geo if q[0] in ("R06R","R07R","R08R","R09R","R10R","R11R")]
 if mode=="seat":
     offsets={"C14LI":[0,0,-40],"C15LI":[0,0,0],"C16LI":[-43,0,27],"C17LI":[0,-76,0]}
@@ -81,10 +107,10 @@ buf=np.full((H,W),-1e6,dtype=np.float32)
 rgb=np.full((H,W,3),[245,247,247],dtype=np.uint8)
 def unit(a):return a/np.linalg.norm(a)
 normal=unit(np.array({"seat":[-.8,-1.1,.96],"center":[-.9,1.28,1.25],"front":[-1.05,.72,1.88],
-    "underbody":[-.6,.67,-1.65],"windshield":[-2.6,-.83,.48],"backlight":[1.91,1.35,.87],"regulator":[-.34,-1.95,.67],"door-glass":[-.46,-1.92,.53],"chassis":[-1.28,-1.86,.91],"tail":[1.41,1.74,1.23],"bumpers":[-1.85,.53,.58],"engine":[1.65,.57,1.37],"rockers":[.92,1.69,1.25],"structure":[-.91,1.67,1.16],"open":[1.1,1.7,1.24],
+    "underbody":[-.6,.67,-1.65],"windshield":[-2.6,-.83,.48],"backlight":[1.91,1.35,.87],"regulator":[-.34,-1.95,.67],"door-glass":[-.46,-1.92,.53],"raised":[-1.84,-1.57,.81],"lift":[.76,-2.1,.66],"headlamp":[-1.04,2.1,2.04],"signals":[-1.32,1.73,1.36],"tail-lamp":[1.76,1.43,1.29],"mirror":[1.68,-1.22,.88],"chassis":[-1.28,-1.86,.91],"tail":[1.41,1.74,1.23],"bumpers":[-1.85,.53,.58],"engine":[1.65,.57,1.37],"rockers":[.92,1.69,1.25],"structure":[-.91,1.67,1.16],"open":[1.1,1.7,1.24],
     "exterior":[-1.25,1.92,1.48],"door":[-.92,1.55,.63],"roof":[-.8,1.05,-1.46],"lids":[-.37,.66,-1.8],"upper":[-.78,1.6,.96],"cowl":[-1.85,1.1,1.3],"targa":[1.25,1.65,.97],"arches":[-.7,1.35,.9],"rear":[1.28,1,2.28],"consoles":[-.76,-1.7,-.9]}[mode]))
 right=unit(np.cross([0,0,1],normal))
-if not (r07 or r08):right=-right  # Preserve the framing of archived module plates.
+if not (r07 or r08 or r09):right=-right  # Preserve the framing of archived module plates.
 down=np.cross(right,normal)
 if down[2]*normal[2]>0:down=-down
 proj=np.array([right,down,normal])
@@ -151,9 +177,9 @@ def label(x,y,s,size,font="segoeui",fill=ink):
     d.text((x,y),s,font=ImageFont.truetype(str(name),size),fill=fill)
 print(np.where(occupied)[1].min(),np.where(occupied)[1].max(),np.where(occupied)[0].min(),np.where(occupied)[0].max())
 label(90,53,"OPEN  /  914     +     TYPE  914-4     /     MY 1974    US",33,"consolab","#186373")
-label(83,95,{"seat":"Seat hinge  /  exploded view","center":"Center body structure","front":"Front trunk and wheelhouses","underbody":"Front suspension supports","structure":"Chassis and upper body","chassis":"Body with glazing and brightwork","windshield":"Windshield and reveal  /  exploded","regulator":"Right window regulator and sash","door-glass":"Door glass, lift and inner pressing","backlight":"Rear glass and targa mouldings","tail":"Rear body and engine cover","bumpers":"US bumpers and valances","engine":"Engine lid and grilles  /  exploded view","rockers":"Right rocker and jack access","exterior":"Exterior panel set",
+label(83,95,{"seat":"Seat hinge  /  exploded view","center":"Center body structure","front":"Front trunk and wheelhouses","underbody":"Front suspension supports","structure":"Chassis and upper body","chassis":"Body  /  headlamps closed","raised":"Body  /  headlamps raised","headlamp":"Sealed beam and hinged carrier","lift":"Right headlamp drive  /  raised","mirror":"Optional right mirror  /  exploded","signals":"Front indicator and side marker","tail-lamp":"Rear lamp housing and lens","windshield":"Windshield and reveal  /  exploded","regulator":"Right window regulator and sash","door-glass":"Door glass, lift and inner pressing","backlight":"Rear glass and targa mouldings","tail":"Rear body and engine cover","bumpers":"US bumpers and valances","engine":"Engine lid and grilles  /  exploded view","rockers":"Right rocker and jack access","exterior":"Exterior panel set",
     "door":"Left door  /  inner and outer panels","roof":"Targa roof  /  exploded underside","lids":"Luggage lids  /  underside","open":"Body with closures removed","cowl":"Windshield frame and cowl","upper":"Upper body and rear wheelhouses","targa":"Targa bar and rear window","arches":"Rear wheelhouses","rear":"Rear trunk and engine bay","consoles":"Right rear suspension console"}[mode],78,"segoeuib")
-label(2450,90,("R08" if r08 else "R07" if r07 else "R06" if r06 else "R05" if mode in ("structure","upper","targa","arches","cowl") else "R04")+f"    /    {len(geo)} SOLIDS",34,"consolab")
+label(2450,90,("R09" if r09 else "R08" if r08 else "R07" if r07 else "R06" if r06 else "R05" if mode in ("structure","upper","targa","arches","cowl") else "R04")+f"    /    {len(geo)} SOLIDS",34,"consolab")
 d.line((90,225,2910,225),fill="#c9d3d6",width=3)
 label(2495,410,"ASSEMBLY",33,"consolab","#3b6e77")
 legend=[("#89a6b7","Cabin floor halves"),("#e6a051","Center tunnel"),("#cf8034","Seat crossmember"),("#598b93","Lower firewall"),("#296278","Inner longitudinals"),("#457d8f","Sill closures"),("#9b5736","Jack tubes"),("#e3a354","Jack supports")]
@@ -200,6 +226,17 @@ if r08:
     if mode=="backlight":legend=panes+[("#4e7d8b","Window seat"),("#54899b","Targa crown")]
     if mode=="regulator":legend=lift+[("#263d49","Hand crank"),("#d1dade","Fixed track")]
     if mode=="door-glass":legend=panes+lift+[("#739ba6","Door pressing")]
+if r09:
+    lighting=[("#cee5e6","Sealed beam"),("#bfced4","Retainer"),("#283944","Surround"),("#65869a","Carrier")]
+    if mode in ("raised","tail","open","chassis"):
+        legend=[("#c67642","Front fenders"),("#bd6c40","Rear quarters"),("#87c4d1","Glazing"),("#f19a28","US front lights"),("#b93032","US rear lenses")]
+        if mode!="open":legend+=[("#91b5c0","Mirror glass")]
+        legend+=[("#c98847","Lamp lids"),("#283944","Rubber trim")]
+    if mode=="headlamp":legend=lighting+[("#c98847","Cover")]
+    if mode=="lift":legend=[("#d8a050","Crank and bushes"),("#bfced4","Push rod"),("#65869a","Motor and mount"),("#283944","Surround")]
+    if mode=="signals":legend=[("#f19a28","Amber lenses"),("#65869a","Signal housing"),("#283944","Base seal"),("#bfced4","Marker base")]
+    if mode=="mirror":legend=[("#91b5c0","Convex glass"),("#283944","Seal and pad"),("#bfced4","Shell and stem")]
+    if mode=="tail-lamp":legend=[("#283944","Housing"),("#b93032","Red lens"),("#cee5e6","Reverse insert")]
 for i,(c,tx) in enumerate(legend):
     y=496+78*i
     d.rectangle((2496,y+9,2528,y+41),fill=c)
@@ -211,16 +248,22 @@ guide={"seat":("LEFT   /   INBOARD","S03 + S04","Exploded spacing","for visibili
        "regulator":("PET   /   804-05","Late lift","Static study with","window raised"),
        "door-glass":("PET   /   804-10","RH guides","Inner panel offset","for visibility only"),
        "backlight":("PET   /   810-00","Targa trim","Clear glass with","no heater grid"),
-       "tail":("SCOPE   /   R08","7 modules","Rear view with","lid in place"),
+       "raised":("LIFT STUDY","60 deg","Estimated open","position"),
+       "headlamp":("PET   /   905-00","178 mm","Nominal envelope","Exploded view"),
+       "lift":("PET   /   905-00","9 poses","Crank and rod","lengths estimated"),
+       "mirror":("PET   /   809-00","RH option","Estimated glass","curvature"),
+       "signals":("PET   /   905-05","US lenses","Exploded spacing","for visibility only"),
+       "tail-lamp":("PET   /   905-05","US lens","Lens offset","for visibility"),
+       "tail":("SCOPE   /   R09","8 modules","Rear view with","lid in place"),
        "bumpers":("PET   /   802-00","MY 1974","Front above rear","for comparison"),
        "engine":("PET   /   803-05","3 screens","Coarse openings","for CAD review"),
        "rockers":("PET   /   801-20","B11 + B12","Exploded spacing","for visibility only"),
-       "chassis":("SCOPE   /   R08","7 modules","Body panels in","closed position"),
+       "chassis":("SCOPE   /   R09","8 modules","Body panels in","closed position"),
        "door":("PET   /   804-00","E03 + E04","Exploded spacing","for visibility only"),
        "exterior":("SCOPE   /   R06","5 sets","Wings, doors, lids,","covers and roof"),
        "roof":("PET   /   811-00","Late roof","Exploded spacing","for visibility only"),
        "lids":("PET   /   803","Front + rear","Moved together","for comparison"),
-       "open":("SCOPE   /   R08","Cutaway","Doors, roof and","lids hidden"),
+       "open":("SCOPE   /   R09","Cutaway","Doors, roof and","lids hidden"),
        "structure":("SCOPE   /   R05","4 modules","Exterior panels","still incomplete"),
        "upper":("BODY   /   f","638 mm","Roof gap between","reference planes"),
        "cowl":("BODY   /   l","689 mm","Center span along","inclined opening"),
@@ -233,6 +276,6 @@ label(2490,1270,guide[1],61,"segoeuib")
 label(2495,1364,guide[2],35)
 label(2495,1412,guide[3],35)
 d.line((90,1800,2910,1800),fill="#c9d3d6",width=3)
-label(90,1828,{"backlight":"REAR  /  RIGHT SIDE","regulator":"CABIN SIDE  /  RIGHT DOOR","door-glass":"CABIN SIDE  /  RIGHT DOOR","windshield":"FRONT  /  LEFT SIDE","chassis":"FRONT  /  LEFT SIDE","engine":"REAR  /  UPPER RIGHT","bumpers":"FRONT AND REAR  /  OUTSIDE FACES","rockers":"EXTERIOR  /  RIGHT SIDE","tail":"REAR  /  RIGHT SIDE","targa":"REAR  /  LOWER RIGHT","open":"REAR  /  LOWER RIGHT","door":"CABIN SIDE  /  DRIVER DOOR","roof":"UNDERSIDE  /  ROOF","lids":"UNDERSIDE  /  LIDS","seat":"DETAIL   /   SEAT MOUNT","rear":"REAR  /  LOWER RIGHT","consoles":"INBOARD VIEW  /  RIGHT SIDE"}.get(mode,"FRONT  /  LOWER LEFT"),32,"consolab")
+label(90,1828,{"tail-lamp":"REAR  /  RIGHT SIDE","mirror":"REAR  /  RIGHT SIDE","lift":"INBOARD  /  RIGHT POD","headlamp":"FRONT  /  RIGHT POD","signals":"FRONT  /  RIGHT SIDE","raised":"FRONT  /  LEFT SIDE","backlight":"REAR  /  RIGHT SIDE","regulator":"CABIN SIDE  /  RIGHT DOOR","door-glass":"CABIN SIDE  /  RIGHT DOOR","windshield":"FRONT  /  LEFT SIDE","chassis":"FRONT  /  LEFT SIDE","engine":"REAR  /  UPPER RIGHT","bumpers":"FRONT AND REAR  /  OUTSIDE FACES","rockers":"EXTERIOR  /  RIGHT SIDE","tail":"REAR  /  RIGHT SIDE","targa":"REAR  /  LOWER RIGHT","open":"REAR  /  LOWER RIGHT","door":"CABIN SIDE  /  DRIVER DOOR","roof":"UNDERSIDE  /  ROOF","lids":"UNDERSIDE  /  LIDS","seat":"DETAIL   /   SEAT MOUNT","rear":"REAR  /  LOWER RIGHT","consoles":"INBOARD VIEW  /  RIGHT SIDE"}.get(mode,"FRONT  /  LOWER LEFT"),32,"consolab")
 label(1670,1828,"ESTIMATED GEOMETRY    /    NOT FOR FABRICATION OR LIFTING",32,"consolab","#924531")
 im.resize((1500,960),Image.Resampling.LANCZOS).save(ROOT/"docs"/(mode+".png"))

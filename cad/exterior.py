@@ -12,6 +12,7 @@ def save(file,data):
 
 d=load("exterior-dimensions.json")
 p=d["study"]
+light=load("lighting-dimensions.json")["study"]
 front=load("front-dimensions.json")["study"]
 rear=load("rear-dimensions.json")["study"]
 upper=load("upper-dimensions.json")
@@ -111,9 +112,10 @@ wing=wing.cut(box(-140,650,580,260,89,200))
 wing=wheel_lip(wing,front["arch_x"],p["front_arch_z"],p["front_lip_radius"],bottom,807)
 # Slant the front lower corner, pierce the US lateral marker and the top signal.
 wing=wing.cut(section([(nose-10,130),(nose+106,130),(nose-10,325)],670,190))
-for x,z,r in [(-1031,341,17),(-1056,341,2.5),(-1006,341,2.5)]:
+mx,mz,spacing=light["marker_x"],light["marker_z"],light["marker_half_pitch"]
+for x,z,r in [(mx,mz,17),(mx-spacing,mz,2.5),(mx+spacing,mz,2.5)]:
     wing=wing.cut(cyl(x,oy-15,z,r,28,Y))
-wing=wing.cut(corner_mask(-1189,705,337,153,47,200,23))
+wing=wing.cut(corner_mask(light["signal_x"]-76.5,light["signal_y"]-23.5,337,153,47,200,23))
 wing=wing.fuse(box(hx-t,781,bottom, t,oy-t-781,407))
 for zz in [232,366,523]:
     wing=wing.cut(cyl(hx-4,795,zz,3,9,X))
@@ -122,7 +124,11 @@ quarter=flank(lock,p["deck_half_width"]+p["lid_gap"],bottom).extrude(X*(tail-loc
 quarter=quarter.cut(box(lock-5,690,620,1818-lock+5,76,80))
 quarter=wheel_lip(quarter,u["arch_center_x"],u["arch_center_z"],p["rear_lip_radius"],bottom,u["arch_outer_y"])
 quarter=quarter.cut(section([(2400,130),(tail+5,130),(tail+5,298),(2615,242)],758,92))
+# The upper return of the US rear lens wraps through the shoulder.
+cut_top=light["tail_z"]+light["tail_height"]/2+2
 quarter=quarter.cut(rounded(tail-82,808,479,107,35,102,12,Y))
+quarter=quarter.cut(section([(tail-82,550),(tail+4,550),(tail+4,cut_top),
+                              (tail-72,cut_top),(tail-79,cut_top-3),(tail-82,cut_top-9)],808,38))
 # Bent tab below the lamp pocket at the rear end of the quarter.
 quarter=quarter.fuse(box(tail-t,726,306,t,oy-726-t,153))
 quarter=quarter.cut(cyl(tail-4,766,384,14,7,X))
@@ -146,6 +152,11 @@ skin=skin.fuse(rounded(x1-196,oy-12,488,163,12-t,70,19,Y))
 skin=skin.cut(rounded(x1-196+t,oy-12+t,488+t,163-2*t,16,70-2*t,18,Y))
 for x,z,rad in [(x1-176,531,3.5),(x1-88,531,3.5),(x1-56,511,10)]:
     skin=skin.cut(cyl(x,oy-17,z,rad,24,Y))
+# The two-mirror configuration uses the same stud pitch on both shoulders.
+ang=light["mirror_angle"]
+for sign in [-1,1]:
+    die=round_die(light["mirror_x"]+sign*light["mirror_pitch"]/2,0,sr-8,3.5,16)
+    skin=skin.cut(along(die,v(0,oy-sr,belt-sr),X,-ang))
 pair(doors,"E03","Door skin with folded hems",door_ids,"804-00/1, skin region",skin,"#d78b4e")
 def punch(points,rad,y=dy-4,depth=17):
     tool=section([(x0+a,bottom+b) for a,b in points],y,depth)
@@ -226,11 +237,16 @@ for k in [-1,1]:
 put(lids,"E06","Front lid inner perimeter","P314-03","803-00/1, estimated return depth and hinge holes",frame,"#819eaa")
 # The raised leading curve of each pop-up cover leaves the eyebrow region clear.
 lamp_width=hw-lamp-lid_gap
-lamp_x=back-lid_gap
+lamp_x=light["lid_rear_x"]
 lamp_mask=face([(lamp_x,lamp+lid_gap,300),(lamp_x,hw,300),(nose+77,hw,300),
        ((nose+22,lamp+lid_gap+lamp_width/2,300),(nose+77,lamp+lid_gap,300))]).extrude(Z*400)
 cover=hood_sheet(0,1.3).common(lamp_mask)
-pair(lids,"E07","Pop-up headlamp cover",["P302-16","P302-19"],"801-20/9, closed position",cover,"#c98847")
+# Turned trailing flange with two reliefs inboard of the outside corners.
+lip=hood_sheet(1.3,7).common(box(lamp_x-1.2,lamp+16,300,1.2,lamp_width-24,400))
+cover=cover.fuse(lip)
+for yy in [lamp+45,hw-45]:
+    cover=cover.cut(box(lamp_x-3,yy-7,415,6,14,53))
+pair(lids,"E07","Pop-up headlamp cover",["P302-16","P302-19"],"801-20/9, R09 relieved hinge edge",cover,"#c98847")
 # Rear trunk lid above the R03 seal return. A separate pressed inner frame has
 # a broad central window, hinge holes and a latch landing.
 dw=p["deck_half_width"]

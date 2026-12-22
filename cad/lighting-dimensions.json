@@ -1,0 +1,18 @@
+{
+  "units": "mm",
+  "J571d_figure_1": {
+    "A_max": 178.58, "A_min": 175.82, "B_max": 162.05, "D_min": 167.52,
+    "D_max": 169.54, "E": 9.52, "F_max": 88.9, "T": 152.4, "Y": 7.72, "Z": 0.76
+  },
+  "study": {
+    "lamp_diameter": 178, "lens_root": 168, "lamp_y": 522, "seat_x": -1148,
+    "seat_z": 492, "axle_x": -991, "axle_z": 457, "lift_deg": 60,
+    "crank_x": -1060, "crank_z": 301, "rocker_dx": -65, "rocker_dz": -42,
+    "lid_rear_x": -978, "motor_mount_pitch_radius": 42, "lamp_flange": 1.6,
+    "signal_x": -1112.5, "signal_y": 728.5, "signal_length": 184, "signal_width": 65,
+    "marker_x": -1031, "marker_z": 341, "marker_radius": 36, "marker_half_pitch": 25,
+    "tail_start": 425, "tail_z": 534.5, "tail_height": 108, "turn_break": 269, "tail_tangent_y": 749,
+    "tail_bend_radius": 80, "mirror_x": 291, "mirror_angle": 45, "mirror_pitch": 40,
+    "mirror_glass_width": 141, "mirror_glass_height": 81, "convex_sag": 2.3
+  }
+}

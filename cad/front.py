@@ -269,7 +269,7 @@ def export(name,objects):
         remaining.remove(other)
 doc.saveAs(str(HERE/"front.FCStd"))
 export("front",parts)
-export("chassis",parts+r01)
+# The complete assembly is written by rear.py after all three modules are current.
 App.closeDocument(doc.Name)
 read=App.openDocument(str(HERE/"front.FCStd"))
 assert all(read.getObject(a["key"]).Shape.isValid() for a in manifest)

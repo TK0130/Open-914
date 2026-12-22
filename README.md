@@ -4,13 +4,15 @@
 
 Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.
 
-### R02 · Front and center body
+### R03 · Rear structure and registered chassis
 
-[Combined STEP · 29 solids](cad/chassis.step) · [Front module · FreeCAD](cad/front.FCStd) · [Front module · STEP](cad/front.step) · [Suspension references and underside](cad/front.md)
+[Combined STEP · 54 solids](cad/chassis.step) · [Rear FreeCAD](cad/rear.FCStd) · [Rear STEP](cad/rear.step) · [Rear module and references](cad/rear.md)
 
-![Front trunk, wheelhouses, upper strut seats and center tub](docs/chassis.png)
+[Front module guide](cad/front.md) · [Front module · FreeCAD](cad/front.FCStd) · [Front module · STEP](cad/front.step) · [Suspension references and underside](cad/front.md)
 
-The new front module adds 16 named solids. The front pan, headlamp pockets, bulkhead and wheelhouses share the coordinate system of the center floor. The rear shell, cowl and moving suspension parts are still open.
+![Front, center and rear structure](docs/chassis.png)
+
+The rear module adds rising longitudinals, inner and outer console regions, engine carrier seats, asymmetric engine shelves, the right battery support, rear shock towers and a stepped luggage pan. The upper shell, cowl, external skins and moving suspension parts remain open.
 
 [Center module · FreeCAD](cad/center.FCStd) · [Center module · STEP](cad/center.step) · [Center dimensions](cad/README.md) · [Modeling plan](docs/method.md) · [Measurement record](docs/survey.md)
 

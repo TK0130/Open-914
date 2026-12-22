@@ -48,8 +48,21 @@ with zipfile.ZipFile(ROOT/"cad/front.FCStd") as z:
         if a["key"].endswith("L"):
             mate=next(b for b in front if b["key"]==a["key"][:-1]+"R")
             assert abs(a["volume_mm3"]-mate["volume_mm3"])<.02
-for path,assembly in [("front",front),("chassis",parts+front)]:
+rear=json.loads((ROOT/"cad/rear-manifest.json").read_text())
+rc=json.loads((ROOT/"cad/rear-checks.json").read_text())
+assert len(rear)==25 and len({a["key"] for a in rear+parts+front})==54
+assert {a["key"]:a["mm"] for a in rc}==dict(Floor_q=778,Width_r=1359,Diagonal_s_L=1588,Diagonal_s_R=1588)
+assert all(abs(dist(a["start"],a["end"])-a["mm"])<1e-6 for a in rc)
+with zipfile.ZipFile(ROOT/"cad/rear.FCStd") as z:
+    assert z.testzip() is None
+    names={a.get("name") for a in ElementTree.fromstring(z.read("Document.xml")).findall("./Objects/Object")}
+    for a in rear:
+        assert a["key"] in names and a["volume_mm3"]>0
+        if a["key"].endswith("L") and not a["key"].startswith("R10"):
+            mate=next(b for b in rear if b["key"]==a["key"][:-1]+"R")
+            assert abs(a["volume_mm3"]-mate["volume_mm3"])<.02
+for path,assembly in [("front",front),("rear",rear),("chassis",parts+front+rear)]:
     body=(ROOT/"cad"/(path+".step")).read_text()
     for a in assembly:
         assert body.count(f"PRODUCT('{a['key']}  {a['name']}'")==1,(path,a["key"])
-print("Source, index, links, both native documents, 29 STEP products, mirror pairs and 9 references passed.")
+print("Source, index, links, three native documents, 54 STEP products, mirror pairs and 13 front/rear references passed.")

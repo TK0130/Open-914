@@ -16,9 +16,9 @@ def emit(path, text):
 rows=[json.loads(line) for i in range(10) for line in (B/f"{i}.jsonl").read_text(encoding="utf-8").splitlines()]
 plates=read("bom/plates.json")
 progress=read("bom/progress.json")
-manifest=read("cad/manifest.json")+read("cad/front-manifest.json")
+manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")
 def assembly(key):
-    return "cad/front.step" if key.startswith("F") else "cad/center.step"
+    return "cad/"+{"F":"front","C":"center","R":"rear"}[key[0]]+".step"
 supp=read("bom/supplement.json")
 idmap={r["id"]:r for r in rows}
 assert len(idmap)==len(rows) and len(plates)==138
@@ -40,7 +40,9 @@ for obj in manifest:
     assert obj["row"] in idmap and idmap[obj["row"]]["scope"]!="outside"
     byid[obj["row"]].append(obj)
 for k,parts in byid.items():
-    progress.setdefault(k,dict(state="Study",path=assembly(parts[0]["key"]),
+    paths={assembly(a["key"]) for a in parts}
+    link=next(iter(paths)) if len(paths)==1 else "cad/chassis.step"
+    progress.setdefault(k,dict(state="Study",path=link,
         note=" | ".join(a["key"]+" "+a["name"]+" · "+a["reference"] for a in parts)))
 for k,v in progress.items():
     assert k in idmap and (ROOT/v["path"]).exists()

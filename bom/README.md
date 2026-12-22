@@ -32,19 +32,34 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P291-16 | 914 501 109 10 | [C04 Seat crossmember · PP355](../cad/center.step) | Study |
 | P291-40 | 914 501 164 10 | [F09L Cross-tube mounting saddle L · PP335C form, right ID unresolved](../cad/front.step) | Study |
 | P291-43 |  | [F09R Cross-tube mounting saddle R · PP335C form, right ID unresolved](../cad/front.step) | Study |
-| P294-03 | 914 501 435 10 | [C06L Inner longitudinal L · PP352L / cabin section](../cad/center.step) | Study |
-| P294-11 | 914 501 436 12 | [C06R Inner longitudinal R · PP352R / cabin section](../cad/center.step) | Study |
+| P294-03 | 914 501 435 10 | [C06L Inner longitudinal L · PP352L / cabin section  /  R06L Rising box section L · 801-10/1 rear continuation / PP351  /  R10L Engine sealing shelf L · RD PP319L shape, PET side precedence](../cad/chassis.step) | Study |
+| P294-11 | 914 501 436 12 | [C06R Inner longitudinal R · PP352R / cabin section  /  R06R Rising box section R · 801-10/1 rear continuation / PP351  /  R10R Engine sealing shelf R · RD PP319R shape, PET side precedence](../cad/chassis.step) | Study |
+| P294-19 | 914 501 044 11 | [R07R Inner trailing-arm console R · PP318 form, mirror provisional  /  R08R Outer console mounting pad R · Body-side three-hole support, PET 501-00/2 interface](../cad/rear.step) | Study |
+| P294-23 | 914 501 017 10 | [R07L Inner trailing-arm console L · PP318 form, mirror provisional  /  R08L Outer console mounting pad L · Body-side three-hole support, PET 501-00/2 interface](../cad/rear.step) | Study |
+| P294-27 | 914 501 183 10 | [R09L Engine carrier seat L · 801-10/3](../cad/rear.step) | Study |
+| P294-30 | 914 501 184 10 | [R09R Engine carrier seat R · 801-10/3](../cad/rear.step) | Study |
+| P294-42 | 914 501 825 10 | [R11L Engine seal channel L · PP350  /  R11R Engine seal channel R · PP350](../cad/rear.step) | Study |
+| P294-49 | 914 507 015 10 | [R02 US rear luggage floor · 801-10/(10) US / PP335 region  /  R03 Forward trunk closing wall · Raised trunk front and seal ledge](../cad/rear.step) | Study |
+| P294-61 | 914 501 077 10 | [R12L Upper shock tower L · 801-10/15 tower and reinforcement study](../cad/rear.step) | Study |
+| P295-01 | 914 501 078 10 | [R12R Upper shock tower R · 801-10/15 tower and reinforcement study](../cad/rear.step) | Study |
+| P295-12 | 914 501 594 11 | [R05 Underslung heat shield · 801-10/17](../cad/rear.step) | Study |
 | P297-05 | 914 501 033 10 | [F05L Front wheelhouse L · 801-15/2 integrated cheek, arch and wing rail  /  F06L Upper strut seat L · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
 | P297-06 | 914 501 034 10 | [F05R Front wheelhouse R · 801-15/2 integrated cheek, arch and wing rail  /  F06R Upper strut seat R · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
 | P297-07 | 914 502 031 12 | [F03 Front closing panel · 801-15/3, through MY74](../cad/front.step) | Study |
 | P297-16 | 914 501 051 10 | [F04 Strut bulkhead and top return · 801-15/4, through MY74](../cad/front.step) | Study |
 | P297-24 | 914 502 041 11 | [F07L Headlamp pocket L · 801-15/5, envelope only](../cad/front.step) | Study |
 | P297-27 | 914 502 042 11 | [F07R Headlamp pocket R · 801-15/5, envelope only](../cad/front.step) | Study |
+| P297-45 | 914 502 011 11 | [R01 Upper cabin back panel · 801-15/10](../cad/rear.step) | Study |
 | P297-53 | 914 501 119 14 | [C05 Lower engine firewall · PP326](../cad/center.step) | Study |
+| P297-60 | 914 501 941 11 | [R13L Luggage side wall and gutter L · 801-15/13, aft return  /  R14L Engine bay side closing panel L · PP331 region / 801-15/13](../cad/rear.step) | Study |
+| P298-08 | 914 501 944 11 | [R13R Luggage side wall and gutter R · 801-15/13, aft return  /  R14R Engine bay side closing panel R · PP331 region / 801-15/13](../cad/rear.step) | Study |
 | P298-36 | 914 501 013 10 | [C07L Sill closure L · PP301L](../cad/center.step) | Study |
 | P298-38 | 914 501 014 10 | [C07R Sill closure R · PP301R](../cad/center.step) | Study |
+| P298-54 | 914 501 587 10 | [R16 Battery tray · PP316](../cad/rear.step) | Study |
+| P298-55 | 914 501 073 10 | [R15 Battery pedestal · PP317](../cad/rear.step) | Study |
 | P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
 | P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
+| P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3](../cad/rear.step) | Study |
 | P321-38 | 914 512 263 11 | [Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
 | P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
 | P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |

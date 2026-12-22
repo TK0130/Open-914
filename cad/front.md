@@ -1,6 +1,6 @@
 # Front structure · R02
 
-[FreeCAD front module](front.FCStd) · [16-piece STEP](front.step) · [Combined 29-piece STEP](chassis.step) · [Part map](front-manifest.json) · [Inputs](front-dimensions.json) · [Coordinate checks](front-checks.json)
+[FreeCAD front module](front.FCStd) · [16-piece STEP](front.step) · [Combined chassis STEP](chassis.step) · [Part map](front-manifest.json) · [Inputs](front-dimensions.json) · [Coordinate checks](front-checks.json)
 
 ![Front compartment with wheelhouses, headlamp pockets, spare-wheel stamping, strut seats and divider](../docs/front.png)
 
@@ -51,7 +51,7 @@ For each underbody distance, the solver uses the negative X solution of ΔX² = 
 
 ## Reproduce
 
-With the checked-in center file, run the FreeCAD command below to generate the native front document and both STEP files. Rebuild the center first if its inputs change or if the center preview mesh is absent. See [the center instructions](README.md) for prerequisites.
+With the checked-in center file, run the FreeCAD command below to generate the native front document and module STEP. Use [the rear generator](rear.md) last to export the combined chassis. Rebuild the center first if its inputs change or if the center preview mesh is absent. See [the center instructions](README.md) for prerequisites.
 
 ```powershell
 & 'C:\Program Files\FreeCAD 1.1\bin\python.exe' cad/center.py

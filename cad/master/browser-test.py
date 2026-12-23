@@ -11,9 +11,23 @@ test = """<script>
  const xy=canvas.getBoundingClientRect(),pt={clientX:xy.left+xy.width*.5,clientY:xy.top+xy.height*.5};
  const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===388,'hide');
  $('restore').click();await wait();check(active.length===389,'restore');
- for(const [key,n] of Object.entries({nose:55,bumper:7,corner:55,wings:2,body:299,front:42,rear:3,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
+ for(const [key,n] of Object.entries({trunk:26,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:299,front:42,rear:3,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
  G.value=key;change();await wait();check(active.length===n,key+active.length);if(key==='nose'){$('face').click();check(Math.abs(az+pi/2)<1e-6,'front view')}
  }
+ G.value='service';change();await wait();
+ check(category.options.length===7,'six CAD categories plus all');
+ for(const name of categories){
+  category.value=name;category.onchange();await wait();
+  const list=catalog.filter(o=>o.category===name),expected=list.filter(views[G.value][1]);
+  check(active.length===expected.length&&expected.every(o=>active.includes(o)),name+' geometry');
+  check($('list').childElementCount===list.length,name+' list');
+  check($('loading').hidden===(expected.length>0),name+' empty state');
+ }
+ $('reset').click();await wait();check(active.length===389&&!category.value,'reset category');
+ G.value='trunk';change();await wait();category.value='image reference CAD';category.onchange();await wait();
+ check(active.length===catalog.filter(o=>trunkKeys.has(o.key)&&o.category===category.value).length,'rear studies');$('filter').value='view';listing();check($('list').childElementCount===active.length,'rear list');
+ $('list').firstChild.click();await wait();check($('meta').textContent.includes('image reference CAD')&&$('report').href.includes(pick.key),'evidence');
+ $('filter').value='all';G.value='service';$('reset').click();await wait();
  $('query').value="411407075B";listing();check($('list').childElementCount===2,'search');$('list').firstChild.click();await wait();$('isolate').click();await wait();check(active.length===1,'isolate');$('back').click();await wait();check(active.length===389,'return');
  G.value='front';change();await wait();$('range').value=52;draw();check(gl.getError()===0,'gl error');
  document.querySelector('h1').textContent='PASSED · '+catalog.length

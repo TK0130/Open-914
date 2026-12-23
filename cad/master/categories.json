@@ -1,0 +1,64 @@
+{
+  "Tested CAD": [],
+  "Human reviewed CAD": [],
+  "Reverse engineered CAD": [],
+  "3D Scanned CAD": [
+    {
+      "keys": [
+        "Fullseat",
+        "SeatFoam"
+      ],
+      "evidence": "Stock parts"
+    }
+  ],
+  "image reference CAD": [
+    {
+      "keys": [
+        "SkinE05",
+        "SkinE08",
+        "SkinB13",
+        "SkinU01",
+        "SkinE01R",
+        "SkinE01L",
+        "SkinE02R",
+        "SkinE02L",
+        "SkinE03R",
+        "SkinE03L",
+        "SkinE07R",
+        "SkinE07L",
+        "SkinBrowR",
+        "SkinBrowL",
+        "SkinB16R",
+        "SkinB16L"
+      ],
+      "evidence": "cad/review/outer/README.md"
+    },
+    {
+      "keys": [
+        "E01L",
+        "E01R",
+        "BrowL",
+        "BrowR",
+        "B01",
+        "B02",
+        "B03L",
+        "B03R",
+        "B04L",
+        "B04R",
+        "B09"
+      ],
+      "evidence": "cad/fenders/README.md"
+    },
+    {
+      "keys": [
+        "E02L",
+        "E02R",
+        "E08",
+        "E09",
+        "B06"
+      ],
+      "evidence": "cad/rear/README.md"
+    }
+  ],
+  "Crude placeholder": []
+}

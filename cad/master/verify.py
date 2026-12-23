@@ -78,6 +78,57 @@ parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
 assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 422
 assert set(front) <= set(active)
+
+# A category belongs to a physical occurrence and must point to its evidence.
+categories = read(here / "categories.json")
+assert set(categories) == {"Tested CAD", "Human reviewed CAD", "Reverse engineered CAD",
+                           "3D Scanned CAD", "image reference CAD", "Crude placeholder"}
+assigned = {}
+for label, records in categories.items():
+    for rec in records:
+        path = (root / rec["evidence"]).resolve()
+        assert rec["evidence"] and root in path.parents and path.exists()
+        for key in rec["keys"]:
+            assert key not in assigned
+            assigned[key] = (label, rec["evidence"])
+assert assigned.keys() <= {r["key"] for r in parts}
+for row in parts:
+    assert (row["category"], row["evidence"]) == assigned.get(row["key"], ("Crude placeholder", ""))
+
+rear = here.parent / "rear"
+rear_keys = {"E02L","E02R","E08","E09","B06"}
+assert rear_keys <= set(active)
+for name, keys in [("QuarterL", {"E02L"}), ("QuarterR", {"E02R"}), ("Deck", {"E08","E09"}),
+                   ("RearPad", {"B06"}), ("RearSet", rear_keys)]:
+    assert features(rear / (name + ".FCStd")) == {k:"Part::Feature" for k in keys}
+    step = (rear / (name + ".step")).read_bytes()
+    for key in keys:
+        assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+rear_fit = read(rear / "interference.json")
+assert len(rear_fit) == 60 and max(rear_fit.values()) < .01
+profile = read(rear / "profiles.json")
+assert profile["after"]["independent"]["mean_px"] < profile["before"]["independent"]["mean_px"]
+sections = profile["after"]["sections_mm"]
+assert len(sections) == 9 and all(3.7 < r["projected_gap"] < 4.3 for r in sections)
+assert sections[-1]["lid_width"] - sections[0]["lid_width"] > 100
+assert sections[0]["crest_z"] - sections[-1]["crest_z"] > 30
+checks = read(rear / "curves.json")
+supports = read(rear / "surfaces.json")
+assert len(checks) == 15 and len(supports) == 6
+for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09","Deck"),("B06","RearPad")]:
+    for source in (label, "RearSet", "Open914"):
+        tag = source + "-" + key
+        row = checks[tag]
+        assert row["max_knot_delta"] < 1e-8 and row["centroid_delta_mm"] < .001
+        assert max(row[k] for k in ("max_pole_delta_mm", "max_bounds_delta_mm", "max_edge_sample_delta_mm")) < .001
+        assert row["mass_check_passed"] == (row["volume_delta_mm3"] < .1)
+        if not row["mass_check_passed"]:
+            print(f"STEP mass check flagged {tag}: {row['volume_delta_mm3']:.4f} mm3. See rear/surfaces.json.")
+            assert tag in supports and row["volume_delta_mm3"] / row["brep_mm3"] < 1e-6
+        if key in ("E09","B06"):
+            surf = supports[tag]
+            assert surf["faces"] >= 100 and surf["samples"] > 7000
+            assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
 assert len(active) == 389 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
@@ -105,6 +156,11 @@ for row, entry, chunk in zip(parts, catalog, chunks):
     data = zlib.decompress(base64.b64decode(chunk, validate=True))
     n, f = entry["count"], entry["faces"]
     assert n >= 3 and f > 0 and len(data) == n * 6 + f * (12 if entry["wide"] else 6)
+    if row["key"] in ("E02L", "E02R"):
+        # Decimating these strongly nonuniform meshes can erase the rolled lip.
+        assert f > 200000 and entry["wide"]
+        for dim in range(3):
+            assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(intersections)} nose and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body and {len(tests)} brake interference checks.")

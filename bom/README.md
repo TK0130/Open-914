@@ -83,8 +83,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P301-05 | 914 501 195 10 | [U02 Fresh air trough · 801-20/1, estimated underside  /  U03 Windshield header and inclined A-pillars · 801-20/1, hollow formed surround  /  U04 Recessed windshield seating flange · 801-20/1, aperture subregion  /  U18 Front bulkhead and cowl lower shelf · 801-20/1, footwell envelope and service ports](../cad/upper.step) | Study |
 | P301-08 | 914 503 057 10 | [U01 Cowl grille and hood seal channel · 801-20/2, intake and wiper pockets](../cad/upper.step) | Study |
 | P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3, R09 rear lamp lands](../cad/rear.step) | Study |
-| P301-16 | 914 503 903 11 | [U11L Lock pillar and sail foot L · 801-20/4, jamb region only  /  U12L Outer sail panel L · 801-20/4, sail region only  /  E02L Rear quarter outer panel L · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
-| P301-20 | 914 503 904 11 | [U11R Lock pillar and sail foot R · 801-20/4, jamb region only  /  U12R Outer sail panel R · 801-20/4, sail region only  /  E02R Rear quarter outer panel R · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
+| P301-16 | 914 503 903 11 | [E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row.](../cad/rear/QuarterL.step) | Study |
+| P301-20 | 914 503 904 11 | [E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row.](../cad/rear/QuarterR.step) | Study |
 | P301-30 | 914 503 603 10 | [U07 Targa bar outer crown · 801-20/5, open roof cap](../cad/upper.step) | Study |
 | P302-16 | 914 503 307 10 | [BrowL fixed left eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P302-19 | 914 503 308 10 | [BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
@@ -94,7 +94,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P302-47 | 914 503 044 10 | [B16R Fixed engine side cover R · 801-20/21](../cad/engine-lid.step) | Study |
 | P302-50 | 914 503 043 10 | [B16L Fixed engine side cover L · 801-20/21](../cad/engine-lid.step) | Study |
 | P304-03 | 914 503 023 10 | [B02 sloped front rubber cap with moulded ridge and mounting sockets. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
-| P304-15 | 914 503 027 10 | [B06 Rear rubber top · 802-00/5](../cad/trim.step) | Study |
+| P304-15 | 914 503 027 10 | [B06 Rear bumper rubber top with sloped cap and short returns. Image reference CAD. Verify against original parts.](../cad/rear/RearPad.step) | Study |
 | P304-23 | 914 503 121 10 | [B09 inset standard front valance with rolled lower edge. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P305-05 | 914 505 084 10 | [B01 bowed chrome bumper shell, rolled returns and grille openings. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P305-36 | 914 505 063 10 | [B03L left US rubber over-rider and studs. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
@@ -116,7 +116,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P317-59 | 914 512 140 10 | [B21R Lid hinge leaf R · 803-05/28, static](../cad/engine-lid.step) | Study |
 | P318-17 | 914 512 189 10 | [B19 Rain tray · 803-05/34, four-cylinder cars](../cad/engine-lid.step) | Study |
 | P318-25 | 914 559 231 10 | [B20L Rain drain funnel L · 803-05/37  /  B20R Rain drain funnel R · 803-05/37](../cad/engine-lid.step) | Study |
-| P320-03 | 914 512 001 10 | [E08 Rear trunk lid skin · 803-10/1, crowned outer sheet  /  E09 Rear lid inner pressing · 803-10/1, rolled return and lock drilling](../cad/exterior.step) | Study |
+| P320-03 | 914 512 001 10 | [E08 and E09 Rear trunk lid with compound crown and matching inner pressing. Image reference CAD. Verify against original parts.](../cad/rear/Deck.step) | Study |
 | P320-07 | 914 512 191 10 | [R18L Rear lid shoulder bolt L · PET 803-10 item 3, plain shank  /  R18R Rear lid shoulder bolt R · PET 803-10 item 3, plain shank](../cad/rear.step) | Study |
 | P321-38 | 914 512 263 11 | [Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
 | P324-06 | 914 531 167 10 | [E03L Door skin with folded hems L · 804-00/1, skin region  /  E04L Pierced inner door pressing L · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |

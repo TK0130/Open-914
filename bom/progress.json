@@ -29,6 +29,16 @@
     "path": "cad/discs/Retainer.step",
     "note": "Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope."
   },
+  "P301-16": {
+    "state": "Study",
+    "path": "cad/rear/QuarterL.step",
+    "note": "E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row."
+  },
+  "P301-20": {
+    "state": "Study",
+    "path": "cad/rear/QuarterR.step",
+    "note": "E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row."
+  },
   "P302-16": {
     "state": "Study",
     "path": "cad/fenders/FrontSet.step",
@@ -43,6 +53,11 @@
     "state": "Study",
     "path": "cad/fenders/Bumper.step",
     "note": "B02 sloped front rubber cap with moulded ridge and mounting sockets. Photo study, placement and dimensions unverified."
+  },
+  "P304-15": {
+    "state": "Study",
+    "path": "cad/rear/RearPad.step",
+    "note": "B06 Rear bumper rubber top with sloped cap and short returns. Image reference CAD. Verify against original parts."
   },
   "P304-23": {
     "state": "Study",
@@ -63,6 +78,11 @@
     "state": "Study",
     "path": "cad/fenders/Bumper.step",
     "note": "B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified."
+  },
+  "P320-03": {
+    "state": "Study",
+    "path": "cad/rear/Deck.step",
+    "note": "E08 and E09 Rear trunk lid with compound crown and matching inner pressing. Image reference CAD. Verify against original parts."
   },
   "P321-38": {
     "state": "CAD on file",

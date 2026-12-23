@@ -1,0 +1,38 @@
+{
+  "Deck-E09": {
+    "faces": 100,
+    "samples": 7268,
+    "max_surface_distance_mm": 3.4039471951586467e-10,
+    "area_weighted_distance_mm3": 3.642818335898405e-05
+  },
+  "RearSet-E09": {
+    "faces": 100,
+    "samples": 7268,
+    "max_surface_distance_mm": 3.4039471951586467e-10,
+    "area_weighted_distance_mm3": 3.642818335898405e-05
+  },
+  "Open914-E09": {
+    "faces": 100,
+    "samples": 7268,
+    "max_surface_distance_mm": 3.4039471951586467e-10,
+    "area_weighted_distance_mm3": 3.699659321294996e-05
+  },
+  "RearPad-B06": {
+    "faces": 118,
+    "samples": 10289,
+    "max_surface_distance_mm": 3.369690143928961e-10,
+    "area_weighted_distance_mm3": 3.936881145056026e-05
+  },
+  "RearSet-B06": {
+    "faces": 118,
+    "samples": 10289,
+    "max_surface_distance_mm": 3.369690143928961e-10,
+    "area_weighted_distance_mm3": 3.936881145056026e-05
+  },
+  "Open914-B06": {
+    "faces": 118,
+    "samples": 10289,
+    "max_surface_distance_mm": 3.369690143928961e-10,
+    "area_weighted_distance_mm3": 3.9370780771832154e-05
+  }
+}

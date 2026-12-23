@@ -27,8 +27,19 @@ const byGroup=g=>o=>o.group===g,body=o=>o.base&&!['Front brakes','Rear brakes','
 const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
  'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
 const bumperKeys=new Set(['B01','B02','B03L','B03R','B04L','B04R','B09']);
+const trunkKeys=new Set('E02L E02R E08 E09 R04 L19L L19R L20L L20R L21L L21R B05 B06 B07L B07R B08 B10 B13 B14 B15 B16L B16R B17L B17R B18L B18R'.split(' '));
+const category=$('category');
+const categories=['Tested CAD','Human reviewed CAD','Reverse engineered CAD','3D Scanned CAD','image reference CAD','Crude placeholder'];
+for(const label of categories){
+ const count=catalog.filter(o=>o.category===label).length;
+ category.add(new Option(label+' · '+count,label));
+}
+const matches=o=>!category.value||o.category===category.value;
 const views={
  service:['Service layout',o=>o.base,'Four brake assemblies are spaced outboard for inspection. Hub positions are provisional.'],
+ trunk:['Rear fenders and trunk',o=>trunkKeys.has(o.key),'Orbit to inspect the sweep into the rear lamps. Use Plan to follow the widening lid seam.'],
+ quarters:['Both rear fenders',o=>['E02L','E02R'].includes(o.key),'Inspect the rolled wheel openings, handle recesses and taillight cutouts.'],
+ deck:['Rear trunk lid',o=>['E08','E09'].includes(o.key),'Choose Underbody to see the frame and latch opening. Use Explode to separate the two pressings.'],
  nose:['Front fenders and hood',o=>noseKeys.has(o.key),'Select Front for the grille and guard spacing, or Plan to inspect the bumper bow.'],
  corner:['Left turn signal detail',o=>noseKeys.has(o.key),'Orbit around the lens to inspect the change in curvature from the hood to the fender and bumper cap.'],
  bumper:['Front bumper',o=>bumperKeys.has(o.key),'Seven pieces. Use Explode to separate the chrome shell, top pad, guards, horn grilles and valance.'],
@@ -121,7 +132,7 @@ function draw(at=null){
  gl.uniform1i(U('picking'),!!at);
  for(const o of active){
  gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
- gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key.startsWith('B04')));
+ gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')));
  let id=o.i+1;
  gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:o.rgb);
  gl.drawElements(gl.TRIANGLES,o.faces*3,o.wide?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}
@@ -137,25 +148,29 @@ function viewFor(o){
 }
 function listing(){
  let q=$('query').value.toLowerCase().replace(/[ .-]/g,''),shown=$('filter').value==='view'?active:catalog;
- let entries=shown.filter(o=>[o.key,o.name,o.row,o.number,o.group].join(' ').toLowerCase().replace(/[ .-]/g,'').includes(q));
+ let entries=shown.filter(matches).filter(o=>[o.key,o.name,o.row,o.number,o.group].join(' ').toLowerCase().replace(/[ .-]/g,'').includes(q));
  $('total').textContent=entries.length+' / '+catalog.length;
  const list=$('list');list.replaceChildren();
  for(const o of entries){
  const button=document.createElement('button'),line=document.createElement('span');
- line.textContent=(hidden.has(o)?'Hidden · ':'')+o.key+'   /   '+o.row;
+ line.textContent=(hidden.has(o)?'Hidden · ':'')+o.key+'   /   '+o.row+' · '+o.category;
  button.append(line,document.createTextNode(o.name));button.classList.toggle('on',pick===o);
- button.onclick=()=>{if(!active.includes(o)){G.value=viewFor(o);solo=false;hidden.clear();$('range').value=0;pose()}pick=o;show()};
+ button.onclick=()=>{if(!active.includes(o)){previousGroup=null;G.value=viewFor(o);solo=false;hidden.clear();$('range').value=0;pose()}pick=o;show()};
  button.ondblclick=()=>{pick=o;solo=true;pose();show()};list.appendChild(button)}
  if(!entries.length)list.textContent='No matching parts';
 }
 async function show(){
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
- active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&!hidden.has(o));
+ active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
+ $('report').href=gh+'/issues/new?'+new URLSearchParams({
+  title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
+  body:'Part and BOM row: '+(pick?pick.key+' '+pick.row+' '+pick.number:'')+'\nCAD revision or file: \nVehicle year, market, side and part markings: \nOriginal or replacement: \nReference points, tools and uncertainty: \nMeasured vs CAD (mm): \nFit result or mismatch: \nPhotos or scan and permission to share: '
+ });
  $('title').textContent=solo?pick.name:name;$('hint').textContent=hint;
  $('visible').textContent=active.length+' / '+catalog.filter(test).length+' shown';
  $('label').textContent=pick?pick.key+' · '+pick.name:'Select a component';
- $('meta').textContent=pick?[pick.row,pick.number,pick.group,pick.size.join(' × ')+' mm'].filter(Boolean).join('   /   '):'Click the model or search the parts list.';
+ $('meta').textContent=pick?[pick.category,pick.row,pick.number,pick.group,pick.size.join(' × ')+' mm'].filter(Boolean).join('   /   '):'Click the model or search the parts list.';
  $('isolate').disabled=!pick||solo;$('hide').disabled=!pick||solo||active.length<2;$('back').disabled=!solo;
  $('range').disabled=active.length<2;$('restore').disabled=!hidden.size;
  listing();
@@ -166,19 +181,36 @@ async function show(){
  $('loading').hidden=false;$('loading').textContent='Preparing geometry · '+i+' / '+todo.length;
  await Promise.all(todo.slice(i,i+12).map(o=>o.task||(o.task=unpack(o))))}
  if(id!==seq)return;
- $('loading').hidden=true;ready=true;draw()
+ ready=true;
+ if(!active.length){
+  gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  $('loading').textContent=catalog.some(matches)?'No matches in this view. Choose a different assembly or clear the category.':'No parts have this classification yet. See the contribution guide to submit evidence.';
+  $('loading').hidden=false;
+ }else{$('loading').hidden=true;draw()}
  }catch(e){problem(e)}
 }
 function change(){
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
- if(G.value==='corner')pose(-.99,.34);
+ if(G.value==='trunk')pose(.76,.39);
+ else if(G.value==='quarters')pose(.26,.17);
+ else if(G.value==='deck')pose(.67,.65);
+ else if(G.value==='corner')pose(-.99,.34);
  else if(G.value==='bumper')pose(-1.13,.37);
  else if(['nose','wings'].includes(G.value))pose(-.96,.31);
  else if(['front','rear','inner','outer','seal38','seal40','rearalt'].includes(G.value))pose(-.46,.38);else pose();
  show();
 }
-G.onchange=()=>{history.replaceState(null,'','#'+encodeURIComponent(G.value));change()};$('query').oninput=listing;$('filter').onchange=listing;
-$('range').oninput=()=>draw();$('reset').onclick=change;
+let previousGroup=null;
+category.onchange=()=>{
+ if(previousGroup){G.value=previousGroup;previousGroup=null}
+ const available=catalog.filter(matches);
+ if(available.length&&!available.some(views[G.value][1])){
+  previousGroup=G.value;G.value=viewFor(available[0]);
+ }
+ change();
+};
+G.onchange=()=>{previousGroup=null;history.replaceState(null,'','#'+encodeURIComponent(G.value));change()};$('query').oninput=listing;$('filter').onchange=listing;
+$('range').oninput=()=>draw();$('reset').onclick=()=>{category.value='';category.onchange()};
 $('restore').onclick=()=>{hidden.clear();show()};
 $('face').onclick=()=>pose(-pi/2,.025);$('side').onclick=()=>pose(0,0);$('top').onclick=()=>pose(0,pi/2);$('bottom').onclick=()=>pose(0,-pi/2);
 $('turn').onclick=()=>{az+=pi;draw()};
@@ -203,6 +235,7 @@ canvas.ondblclick=()=>{if(solo){solo=false;pose();show()}else if(pick){solo=true
 window.onresize=()=>draw();
 window.onkeydown=e=>{if(e.key==='Escape'){solo=false;pick=null;pose();show()}};
 function openView(){
+ category.value='';previousGroup=null;
  const key=decodeURIComponent(location.hash.slice(1));
  G.value=Object.hasOwn(views,key)?key:'service';change();
 }

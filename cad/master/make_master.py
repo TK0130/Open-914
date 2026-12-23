@@ -22,6 +22,12 @@ def wheel(q,front,side):
     return at(b,-510 if front else 1940,side*940,160)
 vehicle=cad/'review/chassis/Vehicle'
 colors=data(here/'body-display.json')
+categories={}
+for category,batches in data(here/'categories.json').items():
+    for batch in batches:
+        for key in batch['keys']:
+            assert key not in categories,key
+            categories[key]=(category,batch['evidence'])
 catalog={item['id']:item['number'] for f in (root/'bom').glob('*.jsonl') for item in map(json.loads,f.read_text(encoding='utf-8-sig').splitlines())}
 doc=App.newDocument('Open914')
 groups={};items=[];links=[]
@@ -36,11 +42,12 @@ def add(k,label,group,q,row,col,offset,base=True,mesh=False):
         assert len(q.Solids)==1 and q.isValid() and q.Volume>0,k
         obj.Shape=q
     obj.Label=k+'  '+label
-    for prop,value in [('Tracker',row),('StudyGroup',group),('Evidence','Review only - fit unverified'),('DisplayColor',col)]:
+    category,evidence=categories.get(k,('Crude placeholder',''))
+    for prop,value in [('CADCategory',category),('EvidencePath',evidence),('Tracker',row),('StudyGroup',group),('Evidence','Review only - fit unverified'),('DisplayColor',col)]:
         obj.addProperty('App::PropertyString',prop,'Open914');setattr(obj,prop,value)
     groups[group].addObject(obj);obj.Visibility=base
     if base:items.append(obj)
-    links.append(dict(key=k,native=obj.Name,name=label,group=group,row=row,number=catalog.get(row,''),color=col,offset=offset,base=base,scan=mesh))
+    links.append(dict(key=k,native=obj.Name,name=label,group=group,row=row,category=category,evidence=evidence,number=catalog.get(row,''),color=col,offset=offset,base=base,scan=mesh))
 def bodygroup(r):
     k=r['key'];g=r['source_group']
     if g=='Body':return {'C':'Center structure','F':'Front structure','R':'Rear structure','U':'Upper structure','B':'Sills'}[k[0]]
@@ -49,6 +56,9 @@ shapes=load_doc(vehicle/'Vehicle.FCStd')
 wings=load_doc(cad/'fenders/FrontSet.FCStd')
 assert len(wings)==21 and set(wings)-set(shapes)=={'BrowL','BrowR'}
 shapes.update(wings)
+rear=load_doc(cad/'rear/RearSet.FCStd')
+assert set(rear)=={'E02L','E02R','E08','E09','B06'} <= set(shapes)
+shapes.update(rear)
 for r in data(vehicle/'check.json')['parts']:
     k=r['key'];c,d=colors[k]
     if c=='#bc5f36':c='#b93b2e'
@@ -91,6 +101,7 @@ for k in ('Fullseat','SeatFoam'):
         f=build/(k+'.stl');f.write_bytes(z.read(k+'.stl'))
     add(k,'Driver seat scan' if k=='Fullseat' else 'Seat foam scan','Seat scans',Mesh.Mesh(str(f)),'S13','#c6956c',[0,0,0],False,True)
 for g,grp in groups.items():grp.Visibility=any(r['base'] for r in links if r['group']==g)
+assert set(categories)<={r['key'] for r in links}
 doc.recompute()
 print('Saving',len(links),'items',flush=True)
 doc.saveAs(str(here/'Open914.FCStd'))

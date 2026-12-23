@@ -8,3 +8,4 @@ viewer/model.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary
+cad/rear/*.step binary

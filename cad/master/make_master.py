@@ -47,7 +47,7 @@ def bodygroup(r):
     return {'E':'Exterior','B':'Trim and bumpers','G':'Glass and seals','L':'Lighting and mirrors'}[k[0]]
 shapes=load_doc(vehicle/'Vehicle.FCStd')
 wings=load_doc(cad/'fenders/FrontSet.FCStd')
-assert len(wings)==15 and set(wings)-set(shapes)=={'BrowL','BrowR'}
+assert len(wings)==21 and set(wings)-set(shapes)=={'BrowL','BrowR'}
 shapes.update(wings)
 for r in data(vehicle/'check.json')['parts']:
     k=r['key'];c,d=colors[k]

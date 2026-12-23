@@ -28,13 +28,13 @@ def ramp(x):
 # Nominal lens plane gives way to a curved transition above the amber lens.
 rails=tab([(x,ramp(x),755,w) for x,w in
     [(-1215,812),(-1195,816),(-1175,819),(-1150,821),(-1125,822),
-     (-1100,823),(-1092,823.3),(-1087,823.45)]]+
-    [(-1078,567,755,823.6),(-1063,577.2,755,823.8),(-1035,586.5,755.3,824),
+     (-1100,823),(-1095,823.18),(-1092,823.3)]]+
+    [(-1086,557.2,755,823.45),(-1077,565.1,755,823.62),(-1063,573.7,755,823.8),(-1035,585.3,755.3,824),
      (-965,598,756,824),(-830,612,758,824),(-660,624,760,823.5),(-510,630,762,823),
      (-315,635.5,765,823.5),(-140,638,769,825),(-15,638.3,772,825.8),(100,638,773,826)])
 def section(x):
     h,c,w=rails(x)
-    if x<=-1087:h=ramp(x);c=755.
+    if x<=-1092:h=ramp(x);c=755.
     # Ease the recess into the cowl. Follow the actual hood at its outer edge.
     edge=684+55*smooth((x+140)/88)
     z=hood_z(x)
@@ -53,19 +53,31 @@ def side(x,z):
     return y+(door-y)*smooth((x+155)/255)
 def point(x,t,lo):
     h,c,w,e,z=section(x)
-    flat=1-smooth((x+1087)/91)
-    # The flat landing narrows around the ends of the oval lens.
-    width=36-16*smooth(min(1,abs((x-origin.x)/62)**2))
+    # The pad follows the projected ellipse of the gasket. The outside cheek
+    # rolls away continuously from its perimeter, including above both tips.
+    a=(x-origin.x)/(92*cos(math.radians(angle)))
+    land=33.2**2*(1-a*a)
+    # Smooth the positive part near the ends. This lets the crest round off
+    # longitudinally instead of carrying a rectangular flat into the shoulder.
+    radius=sqrt(.5*(land+math.hypot(land,62)))
+    ordinary=smooth((x+1093)/112)
     if t<0:
         f=-t
         y=c+(e-c)*f
-        drop=(1-flat)*smooth(f)+flat*smooth((f-width/71)/(1-width/71))
-        return [x,y,h-(h-z)*drop]
+        along=max(0.,(c-y-radius)/(c-e-radius))
+        # Gentler roll at the crown. Curl back toward the shut line.
+        fade=along**2*(2.35-1.35*along)
+        fade=fade+(smooth(f)-fade)*ordinary
+        return [x,y,h-(h-z)*fade]
     d=(h-lo)*t*t
     y=side(x,h-d)
-    # The gasket rests on the flat top of the ramp. Round into the outside cheek.
-    relief=smooth((y-c-width)/19)
-    return [x,y,h-d*(1-flat*(1-relief))]
+    distance=max(0.,y-c-radius)
+    # Solve for depth left after rounding the lens land into the flank.
+    reach=max(1.,w-c-radius)
+    rel=min(1.,distance/reach)
+    roll=rel*rel*(2.45-1.45*rel)
+    roll+=(1-roll)*smooth((d-28)/55)
+    return [x,y,h-d*(ordinary+(1-ordinary)*roll)]
 def reverse(a,v):
     q=np.gradient(a,v,axis=1,edge_order=2)
     n=np.stack([q[:,:,0]*0,-q[:,:,2],q[:,:,1]],axis=-1)
@@ -89,7 +101,7 @@ def skin():
         rim.append(row)
     rim=np.array(rim)
     # Inner gutter, crest, outer tumble and wheel opening share one transverse parameter.
-    levels=np.r_[np.linspace(-1,0,16),np.arange(.025,.401,.025),np.linspace(.44,1,15)]
+    levels=np.r_[np.linspace(-1,0,21),np.linspace(.02,.40,20),np.linspace(.44,1,15)]
     assert np.min(np.diff(levels))>.001
     v=np.where(levels<0,levels*71,levels*187+levels**2*242)
     band=[]

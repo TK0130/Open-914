@@ -12,11 +12,11 @@ The [master assembly](cad/master/README.md) opens with 389 solids. The four brak
 
 Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.
 
-### Front fender revision
+### Front bumper and fender revision
 
 [Compare the old and new front contours](cad/fenders/README.md) · [Left STEP](cad/fenders/FenderL.step) · [Right STEP](cad/fenders/FenderR.step) · [Isolate both fenders](https://tk0130.github.io/Open-914/#wings)
 
-The master now includes the raised turn-signal ramps, revised wheel openings and two fixed headlamp eyebrows. The existing hood is the reference for the lower shut line. All contour and fit measurements remain provisional.
+Inspect the [turn signal surround](https://tk0130.github.io/Open-914/#corner) and the [seven-piece front bumper](https://tk0130.github.io/Open-914/#bumper) in the master. The curved shell, rubber cap, guards, grilles and valance also have a [standalone STEP file](cad/fenders/Bumper.step). The existing hood is the reference for the lower shut line. All contour and fit measurements remain provisional.
 
 ### Front wheel bearings and grease seal · 914-4
 

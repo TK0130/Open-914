@@ -20,6 +20,7 @@ vm.runInNewContext(html.split('<script>')[1].split('</script>')[0]+[
   "$('reset').onclick();$('query').value='91462411411';filter();assert(list.some(r=>r[12].includes('L12L')))",
   "$('reset').onclick();$('query').value='91463194011';filter();assert(list.some(r=>r[11]==='cad/lighting.step' && r[12].includes('L20R') && r[12].includes('L21R')))",
   "assert(records.find(r=>r[0]==='P358-35')[12].includes('L26R'))",
+  "for(const id of ['P305-05','P304-03','P305-36','P305-38','P364-63','P365-08','P304-23']){const r=records.find(r=>r[0]===id);assert(r[7]==='Study' && r[11]==='cad/fenders/Bumper.step')}",
   "assert(records.find(r=>r[0]==='P444-02')[7]==='Unmodeled')",
   "$('reset').onclick();$('query').value='91454204310';filter();assert(list.some(r=>r[11]==='cad/regulators.step' && r[12].includes('G22L')))",
   "$('reset').onclick();$('query').value='91454204012';filter();assert(list.some(r=>r[11]==='cad/glazing.step' && r[12].includes('G11R') && r[12].includes('G32R')))",

@@ -32,10 +32,15 @@ light((-3,1,-1),135,.8,4,(.78,.91,1))
 light((0,-4,-2.5),65,3,1,(1,1,1))
 views={'Side':(0,1,0),'Face':(-1.3,1,.64),'Back':(1.12,1,.67),'Front':(-1.17,-1.68,.94),'Rear':(1.39,-1.68,.91),'Spread':(-1.05,-1.6,1.2),'Plan':(0,-.00001,1),'Check':(.11,-1,.12),'Door':(.46,1,.5),'Dorsal':(-.55,-1.37,2.7)}
 views.update(Before=(-1,-.93,.55),OldSide=(-.12,-1,.1),Head=(-1,0,.035),Angle=(-1,-.93,.55),Wing=(-.9,-1.5,.75),Contour=(-.12,-1,.1),Inner=(-1,1,.32),Top=(-.8,-.25,1.4))
+views.update(Previous=(-1,-.78,.37),Revised=(-1,-.78,.37),FrontPad=(-1,-.36,.56),
+             OldCorner=(-1,-.77,.47),Corner=(-1,-.77,.47),BumperPlan=(0,-.001,1),Profile=(-.24,-1,.09))
 for name in sys.argv[sys.argv.index('--')+1:]:
-    data=json.loads((p/('wing-before.json' if name in ('Before','OldSide') else 'wing-focus.json')).read_text())
+    source='first-nose.json' if name in ('Previous','OldCorner') else 'wing-before.json' if name in ('Before','OldSide') else 'wing-focus.json'
+    data=json.loads((p/source).read_text())
     objects=[];coords=[]
     for key,label,col,vs,faces,offset in data:
+        if name in ('BumperPlan','FrontPad') and not key.startswith('B0'):continue
+        if name in ('Previous','Revised','Profile') and key=='U01':continue
         if name in ['Wing','Contour','Inner','OldSide'] and key!='E01L':continue
         if name in ['Angle','Head','Side','Top','Before'] and key=='U01':continue
         if name=='Door' and key not in ['E01R','E03R','E02R']:continue
@@ -67,6 +72,14 @@ for name in sys.argv[sys.argv.index('--')+1:]:
         if key.startswith(('E0','B1','U01','Brow')):
             metal.inputs['Metallic'].default_value=.24
             metal.inputs['Roughness'].default_value=.245
+        if key in ('B01','B04L','B04R'):
+            metal.inputs['Metallic'].default_value=.9
+            metal.inputs['Roughness'].default_value=.22
+            metal.inputs['Base Color'].default_value=(.62,.68,.73,1)
+        if key in ('B02','B03L','B03R','B09'):
+            metal.inputs['Base Color'].default_value=(.014,.017,.021,1)
+            metal.inputs['Metallic'].default_value=.04
+            metal.inputs['Roughness'].default_value=.49
         ob.data.materials.append(mat)
     lo=Vector([min(v[i] for v in coords) for i in range(3)])
     hi=Vector([max(v[i] for v in coords) for i in range(3)])
@@ -75,6 +88,9 @@ for name in sys.argv[sys.argv.index('--')+1:]:
     scene.render.resolution_x=1320
     scene.render.resolution_y=955 if name not in ('Side','Plan') else 735
     cam.ortho_scale=max(hi.x-lo.x,(hi.y-lo.y)*scene.render.resolution_x/scene.render.resolution_y)*1.06
+    if name in ('Corner','OldCorner'):
+        camera.location=(Vector((-1122,-728,431))-mid)*scale+rot@Vector((0,0,8))
+        cam.ortho_scale=528*scale
     if name=='Door':
         camera.location=rot@((lo+hi)*.5+Vector((0,0,8)))+Vector((-.16,0,0))
         cam.ortho_scale*=.45

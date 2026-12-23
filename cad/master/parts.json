@@ -2214,11 +2214,11 @@
   "group": "Trim and bumpers",
   "row": "P305-05",
   "number": "914 505 084 10",
-  "color": "#b6bfc1",
+  "color": "#c2cbd1",
   "offset": [
-   -740.0,
-   0.0,
-   0.0
+   -740,
+   0,
+   0
   ],
   "base": true,
   "scan": false
@@ -2230,11 +2230,11 @@
   "group": "Trim and bumpers",
   "row": "P304-03",
   "number": "914 503 023 10",
-  "color": "#253843",
+  "color": "#272b30",
   "offset": [
-   -740.0,
-   0.0,
-   100.0
+   -740,
+   0,
+   202
   ],
   "base": true,
   "scan": false
@@ -2246,11 +2246,11 @@
   "group": "Trim and bumpers",
   "row": "P304-23",
   "number": "914 503 121 10",
-  "color": "#415c69",
+  "color": "#2e3338",
   "offset": [
-   -740.0,
-   -0.0,
-   -90.0
+   -740,
+   0,
+   -232
   ],
   "base": true,
   "scan": false
@@ -2262,11 +2262,11 @@
   "group": "Trim and bumpers",
   "row": "P305-38",
   "number": "914 505 064 10",
-  "color": "#253843",
+  "color": "#22272a",
   "offset": [
-   -837.0,
-   -0.0,
-   -0.0
+   -1110,
+   105,
+   0
   ],
   "base": true,
   "scan": false
@@ -2278,11 +2278,11 @@
   "group": "Trim and bumpers",
   "row": "P305-36",
   "number": "914 505 063 10",
-  "color": "#253843",
+  "color": "#22272a",
   "offset": [
-   -837.0,
-   -0.0,
-   -0.0
+   -1110,
+   -105,
+   0
   ],
   "base": true,
   "scan": false
@@ -2294,11 +2294,11 @@
   "group": "Trim and bumpers",
   "row": "P364-63",
   "number": "914 559 257 10",
-  "color": "#d1b388",
+  "color": "#c4cacf",
   "offset": [
-   -805.0,
-   -0.0,
-   -0.0
+   -948,
+   -110,
+   0
   ],
   "base": true,
   "scan": false
@@ -2310,11 +2310,11 @@
   "group": "Trim and bumpers",
   "row": "P365-08",
   "number": "914 559 258 10",
-  "color": "#d1b388",
+  "color": "#c4cacf",
   "offset": [
-   -805.0,
-   -0.0,
-   -0.0
+   -948,
+   110,
+   0
   ],
   "base": true,
   "scan": false

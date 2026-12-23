@@ -93,12 +93,12 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P302-25 | 914 559 267 10 | [B12L Jack aperture cap L · 801-20/10-1, see S16  /  B12R Jack aperture cap R · 801-20/10-1, see S16](../cad/trim.step) | Study |
 | P302-47 | 914 503 044 10 | [B16R Fixed engine side cover R · 801-20/21](../cad/engine-lid.step) | Study |
 | P302-50 | 914 503 043 10 | [B16L Fixed engine side cover L · 801-20/21](../cad/engine-lid.step) | Study |
-| P304-03 | 914 503 023 10 | [B02 extended upper rubber between bumper and front shut line. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P304-03 | 914 503 023 10 | [B02 sloped front rubber cap with moulded ridge and mounting sockets. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P304-15 | 914 503 027 10 | [B06 Rear rubber top · 802-00/5](../cad/trim.step) | Study |
-| P304-23 | 914 503 121 10 | [B09 Front valance, standard · 802-00/9](../cad/trim.step) | Study |
-| P305-05 | 914 505 084 10 | [B01 Front bumper, chrome · 802-00/15, through MY74](../cad/trim.step) | Study |
-| P305-36 | 914 505 063 10 | [B03L Front guard L · 802-00/27, US](../cad/trim.step) | Study |
-| P305-38 | 914 505 064 10 | [B03R Front guard R · 802-00/27, US](../cad/trim.step) | Study |
+| P304-23 | 914 503 121 10 | [B09 inset standard front valance with rolled lower edge. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
+| P305-05 | 914 505 084 10 | [B01 bowed chrome bumper shell, rolled returns and grille openings. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
+| P305-36 | 914 505 063 10 | [B03L left US rubber over-rider and studs. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
+| P305-38 | 914 505 064 10 | [B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P305-49 | 914 503 009 10 | [B10 Rear valance, left exhaust relief · 802-00/31](../cad/trim.step) | Study |
 | P306-04 | 914 505 092 10 | [B05 Rear bumper, chrome · 802-00/38, MY74](../cad/trim.step) | Study |
 | P306-15 | PCG 722 107 10 | [B08 Tow socket plug · 802-00/43](../cad/trim.step) | Study |
@@ -171,8 +171,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P364-18 |  | [G41R Curved sail moulding R · 810-00/3, optional anodised](../cad/glazing.step) | Study |
 | P364-49 |  | [G42L Sail base moulding L · 810-00/13](../cad/glazing.step) | Study |
 | P364-51 |  | [G42R Sail base moulding R · 810-00/13](../cad/glazing.step) | Study |
-| P364-63 | 914 559 257 10 | [B04L Horn grille L · No auxiliary lamp, item 18](../cad/trim.step) | Study |
-| P365-08 | 914 559 258 10 | [B04R Horn grille R · No auxiliary lamp, item 18](../cad/trim.step) | Study |
+| P364-63 | 914 559 257 10 | [B04L left horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
+| P365-08 | 914 559 258 10 | [B04R right horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P366-13 |  | [G43 Targa bar covering · 810-00/39](../cad/glazing.step) | Study |
 | P366-16 |  | [G40L Textured sail facing L · 810-00/40](../cad/glazing.step) | Study |
 | P366-18 |  | [G40R Textured sail facing R · 810-00/40](../cad/glazing.step) | Study |

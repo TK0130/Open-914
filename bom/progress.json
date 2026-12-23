@@ -41,8 +41,28 @@
   },
   "P304-03": {
     "state": "Study",
-    "path": "cad/fenders/FrontSet.step",
-    "note": "B02 extended upper rubber between bumper and front shut line. Front fender photo study. Mounting and catalog assignment provisional."
+    "path": "cad/fenders/Bumper.step",
+    "note": "B02 sloped front rubber cap with moulded ridge and mounting sockets. Photo study, placement and dimensions unverified."
+  },
+  "P304-23": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B09 inset standard front valance with rolled lower edge. Photo study, placement and dimensions unverified."
+  },
+  "P305-05": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B01 bowed chrome bumper shell, rolled returns and grille openings. Photo study, placement and dimensions unverified."
+  },
+  "P305-36": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B03L left US rubber over-rider and studs. Photo study, placement and dimensions unverified."
+  },
+  "P305-38": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified."
   },
   "P321-38": {
     "state": "CAD on file",
@@ -58,6 +78,16 @@
     "state": "Listed externally",
     "path": "Stock parts/Mechanical/Interior/Seats/Driver Seat/readme.md",
     "note": "Right rail in the seat assembly. Listing references this number. No released solid in this checkout."
+  },
+  "P364-63": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B04L left horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified."
+  },
+  "P365-08": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B04R right horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified."
   },
   "P444-24": {
     "state": "Study",

@@ -26,9 +26,12 @@ $('step').onclick=async e=>{
 const byGroup=g=>o=>o.group===g,body=o=>o.base&&!['Front brakes','Rear brakes','Front bearings'].includes(o.group),brakes=o=>o.base&&!body(o);
 const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
  'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
+const bumperKeys=new Set(['B01','B02','B03L','B03R','B04L','B04R','B09']);
 const views={
  service:['Service layout',o=>o.base,'Four brake assemblies are spaced outboard for inspection. Hub positions are provisional.'],
- nose:['Front fenders and hood',o=>noseKeys.has(o.key),'The amber turn signals sit on steep ramps above the lower hood. Select Front to compare the two sides.'],
+ nose:['Front fenders and hood',o=>noseKeys.has(o.key),'Select Front for the grille and guard spacing, or Plan to inspect the bumper bow.'],
+ corner:['Left turn signal detail',o=>noseKeys.has(o.key),'Orbit around the lens to inspect the change in curvature from the hood to the fender and bumper cap.'],
+ bumper:['Front bumper',o=>bumperKeys.has(o.key),'Seven pieces. Use Explode to separate the chrome shell, top pad, guards, horn grilles and valance.'],
  wings:['Both front fenders',o=>['E01L','E01R'].includes(o.key),'Select a wing to inspect the rolled arch, indicator aperture, fixing holes and side marker pattern.'],
  body:['Body and fittings',body,'Closed pose with panels, glass, trim and lighting. Choose Front fenders and hood for a closer look.'],
  structure:['Bare structure',o=>o.group.includes('structure')||o.group==='Sills','Floor, longitudinals, wheelhouses, consoles, pillars and targa structure.'],
@@ -58,14 +61,23 @@ function init(){
  uniform mat3 rot;uniform vec3 off,sc;uniform vec2 pan;out vec3 world,n;
  void main(){world=rot*(p+off);n=rot*normal;gl_Position=vec4(world*sc+vec3(pan,0.),1.);}`],
  [gl.FRAGMENT_SHADER,`#version 300 es
- precision highp float;in vec3 n,world;out vec4 frag;uniform vec3 color;uniform bool picking;
+ precision highp float;in vec3 n,world;out vec4 frag;uniform vec3 color;uniform bool picking,chrome;
  void main(){if(picking){frag=vec4(color,1.);return;}
  vec3 face=normalize(cross(dFdx(world),dFdy(world)));vec3 v=normalize(n);
  if(dot(face,v)<0.)v=-v;float cosine=dot(face,v);v=normalize(mix(face,v,smoothstep(.94,.999,cosine)));if(v.z<0.)v=-v;
  vec3 r=reflect(vec3(0.,0.,-1.),v);
  float diffuse=.52+.52*max(0.,dot(normalize(vec3(-.5,.65,.7)),v))+.12*v.y;
  float high=.27*pow(max(0.,dot(r,normalize(vec3(-.4,.66,.67)))),20.)+.17*pow(max(0.,dot(r,normalize(vec3(.74,.48,-.25)))),12.);
- frag=vec4(color*diffuse+vec3(high+.13*pow(1.-abs(v.z),3.)),1.);}`]]){
+ if(chrome){
+   // Directional studio reflection emphasizes the long bow and both returns.
+   float t=r.y+.17*r.x+.08;
+   float sky=smoothstep(-.14,.14,t);
+   vec3 env=mix(vec3(.39,.39,.395),vec3(.80,.86,.91),sky);
+   env+=.20*exp(-pow(abs((t+.45)*4.),2.))+.25*exp(-pow(abs((t-.42)*5.),2.));
+   env-=.17*exp(-pow(abs(t*8.),2.));
+   env+=.19*exp(-pow(abs((r.x+.55)*7.),2.));
+   frag=vec4(env*.87+.13*color*diffuse,1.);
+ }else frag=vec4(color*diffuse+vec3(high+.13*pow(1.-abs(v.z),3.)),1.);}`]]){
  const s=gl.createShader(type);gl.shaderSource(s,code);gl.compileShader(s);
  if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));gl.attachShader(program,s)}
  gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
@@ -102,11 +114,14 @@ function draw(at=null){
  for(let j=0;j<3;j++){const k=rot[i+3*j];center+=k*(o.lo[j]+o.span[j]/2+o.shift[j]);rad+=Math.abs(k)*o.span[j]/2}
  lo[i]=Math.min(lo[i],center-rad);hi[i]=Math.max(hi[i],center+rad)}}
  let mid=lo.map((_,i)=>lo.reduce((sum,x,j)=>sum+(x+hi[j])*.5*rot[i*3+j],0));
- const size=1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
- gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
+ const detail=G.value==='corner'&&!solo&&+$('range').value===0;
+ if(detail)mid=[-1128,-733,445];
+ const size=detail?zoom*Math.min(w/655,h/445):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
+ gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,detail?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
  gl.uniform1i(U('picking'),!!at);
  for(const o of active){
  gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
+ gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key.startsWith('B04')));
  let id=o.i+1;
  gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:o.rgb);
  gl.drawElements(gl.TRIANGLES,o.faces*3,o.wide?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}
@@ -156,7 +171,9 @@ async function show(){
 }
 function change(){
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
- if(['nose','wings'].includes(G.value))pose(-.96,.31);
+ if(G.value==='corner')pose(-.99,.34);
+ else if(G.value==='bumper')pose(-1.13,.37);
+ else if(['nose','wings'].includes(G.value))pose(-.96,.31);
  else if(['front','rear','inner','outer','seal38','seal40','rearalt'].includes(G.value))pose(-.46,.38);else pose();
  show();
 }

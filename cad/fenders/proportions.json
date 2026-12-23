@@ -1,0 +1,73 @@
+{
+  "image_crop": [
+    0,
+    544,
+    1920,
+    980
+  ],
+  "scale": 0.5,
+  "reference_span": {
+    "photo_px": [
+      61,
+      892
+    ],
+    "model_mm": 1675.86,
+    "photo_percent": 100.0,
+    "model_percent": 100.0
+  },
+  "rubber_height": {
+    "photo_px": [
+      38,
+      80
+    ],
+    "model_mm": 76.72,
+    "photo_percent": 5.05,
+    "model_percent": 4.58
+  },
+  "face_height": {
+    "photo_px": [
+      80,
+      157
+    ],
+    "model_mm": 152.0,
+    "photo_percent": 9.27,
+    "model_percent": 9.07
+  },
+  "grille_width": {
+    "photo_px": [
+      129,
+      250
+    ],
+    "model_mm": 233.42,
+    "photo_percent": 14.56,
+    "model_percent": 13.93
+  },
+  "grille_height": {
+    "photo_px": [
+      81,
+      151
+    ],
+    "model_mm": 135.2,
+    "photo_percent": 8.42,
+    "model_percent": 8.07
+  },
+  "grille_center_spacing": {
+    "photo_px": [
+      189,
+      766
+    ],
+    "model_mm": 1132.06,
+    "photo_percent": 69.43,
+    "model_percent": 67.55
+  },
+  "guard_center_spacing": {
+    "photo_px": [
+      278,
+      677
+    ],
+    "model_mm": 788.3,
+    "photo_percent": 48.01,
+    "model_percent": 47.04
+  },
+  "x_setback_at_y727_z233_mm": 71.39
+}

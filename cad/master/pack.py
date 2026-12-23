@@ -61,7 +61,11 @@ for i,r in enumerate(parts):
         continue
     # Preserve the much finer, separate browser level of detail. Positions use each
     # part's own box rather than vehicle-scale quantization.
-    target=76000 if r['key'] in ('E01L','E01R') else 85000 if r['scan'] else (20000 if r['group']=='Curved skins' else max(1250,min(30000,int(len(f)*.54))))
+    if r['key'] in ('E01L','E01R'):target=90000
+    elif r['key'].startswith(('B01','B02','B03','B04','B09','L15')):target=len(f)
+    elif r['scan']:target=85000
+    elif r['group']=='Curved skins':target=20000
+    else:target=max(1250,min(30000,int(len(f)*.54)))
     v,f=reduced(v,f,target)
     assert len(f)>0 and f.max()<len(v)
     lo=v.min(0);span=np.maximum(np.ptp(v,axis=0),1e-10)

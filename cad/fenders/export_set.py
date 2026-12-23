@@ -50,4 +50,5 @@ if __name__=='__main__':
     for side in 'LR':
         key='E01'+side
         save('Fender'+side,{key:modified[key]})
+    save('Bumper',{k:q for k,q in modified.items() if k.startswith('B0')})
     save('FrontSet',modified)

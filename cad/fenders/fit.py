@@ -25,21 +25,16 @@ def parts(base):
         q=check(q,k)
         result[k]=q
         result[k[:-1]+'L']=q.mirror(O,Y)
-    # Close the visible trough between the outer bumper lip and front shut line.
-    cap=box(-1320,-757,379,102,1514,5)
-    for hand in [-1,1]:
-        end=box(-1318,750 if hand==1 else -838,379,149,88,5)
-        radius=Part.makeCylinder(94,5,V(-1224,744*hand,379))
-        cap=cap.fuse(end.common(radius).cut(box(-1218,-827,375,70,1654,15)))
-    result['B02']=check(base['B02'].fuse(cap).removeSplitter(),'pad')
+    from bumper import bumper_set
+    result.update(bumper_set())
     return result
 def preview(base,updated,filename='wing-focus.json'):
     from mesh import mesh
     data=[]
-    for k in ['E05','E06','B01','B03R','B03L','B04R','B04L','B09','U01','E07R','E07L',*updated]:
+    for k in dict.fromkeys(['E05','E06','B01','B03R','B03L','B04R','B04L','B09','U01','E07R','E07L',*updated]):
         q=updated[k] if k in updated else base[k]
         col=('#fa870c' if k.startswith(('L15','L18')) else '#c83422' if k.startswith(('E0','Brow','U01'))
-             else '#b6bdc0' if k=='B01' else '#303138')
+             else '#c1c6ca' if k=='B01' or k.startswith('B04') else '#26282a')
         data.append(mesh(k,q,color=col))
     (build/filename).write_text(json.dumps(data))
 def audit(base,updated):
@@ -66,4 +61,16 @@ if __name__=='__main__':
     new=parts(src)
     if 'preview' in sys.argv:preview(src,new)
     if 'before' in sys.argv:preview(src,{k:src[k] for k in new if k in src},'wing-before.json')
+    if 'previous' in sys.argv:
+        # Use the first raised-fender release for the matched comparison board.
+        import subprocess
+        ref=build/'previous-front.FCStd'
+        ref.write_bytes(subprocess.check_output([
+            'git','-c','safe.directory='+root.as_posix(),'show',
+            '0d966ce72a2fafb89c5675872903793f66ff6587:cad/fenders/FrontSet.FCStd'
+        ],cwd=root))
+        d=App.openDocument(str(ref))
+        old={o.Name:o.Shape.copy() for o in d.Objects if o.TypeId=='Part::Feature'}
+        App.closeDocument(d.Name)
+        preview(src,old,'first-nose.json')
     if 'audit' in sys.argv:audit(src,new)

@@ -41,9 +41,19 @@ assert len(tests) == 51 and all(0 <= v < .001 for v in tests.values())
 
 wings = here.parent / "fenders"
 front = features(wings / "FrontSet.FCStd")
-assert len(front) == 15
+assert len(front) == 21
+bumper = features(wings / "Bumper.FCStd")
+assert set(bumper) == {"B01","B02","B03L","B03R","B04L","B04R","B09"} <= set(front)
+for name, members in [("Bumper", bumper), ("FrontSet", front)]:
+    step = (wings / (name + ".step")).read_bytes()
+    for key in members:
+        assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+profile = read(wings / "proportions.json")
+assert 68 < profile["x_setback_at_y727_z233_mm"] < 75
+assert 75 < profile["rubber_height"]["model_mm"] < 79
+assert 150 < profile["face_height"]["model_mm"] < 154
 intersections = read(wings / "interference.json")
-assert len(intersections) == 63 and max(intersections.values()) < .01
+assert len(intersections) == 74 and max(intersections.values()) < .01
 curves = read(wings / "curves.json")
 assert len(curves) == 6
 for side in "LR":
@@ -97,4 +107,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
     assert n >= 3 and f > 0 and len(data) == n * 6 + f * (12 if entry["wide"] else 6)
     assert max(memoryview(data)[n * 6:].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(intersections)} nose and {len(tests)} brake interference checks.")

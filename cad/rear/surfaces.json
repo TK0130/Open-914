@@ -30,9 +30,9 @@
     "area_weighted_distance_mm3": 3.936881145056026e-05
   },
   "Open914-B06": {
-    "faces": 118,
-    "samples": 10289,
+    "faces": 137,
+    "samples": 11811,
     "max_surface_distance_mm": 3.369690143928961e-10,
-    "area_weighted_distance_mm3": 3.9370780771832154e-05
+    "area_weighted_distance_mm3": 3.765218042172383e-05
   }
 }

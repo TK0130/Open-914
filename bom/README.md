@@ -95,31 +95,34 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P302-23 | 914 503 125 10 | [B11L Outer rocker cover L · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
 | P302-24 | 914 503 126 10 | [B11R Outer rocker cover R · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
 | P302-25 | 914 559 267 10 | [B12L Jack aperture cap L · 801-20/10-1, see S16  /  B12R Jack aperture cap R · 801-20/10-1, see S16](../cad/trim.step) | Study |
-| P302-47 | 914 503 044 10 | [B16R Fixed engine side cover R · 801-20/21](../cad/engine-lid.step) | Study |
-| P302-50 | 914 503 043 10 | [B16L Fixed engine side cover L · 801-20/21](../cad/engine-lid.step) | Study |
+| P302-47 | 914 503 044 10 | [B16R Right fixed corner cover with grille return and mounting bosses.](../cad/tail/Hatch.step) | Study |
+| P302-50 | 914 503 043 10 | [B16L Left fixed corner cover with grille return and mounting bosses.](../cad/tail/Hatch.step) | Study |
 | P304-03 | 914 503 023 10 | [B02 sloped front rubber cap with moulded ridge and mounting sockets. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
-| P304-15 | 914 503 027 10 | [B06 Rear bumper rubber top with sloped cap and short returns. Image reference CAD. Verify against original parts.](../cad/rear/RearPad.step) | Study |
+| P304-15 | 914 503 027 10 | [B06 Rear upper moulding with raised centre relief and two underside pockets.](../cad/tail/Bumper.step) | Study |
 | P304-23 | 914 503 121 10 | [B09 inset standard front valance with rolled lower edge. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P305-05 | 914 505 084 10 | [B01 bowed chrome bumper shell, rolled returns and grille openings. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P305-36 | 914 505 063 10 | [B03L left US rubber over-rider and studs. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P305-38 | 914 505 064 10 | [B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
-| P305-49 | 914 503 009 10 | [B10 Rear valance, left exhaust relief · 802-00/31](../cad/trim.step) | Study |
-| P306-04 | 914 505 092 10 | [B05 Rear bumper, chrome · 802-00/38, MY74](../cad/trim.step) | Study |
-| P306-15 | PCG 722 107 10 | [B08 Tow socket plug · 802-00/43](../cad/trim.step) | Study |
-| P306-27 | 914 505 085 10 | [B07L Rear guard L · 802-00/44, US](../cad/trim.step) | Study |
-| P306-28 | 914 505 086 10 | [B07R Rear guard R · 802-00/44, US](../cad/trim.step) | Study |
+| P305-49 | 914 503 009 10 | [B10 Curved rear apron with single driver-side exhaust relief. Verify exhaust option.](../cad/tail/Bumper.step) | Study |
+| P306-04 | 914 505 092 10 | [B05 Chrome shell with drawn plate recess, wraparound corners and mounting bridges.](../cad/tail/Bumper.step) | Study |
+| P306-15 | PCG 722 107 10 | [B08 Lip plug and left-side tow access. Size estimated.](../cad/tail/Bumper.step) | Study |
+| P306-27 | 914 505 085 10 | [B07L Left hollow rubber guard with moulded bosses and paired studs.](../cad/tail/Bumper.step) | Study |
+| P306-28 | 914 505 086 10 | [B07R Right hollow rubber guard with moulded bosses and paired studs.](../cad/tail/Bumper.step) | Study |
 | P314-03 | 914 511 001 10 | [E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts  /  E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes](../cad/exterior.step) | Study |
-| P317-03 | 914 512 022 10 | [B13 Engine compartment lid · 803-05/1, five flanged openings](../cad/engine-lid.step) | Study |
-| P317-08 | 914 504 013 10 | [B14 Center engine grille · 803-05/4, coarse mesh](../cad/engine-lid.step) | Study |
-| P317-10 | 914 504 111 10 | [B15 Grille leading edge strip · 803-05/5](../cad/engine-lid.step) | Study |
-| P317-16 | 914 504 011 10 | [B17L Lateral engine grille L · 803-05/9, coarse mesh](../cad/engine-lid.step) | Study |
-| P317-18 | 914 504 012 10 | [B17R Lateral engine grille R · 803-05/9, coarse mesh](../cad/engine-lid.step) | Study |
-| P317-20 | 914 504 107 10 | [B18L Lateral grille piping L · 803-05/10](../cad/engine-lid.step) | Study |
-| P317-21 | 914 504 108 10 | [B18R Lateral grille piping R · 803-05/10](../cad/engine-lid.step) | Study |
-| P317-56 | 914 512 139 10 | [B21L Lid hinge leaf L · 803-05/28, static](../cad/engine-lid.step) | Study |
-| P317-59 | 914 512 140 10 | [B21R Lid hinge leaf R · 803-05/28, static](../cad/engine-lid.step) | Study |
-| P318-17 | 914 512 189 10 | [B19 Rain tray · 803-05/34, four-cylinder cars](../cad/engine-lid.step) | Study |
-| P318-25 | 914 559 231 10 | [B20L Rain drain funnel L · 803-05/37  /  B20R Rain drain funnel R · 803-05/37](../cad/engine-lid.step) | Study |
+| P317-03 | 914 512 022 10 | [B13 Folded hatch with five unequal openings, returned lips, hinge channels and 32 louvres.](../cad/tail/Hatch.step) | Study |
+| P317-08 | 914 504 013 10 | [B14 Centre screen with 1,207 diamond apertures. Flat strands and pitch estimated.](../cad/tail/Hatch.step) | Study |
+| P317-10 | 914 504 111 10 | [B15 Leading grille edge protector. Cross-section inferred.](../cad/tail/Hatch.step) | Study |
+| P317-16 | 914 504 011 10 | [B17L Left fixed grille. 80 pierced diamonds.](../cad/tail/Hatch.step) | Study |
+| P317-18 | 914 504 012 10 | [B17R Right fixed grille. 80 pierced diamonds.](../cad/tail/Hatch.step) | Study |
+| P317-20 | 914 504 107 10 | [B18L Left edge piping carried over from the chassis study.](../cad/tail/Hatch.step) | Study |
+| P317-21 | 914 504 108 10 | [B18R Right edge piping carried over from the chassis study.](../cad/tail/Hatch.step) | Study |
+| P317-45 | 914 512 155 10 | [LidHook Latch hook with curved throat. Receiver and engagement unverified.](../cad/tail/Hatch.step) | Study |
+| P317-56 | 914 512 139 10 | [B21L Left slotted hinge leaf and pivot journals. Motion and pivot fit unverified.](../cad/tail/Hatch.step) | Study |
+| P317-59 | 914 512 140 10 | [B21R Right slotted hinge leaf and pivot journals. Motion and pivot fit unverified.](../cad/tail/Hatch.step) | Study |
+| P317-62 | 914 512 321 10 | [SpringL Left torsion bar for four-cylinder lid. Static wire path only.](../cad/tail/Hatch.step) | Study |
+| P318-02 | 914 512 322 10 | [SpringR Right torsion bar for four-cylinder lid. Static wire path only.](../cad/tail/Hatch.step) | Study |
+| P318-17 | 914 512 189 10 | [B19 Rain tray with tapered walls, pressed ribs and centre fixing well.](../cad/tail/Hatch.step) | Study |
+| P318-25 | 914 559 231 10 | [B20L / B20R Paired barbed drain funnels relocated with the rain tray. Hoses omitted.](../cad/tail/Hatch.step) | Study |
 | P320-03 | 914 512 001 10 | [E08 and E09 Rear trunk lid with compound crown and matching inner pressing. Image reference CAD. Verify against original parts.](../cad/rear/Deck.step) | Study |
 | P320-07 | 914 512 191 10 | [R18L Rear lid shoulder bolt L · PET 803-10 item 3, plain shank  /  R18R Rear lid shoulder bolt R · PET 803-10 item 3, plain shank](../cad/rear.step) | Study |
 | P321-38 | 914 512 263 11 | [Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
@@ -180,6 +183,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P364-51 |  | [G42R Sail base moulding R · 810-00/13](../cad/glazing.step) | Study |
 | P364-63 | 914 559 257 10 | [B04L left horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P365-08 | 914 559 258 10 | [B04R right horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
+| P365-18 | 901 559 902 00 | [LetterP / O / R / S / C / H / E Seven separate chrome-finish letters with paired rear pins. Shared kit number, spacing inferred.](../cad/tail/Hatch.step) | Study |
 | P366-13 |  | [G43 Targa bar covering · 810-00/39](../cad/glazing.step) | Study |
 | P366-16 |  | [G40L Textured sail facing L · 810-00/40](../cad/glazing.step) | Study |
 | P366-18 |  | [G40R Textured sail facing R · 810-00/40](../cad/glazing.step) | Study |

@@ -79,6 +79,16 @@
     "path": "cad/fenders/FrontSet.step",
     "note": "BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional."
   },
+  "P302-47": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B16R Right fixed corner cover with grille return and mounting bosses."
+  },
+  "P302-50": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B16L Left fixed corner cover with grille return and mounting bosses."
+  },
   "P304-03": {
     "state": "Study",
     "path": "cad/fenders/Bumper.step",
@@ -86,8 +96,8 @@
   },
   "P304-15": {
     "state": "Study",
-    "path": "cad/rear/RearPad.step",
-    "note": "B06 Rear bumper rubber top with sloped cap and short returns. Image reference CAD. Verify against original parts."
+    "path": "cad/tail/Bumper.step",
+    "note": "B06 Rear upper moulding with raised centre relief and two underside pockets."
   },
   "P304-23": {
     "state": "Study",
@@ -108,6 +118,101 @@
     "state": "Study",
     "path": "cad/fenders/Bumper.step",
     "note": "B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified."
+  },
+  "P305-49": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B10 Curved rear apron with single driver-side exhaust relief. Verify exhaust option."
+  },
+  "P306-04": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B05 Chrome shell with drawn plate recess, wraparound corners and mounting bridges."
+  },
+  "P306-15": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B08 Lip plug and left-side tow access. Size estimated."
+  },
+  "P306-27": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B07L Left hollow rubber guard with moulded bosses and paired studs."
+  },
+  "P306-28": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B07R Right hollow rubber guard with moulded bosses and paired studs."
+  },
+  "P317-03": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B13 Folded hatch with five unequal openings, returned lips, hinge channels and 32 louvres."
+  },
+  "P317-08": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B14 Centre screen with 1,207 diamond apertures. Flat strands and pitch estimated."
+  },
+  "P317-10": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B15 Leading grille edge protector. Cross-section inferred."
+  },
+  "P317-16": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B17L Left fixed grille. 80 pierced diamonds."
+  },
+  "P317-18": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B17R Right fixed grille. 80 pierced diamonds."
+  },
+  "P317-20": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B18L Left edge piping carried over from the chassis study."
+  },
+  "P317-21": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B18R Right edge piping carried over from the chassis study."
+  },
+  "P317-45": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "LidHook Latch hook with curved throat. Receiver and engagement unverified."
+  },
+  "P317-56": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B21L Left slotted hinge leaf and pivot journals. Motion and pivot fit unverified."
+  },
+  "P317-59": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B21R Right slotted hinge leaf and pivot journals. Motion and pivot fit unverified."
+  },
+  "P317-62": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "SpringL Left torsion bar for four-cylinder lid. Static wire path only."
+  },
+  "P318-02": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "SpringR Right torsion bar for four-cylinder lid. Static wire path only."
+  },
+  "P318-17": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B19 Rain tray with tapered walls, pressed ribs and centre fixing well."
+  },
+  "P318-25": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B20L / B20R Paired barbed drain funnels relocated with the rain tray. Hoses omitted."
   },
   "P320-03": {
     "state": "Study",
@@ -193,6 +298,11 @@
     "state": "Study",
     "path": "cad/fenders/Bumper.step",
     "note": "B04R right horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified."
+  },
+  "P365-18": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "LetterP / O / R / S / C / H / E Seven separate chrome-finish letters with paired rear pins. Shared kit number, spacing inferred."
   },
   "P368-07": {
     "state": "Study",

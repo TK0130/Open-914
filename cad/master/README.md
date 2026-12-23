@@ -14,15 +14,17 @@ Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surfa
 
 | View | Contents |
 | --- | --- |
-| [Complete car](https://tk0130.github.io/Open-914/) | 431 active solid occurrences |
+| [Complete car](https://tk0130.github.io/Open-914/) | 441 active solid occurrences |
 | [Front wheel and hub](https://tk0130.github.io/Open-914/#wheel) | One complete wheel, front disc and bearings. See [all four corners](https://tk0130.github.io/Open-914/#running). |
 | [Driver seat](https://tk0130.github.io/Open-914/#driver) | Six solids reconstructed from scans and photographs. See both seats in the [open cabin](https://tk0130.github.io/Open-914/#interior). |
 | [Cowl and air intake](https://tk0130.github.io/Open-914/#cowl) | Grille panel and air trough. Check the [installed transition](https://tk0130.github.io/Open-914/#cowlfit) and [section comparison](../windshield/cowl.png). |
 | [Windshield and trim](https://tk0130.github.io/Open-914/#windshield) | Eight pieces. Compare the [installed profile](https://tk0130.github.io/Open-914/#glassfit) and [before and after sections](../windshield/README.md). The seal depth is estimated. |
 | [Domed signal lens](https://tk0130.github.io/Open-914/#signal) | US indicator lens with internal prisms, two screw recesses and an oval mounting rim. |
-| [Body and fittings](https://tk0130.github.io/Open-914/#body) | 301 components including the [118-piece structure](https://tk0130.github.io/Open-914/#structure), panels, roof, glass, seals, trim, lights and mirrors |
+| [Body and fittings](https://tk0130.github.io/Open-914/#body) | 311 components including the [118-piece structure](https://tk0130.github.io/Open-914/#structure), panels, roof, glass, seals, trim, lights and mirrors |
 | [Removable targa top](https://tk0130.github.io/Open-914/#targa) | Nine components. Inspect the [underside](https://tk0130.github.io/Open-914/#roofunder) or the [assembled roof and glass](https://tk0130.github.io/Open-914/#roofline). |
-| [Rear fenders and trunk](https://tk0130.github.io/Open-914/#trunk) | 26 parts including the [rear quarters](https://tk0130.github.io/Open-914/#quarters), [lid and inner frame](https://tk0130.github.io/Open-914/#deck), lamps and bumper |
+| [Engine access lid](https://tk0130.github.io/Open-914/#hatch) | 24 parts. Inspect the [hinges and springs](https://tk0130.github.io/Open-914/#hatchunder) and the [rain tray](https://tk0130.github.io/Open-914/#rain). |
+| [Rear bumper](https://tk0130.github.io/Open-914/#rearbumper) | Six parts including the lower valance. Inspect the [inside](https://tk0130.github.io/Open-914/#bumperback) for guard studs and mounting bridges. |
+| [Rear fenders and trunk](https://tk0130.github.io/Open-914/#trunk) | 41 parts including the [rear quarters](https://tk0130.github.io/Open-914/#quarters), [lid and inner frame](https://tk0130.github.io/Open-914/#deck), lamps and bumper |
 | [Front fenders and hood](https://tk0130.github.io/Open-914/#nose) | 55 parts including the [two front fenders](https://tk0130.github.io/Open-914/#wings), lamps, moving covers, fixed eyebrows and bumper |
 | [Front bumper](https://tk0130.github.io/Open-914/#bumper) | Seven parts including both US guards, two horn grilles and the lower valance. Inspect the [turn signal detail](https://tk0130.github.io/Open-914/#corner) where the rubber cap meets the fender. |
 | [Front corner](https://tk0130.github.io/Open-914/#front) | One integral disc and hub plus 24 inner and 17 outer bearing pieces per side |
@@ -34,9 +36,9 @@ Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surfa
 
 ### What the files represent
 
-* **FreeCAD** contains 464 entries in switchable groups. It opens with 431 visible solids and 33 hidden references or alternatives. Display one study at a time. The closed body combines [the reviewed vehicle](../review/chassis/Vehicle/Vehicle.FCStd) with [the front fender revision](../fenders/README.md), which replaces 19 solids and adds two fixed eyebrows. The [rear revision](../rear/README.md) replaces both quarters, the lid skin, its inner pressing and the bumper top. The [late roof](../targa/README.md) replaces seven components and adds two rear seal retainers. The [wheel, seat and signal revision](../fitments/README.md) adds 28 wheel and 12 seat components, replaces both front lenses and shortens the rocker covers at the rear wheel openings. The [windshield revision](../windshield/README.md) replaces the pane, bonding envelope, three trim runs and three joint sleeves. The cowl skin, air trough and glass ledge use the same reference surface for installation checks. Each occurrence has a CADCategory property. The [curved panels](../review/outer/Outer.FCStd) need registration and interface checks before replacing the body panels. Prior revisions, cutaways and motion poses remain in their source folders.
-* **STEP** contains all 431 active solids with unique labels. Each occurrence represents one geometric component. Both sides and all individual bearing rollers count separately. These counts differ from the [BOM](../../bom/README.md), which includes unmodeled parts and variant rows.
-* **Browser** includes all 464 entries as reduced meshes with per-part position quantization. The [standalone viewer](../../viewer/index.html) works offline after downloading the viewer directory and opening index.html in a modern browser with WebGL 2 and DecompressionStream support. The smaller STL provides a single-color GitHub preview of only the active set. [Triangle ranges](preview-index.json) identify every component in the STL.
+* **FreeCAD** contains 474 entries in switchable groups. It opens with 441 visible solids and 33 hidden references or alternatives. Display one study at a time. The closed body combines [the reviewed vehicle](../review/chassis/Vehicle/Vehicle.FCStd) with [the front fender revision](../fenders/README.md), which replaces 19 solids and adds two fixed eyebrows. The [rear revision](../rear/README.md) replaces both quarters, the lid skin, its inner pressing and the bumper top. The [late roof](../targa/README.md) replaces seven components and adds two rear seal retainers. The [wheel, seat and signal revision](../fitments/README.md) adds 28 wheel and 12 seat components, replaces both front lenses and shortens the rocker covers at the rear wheel openings. The [windshield revision](../windshield/README.md) replaces the pane, bonding envelope, three trim runs and three joint sleeves. The cowl skin, air trough and glass ledge use the same reference surface for installation checks. The [lid and bumper study](../tail/README.md) supersedes the rear pad, updates 19 other existing solids and adds the seven grille letters, two spring bars and latch hook. Each occurrence has a CADCategory property. The [curved panels](../review/outer/Outer.FCStd) need registration and interface checks before replacing the body panels. Prior revisions, cutaways and motion poses remain in their source folders.
+* **STEP** contains all 441 active solids with unique labels. Each occurrence represents one geometric component. Both sides and all individual bearing rollers count separately. These counts differ from the [BOM](../../bom/README.md), which includes unmodeled parts and variant rows.
+* **Browser** includes all 474 entries as reduced meshes with per-part position quantization. The [standalone viewer](../../viewer/index.html) works offline after downloading the viewer directory and opening index.html in a modern browser with WebGL 2 and DecompressionStream support. The smaller STL provides a single-color GitHub preview of only the active set. [Triangle ranges](preview-index.json) identify every component in the STL.
 * **Positioning** uses millimeters. Axle stations are X −510 and 1940 with static Z 150. Wheel centers are Y ±671.5 front and ±691.5 rear. The rotor and wheel mounting faces coincide at Y ±711.5 and ±731.5 respectively. **Rear wheel clearance is unresolved.** See the [interference report](../fitments/README.md#wheels-and-brakes). The [brake notes](../discs/README.md) and [bearing notes](../front-bearings/README.md) identify the measured or published inputs and assumptions. No complete vehicle clearance or factory tolerance validation has been performed. Do not use display meshes for measurement or fabrication.
 
 ### Rebuild and check
@@ -45,7 +47,12 @@ From the repository root, use FreeCAD 1.1 with NumPy, a separate Python with Num
 
 ```powershell
 $fc = 'C:/Program Files/FreeCAD 1.1/bin/python.exe'
+# First build the hatch and bumper as described in cad/tail/README.md.
 & $fc cad/master/make_master.py step
+& $fc cad/tail/fit.py Hatch
+& $fc cad/tail/fit.py Bumper
+python cad/fitments/exchange.py Hatch Bumper Open914
+& $fc cad/tail/surfaces.py
 & $fc cad/fitments/audit.py vehicle
 python cad/fitments/exchange.py Road Bucket Signals Open914
 & $fc cad/windshield/audit.py

@@ -76,7 +76,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 464
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 474
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -164,12 +164,47 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 431 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 441 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_bytes())
 assert products[0] == b"Open914"
 assert [p.split(b"  ")[0].decode() for p in products[1:]] == active
+
+tail = here.parent / "tail"
+groups = read(tail / "groups.json")
+progress = read(root / "bom/progress.json")
+tail_pairs = 0
+for name, count, pairs in [("Hatch", 24, 49), ("Bumper", 6, 25)]:
+    keys = groups[name]
+    meta = read(tail / (name+".json"))
+    assert len(set(keys)) == count and set(keys) == set(meta) <= set(active)
+    assert features(tail / (name+".FCStd")) == {k:"Part::Feature" for k in keys}
+    step = (tail / (name+".step")).read_bytes()
+    for key in keys:
+        assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+        assert assigned[key] == ("image reference CAD", "cad/tail/README.md")
+        occurrence = next(r for r in parts if r["key"] == key)
+        assert occurrence["row"] == meta[key][1]
+        link = progress[occurrence["row"]]
+        assert link["state"] == "Study" and link["path"] == f"cad/tail/{name}.step"
+    fit_pairs = read(tail / (name+"-fit.json"))
+    assert len(fit_pairs) == pairs and all(0 <= v < .01 for v in fit_pairs.values())
+    assert all(a in keys and b in active for a,b in (pair.split() for pair in fit_pairs))
+    tail_pairs += len(fit_pairs)
+audit = read(tail / "exchange.json")
+supports = read(tail / "surfaces.json")
+assert set(audit) == {"Hatch-B19","Open914-B19","Bumper-B06"} | {
+    doc+"-B07"+side for doc in ("Bumper","Open914") for side in "LR"}
+assert set(supports) == {tag for tag,row in audit.items() if row["adaptive_delta_mm3"] > .1}
+for tag,row in audit.items():
+    assert max(row["edge_mm"],row["centroid_delta_mm"]) < .001
+    if tag in supports:
+        print(f"STEP mass check flagged {tag}: {row['adaptive_delta_mm3']:.4f} mm3. See tail/surfaces.json.")
+        assert tag.endswith(("-B06","-B07L","-B07R"))
+        surf = supports[tag]
+        assert surf["samples"] >= 4000 and surf["faces"] >= 50
+        assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
 
 windshield = here.parent / "windshield"
 glass_keys = {"G01","G02","G03L","G03R","G04","G05L","G05R","G06","U01","U02","U04"}
@@ -236,7 +271,15 @@ assert len(catalog) == len(chunks) == len(parts)
 by_key = {o["key"]:o for o in catalog}
 def middle(o,i):
     return o["lo"][i]+o["span"][i]/2
+for i, letter in enumerate("PORSCHE"):
+    badge = by_key["Letter"+letter]
+    assert badge["number"] == "901 559 902 00"
+    assert abs(middle(badge,1) - 168*(i-3)) < .05
+    assert all(abs(x-y) < .05 for x,y in zip(badge["span"], (20,48,13)))
+assert abs(middle(by_key["B08"],1) + 578) < .05
+assert abs(middle(by_key["SpringR"],2)-middle(by_key["SpringL"],2)-7) < .05
 for sign, side in ((-1,"L"),(1,"R")):
+    assert abs(middle(by_key["B07"+side],1) - sign*678) < .05
     for code,x,track,disc,face in [("F",-510,1343,"FrontDisc",74),("R",1940,1383,"RearDisc",72.5)]:
         for part in ("Sport","Rubber"):
             part_row = by_key[part + code + side]
@@ -262,4 +305,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, and {len(tests)} brake interference checks.")

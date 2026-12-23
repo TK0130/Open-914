@@ -1,0 +1,242 @@
+{
+ "B13": [
+  "Engine compartment lid",
+  "P317-03",
+  "#b93b2e",
+  [
+   0.0,
+   0.0,
+   645.0
+  ]
+ ],
+ "B15": [
+  "Grille leading edge strip",
+  "P317-10",
+  "#253843",
+  [
+   0.0,
+   0.0,
+   730.0
+  ]
+ ],
+ "B16L": [
+  "Fixed engine side cover L",
+  "P302-50",
+  "#b93b2e",
+  [
+   0.0,
+   -275.0,
+   270.0
+  ]
+ ],
+ "B16R": [
+  "Fixed engine side cover R",
+  "P302-47",
+  "#b93b2e",
+  [
+   0.0,
+   275.0,
+   270.0
+  ]
+ ],
+ "B18L": [
+  "Lateral grille piping L",
+  "P317-20",
+  "#253843",
+  [
+   0,
+   -275.0,
+   550
+  ]
+ ],
+ "B18R": [
+  "Lateral grille piping R",
+  "P317-21",
+  "#253843",
+  [
+   0,
+   275.0,
+   550
+  ]
+ ],
+ "B19": [
+  "Rain tray",
+  "P318-17",
+  "#415c69",
+  [
+   0.0,
+   0.0,
+   390.0
+  ]
+ ],
+ "B20L": [
+  "Rain drain funnel L",
+  "P318-25",
+  "#253843",
+  [
+   0.0,
+   0.0,
+   442.0
+  ]
+ ],
+ "B20R": [
+  "Rain drain funnel R",
+  "P318-25",
+  "#253843",
+  [
+   0.0,
+   0.0,
+   442.0
+  ]
+ ],
+ "B21L": [
+  "Lid hinge leaf L",
+  "P317-56",
+  "#d1b388",
+  [
+   0,
+   0.0,
+   500
+  ]
+ ],
+ "B21R": [
+  "Lid hinge leaf R",
+  "P317-59",
+  "#d1b388",
+  [
+   0,
+   0.0,
+   500
+  ]
+ ],
+ "SpringL": [
+  "Engine lid torsion bar L",
+  "P317-62",
+  "#716a5e",
+  [
+   0,
+   0,
+   535
+  ]
+ ],
+ "SpringR": [
+  "Engine lid torsion bar R",
+  "P318-02",
+  "#716a5e",
+  [
+   0,
+   0,
+   565
+  ]
+ ],
+ "LidHook": [
+  "Engine cover latch hook",
+  "P317-45",
+  "#bda675",
+  [
+   0,
+   0,
+   480
+  ]
+ ],
+ "LetterP": [
+  "Engine grille letter P",
+  "P365-18",
+  "#d6d8d8",
+  [
+   0,
+   0,
+   1010
+  ]
+ ],
+ "LetterO": [
+  "Engine grille letter O",
+  "P365-18",
+  "#d6d8d8",
+  [
+   0,
+   0,
+   1010
+  ]
+ ],
+ "LetterR": [
+  "Engine grille letter R",
+  "P365-18",
+  "#d6d8d8",
+  [
+   0,
+   0,
+   1010
+  ]
+ ],
+ "LetterS": [
+  "Engine grille letter S",
+  "P365-18",
+  "#d6d8d8",
+  [
+   0,
+   0,
+   1010
+  ]
+ ],
+ "LetterC": [
+  "Engine grille letter C",
+  "P365-18",
+  "#d6d8d8",
+  [
+   0,
+   0,
+   1010
+  ]
+ ],
+ "LetterH": [
+  "Engine grille letter H",
+  "P365-18",
+  "#d6d8d8",
+  [
+   0,
+   0,
+   1010
+  ]
+ ],
+ "LetterE": [
+  "Engine grille letter E",
+  "P365-18",
+  "#d6d8d8",
+  [
+   0,
+   0,
+   1010
+  ]
+ ],
+ "B14": [
+  "Center engine grille",
+  "P317-08",
+  "#22292c",
+  [
+   0.0,
+   0.0,
+   875.0
+  ]
+ ],
+ "B17L": [
+  "Lateral engine grille L",
+  "P317-16",
+  "#22292c",
+  [
+   0.0,
+   -420.0,
+   270.0
+  ]
+ ],
+ "B17R": [
+  "Lateral engine grille R",
+  "P317-18",
+  "#22292c",
+  [
+   0.0,
+   420.0,
+   270.0
+  ]
+ ]
+}

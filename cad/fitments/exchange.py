@@ -4,9 +4,11 @@ import json,sys
 here=Path(__file__).resolve().parent
 build=here.parents[1]/'build'
 glass_keys={'G01','G02','G03L','G03R','G04','G05L','G05R','G06','U01','U02','U04'}
+tail_keys={'B13','B05','B06','B07L','B07R','B08','B10','B19','B16L','B16R','B21L','B21R'}
 def check_fit(path,key,a,b,dv,dc):
+    if key=='B06' and path.stem=='Open914':return False
     if key not in glass_keys and dv<=.1 and dc<=.001:return False
-    if key not in glass_keys and not key.startswith(('L15','Sport','Rubber','Lug','Cap','Seat','B11')):return False
+    if key not in glass_keys|tail_keys and not key.startswith(('L15','Sport','Rubber','Lug','Cap','Seat','B11')):return False
     assert len(a.Faces)==len(b.Faces) and len(a.Edges)==len(b.Edges),(key,len(a.Faces),len(b.Faces))
     import numpy as np
     def edges(q):
@@ -23,7 +25,7 @@ def check_fit(path,key,a,b,dv,dc):
     assert err<.001
     tag=path.stem+'-'+key
     for label,q in [('source',a),('reopened',b)]:q.exportBrep(str(build/(tag+'-'+label+'.brp')))
-    (build/(tag+('.glass' if key in glass_keys else '.fit'))).write_text(json.dumps(dict(edge_mm=err,original_volume_delta_mm3=dv,original_centroid_delta_mm=dc)))
+    (build/(tag+('.glass' if key in glass_keys else '.tail' if key in tail_keys else '.fit'))).write_text(json.dumps(dict(edge_mm=err,original_volume_delta_mm3=dv,original_centroid_delta_mm=dc)))
     return True
 if __name__=='__main__':
     sys.path.insert(0,str(here.parent/'rear'))
@@ -37,7 +39,8 @@ if __name__=='__main__':
         return g.Mass(),g.CentreOfMass(),err
     report={}
     glazing='Windshield' in sys.argv
-    pattern='-*.glass' if glazing else '-*.fit'
+    tail='Hatch' in sys.argv or 'Bumper' in sys.argv
+    pattern='-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
     for name in sys.argv[1:]:
         for src in sorted(build.glob(name+pattern)):
             tag=src.stem;row=json.loads(src.read_text())
@@ -47,5 +50,5 @@ if __name__=='__main__':
     if 'Open914' in sys.argv:
         if glazing:
             assert set(report)=={doc+'-'+k for doc in ('Windshield','Open914') for k in glass_keys}
-        output=here.parent/'windshield' if glazing else here
+        output=here.parent/'windshield' if glazing else here.parent/'tail' if tail else here
         (output/'exchange.json').write_text(json.dumps(report,indent=2)+'\n')

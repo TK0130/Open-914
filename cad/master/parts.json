@@ -2615,14 +2615,14 @@
   "name": "Rear bumper, chrome",
   "group": "Trim and bumpers",
   "row": "P306-04",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 505 092 10",
   "color": "#b6bfc1",
   "offset": [
-   740.0,
-   0.0,
-   0.0
+   745,
+   0,
+   0
   ],
   "base": true,
   "scan": false
@@ -2634,13 +2634,13 @@
   "group": "Trim and bumpers",
   "row": "P304-15",
   "category": "image reference CAD",
-  "evidence": "cad/rear/README.md",
+  "evidence": "cad/tail/README.md",
   "number": "914 503 027 10",
   "color": "#253843",
   "offset": [
-   740.0,
-   0.0,
-   100.0
+   745,
+   0,
+   140
   ],
   "base": true,
   "scan": false
@@ -2651,14 +2651,14 @@
   "name": "Rear valance, left exhaust relief",
   "group": "Trim and bumpers",
   "row": "P305-49",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 503 009 10",
   "color": "#415c69",
   "offset": [
-   740.0,
-   0.0,
-   -90.0
+   745,
+   0,
+   -150
   ],
   "base": true,
   "scan": false
@@ -2669,14 +2669,14 @@
   "name": "Rear guard R",
   "group": "Trim and bumpers",
   "row": "P306-28",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 505 086 10",
   "color": "#253843",
   "offset": [
-   837.0,
-   0.0,
-   0.0
+   914,
+   0,
+   0
   ],
   "base": true,
   "scan": false
@@ -2687,14 +2687,14 @@
   "name": "Rear guard L",
   "group": "Trim and bumpers",
   "row": "P306-27",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 505 085 10",
   "color": "#253843",
   "offset": [
-   837.0,
-   0.0,
-   0.0
+   914,
+   0,
+   0
   ],
   "base": true,
   "scan": false
@@ -2705,14 +2705,14 @@
   "name": "Tow socket plug",
   "group": "Trim and bumpers",
   "row": "P306-15",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "PCG 722 107 10",
   "color": "#253843",
   "offset": [
-   864.0,
-   0.0,
-   0.0
+   864,
+   0,
+   0
   ],
   "base": true,
   "scan": false
@@ -2723,10 +2723,10 @@
   "name": "Center engine grille",
   "group": "Trim and bumpers",
   "row": "P317-08",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 504 013 10",
-  "color": "#415c69",
+  "color": "#22292c",
   "offset": [
    0.0,
    0.0,
@@ -2741,8 +2741,8 @@
   "name": "Rain tray",
   "group": "Trim and bumpers",
   "row": "P318-17",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 512 189 10",
   "color": "#415c69",
   "offset": [
@@ -2759,8 +2759,8 @@
   "name": "Rain drain funnel R",
   "group": "Trim and bumpers",
   "row": "P318-25",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 559 231 10",
   "color": "#253843",
   "offset": [
@@ -2777,8 +2777,8 @@
   "name": "Rain drain funnel L",
   "group": "Trim and bumpers",
   "row": "P318-25",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 559 231 10",
   "color": "#253843",
   "offset": [
@@ -2795,8 +2795,8 @@
   "name": "Engine compartment lid",
   "group": "Trim and bumpers",
   "row": "P317-03",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 512 022 10",
   "color": "#b93b2e",
   "offset": [
@@ -2813,8 +2813,8 @@
   "name": "Grille leading edge strip",
   "group": "Trim and bumpers",
   "row": "P317-10",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 504 111 10",
   "color": "#253843",
   "offset": [
@@ -2831,14 +2831,14 @@
   "name": "Lid hinge leaf R",
   "group": "Trim and bumpers",
   "row": "P317-59",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 512 140 10",
   "color": "#d1b388",
   "offset": [
+   0,
    0.0,
-   0.0,
-   576.0
+   500
   ],
   "base": true,
   "scan": false
@@ -2849,14 +2849,14 @@
   "name": "Lid hinge leaf L",
   "group": "Trim and bumpers",
   "row": "P317-56",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 512 139 10",
   "color": "#d1b388",
   "offset": [
+   0,
    0.0,
-   0.0,
-   576.0
+   500
   ],
   "base": true,
   "scan": false
@@ -3155,10 +3155,10 @@
   "name": "Lateral engine grille R",
   "group": "Trim and bumpers",
   "row": "P317-18",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 504 012 10",
-  "color": "#415c69",
+  "color": "#22292c",
   "offset": [
    0.0,
    420.0,
@@ -3173,10 +3173,10 @@
   "name": "Lateral engine grille L",
   "group": "Trim and bumpers",
   "row": "P317-16",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 504 011 10",
-  "color": "#415c69",
+  "color": "#22292c",
   "offset": [
    0.0,
    -420.0,
@@ -3191,8 +3191,8 @@
   "name": "Fixed engine side cover R",
   "group": "Trim and bumpers",
   "row": "P302-47",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 503 044 10",
   "color": "#b93b2e",
   "offset": [
@@ -3209,14 +3209,14 @@
   "name": "Lateral grille piping R",
   "group": "Trim and bumpers",
   "row": "P317-21",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 504 108 10",
   "color": "#253843",
   "offset": [
-   0.0,
+   0,
    275.0,
-   303.0
+   550
   ],
   "base": true,
   "scan": false
@@ -3227,8 +3227,8 @@
   "name": "Fixed engine side cover L",
   "group": "Trim and bumpers",
   "row": "P302-50",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 503 043 10",
   "color": "#b93b2e",
   "offset": [
@@ -3245,14 +3245,14 @@
   "name": "Lateral grille piping L",
   "group": "Trim and bumpers",
   "row": "P317-20",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
   "number": "914 504 107 10",
   "color": "#253843",
   "offset": [
-   0.0,
+   0,
    -275.0,
-   303.0
+   550
   ],
   "base": true,
   "scan": false
@@ -5413,6 +5413,186 @@
    -190,
    85,
    115
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SpringL",
+  "native": "SpringL",
+  "name": "Engine lid torsion bar L",
+  "group": "Trim and bumpers",
+  "row": "P317-62",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
+  "number": "914 512 321 10",
+  "color": "#716a5e",
+  "offset": [
+   0,
+   0,
+   535
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SpringR",
+  "native": "SpringR",
+  "name": "Engine lid torsion bar R",
+  "group": "Trim and bumpers",
+  "row": "P318-02",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
+  "number": "914 512 322 10",
+  "color": "#716a5e",
+  "offset": [
+   0,
+   0,
+   565
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LidHook",
+  "native": "LidHook",
+  "name": "Engine cover latch hook",
+  "group": "Trim and bumpers",
+  "row": "P317-45",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
+  "number": "914 512 155 10",
+  "color": "#bda675",
+  "offset": [
+   0,
+   0,
+   480
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LetterP",
+  "native": "LetterP",
+  "name": "Engine grille letter P",
+  "group": "Trim and bumpers",
+  "row": "P365-18",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
+  "number": "901 559 902 00",
+  "color": "#d6d8d8",
+  "offset": [
+   0,
+   0,
+   1010
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LetterO",
+  "native": "LetterO",
+  "name": "Engine grille letter O",
+  "group": "Trim and bumpers",
+  "row": "P365-18",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
+  "number": "901 559 902 00",
+  "color": "#d6d8d8",
+  "offset": [
+   0,
+   0,
+   1010
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LetterR",
+  "native": "LetterR",
+  "name": "Engine grille letter R",
+  "group": "Trim and bumpers",
+  "row": "P365-18",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
+  "number": "901 559 902 00",
+  "color": "#d6d8d8",
+  "offset": [
+   0,
+   0,
+   1010
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LetterS",
+  "native": "LetterS",
+  "name": "Engine grille letter S",
+  "group": "Trim and bumpers",
+  "row": "P365-18",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
+  "number": "901 559 902 00",
+  "color": "#d6d8d8",
+  "offset": [
+   0,
+   0,
+   1010
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LetterC",
+  "native": "LetterC",
+  "name": "Engine grille letter C",
+  "group": "Trim and bumpers",
+  "row": "P365-18",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
+  "number": "901 559 902 00",
+  "color": "#d6d8d8",
+  "offset": [
+   0,
+   0,
+   1010
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LetterH",
+  "native": "LetterH",
+  "name": "Engine grille letter H",
+  "group": "Trim and bumpers",
+  "row": "P365-18",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
+  "number": "901 559 902 00",
+  "color": "#d6d8d8",
+  "offset": [
+   0,
+   0,
+   1010
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LetterE",
+  "native": "LetterE",
+  "name": "Engine grille letter E",
+  "group": "Trim and bumpers",
+  "row": "P365-18",
+  "category": "image reference CAD",
+  "evidence": "cad/tail/README.md",
+  "number": "901 559 902 00",
+  "color": "#d6d8d8",
+  "offset": [
+   0,
+   0,
+   1010
   ],
   "base": true,
   "scan": false

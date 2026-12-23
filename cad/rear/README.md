@@ -1,5 +1,7 @@
 # Rear fenders and trunk · 1974 US 914-4
 
+The [current rear bumper](../tail/README.md#rear-bumper) uses this study's upper pad with additional relief for the plate and lamp pockets. RearPad and RearSet preserve the earlier profile. The Open914 checks below use the installed revision.
+
 [Inspect the complete rear view](https://tk0130.github.io/Open-914/#trunk) · [Both quarters](https://tk0130.github.io/Open-914/#quarters) · [Lid and inner frame](https://tk0130.github.io/Open-914/#deck)
 
 **Image reference CAD. Assume inaccurate geometry until measured.** These are study solids in the master coordinate system, with X aft, Y right and Z up in millimeters. The left quarter mirrors the right. Confirm both sides independently on an original car.
@@ -37,7 +39,7 @@ Camera perspective, ride height, manual picks and registration limit this check.
 
 The [closed assembly check](interference.json) found zero overlaps above 0.01 mm³ in 60 bounding-box candidates. The [interchange report](curves.json) records native and STEP comparisons for the separate files, rear set and full master.
 
-Four of 15 adaptive volume checks exceed the 0.1 mm³ comparison limit. E09 differs by 0.139 mm³ in the separate lid and rear set and 0.120 mm³ in the master. The master B06 difference is 0.298 mm³. These flags remain in the report. The largest difference is below one part per million of the affected solid's volume. The [independent surface check](surfaces.json) pairs faces by their 3D edges and samples the underlying surfaces in both directions. All 100 frame faces and 118 bumper top faces matched within 0.001 mm at the sampled points. This check excludes unsampled trim deviations. Neither check establishes real-world fit. Use the native files as the working reference.
+Four of 15 adaptive volume checks exceed the 0.1 mm³ comparison limit. E09 differs by 0.139 mm³ in the separate lid and rear set and 0.120 mm³ in the master. The master B06 difference is 0.122 mm³. These flags remain in the report. The largest difference is below one part per million of the affected solid's volume. The [independent surface check](surfaces.json) pairs faces by their 3D edges and samples the underlying surfaces in both directions. The samples matched within 0.001 mm across all 100 frame faces, 118 original pad faces and 137 revised master pad faces. This check excludes unsampled trim deviations. Neither check establishes real-world fit. Use the native files as the working reference.
 
 Use FreeCAD 1.1 with NumPy, Python with Pillow, NumPy and cadquery-ocp-novtk 8.0.1.1.0, and Blender 3.5. The review sheet uses Windows fonts. Run from the repository root. See the [master guide](../master/README.md) for browser and STL generation.
 

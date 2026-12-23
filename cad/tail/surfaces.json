@@ -1,0 +1,32 @@
+{
+  "Bumper-B06": {
+    "faces": 137,
+    "samples": 11811,
+    "max_surface_distance_mm": 3.369690143928961e-10,
+    "area_weighted_distance_mm3": 3.765218142679983e-05
+  },
+  "Bumper-B07L": {
+    "faces": 50,
+    "samples": 4351,
+    "max_surface_distance_mm": 2.735139517252205e-10,
+    "area_weighted_distance_mm3": 8.441805078463513e-07
+  },
+  "Bumper-B07R": {
+    "faces": 50,
+    "samples": 4353,
+    "max_surface_distance_mm": 2.419312068323581e-10,
+    "area_weighted_distance_mm3": 6.144267056504243e-07
+  },
+  "Open914-B07L": {
+    "faces": 50,
+    "samples": 4351,
+    "max_surface_distance_mm": 2.735139517252205e-10,
+    "area_weighted_distance_mm3": 8.441088110401284e-07
+  },
+  "Open914-B07R": {
+    "faces": 50,
+    "samples": 4353,
+    "max_surface_distance_mm": 2.419312068323581e-10,
+    "area_weighted_distance_mm3": 6.14329720840719e-07
+  }
+}

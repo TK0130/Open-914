@@ -8,6 +8,8 @@ build.mkdir(exist_ok=True)
 sys.path.insert(0,str(cad/'discs'))
 from rotors import bearing_set,at,X,Y,Z,O,v,export_checked,polar
 from body_tools import *
+sys.path.insert(0,str(cad/'fenders'))
+from export_set import check_splines
 def data(p):return json.loads(p.read_text(encoding='utf-8-sig'))
 def load_doc(path):
     d=App.openDocument(str(path))
@@ -44,11 +46,17 @@ def bodygroup(r):
     if g=='Body':return {'C':'Center structure','F':'Front structure','R':'Rear structure','U':'Upper structure','B':'Sills'}[k[0]]
     return {'E':'Exterior','B':'Trim and bumpers','G':'Glass and seals','L':'Lighting and mirrors'}[k[0]]
 shapes=load_doc(vehicle/'Vehicle.FCStd')
+wings=load_doc(cad/'fenders/FrontSet.FCStd')
+assert len(wings)==15 and set(wings)-set(shapes)=={'BrowL','BrowR'}
+shapes.update(wings)
 for r in data(vehicle/'check.json')['parts']:
     k=r['key'];c,d=colors[k]
     if c=='#bc5f36':c='#b93b2e'
-    add(k,r['name'],bodygroup(r),shapes[k],r['row'],c,d)
-assert len(items)==297
+    row={'E07L':'P444-24','E07R':'P444-26'}.get(k,r['row'])
+    add(k,r['name'],bodygroup(r),shapes[k],row,c,d)
+for sign,side,row in [(-1,'L','P302-16'),(1,'R','P302-19')]:
+    add('Brow'+side,'Fixed headlamp eyebrow '+side,'Exterior',wings['Brow'+side],row,'#b93b2e',[-190,sign*85,115])
+assert len(items)==299
 print('Reviewed body loaded',flush=True)
 discs={k:load_doc(cad/'discs'/(k+'.FCStd'))[k] for k in ('FrontDisc','RearDisc','RearAlt','Retainer')}
 for s,letter in [(-1,'L'),(1,'R')]:
@@ -64,7 +72,7 @@ for s,letter in [(-1,'L'),(1,'R')]:
             c='#c3a16c' if 'Cage' in name else '#dce4eb' if 'Roller' in name else '#98a8b6'
             travel=1 if part=='Outer' else -1
             add(name+letter,label,'Front bearings',wheel(b,True,s),row,c,[0,s*(380+travel*(150+(75 if 'Cone' in name else -55 if 'Cup' in name else 0))),0])
-assert len(items)==387
+assert len(items)==389
 for s,letter in [(-1,'L'),(1,'R')]:
     for part in ['Seal38','Seal40']:
         for name,b in bearing_set(part):
@@ -87,7 +95,7 @@ doc.recompute()
 print('Saving',len(links),'items',flush=True)
 doc.saveAs(str(here/'Open914.FCStd'))
 (here/'parts.json').write_text(json.dumps(links,indent=1)+'\n')
-if 'step' in sys.argv:export_checked(here/'Open914.step',items)
+if 'step' in sys.argv:export_checked(here/'Open914.step',items,check_splines)
 App.closeDocument(doc.Name)
 doc=App.openDocument(str(here/'Open914.FCStd'))
 for i,row in enumerate(links):

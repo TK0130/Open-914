@@ -1,5 +1,6 @@
 """Check shipped native, STEP and browser assets without a CAD installation."""
 import base64
+import csv
 import json
 from pathlib import Path
 import re
@@ -38,10 +39,36 @@ for key, row, diameter, height in [
 tests = report["common_volume_mm3"]
 assert len(tests) == 51 and all(0 <= v < .001 for v in tests.values())
 
+wings = here.parent / "fenders"
+front = features(wings / "FrontSet.FCStd")
+assert len(front) == 15
+intersections = read(wings / "interference.json")
+assert len(intersections) == 63 and max(intersections.values()) < .01
+curves = read(wings / "curves.json")
+assert len(curves) == 6
+for side in "LR":
+    key = "E01" + side
+    assert features(wings / ("Fender" + side + ".FCStd")) == {key: "Part::Feature"}
+    assert "Brow" + side in front
+    for label in ("Fender" + side, "FrontSet", "Open914"):
+        audit = curves[label + "-" + key]
+        assert audit["volume_delta_mm3"] < .1 and audit["centroid_delta_mm"] < .001
+        assert audit["max_pole_delta_mm"] < .001 and audit["max_edge_sample_delta_mm"] < .001
+        assert audit["max_knot_delta"] < 1e-8 and audit["max_bounds_delta_mm"] < .001
+with (wings / "stations.csv").open() as stream:
+    stations = {int(r["X_mm"]): r for r in csv.DictReader(stream)}
+assert len(stations) == 18
+signal = stations[-1147]
+assert float(signal["new_lens_max_Z_mm"]) > float(signal["new_fender_max_Z_mm"]) > float(signal["hood_max_Z_mm"])
+assert 50 < float(signal["new_fender_minus_hood_mm"]) < 53
+assert 30 < float(stations[-510]["new_fender_minus_hood_mm"]) < 34
+assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
+
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 420
-assert len(active) == 387 and sum(o["scan"] for o in parts) == 2
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 422
+assert set(front) <= set(active)
+assert len(active) == 389 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_bytes())

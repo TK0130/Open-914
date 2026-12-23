@@ -86,14 +86,14 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P301-16 | 914 503 903 11 | [U11L Lock pillar and sail foot L · 801-20/4, jamb region only  /  U12L Outer sail panel L · 801-20/4, sail region only  /  E02L Rear quarter outer panel L · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
 | P301-20 | 914 503 904 11 | [U11R Lock pillar and sail foot R · 801-20/4, jamb region only  /  U12R Outer sail panel R · 801-20/4, sail region only  /  E02R Rear quarter outer panel R · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
 | P301-30 | 914 503 603 10 | [U07 Targa bar outer crown · 801-20/5, open roof cap](../cad/upper.step) | Study |
-| P302-16 | 914 503 307 10 | [E07L Pop-up headlamp cover L · 801-20/9, R09 relieved hinge edge](../cad/exterior.step) | Study |
-| P302-19 | 914 503 308 10 | [E07R Pop-up headlamp cover R · 801-20/9, R09 relieved hinge edge](../cad/exterior.step) | Study |
+| P302-16 | 914 503 307 10 | [BrowL fixed left eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P302-19 | 914 503 308 10 | [BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P302-23 | 914 503 125 10 | [B11L Outer rocker cover L · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
 | P302-24 | 914 503 126 10 | [B11R Outer rocker cover R · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
 | P302-25 | 914 559 267 10 | [B12L Jack aperture cap L · 801-20/10-1, see S16  /  B12R Jack aperture cap R · 801-20/10-1, see S16](../cad/trim.step) | Study |
 | P302-47 | 914 503 044 10 | [B16R Fixed engine side cover R · 801-20/21](../cad/engine-lid.step) | Study |
 | P302-50 | 914 503 043 10 | [B16L Fixed engine side cover L · 801-20/21](../cad/engine-lid.step) | Study |
-| P304-03 | 914 503 023 10 | [B02 Front rubber top · 802-00/1](../cad/trim.step) | Study |
+| P304-03 | 914 503 023 10 | [B02 extended upper rubber between bumper and front shut line. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P304-15 | 914 503 027 10 | [B06 Rear rubber top · 802-00/5](../cad/trim.step) | Study |
 | P304-23 | 914 503 121 10 | [B09 Front valance, standard · 802-00/9](../cad/trim.step) | Study |
 | P305-05 | 914 505 084 10 | [B01 Front bumper, chrome · 802-00/15, through MY74](../cad/trim.step) | Study |
@@ -186,8 +186,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P369-27 | 914 531 186 10 | [E13R Roof side seal R · 811-00/20, uncompressed section](../cad/roof.step) | Study |
 | P444-16 | 914 631 011 10 | [L03L Pierced aiming bucket L · 905-00/2](../cad/headlights-closed.step) | Study |
 | P444-18 | 914 631 012 10 | [L03R Pierced aiming bucket R · 905-00/2](../cad/headlights-closed.step) | Study |
-| P444-24 | 914 750 131 10 | [L05L Hinged carrier and cross tube L · 905-00/3, folded webs](../cad/headlights-closed.step) | Study |
-| P444-26 | 914 750 132 10 | [L05R Hinged carrier and cross tube R · 905-00/3, folded webs](../cad/headlights-closed.step) | Study |
+| P444-24 | 914 750 131 10 | [E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow.](../cad/master/README.md) | Study |
+| P444-26 | 914 750 132 10 | [E07R moving lamp cover and L05R carrier. Verify catalog breakdown separately from fixed brow.](../cad/master/README.md) | Study |
 | P444-34 |  | [L11L Outer hinge bracket L · 905-00/6-7, post-1970  /  L11R Outer hinge bracket R · 905-00/6-7, post-1970](../cad/headlights-closed.step) | Study |
 | P444-38 |  | [L10L Inner hinge bracket L · 905-00/6-7, post-1970  /  L10R Inner hinge bracket R · 905-00/6-7, post-1970](../cad/headlights-closed.step) | Study |
 | P444-58 | 111 941 261 B | [L01L US sealed beam L · 905-00/12, 60/50 W. J571d Fig 1 envelope  /  L01R US sealed beam R · 905-00/12, 60/50 W. J571d Fig 1 envelope](../cad/headlights-closed.step) | Study |
@@ -200,13 +200,13 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P445-44 | 914 624 114 11 | [L12L Lift motor and gearbox L · 905-00/29, exterior envelope](../cad/headlights-closed.step) | Study |
 | P445-47 | 914 624 115 00 | [L06L Output crank L · 905-00/30  /  L06R Output crank R · 905-00/30](../cad/headlights-closed.step) | Study |
 | P445-53 | 914 624 117 00 | [L13L Manual lift knob L · 905-00/33  /  L13R Manual lift knob R · 905-00/33](../cad/headlights-closed.step) | Study |
-| P450-02 | 914 631 401 11 | [L14L Turn signal reflector pan L · 905-05/1, two-screw flange  /  L14R Turn signal reflector pan R · 905-05/1, two-screw flange](../cad/lighting.step) | Study |
-| P450-03 | 914 631 934 11 | [L15L Amber turn signal lens L · 905-05/2, US  /  L15R Amber turn signal lens R · 905-05/2, US](../cad/lighting.step) | Study |
-| P450-04 | 914 631 957 10 | [L16L Signal base gasket L · 905-05/3  /  L16R Signal base gasket R · 905-05/3](../cad/lighting.step) | Study |
-| P450-20 | 914 631 405 00 | [L17L Side marker base L · 905-05/11](../cad/lighting.step) | Study |
-| P450-21 | 914 631 408 00 | [L17R Side marker base R · 905-05/11](../cad/lighting.step) | Study |
-| P450-22 |  | [L18L Amber side marker lens L · 905-05/12](../cad/lighting.step) | Study |
-| P450-23 | 914 631 946 00 | [L18R Amber side marker lens R · 905-05/12](../cad/lighting.step) | Study |
+| P450-02 | 914 631 401 11 | [L14L and L14R front signal pans. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-03 | 914 631 934 11 | [L15L and L15R amber lenses. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-04 | 914 631 957 10 | [L16L and L16R gaskets. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-20 | 914 631 405 00 | [L17L left marker base. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-21 | 914 631 408 00 | [L17R right marker base. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-22 |  | [L18L left marker lens. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-23 | 914 631 946 00 | [L18R right marker lens. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P450-31 | 914 631 403 14 | [L19L Rear lamp housing and dividers L · 905-05/17, four studs](../cad/lighting.step) | Study |
 | P450-32 | 914 631 404 14 | [L19R Rear lamp housing and dividers R · 905-05/17, four studs](../cad/lighting.step) | Study |
 | P450-33 | 914 631 939 11 | [L20L Reverse lens zone L · 905-05/18, clear inboard section  /  L21L US wraparound red lens L · 905-05/18, red outboard section](../cad/lighting.step) | Study |
@@ -227,8 +227,8 @@ These entries cover repair regions, hardware kits and panels awaiting confirmati
 | S22 | [Rear trunk repair section](../cad/rear.step) | R02 | Non-additive area of the US pan. Compare the repair boundaries and rear reinforcement. |
 | S23 | [Front trunk repair section](../cad/front.step) | F01 | Front region only. Confirm interface with the center floor and nose. See F11 and F12 for the towing lug study. |
 | S24 | [Spare wheel hold-down bridge](../cad/front.step) | F02 | Estimate from repair part photo. Verify thread and center height. |
-| S25 | [Front fender left, US narrow body](../cad/exterior.step) | E01L | Confirm the 1974 service number. The catalog restricts P301-33 to earlier model codes. Check side-marker and indicator apertures. |
-| S26 | [Front fender right, US narrow body](../cad/exterior.step) | E01R | Confirm the 1974 service number. The catalog restricts P301-41 to earlier model codes. Check side-marker and indicator apertures. |
+| S25 | [Front fender left, US narrow body](../cad/fenders/FenderL.step) | E01L | Confirm the 1974 service number. The catalog restricts P301-33 to earlier model codes. Master spline wing with a raised indicator ramp and rolled arch. Verify contour and aperture locations on the car. |
+| S26 | [Front fender right, US narrow body](../cad/fenders/FenderR.step) | E01R | Confirm the 1974 service number. The catalog restricts P301-41 to earlier model codes. Master spline wing with a raised indicator ramp and rolled arch. Verify contour and aperture locations on the car. |
 
 ## Illustration checklist
 

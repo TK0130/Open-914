@@ -18,6 +18,7 @@ plates=read("bom/plates.json")
 progress=read("bom/progress.json")
 manifest=read("cad/manifest.json")+read("cad/front-manifest.json")+read("cad/rear-manifest.json")+read("cad/upper-manifest.json")+read("cad/exterior-manifest.json")+read("cad/trim-manifest.json")+read("cad/glazing-manifest.json")+read("cad/lighting-manifest.json")
 def assembly(key):
+    if key in ("E01L","E01R"):return "cad/fenders/Fender"+key[-1]+".step"
     if key.startswith(("E10","E11","E12","E13")):return "cad/roof.step"
     if key.startswith("B") and int(key[1:3])>=13:return "cad/engine-lid.step"
     if key.startswith("G") and int(key[1:3]) in (*range(21,32),33,34):return "cad/regulators.step"

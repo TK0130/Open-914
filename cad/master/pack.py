@@ -9,7 +9,7 @@ native='--stl' in sys.argv
 if native:import bpy
 else:import fast_simplification as fs
 parts=json.loads((here/'parts.json').read_text())
-assert len(parts)==len({r['key'] for r in parts})==420
+assert len(parts)==len({r['key'] for r in parts})==422
 paths=[build/'master-mesh'/(r['key']+'.npz') for r in parts]
 def geometry(i):
     with np.load(paths[i]) as a:return a['v'],a['f']
@@ -47,7 +47,7 @@ def stl(v,f):
     t['normal']=n/np.maximum(length[:,None],1.e-15);t['vertices']=xyz
     return t[length>1e-10]
 # Allocate by detail and extent, reserving space even for individual fasteners.
-active=sum(r['base'] for r in parts);assert active==387
+active=sum(r['base'] for r in parts);assert active==389
 budget=169000-48*active
 arr=[];ranges=[];total=0;web=0;blobs=[]
 for i,r in enumerate(parts):
@@ -61,7 +61,7 @@ for i,r in enumerate(parts):
         continue
     # Preserve the much finer, separate browser level of detail. Positions use each
     # part's own box rather than vehicle-scale quantization.
-    target=85000 if r['scan'] else (20000 if r['group']=='Curved skins' else max(1250,min(30000,int(len(f)*.54))))
+    target=76000 if r['key'] in ('E01L','E01R') else 85000 if r['scan'] else (20000 if r['group']=='Curved skins' else max(1250,min(30000,int(len(f)*.54))))
     v,f=reduced(v,f,target)
     assert len(f)>0 and f.max()<len(v)
     lo=v.min(0);span=np.maximum(np.ptp(v,axis=0),1e-10)

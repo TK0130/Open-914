@@ -29,6 +29,21 @@
     "path": "cad/discs/Retainer.step",
     "note": "Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope."
   },
+  "P302-16": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "BrowL fixed left eyebrow. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P302-19": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P304-03": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "B02 extended upper rubber between bumper and front shut line. Front fender photo study. Mounting and catalog assignment provisional."
+  },
   "P321-38": {
     "state": "CAD on file",
     "path": "Stock parts/Mechanical/Trunk Roller Bushing/Trunk roller bearing.step",
@@ -43,5 +58,50 @@
     "state": "Listed externally",
     "path": "Stock parts/Mechanical/Interior/Seats/Driver Seat/readme.md",
     "note": "Right rail in the seat assembly. Listing references this number. No released solid in this checkout."
+  },
+  "P444-24": {
+    "state": "Study",
+    "path": "cad/master/README.md",
+    "note": "E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow."
+  },
+  "P444-26": {
+    "state": "Study",
+    "path": "cad/master/README.md",
+    "note": "E07R moving lamp cover and L05R carrier. Verify catalog breakdown separately from fixed brow."
+  },
+  "P450-02": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L14L and L14R front signal pans. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-03": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L15L and L15R amber lenses. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-04": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L16L and L16R gaskets. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-20": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L17L left marker base. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-21": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L17R right marker base. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-22": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L18L left marker lens. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-23": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L18R right marker lens. Front fender photo study. Mounting and catalog assignment provisional."
   }
 }

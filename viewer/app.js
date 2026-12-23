@@ -23,12 +23,16 @@ $('step').onclick=async e=>{
   location.assign(gh+'/blob/'+branch+'/cad/master/Open914.step');
  }finally{link.removeAttribute('aria-busy');link.textContent=caption}
 };
-const byGroup=g=>o=>o.group===g,body=o=>o.base&&o.i<297,brakes=o=>o.base&&!body(o);
+const byGroup=g=>o=>o.group===g,body=o=>o.base&&!['Front brakes','Rear brakes','Front bearings'].includes(o.group),brakes=o=>o.base&&!body(o);
+const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
+ 'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
 const views={
  service:['Service layout',o=>o.base,'Four brake assemblies are spaced outboard for inspection. Hub positions are provisional.'],
- body:['Body and fittings',body,'Closed pose with panels, glass, trim and lighting. Choose Curved skins to see the later surface study.'],
+ nose:['Front fenders and hood',o=>noseKeys.has(o.key),'The amber turn signals sit on steep ramps above the lower hood. Select Front to compare the two sides.'],
+ wings:['Both front fenders',o=>['E01L','E01R'].includes(o.key),'Select a wing to inspect the rolled arch, indicator aperture, fixing holes and side marker pattern.'],
+ body:['Body and fittings',body,'Closed pose with panels, glass, trim and lighting. Choose Front fenders and hood for a closer look.'],
  structure:['Bare structure',o=>o.group.includes('structure')||o.group==='Sills','Floor, longitudinals, wheelhouses, consoles, pillars and targa structure.'],
- skins:['Curved skins',byGroup('Curved skins'),'Later photo-based panels in their own reference frame. Interfaces with the body remain unverified.'],
+ skins:['Curved skins',byGroup('Curved skins'),'Separate photo-based panels in their own reference frame. Interfaces with the body remain unverified.'],
  front:['Front hub and bearings',o=>brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'One front corner. Use Explode to separate the bearings from the late four-lug disc.'],
  rear:['Rear disc and screws',o=>o.group==='Rear brakes'&&o.key.includes('L'),'One rear corner with two countersunk screws. This disc uses the 72.5 mm Sebro height.'],
  allbrakes:['Four brake assemblies',brakes,'Service display positions only. No suspension geometry establishes the hub locations.'],
@@ -152,13 +156,14 @@ async function show(){
 }
 function change(){
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
- if(['front','rear','inner','outer','seal38','seal40','rearalt'].includes(G.value))pose(-.46,.38);else pose();
+ if(['nose','wings'].includes(G.value))pose(-.96,.31);
+ else if(['front','rear','inner','outer','seal38','seal40','rearalt'].includes(G.value))pose(-.46,.38);else pose();
  show();
 }
 G.onchange=()=>{history.replaceState(null,'','#'+encodeURIComponent(G.value));change()};$('query').oninput=listing;$('filter').onchange=listing;
 $('range').oninput=()=>draw();$('reset').onclick=change;
 $('restore').onclick=()=>{hidden.clear();show()};
-$('side').onclick=()=>pose(0,0);$('top').onclick=()=>pose(0,pi/2);$('bottom').onclick=()=>pose(0,-pi/2);
+$('face').onclick=()=>pose(-pi/2,.025);$('side').onclick=()=>pose(0,0);$('top').onclick=()=>pose(0,pi/2);$('bottom').onclick=()=>pose(0,-pi/2);
 $('turn').onclick=()=>{az+=pi;draw()};
 $('hide').onclick=()=>{hidden.add(pick);pick=null;show()};
 $('isolate').onclick=()=>{solo=true;pose();show()};$('back').onclick=()=>{solo=false;pose();show()};
@@ -180,4 +185,8 @@ canvas.onpointercancel=()=>drag=null;
 canvas.ondblclick=()=>{if(solo){solo=false;pose();show()}else if(pick){solo=true;pose();show()}};
 window.onresize=()=>draw();
 window.onkeydown=e=>{if(e.key==='Escape'){solo=false;pick=null;pose();show()}};
-try{init();let start=decodeURIComponent(location.hash.slice(1));G.value=Object.hasOwn(views,start)?start:'service';change()}catch(e){problem(e)}
+function openView(){
+ const key=decodeURIComponent(location.hash.slice(1));
+ G.value=Object.hasOwn(views,key)?key:'service';change();
+}
+try{init();openView();window.addEventListener('hashchange',openView)}catch(e){problem(e)}

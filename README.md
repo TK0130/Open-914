@@ -4,13 +4,19 @@
 
 [![Open 914 assembly explorer](cad/master/review.png)](https://tk0130.github.io/Open-914/)
 
-Search 420 components and references by name, part number or BOM row. Inspect the [bare chassis](https://tk0130.github.io/Open-914/#structure), [curved panel study](https://tk0130.github.io/Open-914/#skins), [front hub and bearings](https://tk0130.github.io/Open-914/#front) or [rear disc and screws](https://tk0130.github.io/Open-914/#rear).
+Search 422 components and references by name, part number or BOM row. Inspect the [new front fenders and hood](https://tk0130.github.io/Open-914/#nose), [bare chassis](https://tk0130.github.io/Open-914/#structure), [curved panel study](https://tk0130.github.io/Open-914/#skins), [front hub and bearings](https://tk0130.github.io/Open-914/#front) or [rear disc and screws](https://tk0130.github.io/Open-914/#rear).
 
-The [master assembly](cad/master/README.md) opens with 387 solids. The four brake assemblies sit outboard for inspection. The remaining 33 entries include alternative geometry and scans. The car is still in progress and physical fit remains unverified. See the [brake disc section drawings and dimensional sources](cad/discs/README.md).
+The [master assembly](cad/master/README.md) opens with 389 solids. The four brake assemblies sit outboard for inspection. The remaining 33 entries include alternative geometry and scans. The car is still in progress and physical fit remains unverified. See the [brake disc section drawings and dimensional sources](cad/discs/README.md).
 
 ## 1974 US 914-4 · engineering register
 
 Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.
+
+### Front fender revision
+
+[Compare the old and new front contours](cad/fenders/README.md) · [Left STEP](cad/fenders/FenderL.step) · [Right STEP](cad/fenders/FenderR.step) · [Isolate both fenders](https://tk0130.github.io/Open-914/#wings)
+
+The master now includes the raised turn-signal ramps, revised wheel openings and two fixed headlamp eyebrows. The existing hood is the reference for the lower shut line. All contour and fit measurements remain provisional.
 
 ### Front wheel bearings and grease seal · 914-4
 

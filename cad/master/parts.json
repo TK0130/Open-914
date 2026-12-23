@@ -1956,8 +1956,8 @@
   "native": "E07R",
   "name": "Pop-up headlamp cover R",
   "group": "Exterior",
-  "row": "P302-19",
-  "number": "914 503 308 10",
+  "row": "P444-26",
+  "number": "914 750 132 10",
   "color": "#b93b2e",
   "offset": [
    -250.0,
@@ -2036,8 +2036,8 @@
   "native": "E07L",
   "name": "Pop-up headlamp cover L",
   "group": "Exterior",
-  "row": "P302-16",
-  "number": "914 503 307 10",
+  "row": "P444-24",
+  "number": "914 750 131 10",
   "color": "#b93b2e",
   "offset": [
    -250.0,
@@ -4747,6 +4747,38 @@
    93.0,
    -1325.0,
    0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BrowL",
+  "native": "BrowL",
+  "name": "Fixed headlamp eyebrow L",
+  "group": "Exterior",
+  "row": "P302-16",
+  "number": "914 503 307 10",
+  "color": "#b93b2e",
+  "offset": [
+   -190,
+   -85,
+   115
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BrowR",
+  "native": "BrowR",
+  "name": "Fixed headlamp eyebrow R",
+  "group": "Exterior",
+  "row": "P302-19",
+  "number": "914 503 308 10",
+  "color": "#b93b2e",
+  "offset": [
+   -190,
+   85,
+   115
   ],
   "base": true,
   "scan": false

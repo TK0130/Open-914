@@ -34,6 +34,7 @@ const cowlKeys=new Set([...windshieldKeys,...'U01 U02 U03 U04 E05 E01L E01R'.spl
 const screenFit=new Set([...windshieldKeys,...'U01 U02 U03 U04 G38 G45L G45R E10 E11'.split(' ')]);
 const roofKeys=new Set('E10 E11 E12L E12R E13L E13R E14L E14R G39'.split(' '));
 const fittedRoof=new Set([...roofKeys,...'U03 U04 U07 U08 U09 U10 U12L U12R U13L U13R U17L U17R G01 G02 G03L G03R G04 G05L G05R G06 G07 G08 G10L G10R G11L G11R G12L G12R G13L G13R G14L G14R G37L G37R G38 G40L G40R G41L G41R G42L G42R G43 G44 G45L G45R'.split(' ')]);
+const sill=o=>/^(C0[6-9]|C10|B11|B12)[LR]$/.test(o.key)||o.group==='Rocker hardware';
 const hatchKeys=new Set('B13 B15 B16L B16R B18L B18R B19 B20L B20R B21L B21R SpringL SpringR LidHook LetterP LetterO LetterR LetterS LetterC LetterH LetterE B14 B17L B17R'.split(' '));
 const rearBumper=new Set('B05 B06 B07L B07R B08 B10'.split(' '));
 const trunkKeys=new Set([...hatchKeys,...rearBumper,...'E02L E02R E08 E09 R04 L19L L19R L20L L20R L21L L21R'.split(' ')]);
@@ -46,6 +47,13 @@ for(const label of categories){
 const matches=o=>!category.value||o.category===category.value;
 const views={
  service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
+ rockers:['Rocker covers',o=>/^B11[LR]$/.test(o.key),'Two removable covers. Rotate underneath to see the drainage scallops, narrow rear return and three lower screw holes.'],
+ leftsill:['Left longitudinal and cover',o=>sill(o)&&o.key.endsWith('L'),'Explode to lift the rivets, separate the cap and pull the rocker away from the left longitudinal.'],
+ rightsill:['Right longitudinal and cover',o=>sill(o)&&o.key.endsWith('R'),'Inspect the right-hand return and jack opening. The receiver location follows the existing shell.'],
+ jackpoint:['Jack receiver and cap',o=>['C08L','C09L','B12L'].includes(o.key),'Left receiver, reinforcement and removable cap. No load or lifting validation.'],
+ sillend:['Rocker end fasteners',o=>/^Sill(Clip|Spacer|SmallFlat|Tapping)1L$/.test(o.key),'Left front fasteners. Explode for the speed nut, distance piece, washer and 4.2 × 19 screw. Body tab omitted.'],
+ sillbase:['Lower rocker fasteners',o=>/^Sill(LargeFlat|Tooth|Lower)1L$/.test(o.key),'Left lower mount. Separate the M6 screw, internal tooth lock washer and flat washer. Threads omitted.'],
+ sillpin:['Rocker expansion rivet',o=>/^Sill(Rivet|Drive)1L$/.test(o.key),'One of six upper rivets per side. Explode to inspect the drive pin and four split legs.'],
  hatch:['Engine access lid',o=>hatchKeys.has(o.key),'Explode to lift the seven letters and mesh. The two narrow outer panels stay on the car when the lid opens.'],
  hatchunder:['Lid underside',o=>hatchKeys.has(o.key)&&!/^B(19|20|16|17|18)/.test(o.key),'Tray and fixed corners removed. Inspect the louvres, five openings, hinge plates and crossed spring bars.'],
  rain:['Rain tray and drains',o=>/^B(19|20)/.test(o.key),'Follow the pressed channels to the outlet fittings. The hoses and their routes remain unverified.'],
@@ -188,6 +196,10 @@ function draw(at=null){
  let lo=[Infinity,Infinity,Infinity],hi=lo.map(x=>-x);
  for(const o of active){
  const shift=o.offset.slice();
+ if(['sillend','sillbase','sillpin'].includes(G.value)){
+  shift[1]=0;shift[2]=(shift[2]+({sillend:0,sillbase:52,sillpin:-42})[G.value])*.52;
+ }
+ if(G.value==='jackpoint')shift[1]+=185;
  if(G.value==='hatch'||G.value==='hatchunder'||G.value==='rain')shift[2]-=645;
  if(G.value==='rearbumper'||G.value==='bumperback')shift[0]-=745;
  o.shift=shift.map(x=>x*(active.length>1?+$('range').value/100:0));
@@ -279,6 +291,12 @@ async function show(){
 function change(){
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
  if(G.value==='windshield')pose(-.93,.47);
+ else if(G.value==='rockers')pose(-.31,-.57);
+ else if(G.value==='leftsill')pose(-.29,.30);
+ else if(G.value==='rightsill')pose(pi-.29,.30);
+ else if(G.value==='jackpoint')pose(-.79,.42);
+ else if(G.value==='sillend')pose(-.51,.38);
+ else if(G.value==='sillpin'||G.value==='sillbase')pose(-.52,-.46);
  else if(G.value==='hatch')pose(1.45,1.10);
  else if(G.value==='hatchunder')pose(1.36,-1.13);
  else if(G.value==='rain')pose(1.24,-.77);
@@ -327,7 +345,7 @@ let drag=null,hoverRequest=0;
 const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
- const parent=o.key.startsWith('Letter')||o.group==='Front bearings'||(o.group==='Seats'&&!o.key.startsWith('SeatBase'));
+ const parent=/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||(o.group==='Seats'&&!o.key.startsWith('SeatBase'));
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

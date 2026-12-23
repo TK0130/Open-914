@@ -1,0 +1,446 @@
+{
+  "status": "CAD interchange checks only. Physical deviations and production tolerances unknown.",
+  "standard_mass_check_exceptions": [
+    "E01R",
+    "E02L",
+    "E03R",
+    "E03L",
+    "E07L"
+  ],
+  "solids": 16,
+  "pairwise_overlap_above_0_01_mm3": [],
+  "parts": [
+    {
+      "key": "E05",
+      "name": "Front luggage lid",
+      "bom": "P314-03",
+      "bounds_mm": [
+        -1218.0,
+        -672.3411,
+        389.0712,
+        -65.9356,
+        672.3411,
+        633.2335
+      ],
+      "size_mm": [
+        1152.0644,
+        1344.6823,
+        244.1623
+      ],
+      "faces": 10,
+      "max_pole_delta_mm": 4.940882285023319e-10,
+      "max_knot_delta": 4.445332990599127e-13,
+      "max_edge_sample_delta_mm": 4.689406113722173e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 6.273388862609863e-06,
+      "centroid_delta_mm": 2.527182783608518e-09,
+      "max_bounds_delta_mm": 3.362856659805402e-10
+    },
+    {
+      "key": "E08",
+      "name": "Rear luggage lid",
+      "bom": "P320-03",
+      "bounds_mm": [
+        1871.9507,
+        -722.0,
+        528.4172,
+        2665.0,
+        722.0,
+        662.9132
+      ],
+      "size_mm": [
+        793.0493,
+        1444.0,
+        134.496
+      ],
+      "faces": 6,
+      "max_pole_delta_mm": 5.073859360867658e-10,
+      "max_knot_delta": 4.762856775641922e-13,
+      "max_edge_sample_delta_mm": 6.743128136112887e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 1.4305813238024712e-05,
+      "centroid_delta_mm": 1.344841001501578e-09,
+      "max_bounds_delta_mm": 3.333298081997782e-10
+    },
+    {
+      "key": "B13",
+      "name": "Engine lid leading skin",
+      "bom": "P317-03",
+      "bounds_mm": [
+        1370.0,
+        -570.0,
+        637.8933,
+        1650.025,
+        570.0,
+        666.224
+      ],
+      "size_mm": [
+        280.025,
+        1140.0,
+        28.3307
+      ],
+      "faces": 6,
+      "max_pole_delta_mm": 5.044175356432666e-10,
+      "max_knot_delta": 4.546363285840016e-13,
+      "max_edge_sample_delta_mm": 4.3233715880894046e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 3.6798883229494095e-07,
+      "centroid_delta_mm": 2.2882101740386616e-10,
+      "max_bounds_delta_mm": 1.9872459233738482e-10
+    },
+    {
+      "key": "U01",
+      "name": "Cowl top",
+      "bom": "P301-08",
+      "bounds_mm": [
+        -146.0,
+        -740.0266,
+        622.2518,
+        85.0,
+        740.0266,
+        640.2335
+      ],
+      "size_mm": [
+        231.0,
+        1480.0532,
+        17.9817
+      ],
+      "faces": 138,
+      "max_pole_delta_mm": 1.1885623146761083e-10,
+      "max_knot_delta": 3.333999742949345e-13,
+      "max_edge_sample_delta_mm": 1.4235049699019421e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 0.00043912307592108846,
+      "centroid_delta_mm": 1.12577558355455e-07,
+      "max_bounds_delta_mm": 4.331468517193571e-11
+    },
+    {
+      "key": "E01R",
+      "name": "Front fender R",
+      "bom": "S26",
+      "bounds_mm": [
+        -1098.0,
+        656.8048,
+        158.3779,
+        89.0,
+        824.7202,
+        628.4654
+      ],
+      "size_mm": [
+        1187.0,
+        167.9155,
+        470.0875
+      ],
+      "faces": 30,
+      "max_pole_delta_mm": 4.988628863538473e-10,
+      "max_knot_delta": 4.945210907436604e-13,
+      "max_edge_sample_delta_mm": 4.614503929170257e-10,
+      "standard_mass_check": false,
+      "step_valid": true,
+      "volume_delta_mm3": 0.14120155479758978,
+      "centroid_delta_mm": 0.00015331261951743828,
+      "max_bounds_delta_mm": 8.185452315956354e-12
+    },
+    {
+      "key": "E01L",
+      "name": "Front fender L",
+      "bom": "S25",
+      "bounds_mm": [
+        -1098.0,
+        -824.7202,
+        158.3779,
+        89.0,
+        -656.8048,
+        628.4654
+      ],
+      "size_mm": [
+        1187.0,
+        167.9155,
+        470.0875
+      ],
+      "faces": 30,
+      "max_pole_delta_mm": 5.03504029546711e-10,
+      "max_knot_delta": 4.945210907436604e-13,
+      "max_edge_sample_delta_mm": 4.614503929170257e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 0.03471860010176897,
+      "centroid_delta_mm": 3.540894522202912e-05,
+      "max_bounds_delta_mm": 6.912159733474255e-11
+    },
+    {
+      "key": "E02R",
+      "name": "Rear quarter R",
+      "bom": "P301-20",
+      "bounds_mm": [
+        1028.0,
+        703.6168,
+        156.0793,
+        2550.0,
+        824.1011,
+        653.2869
+      ],
+      "size_mm": [
+        1522.0,
+        120.4844,
+        497.2076
+      ],
+      "faces": 24,
+      "max_pole_delta_mm": 5.00114053242382e-10,
+      "max_knot_delta": 4.945210907436604e-13,
+      "max_edge_sample_delta_mm": 5.229243329930905e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 0.006314271595329046,
+      "centroid_delta_mm": 6.46781378746878e-06,
+      "max_bounds_delta_mm": 4.774847184307873e-12
+    },
+    {
+      "key": "E02L",
+      "name": "Rear quarter L",
+      "bom": "P301-16",
+      "bounds_mm": [
+        1028.0,
+        -824.1011,
+        156.0793,
+        2550.0,
+        -703.6168,
+        653.2869
+      ],
+      "size_mm": [
+        1522.0,
+        120.4844,
+        497.2076
+      ],
+      "faces": 24,
+      "max_pole_delta_mm": 5.087674266474838e-10,
+      "max_knot_delta": 4.945210907436604e-13,
+      "max_edge_sample_delta_mm": 5.231593188024702e-10,
+      "standard_mass_check": false,
+      "step_valid": true,
+      "volume_delta_mm3": 1.923758668359369,
+      "centroid_delta_mm": 0.002015563684459815,
+      "max_bounds_delta_mm": 3.751665644813329e-11
+    },
+    {
+      "key": "E03R",
+      "name": "Door skin R",
+      "bom": "P324-08",
+      "bounds_mm": [
+        -19.0926,
+        744.0,
+        160.0,
+        1155.9947,
+        812.8129,
+        627.7213
+      ],
+      "size_mm": [
+        1175.0873,
+        68.8129,
+        467.7213
+      ],
+      "faces": 12,
+      "max_pole_delta_mm": 4.954785682022942e-10,
+      "max_knot_delta": 4.945210907436604e-13,
+      "max_edge_sample_delta_mm": 4.480135324612665e-10,
+      "standard_mass_check": false,
+      "step_valid": true,
+      "volume_delta_mm3": 4.646064529195428,
+      "centroid_delta_mm": 0.001302009385306357,
+      "max_bounds_delta_mm": 2.3874235921539366e-11
+    },
+    {
+      "key": "E03L",
+      "name": "Door skin L",
+      "bom": "P324-06",
+      "bounds_mm": [
+        -19.0926,
+        -812.8129,
+        160.0,
+        1155.9947,
+        -744.0,
+        627.7213
+      ],
+      "size_mm": [
+        1175.0873,
+        68.8129,
+        467.7213
+      ],
+      "faces": 12,
+      "max_pole_delta_mm": 5.037875175068261e-10,
+      "max_knot_delta": 4.945210907436604e-13,
+      "max_edge_sample_delta_mm": 4.5459454431399095e-10,
+      "standard_mass_check": false,
+      "step_valid": true,
+      "volume_delta_mm3": 4.925477905198932,
+      "centroid_delta_mm": 0.0014611271907057802,
+      "max_bounds_delta_mm": 2.751221472863108e-11
+    },
+    {
+      "key": "E07R",
+      "name": "Headlamp cover R",
+      "bom": "P444-26",
+      "bounds_mm": [
+        -1129.7378,
+        419.0,
+        396.3622,
+        -913.0,
+        662.9986,
+        486.7533
+      ],
+      "size_mm": [
+        216.7378,
+        243.9986,
+        90.3911
+      ],
+      "faces": 6,
+      "max_pole_delta_mm": 4.940882285023319e-10,
+      "max_knot_delta": 4.445332990599127e-13,
+      "max_edge_sample_delta_mm": 5.994226276490492e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 1.8628270481713116e-06,
+      "centroid_delta_mm": 4.013081592106154e-09,
+      "max_bounds_delta_mm": 2.9115199140505865e-10
+    },
+    {
+      "key": "E07L",
+      "name": "Headlamp cover L",
+      "bom": "P444-24",
+      "bounds_mm": [
+        -1129.7378,
+        -662.9986,
+        396.3622,
+        -913.0,
+        -419.0,
+        486.7533
+      ],
+      "size_mm": [
+        216.7378,
+        243.9986,
+        90.3911
+      ],
+      "faces": 6,
+      "max_pole_delta_mm": 4.940882285023319e-10,
+      "max_knot_delta": 4.445332990599127e-13,
+      "max_edge_sample_delta_mm": 5.994226276490492e-10,
+      "standard_mass_check": false,
+      "step_valid": true,
+      "volume_delta_mm3": 0.16649792448151857,
+      "centroid_delta_mm": 0.00043943662221731145,
+      "max_bounds_delta_mm": 3.0024693842278793e-10
+    },
+    {
+      "key": "BrowR",
+      "name": "Fixed eyebrow R",
+      "bom": "P302-19",
+      "bounds_mm": [
+        -1170.3606,
+        419.0,
+        389.0712,
+        -1047.0024,
+        665.0,
+        416.9634
+      ],
+      "size_mm": [
+        123.3583,
+        246.0,
+        27.8922
+      ],
+      "faces": 6,
+      "max_pole_delta_mm": 4.940882285023319e-10,
+      "max_knot_delta": 4.445332990599127e-13,
+      "max_edge_sample_delta_mm": 4.6295308603107436e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 2.1867981558898464e-06,
+      "centroid_delta_mm": 9.838473621514935e-09,
+      "max_bounds_delta_mm": 4.404228093335405e-10
+    },
+    {
+      "key": "BrowL",
+      "name": "Fixed eyebrow L",
+      "bom": "P302-16",
+      "bounds_mm": [
+        -1170.3606,
+        -665.0,
+        389.0712,
+        -1047.0024,
+        -419.0,
+        416.9634
+      ],
+      "size_mm": [
+        123.3583,
+        246.0,
+        27.8922
+      ],
+      "faces": 6,
+      "max_pole_delta_mm": 4.940882285023319e-10,
+      "max_knot_delta": 4.445332990599127e-13,
+      "max_edge_sample_delta_mm": 4.6295308603107436e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 1.9244305804022588e-05,
+      "centroid_delta_mm": 2.346040362827307e-07,
+      "max_bounds_delta_mm": 4.404228093335405e-10
+    },
+    {
+      "key": "B16R",
+      "name": "Deck side cover R",
+      "bom": "P302-47",
+      "bounds_mm": [
+        1370.0,
+        574.9601,
+        631.3982,
+        1868.0,
+        725.1203,
+        655.5944
+      ],
+      "size_mm": [
+        498.0,
+        150.1602,
+        24.1962
+      ],
+      "faces": 14,
+      "max_pole_delta_mm": 4.980228500555812e-10,
+      "max_knot_delta": 4.546363285840016e-13,
+      "max_edge_sample_delta_mm": 4.714482953797626e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 4.328496288508177e-06,
+      "centroid_delta_mm": 1.113472998542642e-07,
+      "max_bounds_delta_mm": 7.389644451905042e-12
+    },
+    {
+      "key": "B16L",
+      "name": "Deck side cover L",
+      "bom": "P302-50",
+      "bounds_mm": [
+        1370.0,
+        -725.1203,
+        631.3982,
+        1868.0,
+        -574.9601,
+        655.5944
+      ],
+      "size_mm": [
+        498.0,
+        150.1602,
+        24.1962
+      ],
+      "faces": 14,
+      "max_pole_delta_mm": 5.063285153557437e-10,
+      "max_knot_delta": 4.546363285840016e-13,
+      "max_edge_sample_delta_mm": 4.746073509162381e-10,
+      "standard_mass_check": true,
+      "step_valid": true,
+      "volume_delta_mm3": 1.2598262401297688e-05,
+      "centroid_delta_mm": 6.048102392094537e-08,
+      "max_bounds_delta_mm": 7.321432349272072e-11
+    }
+  ]
+}

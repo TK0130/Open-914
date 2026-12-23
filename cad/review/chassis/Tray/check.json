@@ -1,0 +1,24 @@
+{
+  "parts": [
+    {
+      "key": "R16",
+      "group": "Tray",
+      "row": "P298-54",
+      "name": "Battery tray",
+      "size_mm": [
+        261.6,
+        200.6,
+        46.0
+      ],
+      "volume_mm3": 76166.959
+    }
+  ],
+  "checks": {
+    "vertical_shift_for_clearance_mm": 0,
+    "mounting_hole_xy": [
+      0,
+      -93
+    ],
+    "bottom_depth_mm": 10
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "parts": [
+    {
+      "key": "R06R",
+      "group": "RailR",
+      "row": "P294-11",
+      "name": "Rising box section R",
+      "size_mm": [
+        1319.2,
+        239.25,
+        427.0
+      ],
+      "volume_mm3": 1069903.371
+    },
+    {
+      "key": "R07R",
+      "group": "RailR",
+      "row": "P294-19",
+      "name": "Inner trailing-arm console R",
+      "size_mm": [
+        141.795,
+        115.95,
+        215.478
+      ],
+      "volume_mm3": 154323.679
+    },
+    {
+      "key": "R08R",
+      "group": "RailR",
+      "row": "P294-19",
+      "name": "Outer console mounting pad R",
+      "size_mm": [
+        118.9,
+        102.1,
+        65.1
+      ],
+      "volume_mm3": 48839.323
+    }
+  ],
+  "checks": {
+    "rail_skin_mm": 1.6,
+    "pivot_station_estimate_mm": [
+      1616,
+      407,
+      74
+    ],
+    "ends": "Open sections, end closures unverified"
+  }
+}

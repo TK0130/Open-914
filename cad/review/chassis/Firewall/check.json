@@ -1,0 +1,21 @@
+{
+  "parts": [
+    {
+      "key": "C05",
+      "group": "Firewall",
+      "row": "P297-53",
+      "name": "Lower engine firewall",
+      "size_mm": [
+        1228.0,
+        288.697,
+        34.0
+      ],
+      "volume_mm3": 337258.681
+    }
+  ],
+  "checks": {
+    "face_span_mm": 1228,
+    "side_passage_mm": 49,
+    "small_and_service_ports": 16
+  }
+}

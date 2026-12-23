@@ -1,0 +1,21 @@
+{
+  "parts": [
+    {
+      "key": "F03",
+      "group": "Closing",
+      "row": "P297-07",
+      "name": "Front closing panel",
+      "size_mm": [
+        132.377,
+        1277.0,
+        297.2
+      ],
+      "volume_mm3": 488108.328
+    }
+  ],
+  "checks": {
+    "family": "through 1974",
+    "lower_openings": 9,
+    "aperture_mm": 42.4
+  }
+}

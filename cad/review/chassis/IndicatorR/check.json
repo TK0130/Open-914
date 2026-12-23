@@ -1,0 +1,44 @@
+{
+  "parts": [
+    {
+      "key": "L14R",
+      "group": "IndicatorR",
+      "row": "P450-02",
+      "name": "Turn signal reflector pan R",
+      "size_mm": [
+        172.08,
+        63.0,
+        86.782
+      ],
+      "volume_mm3": 44953.569
+    },
+    {
+      "key": "L15R",
+      "group": "IndicatorR",
+      "row": "P450-03",
+      "name": "Amber turn signal lens R",
+      "size_mm": [
+        172.935,
+        65.0,
+        67.49
+      ],
+      "volume_mm3": 36227.267
+    },
+    {
+      "key": "L16R",
+      "group": "IndicatorR",
+      "row": "P450-04",
+      "name": "Signal base gasket R",
+      "size_mm": [
+        173.618,
+        65.0,
+        64.725
+      ],
+      "volume_mm3": 7932.61
+    }
+  ],
+  "checks": {
+    "configuration": "US all amber",
+    "socket": "Opposed notches. Bulb, electrical contacts and clips omitted."
+  }
+}

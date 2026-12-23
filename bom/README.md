@@ -24,6 +24,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 
 | Row | Catalog number | Part or reference | State |
 |---|---|---|---|
+| P228-06 | 311 405 625 D | [Front inner tapered bearing, 914-4. Timken L45449 / L45410 reference, 21 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Inner.step) | Study |
+| P228-10 | 311 405 645 | [Front outer tapered bearing, 914-4. Timken LM11749 / LM11710 reference, 14 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Outer.step) | Study |
+| P228-13 | 311 405 641 B | [Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection.](../cad/front-bearings/README.md) | Study |
 | P291-03 | 914 501 937 11 | [C01 Front cabin pan · PP344  /  C02 Rear cabin pan · PP345](../cad/center.step) | Study |
 | P291-04 | 914 501 938 11 | [F01 Front pan and raised rack shelf · 801-05/2 + RD PP337 repair region](../cad/front.step) | Study |
 | P291-06 | 914 501 059 00 | [F10L Cross-tube seat insert L · 801-05/3, interface proxy  /  F10R Cross-tube seat insert R · 801-05/3, interface proxy](../cad/front.step) | Study |

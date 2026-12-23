@@ -1,0 +1,62 @@
+{
+  "parts": [
+    {
+      "key": "F05L",
+      "group": "ArchL",
+      "row": "P297-05",
+      "name": "Front wheelhouse L",
+      "size_mm": [
+        852.158,
+        217.0,
+        539.502
+      ],
+      "volume_mm3": 719109.65
+    },
+    {
+      "key": "F06L",
+      "group": "ArchL",
+      "row": "P297-05",
+      "name": "Upper strut seat L",
+      "size_mm": [
+        216.0,
+        180.0,
+        82.25
+      ],
+      "volume_mm3": 155176.581
+    },
+    {
+      "key": "F07L",
+      "group": "ArchL",
+      "row": "P297-24",
+      "name": "Headlamp pocket L",
+      "size_mm": [
+        219.06,
+        244.6,
+        195.6
+      ],
+      "volume_mm3": 151615.503
+    }
+  ],
+  "checks": {
+    "seat_center_xy_mm": [
+      -455,
+      -543
+    ],
+    "seat_land_mm": 476,
+    "inner_lamp_face_mm": -388,
+    "slot_centers_mm": [
+      [
+        -55,
+        0
+      ],
+      [
+        50,
+        -25
+      ],
+      [
+        50,
+        25
+      ]
+    ]
+  }
+}

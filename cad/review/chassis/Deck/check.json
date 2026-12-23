@@ -1,0 +1,33 @@
+{
+  "parts": [
+    {
+      "key": "E08",
+      "group": "Deck",
+      "row": "P320-03",
+      "name": "Rear trunk lid skin",
+      "size_mm": [
+        821.5,
+        1402.0,
+        20.25
+      ],
+      "volume_mm3": 1211780.402
+    },
+    {
+      "key": "E09",
+      "group": "Deck",
+      "row": "P320-03",
+      "name": "Rear lid inner pressing",
+      "size_mm": [
+        798.0,
+        1372.0,
+        31.28
+      ],
+      "volume_mm3": 477983.6
+    }
+  ],
+  "checks": {
+    "inner_depth_mm": 15,
+    "openings": 3,
+    "hem_mm": 10
+  }
+}

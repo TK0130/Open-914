@@ -1,0 +1,33 @@
+{
+  "parts": [
+    {
+      "key": "L17R",
+      "group": "MarkerR",
+      "row": "P450-21",
+      "name": "Side marker base R",
+      "size_mm": [
+        72.0,
+        20.0,
+        72.0
+      ],
+      "volume_mm3": 18253.69
+    },
+    {
+      "key": "L18R",
+      "group": "MarkerR",
+      "row": "P450-23",
+      "name": "Amber side marker lens R",
+      "size_mm": [
+        70.0,
+        16.0,
+        70.0
+      ],
+      "volume_mm3": 21040.016
+    }
+  ],
+  "checks": {
+    "stud_pitch_mm": 50,
+    "lower_center_offset_mm": 27,
+    "note": "Purpose of lower hole is inferred. Verify against lamp back."
+  }
+}

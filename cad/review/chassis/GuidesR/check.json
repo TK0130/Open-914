@@ -1,0 +1,56 @@
+{
+  "parts": [
+    {
+      "key": "G14R",
+      "group": "GuidesR",
+      "row": "P331-48",
+      "name": "Divider guide R",
+      "size_mm": [
+        18.0,
+        120.942,
+        651.438
+      ],
+      "volume_mm3": 65104.483
+    },
+    {
+      "key": "G15R",
+      "group": "GuidesR",
+      "row": "P331-54",
+      "name": "Front glass run R",
+      "size_mm": [
+        15.0,
+        117.097,
+        650.335
+      ],
+      "volume_mm3": 92302.953
+    },
+    {
+      "key": "G16R",
+      "group": "GuidesR",
+      "row": "P331-52",
+      "name": "Rear guide R",
+      "size_mm": [
+        18.0,
+        49.001,
+        400.549
+      ],
+      "volume_mm3": 39004.483
+    },
+    {
+      "key": "G17R",
+      "group": "GuidesR",
+      "row": "P331-56",
+      "name": "Rear glass run R",
+      "size_mm": [
+        15.0,
+        45.156,
+        399.446
+      ],
+      "volume_mm3": 55455.763
+    }
+  ],
+  "checks": {
+    "liner": "Free shape, two grooves per edge",
+    "lean_deg": 16
+  }
+}

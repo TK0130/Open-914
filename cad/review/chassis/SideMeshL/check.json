@@ -1,0 +1,20 @@
+{
+  "parts": [
+    {
+      "key": "B17L",
+      "group": "SideMeshL",
+      "row": "P317-16",
+      "name": "Lateral engine grille L",
+      "size_mm": [
+        215.0,
+        99.0,
+        1.5
+      ],
+      "volume_mm3": 16040.578
+    }
+  ],
+  "checks": {
+    "rows": 21,
+    "apertures": 95
+  }
+}

@@ -1,4 +1,19 @@
 {
+  "P228-06": {
+    "state": "Study",
+    "path": "cad/front-bearings/Inner.step",
+    "note": "Front inner tapered bearing, 914-4. Timken L45449 / L45410 reference, 21 rollers. Cage pockets estimated. One bearing shown."
+  },
+  "P228-10": {
+    "state": "Study",
+    "path": "cad/front-bearings/Outer.step",
+    "note": "Front outer tapered bearing, 914-4. Timken LM11749 / LM11710 reference, 14 rollers. Cage pockets estimated. One bearing shown."
+  },
+  "P228-13": {
+    "state": "Study",
+    "path": "cad/front-bearings/README.md",
+    "note": "Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection."
+  },
   "P321-38": {
     "state": "CAD on file",
     "path": "Stock parts/Mechanical/Trunk Roller Bushing/Trunk roller bearing.step",

@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>914 · Cross sections</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f6;color:#13303e;font:16px 'Segoe UI',sans-serif}main{width:min(1260px,94%);margin:24px auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header,.row{justify-content:space-between}h1{margin:0;font-size:clamp(28px,3.2vw,44px);letter-spacing:-.04em}a,button,select{cursor:pointer;background:white;color:#123848;font:600 15px 'Segoe UI',sans-serif;padding:8px 14px;text-decoration:none;border:1px solid #bbcaca;border-radius:5px}button:hover,a:hover{color:white;background:#163846}b,output{font:600 15px Consolas,monospace;color:#006263}output{font-size:18px}svg{width:100%;display:block}#side{margin:17px 0 0;cursor:crosshair}#cross{cursor:crosshair}input{width:100%;accent-color:#ad3627;cursor:pointer;margin:3px 0 12px}.row{padding:12px 0;border-block:1px solid #c0cfcc}p{font-size:15px;color:#43616c;margin:9px 0}#move{padding:6px 0}label{cursor:pointer}#station{min-width:135px}svg text{font:16px Consolas,monospace;fill:#43616c}#point{min-height:22px}footer{border-top:1px solid #bbcaca;margin-top:14px}
+</style><main>
+<header><div><b>OPEN 914 &nbsp; / &nbsp; 1974 US &nbsp; / &nbsp; 37 STATIONS</b><h1>Transverse sections</h1></div>
+<nav><a href="index.html">3D panels</a><a download href="sections.step">Section STEP ↓</a><a download href="sections.csv">Coordinates ↓</a></nav></header>
+<svg id="side" viewBox="0 0 1200 172" aria-label="Click to choose a section"><image x="30" y="0" width="1140" height="166" preserveAspectRatio="none" href="data:image/png;base64,@SIDE@"/><g id="ticks"/><line id="cut" stroke="#113642" stroke-width="3" y1="0" y2="169"/></svg>
+<input aria-label="Section number" id="range" type="range" min="0" max="36">
+<div class="row"><nav><button id="prev" aria-label="Previous">←</button><select id="station" aria-label="Station in millimeters"></select><button id="next" aria-label="Next">→</button><button id="front">Front axle</button><button id="rear">Rear axle</button></nav>
+<nav><label for="ref">Overlay</label><select id="ref"><option value="">None</option></select></nav><output id="num"></output></div>
+<svg id="cross" viewBox="0 0 1200 424" aria-label="Body cross section"></svg>
+<div class="row"><output id="point"></output><b id="parts"></b></div>
+<footer><p>Click the side profile or step through the stations. Move over the section to read the nearest sampled CAD point. The dashed outline is the comparison station.</p><p>Millimetres in the study frame. Positive X runs toward the rear, positive Y toward the right side of the car and positive Z upward. The cut includes both faces and returns. These estimates require physical verification before use.</p></footer>
+</main>
+<script>
+const data=@SECTIONS@,xs=Object.keys(data).map(Number).sort((a,b)=>a-b),$=s=>document.getElementById(s),cut=$('cut'),range=$('range'),ref=$('ref'),station=$('station');
+const xx=x=>30+1140*(x+1218)/3883,yy=y=>600+y*.63,zz=z=>394-(z-100)*.63;
+function local(el,e){return new DOMPoint(e.clientX,e.clientY).matrixTransform(el.getScreenCTM().inverse())}
+for(let x of xs){
+ for(const e of [station,ref])e.add(new Option('X = '+x+' mm',x));
+ $('ticks').innerHTML+='<line x1="'+xx(x)+'" x2="'+xx(x)+'" y1="161" y2="171" stroke="#8199a2"/>';
+}
+function show(i){
+ i=Math.max(0,Math.min(i,xs.length-1));let x=xs[i];range.value=i;station.value=x;
+ cut.setAttribute('x1',xx(x));cut.setAttribute('x2',xx(x));
+ $('num').textContent=(i+1)+' / '+xs.length;
+ $('point').textContent='X = '+x+' mm';$('parts').textContent=[...new Set(data[x].map(r=>r[0]))].join('  ·  ');
+ let svg='';
+ for(let y=-800;y<=800;y+=100)svg+='<path d="M'+yy(y)+' 14 V394" stroke="'+(y===0?'#698491':'#d4dfdd')+'"/><text x="'+yy(y)+'" y="417" text-anchor="middle">'+y+'</text>';
+ for(let z=100;z<=700;z+=100)svg+='<path d="M65 '+zz(z)+' H1135" stroke="#d4dfdd"/><text x="56" y="'+(zz(z)+5)+'" text-anchor="end">'+z+'</text>';
+ for(const [k,ink,style] of [[ref.value,'#037271','stroke-dasharray="6 4"'],[x,'#ae3321','']]){
+  if(!k&&k!==0)continue;
+  for(const [part,pts] of data[k]){
+   svg+='<polyline fill="none" stroke="'+ink+'" stroke-width="2.5" '+style+' points="'+pts.map(([y,z])=>yy(y)+','+zz(z)).join(' ')+'"/>';
+  }
+ }
+ $('cross').innerHTML=svg+'<circle id="p" r="5" fill="#093a4b" cy="-10"/>';
+}
+$('cross').onpointermove=e=>{
+ const pt=local($('cross'),e);let best=Infinity,found;
+ for(let [name,pts] of data[station.value])for(let [y,z] of pts){let d=Math.hypot(yy(y)-pt.x,zz(z)-pt.y);if(d<best){best=d;found=[name,y,z]}}
+ let [n,y,z]=found;$('point').textContent=n+'     X '+station.value+'    Y '+y.toFixed(1)+'    Z '+z.toFixed(1)+' mm';
+ $('p').setAttribute('cx',yy(y));$('p').setAttribute('cy',zz(z))
+};
+$('side').onclick=e=>{let x=local($('side'),e).x;show(xs.indexOf(xs.reduce((a,b)=>Math.abs(xx(a)-x)<Math.abs(xx(b)-x)?a:b)))};
+range.oninput=()=>show(+range.value);station.onchange=()=>show(xs.indexOf(+station.value));ref.onchange=()=>show(+range.value);
+$('prev').onclick=()=>show(+range.value-1);$('next').onclick=()=>show(+range.value+1);
+$('front').onclick=()=>show(xs.indexOf(-510));$('rear').onclick=()=>show(xs.indexOf(1940));show(xs.indexOf(-510))
+</script></html>

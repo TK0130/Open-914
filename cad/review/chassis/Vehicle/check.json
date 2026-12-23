@@ -1,0 +1,3927 @@
+{
+  "parts": [
+    {
+      "key": "F01",
+      "group": "Vehicle",
+      "row": "P291-04",
+      "name": "Front pan and raised rack shelf",
+      "size_mm": [
+        977.93,
+        1062.0,
+        166.866
+      ],
+      "volume_mm3": 1168976.079,
+      "source_group": "Body"
+    },
+    {
+      "key": "F02",
+      "group": "Vehicle",
+      "row": "S24",
+      "name": "Spare wheel hold-down bridge",
+      "size_mm": [
+        32.0,
+        100.0,
+        25.75
+      ],
+      "volume_mm3": 13218.311,
+      "source_group": "Body"
+    },
+    {
+      "key": "F02N",
+      "group": "Vehicle",
+      "row": "S24",
+      "name": "Captive hex nut",
+      "size_mm": [
+        17.0,
+        19.63,
+        8.0
+      ],
+      "volume_mm3": 1514.61,
+      "source_group": "Body"
+    },
+    {
+      "key": "F08R",
+      "group": "Vehicle",
+      "row": "P291-10",
+      "name": "A-arm front reinforcement R",
+      "size_mm": [
+        98.032,
+        129.828,
+        22.6
+      ],
+      "volume_mm3": 36686.385,
+      "source_group": "Body"
+    },
+    {
+      "key": "F09R",
+      "group": "Vehicle",
+      "row": "P291-43",
+      "name": "Cross-tube mounting saddle R",
+      "size_mm": [
+        90.0,
+        106.0,
+        18.0
+      ],
+      "volume_mm3": 19300.522,
+      "source_group": "Body"
+    },
+    {
+      "key": "F10R",
+      "group": "Vehicle",
+      "row": "P291-06",
+      "name": "Cross-tube seat insert R",
+      "size_mm": [
+        33.0,
+        33.0,
+        22.6
+      ],
+      "volume_mm3": 8830.411,
+      "source_group": "Body"
+    },
+    {
+      "key": "F08L",
+      "group": "Vehicle",
+      "row": "P291-10",
+      "name": "A-arm front reinforcement L",
+      "size_mm": [
+        98.032,
+        129.828,
+        22.6
+      ],
+      "volume_mm3": 36686.385,
+      "source_group": "Body"
+    },
+    {
+      "key": "F09L",
+      "group": "Vehicle",
+      "row": "P291-40",
+      "name": "Cross-tube mounting saddle L",
+      "size_mm": [
+        90.0,
+        106.0,
+        18.0
+      ],
+      "volume_mm3": 19300.522,
+      "source_group": "Body"
+    },
+    {
+      "key": "F10L",
+      "group": "Vehicle",
+      "row": "P291-06",
+      "name": "Cross-tube seat insert L",
+      "size_mm": [
+        33.0,
+        33.0,
+        22.6
+      ],
+      "volume_mm3": 8830.411,
+      "source_group": "Body"
+    },
+    {
+      "key": "F11",
+      "group": "Vehicle",
+      "row": "P292-07",
+      "name": "Tow lug saddle",
+      "size_mm": [
+        112.0,
+        70.5,
+        24.0
+      ],
+      "volume_mm3": 29314.009,
+      "source_group": "Body"
+    },
+    {
+      "key": "F12",
+      "group": "Vehicle",
+      "row": "P291-13",
+      "name": "Front towing lug",
+      "size_mm": [
+        93.38,
+        5.0,
+        128.5
+      ],
+      "volume_mm3": 36241.282,
+      "source_group": "Body"
+    },
+    {
+      "key": "F03",
+      "group": "Vehicle",
+      "row": "P297-07",
+      "name": "Front closing panel",
+      "size_mm": [
+        132.377,
+        1277.0,
+        297.2
+      ],
+      "volume_mm3": 488108.328,
+      "source_group": "Body"
+    },
+    {
+      "key": "F04",
+      "group": "Vehicle",
+      "row": "P297-16",
+      "name": "Strut bulkhead and top return",
+      "size_mm": [
+        99.747,
+        774.0,
+        390.085
+      ],
+      "volume_mm3": 423336.305,
+      "source_group": "Body"
+    },
+    {
+      "key": "F05R",
+      "group": "Vehicle",
+      "row": "P297-06",
+      "name": "Front wheelhouse R",
+      "size_mm": [
+        852.158,
+        217.0,
+        539.502
+      ],
+      "volume_mm3": 719109.65,
+      "source_group": "Body"
+    },
+    {
+      "key": "F06R",
+      "group": "Vehicle",
+      "row": "P297-06",
+      "name": "Upper strut seat R",
+      "size_mm": [
+        216.0,
+        180.0,
+        82.25
+      ],
+      "volume_mm3": 155176.581,
+      "source_group": "Body"
+    },
+    {
+      "key": "F07R",
+      "group": "Vehicle",
+      "row": "P297-27",
+      "name": "Headlamp pocket R",
+      "size_mm": [
+        219.06,
+        244.6,
+        195.6
+      ],
+      "volume_mm3": 151615.503,
+      "source_group": "Body"
+    },
+    {
+      "key": "F05L",
+      "group": "Vehicle",
+      "row": "P297-05",
+      "name": "Front wheelhouse L",
+      "size_mm": [
+        852.158,
+        217.0,
+        539.502
+      ],
+      "volume_mm3": 719109.65,
+      "source_group": "Body"
+    },
+    {
+      "key": "F06L",
+      "group": "Vehicle",
+      "row": "P297-05",
+      "name": "Upper strut seat L",
+      "size_mm": [
+        216.0,
+        180.0,
+        82.25
+      ],
+      "volume_mm3": 155176.581,
+      "source_group": "Body"
+    },
+    {
+      "key": "F07L",
+      "group": "Vehicle",
+      "row": "P297-24",
+      "name": "Headlamp pocket L",
+      "size_mm": [
+        219.06,
+        244.6,
+        195.6
+      ],
+      "volume_mm3": 151615.503,
+      "source_group": "Body"
+    },
+    {
+      "key": "C01",
+      "group": "Vehicle",
+      "row": "P291-03",
+      "name": "Front cabin pan",
+      "size_mm": [
+        782.0,
+        1228.0,
+        22.0
+      ],
+      "volume_mm3": 916731.552,
+      "source_group": "Body"
+    },
+    {
+      "key": "C02",
+      "group": "Vehicle",
+      "row": "P291-03",
+      "name": "Rear cabin pan",
+      "size_mm": [
+        790.8,
+        1228.0,
+        22.0
+      ],
+      "volume_mm3": 998961.252,
+      "source_group": "Body"
+    },
+    {
+      "key": "C03",
+      "group": "Vehicle",
+      "row": "P291-14",
+      "name": "Center tunnel",
+      "size_mm": [
+        1572.8,
+        236.0,
+        87.2
+      ],
+      "volume_mm3": 650054.824,
+      "source_group": "Body"
+    },
+    {
+      "key": "C11",
+      "group": "Vehicle",
+      "row": "P292-01",
+      "name": "Front tunnel access lid",
+      "size_mm": [
+        153.0,
+        119.0,
+        6.0
+      ],
+      "volume_mm3": 16262.211,
+      "source_group": "Body"
+    },
+    {
+      "key": "C12",
+      "group": "Vehicle",
+      "row": "P291-61",
+      "name": "Rear tunnel access lid",
+      "size_mm": [
+        158.0,
+        138.0,
+        6.0
+      ],
+      "volume_mm3": 20006.466,
+      "source_group": "Body"
+    },
+    {
+      "key": "C04",
+      "group": "Vehicle",
+      "row": "P291-16",
+      "name": "Seat crossmember",
+      "size_mm": [
+        116.0,
+        1225.3,
+        106.65
+      ],
+      "volume_mm3": 275243.221,
+      "source_group": "Body"
+    },
+    {
+      "key": "C13LI",
+      "group": "Vehicle",
+      "row": "S05",
+      "name": "Seat floor reinforcement L I",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567,
+      "source_group": "Body"
+    },
+    {
+      "key": "C14LI",
+      "group": "Vehicle",
+      "row": "S03",
+      "name": "Hinge saddle L I",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215,
+      "source_group": "Body"
+    },
+    {
+      "key": "C15LI",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge fork L I",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078,
+      "source_group": "Body"
+    },
+    {
+      "key": "C16LI",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge leaf L I",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639,
+      "source_group": "Body"
+    },
+    {
+      "key": "C17LI",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge pin L I",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024,
+      "source_group": "Body"
+    },
+    {
+      "key": "C13LO",
+      "group": "Vehicle",
+      "row": "S05",
+      "name": "Seat floor reinforcement L O",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567,
+      "source_group": "Body"
+    },
+    {
+      "key": "C14LO",
+      "group": "Vehicle",
+      "row": "S03",
+      "name": "Hinge saddle L O",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215,
+      "source_group": "Body"
+    },
+    {
+      "key": "C15LO",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge fork L O",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078,
+      "source_group": "Body"
+    },
+    {
+      "key": "C16LO",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge leaf L O",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639,
+      "source_group": "Body"
+    },
+    {
+      "key": "C17LO",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge pin L O",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024,
+      "source_group": "Body"
+    },
+    {
+      "key": "C13RI",
+      "group": "Vehicle",
+      "row": "S05",
+      "name": "Seat floor reinforcement R I",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567,
+      "source_group": "Body"
+    },
+    {
+      "key": "C14RI",
+      "group": "Vehicle",
+      "row": "S03",
+      "name": "Hinge saddle R I",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215,
+      "source_group": "Body"
+    },
+    {
+      "key": "C15RI",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge fork R I",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078,
+      "source_group": "Body"
+    },
+    {
+      "key": "C16RI",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge leaf R I",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639,
+      "source_group": "Body"
+    },
+    {
+      "key": "C17RI",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge pin R I",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024,
+      "source_group": "Body"
+    },
+    {
+      "key": "C13RO",
+      "group": "Vehicle",
+      "row": "S05",
+      "name": "Seat floor reinforcement R O",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567,
+      "source_group": "Body"
+    },
+    {
+      "key": "C14RO",
+      "group": "Vehicle",
+      "row": "S03",
+      "name": "Hinge saddle R O",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215,
+      "source_group": "Body"
+    },
+    {
+      "key": "C15RO",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge fork R O",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078,
+      "source_group": "Body"
+    },
+    {
+      "key": "C16RO",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge leaf R O",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639,
+      "source_group": "Body"
+    },
+    {
+      "key": "C17RO",
+      "group": "Vehicle",
+      "row": "S04",
+      "name": "Hinge pin R O",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024,
+      "source_group": "Body"
+    },
+    {
+      "key": "C06R",
+      "group": "Vehicle",
+      "row": "P294-11",
+      "name": "Inner longitudinal R",
+      "size_mm": [
+        1390.0,
+        106.0,
+        132.5
+      ],
+      "volume_mm3": 663152.588,
+      "source_group": "Body"
+    },
+    {
+      "key": "C07R",
+      "group": "Vehicle",
+      "row": "P298-38",
+      "name": "Sill closure R",
+      "size_mm": [
+        1390.0,
+        25.0,
+        135.5
+      ],
+      "volume_mm3": 374333.83,
+      "source_group": "Body"
+    },
+    {
+      "key": "C10R",
+      "group": "Vehicle",
+      "row": "P298-43",
+      "name": "Door sill R",
+      "size_mm": [
+        1074.0,
+        134.25,
+        18.625
+      ],
+      "volume_mm3": 200618.626,
+      "source_group": "Body"
+    },
+    {
+      "key": "C08R",
+      "group": "Vehicle",
+      "row": "P299-02",
+      "name": "Jack receiver tube R",
+      "size_mm": [
+        30.0,
+        72.999,
+        30.0
+      ],
+      "volume_mm3": 21288.626,
+      "source_group": "Body"
+    },
+    {
+      "key": "C09R",
+      "group": "Vehicle",
+      "row": "P298-62",
+      "name": "Jack receiver reinforcement R",
+      "size_mm": [
+        116.0,
+        42.062,
+        145.595
+      ],
+      "volume_mm3": 34659.728,
+      "source_group": "Body"
+    },
+    {
+      "key": "B11R",
+      "group": "Vehicle",
+      "row": "P302-24",
+      "name": "Outer rocker cover R",
+      "size_mm": [
+        1692.0,
+        58.39,
+        149.012
+      ],
+      "volume_mm3": 339969.388,
+      "source_group": "Body"
+    },
+    {
+      "key": "B12R",
+      "group": "Vehicle",
+      "row": "P302-25",
+      "name": "Jack aperture cap R",
+      "size_mm": [
+        54.0,
+        30.0,
+        50.45
+      ],
+      "volume_mm3": 11778.361,
+      "source_group": "Body"
+    },
+    {
+      "key": "C06L",
+      "group": "Vehicle",
+      "row": "P294-03",
+      "name": "Inner longitudinal L",
+      "size_mm": [
+        1390.0,
+        106.0,
+        132.5
+      ],
+      "volume_mm3": 662719.65,
+      "source_group": "Body"
+    },
+    {
+      "key": "C07L",
+      "group": "Vehicle",
+      "row": "P298-36",
+      "name": "Sill closure L",
+      "size_mm": [
+        1390.0,
+        25.0,
+        135.5
+      ],
+      "volume_mm3": 374333.83,
+      "source_group": "Body"
+    },
+    {
+      "key": "C10L",
+      "group": "Vehicle",
+      "row": "P298-40",
+      "name": "Door sill L",
+      "size_mm": [
+        1074.0,
+        134.25,
+        18.625
+      ],
+      "volume_mm3": 200618.626,
+      "source_group": "Body"
+    },
+    {
+      "key": "C08L",
+      "group": "Vehicle",
+      "row": "P299-02",
+      "name": "Jack receiver tube L",
+      "size_mm": [
+        30.0,
+        72.999,
+        30.0
+      ],
+      "volume_mm3": 21288.626,
+      "source_group": "Body"
+    },
+    {
+      "key": "C09L",
+      "group": "Vehicle",
+      "row": "P298-62",
+      "name": "Jack receiver reinforcement L",
+      "size_mm": [
+        116.0,
+        42.062,
+        145.595
+      ],
+      "volume_mm3": 34659.728,
+      "source_group": "Body"
+    },
+    {
+      "key": "B11L",
+      "group": "Vehicle",
+      "row": "P302-23",
+      "name": "Outer rocker cover L",
+      "size_mm": [
+        1692.0,
+        58.39,
+        149.012
+      ],
+      "volume_mm3": 339969.388,
+      "source_group": "Body"
+    },
+    {
+      "key": "B12L",
+      "group": "Vehicle",
+      "row": "P302-25",
+      "name": "Jack aperture cap L",
+      "size_mm": [
+        54.0,
+        30.0,
+        50.45
+      ],
+      "volume_mm3": 11778.361,
+      "source_group": "Body"
+    },
+    {
+      "key": "C05",
+      "group": "Vehicle",
+      "row": "P297-53",
+      "name": "Lower engine firewall",
+      "size_mm": [
+        34.0,
+        1228.0,
+        288.697
+      ],
+      "volume_mm3": 337258.681,
+      "source_group": "Body"
+    },
+    {
+      "key": "R01",
+      "group": "Vehicle",
+      "row": "P297-45",
+      "name": "Upper cabin back panel",
+      "size_mm": [
+        26.6,
+        1228.0,
+        403.0
+      ],
+      "volume_mm3": 642412.031,
+      "source_group": "Body"
+    },
+    {
+      "key": "R09R",
+      "group": "Vehicle",
+      "row": "P294-30",
+      "name": "Engine carrier seat R",
+      "size_mm": [
+        90.0,
+        95.25,
+        86.0
+      ],
+      "volume_mm3": 65159.073,
+      "source_group": "Body"
+    },
+    {
+      "key": "R10R",
+      "group": "Vehicle",
+      "row": "P294-11",
+      "name": "Engine sealing shelf R",
+      "size_mm": [
+        578.0,
+        222.0,
+        15.2
+      ],
+      "volume_mm3": 93962.576,
+      "source_group": "Body"
+    },
+    {
+      "key": "R11R",
+      "group": "Vehicle",
+      "row": "P294-42",
+      "name": "Engine seal channel R",
+      "size_mm": [
+        578.0,
+        68.2,
+        9.2
+      ],
+      "volume_mm3": 30934.649,
+      "source_group": "Body"
+    },
+    {
+      "key": "R09L",
+      "group": "Vehicle",
+      "row": "P294-27",
+      "name": "Engine carrier seat L",
+      "size_mm": [
+        90.0,
+        95.25,
+        86.0
+      ],
+      "volume_mm3": 65159.073,
+      "source_group": "Body"
+    },
+    {
+      "key": "R10L",
+      "group": "Vehicle",
+      "row": "P294-03",
+      "name": "Engine sealing shelf L",
+      "size_mm": [
+        578.0,
+        211.0,
+        15.2
+      ],
+      "volume_mm3": 77903.42,
+      "source_group": "Body"
+    },
+    {
+      "key": "R11L",
+      "group": "Vehicle",
+      "row": "P294-42",
+      "name": "Engine seal channel L",
+      "size_mm": [
+        578.0,
+        68.2,
+        9.2
+      ],
+      "volume_mm3": 30934.649,
+      "source_group": "Body"
+    },
+    {
+      "key": "R06R",
+      "group": "Vehicle",
+      "row": "P294-11",
+      "name": "Rising box section R",
+      "size_mm": [
+        1319.2,
+        239.25,
+        427.0
+      ],
+      "volume_mm3": 1069903.371,
+      "source_group": "Body"
+    },
+    {
+      "key": "R07R",
+      "group": "Vehicle",
+      "row": "P294-19",
+      "name": "Inner trailing-arm console R",
+      "size_mm": [
+        141.795,
+        115.95,
+        215.478
+      ],
+      "volume_mm3": 154323.679,
+      "source_group": "Body"
+    },
+    {
+      "key": "R08R",
+      "group": "Vehicle",
+      "row": "P294-19",
+      "name": "Outer console mounting pad R",
+      "size_mm": [
+        118.9,
+        102.1,
+        65.1
+      ],
+      "volume_mm3": 48839.323,
+      "source_group": "Body"
+    },
+    {
+      "key": "R06L",
+      "group": "Vehicle",
+      "row": "P294-03",
+      "name": "Rising box section L",
+      "size_mm": [
+        1319.2,
+        239.25,
+        427.0
+      ],
+      "volume_mm3": 1069903.371,
+      "source_group": "Body"
+    },
+    {
+      "key": "R07L",
+      "group": "Vehicle",
+      "row": "P294-23",
+      "name": "Inner trailing-arm console L",
+      "size_mm": [
+        141.795,
+        115.95,
+        215.478
+      ],
+      "volume_mm3": 154323.679,
+      "source_group": "Body"
+    },
+    {
+      "key": "R08L",
+      "group": "Vehicle",
+      "row": "P294-23",
+      "name": "Outer console mounting pad L",
+      "size_mm": [
+        118.9,
+        102.1,
+        65.1
+      ],
+      "volume_mm3": 48839.323,
+      "source_group": "Body"
+    },
+    {
+      "key": "R15",
+      "group": "Vehicle",
+      "row": "P298-55",
+      "name": "Battery pedestal",
+      "size_mm": [
+        260.0,
+        166.987,
+        170.282
+      ],
+      "volume_mm3": 51197.185,
+      "source_group": "Body"
+    },
+    {
+      "key": "R16",
+      "group": "Vehicle",
+      "row": "P298-54",
+      "name": "Battery tray",
+      "size_mm": [
+        261.6,
+        200.6,
+        46.0
+      ],
+      "volume_mm3": 76166.959,
+      "source_group": "Body"
+    },
+    {
+      "key": "R05",
+      "group": "Vehicle",
+      "row": "P295-12",
+      "name": "Underslung heat shield",
+      "size_mm": [
+        307.778,
+        892.0,
+        62.822
+      ],
+      "volume_mm3": 313905.134,
+      "source_group": "Body"
+    },
+    {
+      "key": "R12R",
+      "group": "Vehicle",
+      "row": "P295-01",
+      "name": "Upper shock tower R",
+      "size_mm": [
+        284.657,
+        207.0,
+        175.733
+      ],
+      "volume_mm3": 295926.531,
+      "source_group": "Body"
+    },
+    {
+      "key": "R13R",
+      "group": "Vehicle",
+      "row": "P298-08",
+      "name": "Luggage side wall and gutter R",
+      "size_mm": [
+        708.0,
+        62.705,
+        309.6
+      ],
+      "volume_mm3": 222543.199,
+      "source_group": "Body"
+    },
+    {
+      "key": "R14R",
+      "group": "Vehicle",
+      "row": "P298-08",
+      "name": "Engine bay side closing panel R",
+      "size_mm": [
+        553.848,
+        16.0,
+        321.2
+      ],
+      "volume_mm3": 196277.809,
+      "source_group": "Body"
+    },
+    {
+      "key": "R12L",
+      "group": "Vehicle",
+      "row": "P294-61",
+      "name": "Upper shock tower L",
+      "size_mm": [
+        284.657,
+        207.0,
+        175.733
+      ],
+      "volume_mm3": 295926.531,
+      "source_group": "Body"
+    },
+    {
+      "key": "R13L",
+      "group": "Vehicle",
+      "row": "P297-60",
+      "name": "Luggage side wall and gutter L",
+      "size_mm": [
+        708.0,
+        62.705,
+        309.6
+      ],
+      "volume_mm3": 222543.199,
+      "source_group": "Body"
+    },
+    {
+      "key": "R14L",
+      "group": "Vehicle",
+      "row": "P297-60",
+      "name": "Engine bay side closing panel L",
+      "size_mm": [
+        553.848,
+        16.0,
+        321.2
+      ],
+      "volume_mm3": 196277.809,
+      "source_group": "Body"
+    },
+    {
+      "key": "R04",
+      "group": "Vehicle",
+      "row": "P301-09",
+      "name": "Rear cross panel and lamp apertures",
+      "size_mm": [
+        74.006,
+        1443.687,
+        367.2
+      ],
+      "volume_mm3": 642335.385,
+      "source_group": "Body"
+    },
+    {
+      "key": "R02",
+      "group": "Vehicle",
+      "row": "P294-49",
+      "name": "US rear luggage floor",
+      "size_mm": [
+        778.0,
+        1410.0,
+        133.7
+      ],
+      "volume_mm3": 1192849.063,
+      "source_group": "Body"
+    },
+    {
+      "key": "R03",
+      "group": "Vehicle",
+      "row": "P294-49",
+      "name": "Forward trunk closing wall",
+      "size_mm": [
+        62.763,
+        902.0,
+        170.385
+      ],
+      "volume_mm3": 210269.459,
+      "source_group": "Body"
+    },
+    {
+      "key": "R17R",
+      "group": "Vehicle",
+      "row": "P298-29",
+      "name": "Rear lid hinge cup R",
+      "size_mm": [
+        78.0,
+        16.0,
+        44.0
+      ],
+      "volume_mm3": 5536.233,
+      "source_group": "Body"
+    },
+    {
+      "key": "R17NR",
+      "group": "Vehicle",
+      "row": "P298-29",
+      "name": "PP312 weld insert R",
+      "size_mm": [
+        20.0,
+        11.25,
+        20.0
+      ],
+      "volume_mm3": 1348.163,
+      "source_group": "Body"
+    },
+    {
+      "key": "R18R",
+      "group": "Vehicle",
+      "row": "P320-07",
+      "name": "Rear lid shoulder bolt R",
+      "size_mm": [
+        15.011,
+        28.3,
+        13.0
+      ],
+      "volume_mm3": 2512.975,
+      "source_group": "Body"
+    },
+    {
+      "key": "R17L",
+      "group": "Vehicle",
+      "row": "P298-29",
+      "name": "Rear lid hinge cup L",
+      "size_mm": [
+        78.0,
+        16.0,
+        44.0
+      ],
+      "volume_mm3": 5536.233,
+      "source_group": "Body"
+    },
+    {
+      "key": "R17NL",
+      "group": "Vehicle",
+      "row": "P298-29",
+      "name": "PP312 weld insert L",
+      "size_mm": [
+        20.0,
+        11.25,
+        20.0
+      ],
+      "volume_mm3": 1348.163,
+      "source_group": "Body"
+    },
+    {
+      "key": "R18L",
+      "group": "Vehicle",
+      "row": "P320-07",
+      "name": "Rear lid shoulder bolt L",
+      "size_mm": [
+        13.0,
+        28.3,
+        15.011
+      ],
+      "volume_mm3": 2512.975,
+      "source_group": "Body"
+    },
+    {
+      "key": "U01",
+      "group": "Vehicle",
+      "row": "P301-08",
+      "name": "Cowl grille and hood seal channel",
+      "size_mm": [
+        183.666,
+        1469.673,
+        46.547
+      ],
+      "volume_mm3": 352743.375,
+      "source_group": "Body"
+    },
+    {
+      "key": "U02",
+      "group": "Vehicle",
+      "row": "P301-05",
+      "name": "Fresh air trough",
+      "size_mm": [
+        146.171,
+        496.0,
+        104.379
+      ],
+      "volume_mm3": 161193.665,
+      "source_group": "Body"
+    },
+    {
+      "key": "U18",
+      "group": "Vehicle",
+      "row": "P301-05",
+      "name": "Front bulkhead and cowl lower shelf",
+      "size_mm": [
+        257.412,
+        1228.0,
+        513.0
+      ],
+      "volume_mm3": 725986.197,
+      "source_group": "Body"
+    },
+    {
+      "key": "U03",
+      "group": "Vehicle",
+      "row": "P301-05",
+      "name": "Windshield header and inclined A-pillars",
+      "size_mm": [
+        662.017,
+        1418.0,
+        458.285
+      ],
+      "volume_mm3": 637606.588,
+      "source_group": "Body"
+    },
+    {
+      "key": "U04",
+      "group": "Vehicle",
+      "row": "P301-05",
+      "name": "Recessed windshield seating flange",
+      "size_mm": [
+        603.085,
+        1345.08,
+        409.768
+      ],
+      "volume_mm3": 125924.574,
+      "source_group": "Body"
+    },
+    {
+      "key": "U05R",
+      "group": "Vehicle",
+      "row": "P297-37",
+      "name": "Lower A-pillar and hinge face R",
+      "size_mm": [
+        177.8,
+        164.6,
+        456.0
+      ],
+      "volume_mm3": 476422.351,
+      "source_group": "Body"
+    },
+    {
+      "key": "U06R",
+      "group": "Vehicle",
+      "row": "P297-38",
+      "name": "Cowl corner tie R",
+      "size_mm": [
+        178.8,
+        113.0,
+        18.8
+      ],
+      "volume_mm3": 33259.538,
+      "source_group": "Body"
+    },
+    {
+      "key": "U11R",
+      "group": "Vehicle",
+      "row": "P301-20",
+      "name": "Lock pillar and sail foot R",
+      "size_mm": [
+        168.8,
+        142.8,
+        478.0
+      ],
+      "volume_mm3": 319724.628,
+      "source_group": "Body"
+    },
+    {
+      "key": "U05L",
+      "group": "Vehicle",
+      "row": "P297-36",
+      "name": "Lower A-pillar and hinge face L",
+      "size_mm": [
+        177.8,
+        164.6,
+        456.0
+      ],
+      "volume_mm3": 476422.351,
+      "source_group": "Body"
+    },
+    {
+      "key": "U06L",
+      "group": "Vehicle",
+      "row": "P297-38",
+      "name": "Cowl corner tie L",
+      "size_mm": [
+        178.8,
+        113.0,
+        18.8
+      ],
+      "volume_mm3": 33259.538,
+      "source_group": "Body"
+    },
+    {
+      "key": "U11L",
+      "group": "Vehicle",
+      "row": "P301-16",
+      "name": "Lock pillar and sail foot L",
+      "size_mm": [
+        168.8,
+        142.8,
+        478.0
+      ],
+      "volume_mm3": 319724.628,
+      "source_group": "Body"
+    },
+    {
+      "key": "U14R",
+      "group": "Vehicle",
+      "row": "P298-08",
+      "name": "Rear wheelhouse crown and arch lip R",
+      "size_mm": [
+        778.4,
+        82.8,
+        389.2
+      ],
+      "volume_mm3": 152521.039,
+      "source_group": "Body"
+    },
+    {
+      "key": "U15R",
+      "group": "Vehicle",
+      "row": "P298-08",
+      "name": "Rear inner arch cheek and tie flanges R",
+      "size_mm": [
+        1186.433,
+        124.6,
+        450.0
+      ],
+      "volume_mm3": 388958.775,
+      "source_group": "Body"
+    },
+    {
+      "key": "U16R",
+      "group": "Vehicle",
+      "row": "P298-08",
+      "name": "Sail base closing return R",
+      "size_mm": [
+        380.0,
+        36.0,
+        22.0
+      ],
+      "volume_mm3": 28582.802,
+      "source_group": "Body"
+    },
+    {
+      "key": "U14L",
+      "group": "Vehicle",
+      "row": "P297-60",
+      "name": "Rear wheelhouse crown and arch lip L",
+      "size_mm": [
+        778.4,
+        82.8,
+        389.2
+      ],
+      "volume_mm3": 152521.039,
+      "source_group": "Body"
+    },
+    {
+      "key": "U15L",
+      "group": "Vehicle",
+      "row": "P297-60",
+      "name": "Rear inner arch cheek and tie flanges L",
+      "size_mm": [
+        1186.433,
+        124.6,
+        450.0
+      ],
+      "volume_mm3": 388958.775,
+      "source_group": "Body"
+    },
+    {
+      "key": "U16L",
+      "group": "Vehicle",
+      "row": "P297-60",
+      "name": "Sail base closing return L",
+      "size_mm": [
+        380.0,
+        36.0,
+        22.0
+      ],
+      "volume_mm3": 28582.802,
+      "source_group": "Body"
+    },
+    {
+      "key": "U07",
+      "group": "Vehicle",
+      "row": "P301-30",
+      "name": "Targa bar outer crown",
+      "size_mm": [
+        175.2,
+        1270.079,
+        49.04
+      ],
+      "volume_mm3": 361195.236,
+      "source_group": "Body"
+    },
+    {
+      "key": "U08",
+      "group": "Vehicle",
+      "row": "P298-21",
+      "name": "Targa bar inner closing plate",
+      "size_mm": [
+        173.6,
+        1268.0,
+        5.6
+      ],
+      "volume_mm3": 374354.934,
+      "source_group": "Body"
+    },
+    {
+      "key": "U09",
+      "group": "Vehicle",
+      "row": "P297-45",
+      "name": "Rear window inner panel",
+      "size_mm": [
+        23.5,
+        1419.714,
+        371.2
+      ],
+      "volume_mm3": 216328.05,
+      "source_group": "Body"
+    },
+    {
+      "key": "U10",
+      "group": "Vehicle",
+      "row": "P297-45",
+      "name": "Rear window seat and return",
+      "size_mm": [
+        12.4,
+        1284.722,
+        271.0
+      ],
+      "volume_mm3": 104902.289,
+      "source_group": "Body"
+    },
+    {
+      "key": "U12R",
+      "group": "Vehicle",
+      "row": "P301-20",
+      "name": "Outer sail panel R",
+      "size_mm": [
+        675.0,
+        121.565,
+        403.099
+      ],
+      "volume_mm3": 230207.716,
+      "source_group": "Body"
+    },
+    {
+      "key": "U13R",
+      "group": "Vehicle",
+      "row": "P298-18",
+      "name": "Ribbed sail reinforcement R",
+      "size_mm": [
+        525.139,
+        122.956,
+        383.984
+      ],
+      "volume_mm3": 214379.194,
+      "source_group": "Body"
+    },
+    {
+      "key": "U17R",
+      "group": "Vehicle",
+      "row": "P298-27",
+      "name": "Upper sail corner tie R",
+      "size_mm": [
+        50.0,
+        49.761,
+        28.648
+      ],
+      "volume_mm3": 5291.174,
+      "source_group": "Body"
+    },
+    {
+      "key": "U12L",
+      "group": "Vehicle",
+      "row": "P301-16",
+      "name": "Outer sail panel L",
+      "size_mm": [
+        675.0,
+        121.565,
+        403.099
+      ],
+      "volume_mm3": 230207.716,
+      "source_group": "Body"
+    },
+    {
+      "key": "U13L",
+      "group": "Vehicle",
+      "row": "P298-15",
+      "name": "Ribbed sail reinforcement L",
+      "size_mm": [
+        525.139,
+        122.956,
+        383.984
+      ],
+      "volume_mm3": 214379.194,
+      "source_group": "Body"
+    },
+    {
+      "key": "U17L",
+      "group": "Vehicle",
+      "row": "P298-25",
+      "name": "Upper sail corner tie L",
+      "size_mm": [
+        50.0,
+        49.761,
+        28.648
+      ],
+      "volume_mm3": 5291.174,
+      "source_group": "Body"
+    },
+    {
+      "key": "E01R",
+      "group": "Vehicle",
+      "row": "S26",
+      "name": "US front fender R",
+      "size_mm": [
+        1315.0,
+        147.5,
+        472.0
+      ],
+      "volume_mm3": 501453.345,
+      "source_group": "FenderR"
+    },
+    {
+      "key": "E02R",
+      "group": "Vehicle",
+      "row": "P301-20",
+      "name": "Rear quarter outer panel R",
+      "size_mm": [
+        1601.0,
+        126.5,
+        472.0
+      ],
+      "volume_mm3": 738728.691,
+      "source_group": "QuarterR"
+    },
+    {
+      "key": "E03R",
+      "group": "Vehicle",
+      "row": "P324-08",
+      "name": "Door skin with folded hems R",
+      "size_mm": [
+        1031.0,
+        60.0,
+        472.0
+      ],
+      "volume_mm3": 575602.945,
+      "source_group": "DoorR"
+    },
+    {
+      "key": "E04R",
+      "group": "Vehicle",
+      "row": "P324-08",
+      "name": "Pierced inner door pressing R",
+      "size_mm": [
+        1021.0,
+        144.0,
+        461.0
+      ],
+      "volume_mm3": 629019.026,
+      "source_group": "DoorR"
+    },
+    {
+      "key": "E07R",
+      "group": "Vehicle",
+      "row": "P302-19",
+      "name": "Pop-up headlamp cover R",
+      "size_mm": [
+        215.0,
+        288.0,
+        81.733
+      ],
+      "volume_mm3": 84335.811,
+      "source_group": "CoverR"
+    },
+    {
+      "key": "E01L",
+      "group": "Vehicle",
+      "row": "S25",
+      "name": "US front fender L",
+      "size_mm": [
+        1315.0,
+        147.5,
+        472.0
+      ],
+      "volume_mm3": 501453.345,
+      "source_group": "FenderL"
+    },
+    {
+      "key": "E02L",
+      "group": "Vehicle",
+      "row": "P301-16",
+      "name": "Rear quarter outer panel L",
+      "size_mm": [
+        1601.0,
+        126.5,
+        472.0
+      ],
+      "volume_mm3": 738728.691,
+      "source_group": "QuarterL"
+    },
+    {
+      "key": "E03L",
+      "group": "Vehicle",
+      "row": "P324-06",
+      "name": "Door skin with folded hems L",
+      "size_mm": [
+        1031.0,
+        60.0,
+        472.0
+      ],
+      "volume_mm3": 575602.945,
+      "source_group": "DoorL"
+    },
+    {
+      "key": "E04L",
+      "group": "Vehicle",
+      "row": "P324-06",
+      "name": "Pierced inner door pressing L",
+      "size_mm": [
+        1021.0,
+        144.0,
+        461.0
+      ],
+      "volume_mm3": 629019.026,
+      "source_group": "DoorL"
+    },
+    {
+      "key": "E07L",
+      "group": "Vehicle",
+      "row": "P302-16",
+      "name": "Pop-up headlamp cover L",
+      "size_mm": [
+        215.0,
+        288.0,
+        81.733
+      ],
+      "volume_mm3": 84335.811,
+      "source_group": "CoverL"
+    },
+    {
+      "key": "E05",
+      "group": "Vehicle",
+      "row": "P314-03",
+      "name": "Front lid outer skin",
+      "size_mm": [
+        1076.564,
+        1360.0,
+        251.502
+      ],
+      "volume_mm3": 1417094.013,
+      "source_group": "Hood"
+    },
+    {
+      "key": "E06",
+      "group": "Vehicle",
+      "row": "P314-03",
+      "name": "Front lid inner perimeter",
+      "size_mm": [
+        1055.5,
+        1330.0,
+        260.156
+      ],
+      "volume_mm3": 598154.926,
+      "source_group": "Hood"
+    },
+    {
+      "key": "E08",
+      "group": "Vehicle",
+      "row": "P320-03",
+      "name": "Rear trunk lid skin",
+      "size_mm": [
+        821.5,
+        1402.0,
+        20.25
+      ],
+      "volume_mm3": 1211780.402,
+      "source_group": "Deck"
+    },
+    {
+      "key": "E09",
+      "group": "Vehicle",
+      "row": "P320-03",
+      "name": "Rear lid inner pressing",
+      "size_mm": [
+        798.0,
+        1372.0,
+        31.28
+      ],
+      "volume_mm3": 477983.6,
+      "source_group": "Deck"
+    },
+    {
+      "key": "E10",
+      "group": "Vehicle",
+      "row": "P368-07",
+      "name": "Removable targa panel",
+      "size_mm": [
+        682.0,
+        1300.0,
+        49.0
+      ],
+      "volume_mm3": 5429168.212,
+      "source_group": "Roof"
+    },
+    {
+      "key": "E11",
+      "group": "Vehicle",
+      "row": "P368-15",
+      "name": "Roof inner lining",
+      "size_mm": [
+        540.0,
+        1136.0,
+        23.783
+      ],
+      "volume_mm3": 1857499.123,
+      "source_group": "Roof"
+    },
+    {
+      "key": "E12R",
+      "group": "Vehicle",
+      "row": "P369-06",
+      "name": "Roof lateral attachment strip R",
+      "size_mm": [
+        586.0,
+        26.0,
+        7.0
+      ],
+      "volume_mm3": 30831.85,
+      "source_group": "Roof"
+    },
+    {
+      "key": "E13R",
+      "group": "Vehicle",
+      "row": "P369-27",
+      "name": "Roof side seal R",
+      "size_mm": [
+        584.0,
+        30.294,
+        17.411
+      ],
+      "volume_mm3": 113392.136,
+      "source_group": "Roof"
+    },
+    {
+      "key": "E12L",
+      "group": "Vehicle",
+      "row": "P369-02",
+      "name": "Roof lateral attachment strip L",
+      "size_mm": [
+        586.0,
+        26.0,
+        7.0
+      ],
+      "volume_mm3": 30831.85,
+      "source_group": "Roof"
+    },
+    {
+      "key": "E13L",
+      "group": "Vehicle",
+      "row": "P369-25",
+      "name": "Roof side seal L",
+      "size_mm": [
+        584.0,
+        30.294,
+        17.411
+      ],
+      "volume_mm3": 113392.136,
+      "source_group": "Roof"
+    },
+    {
+      "key": "B01",
+      "group": "Vehicle",
+      "row": "P305-05",
+      "name": "Front bumper, chrome",
+      "size_mm": [
+        235.0,
+        1688.0,
+        166.0
+      ],
+      "volume_mm3": 782919.017,
+      "source_group": "Bumper"
+    },
+    {
+      "key": "B02",
+      "group": "Vehicle",
+      "row": "P304-03",
+      "name": "Front rubber top",
+      "size_mm": [
+        246.0,
+        1700.0,
+        47.0
+      ],
+      "volume_mm3": 6181502.845,
+      "source_group": "Bumper"
+    },
+    {
+      "key": "B09",
+      "group": "Vehicle",
+      "row": "P304-23",
+      "name": "Front valance, standard",
+      "size_mm": [
+        230.0,
+        1670.0,
+        138.0
+      ],
+      "volume_mm3": 371489.734,
+      "source_group": "Bumper"
+    },
+    {
+      "key": "B03R",
+      "group": "Vehicle",
+      "row": "P305-38",
+      "name": "Front guard R",
+      "size_mm": [
+        119.602,
+        88.0,
+        150.0
+      ],
+      "volume_mm3": 870318.417,
+      "source_group": "Bumper"
+    },
+    {
+      "key": "B03L",
+      "group": "Vehicle",
+      "row": "P305-36",
+      "name": "Front guard L",
+      "size_mm": [
+        119.602,
+        88.0,
+        150.0
+      ],
+      "volume_mm3": 870318.417,
+      "source_group": "Bumper"
+    },
+    {
+      "key": "B04L",
+      "group": "Vehicle",
+      "row": "P364-63",
+      "name": "Horn grille L",
+      "size_mm": [
+        12.0,
+        230.0,
+        130.0
+      ],
+      "volume_mm3": 95117.612,
+      "source_group": "Bumper"
+    },
+    {
+      "key": "B04R",
+      "group": "Vehicle",
+      "row": "P365-08",
+      "name": "Horn grille R",
+      "size_mm": [
+        12.0,
+        230.0,
+        130.0
+      ],
+      "volume_mm3": 95117.612,
+      "source_group": "Bumper"
+    },
+    {
+      "key": "B05",
+      "group": "Vehicle",
+      "row": "P306-04",
+      "name": "Rear bumper, chrome",
+      "size_mm": [
+        247.0,
+        1688.0,
+        182.0
+      ],
+      "volume_mm3": 957498.686,
+      "source_group": "BackBumper"
+    },
+    {
+      "key": "B06",
+      "group": "Vehicle",
+      "row": "P304-15",
+      "name": "Rear rubber top",
+      "size_mm": [
+        258.0,
+        1700.0,
+        56.0
+      ],
+      "volume_mm3": 6164299.437,
+      "source_group": "BackBumper"
+    },
+    {
+      "key": "B10",
+      "group": "Vehicle",
+      "row": "P305-49",
+      "name": "Rear valance, left exhaust relief",
+      "size_mm": [
+        235.0,
+        1670.0,
+        139.0
+      ],
+      "volume_mm3": 368458.34,
+      "source_group": "BackBumper"
+    },
+    {
+      "key": "B07R",
+      "group": "Vehicle",
+      "row": "P306-28",
+      "name": "Rear guard R",
+      "size_mm": [
+        119.653,
+        88.0,
+        166.0
+      ],
+      "volume_mm3": 957287.694,
+      "source_group": "BackBumper"
+    },
+    {
+      "key": "B07L",
+      "group": "Vehicle",
+      "row": "P306-27",
+      "name": "Rear guard L",
+      "size_mm": [
+        119.653,
+        88.0,
+        166.0
+      ],
+      "volume_mm3": 957287.694,
+      "source_group": "BackBumper"
+    },
+    {
+      "key": "B08",
+      "group": "Vehicle",
+      "row": "P306-15",
+      "name": "Tow socket plug",
+      "size_mm": [
+        18.0,
+        46.0,
+        46.0
+      ],
+      "volume_mm3": 10432.811,
+      "source_group": "BackBumper"
+    },
+    {
+      "key": "B14",
+      "group": "Vehicle",
+      "row": "P317-08",
+      "name": "Center engine grille",
+      "size_mm": [
+        215.0,
+        1138.0,
+        1.5
+      ],
+      "volume_mm3": 120446.63,
+      "source_group": "Grille"
+    },
+    {
+      "key": "B19",
+      "group": "Vehicle",
+      "row": "P318-17",
+      "name": "Rain tray",
+      "size_mm": [
+        234.0,
+        1150.0,
+        83.0
+      ],
+      "volume_mm3": 722829.47,
+      "source_group": "Rain"
+    },
+    {
+      "key": "B20R",
+      "group": "Vehicle",
+      "row": "P318-25",
+      "name": "Rain drain funnel R",
+      "size_mm": [
+        42.0,
+        42.0,
+        48.0
+      ],
+      "volume_mm3": 9784.901,
+      "source_group": "Rain"
+    },
+    {
+      "key": "B20L",
+      "group": "Vehicle",
+      "row": "P318-25",
+      "name": "Rain drain funnel L",
+      "size_mm": [
+        42.0,
+        42.0,
+        48.0
+      ],
+      "volume_mm3": 9784.901,
+      "source_group": "Rain"
+    },
+    {
+      "key": "B13",
+      "group": "Vehicle",
+      "row": "P317-03",
+      "name": "Engine compartment lid",
+      "size_mm": [
+        528.5,
+        1154.0,
+        17.0
+      ],
+      "volume_mm3": 686951.998,
+      "source_group": "Hatch"
+    },
+    {
+      "key": "B15",
+      "group": "Vehicle",
+      "row": "P317-10",
+      "name": "Grille leading edge strip",
+      "size_mm": [
+        11.994,
+        1138.0,
+        3.8
+      ],
+      "volume_mm3": 24678.464,
+      "source_group": "Hatch"
+    },
+    {
+      "key": "B21R",
+      "group": "Vehicle",
+      "row": "P317-59",
+      "name": "Lid hinge leaf R",
+      "size_mm": [
+        108.0,
+        48.0,
+        29.0
+      ],
+      "volume_mm3": 18110.406,
+      "source_group": "Hatch"
+    },
+    {
+      "key": "B21L",
+      "group": "Vehicle",
+      "row": "P317-56",
+      "name": "Lid hinge leaf L",
+      "size_mm": [
+        108.0,
+        48.0,
+        29.0
+      ],
+      "volume_mm3": 18110.406,
+      "source_group": "Hatch"
+    },
+    {
+      "key": "G01",
+      "group": "Vehicle",
+      "row": "P334-27",
+      "name": "Clear laminated windshield",
+      "size_mm": [
+        591.143,
+        1331.065,
+        401.442
+      ],
+      "volume_mm3": 5178555.425,
+      "source_group": "Windshield"
+    },
+    {
+      "key": "G02",
+      "group": "Vehicle",
+      "row": "P334-59",
+      "name": "Windshield bonding bead",
+      "size_mm": [
+        594.965,
+        1329.065,
+        408.448
+      ],
+      "volume_mm3": 295767.613,
+      "source_group": "Windshield"
+    },
+    {
+      "key": "G04",
+      "group": "Vehicle",
+      "row": "P334-49",
+      "name": "Windshield lower reveal",
+      "size_mm": [
+        84.565,
+        1345.065,
+        44.056
+      ],
+      "volume_mm3": 25670.896,
+      "source_group": "Windshield"
+    },
+    {
+      "key": "G06",
+      "group": "Vehicle",
+      "row": "P334-58",
+      "name": "Upper reveal joint",
+      "size_mm": [
+        14.034,
+        38.0,
+        10.065
+      ],
+      "volume_mm3": 464.384,
+      "source_group": "Windshield"
+    },
+    {
+      "key": "G03L",
+      "group": "Vehicle",
+      "row": "P334-43",
+      "name": "Windshield upper reveal L",
+      "size_mm": [
+        517.667,
+        670.04,
+        366.37
+      ],
+      "volume_mm3": 21182.461,
+      "source_group": "Windshield"
+    },
+    {
+      "key": "G05L",
+      "group": "Vehicle",
+      "row": "P334-54",
+      "name": "Lower reveal joint L",
+      "size_mm": [
+        29.27,
+        22.074,
+        20.588
+      ],
+      "volume_mm3": 414.885,
+      "source_group": "Windshield"
+    },
+    {
+      "key": "G03R",
+      "group": "Vehicle",
+      "row": "P334-47",
+      "name": "Windshield upper reveal R",
+      "size_mm": [
+        517.667,
+        670.04,
+        366.37
+      ],
+      "volume_mm3": 21182.461,
+      "source_group": "Windshield"
+    },
+    {
+      "key": "G05R",
+      "group": "Vehicle",
+      "row": "P334-54",
+      "name": "Lower reveal joint R",
+      "size_mm": [
+        29.27,
+        22.074,
+        20.588
+      ],
+      "volume_mm3": 414.885,
+      "source_group": "Windshield"
+    },
+    {
+      "key": "G07",
+      "group": "Vehicle",
+      "row": "P335-06",
+      "name": "Clear rear window",
+      "size_mm": [
+        5.0,
+        1276.722,
+        263.0
+      ],
+      "volume_mm3": 1672336.795,
+      "source_group": "RearGlass"
+    },
+    {
+      "key": "G08",
+      "group": "Vehicle",
+      "row": "P334-62",
+      "name": "Backlight bonding bead",
+      "size_mm": [
+        4.0,
+        1274.722,
+        261.0
+      ],
+      "volume_mm3": 91279.457,
+      "source_group": "RearGlass"
+    },
+    {
+      "key": "G09L",
+      "group": "Vehicle",
+      "row": "P335-11",
+      "name": "Rear setting block L",
+      "size_mm": [
+        8.0,
+        41.0,
+        2.65
+      ],
+      "volume_mm3": 637.647,
+      "source_group": "RearGlass"
+    },
+    {
+      "key": "G09R",
+      "group": "Vehicle",
+      "row": "P335-11",
+      "name": "Rear setting block R",
+      "size_mm": [
+        8.0,
+        41.0,
+        2.65
+      ],
+      "volume_mm3": 637.647,
+      "source_group": "RearGlass"
+    },
+    {
+      "key": "G39",
+      "group": "Vehicle",
+      "row": "P368-57",
+      "name": "Rear roof seal",
+      "size_mm": [
+        11.587,
+        1270.057,
+        35.798
+      ],
+      "volume_mm3": 110764.764,
+      "source_group": "BarFinish"
+    },
+    {
+      "key": "G43",
+      "group": "Vehicle",
+      "row": "P366-13",
+      "name": "Targa bar covering",
+      "size_mm": [
+        146.0,
+        1270.198,
+        21.901
+      ],
+      "volume_mm3": 166899.072,
+      "source_group": "BarFinish"
+    },
+    {
+      "key": "G44",
+      "group": "Vehicle",
+      "row": "P364-08",
+      "name": "Rear targa bright strip",
+      "size_mm": [
+        18.0,
+        1270.502,
+        24.301
+      ],
+      "volume_mm3": 46440.908,
+      "source_group": "BarFinish"
+    },
+    {
+      "key": "G38",
+      "group": "Vehicle",
+      "row": "P368-38",
+      "name": "Windshield frame top seal",
+      "size_mm": [
+        36.921,
+        1183.0,
+        28.067
+      ],
+      "volume_mm3": 98677.012,
+      "source_group": "Header"
+    },
+    {
+      "key": "B17R",
+      "group": "Vehicle",
+      "row": "P317-18",
+      "name": "Lateral engine grille R",
+      "size_mm": [
+        215.0,
+        99.0,
+        1.5
+      ],
+      "volume_mm3": 16040.578,
+      "source_group": "SideMeshR"
+    },
+    {
+      "key": "B17L",
+      "group": "Vehicle",
+      "row": "P317-16",
+      "name": "Lateral engine grille L",
+      "size_mm": [
+        215.0,
+        99.0,
+        1.5
+      ],
+      "volume_mm3": 16040.578,
+      "source_group": "SideMeshL"
+    },
+    {
+      "key": "B16R",
+      "group": "Vehicle",
+      "row": "P302-47",
+      "name": "Fixed engine side cover R",
+      "size_mm": [
+        528.5,
+        107.0,
+        13.0
+      ],
+      "volume_mm3": 62770.43,
+      "source_group": "SideVentR"
+    },
+    {
+      "key": "B18R",
+      "group": "Vehicle",
+      "row": "P317-21",
+      "name": "Lateral grille piping R",
+      "size_mm": [
+        215.0,
+        10.0,
+        4.7
+      ],
+      "volume_mm3": 7122.264,
+      "source_group": "SideVentR"
+    },
+    {
+      "key": "B16L",
+      "group": "Vehicle",
+      "row": "P302-50",
+      "name": "Fixed engine side cover L",
+      "size_mm": [
+        528.5,
+        107.0,
+        13.0
+      ],
+      "volume_mm3": 62770.43,
+      "source_group": "SideVentL"
+    },
+    {
+      "key": "B18L",
+      "group": "Vehicle",
+      "row": "P317-20",
+      "name": "Lateral grille piping L",
+      "size_mm": [
+        215.0,
+        10.0,
+        4.7
+      ],
+      "volume_mm3": 7122.264,
+      "source_group": "SideVentL"
+    },
+    {
+      "key": "G21R",
+      "group": "Vehicle",
+      "row": "P329-07",
+      "name": "Winder mounting bridge R",
+      "size_mm": [
+        178.026,
+        16.0,
+        100.026
+      ],
+      "volume_mm3": 36419.738,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G22R",
+      "group": "Vehicle",
+      "row": "P329-07",
+      "name": "Pierced toothed sector R",
+      "size_mm": [
+        125.996,
+        4.0,
+        147.175
+      ],
+      "volume_mm3": 30797.081,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G23R",
+      "group": "Vehicle",
+      "row": "P329-07",
+      "name": "Long lift arm R",
+      "size_mm": [
+        528.014,
+        3.0,
+        104.014
+      ],
+      "volume_mm3": 42946.271,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G24R",
+      "group": "Vehicle",
+      "row": "P329-07",
+      "name": "Cross arm R",
+      "size_mm": [
+        324.021,
+        3.0,
+        100.021
+      ],
+      "volume_mm3": 22733.648,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G25R",
+      "group": "Vehicle",
+      "row": "P329-07",
+      "name": "Cross pivot R",
+      "size_mm": [
+        20.0,
+        15.0,
+        20.0
+      ],
+      "volume_mm3": 2186.339,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G26R",
+      "group": "Vehicle",
+      "row": "P329-07",
+      "name": "Sector pivot R",
+      "size_mm": [
+        43.875,
+        37.0,
+        42.15
+      ],
+      "volume_mm3": 11494.958,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G27R",
+      "group": "Vehicle",
+      "row": "P329-07",
+      "name": "Crank spindle and drive boss R",
+      "size_mm": [
+        28.0,
+        57.0,
+        28.0
+      ],
+      "volume_mm3": 11331.814,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G28R",
+      "group": "Vehicle",
+      "row": "P329-07",
+      "name": "Forward sash roller R",
+      "size_mm": [
+        22.0,
+        29.0,
+        22.0
+      ],
+      "volume_mm3": 4614.093,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G29R",
+      "group": "Vehicle",
+      "row": "P329-07",
+      "name": "Rear sash roller R",
+      "size_mm": [
+        22.0,
+        33.0,
+        22.0
+      ],
+      "volume_mm3": 4928.252,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G30R",
+      "group": "Vehicle",
+      "row": "P329-07",
+      "name": "Guide roller R",
+      "size_mm": [
+        22.0,
+        29.0,
+        22.0
+      ],
+      "volume_mm3": 4614.093,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G31R",
+      "group": "Vehicle",
+      "row": "P329-09",
+      "name": "Fixed roller track R",
+      "size_mm": [
+        195.0,
+        22.5,
+        26.0
+      ],
+      "volume_mm3": 24711.064,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G32R",
+      "group": "Vehicle",
+      "row": "P335-25",
+      "name": "Glass clamp and sash rail R",
+      "size_mm": [
+        553.0,
+        51.056,
+        58.637
+      ],
+      "volume_mm3": 179297.036,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G33R",
+      "group": "Vehicle",
+      "row": "P329-19",
+      "name": "Window crank R",
+      "size_mm": [
+        66.0,
+        48.0,
+        104.0
+      ],
+      "volume_mm3": 35977.706,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G34R",
+      "group": "Vehicle",
+      "row": "P329-23",
+      "name": "Crank escutcheon R",
+      "size_mm": [
+        46.0,
+        6.0,
+        46.0
+      ],
+      "volume_mm3": 3750.788,
+      "source_group": "RegulatorR"
+    },
+    {
+      "key": "G21L",
+      "group": "Vehicle",
+      "row": "P329-06",
+      "name": "Winder mounting bridge L",
+      "size_mm": [
+        178.026,
+        16.0,
+        100.026
+      ],
+      "volume_mm3": 36419.738,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G22L",
+      "group": "Vehicle",
+      "row": "P329-06",
+      "name": "Pierced toothed sector L",
+      "size_mm": [
+        125.996,
+        4.0,
+        147.175
+      ],
+      "volume_mm3": 30797.081,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G23L",
+      "group": "Vehicle",
+      "row": "P329-06",
+      "name": "Long lift arm L",
+      "size_mm": [
+        528.014,
+        3.0,
+        104.014
+      ],
+      "volume_mm3": 42946.271,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G24L",
+      "group": "Vehicle",
+      "row": "P329-06",
+      "name": "Cross arm L",
+      "size_mm": [
+        324.021,
+        3.0,
+        100.021
+      ],
+      "volume_mm3": 22733.648,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G25L",
+      "group": "Vehicle",
+      "row": "P329-06",
+      "name": "Cross pivot L",
+      "size_mm": [
+        20.0,
+        15.0,
+        20.0
+      ],
+      "volume_mm3": 2186.339,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G26L",
+      "group": "Vehicle",
+      "row": "P329-06",
+      "name": "Sector pivot L",
+      "size_mm": [
+        43.875,
+        37.0,
+        42.15
+      ],
+      "volume_mm3": 11494.958,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G27L",
+      "group": "Vehicle",
+      "row": "P329-06",
+      "name": "Crank spindle and drive boss L",
+      "size_mm": [
+        28.0,
+        57.0,
+        28.0
+      ],
+      "volume_mm3": 11331.814,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G28L",
+      "group": "Vehicle",
+      "row": "P329-06",
+      "name": "Forward sash roller L",
+      "size_mm": [
+        22.0,
+        29.0,
+        22.0
+      ],
+      "volume_mm3": 4614.093,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G29L",
+      "group": "Vehicle",
+      "row": "P329-06",
+      "name": "Rear sash roller L",
+      "size_mm": [
+        22.0,
+        33.0,
+        22.0
+      ],
+      "volume_mm3": 4928.252,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G30L",
+      "group": "Vehicle",
+      "row": "P329-06",
+      "name": "Guide roller L",
+      "size_mm": [
+        22.0,
+        29.0,
+        22.0
+      ],
+      "volume_mm3": 4614.093,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G31L",
+      "group": "Vehicle",
+      "row": "P329-08",
+      "name": "Fixed roller track L",
+      "size_mm": [
+        195.0,
+        22.5,
+        26.0
+      ],
+      "volume_mm3": 24711.064,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G32L",
+      "group": "Vehicle",
+      "row": "P335-17",
+      "name": "Glass clamp and sash rail L",
+      "size_mm": [
+        553.0,
+        51.056,
+        58.637
+      ],
+      "volume_mm3": 179297.036,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G33L",
+      "group": "Vehicle",
+      "row": "P329-19",
+      "name": "Window crank L",
+      "size_mm": [
+        66.0,
+        48.0,
+        104.0
+      ],
+      "volume_mm3": 35977.706,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G34L",
+      "group": "Vehicle",
+      "row": "P329-23",
+      "name": "Crank escutcheon L",
+      "size_mm": [
+        46.0,
+        6.0,
+        46.0
+      ],
+      "volume_mm3": 3750.788,
+      "source_group": "RegulatorL"
+    },
+    {
+      "key": "G10R",
+      "group": "Vehicle",
+      "row": "P334-07",
+      "name": "Fixed triangle R",
+      "size_mm": [
+        315.253,
+        66.937,
+        222.131
+      ],
+      "volume_mm3": 155570.999,
+      "source_group": "SideGlassR"
+    },
+    {
+      "key": "G11R",
+      "group": "Vehicle",
+      "row": "P335-25",
+      "name": "Raised door window R",
+      "size_mm": [
+        777.67,
+        142.364,
+        485.176
+      ],
+      "volume_mm3": 1292260.402,
+      "source_group": "SideGlassR"
+    },
+    {
+      "key": "G12R",
+      "group": "Vehicle",
+      "row": "P335-16",
+      "name": "Triangle setting rubber R",
+      "size_mm": [
+        356.85,
+        81.039,
+        245.698
+      ],
+      "volume_mm3": 69087.821,
+      "source_group": "SideGlassR"
+    },
+    {
+      "key": "G13R",
+      "group": "Vehicle",
+      "row": "P334-12",
+      "name": "Divider end cap R",
+      "size_mm": [
+        32.0,
+        24.187,
+        22.815
+      ],
+      "volume_mm3": 4043.491,
+      "source_group": "SideGlassR"
+    },
+    {
+      "key": "G10L",
+      "group": "Vehicle",
+      "row": "P334-02",
+      "name": "Fixed triangle L",
+      "size_mm": [
+        315.253,
+        66.937,
+        222.131
+      ],
+      "volume_mm3": 155570.999,
+      "source_group": "SideGlassL"
+    },
+    {
+      "key": "G11L",
+      "group": "Vehicle",
+      "row": "P335-17",
+      "name": "Raised door window L",
+      "size_mm": [
+        777.67,
+        142.364,
+        485.176
+      ],
+      "volume_mm3": 1292260.402,
+      "source_group": "SideGlassL"
+    },
+    {
+      "key": "G12L",
+      "group": "Vehicle",
+      "row": "P335-15",
+      "name": "Triangle setting rubber L",
+      "size_mm": [
+        356.85,
+        81.039,
+        245.698
+      ],
+      "volume_mm3": 69087.821,
+      "source_group": "SideGlassL"
+    },
+    {
+      "key": "G13L",
+      "group": "Vehicle",
+      "row": "P334-12",
+      "name": "Divider end cap L",
+      "size_mm": [
+        32.0,
+        24.187,
+        22.815
+      ],
+      "volume_mm3": 4043.491,
+      "source_group": "SideGlassL"
+    },
+    {
+      "key": "G14R",
+      "group": "Vehicle",
+      "row": "P331-48",
+      "name": "Divider guide R",
+      "size_mm": [
+        18.0,
+        120.942,
+        651.438
+      ],
+      "volume_mm3": 65104.483,
+      "source_group": "GuidesR"
+    },
+    {
+      "key": "G15R",
+      "group": "Vehicle",
+      "row": "P331-54",
+      "name": "Front glass run R",
+      "size_mm": [
+        15.0,
+        117.097,
+        650.335
+      ],
+      "volume_mm3": 92302.953,
+      "source_group": "GuidesR"
+    },
+    {
+      "key": "G16R",
+      "group": "Vehicle",
+      "row": "P331-52",
+      "name": "Rear guide R",
+      "size_mm": [
+        18.0,
+        49.001,
+        400.549
+      ],
+      "volume_mm3": 39004.483,
+      "source_group": "GuidesR"
+    },
+    {
+      "key": "G17R",
+      "group": "Vehicle",
+      "row": "P331-56",
+      "name": "Rear glass run R",
+      "size_mm": [
+        15.0,
+        45.156,
+        399.446
+      ],
+      "volume_mm3": 55455.763,
+      "source_group": "GuidesR"
+    },
+    {
+      "key": "G14L",
+      "group": "Vehicle",
+      "row": "P331-46",
+      "name": "Divider guide L",
+      "size_mm": [
+        18.0,
+        120.942,
+        651.438
+      ],
+      "volume_mm3": 65104.483,
+      "source_group": "GuidesL"
+    },
+    {
+      "key": "G15L",
+      "group": "Vehicle",
+      "row": "P331-54",
+      "name": "Front glass run L",
+      "size_mm": [
+        15.0,
+        117.097,
+        650.335
+      ],
+      "volume_mm3": 92302.953,
+      "source_group": "GuidesL"
+    },
+    {
+      "key": "G16L",
+      "group": "Vehicle",
+      "row": "P331-50",
+      "name": "Rear guide L",
+      "size_mm": [
+        18.0,
+        49.001,
+        400.549
+      ],
+      "volume_mm3": 39004.483,
+      "source_group": "GuidesL"
+    },
+    {
+      "key": "G17L",
+      "group": "Vehicle",
+      "row": "P331-56",
+      "name": "Rear glass run L",
+      "size_mm": [
+        15.0,
+        45.156,
+        399.446
+      ],
+      "volume_mm3": 55455.763,
+      "source_group": "GuidesL"
+    },
+    {
+      "key": "G18R",
+      "group": "Vehicle",
+      "row": "P329-14",
+      "name": "Outer scraper retainer R",
+      "size_mm": [
+        1000.0,
+        12.6,
+        19.0
+      ],
+      "volume_mm3": 45449.728,
+      "source_group": "ScrapersR"
+    },
+    {
+      "key": "G19R",
+      "group": "Vehicle",
+      "row": "P329-12",
+      "name": "Outer window scraper R",
+      "size_mm": [
+        569.0,
+        13.284,
+        16.948
+      ],
+      "volume_mm3": 44496.314,
+      "source_group": "ScrapersR"
+    },
+    {
+      "key": "G20R",
+      "group": "Vehicle",
+      "row": "P329-15",
+      "name": "Inner belt felt R",
+      "size_mm": [
+        596.0,
+        14.722,
+        20.889
+      ],
+      "volume_mm3": 51550.098,
+      "source_group": "ScrapersR"
+    },
+    {
+      "key": "G18L",
+      "group": "Vehicle",
+      "row": "P329-13",
+      "name": "Outer scraper retainer L",
+      "size_mm": [
+        1000.0,
+        12.6,
+        19.0
+      ],
+      "volume_mm3": 45449.728,
+      "source_group": "ScrapersL"
+    },
+    {
+      "key": "G19L",
+      "group": "Vehicle",
+      "row": "P329-12",
+      "name": "Outer window scraper L",
+      "size_mm": [
+        569.0,
+        13.284,
+        16.948
+      ],
+      "volume_mm3": 44496.314,
+      "source_group": "ScrapersL"
+    },
+    {
+      "key": "G20L",
+      "group": "Vehicle",
+      "row": "P329-15",
+      "name": "Inner belt felt L",
+      "size_mm": [
+        596.0,
+        14.722,
+        20.889
+      ],
+      "volume_mm3": 51550.098,
+      "source_group": "ScrapersL"
+    },
+    {
+      "key": "G40R",
+      "group": "Vehicle",
+      "row": "P366-18",
+      "name": "Textured sail facing R",
+      "size_mm": [
+        675.0,
+        116.357,
+        403.017
+      ],
+      "volume_mm3": 126934.17,
+      "source_group": "SailR"
+    },
+    {
+      "key": "G41R",
+      "group": "Vehicle",
+      "row": "P364-18",
+      "name": "Curved sail moulding R",
+      "size_mm": [
+        262.259,
+        115.337,
+        386.844
+      ],
+      "volume_mm3": 31540.673,
+      "source_group": "SailR"
+    },
+    {
+      "key": "G42R",
+      "group": "Vehicle",
+      "row": "P364-51",
+      "name": "Sail base moulding R",
+      "size_mm": [
+        621.0,
+        6.436,
+        10.549
+      ],
+      "volume_mm3": 16326.257,
+      "source_group": "SailR"
+    },
+    {
+      "key": "G40L",
+      "group": "Vehicle",
+      "row": "P366-16",
+      "name": "Textured sail facing L",
+      "size_mm": [
+        675.0,
+        116.357,
+        403.017
+      ],
+      "volume_mm3": 126934.17,
+      "source_group": "SailL"
+    },
+    {
+      "key": "G41L",
+      "group": "Vehicle",
+      "row": "P364-14",
+      "name": "Curved sail moulding L",
+      "size_mm": [
+        262.259,
+        115.337,
+        386.844
+      ],
+      "volume_mm3": 31540.673,
+      "source_group": "SailL"
+    },
+    {
+      "key": "G42L",
+      "group": "Vehicle",
+      "row": "P364-49",
+      "name": "Sail base moulding L",
+      "size_mm": [
+        621.0,
+        6.436,
+        10.549
+      ],
+      "volume_mm3": 16326.257,
+      "source_group": "SailL"
+    },
+    {
+      "key": "G35R",
+      "group": "Vehicle",
+      "row": "P326-06",
+      "name": "Inner door seal R",
+      "size_mm": [
+        1013.0,
+        10.0,
+        428.0
+      ],
+      "volume_mm3": 104101.606,
+      "source_group": "DoorSealR"
+    },
+    {
+      "key": "G36R",
+      "group": "Vehicle",
+      "row": "P326-02",
+      "name": "Outer door perimeter seal R",
+      "size_mm": [
+        1029.0,
+        9.0,
+        436.0
+      ],
+      "volume_mm3": 98464.807,
+      "source_group": "DoorSealR"
+    },
+    {
+      "key": "G37R",
+      "group": "Vehicle",
+      "row": "P326-23",
+      "name": "Forward sail seal R",
+      "size_mm": [
+        204.619,
+        126.369,
+        382.95
+      ],
+      "volume_mm3": 61511.269,
+      "source_group": "DoorSealR"
+    },
+    {
+      "key": "G45R",
+      "group": "Vehicle",
+      "row": "P368-38",
+      "name": "Windshield pillar seal run R",
+      "size_mm": [
+        581.601,
+        130.504,
+        397.369
+      ],
+      "volume_mm3": 73651.027,
+      "source_group": "DoorSealR"
+    },
+    {
+      "key": "G35L",
+      "group": "Vehicle",
+      "row": "P326-04",
+      "name": "Inner door seal L",
+      "size_mm": [
+        1013.0,
+        10.0,
+        428.0
+      ],
+      "volume_mm3": 104101.606,
+      "source_group": "DoorSealL"
+    },
+    {
+      "key": "G36L",
+      "group": "Vehicle",
+      "row": "P325-61",
+      "name": "Outer door perimeter seal L",
+      "size_mm": [
+        1029.0,
+        9.0,
+        436.0
+      ],
+      "volume_mm3": 98464.807,
+      "source_group": "DoorSealL"
+    },
+    {
+      "key": "G37L",
+      "group": "Vehicle",
+      "row": "P326-17",
+      "name": "Forward sail seal L",
+      "size_mm": [
+        204.619,
+        126.369,
+        382.95
+      ],
+      "volume_mm3": 61511.269,
+      "source_group": "DoorSealL"
+    },
+    {
+      "key": "G45L",
+      "group": "Vehicle",
+      "row": "P368-38",
+      "name": "Windshield pillar seal run L",
+      "size_mm": [
+        581.601,
+        130.504,
+        397.369
+      ],
+      "volume_mm3": 73651.027,
+      "source_group": "DoorSealL"
+    },
+    {
+      "key": "L01R",
+      "group": "Vehicle",
+      "row": "P444-58",
+      "name": "US sealed beam R",
+      "size_mm": [
+        157.413,
+        178.0,
+        124.636
+      ],
+      "volume_mm3": 376368.315,
+      "source_group": "PodR"
+    },
+    {
+      "key": "L02R",
+      "group": "Vehicle",
+      "row": "P445-13",
+      "name": "Sealed beam retaining ring R",
+      "size_mm": [
+        165.9,
+        181.0,
+        105.06
+      ],
+      "volume_mm3": 12506.992,
+      "source_group": "PodR"
+    },
+    {
+      "key": "L03R",
+      "group": "Vehicle",
+      "row": "P444-18",
+      "name": "Pierced aiming bucket R",
+      "size_mm": [
+        179.401,
+        206.0,
+        127.328
+      ],
+      "volume_mm3": 107295.121,
+      "source_group": "PodR"
+    },
+    {
+      "key": "L04R",
+      "group": "Vehicle",
+      "row": "P445-20",
+      "name": "Headlamp surround R",
+      "size_mm": [
+        201.708,
+        208.0,
+        176.368
+      ],
+      "volume_mm3": 74903.333,
+      "source_group": "PodR"
+    },
+    {
+      "key": "L05R",
+      "group": "Vehicle",
+      "row": "P444-26",
+      "name": "Hinged carrier and cross tube R",
+      "size_mm": [
+        129.809,
+        230.0,
+        132.876
+      ],
+      "volume_mm3": 48323.083,
+      "source_group": "PodR"
+    },
+    {
+      "key": "L01L",
+      "group": "Vehicle",
+      "row": "P444-58",
+      "name": "US sealed beam L",
+      "size_mm": [
+        157.413,
+        178.0,
+        124.636
+      ],
+      "volume_mm3": 376368.315,
+      "source_group": "PodL"
+    },
+    {
+      "key": "L02L",
+      "group": "Vehicle",
+      "row": "P445-13",
+      "name": "Sealed beam retaining ring L",
+      "size_mm": [
+        165.9,
+        181.0,
+        105.06
+      ],
+      "volume_mm3": 12506.992,
+      "source_group": "PodL"
+    },
+    {
+      "key": "L03L",
+      "group": "Vehicle",
+      "row": "P444-16",
+      "name": "Pierced aiming bucket L",
+      "size_mm": [
+        179.401,
+        206.0,
+        127.328
+      ],
+      "volume_mm3": 107295.121,
+      "source_group": "PodL"
+    },
+    {
+      "key": "L04L",
+      "group": "Vehicle",
+      "row": "P445-19",
+      "name": "Headlamp surround L",
+      "size_mm": [
+        201.708,
+        208.0,
+        176.368
+      ],
+      "volume_mm3": 74903.333,
+      "source_group": "PodL"
+    },
+    {
+      "key": "L05L",
+      "group": "Vehicle",
+      "row": "P444-24",
+      "name": "Hinged carrier and cross tube L",
+      "size_mm": [
+        129.809,
+        230.0,
+        132.876
+      ],
+      "volume_mm3": 48323.083,
+      "source_group": "PodL"
+    },
+    {
+      "key": "L06R",
+      "group": "Vehicle",
+      "row": "P445-47",
+      "name": "Output crank R",
+      "size_mm": [
+        19.355,
+        17.0,
+        56.588
+      ],
+      "volume_mm3": 5301.346,
+      "source_group": "LiftR"
+    },
+    {
+      "key": "L07R",
+      "group": "Vehicle",
+      "row": "P445-32",
+      "name": "Headlight push rod R",
+      "size_mm": [
+        22.355,
+        6.7,
+        169.588
+      ],
+      "volume_mm3": 13594.897,
+      "source_group": "LiftR"
+    },
+    {
+      "key": "L08R",
+      "group": "Vehicle",
+      "row": "P445-33",
+      "name": "Rod sleeve lower R",
+      "size_mm": [
+        14.0,
+        6.4,
+        14.0
+      ],
+      "volume_mm3": 321.354,
+      "source_group": "LiftR"
+    },
+    {
+      "key": "L09R",
+      "group": "Vehicle",
+      "row": "P445-33",
+      "name": "Rod sleeve upper R",
+      "size_mm": [
+        14.0,
+        6.4,
+        14.0
+      ],
+      "volume_mm3": 321.354,
+      "source_group": "LiftR"
+    },
+    {
+      "key": "L10R",
+      "group": "Vehicle",
+      "row": "P444-38",
+      "name": "Inner hinge bracket R",
+      "size_mm": [
+        42.0,
+        35.0,
+        102.8
+      ],
+      "volume_mm3": 12579.001,
+      "source_group": "LiftR"
+    },
+    {
+      "key": "L11R",
+      "group": "Vehicle",
+      "row": "P444-34",
+      "name": "Outer hinge bracket R",
+      "size_mm": [
+        42.0,
+        19.5,
+        132.0
+      ],
+      "volume_mm3": 16336.518,
+      "source_group": "LiftR"
+    },
+    {
+      "key": "L12R",
+      "group": "Vehicle",
+      "row": "P445-41",
+      "name": "Lift motor and gearbox R",
+      "size_mm": [
+        86.0,
+        80.3,
+        152.239
+      ],
+      "volume_mm3": 413168.114,
+      "source_group": "LiftR"
+    },
+    {
+      "key": "L13R",
+      "group": "Vehicle",
+      "row": "P445-53",
+      "name": "Manual lift knob R",
+      "size_mm": [
+        29.812,
+        29.812,
+        12.0
+      ],
+      "volume_mm3": 6699.322,
+      "source_group": "LiftR"
+    },
+    {
+      "key": "L06L",
+      "group": "Vehicle",
+      "row": "P445-47",
+      "name": "Output crank L",
+      "size_mm": [
+        19.355,
+        17.0,
+        56.588
+      ],
+      "volume_mm3": 5301.346,
+      "source_group": "LiftL"
+    },
+    {
+      "key": "L07L",
+      "group": "Vehicle",
+      "row": "P445-32",
+      "name": "Headlight push rod L",
+      "size_mm": [
+        22.355,
+        6.7,
+        169.588
+      ],
+      "volume_mm3": 13594.897,
+      "source_group": "LiftL"
+    },
+    {
+      "key": "L08L",
+      "group": "Vehicle",
+      "row": "P445-33",
+      "name": "Rod sleeve lower L",
+      "size_mm": [
+        14.0,
+        6.4,
+        14.0
+      ],
+      "volume_mm3": 321.354,
+      "source_group": "LiftL"
+    },
+    {
+      "key": "L09L",
+      "group": "Vehicle",
+      "row": "P445-33",
+      "name": "Rod sleeve upper L",
+      "size_mm": [
+        14.0,
+        6.4,
+        14.0
+      ],
+      "volume_mm3": 321.354,
+      "source_group": "LiftL"
+    },
+    {
+      "key": "L10L",
+      "group": "Vehicle",
+      "row": "P444-38",
+      "name": "Inner hinge bracket L",
+      "size_mm": [
+        42.0,
+        35.0,
+        102.8
+      ],
+      "volume_mm3": 12579.001,
+      "source_group": "LiftL"
+    },
+    {
+      "key": "L11L",
+      "group": "Vehicle",
+      "row": "P444-34",
+      "name": "Outer hinge bracket L",
+      "size_mm": [
+        42.0,
+        19.5,
+        132.0
+      ],
+      "volume_mm3": 16336.518,
+      "source_group": "LiftL"
+    },
+    {
+      "key": "L12L",
+      "group": "Vehicle",
+      "row": "P445-44",
+      "name": "Lift motor and gearbox L",
+      "size_mm": [
+        86.0,
+        80.3,
+        152.239
+      ],
+      "volume_mm3": 413168.114,
+      "source_group": "LiftL"
+    },
+    {
+      "key": "L13L",
+      "group": "Vehicle",
+      "row": "P445-53",
+      "name": "Manual lift knob L",
+      "size_mm": [
+        29.812,
+        29.812,
+        12.0
+      ],
+      "volume_mm3": 6699.322,
+      "source_group": "LiftL"
+    },
+    {
+      "key": "L14R",
+      "group": "Vehicle",
+      "row": "P450-02",
+      "name": "Turn signal reflector pan R",
+      "size_mm": [
+        172.08,
+        63.0,
+        86.782
+      ],
+      "volume_mm3": 44953.569,
+      "source_group": "IndicatorR"
+    },
+    {
+      "key": "L15R",
+      "group": "Vehicle",
+      "row": "P450-03",
+      "name": "Amber turn signal lens R",
+      "size_mm": [
+        172.935,
+        65.0,
+        67.49
+      ],
+      "volume_mm3": 36227.267,
+      "source_group": "IndicatorR"
+    },
+    {
+      "key": "L16R",
+      "group": "Vehicle",
+      "row": "P450-04",
+      "name": "Signal base gasket R",
+      "size_mm": [
+        173.618,
+        65.0,
+        64.725
+      ],
+      "volume_mm3": 7932.61,
+      "source_group": "IndicatorR"
+    },
+    {
+      "key": "L14L",
+      "group": "Vehicle",
+      "row": "P450-02",
+      "name": "Turn signal reflector pan L",
+      "size_mm": [
+        172.08,
+        63.0,
+        86.782
+      ],
+      "volume_mm3": 44953.569,
+      "source_group": "IndicatorL"
+    },
+    {
+      "key": "L15L",
+      "group": "Vehicle",
+      "row": "P450-03",
+      "name": "Amber turn signal lens L",
+      "size_mm": [
+        172.935,
+        65.0,
+        67.49
+      ],
+      "volume_mm3": 36227.267,
+      "source_group": "IndicatorL"
+    },
+    {
+      "key": "L16L",
+      "group": "Vehicle",
+      "row": "P450-04",
+      "name": "Signal base gasket L",
+      "size_mm": [
+        173.618,
+        65.0,
+        64.725
+      ],
+      "volume_mm3": 7932.61,
+      "source_group": "IndicatorL"
+    },
+    {
+      "key": "L17R",
+      "group": "Vehicle",
+      "row": "P450-21",
+      "name": "Side marker base R",
+      "size_mm": [
+        72.0,
+        20.0,
+        72.0
+      ],
+      "volume_mm3": 18253.69,
+      "source_group": "MarkerR"
+    },
+    {
+      "key": "L18R",
+      "group": "Vehicle",
+      "row": "P450-23",
+      "name": "Amber side marker lens R",
+      "size_mm": [
+        70.0,
+        16.0,
+        70.0
+      ],
+      "volume_mm3": 21040.016,
+      "source_group": "MarkerR"
+    },
+    {
+      "key": "L17L",
+      "group": "Vehicle",
+      "row": "P450-20",
+      "name": "Side marker base L",
+      "size_mm": [
+        72.0,
+        20.0,
+        72.0
+      ],
+      "volume_mm3": 18253.69,
+      "source_group": "MarkerL"
+    },
+    {
+      "key": "L18L",
+      "group": "Vehicle",
+      "row": "P450-22",
+      "name": "Amber side marker lens L",
+      "size_mm": [
+        70.0,
+        16.0,
+        70.0
+      ],
+      "volume_mm3": 21040.016,
+      "source_group": "MarkerL"
+    },
+    {
+      "key": "L19R",
+      "group": "Vehicle",
+      "row": "P450-32",
+      "name": "Rear lamp housing and dividers R",
+      "size_mm": [
+        81.0,
+        424.0,
+        108.0
+      ],
+      "volume_mm3": 384636.128,
+      "source_group": "TailLampR"
+    },
+    {
+      "key": "L20R",
+      "group": "Vehicle",
+      "row": "P450-34",
+      "name": "Reverse lens zone R",
+      "size_mm": [
+        12.4,
+        70.0,
+        106.0
+      ],
+      "volume_mm3": 34137.667,
+      "source_group": "TailLampR"
+    },
+    {
+      "key": "L21R",
+      "group": "Vehicle",
+      "row": "P450-34",
+      "name": "US wraparound red lens R",
+      "size_mm": [
+        92.5,
+        346.0,
+        106.0
+      ],
+      "volume_mm3": 158126.042,
+      "source_group": "TailLampR"
+    },
+    {
+      "key": "L19L",
+      "group": "Vehicle",
+      "row": "P450-31",
+      "name": "Rear lamp housing and dividers L",
+      "size_mm": [
+        81.0,
+        424.0,
+        108.0
+      ],
+      "volume_mm3": 384636.128,
+      "source_group": "TailLampL"
+    },
+    {
+      "key": "L20L",
+      "group": "Vehicle",
+      "row": "P450-33",
+      "name": "Reverse lens zone L",
+      "size_mm": [
+        12.4,
+        70.0,
+        106.0
+      ],
+      "volume_mm3": 34137.667,
+      "source_group": "TailLampL"
+    },
+    {
+      "key": "L21L",
+      "group": "Vehicle",
+      "row": "P450-33",
+      "name": "US wraparound red lens L",
+      "size_mm": [
+        92.5,
+        346.0,
+        106.0
+      ],
+      "volume_mm3": 158126.042,
+      "source_group": "TailLampL"
+    },
+    {
+      "key": "L22R",
+      "group": "Vehicle",
+      "row": "P358-37",
+      "name": "Mirror base pad R",
+      "size_mm": [
+        70.0,
+        25.65,
+        25.65
+      ],
+      "volume_mm3": 5007.352,
+      "source_group": "MirrorR"
+    },
+    {
+      "key": "L23R",
+      "group": "Vehicle",
+      "row": "P358-35",
+      "name": "Mirror foot and pivot arm R",
+      "size_mm": [
+        64.8,
+        76.101,
+        50.09
+      ],
+      "volume_mm3": 24551.321,
+      "source_group": "MirrorR"
+    },
+    {
+      "key": "L24R",
+      "group": "Vehicle",
+      "row": "P358-35",
+      "name": "Pressed mirror housing R",
+      "size_mm": [
+        55.645,
+        151.088,
+        91.0
+      ],
+      "volume_mm3": 40266.722,
+      "source_group": "MirrorR"
+    },
+    {
+      "key": "L25R",
+      "group": "Vehicle",
+      "row": "P358-35",
+      "name": "Glass retaining lip R",
+      "size_mm": [
+        36.984,
+        145.826,
+        87.0
+      ],
+      "volume_mm3": 9592.747,
+      "source_group": "MirrorR"
+    },
+    {
+      "key": "L26R",
+      "group": "Vehicle",
+      "row": "P358-35",
+      "name": "Convex mirror glass R",
+      "size_mm": [
+        29.849,
+        138.982,
+        81.0
+      ],
+      "volume_mm3": 28983.776,
+      "source_group": "MirrorR"
+    },
+    {
+      "key": "L22L",
+      "group": "Vehicle",
+      "row": "P358-37",
+      "name": "Mirror base pad L",
+      "size_mm": [
+        70.0,
+        25.65,
+        25.65
+      ],
+      "volume_mm3": 5007.352,
+      "source_group": "MirrorL"
+    },
+    {
+      "key": "L23L",
+      "group": "Vehicle",
+      "row": "P358-34",
+      "name": "Mirror foot and pivot arm L",
+      "size_mm": [
+        64.8,
+        76.101,
+        50.09
+      ],
+      "volume_mm3": 24551.321,
+      "source_group": "MirrorL"
+    },
+    {
+      "key": "L24L",
+      "group": "Vehicle",
+      "row": "P358-34",
+      "name": "Pressed mirror housing L",
+      "size_mm": [
+        55.645,
+        151.088,
+        91.0
+      ],
+      "volume_mm3": 40266.722,
+      "source_group": "MirrorL"
+    },
+    {
+      "key": "L25L",
+      "group": "Vehicle",
+      "row": "P358-34",
+      "name": "Glass retaining lip L",
+      "size_mm": [
+        36.984,
+        145.826,
+        87.0
+      ],
+      "volume_mm3": 9592.747,
+      "source_group": "MirrorL"
+    },
+    {
+      "key": "L26L",
+      "group": "Vehicle",
+      "row": "P358-34",
+      "name": "Flat mirror glass L",
+      "size_mm": [
+        29.656,
+        138.789,
+        81.0
+      ],
+      "volume_mm3": 33996.831,
+      "source_group": "MirrorL"
+    }
+  ],
+  "checks": {
+    "occurrences": 294,
+    "extra_hardware": [
+      "F02N",
+      "R17NR",
+      "R17NL"
+    ],
+    "subgroups": [
+      "Body",
+      "FenderR",
+      "QuarterR",
+      "DoorR",
+      "CoverR",
+      "FenderL",
+      "QuarterL",
+      "DoorL",
+      "CoverL",
+      "Hood",
+      "Deck",
+      "Roof",
+      "Bumper",
+      "BackBumper",
+      "Grille",
+      "Rain",
+      "Hatch",
+      "Windshield",
+      "RearGlass",
+      "BarFinish",
+      "Header",
+      "SideMeshR",
+      "SideMeshL",
+      "SideVentR",
+      "SideVentL",
+      "RegulatorR",
+      "RegulatorL",
+      "SideGlassR",
+      "SideGlassL",
+      "GuidesR",
+      "GuidesL",
+      "ScrapersR",
+      "ScrapersL",
+      "SailR",
+      "SailL",
+      "DoorSealR",
+      "DoorSealL",
+      "PodR",
+      "PodL",
+      "LiftR",
+      "LiftL",
+      "IndicatorR",
+      "IndicatorL",
+      "MarkerR",
+      "MarkerL",
+      "TailLampR",
+      "TailLampL",
+      "MirrorR",
+      "MirrorL"
+    ],
+    "closed_pose": true,
+    "overlaps_above_0_01_mm3": 0,
+    "limits": "Static study only. No weld, fit, strength, movement or optical validation."
+  }
+}

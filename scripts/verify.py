@@ -11,6 +11,33 @@ def run(*args):
 assert hashlib.sha256(PET.read_bytes()).hexdigest()==DIGEST
 run(sys.executable, "scripts/tracker.py", "--check")
 run("node", "scripts/test-tracker.cjs")
+wheel = ROOT / "cad/front-bearings"
+profiles = json.loads((wheel / "profiles.json").read_text())
+for name, row, count in [("Inner", "P228-06", 21), ("Outer", "P228-10", 14),
+                         ("Seal38", "P228-13", 0), ("Seal40", "P228-13", 0)]:
+    audit = json.loads((wheel / (name + ".json")).read_text())
+    assert audit["catalog_row"] == row and audit["step_and_native_checked"]
+    assert len(audit["parts"]) == count + 3
+    step = (wheel / (name + ".step")).read_text()
+    with zipfile.ZipFile(wheel / (name + ".FCStd")) as doc:
+        assert doc.testzip() is None
+        body = ElementTree.fromstring(doc.read("Document.xml"))
+        keys = {o.get("name") for o in body.findall("./Objects/Object")}
+    assert keys == {name + p["key"] for p in audit["parts"]}
+    for part in audit["parts"]:
+        assert part["volume_mm3"] > 0
+        assert step.count(f"PRODUCT('{name} {part['key']}'") == 1
+    if count:
+        assert audit["roller_count"] == count
+        assert sum(p["key"].startswith("Roller") for p in audit["parts"]) == count
+        distances = audit["distances_mm"]
+        assert max(distances["cone"], distances["cup"]) < 1e-5
+        assert min(distances["cage"], distances["neighbor"]) > .02
+        picks = profiles[name]["drawing_samples_z_r_error_mm"]
+        assert len(picks) == 30 and max(p[-1] for p in picks) < .01
+    else:
+        assert audit["alternative"] and audit["dimensions_mm"]["nominal_contact"] == int(name[-2:])
+print("Front wheel studies passed for two bearings and two alternative seal profiles.")
 for path in [ROOT/"README.md",ROOT/"bom/README.md",*list((ROOT/"cad").glob("*.md")),*list((ROOT/"docs").glob("*.md"))]:
     for link in re.findall(r"\]\(([^)]+)\)",path.read_text(encoding="utf-8")):
         if not link.startswith(("http:", "https:")):

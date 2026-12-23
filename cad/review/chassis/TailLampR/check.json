@@ -1,0 +1,45 @@
+{
+  "parts": [
+    {
+      "key": "L19R",
+      "group": "TailLampR",
+      "row": "P450-32",
+      "name": "Rear lamp housing and dividers R",
+      "size_mm": [
+        81.0,
+        424.0,
+        108.0
+      ],
+      "volume_mm3": 384636.128
+    },
+    {
+      "key": "L20R",
+      "group": "TailLampR",
+      "row": "P450-34",
+      "name": "Reverse lens zone R",
+      "size_mm": [
+        12.4,
+        70.0,
+        106.0
+      ],
+      "volume_mm3": 34137.667
+    },
+    {
+      "key": "L21R",
+      "group": "TailLampR",
+      "row": "P450-34",
+      "name": "US wraparound red lens R",
+      "size_mm": [
+        92.5,
+        346.0,
+        106.0
+      ],
+      "volume_mm3": 158126.042
+    }
+  ],
+  "checks": {
+    "lens_height_mm": 106,
+    "application": "US red with clear reverse",
+    "note": "Prism patterns for identification only."
+  }
+}

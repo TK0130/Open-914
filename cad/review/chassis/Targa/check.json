@@ -1,0 +1,130 @@
+{
+  "parts": [
+    {
+      "key": "U07",
+      "group": "Targa",
+      "row": "P301-30",
+      "name": "Targa bar outer crown",
+      "size_mm": [
+        175.2,
+        1270.079,
+        49.04
+      ],
+      "volume_mm3": 361195.236
+    },
+    {
+      "key": "U08",
+      "group": "Targa",
+      "row": "P298-21",
+      "name": "Targa bar inner closing plate",
+      "size_mm": [
+        173.6,
+        1268.0,
+        5.6
+      ],
+      "volume_mm3": 374354.934
+    },
+    {
+      "key": "U09",
+      "group": "Targa",
+      "row": "P297-45",
+      "name": "Rear window inner panel",
+      "size_mm": [
+        23.5,
+        1419.714,
+        371.2
+      ],
+      "volume_mm3": 216328.05
+    },
+    {
+      "key": "U10",
+      "group": "Targa",
+      "row": "P297-45",
+      "name": "Rear window seat and return",
+      "size_mm": [
+        12.4,
+        1284.722,
+        271.0
+      ],
+      "volume_mm3": 104902.289
+    },
+    {
+      "key": "U12R",
+      "group": "Targa",
+      "row": "P301-20",
+      "name": "Outer sail panel R",
+      "size_mm": [
+        675.0,
+        121.565,
+        403.099
+      ],
+      "volume_mm3": 230207.716
+    },
+    {
+      "key": "U13R",
+      "group": "Targa",
+      "row": "P298-18",
+      "name": "Ribbed sail reinforcement R",
+      "size_mm": [
+        525.139,
+        122.956,
+        383.984
+      ],
+      "volume_mm3": 214379.194
+    },
+    {
+      "key": "U17R",
+      "group": "Targa",
+      "row": "P298-27",
+      "name": "Upper sail corner tie R",
+      "size_mm": [
+        50.0,
+        49.761,
+        28.648
+      ],
+      "volume_mm3": 5291.174
+    },
+    {
+      "key": "U12L",
+      "group": "Targa",
+      "row": "P301-16",
+      "name": "Outer sail panel L",
+      "size_mm": [
+        675.0,
+        121.565,
+        403.099
+      ],
+      "volume_mm3": 230207.716
+    },
+    {
+      "key": "U13L",
+      "group": "Targa",
+      "row": "P298-15",
+      "name": "Ribbed sail reinforcement L",
+      "size_mm": [
+        525.139,
+        122.956,
+        383.984
+      ],
+      "volume_mm3": 214379.194
+    },
+    {
+      "key": "U17L",
+      "group": "Targa",
+      "row": "P298-25",
+      "name": "Upper sail corner tie L",
+      "size_mm": [
+        50.0,
+        49.761,
+        28.648
+      ],
+      "volume_mm3": 5291.174
+    }
+  ],
+  "checks": {
+    "opening_height_mm": 243,
+    "virtual_diagonal_mm": 1280,
+    "roof_projection_mm": 638,
+    "sail_inclination_deg": 16
+  }
+}

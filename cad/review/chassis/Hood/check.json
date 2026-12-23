@@ -1,0 +1,33 @@
+{
+  "parts": [
+    {
+      "key": "E05",
+      "group": "Hood",
+      "row": "P314-03",
+      "name": "Front lid outer skin",
+      "size_mm": [
+        1076.564,
+        1360.0,
+        251.502
+      ],
+      "volume_mm3": 1417094.013
+    },
+    {
+      "key": "E06",
+      "group": "Hood",
+      "row": "P314-03",
+      "name": "Front lid inner perimeter",
+      "size_mm": [
+        1055.5,
+        1330.0,
+        260.156
+      ],
+      "volume_mm3": 598154.926
+    }
+  ],
+  "checks": {
+    "inner_depth_mm": 15,
+    "openings": 8,
+    "hem_mm": 10
+  }
+}

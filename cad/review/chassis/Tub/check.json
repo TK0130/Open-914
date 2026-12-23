@@ -1,0 +1,327 @@
+{
+  "parts": [
+    {
+      "key": "C01",
+      "group": "Tub",
+      "row": "P291-03",
+      "name": "Front cabin pan",
+      "size_mm": [
+        782.0,
+        1228.0,
+        22.0
+      ],
+      "volume_mm3": 916731.552
+    },
+    {
+      "key": "C02",
+      "group": "Tub",
+      "row": "P291-03",
+      "name": "Rear cabin pan",
+      "size_mm": [
+        790.8,
+        1228.0,
+        22.0
+      ],
+      "volume_mm3": 998961.252
+    },
+    {
+      "key": "C03",
+      "group": "Tub",
+      "row": "P291-14",
+      "name": "Center tunnel",
+      "size_mm": [
+        1572.8,
+        236.0,
+        87.2
+      ],
+      "volume_mm3": 650054.824
+    },
+    {
+      "key": "C11",
+      "group": "Tub",
+      "row": "P292-01",
+      "name": "Front tunnel access lid",
+      "size_mm": [
+        153.0,
+        119.0,
+        6.0
+      ],
+      "volume_mm3": 16262.211
+    },
+    {
+      "key": "C12",
+      "group": "Tub",
+      "row": "P291-61",
+      "name": "Rear tunnel access lid",
+      "size_mm": [
+        158.0,
+        138.0,
+        6.0
+      ],
+      "volume_mm3": 20006.466
+    },
+    {
+      "key": "C04",
+      "group": "Tub",
+      "row": "P291-16",
+      "name": "Seat crossmember",
+      "size_mm": [
+        116.0,
+        1225.3,
+        106.65
+      ],
+      "volume_mm3": 275243.221
+    },
+    {
+      "key": "C13LI",
+      "group": "Tub",
+      "row": "S05",
+      "name": "Seat floor reinforcement L I",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567
+    },
+    {
+      "key": "C14LI",
+      "group": "Tub",
+      "row": "S03",
+      "name": "Hinge saddle L I",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215
+    },
+    {
+      "key": "C15LI",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge fork L I",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078
+    },
+    {
+      "key": "C16LI",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge leaf L I",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639
+    },
+    {
+      "key": "C17LI",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge pin L I",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024
+    },
+    {
+      "key": "C13LO",
+      "group": "Tub",
+      "row": "S05",
+      "name": "Seat floor reinforcement L O",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567
+    },
+    {
+      "key": "C14LO",
+      "group": "Tub",
+      "row": "S03",
+      "name": "Hinge saddle L O",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215
+    },
+    {
+      "key": "C15LO",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge fork L O",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078
+    },
+    {
+      "key": "C16LO",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge leaf L O",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639
+    },
+    {
+      "key": "C17LO",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge pin L O",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024
+    },
+    {
+      "key": "C13RI",
+      "group": "Tub",
+      "row": "S05",
+      "name": "Seat floor reinforcement R I",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567
+    },
+    {
+      "key": "C14RI",
+      "group": "Tub",
+      "row": "S03",
+      "name": "Hinge saddle R I",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215
+    },
+    {
+      "key": "C15RI",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge fork R I",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078
+    },
+    {
+      "key": "C16RI",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge leaf R I",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639
+    },
+    {
+      "key": "C17RI",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge pin R I",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024
+    },
+    {
+      "key": "C13RO",
+      "group": "Tub",
+      "row": "S05",
+      "name": "Seat floor reinforcement R O",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567
+    },
+    {
+      "key": "C14RO",
+      "group": "Tub",
+      "row": "S03",
+      "name": "Hinge saddle R O",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215
+    },
+    {
+      "key": "C15RO",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge fork R O",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078
+    },
+    {
+      "key": "C16RO",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge leaf R O",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639
+    },
+    {
+      "key": "C17RO",
+      "group": "Tub",
+      "row": "S04",
+      "name": "Hinge pin R O",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024
+    }
+  ],
+  "checks": {
+    "axes": "X aft, Y right, Z up",
+    "pivot_station_mm": 995,
+    "pivot_lanes_mm": [
+      220,
+      455
+    ],
+    "crossmember_station_mm": 567,
+    "pan_brace_quantity": "R09 count retained pending inspection",
+    "pairwise_overlap_limit_mm3": 0.01
+  }
+}

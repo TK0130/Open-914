@@ -1,0 +1,49 @@
+{
+  "parts": [
+    {
+      "key": "C09R",
+      "group": "Jack",
+      "row": "P298-62",
+      "name": "Jack receiver reinforcement R",
+      "size_mm": [
+        116.0,
+        145.595,
+        42.062
+      ],
+      "volume_mm3": 34659.728
+    },
+    {
+      "key": "C08R",
+      "group": "Jack",
+      "row": "P299-02",
+      "name": "Jack receiver tube R",
+      "size_mm": [
+        30.0,
+        30.0,
+        72.999
+      ],
+      "volume_mm3": 21288.626
+    },
+    {
+      "key": "B12R",
+      "group": "Jack",
+      "row": "P302-25",
+      "name": "Jack aperture cap R",
+      "size_mm": [
+        54.0,
+        50.45,
+        30.0
+      ],
+      "volume_mm3": 11778.361
+    }
+  ],
+  "checks": {
+    "tube_blank": 73,
+    "sill_recess": 13,
+    "plate_depth": 30,
+    "exposed_at_top": 30,
+    "bar_gauge_across_flats": 22.225,
+    "plate_cutout": 31.2,
+    "nominal_tube_outer": 30
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "parts": [
+    {
+      "key": "C03",
+      "group": "Cabin",
+      "row": "P291-14",
+      "name": "Center tunnel",
+      "size_mm": [
+        1572.8,
+        236.0,
+        87.2
+      ],
+      "volume_mm3": 650054.824
+    },
+    {
+      "key": "C11",
+      "group": "Cabin",
+      "row": "P292-01",
+      "name": "Front tunnel access lid",
+      "size_mm": [
+        153.0,
+        119.0,
+        6.0
+      ],
+      "volume_mm3": 16262.211
+    },
+    {
+      "key": "C12",
+      "group": "Cabin",
+      "row": "P291-61",
+      "name": "Rear tunnel access lid",
+      "size_mm": [
+        158.0,
+        138.0,
+        6.0
+      ],
+      "volume_mm3": 20006.466
+    },
+    {
+      "key": "C04",
+      "group": "Cabin",
+      "row": "P291-16",
+      "name": "Seat crossmember",
+      "size_mm": [
+        116.0,
+        1225.3,
+        106.65
+      ],
+      "volume_mm3": 275243.221
+    }
+  ],
+  "checks": {
+    "rear_lid_relief_mm": 5,
+    "crossmember_clearance_at_axis_mm": 2.15,
+    "seat_hole_pitch_mm": 30
+  }
+}

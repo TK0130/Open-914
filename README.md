@@ -4,6 +4,12 @@
 
 Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.
 
+### Front wheel bearings and grease seal · 914-4
+
+[Individual CAD files and reference drawings](cad/front-bearings/README.md) · [Cutaway and exploded viewer](cad/front-bearings/index.html) · [Inspection sheet](cad/front-bearings/review.png)
+
+These standalone studies cover the two front tapered bearings and the wheel seal. The seal references disagree on contact diameter. The 38 mm and 40 mm studies are alternatives for comparison. The installed position and physical fit remain unverified.
+
 ### R09 · US lighting, headlamp drives and exterior mirrors
 
 [Combined FreeCAD](cad/chassis.FCStd) · [Combined STEP · 294 solids](cad/chassis.step) · [Detail guide](cad/detail.md)

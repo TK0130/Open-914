@@ -1,0 +1,44 @@
+{
+  "parts": [
+    {
+      "key": "G39",
+      "group": "BarFinish",
+      "row": "P368-57",
+      "name": "Rear roof seal",
+      "size_mm": [
+        11.587,
+        1270.057,
+        35.798
+      ],
+      "volume_mm3": 110764.764
+    },
+    {
+      "key": "G43",
+      "group": "BarFinish",
+      "row": "P366-13",
+      "name": "Targa bar covering",
+      "size_mm": [
+        146.0,
+        1270.198,
+        21.901
+      ],
+      "volume_mm3": 166899.072
+    },
+    {
+      "key": "G44",
+      "group": "BarFinish",
+      "row": "P364-08",
+      "name": "Rear targa bright strip",
+      "size_mm": [
+        18.0,
+        1270.502,
+        24.301
+      ],
+      "volume_mm3": 46440.908
+    }
+  ],
+  "checks": {
+    "transverse_crown_mm": 21,
+    "facing_mm": 0.9
+  }
+}

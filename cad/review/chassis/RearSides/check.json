@@ -1,0 +1,95 @@
+{
+  "parts": [
+    {
+      "key": "R05",
+      "group": "RearSides",
+      "row": "P295-12",
+      "name": "Underslung heat shield",
+      "size_mm": [
+        307.778,
+        892.0,
+        62.822
+      ],
+      "volume_mm3": 313905.134
+    },
+    {
+      "key": "R12R",
+      "group": "RearSides",
+      "row": "P295-01",
+      "name": "Upper shock tower R",
+      "size_mm": [
+        284.657,
+        207.0,
+        175.733
+      ],
+      "volume_mm3": 295926.531
+    },
+    {
+      "key": "R13R",
+      "group": "RearSides",
+      "row": "P298-08",
+      "name": "Luggage side wall and gutter R",
+      "size_mm": [
+        708.0,
+        62.705,
+        309.6
+      ],
+      "volume_mm3": 222543.199
+    },
+    {
+      "key": "R14R",
+      "group": "RearSides",
+      "row": "P298-08",
+      "name": "Engine bay side closing panel R",
+      "size_mm": [
+        553.848,
+        16.0,
+        321.2
+      ],
+      "volume_mm3": 196277.809
+    },
+    {
+      "key": "R12L",
+      "group": "RearSides",
+      "row": "P294-61",
+      "name": "Upper shock tower L",
+      "size_mm": [
+        284.657,
+        207.0,
+        175.733
+      ],
+      "volume_mm3": 295926.531
+    },
+    {
+      "key": "R13L",
+      "group": "RearSides",
+      "row": "P297-60",
+      "name": "Luggage side wall and gutter L",
+      "size_mm": [
+        708.0,
+        62.705,
+        309.6
+      ],
+      "volume_mm3": 222543.199
+    },
+    {
+      "key": "R14L",
+      "group": "RearSides",
+      "row": "P297-60",
+      "name": "Engine bay side closing panel L",
+      "size_mm": [
+        553.848,
+        16.0,
+        321.2
+      ],
+      "volume_mm3": 196277.809
+    }
+  ],
+  "checks": {
+    "shock_aperture_mm": 30,
+    "forward_wall_service_hole_mm": 80,
+    "heat_shield": "PET outline only",
+    "gutter_reference_mm": 1359,
+    "hand": "Left is mirrored. Side-specific attachments unknown."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "parts": [
+    {
+      "key": "G07",
+      "group": "RearGlass",
+      "row": "P335-06",
+      "name": "Clear rear window",
+      "size_mm": [
+        5.0,
+        1276.722,
+        263.0
+      ],
+      "volume_mm3": 1672336.795
+    },
+    {
+      "key": "G08",
+      "group": "RearGlass",
+      "row": "P334-62",
+      "name": "Backlight bonding bead",
+      "size_mm": [
+        4.0,
+        1274.722,
+        261.0
+      ],
+      "volume_mm3": 91279.457
+    },
+    {
+      "key": "G09L",
+      "group": "RearGlass",
+      "row": "P335-11",
+      "name": "Rear setting block L",
+      "size_mm": [
+        8.0,
+        41.0,
+        2.65
+      ],
+      "volume_mm3": 637.647
+    },
+    {
+      "key": "G09R",
+      "group": "RearGlass",
+      "row": "P335-11",
+      "name": "Rear setting block R",
+      "size_mm": [
+        8.0,
+        41.0,
+        2.65
+      ],
+      "volume_mm3": 637.647
+    }
+  ],
+  "checks": {
+    "thickness_mm": 5,
+    "edge_radius_mm": 1,
+    "setting_block_length_mm": 41
+  }
+}

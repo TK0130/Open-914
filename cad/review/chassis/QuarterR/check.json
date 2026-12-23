@@ -1,0 +1,20 @@
+{
+  "parts": [
+    {
+      "key": "E02R",
+      "group": "QuarterR",
+      "row": "P301-20",
+      "name": "Rear quarter outer panel R",
+      "size_mm": [
+        1601.0,
+        126.5,
+        472.0
+      ],
+      "volume_mm3": 738728.691
+    }
+  ],
+  "checks": {
+    "arch_axis_X": 1940,
+    "outline": "Tangent arc approximation. Center and belt stations retained from prior shell."
+  }
+}

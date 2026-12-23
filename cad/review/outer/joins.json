@@ -1,0 +1,38 @@
+{
+  "E01R forward": {
+    "edge_max_mm": 0.0,
+    "normal_mean_deg": 0.010653317579379082,
+    "normal_max_deg": 0.11247853515339223,
+    "worst_at": 0.09583333333333334
+  },
+  "E01R aft": {
+    "edge_max_mm": 4.547473508864641e-13,
+    "normal_mean_deg": 0.01153641404070878,
+    "normal_max_deg": 0.04557222181963918,
+    "worst_at": 0.09583333333333334
+  },
+  "E01R rolled lip": {
+    "edge_max_mm": 2.2737367544323206e-13,
+    "normal_mean_deg": 0.006419763760570441,
+    "normal_max_deg": 0.07496377275927145,
+    "worst_at": 0.9416666666666667
+  },
+  "E02R forward": {
+    "edge_max_mm": 0.0,
+    "normal_mean_deg": 0.00945221972601212,
+    "normal_max_deg": 0.04813243465019199,
+    "worst_at": 0.15833333333333333
+  },
+  "E02R aft": {
+    "edge_max_mm": 0.0,
+    "normal_mean_deg": 0.008667809876518516,
+    "normal_max_deg": 0.038583449156607524,
+    "worst_at": 0.15833333333333333
+  },
+  "E02R rolled lip": {
+    "edge_max_mm": 2.2737367544323206e-13,
+    "normal_mean_deg": 0.0025214276308802297,
+    "normal_max_deg": 0.04560562627873927,
+    "worst_at": 0.05416666666666667
+  }
+}

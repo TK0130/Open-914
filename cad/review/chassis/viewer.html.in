@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open 914 · Body and fittings review</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f6;color:#13303e;font:15px 'Segoe UI',sans-serif}main{max-width:1580px;margin:auto;padding:22px 4vw}header,.bar,footer,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header,footer,.bar{justify-content:space-between}header{padding-bottom:14px;border-bottom:1px solid #c1cdcc}h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,42px);letter-spacing:-.04em}h2{font-size:22px;letter-spacing:-.02em}b,.label,th{font:600 13px Consolas,monospace;letter-spacing:.05em;color:#056669;text-transform:uppercase}.bar{margin:14px 0 0}select,input,button,a{color:#143d4c;font:600 14px 'Segoe UI',sans-serif;border-radius:5px;padding:8px 12px;border:1px solid #bbcaca;background:white;cursor:pointer;text-decoration:none;max-width:100%}select{max-width:min(350px,90vw)}a:hover,button:hover,button:focus{background:#183f50;color:white}#group{font-size:18px;background:#143d4c;color:white}#part{width:320px}canvas{width:100%;height:clamp(320px,51vh,820px);cursor:grab;touch-action:none;display:block}canvas:active{cursor:grabbing}img{max-width:100%}#explode{width:133px;accent-color:#076c6e;vertical-align:middle;padding:0}.controls{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0 10px}#readout{color:#45616b;font:14px Consolas,monospace}footer{border-block:1px solid #c1cdcc;padding:14px 0;align-items:start}footer p{line-height:1.5;max-width:65ch}#safety{color:#8a421e;font-size:14px;max-width:45ch}article{margin:18px 0 28px}table{width:100%;border-collapse:collapse;margin-top:12px;text-align:left}td,th{padding:9px;border-bottom:1px solid #d6dfdf}td button{font:600 13px Consolas,monospace;padding:5px 8px}td:first-child{font:600 14px Consolas,monospace}small{color:#43616c}#error{color:#8a421e}.scroll{overflow-x:auto}#wait{position:absolute;top:48%;left:44%;color:#50646f}.stage{position:relative}
+@media(max-width:850px){main{padding:14px}footer p{max-width:100%}.row{gap:5px}select,button,a{padding:7px}#part{width:85vw}canvas{height:42vh}.bar{gap:7px}.controls small{display:none}}
+</style><main>
+<header><div><b>Open / 914 &nbsp; · &nbsp; 1974 US &nbsp; / &nbsp; Geometry review</b><h1 id="title">Chassis review</h1></div><div class="row"><a href="#inventory" id="progress">Part register</a><a href="review.png">Overview</a><a href="details.png">Details</a><a href="comparison.png">Compare</a><a href="../R15/review.html">R15 reference</a></div></header>
+<div class="bar"><div class="row"><button id="built">Assembled</button><button id="bare">Chassis</button><select id="group" aria-label="Assembly"></select><select id="part" aria-label="Isolate a part"></select></div><div class="row"><button id="top">Top</button><button id="bottom">Underside</button><button id="flip">Reverse</button><button id="reset">Reset</button></div></div>
+<div class="stage"><canvas tabindex="0" aria-label="Drag or press arrow keys to rotate. Scroll to zoom."></canvas><span id="wait">Loading geometry…</span><p id="error"></p><img id="backup" hidden src="review.png" alt="CAD overview"></div>
+<div class="controls"><div class="row"><label>Explode <input aria-label="Explode parts" type="range" id="explode" min="0" max="100" value="0"></label><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><small>Drag to orbit · Scroll to zoom</small></div><div id="readout"></div><div class="row"><a id="step" download>STEP ↓</a><a id="native" download>FreeCAD ↓</a><a id="check">Checks</a></div></div>
+<footer><div><b>Inspect</b><p id="note"></p></div><div><b>Measurement pending</b><p id="safety">Unmeasured CAD studies. Verify scale and fit on a car before any repair. CAD checks cannot establish lifting points or suspension alignment.</p></div></footer>
+<article id="inventory"><div class="bar"><div><h2>Part register</h2><small id="total"></small></div><div class="row"><input type="search" id="search" placeholder="CAD key, part number or name" aria-label="Search"><select id="state" aria-label="Filter status"><option value="">All statuses</option></select><select id="module" aria-label="Filter module"><option value="">All modules</option></select></div></div>
+<div class="scroll"><table><thead><tr><th>Key</th><th>Module</th><th>Part</th><th>BOM</th><th>Part / source</th><th>Review status</th><th>Isolate in 3D</th></tr></thead><tbody></tbody></table></div></article>
+</main><script>
+const buffers=@BUFFERS@,groups=@DATA@,rows=@ROWS@;
+const $=s=>document.querySelector(s),canvas=$('canvas'),group=$('#group'),part=$('#part'),explode=$('#explode');
+const option=(sel,text,v)=>sel.add(new Option(text,v));
+for(const [key,g] of Object.entries(groups))option(group,g.title,key);
+for(const prop of ['state','module'])for(const k of new Set(rows.map(r=>r[prop])))option($('#'+prop),k,k);
+let queued=rows.filter(r=>r.state==='Queued').length;
+$('#progress').textContent=(rows.length-queued-1)+' revised · Part register ↓';
+function filter(){
+ let search=$('#search').value.toLowerCase(),state=$('#state').value,mod=$('#module').value;
+ let selected=rows.filter(r=>(!state||r.state===state)&&(!mod||r.module===mod)&&[r.key,r.row,r.name,r.part_number,r.part_number.replaceAll(' ','')].join(' ').toLowerCase().includes(search));
+ $('#total').textContent=selected.length+' of '+rows.length+' existing CAD occurrences · Includes left/right and repeat placements';
+ let body=$('tbody');body.replaceChildren();
+ for(const r of selected){
+   let tr=body.insertRow();
+   for(let k of ['key','module','name','row','part_number','state'])tr.insertCell().textContent=r[k];
+   let td=tr.insertCell();
+   if(r.groups.length){let b=document.createElement('button');b.textContent='View '+r.key;b.onclick=()=>{show(r.groups[0],r.key);window.scrollTo(0,0)};td.appendChild(b)}
+ }
+}
+for(const el of ['#search','#state','#module'])$(el).oninput=filter;filter();
+let gl=canvas.getContext('webgl',{antialias:true,alpha:true,preserveDrawingBuffer:true});
+let objects=[],generation=0,az,el,zoom=1,program;
+const U=k=>gl.getUniformLocation(program,k);
+function init(){
+ program=gl.createProgram();
+ function shader(type,source){let s=gl.createShader(type);gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));gl.attachShader(program,s)}
+ shader(gl.VERTEX_SHADER,'attribute vec3 p,n;uniform vec3 right,up,eye,offset;uniform vec2 scale;uniform float depth;varying vec3 viewN;void main(){vec3 q=p+offset;gl_Position=vec4(dot(q,right)*scale.x,dot(q,up)*scale.y,-dot(q,eye)*depth,1.);viewN=vec3(dot(n,right),dot(n,up),dot(n,eye));}');
+ shader(gl.FRAGMENT_SHADER,'precision highp float;varying vec3 viewN;uniform vec3 tint;void main(){vec3 v=normalize(viewN);float d=max(0.,dot(v,normalize(vec3(-.55,.83,.64))));vec3 r=reflect(vec3(0.,0.,-1.),v);float s=pow(max(0.,dot(r,normalize(vec3(-.32,.72,.68)))),16.)+.6*pow(max(0.,dot(r,normalize(vec3(.82,.5,-.3)))),9.);float rim=pow(max(0.,1.-abs(v.z)),3.);vec3 c=tint*(.51+.62*d+.18*v.y)+.27*s+.16*rim+.08*max(0.,v.x);gl_FragColor=vec4(c,1.);}');
+ gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error('WebGL link failed');gl.useProgram(program);
+ gl.enable(gl.DEPTH_TEST);gl.clearColor(0,0,0,0)
+}
+async function decode(m){
+ const input=Uint8Array.from(atob(buffers[m.mesh]),c=>c.charCodeAt(0));
+ const stream=new Blob([input]).stream().pipeThrough(new DecompressionStream('deflate'));
+ let bytes=await new Response(stream).arrayBuffer(),v=new Float32Array(bytes,0,m.count*3),f=new Uint32Array(bytes,m.count*12);
+ let data=new Float32Array(f.length*6),avg=new Float32Array(v.length),lo=[Infinity,Infinity,Infinity],hi=lo.map(x=>-x);
+ for(let i=0;i<f.length;i+=3){
+  let a=f[i]*3,b=f[i+1]*3,c=f[i+2]*3;
+  let x=v[b]-v[a],y=v[b+1]-v[a+1],z=v[b+2]-v[a+2],u=v[c]-v[a],w=v[c+1]-v[a+1],t=v[c+2]-v[a+2];
+  let n=[y*t-z*w,z*u-x*t,x*w-y*u],d=Math.hypot(...n)||1;
+  for(let j=i;j<i+3;j++)for(let k=0;k<3;k++){
+    let l=f[j]*3+k,p=v[l];data[j*6+k]=p;data[j*6+k+3]=n[k]/d;avg[l]+=n[k]/d;
+    lo[k]=Math.min(lo[k],p);hi[k]=Math.max(hi[k],p)
+  }
+ }
+ for(let j=0;j<f.length;j++){
+  let a=f[j]*3,b=j*6+3,d=Math.hypot(avg[a],avg[a+1],avg[a+2]);
+  if(d && (avg[a]*data[b]+avg[a+1]*data[b+1]+avg[a+2]*data[b+2])>.977*d)for(let k=0;k<3;k++)data[b+k]=avg[a+k]/d
+ }
+ return {m,lo,hi,data,n:f.length,coords:v}
+}
+function draw(){
+ if(!objects.length)return;
+ let d=Math.min(devicePixelRatio||1,2),w=Math.round(canvas.clientWidth*d),h=Math.round(canvas.clientHeight*d);
+ if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+ gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ let a=Math.cos(az),b=Math.sin(az),c=Math.cos(el),s=Math.sin(el);
+ let dirs=[[a,b,0],[-b*s,a*s,c],[b*c,-a*c,s]];
+ for(let [j,key] of ['right','up','eye'].entries())gl.uniform3fv(U(key),dirs[j]);
+ let active=objects.filter(o=>!part.value||o.m.key===part.value),factor=active.length===1?0:explode.value/100;
+ let lo=[Infinity,Infinity,Infinity],hi=lo.map(x=>-x);
+ for(const o of active){
+  o.shift=o.m.offset.map(x=>x*factor);
+  for(let i=0;i<3;i++){
+   const [u,v,w]=dirs[i],vs=o.coords,ofs=o.shift[0]*u+o.shift[1]*v+o.shift[2]*w;
+   let mn=Infinity,mx=-Infinity;
+   for(let j=0;j<vs.length;j+=3){let p=u*vs[j]+v*vs[j+1]+w*vs[j+2];mn=Math.min(mn,p);mx=Math.max(mx,p)}
+   lo[i]=Math.min(lo[i],mn+ofs);hi[i]=Math.max(hi[i],mx+ofs)
+  }
+ }
+ let mid=dirs.map((_,i)=>dirs.reduce((sum,dir,j)=>sum+dir[i]*(hi[j]+lo[j])/2,0));
+ let scale=1.82*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
+ gl.uniform2f(U('scale'),scale/w,scale/h);gl.uniform1f(U('depth'),1.8/(hi[2]-lo[2]+1));
+ for(const o of active){
+  gl.bindBuffer(gl.ARRAY_BUFFER,o.buffer);
+  for(const [i,name] of ['p','n'].entries()){const k=gl.getAttribLocation(program,name);gl.enableVertexAttribArray(k);gl.vertexAttribPointer(k,3,gl.FLOAT,false,24,i*12)}
+  gl.uniform3fv(U('offset'),o.shift.map((x,i)=>x-mid[i]));
+  gl.uniform3fv(U('tint'),[1,3,5].map(i=>parseInt(o.m.color.slice(i,i+2),16)/255));
+  gl.drawArrays(gl.TRIANGLES,0,o.n)
+ }
+ explode.disabled=active.length<2;
+ $('#readout').textContent=active.length===1?active[0].m.key+' · '+active[0].m.size.map(x=>+x.toFixed(2)).join(' × ')+' mm':active.length+' solids · '+Math.round(zoom*100)+'%';
+}
+function view([x,y,z]){az=Math.atan2(x,-y);el=Math.atan2(z,Math.hypot(x,y));zoom=1;draw()}
+function reset(){view(groups[group.value].view)}
+function failed(e){$('#wait').hidden=true;canvas.style.display='none';$('#backup').hidden=false;$('#error').textContent='3D unavailable. The overview and CAD downloads are available. '+e.message}
+async function show(k,id=''){
+ const request=++generation,g=groups[k];group.value=k;part.replaceChildren();
+ option(part,'All parts · '+g.members.length,'');for(const m of g.members)option(part,m.key+'   '+m.name,m.key);
+ part.value=g.members.some(m=>m.key===id)?id:'';explode.value=0;
+ $('#title').textContent=g.title;$('#note').textContent=g.note;
+ $('#step').href=k+'/'+k+'.step';$('#native').href=k+'/'+k+'.FCStd';$('#check').href=k+'/check.json';
+ $('#wait').hidden=false;
+ if(!gl){failed(Error('WebGL required.'));return}
+ try{
+  if(!program)init();
+  let next=await Promise.all(g.members.map(decode));if(request!==generation)return;
+  for(const o of objects)gl.deleteBuffer(o.buffer);
+  objects=next;
+  for(const o of objects){
+    o.buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,o.buffer);gl.bufferData(gl.ARRAY_BUFFER,o.data,gl.STATIC_DRAW);
+    delete o.data
+  }
+  $('#wait').hidden=true;reset()
+ }catch(e){failed(e)}
+}
+$('#built').onclick=()=>show('Vehicle');$('#bare').onclick=()=>show('Body');
+group.onchange=()=>show(group.value);part.onchange=reset;explode.oninput=draw;
+$('#top').onclick=()=>view([0,-.00001,1]);$('#bottom').onclick=()=>view([0,-.00001,-1]);
+$('#flip').onclick=()=>{az+=Math.PI;el=-el;draw()};
+$('#reset').onclick=canvas.ondblclick=()=>{explode.value=0;reset()};
+function orbit(x,y){az+=x;el=Math.min(Math.PI/2,Math.max(-Math.PI/2,el+y));draw()}
+function magnify(f){zoom=Math.min(12,Math.max(.25,zoom*f));draw()}
+$('#plus').onclick=()=>magnify(1.25);$('#minus').onclick=()=>magnify(.8);
+let prev;canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);prev=[e.clientX,e.clientY]};
+canvas.onpointermove=e=>{if(prev&&canvas.hasPointerCapture(e.pointerId)){orbit((prev[0]-e.clientX)*.009,(e.clientY-prev[1])*.009);prev=[e.clientX,e.clientY]}};
+canvas.onlostpointercapture=()=>prev=null;canvas.onwheel=e=>{e.preventDefault();magnify(Math.exp(-.001*e.deltaY))};
+canvas.onkeydown=e=>{const dir={ArrowLeft:[-.1,0],ArrowRight:[.1,0],ArrowUp:[0,.1],ArrowDown:[0,-.1]}[e.key];if(dir){e.preventDefault();orbit(...dir)}else if(e.key==='+'||e.key==='=')magnify(1.2);else if(e.key==='-')magnify(1/1.2);else if(e.key==='Home')reset()};
+
+window.onresize=draw;
+let start=location.hash.slice(1).split('/');
+show(groups[start[0]]?start[0]:'Vehicle',start[1])
+</script></html>

@@ -1,0 +1,243 @@
+{
+  "parts": [
+    {
+      "key": "F01",
+      "group": "Front",
+      "row": "P291-04",
+      "name": "Front pan and raised rack shelf",
+      "size_mm": [
+        977.93,
+        1062.0,
+        166.866
+      ],
+      "volume_mm3": 1168976.079
+    },
+    {
+      "key": "F02",
+      "group": "Front",
+      "row": "S24",
+      "name": "Spare wheel hold-down bridge",
+      "size_mm": [
+        32.0,
+        100.0,
+        25.75
+      ],
+      "volume_mm3": 13218.311
+    },
+    {
+      "key": "F02N",
+      "group": "Front",
+      "row": "S24",
+      "name": "Captive hex nut",
+      "size_mm": [
+        17.0,
+        19.63,
+        8.0
+      ],
+      "volume_mm3": 1514.61
+    },
+    {
+      "key": "F08R",
+      "group": "Front",
+      "row": "P291-10",
+      "name": "A-arm front reinforcement R",
+      "size_mm": [
+        98.032,
+        129.828,
+        22.6
+      ],
+      "volume_mm3": 36686.385
+    },
+    {
+      "key": "F09R",
+      "group": "Front",
+      "row": "P291-43",
+      "name": "Cross-tube mounting saddle R",
+      "size_mm": [
+        90.0,
+        106.0,
+        18.0
+      ],
+      "volume_mm3": 19300.522
+    },
+    {
+      "key": "F10R",
+      "group": "Front",
+      "row": "P291-06",
+      "name": "Cross-tube seat insert R",
+      "size_mm": [
+        33.0,
+        33.0,
+        22.6
+      ],
+      "volume_mm3": 8830.411
+    },
+    {
+      "key": "F08L",
+      "group": "Front",
+      "row": "P291-10",
+      "name": "A-arm front reinforcement L",
+      "size_mm": [
+        98.032,
+        129.828,
+        22.6
+      ],
+      "volume_mm3": 36686.385
+    },
+    {
+      "key": "F09L",
+      "group": "Front",
+      "row": "P291-40",
+      "name": "Cross-tube mounting saddle L",
+      "size_mm": [
+        90.0,
+        106.0,
+        18.0
+      ],
+      "volume_mm3": 19300.522
+    },
+    {
+      "key": "F10L",
+      "group": "Front",
+      "row": "P291-06",
+      "name": "Cross-tube seat insert L",
+      "size_mm": [
+        33.0,
+        33.0,
+        22.6
+      ],
+      "volume_mm3": 8830.411
+    },
+    {
+      "key": "F11",
+      "group": "Front",
+      "row": "P292-07",
+      "name": "Tow lug saddle",
+      "size_mm": [
+        112.0,
+        70.5,
+        24.0
+      ],
+      "volume_mm3": 29314.009
+    },
+    {
+      "key": "F12",
+      "group": "Front",
+      "row": "P291-13",
+      "name": "Front towing lug",
+      "size_mm": [
+        93.38,
+        5.0,
+        128.5
+      ],
+      "volume_mm3": 36241.282
+    },
+    {
+      "key": "F03",
+      "group": "Front",
+      "row": "P297-07",
+      "name": "Front closing panel",
+      "size_mm": [
+        132.377,
+        1277.0,
+        297.2
+      ],
+      "volume_mm3": 488108.328
+    },
+    {
+      "key": "F04",
+      "group": "Front",
+      "row": "P297-16",
+      "name": "Strut bulkhead and top return",
+      "size_mm": [
+        99.747,
+        774.0,
+        390.085
+      ],
+      "volume_mm3": 423336.305
+    },
+    {
+      "key": "F05R",
+      "group": "Front",
+      "row": "P297-06",
+      "name": "Front wheelhouse R",
+      "size_mm": [
+        852.158,
+        217.0,
+        539.502
+      ],
+      "volume_mm3": 719109.65
+    },
+    {
+      "key": "F06R",
+      "group": "Front",
+      "row": "P297-06",
+      "name": "Upper strut seat R",
+      "size_mm": [
+        216.0,
+        180.0,
+        82.25
+      ],
+      "volume_mm3": 155176.581
+    },
+    {
+      "key": "F07R",
+      "group": "Front",
+      "row": "P297-27",
+      "name": "Headlamp pocket R",
+      "size_mm": [
+        219.06,
+        244.6,
+        195.6
+      ],
+      "volume_mm3": 151615.503
+    },
+    {
+      "key": "F05L",
+      "group": "Front",
+      "row": "P297-05",
+      "name": "Front wheelhouse L",
+      "size_mm": [
+        852.158,
+        217.0,
+        539.502
+      ],
+      "volume_mm3": 719109.65
+    },
+    {
+      "key": "F06L",
+      "group": "Front",
+      "row": "P297-05",
+      "name": "Upper strut seat L",
+      "size_mm": [
+        216.0,
+        180.0,
+        82.25
+      ],
+      "volume_mm3": 155176.581
+    },
+    {
+      "key": "F07L",
+      "group": "Front",
+      "row": "P297-24",
+      "name": "Headlamp pocket L",
+      "size_mm": [
+        219.06,
+        244.6,
+        195.6
+      ],
+      "volume_mm3": 151615.503
+    }
+  ],
+  "checks": {
+    "nose_row_openings": 9,
+    "arm_pattern_mm": [
+      77,
+      62
+    ],
+    "lamp_inner_span_mm": 776,
+    "cross_tube_span_mm": 726,
+    "bulkhead_base_x_mm": -533,
+    "note": "Does not include moving lamps or front wings."
+  }
+}

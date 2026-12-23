@@ -1,0 +1,31 @@
+{
+  "parts": [
+    {
+      "key": "F11",
+      "group": "TowMount",
+      "row": "P292-07",
+      "name": "Tow lug saddle",
+      "size_mm": [
+        112.0,
+        70.5,
+        24.0
+      ],
+      "volume_mm3": 29314.009
+    },
+    {
+      "key": "F12",
+      "group": "TowMount",
+      "row": "P291-13",
+      "name": "Front towing lug",
+      "size_mm": [
+        93.38,
+        5.0,
+        128.5
+      ],
+      "volume_mm3": 36241.282
+    }
+  ],
+  "checks": {
+    "position": "Saddle inferred from PET 801-05 item 21. No verification of welds."
+  }
+}

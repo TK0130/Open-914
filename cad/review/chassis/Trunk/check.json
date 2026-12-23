@@ -1,0 +1,53 @@
+{
+  "parts": [
+    {
+      "key": "R04",
+      "group": "Trunk",
+      "row": "P301-09",
+      "name": "Rear cross panel and lamp apertures",
+      "size_mm": [
+        74.006,
+        1443.687,
+        367.2
+      ],
+      "volume_mm3": 642335.385
+    },
+    {
+      "key": "R02",
+      "group": "Trunk",
+      "row": "P294-49",
+      "name": "US rear luggage floor",
+      "size_mm": [
+        778.0,
+        1410.0,
+        133.7
+      ],
+      "volume_mm3": 1192849.063
+    },
+    {
+      "key": "R03",
+      "group": "Trunk",
+      "row": "P294-49",
+      "name": "Forward trunk closing wall",
+      "size_mm": [
+        62.763,
+        902.0,
+        170.385
+      ],
+      "volume_mm3": 210269.459
+    }
+  ],
+  "checks": {
+    "rear_land_stations_mm": [
+      204,
+      377
+    ],
+    "lamp_window_mm": [
+      246.6,
+      103.6
+    ],
+    "lock_bore_mm": 32.5,
+    "bumper_centers_mm": 1222,
+    "return_depth_mm": 9
+  }
+}

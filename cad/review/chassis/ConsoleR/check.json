@@ -1,0 +1,38 @@
+{
+  "parts": [
+    {
+      "key": "R07R",
+      "group": "ConsoleR",
+      "row": "P294-19",
+      "name": "Inner trailing-arm console R",
+      "size_mm": [
+        141.795,
+        115.95,
+        215.478
+      ],
+      "volume_mm3": 154323.679
+    },
+    {
+      "key": "R08R",
+      "group": "ConsoleR",
+      "row": "P294-19",
+      "name": "Outer console mounting pad R",
+      "size_mm": [
+        118.9,
+        102.1,
+        65.1
+      ],
+      "volume_mm3": 48839.323
+    }
+  ],
+  "checks": {
+    "pivot_bore_mm": 15.2,
+    "pilot_mm": 8.5,
+    "projected_pattern_mm": [
+      52,
+      26
+    ],
+    "pivot_axis": "Y",
+    "source": "PP318 and PP318IR / IL. Nominal carrier gap only."
+  }
+}

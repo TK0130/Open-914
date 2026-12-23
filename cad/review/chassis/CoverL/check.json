@@ -1,0 +1,19 @@
+{
+  "parts": [
+    {
+      "key": "E07L",
+      "group": "CoverL",
+      "row": "P302-16",
+      "name": "Pop-up headlamp cover L",
+      "size_mm": [
+        215.0,
+        288.0,
+        81.733
+      ],
+      "volume_mm3": 84335.811
+    }
+  ],
+  "checks": {
+    "pose": "Closed. Side mounts provisional."
+  }
+}

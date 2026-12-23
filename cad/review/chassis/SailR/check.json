@@ -1,0 +1,44 @@
+{
+  "parts": [
+    {
+      "key": "G40R",
+      "group": "SailR",
+      "row": "P366-18",
+      "name": "Textured sail facing R",
+      "size_mm": [
+        675.0,
+        116.357,
+        403.017
+      ],
+      "volume_mm3": 126934.17
+    },
+    {
+      "key": "G41R",
+      "group": "SailR",
+      "row": "P364-18",
+      "name": "Curved sail moulding R",
+      "size_mm": [
+        262.259,
+        115.337,
+        386.844
+      ],
+      "volume_mm3": 31540.673
+    },
+    {
+      "key": "G42R",
+      "group": "SailR",
+      "row": "P364-51",
+      "name": "Sail base moulding R",
+      "size_mm": [
+        621.0,
+        6.436,
+        10.549
+      ],
+      "volume_mm3": 16326.257
+    }
+  ],
+  "checks": {
+    "inclination_deg": 16,
+    "option": "Bright trim with dark facing. Material grain omitted."
+  }
+}

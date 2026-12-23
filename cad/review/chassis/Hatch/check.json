@@ -1,0 +1,57 @@
+{
+  "parts": [
+    {
+      "key": "B13",
+      "group": "Hatch",
+      "row": "P317-03",
+      "name": "Engine compartment lid",
+      "size_mm": [
+        528.5,
+        1154.0,
+        17.0
+      ],
+      "volume_mm3": 686951.998
+    },
+    {
+      "key": "B15",
+      "group": "Hatch",
+      "row": "P317-10",
+      "name": "Grille leading edge strip",
+      "size_mm": [
+        11.994,
+        1138.0,
+        3.8
+      ],
+      "volume_mm3": 24678.464
+    },
+    {
+      "key": "B21R",
+      "group": "Hatch",
+      "row": "P317-59",
+      "name": "Lid hinge leaf R",
+      "size_mm": [
+        108.0,
+        48.0,
+        29.0
+      ],
+      "volume_mm3": 18110.406
+    },
+    {
+      "key": "B21L",
+      "group": "Hatch",
+      "row": "P317-56",
+      "name": "Lid hinge leaf L",
+      "size_mm": [
+        108.0,
+        48.0,
+        29.0
+      ],
+      "volume_mm3": 18110.406
+    }
+  ],
+  "checks": {
+    "hinge_slots_mm": 47,
+    "vent_bays": 5,
+    "underframe": "Slotted underside estimated from replacement and stripped parts"
+  }
+}

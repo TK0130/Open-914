@@ -1,0 +1,180 @@
+{
+  "parts": [
+    {
+      "key": "G21L",
+      "group": "RegulatorL",
+      "row": "P329-06",
+      "name": "Winder mounting bridge L",
+      "size_mm": [
+        178.026,
+        16.0,
+        100.026
+      ],
+      "volume_mm3": 36419.738
+    },
+    {
+      "key": "G22L",
+      "group": "RegulatorL",
+      "row": "P329-06",
+      "name": "Pierced toothed sector L",
+      "size_mm": [
+        125.996,
+        4.0,
+        147.175
+      ],
+      "volume_mm3": 30797.081
+    },
+    {
+      "key": "G23L",
+      "group": "RegulatorL",
+      "row": "P329-06",
+      "name": "Long lift arm L",
+      "size_mm": [
+        528.014,
+        3.0,
+        104.014
+      ],
+      "volume_mm3": 42946.271
+    },
+    {
+      "key": "G24L",
+      "group": "RegulatorL",
+      "row": "P329-06",
+      "name": "Cross arm L",
+      "size_mm": [
+        324.021,
+        3.0,
+        100.021
+      ],
+      "volume_mm3": 22733.648
+    },
+    {
+      "key": "G25L",
+      "group": "RegulatorL",
+      "row": "P329-06",
+      "name": "Cross pivot L",
+      "size_mm": [
+        20.0,
+        15.0,
+        20.0
+      ],
+      "volume_mm3": 2186.339
+    },
+    {
+      "key": "G26L",
+      "group": "RegulatorL",
+      "row": "P329-06",
+      "name": "Sector pivot L",
+      "size_mm": [
+        43.875,
+        37.0,
+        42.15
+      ],
+      "volume_mm3": 11494.958
+    },
+    {
+      "key": "G27L",
+      "group": "RegulatorL",
+      "row": "P329-06",
+      "name": "Crank spindle and drive boss L",
+      "size_mm": [
+        28.0,
+        57.0,
+        28.0
+      ],
+      "volume_mm3": 11331.814
+    },
+    {
+      "key": "G28L",
+      "group": "RegulatorL",
+      "row": "P329-06",
+      "name": "Forward sash roller L",
+      "size_mm": [
+        22.0,
+        29.0,
+        22.0
+      ],
+      "volume_mm3": 4614.093
+    },
+    {
+      "key": "G29L",
+      "group": "RegulatorL",
+      "row": "P329-06",
+      "name": "Rear sash roller L",
+      "size_mm": [
+        22.0,
+        33.0,
+        22.0
+      ],
+      "volume_mm3": 4928.252
+    },
+    {
+      "key": "G30L",
+      "group": "RegulatorL",
+      "row": "P329-06",
+      "name": "Guide roller L",
+      "size_mm": [
+        22.0,
+        29.0,
+        22.0
+      ],
+      "volume_mm3": 4614.093
+    },
+    {
+      "key": "G31L",
+      "group": "RegulatorL",
+      "row": "P329-08",
+      "name": "Fixed roller track L",
+      "size_mm": [
+        195.0,
+        22.5,
+        26.0
+      ],
+      "volume_mm3": 24711.064
+    },
+    {
+      "key": "G32L",
+      "group": "RegulatorL",
+      "row": "P335-17",
+      "name": "Glass clamp and sash rail L",
+      "size_mm": [
+        553.0,
+        51.056,
+        58.637
+      ],
+      "volume_mm3": 179297.036
+    },
+    {
+      "key": "G33L",
+      "group": "RegulatorL",
+      "row": "P329-19",
+      "name": "Window crank L",
+      "size_mm": [
+        66.0,
+        48.0,
+        104.0
+      ],
+      "volume_mm3": 35977.706
+    },
+    {
+      "key": "G34L",
+      "group": "RegulatorL",
+      "row": "P329-23",
+      "name": "Crank escutcheon L",
+      "size_mm": [
+        46.0,
+        6.0,
+        46.0
+      ],
+      "volume_mm3": 3750.788
+    }
+  ],
+  "checks": {
+    "pose": "Raised",
+    "tooth_count_study": 31,
+    "coil_turns_study": 4,
+    "scissor_span": 500,
+    "rise": 76,
+    "caution": "The spring is attached to the hub for illustration only. Pinion teeth, travel stops and preload unresolved."
+  }
+}

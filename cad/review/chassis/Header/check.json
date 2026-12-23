@@ -1,0 +1,19 @@
+{
+  "parts": [
+    {
+      "key": "G38",
+      "group": "Header",
+      "row": "P368-38",
+      "name": "Windshield frame top seal",
+      "size_mm": [
+        36.921,
+        1183.0,
+        28.067
+      ],
+      "volume_mm3": 98677.012
+    }
+  ],
+  "checks": {
+    "bulb_height_mm": 9
+  }
+}

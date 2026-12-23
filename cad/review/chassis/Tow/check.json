@@ -1,0 +1,24 @@
+{
+  "parts": [
+    {
+      "key": "F12",
+      "group": "Tow",
+      "row": "P291-13",
+      "name": "Front towing lug",
+      "size_mm": [
+        93.38,
+        128.5,
+        5.0
+      ],
+      "volume_mm3": 36241.282
+    }
+  ],
+  "checks": {
+    "opening_mm": [
+      40,
+      31.2
+    ],
+    "bore_spacing_mm": 64.5,
+    "plate_mm": 5
+  }
+}

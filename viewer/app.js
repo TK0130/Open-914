@@ -29,6 +29,8 @@ const glass=o=>/^(G01|G07|G1[01][LR])$/.test(o.key);
 const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
  'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
 const bumperKeys=new Set(['B01','B02','B03L','B03R','B04L','B04R','B09']);
+const windshieldKeys=new Set('G01 G02 G03L G03R G04 G05L G05R G06'.split(' '));
+const screenFit=new Set([...windshieldKeys,...'U01 U03 U04 G38 G45L G45R E10 E11'.split(' ')]);
 const roofKeys=new Set('E10 E11 E12L E12R E13L E13R E14L E14R G39'.split(' '));
 const fittedRoof=new Set([...roofKeys,...'U03 U04 U07 U08 U09 U10 U12L U12R U13L U13R U17L U17R G01 G02 G03L G03R G04 G05L G05R G06 G07 G08 G10L G10R G11L G11R G12L G12R G13L G13R G14L G14R G37L G37R G38 G40L G40R G41L G41R G42L G42R G43 G44 G45L G45R'.split(' ')]);
 const trunkKeys=new Set('E02L E02R E08 E09 R04 L19L L19R L20L L20R L21L L21R B05 B06 B07L B07R B08 B10 B13 B14 B15 B16L B16R B17L B17R B18L B18R'.split(' '));
@@ -41,6 +43,8 @@ for(const label of categories){
 const matches=o=>!category.value||o.category===category.value;
 const views={
  service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
+ windshield:['Windshield and trim',o=>windshieldKeys.has(o.key),'Orbit to compare the wrap at the cowl and header. Select the glass to see the surface without transparency.'],
+ glassfit:['Installed windshield',o=>screenFit.has(o.key),'Inspect the lower bow above the wipers and the transitions into both pillars. The bond depth and rake still need measurement.'],
  driver:['Driver seat',o=>o.group==='Seats'&&o.key.endsWith('L'),'Scan-based reconstruction. Explode to separate the bucket, bolsters, headrest and pleated inserts.'],
  interior:['Open cabin',o=>o.base&&!roofKeys.has(o.key)&&!glass(o)&&!brakes(o)&&o.group!=='Road wheels','Both seats shown with the removable roof and glass lifted out. Rails and catches are omitted.'],
  wheel:['Front wheel and hub',o=>o.group==='Road wheels'&&o.key.endsWith('FL')||brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'Explode to inspect the steel rim, tire, four bolts, rotor and bearings.'],
@@ -84,13 +88,21 @@ function init(){
  uniform mat3 rot;uniform vec3 off,sc;uniform vec2 pan;out vec3 world,n;
  void main(){world=rot*(p+off);n=rot*normal;gl_Position=vec4(world*sc+vec3(pan,0.),1.);}`],
  [gl.FRAGMENT_SHADER,`#version 300 es
- precision highp float;in vec3 n,world;out vec4 frag;uniform vec3 color;uniform bool picking,chrome,topFinish,glazing,amber;
+ precision highp float;in vec3 n,world;out vec4 frag;uniform vec3 color;uniform bool picking,chrome,topFinish,glazing,amber,screenStudy,installed;
  void main(){if(picking){frag=vec4(color,1.);return;}
  vec3 face=normalize(cross(dFdx(world),dFdy(world)));vec3 v=normalize(n);
  if(dot(face,v)<0.)v=-v;float cosine=dot(face,v);v=normalize(mix(face,v,smoothstep(.94,.999,cosine)));if(v.z<0.)v=-v;
  vec3 r=reflect(vec3(0.,0.,-1.),v);
  float diffuse=.52+.52*max(0.,dot(normalize(vec3(-.5,.65,.7)),v))+.12*v.y;
  float high=.27*pow(max(0.,dot(r,normalize(vec3(-.4,.66,.67)))),20.)+.17*pow(max(0.,dot(r,normalize(vec3(.74,.48,-.25)))),12.);
+ if(screenStudy){
+   // A reflected softbox makes changes of surface normal legible while orbiting.
+   float t=r.x+.42*r.y+(installed?.31:.13);
+   float strip=exp(-pow(abs(20.*t),2.));
+   vec3 sky=mix(vec3(.07,.21,.29),vec3(.30,.53,.62),smoothstep(-.28,.16,t));
+   frag=vec4(sky+.32*strip+.35*high,glazing?.56:1.);
+   return;
+ }
  if(glazing){
    float edge=pow(1.-abs(v.z),3.);
    frag=vec4(mix(color,vec3(.83,.93,.97),.22)+vec3(high*.7),.155+.21*edge);
@@ -174,9 +186,10 @@ function draw(at=null){
  if(detail)mid=[-1128,-733,445];
  const size=detail?zoom*Math.min(w/655,h/445):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
  gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,detail?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
- gl.uniform1i(U('picking'),!!at);
+ gl.uniform1i(U('picking'),!!at);gl.uniform1i(U('installed'),G.value==='glassfit');
  const panes=[];
  function paint(o,transparent){
+ gl.uniform1i(U('screenStudy'),o.key==='G01'&&(G.value==='windshield'||G.value==='glassfit'));
  gl.uniform1i(U('glazing'),transparent);gl.uniform1i(U('amber'),o.key.startsWith('L15'));
  gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
  gl.uniform1i(U('topFinish'),o.key==='E10');
@@ -251,7 +264,9 @@ async function show(){
 }
 function change(){
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
- if(G.value==='driver')pose(-.98,.36);
+ if(G.value==='windshield')pose(-.93,.47);
+ else if(G.value==='glassfit')pose(-.25,.73);
+ else if(G.value==='driver')pose(-.98,.36);
  else if(G.value==='interior')pose(-.23,.97);
  else if(G.value==='wheel')pose(-.48,.22);
  else if(G.value==='signal')pose(-.26,.46);

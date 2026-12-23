@@ -150,14 +150,14 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P334-02 | 914 542 023 10 | [G10L Fixed triangle L · 805-00/1, clear](../cad/glazing.step) | Study |
 | P334-07 | 914 542 024 10 | [G10R Fixed triangle R · 805-00/1, clear](../cad/glazing.step) | Study |
 | P334-12 | PCG 542 017 10 | [G13L Divider end cap L · 805-00/2  /  G13R Divider end cap R · 805-00/2](../cad/glazing.step) | Study |
-| P334-27 | 914 541 101 10 | [G01 Clear laminated windshield · 805-00/8, GA and EC occurrence P334-30](../cad/glazing.step) | Study |
-| P334-30 |  | [G01 Clear laminated windshield · 805-00/8, GA and EC occurrence P334-30](../cad/glazing.step) | Study |
-| P334-43 | 914 541 213 11 | [G03L Windshield upper reveal L · 805-00/9](../cad/glazing.step) | Study |
-| P334-47 | 914 541 214 11 | [G03R Windshield upper reveal R · 805-00/9](../cad/glazing.step) | Study |
-| P334-49 | 914 541 215 10 | [G04 Windshield lower reveal · 805-00/10](../cad/glazing.step) | Study |
-| P334-54 | 914 541 217 11 | [G05L Lower reveal joint L · 805-00/11  /  G05R Lower reveal joint R · 805-00/11](../cad/glazing.step) | Study |
-| P334-58 | 914 541 219 11 | [G06 Upper reveal joint · 805-00/12](../cad/glazing.step) | Study |
-| P334-59 | 477 898 011 A | [G02 Windshield bonding bead · 805-00, seal set bead only](../cad/glazing.step) | Study |
+| P334-27 | 914 541 101 10 | [G01 clear laminated windshield. Variable crown and rounded corners from photo study. Unmeasured.](../cad/windshield/Windshield.step) | Study |
+| P334-30 |  | [G01 shared windshield envelope only. Variant and optical properties unverified.](../cad/windshield/Windshield.step) | Study |
+| P334-43 | 914 541 213 11 | [G03L left upper and pillar moulding follows the revised windshield. Clip fit unknown.](../cad/windshield/Windshield.step) | Study |
+| P334-47 | 914 541 214 11 | [G03R right upper and pillar moulding follows the revised windshield. Clip fit unknown.](../cad/windshield/Windshield.step) | Study |
+| P334-49 | 914 541 215 10 | [G04 lower moulding follows the revised windshield bow. Cross-section estimated.](../cad/windshield/Windshield.step) | Study |
+| P334-54 | 914 541 217 11 | [G05L and G05R lower joint sleeves. Cross-section and retention unverified.](../cad/windshield/Windshield.step) | Study |
+| P334-58 | 914 541 219 11 | [G06 upper centre joint sleeve. Cross-section and retention unverified.](../cad/windshield/Windshield.step) | Study |
+| P334-59 | 477 898 011 A | [G02 provisional bonding envelope to the existing U04 bed. The actual sealing kit is incomplete.](../cad/windshield/Windshield.step) | Study |
 | P334-62 |  | [G08 Backlight bonding bead · 805-00, repair kit bead only](../cad/glazing.step) | Study |
 | P335-06 | 914 545 103 10 | [G07 Clear rear window · 805-00/14, unheated](../cad/glazing.step) | Study |
 | P335-11 | 914 541 907 10 | [G09L Rear setting block L · 805-00/15  /  G09R Rear setting block R · 805-00/15](../cad/glazing.step) | Study |

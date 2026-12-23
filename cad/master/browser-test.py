@@ -13,13 +13,16 @@ test = """<script>
  const xy=canvas.getBoundingClientRect(),pt={clientX:xy.left+xy.width*.5,clientY:xy.top+xy.height*.5};
  const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===430,'hide');
  $('restore').click();await wait();check(active.length===431,'restore');
- for(const [key,n] of Object.entries({signal:1,wheel:49,driver:6,running:118,interior:298,allbrakes:90,targa:9,roofunder:9,roofline:54,trunk:26,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:301,front:42,rear:3,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
+ for(const [key,n] of Object.entries({windshield:8,glassfit:16,signal:1,wheel:49,driver:6,running:118,interior:298,allbrakes:90,targa:9,roofunder:9,roofline:54,trunk:26,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:301,front:42,rear:3,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
  G.value=key;change();await wait();check(active.length===n,key+active.length);if(key==='nose'){$('face').click();check(Math.abs(az+pi/2)<1e-6,'front view')}
  }
  G.value='signal';change();await wait();
  const rect=canvas.getBoundingClientRect(),center={clientX:rect.left+rect.width/2,clientY:rect.top+rect.height/2};
  hover(center);check(!tip.hidden&&tip.textContent.includes('914 631 934 11')&&tip.textContent.includes('Domed'),'lens tooltip');
  check(hitValid&&draw(center)===active[0],'cached id');canvas.onpointerleave();check(tip.hidden,'leave');
+ G.value='windshield';change();await wait();
+ hover(center);check(!tip.hidden&&tip.textContent.includes('914 541 101 10'),'windshield tooltip');
+ check(active.every(o=>o.category==='image reference CAD'),'glass evidence');
  G.value='service';change();await wait();check(active.filter(glass).length===6,'glass');
  check(!gl.isEnabled(gl.BLEND)&&gl.getParameter(gl.DEPTH_WRITEMASK),'render state');
  check(category.options.length===7,'six CAD categories plus all');

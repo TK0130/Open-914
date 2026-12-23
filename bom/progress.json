@@ -109,6 +109,46 @@
     "path": "Stock parts/Mechanical/Trunk Roller Bushing/Trunk roller bearing.step",
     "note": "Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using."
   },
+  "P334-27": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G01 clear laminated windshield. Variable crown and rounded corners from photo study. Unmeasured."
+  },
+  "P334-30": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G01 shared windshield envelope only. Variant and optical properties unverified."
+  },
+  "P334-43": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G03L left upper and pillar moulding follows the revised windshield. Clip fit unknown."
+  },
+  "P334-47": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G03R right upper and pillar moulding follows the revised windshield. Clip fit unknown."
+  },
+  "P334-49": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G04 lower moulding follows the revised windshield bow. Cross-section estimated."
+  },
+  "P334-54": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G05L and G05R lower joint sleeves. Cross-section and retention unverified."
+  },
+  "P334-58": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G06 upper centre joint sleeve. Cross-section and retention unverified."
+  },
+  "P334-59": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G02 provisional bonding envelope to the existing U04 bed. The actual sealing kit is incomplete."
+  },
   "P350-23": {
     "state": "Study",
     "path": "cad/fitments/Bucket.step",

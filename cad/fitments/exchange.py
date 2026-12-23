@@ -3,9 +3,10 @@ from pathlib import Path
 import json,sys
 here=Path(__file__).resolve().parent
 build=here.parents[1]/'build'
+glass_keys={'G01','G02','G03L','G03R','G04','G05L','G05R','G06'}
 def check_fit(path,key,a,b,dv,dc):
-    if dv<=.1 and dc<=.001:return False
-    if not key.startswith(('L15','Sport','Rubber','Lug','Cap','Seat','B11')):return False
+    if key not in glass_keys and dv<=.1 and dc<=.001:return False
+    if key not in glass_keys and not key.startswith(('L15','Sport','Rubber','Lug','Cap','Seat','B11')):return False
     assert len(a.Faces)==len(b.Faces) and len(a.Edges)==len(b.Edges),(key,len(a.Faces),len(b.Faces))
     import numpy as np
     def edges(q):
@@ -22,7 +23,7 @@ def check_fit(path,key,a,b,dv,dc):
     assert err<.001
     tag=path.stem+'-'+key
     for label,q in [('source',a),('reopened',b)]:q.exportBrep(str(build/(tag+'-'+label+'.brp')))
-    (build/(tag+'.fit')).write_text(json.dumps(dict(edge_mm=err,original_volume_delta_mm3=dv,original_centroid_delta_mm=dc)))
+    (build/(tag+('.glass' if key in glass_keys else '.fit'))).write_text(json.dumps(dict(edge_mm=err,original_volume_delta_mm3=dv,original_centroid_delta_mm=dc)))
     return True
 if __name__=='__main__':
     sys.path.insert(0,str(here.parent/'rear'))
@@ -35,10 +36,16 @@ if __name__=='__main__':
         assert g.Mass()>0 and err>=0
         return g.Mass(),g.CentreOfMass(),err
     report={}
+    glazing='Windshield' in sys.argv
+    pattern='-*.glass' if glazing else '-*.fit'
     for name in sys.argv[1:]:
-        for src in sorted(build.glob(name+'-*.fit')):
+        for src in sorted(build.glob(name+pattern)):
             tag=src.stem;row=json.loads(src.read_text())
             a,x,_=volume(tag,'-source',measure);b,y,_=volume(tag,'-reopened',measure)
             row.update(volume_mm3=a,adaptive_delta_mm3=abs(a-b),centroid_delta_mm=x.Distance(y))
             print(tag,row,flush=True);report[tag]=row
-    if 'Open914' in sys.argv:(here/'exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if 'Open914' in sys.argv:
+        if glazing:
+            assert set(report)=={doc+'-'+k for doc in ('Windshield','Open914') for k in glass_keys}
+        output=here.parent/'windshield' if glazing else here
+        (output/'exchange.json').write_text(json.dumps(report,indent=2)+'\n')

@@ -171,6 +171,30 @@ products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_by
 assert products[0] == b"Open914"
 assert [p.split(b"  ")[0].decode() for p in products[1:]] == active
 
+windshield = here.parent / "windshield"
+glass_keys = {"G01","G02","G03L","G03R","G04","G05L","G05R","G06"}
+assert glass_keys <= set(active)
+assert features(windshield / "Windshield.FCStd") == {k:"Part::Feature" for k in glass_keys}
+step = (windshield / "Windshield.step").read_bytes()
+for k in glass_keys:
+    assert assigned[k] == ("image reference CAD", "cad/windshield/README.md")
+    assert step.count(("PRODUCT('" + k + "  ").encode()) == 1
+glass_fit = read(windshield / "interference.json")
+assert len(glass_fit) == 76 and all(0 <= v < .01 for v in glass_fit.values())
+assert {"G01 U03","G01 U04","G01 G38","G01 G02","G01 G04"} <= glass_fit.keys()
+glass_checks = read(windshield / "exchange.json")
+assert set(glass_checks) == {doc+"-"+k for doc in ("Windshield","Open914") for k in glass_keys}
+for name, row in glass_checks.items():
+    assert row["adaptive_delta_mm3"] < .1 and row["centroid_delta_mm"] < .001 and row["edge_mm"] < .001, name
+glass_profile = read(windshield / "profile.json")
+previous, revised = glass_profile["before"], glass_profile["after"]
+assert revised["mean_error_px"] < previous["mean_error_px"]
+assert 60 < revised["lower_sweep_to_600_mm"] < 63 and 7 < revised["longitudinal_bow_mm"] < 8
+assert revised["sections"][0]["crown_mm"] > revised["sections"][-1]["crown_mm"] > 10
+depths = glass_profile["bed_to_inner_glass_mm"]
+if depths["cowl"][2] > 20:
+    print(f"Unresolved windshield bed gap at lower centre: {depths['cowl'][2]:.1f} mm. See windshield/README.md.")
+
 fit = here.parent / "fitments"
 for name, count in (("Road", 7), ("Bucket", 6), ("Signals", 2)):
     keys = read(fit / (name + ".json"))
@@ -234,4 +258,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield and {len(tests)} brake interference checks.")

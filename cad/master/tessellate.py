@@ -12,7 +12,7 @@ for i,row in enumerate(parts):
     obj=doc.getObject(row['native'])
     if row['scan']:m=obj.Mesh
     else:
-        fine=row['group'] in ('Front brakes','Rear brakes','Front bearings','Seal38 option','Seal40 option','Rear height option','Stock roller')
+        fine=row['key'].startswith(('G01','G02','G03','G04','G05','G06')) or row['group'] in ('Front brakes','Rear brakes','Front bearings','Seal38 option','Seal40 option','Rear height option','Stock roller')
         m=MeshPart.meshFromShape(Shape=obj.Shape,LinearDeflection=.025 if fine else .20,AngularDeflection=.145 if fine or row['key'].startswith(('E01','E10','E11','E12','E13','E14','G39','E02','E08','E09','B06','B01','B02','B03','B04','B09','SeatBase','SeatHead','SeatWing','SeatBack','Sport','Rubber','L15')) else .235,Relative=False)
     vertices,faces=m.Topology
     v=np.asarray(vertices,dtype='float64');f=np.array(faces,dtype=np.int32)

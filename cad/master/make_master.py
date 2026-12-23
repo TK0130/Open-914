@@ -70,6 +70,9 @@ roof_info=data(cad/'targa/members.json')
 assert set(top)==set(roof_info) and set(top)-set(shapes)=={'E14L','E14R'}
 shapes.update(top)
 shapes.update(load_doc(fits/'Signals.FCStd'))
+windshield=load_doc(cad/'windshield/Windshield.FCStd')
+assert set(windshield)=={'G01','G02','G03L','G03R','G04','G05L','G05R','G06'} <= set(shapes)
+shapes.update(windshield)
 # End the covers just ahead of the rear wheel cutouts. Keep the historical
 # originals in Vehicle.FCStd and leave all suspension pickups untouched.
 for hand in 'LR':

@@ -124,6 +124,19 @@
         "Lug4RR"
       ],
       "evidence": "cad/fitments/README.md"
+    },
+    {
+      "keys": [
+        "G01",
+        "G02",
+        "G03L",
+        "G03R",
+        "G04",
+        "G05L",
+        "G05R",
+        "G06"
+      ],
+      "evidence": "cad/windshield/README.md"
     }
   ],
   "Crude placeholder": []

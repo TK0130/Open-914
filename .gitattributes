@@ -13,3 +13,4 @@ cad/targa/*.step binary
 cad/fitments/*.step binary
 cad/windshield/*.step binary
 cad/tail/*.step binary
+cad/rockers/*.step binary

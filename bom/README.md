@@ -76,10 +76,10 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P298-25 | 914 502 243 10 | [U17L Upper sail corner tie L · 801-15/16, corner joint study](../cad/upper.step) | Study |
 | P298-27 | 914 502 244 10 | [U17R Upper sail corner tie R · 801-15/16, corner joint study](../cad/upper.step) | Study |
 | P298-29 | 914 501 030 10 | [R17L Rear lid hinge cup L · PP312 / PET 801-15 item 17, mapping tentative  /  R17R Rear lid hinge cup R · PP312 / PET 801-15 item 17, mapping tentative](../cad/rear.step) | Study |
-| P298-36 | 914 501 013 10 | [C07L Sill closure L · PP301L](../cad/center.step) | Study |
-| P298-38 | 914 501 014 10 | [C07R Sill closure R · PP301R](../cad/center.step) | Study |
-| P298-40 | 914 501 089 10 | [C10L Door sill L · PET 801-15 / 19](../cad/center.step) | Study |
-| P298-43 | 914 501 090 10 | [C10R Door sill R · PET 801-15 / 19](../cad/center.step) | Study |
+| P298-36 | 914 501 013 10 | [C07L Sill closure with three provisional lower clearance holes.](../cad/rockers/Rockers.step) | Study |
+| P298-38 | 914 501 014 10 | [C07R Sill closure with three provisional lower clearance holes.](../cad/rockers/Rockers.step) | Study |
+| P298-40 | 914 501 089 10 | [C10L Left threshold with six upper rivet holes. Pattern estimated.](../cad/rockers/Rockers.step) | Study |
+| P298-43 | 914 501 090 10 | [C10R Right threshold with six upper rivet holes. Pattern estimated.](../cad/rockers/Rockers.step) | Study |
 | P298-54 | 914 501 587 10 | [R16 Battery tray · PP316](../cad/rear.step) | Study |
 | P298-55 | 914 501 073 10 | [R15 Battery pedestal · PP317](../cad/rear.step) | Study |
 | P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
@@ -92,9 +92,17 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P301-30 | 914 503 603 10 | [U07 Targa bar outer crown · 801-20/5, open roof cap](../cad/upper.step) | Study |
 | P302-16 | 914 503 307 10 | [BrowL fixed left eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P302-19 | 914 503 308 10 | [BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
-| P302-23 | 914 503 125 10 | [B11L Outer rocker cover L · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
-| P302-24 | 914 503 126 10 | [B11R Outer rocker cover R · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
-| P302-25 | 914 559 267 10 | [B12L Jack aperture cap L · 801-20/10-1, see S16  /  B12R Jack aperture cap R · 801-20/10-1, see S16](../cad/trim.step) | Study |
+| P302-23 | 914 503 125 10 | [B11L Left removable rocker cover. Formed steel study with stepped returns and recessed jack seat.](../cad/rockers/Rockers.step) | Study |
+| P302-24 | 914 503 126 10 | [B11R Right removable rocker cover. Formed steel study with stepped returns and recessed jack seat.](../cad/rockers/Rockers.step) | Study |
+| P302-25 | 914 559 267 10 | [B12L / B12R Jack aperture caps with socket, internal webs and shallow face detail. Check retention.](../cad/rockers/Rockers.step) | Study |
+| P302-26 | 999 591 550 40 | [SillRivet and SillDrive. Six split sleeves and six pins per side, 12 complete rivets. Shared number.](../cad/rockers/Rockers.step) | Study |
+| P302-27 | 900 187 017 02 | [SillTapping. Two 4.2 x 19 hex screws per side. Thread envelope only.](../cad/rockers/Rockers.step) | Study |
+| P302-29 | 914 559 127 10 | [SillSpacer. Two contoured end spacers per side. Verify thickness under load.](../cad/rockers/Rockers.step) | Study |
+| P302-30 | 900 025 002 02 | [SillSmallFlat. Four 4.3 mm end washers. One finish variant assumed.](../cad/rockers/Rockers.step) | Study |
+| P302-34 | 999 507 229 00 | [SillClip. Four U-shaped speed nuts. No thread engagement or spring check.](../cad/rockers/Rockers.step) | Study |
+| P302-35 | N 014 139 5 | [SillLower. Three slotted M6 x 12 screws per side. Thread and captive anchor unverified.](../cad/rockers/Rockers.step) | Study |
+| P302-37 | N 011 524 7 | [SillLargeFlat. Six lower 6.4 mm washers. One finish variant assumed.](../cad/rockers/Rockers.step) | Study |
+| P302-41 | 900 114 002 02 | [SillTooth. Six internal tooth washers. Flat tooth envelope, preload unknown.](../cad/rockers/Rockers.step) | Study |
 | P302-47 | 914 503 044 10 | [B16R Right fixed corner cover with grille return and mounting bosses.](../cad/tail/Hatch.step) | Study |
 | P302-50 | 914 503 043 10 | [B16L Left fixed corner cover with grille return and mounting bosses.](../cad/tail/Hatch.step) | Study |
 | P304-03 | 914 503 023 10 | [B02 sloped front rubber cap with moulded ridge and mounting sockets. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
@@ -236,7 +244,7 @@ These entries cover repair regions, hardware kits and panels awaiting confirmati
 | S03 | [Floor hinge support brackets](../cad/center.step) | C14LI C14LO C14RI C14RO | Count per RD kit H. Check handedness and spacing. |
 | S04 | [Seat hinges](../cad/center.step) | C15LI C15LO C15RI C15RO C16LI C16LO C16RI C16RO C17LI C17LO C17RI C17RO | Count per RD kit H. Record pin axis and travel. |
 | S05 | [Seat reinforcements, kit units](../cad/center.step) | C13LI C13LO C13RI C13RO | Kit H lists two units. Two strips assumed per unit. Verify against a car. |
-| S16 | [Jack opening caps](../cad/trim.step) | B12L B12R | Same pair as P302-25. Verify latch and aperture against the accessory listing. |
+| S16 | [Jack opening caps](../cad/rockers/Rockers.step) | B12L B12R | Same pair as P302-25. Verify latch and aperture against the accessory listing. |
 | S22 | [Rear trunk repair section](../cad/rear.step) | R02 | Non-additive area of the US pan. Compare the repair boundaries and rear reinforcement. |
 | S23 | [Front trunk repair section](../cad/front.step) | F01 | Front region only. Confirm interface with the center floor and nose. See F11 and F12 for the towing lug study. |
 | S24 | [Spare wheel hold-down bridge](../cad/front.step) | F02 | Estimate from repair part photo. Verify thread and center height. |

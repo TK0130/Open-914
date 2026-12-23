@@ -37,7 +37,7 @@ A classification describes evidence for one revision. It never certifies an enti
 
 ## Explore the model
 
-The [master assembly](cad/master/README.md) opens with 441 solids. Hover over a part to see its name and catalog number. Six transparent panes reveal the seats. The wheels and brakes share their mounting planes, but the rear tires and rims still [intersect provisional chassis parts](cad/fitments/README.md#wheels-and-brakes). There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
+The [master assembly](cad/master/README.md) opens with 499 solids. Hover over a part to see its name and catalog number. Six transparent panes reveal the seats. The wheels and brakes share their mounting planes, but the rear tires and rims still [intersect provisional chassis parts](cad/fitments/README.md#wheels-and-brakes). There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
 
 | Area | Browser | CAD and evidence |
 | --- | --- | --- |
@@ -47,6 +47,7 @@ The [master assembly](cad/master/README.md) opens with 441 solids. Hover over a 
 | Cowl and air intake | [Cowl](https://tk0130.github.io/Open-914/#cowl) · [Installed close-up](https://tk0130.github.io/Open-914/#cowlfit) | [Formed ledge and estimated seal depth](cad/windshield/README.md#how-the-cowl-meets-the-glass) |
 | Windshield | [Glass and trim](https://tk0130.github.io/Open-914/#windshield) · [Installed](https://tk0130.github.io/Open-914/#glassfit) | [Glass curvature and frame sections](cad/windshield/README.md) |
 | Removable targa top | [Top](https://tk0130.github.io/Open-914/#targa) · [Underside](https://tk0130.github.io/Open-914/#roofunder) · [Installed](https://tk0130.github.io/Open-914/#roofline) | [Roof profile, seals and reference photos](cad/targa/README.md) |
+| Rocker covers and longitudinals | [Covers](https://tk0130.github.io/Open-914/#rockers) · [Left](https://tk0130.github.io/Open-914/#leftsill) · [Right](https://tk0130.github.io/Open-914/#rightsill) | [Jack aperture, flanges and fasteners](cad/rockers/README.md) |
 | Engine access lid | [Lid and grilles](https://tk0130.github.io/Open-914/#hatch) · [Underside](https://tk0130.github.io/Open-914/#hatchunder) · [Rain tray](https://tk0130.github.io/Open-914/#rain) | [Hinge rails, springs and grille letters](cad/tail/README.md#engine-lid) |
 | Rear bumper and valance | [Exterior](https://tk0130.github.io/Open-914/#rearbumper) · [Mounts](https://tk0130.github.io/Open-914/#bumperback) | [Plate recess, guards and tow plug](cad/tail/README.md#rear-bumper) |
 | Rear fenders and trunk lid | [Trunk](https://tk0130.github.io/Open-914/#trunk) · [Quarter panels](https://tk0130.github.io/Open-914/#quarters) · [Lid underside](https://tk0130.github.io/Open-914/#deck) | [Rear contours and photo comparison](cad/rear/README.md) |

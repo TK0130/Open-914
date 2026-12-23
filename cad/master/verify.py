@@ -76,7 +76,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 474
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 532
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -164,7 +164,7 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 441 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 499 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_bytes())
@@ -205,6 +205,30 @@ for tag,row in audit.items():
         surf = supports[tag]
         assert surf["samples"] >= 4000 and surf["faces"] >= 50
         assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
+
+rockers = here.parent / "rockers"
+rocker_parts = read(rockers / "parts.json")
+assert len(rocker_parts) == 66 and set(rocker_parts) <= set(active)
+assert features(rockers / "Rockers.FCStd") == {k:"Part::Feature" for k in rocker_parts}
+step = (rockers / "Rockers.step").read_bytes()
+for key, fields in rocker_parts.items():
+    assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+    occurrence = next(r for r in parts if r["key"] == key)
+    assert [occurrence[k] for k in ("name","row","color","offset")] == fields
+    link = progress[fields[1]]
+    assert link["state"] == "Study" and link["path"] == "cad/rockers/Rockers.step"
+    if key.startswith(("B11","B12")):
+        assert assigned[key] == ("image reference CAD","cad/rockers/README.md")
+rocker_fit = read(rockers / "check.json")
+contacts = rocker_fit["common_volume_mm3"]
+assert len(contacts) == 174 and all(0 <= vol < .001 for vol in contacts.values())
+assert rocker_fit["bar_width_mm"] == 22.225
+for hand in "LR":
+    assert all(f"B11{hand} {mate}{hand}" in contacts for mate in ("C09","U05","B12","C08"))
+    for axle in "FR":
+        assert rocker_fit["tire_distance_mm"]["Rubber"+axle+hand] > 0
+    for pos, n in [(26,12),(27,2),(29,2),(30,2),(34,2),(35,3),(37,3),(41,3)]:
+        assert sum(k.endswith(hand) and r[1]==f"P302-{pos}" for k,r in rocker_parts.items()) == n
 
 windshield = here.parent / "windshield"
 glass_keys = {"G01","G02","G03L","G03R","G04","G05L","G05R","G06","U01","U02","U04"}
@@ -290,7 +314,18 @@ for sign, side in ((-1,"L"),(1,"R")):
         assert abs(middle(rotor,0)-x) < .1 and abs(middle(rotor,2)-150) < .1
         inboard = middle(rotor,1)*sign - rotor["span"][1]/2
         assert abs(inboard + face - (track/2 + 40)) < .01
-    assert by_key["B11"+side]["lo"][0]+by_key["B11"+side]["span"][0] < 1573
+    panel = by_key["B11"+side]
+    assert abs(panel["lo"][0]+155) < .05 and abs(panel["span"][0]-1725) < .05
+    assert abs(middle(by_key["B12"+side],0)-middle(by_key["C08"+side],0)) < .05
+    for role, xs, y in [(("Rivet","Drive"),(135,326,517,708,899,1090),738),
+                        (("Tapping","Clip","Spacer","SmallFlat"),(-111,1511),786),
+                        (("Lower","LargeFlat","Tooth"),(61,609,1122),720)]:
+        for i,x in enumerate(xs,1):
+            for prefix in role:
+                fitting = by_key[f"Sill{prefix}{i}{side}"]
+                assert abs(middle(fitting,0)-x) < .05
+                # U-shaped clip has unequal legs around the screw axis.
+                if prefix != "Clip":assert abs(middle(fitting,1)-sign*y) < .05
     assert by_key["L15"+side]["number"] == "914 631 934 11"
     assert abs(middle(by_key["SeatBase"+side],1)*sign-364) < 1
 for row, entry, chunk in zip(parts, catalog, chunks):
@@ -305,4 +340,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, and {len(tests)} brake interference checks.")

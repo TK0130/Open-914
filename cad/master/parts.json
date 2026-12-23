@@ -905,14 +905,14 @@
   "name": "Outer rocker cover R",
   "group": "Sills",
   "row": "P302-24",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
   "number": "914 503 126 10",
-  "color": "#b6bfc1",
+  "color": "#303337",
   "offset": [
-   0.0,
-   235.2,
-   0.0
+   0,
+   200,
+   0
   ],
   "base": true,
   "scan": false
@@ -923,14 +923,14 @@
   "name": "Jack aperture cap R",
   "group": "Sills",
   "row": "P302-25",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
   "number": "914 559 267 10",
-  "color": "#253843",
+  "color": "#1c2024",
   "offset": [
-   0.0,
-   290.88,
-   0.0
+   0,
+   308,
+   0
   ],
   "base": true,
   "scan": false
@@ -1031,14 +1031,14 @@
   "name": "Outer rocker cover L",
   "group": "Sills",
   "row": "P302-23",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
   "number": "914 503 125 10",
-  "color": "#b6bfc1",
+  "color": "#303337",
   "offset": [
-   -0.0,
-   -235.2,
-   -0.0
+   0,
+   -200,
+   0
   ],
   "base": true,
   "scan": false
@@ -1049,14 +1049,14 @@
   "name": "Jack aperture cap L",
   "group": "Sills",
   "row": "P302-25",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
   "number": "914 559 267 10",
-  "color": "#253843",
+  "color": "#1c2024",
   "offset": [
-   -0.0,
-   -290.88,
-   -0.0
+   0,
+   -308,
+   0
   ],
   "base": true,
   "scan": false
@@ -5593,6 +5593,1050 @@
    0,
    0,
    1010
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet1L",
+  "native": "SillRivet1L",
+  "name": "Expansion sleeve 1 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   -200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive1L",
+  "native": "SillDrive1L",
+  "name": "Drive pin 1 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   -200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet2L",
+  "native": "SillRivet2L",
+  "name": "Expansion sleeve 2 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   -200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive2L",
+  "native": "SillDrive2L",
+  "name": "Drive pin 2 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   -200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet3L",
+  "native": "SillRivet3L",
+  "name": "Expansion sleeve 3 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   -200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive3L",
+  "native": "SillDrive3L",
+  "name": "Drive pin 3 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   -200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet4L",
+  "native": "SillRivet4L",
+  "name": "Expansion sleeve 4 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   -200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive4L",
+  "native": "SillDrive4L",
+  "name": "Drive pin 4 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   -200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet5L",
+  "native": "SillRivet5L",
+  "name": "Expansion sleeve 5 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   -200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive5L",
+  "native": "SillDrive5L",
+  "name": "Drive pin 5 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   -200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet6L",
+  "native": "SillRivet6L",
+  "name": "Expansion sleeve 6 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   -200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive6L",
+  "native": "SillDrive6L",
+  "name": "Drive pin 6 L",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   -200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillClip1L",
+  "native": "SillClip1L",
+  "name": "Speed nut front L",
+  "group": "Rocker hardware",
+  "row": "P302-34",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "999 507 229 00",
+  "color": "#bdc4c7",
+  "offset": [
+   0,
+   -200,
+   -34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillSpacer1L",
+  "native": "SillSpacer1L",
+  "name": "End spacer front L",
+  "group": "Rocker hardware",
+  "row": "P302-29",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "914 559 127 10",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   -200,
+   36
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillSmallFlat1L",
+  "native": "SillSmallFlat1L",
+  "name": "4.3 mm washer front L",
+  "group": "Rocker hardware",
+  "row": "P302-30",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 025 002 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   -200,
+   59
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillTapping1L",
+  "native": "SillTapping1L",
+  "name": "4.2 x 19 hex tapping screw front L",
+  "group": "Rocker hardware",
+  "row": "P302-27",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 187 017 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   -200,
+   89
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillClip2L",
+  "native": "SillClip2L",
+  "name": "Speed nut rear L",
+  "group": "Rocker hardware",
+  "row": "P302-34",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "999 507 229 00",
+  "color": "#bdc4c7",
+  "offset": [
+   0,
+   -200,
+   -34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillSpacer2L",
+  "native": "SillSpacer2L",
+  "name": "End spacer rear L",
+  "group": "Rocker hardware",
+  "row": "P302-29",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "914 559 127 10",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   -200,
+   36
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillSmallFlat2L",
+  "native": "SillSmallFlat2L",
+  "name": "4.3 mm washer rear L",
+  "group": "Rocker hardware",
+  "row": "P302-30",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 025 002 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   -200,
+   59
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillTapping2L",
+  "native": "SillTapping2L",
+  "name": "4.2 x 19 hex tapping screw rear L",
+  "group": "Rocker hardware",
+  "row": "P302-27",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 187 017 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   -200,
+   89
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLargeFlat1L",
+  "native": "SillLargeFlat1L",
+  "name": "6.4 mm washer front L",
+  "group": "Rocker hardware",
+  "row": "P302-37",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 011 524 7",
+  "color": "#bdc4c7",
+  "offset": [
+   0,
+   -200,
+   -32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillTooth1L",
+  "native": "SillTooth1L",
+  "name": "Internal tooth lock washer front L",
+  "group": "Rocker hardware",
+  "row": "P302-41",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 114 002 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   -200,
+   -51
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLower1L",
+  "native": "SillLower1L",
+  "name": "M6 x 12 oval screw front L",
+  "group": "Rocker hardware",
+  "row": "P302-35",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 014 139 5",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   -200,
+   -82
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLargeFlat2L",
+  "native": "SillLargeFlat2L",
+  "name": "6.4 mm washer middle L",
+  "group": "Rocker hardware",
+  "row": "P302-37",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 011 524 7",
+  "color": "#bdc4c7",
+  "offset": [
+   0,
+   -200,
+   -32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillTooth2L",
+  "native": "SillTooth2L",
+  "name": "Internal tooth lock washer middle L",
+  "group": "Rocker hardware",
+  "row": "P302-41",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 114 002 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   -200,
+   -51
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLower2L",
+  "native": "SillLower2L",
+  "name": "M6 x 12 oval screw middle L",
+  "group": "Rocker hardware",
+  "row": "P302-35",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 014 139 5",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   -200,
+   -82
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLargeFlat3L",
+  "native": "SillLargeFlat3L",
+  "name": "6.4 mm washer rear L",
+  "group": "Rocker hardware",
+  "row": "P302-37",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 011 524 7",
+  "color": "#bdc4c7",
+  "offset": [
+   0,
+   -200,
+   -32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillTooth3L",
+  "native": "SillTooth3L",
+  "name": "Internal tooth lock washer rear L",
+  "group": "Rocker hardware",
+  "row": "P302-41",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 114 002 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   -200,
+   -51
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLower3L",
+  "native": "SillLower3L",
+  "name": "M6 x 12 oval screw rear L",
+  "group": "Rocker hardware",
+  "row": "P302-35",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 014 139 5",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   -200,
+   -82
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet1R",
+  "native": "SillRivet1R",
+  "name": "Expansion sleeve 1 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive1R",
+  "native": "SillDrive1R",
+  "name": "Drive pin 1 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet2R",
+  "native": "SillRivet2R",
+  "name": "Expansion sleeve 2 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive2R",
+  "native": "SillDrive2R",
+  "name": "Drive pin 2 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet3R",
+  "native": "SillRivet3R",
+  "name": "Expansion sleeve 3 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive3R",
+  "native": "SillDrive3R",
+  "name": "Drive pin 3 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet4R",
+  "native": "SillRivet4R",
+  "name": "Expansion sleeve 4 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive4R",
+  "native": "SillDrive4R",
+  "name": "Drive pin 4 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet5R",
+  "native": "SillRivet5R",
+  "name": "Expansion sleeve 5 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive5R",
+  "native": "SillDrive5R",
+  "name": "Drive pin 5 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillRivet6R",
+  "native": "SillRivet6R",
+  "name": "Expansion sleeve 6 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   200,
+   34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillDrive6R",
+  "native": "SillDrive6R",
+  "name": "Drive pin 6 R",
+  "group": "Rocker hardware",
+  "row": "P302-26",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "999 591 550 40",
+  "color": "#515455",
+  "offset": [
+   0,
+   200,
+   62
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillClip1R",
+  "native": "SillClip1R",
+  "name": "Speed nut front R",
+  "group": "Rocker hardware",
+  "row": "P302-34",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "999 507 229 00",
+  "color": "#bdc4c7",
+  "offset": [
+   0,
+   200,
+   -34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillSpacer1R",
+  "native": "SillSpacer1R",
+  "name": "End spacer front R",
+  "group": "Rocker hardware",
+  "row": "P302-29",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "914 559 127 10",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   200,
+   36
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillSmallFlat1R",
+  "native": "SillSmallFlat1R",
+  "name": "4.3 mm washer front R",
+  "group": "Rocker hardware",
+  "row": "P302-30",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 025 002 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   200,
+   59
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillTapping1R",
+  "native": "SillTapping1R",
+  "name": "4.2 x 19 hex tapping screw front R",
+  "group": "Rocker hardware",
+  "row": "P302-27",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 187 017 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   200,
+   89
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillClip2R",
+  "native": "SillClip2R",
+  "name": "Speed nut rear R",
+  "group": "Rocker hardware",
+  "row": "P302-34",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "999 507 229 00",
+  "color": "#bdc4c7",
+  "offset": [
+   0,
+   200,
+   -34
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillSpacer2R",
+  "native": "SillSpacer2R",
+  "name": "End spacer rear R",
+  "group": "Rocker hardware",
+  "row": "P302-29",
+  "category": "image reference CAD",
+  "evidence": "cad/rockers/README.md",
+  "number": "914 559 127 10",
+  "color": "#282a2b",
+  "offset": [
+   0,
+   200,
+   36
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillSmallFlat2R",
+  "native": "SillSmallFlat2R",
+  "name": "4.3 mm washer rear R",
+  "group": "Rocker hardware",
+  "row": "P302-30",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 025 002 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   200,
+   59
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillTapping2R",
+  "native": "SillTapping2R",
+  "name": "4.2 x 19 hex tapping screw rear R",
+  "group": "Rocker hardware",
+  "row": "P302-27",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 187 017 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   200,
+   89
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLargeFlat1R",
+  "native": "SillLargeFlat1R",
+  "name": "6.4 mm washer front R",
+  "group": "Rocker hardware",
+  "row": "P302-37",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 011 524 7",
+  "color": "#bdc4c7",
+  "offset": [
+   0,
+   200,
+   -32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillTooth1R",
+  "native": "SillTooth1R",
+  "name": "Internal tooth lock washer front R",
+  "group": "Rocker hardware",
+  "row": "P302-41",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 114 002 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   200,
+   -51
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLower1R",
+  "native": "SillLower1R",
+  "name": "M6 x 12 oval screw front R",
+  "group": "Rocker hardware",
+  "row": "P302-35",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 014 139 5",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   200,
+   -82
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLargeFlat2R",
+  "native": "SillLargeFlat2R",
+  "name": "6.4 mm washer middle R",
+  "group": "Rocker hardware",
+  "row": "P302-37",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 011 524 7",
+  "color": "#bdc4c7",
+  "offset": [
+   0,
+   200,
+   -32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillTooth2R",
+  "native": "SillTooth2R",
+  "name": "Internal tooth lock washer middle R",
+  "group": "Rocker hardware",
+  "row": "P302-41",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 114 002 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   200,
+   -51
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLower2R",
+  "native": "SillLower2R",
+  "name": "M6 x 12 oval screw middle R",
+  "group": "Rocker hardware",
+  "row": "P302-35",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 014 139 5",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   200,
+   -82
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLargeFlat3R",
+  "native": "SillLargeFlat3R",
+  "name": "6.4 mm washer rear R",
+  "group": "Rocker hardware",
+  "row": "P302-37",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 011 524 7",
+  "color": "#bdc4c7",
+  "offset": [
+   0,
+   200,
+   -32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillTooth3R",
+  "native": "SillTooth3R",
+  "name": "Internal tooth lock washer rear R",
+  "group": "Rocker hardware",
+  "row": "P302-41",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 114 002 02",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   200,
+   -51
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SillLower3R",
+  "native": "SillLower3R",
+  "name": "M6 x 12 oval screw rear R",
+  "group": "Rocker hardware",
+  "row": "P302-35",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 014 139 5",
+  "color": "#b7ac8a",
+  "offset": [
+   0,
+   200,
+   -82
   ],
   "base": true,
   "scan": false

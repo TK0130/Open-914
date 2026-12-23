@@ -174,6 +174,43 @@
         "B10"
       ],
       "evidence": "cad/tail/README.md"
+    },
+    {
+      "keys": [
+        "B11L",
+        "SillRivet1L",
+        "SillDrive1L",
+        "SillRivet2L",
+        "SillDrive2L",
+        "SillRivet3L",
+        "SillDrive3L",
+        "SillRivet4L",
+        "SillDrive4L",
+        "SillRivet5L",
+        "SillDrive5L",
+        "SillRivet6L",
+        "SillDrive6L",
+        "SillSpacer1L",
+        "SillSpacer2L",
+        "B12L",
+        "B11R",
+        "SillRivet1R",
+        "SillDrive1R",
+        "SillRivet2R",
+        "SillDrive2R",
+        "SillRivet3R",
+        "SillDrive3R",
+        "SillRivet4R",
+        "SillDrive4R",
+        "SillRivet5R",
+        "SillDrive5R",
+        "SillRivet6R",
+        "SillDrive6R",
+        "SillSpacer1R",
+        "SillSpacer2R",
+        "B12R"
+      ],
+      "evidence": "cad/rockers/README.md"
     }
   ],
   "Crude placeholder": []

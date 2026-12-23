@@ -49,6 +49,26 @@
     "path": "cad/discs/Retainer.step",
     "note": "Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope."
   },
+  "P298-36": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "C07L Sill closure with three provisional lower clearance holes."
+  },
+  "P298-38": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "C07R Sill closure with three provisional lower clearance holes."
+  },
+  "P298-40": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "C10L Left threshold with six upper rivet holes. Pattern estimated."
+  },
+  "P298-43": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "C10R Right threshold with six upper rivet holes. Pattern estimated."
+  },
   "P301-05": {
     "state": "Study",
     "path": "cad/windshield/Windshield.step",
@@ -78,6 +98,61 @@
     "state": "Study",
     "path": "cad/fenders/FrontSet.step",
     "note": "BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P302-23": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "B11L Left removable rocker cover. Formed steel study with stepped returns and recessed jack seat."
+  },
+  "P302-24": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "B11R Right removable rocker cover. Formed steel study with stepped returns and recessed jack seat."
+  },
+  "P302-25": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "B12L / B12R Jack aperture caps with socket, internal webs and shallow face detail. Check retention."
+  },
+  "P302-26": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillRivet and SillDrive. Six split sleeves and six pins per side, 12 complete rivets. Shared number."
+  },
+  "P302-27": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillTapping. Two 4.2 x 19 hex screws per side. Thread envelope only."
+  },
+  "P302-29": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillSpacer. Two contoured end spacers per side. Verify thickness under load."
+  },
+  "P302-30": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillSmallFlat. Four 4.3 mm end washers. One finish variant assumed."
+  },
+  "P302-34": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillClip. Four U-shaped speed nuts. No thread engagement or spring check."
+  },
+  "P302-35": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillLower. Three slotted M6 x 12 screws per side. Thread and captive anchor unverified."
+  },
+  "P302-37": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillLargeFlat. Six lower 6.4 mm washers. One finish variant assumed."
+  },
+  "P302-41": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillTooth. Six internal tooth washers. Flat tooth envelope, preload unknown."
   },
   "P302-47": {
     "state": "Study",

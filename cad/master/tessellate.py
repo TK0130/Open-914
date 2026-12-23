@@ -1,0 +1,21 @@
+"""Make per-occurrence tessellations from the saved master. The original solids remain intact."""
+import FreeCAD as App,MeshPart,Mesh,Part
+from pathlib import Path
+import numpy as np,json
+here=Path(__file__).resolve().parent
+out=here.parents[1]/'build/master-mesh'
+out.mkdir(exist_ok=True,parents=True)
+doc=App.openDocument(str(here/'Open914.FCStd'))
+parts=json.loads((here/'parts.json').read_text())
+for i,row in enumerate(parts):
+    obj=doc.getObject(row['native'])
+    if row['scan']:m=obj.Mesh
+    else:
+        fine=row['group'] in ('Front brakes','Rear brakes','Front bearings','Seal38 option','Seal40 option','Rear height option','Stock roller')
+        m=MeshPart.meshFromShape(Shape=obj.Shape,LinearDeflection=.025 if fine else .20,AngularDeflection=.145 if fine else .235,Relative=False)
+    vertices,faces=m.Topology
+    v=np.asarray(vertices,dtype='float64');f=np.array(faces,dtype=np.int32)
+    assert len(f) and np.isfinite(v).all(),row
+    np.savez(out/(row['key']+'.npz'),v=v,f=f)
+    if i%20==0:print(i,row['key'],len(f),flush=True)
+print('Meshed',len(parts))

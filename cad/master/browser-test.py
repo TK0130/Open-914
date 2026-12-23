@@ -1,0 +1,25 @@
+"""Write a local WebGL smoke test using the actual viewer HTML and model."""
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[2]
+page = (root / "viewer/index.html").read_text(encoding="utf-8-sig")
+test = """<script>
+(async()=>{
+ const check=(x,m)=>{if(!x)throw Error(m)};
+ const wait=async()=>{while(!ready)await new Promise(r=>setTimeout(r,50))};await wait();
+ check(active.length===387,'active');
+ const xy=canvas.getBoundingClientRect(),pt={clientX:xy.left+xy.width*.5,clientY:xy.top+xy.height*.5};
+ const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===386,'hide');
+ $('restore').click();await wait();check(active.length===387,'restore');
+ for(const [key,n] of Object.entries({front:42,rear:3,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
+ G.value=key;change();await wait();check(active.length===n,key+active.length)
+ }
+ $('query').value="411407075B";listing();check($('list').childElementCount===2,'search');$('list').firstChild.click();await wait();$('isolate').click();await wait();check(active.length===1,'isolate');$('back').click();await wait();check(active.length===387,'return');
+ G.value='front';change();await wait();$('range').value=52;draw();check(gl.getError()===0,'gl error');
+ document.querySelector('h1').textContent='PASSED · '+catalog.length
+})().catch(e=>document.querySelector('h1').textContent='FAILED '+e.message)
+</script>"""
+target = root / 'build/master-test.html'
+target.parent.mkdir(exist_ok=True)
+target.write_text(page.replace('src="', 'src="../viewer/').replace('</html>', test + '</html>'), encoding="utf8")
+print("Open", target, "in a WebGL 2 browser. The header should show PASSED and the item count.")

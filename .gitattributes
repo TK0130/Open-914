@@ -3,3 +3,7 @@ cad/*.step binary
 *.jsonl text eol=lf
 *.py text eol=lf
 *.html text eol=lf
+*.stl binary
+viewer/model.js binary
+cad/master/*.step binary
+cad/discs/*.step binary

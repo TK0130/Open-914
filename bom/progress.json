@@ -14,6 +14,21 @@
     "path": "cad/front-bearings/README.md",
     "note": "Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection."
   },
+  "P254-18": {
+    "state": "Study",
+    "path": "cad/discs/FrontDisc.step",
+    "note": "Late 914-4 front rotor with integral bearing hub. 281 x 11 mm, 92.2 mm overall height. Bearing seats and register require measurement."
+  },
+  "P258-06": {
+    "state": "Study",
+    "path": "cad/discs/README.md",
+    "note": "Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification."
+  },
+  "P258-07": {
+    "state": "Study",
+    "path": "cad/discs/Retainer.step",
+    "note": "Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope."
+  },
   "P321-38": {
     "state": "CAD on file",
     "path": "Stock parts/Mechanical/Trunk Roller Bushing/Trunk roller bearing.step",

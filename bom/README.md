@@ -27,6 +27,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P228-06 | 311 405 625 D | [Front inner tapered bearing, 914-4. Timken L45449 / L45410 reference, 21 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Inner.step) | Study |
 | P228-10 | 311 405 645 | [Front outer tapered bearing, 914-4. Timken LM11749 / LM11710 reference, 14 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Outer.step) | Study |
 | P228-13 | 311 405 641 B | [Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection.](../cad/front-bearings/README.md) | Study |
+| P254-18 | 411 407 075 B | [Late 914-4 front rotor with integral bearing hub. 281 x 11 mm, 92.2 mm overall height. Bearing seats and register require measurement.](../cad/discs/FrontDisc.step) | Study |
+| P258-06 | 914 352 401 10 | [Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification.](../cad/discs/README.md) | Study |
+| P258-07 | 900 013 037 02 | [Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope.](../cad/discs/Retainer.step) | Study |
 | P291-03 | 914 501 937 11 | [C01 Front cabin pan · PP344  /  C02 Rear cabin pan · PP345](../cad/center.step) | Study |
 | P291-04 | 914 501 938 11 | [F01 Front pan and raised rack shelf · 801-05/2 + RD PP337 repair region](../cad/front.step) | Study |
 | P291-06 | 914 501 059 00 | [F10L Cross-tube seat insert L · 801-05/3, interface proxy  /  F10R Cross-tube seat insert R · 801-05/3, interface proxy](../cad/front.step) | Study |

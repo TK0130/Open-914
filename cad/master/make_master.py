@@ -1,0 +1,99 @@
+"""Build the service assembly plus switchable references in a single FreeCAD file."""
+import sys,json,zipfile,math
+from pathlib import Path
+import FreeCAD as App,Part,Mesh,MeshPart
+here=Path(__file__).resolve().parent
+root=here.parents[1];cad=root/'cad';build=root/'build'
+build.mkdir(exist_ok=True)
+sys.path.insert(0,str(cad/'discs'))
+from rotors import bearing_set,at,X,Y,Z,O,v,export_checked,polar
+from body_tools import *
+def data(p):return json.loads(p.read_text(encoding='utf-8-sig'))
+def load_doc(path):
+    d=App.openDocument(str(path))
+    shapes={o.Name:o.Shape.copy() for o in d.Objects if o.TypeId=='Part::Feature'}
+    App.closeDocument(d.Name)
+    return shapes
+def wheel(q,front,side):
+    # Separate the corners for inspection. Y is a service position, not a wheel track.
+    b=q.copy();b.rotate(O,X,-90*side)
+    return at(b,-510 if front else 1940,side*940,160)
+vehicle=cad/'review/chassis/Vehicle'
+colors=data(here/'body-display.json')
+catalog={item['id']:item['number'] for f in (root/'bom').glob('*.jsonl') for item in map(json.loads,f.read_text(encoding='utf-8-sig').splitlines())}
+doc=App.newDocument('Open914')
+groups={};items=[];links=[]
+def add(k,label,group,q,row,col,offset,base=True,mesh=False):
+    assert k not in {it['key'] for it in links},k
+    if group not in groups:
+        folder=doc.addObject('App::DocumentObjectGroup','Assembly'+str(len(groups)))
+        folder.Label=group;groups[group]=folder
+    obj=doc.addObject('Mesh::Feature' if mesh else 'Part::Feature',k)
+    if mesh:obj.Mesh=q
+    else:
+        assert len(q.Solids)==1 and q.isValid() and q.Volume>0,k
+        obj.Shape=q
+    obj.Label=k+'  '+label
+    for prop,value in [('Tracker',row),('StudyGroup',group),('Evidence','Review only - fit unverified'),('DisplayColor',col)]:
+        obj.addProperty('App::PropertyString',prop,'Open914');setattr(obj,prop,value)
+    groups[group].addObject(obj);obj.Visibility=base
+    if base:items.append(obj)
+    links.append(dict(key=k,native=obj.Name,name=label,group=group,row=row,number=catalog.get(row,''),color=col,offset=offset,base=base,scan=mesh))
+def bodygroup(r):
+    k=r['key'];g=r['source_group']
+    if g=='Body':return {'C':'Center structure','F':'Front structure','R':'Rear structure','U':'Upper structure','B':'Sills'}[k[0]]
+    return {'E':'Exterior','B':'Trim and bumpers','G':'Glass and seals','L':'Lighting and mirrors'}[k[0]]
+shapes=load_doc(vehicle/'Vehicle.FCStd')
+for r in data(vehicle/'check.json')['parts']:
+    k=r['key'];c,d=colors[k]
+    if c=='#bc5f36':c='#b93b2e'
+    add(k,r['name'],bodygroup(r),shapes[k],r['row'],c,d)
+assert len(items)==297
+print('Reviewed body loaded',flush=True)
+discs={k:load_doc(cad/'discs'/(k+'.FCStd'))[k] for k in ('FrontDisc','RearDisc','RearAlt','Retainer')}
+for s,letter in [(-1,'L'),(1,'R')]:
+    for front,k in [(True,'FrontDisc'),(False,'RearDisc')]:
+        add(k+letter,('Late front rotor and hub ' if front else 'Rear rotor ')+letter,'Front brakes' if front else 'Rear brakes',
+            wheel(discs[k],front,s),'P254-18' if front else 'P258-06','#8295a3',[0,s*380,0])
+    for i in range(2):
+        b=polar(at(discs['Retainer'],70,0,72.5-.75),-55+i*180)
+        add('Retainer'+letter+str(i+1),'M6 x 12 rear disc screw '+letter,'Rear brakes',wheel(b,False,s),'P258-07','#d3bd8a',[0,s*458,0])
+    for part,row in [('Inner','P228-06'),('Outer','P228-10')]:
+        for name,b in bearing_set(part):
+            label=part+' bearing '+name[len(part):]+' '+letter
+            c='#c3a16c' if 'Cage' in name else '#dce4eb' if 'Roller' in name else '#98a8b6'
+            travel=1 if part=='Outer' else -1
+            add(name+letter,label,'Front bearings',wheel(b,True,s),row,c,[0,s*(380+travel*(150+(75 if 'Cone' in name else -55 if 'Cup' in name else 0))),0])
+assert len(items)==387
+for s,letter in [(-1,'L'),(1,'R')]:
+    for part in ['Seal38','Seal40']:
+        for name,b in bearing_set(part):
+            c='#38434a' if 'Body' in name else '#b0bbc2'
+            add(name+letter,part+' '+name[len(part):]+' '+letter,part+' option',wheel(b,True,s),'P228-13',c,[0,s*110,0],False)
+    add('RearAlt'+letter,'Rear rotor 79.5 mm option '+letter,'Rear height option',wheel(discs['RearAlt'],False,s),'P258-06','#8295a3',[0,s*380,0],False)
+panelpath=cad/'review/outer'
+alt=load_doc(panelpath/'Outer.FCStd')
+for row in data(panelpath/'check.json')['parts']:
+    k=row['key'];side=-1 if k.endswith('L') else 1
+    add('Skin'+k,row['name'],'Curved skins',alt[k],row['bom'],'#c63622',[0,side*370,0] if k[:3] in ('E01','E02','E03') else [0,0,410],False)
+roller=Part.read(str(next((root/'Stock parts').rglob('Trunk roller bearing.step'))))
+add('StockRoller','Trunk roller bushing','Stock roller',roller,'P321-38','#cba056',[0,0,0],False)
+for k in ('Fullseat','SeatFoam'):
+    with zipfile.ZipFile(next((root/'Stock parts').rglob(k+'.zip'))) as z:
+        f=build/(k+'.stl');f.write_bytes(z.read(k+'.stl'))
+    add(k,'Driver seat scan' if k=='Fullseat' else 'Seat foam scan','Seat scans',Mesh.Mesh(str(f)),'S13','#c6956c',[0,0,0],False,True)
+for g,grp in groups.items():grp.Visibility=any(r['base'] for r in links if r['group']==g)
+doc.recompute()
+print('Saving',len(links),'items',flush=True)
+doc.saveAs(str(here/'Open914.FCStd'))
+(here/'parts.json').write_text(json.dumps(links,indent=1)+'\n')
+if 'step' in sys.argv:export_checked(here/'Open914.step',items)
+App.closeDocument(doc.Name)
+doc=App.openDocument(str(here/'Open914.FCStd'))
+for i,row in enumerate(links):
+    ob=doc.getObject(row['native'])
+    assert ob.Visibility==row['base'],(ob.Name,ob.Visibility)
+    if row['scan']:assert ob.Mesh.CountFacets>0;continue
+    assert ob.Shape.isValid() and len(ob.Shape.Solids)==1
+print('Reopened',len(links),'objects,',len(items),'active',flush=True)
+App.closeDocument(doc.Name)

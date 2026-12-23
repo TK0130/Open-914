@@ -1,0 +1,164 @@
+'use strict';
+// The HTML, script and model are self-contained. No part data leaves the browser.
+const $=s=>document.getElementById(s),canvas=document.querySelector('canvas'),G=$('group'),pi=Math.PI;
+const gh='https://github.com/TK0130/Open-914',branch='codex/1974-us-bom-chassis',base=gh+'/tree/'+branch;
+$('repo').href=base;$('bom').href=base+'/bom/README.md';$('guide').href=base+'/cad/master/README.md';
+for(const [id,ext] of [['native','FCStd'],['step','step']])$(id).href='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/master/Open914.'+ext;
+const byGroup=g=>o=>o.group===g,body=o=>o.base&&o.i<297,brakes=o=>o.base&&!body(o);
+const views={
+ service:['Service layout',o=>o.base,'Four brake assemblies are spaced outboard for inspection. Hub positions are provisional.'],
+ body:['Body and fittings',body,'Closed pose with panels, glass, trim and lighting. Choose Curved skins to see the later surface study.'],
+ structure:['Bare structure',o=>o.group.includes('structure')||o.group==='Sills','Floor, longitudinals, wheelhouses, consoles, pillars and targa structure.'],
+ skins:['Curved skins',byGroup('Curved skins'),'Later photo-based panels in their own reference frame. Interfaces with the body remain unverified.'],
+ front:['Front hub and bearings',o=>brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'One front corner. Use Explode to separate the bearings from the late four-lug disc.'],
+ rear:['Rear disc and screws',o=>o.group==='Rear brakes'&&o.key.includes('L'),'One rear corner with two countersunk screws. This disc uses the 72.5 mm Sebro height.'],
+ allbrakes:['Four brake assemblies',brakes,'Service display positions only. No suspension geometry establishes the hub locations.'],
+ inner:['Inner bearing',o=>o.group==='Front bearings'&&o.key.startsWith('Inner')&&o.key.endsWith('L'),'L45449 / L45410 · 21 tapered rollers. Scroll to inspect the raceways.'],
+ outer:['Outer bearing',o=>o.group==='Front bearings'&&o.key.startsWith('Outer')&&o.key.endsWith('L'),'LM11749 / LM11710 · 14 tapered rollers. The cage is highlighted in gold.'],
+ seat:['Driver seat scan',o=>o.key==='Fullseat','Original repository scan in local coordinates. This mesh is a reference only.'],
+ foam:['Seat foam scan',o=>o.key==='SeatFoam','Separate seat foam scan. Registration to the seat frame is unknown.'],
+ roller:['Trunk roller',byGroup('Stock roller'),'Existing stock STEP reference in its own local coordinates.'],
+ rearalt:['Rear disc · 79.5 mm',o=>o.key==='RearAltL','Alternative catalog height for comparison. Verify the actual offset before selection.']
+};
+for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
+catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Curved skins','Stock roller','Seat scans'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
+const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
+let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
+function problem(e){$('loading').hidden=false;$('loading').textContent='3D unavailable. '+e.message+' · Open the GitHub preview or download the CAD.'}
+function init(){
+ if(!gl)throw Error('WebGL 2 is required.');
+ program=gl.createProgram();
+ for(const [type,code] of [[gl.VERTEX_SHADER,`#version 300 es
+ layout(location=0) in vec3 p;layout(location=1) in vec3 normal;
+ uniform mat3 rot;uniform vec3 off,sc;uniform vec2 pan;out vec3 world,n;
+ void main(){world=rot*(p+off);n=rot*normal;gl_Position=vec4(world*sc+vec3(pan,0.),1.);}`],
+ [gl.FRAGMENT_SHADER,`#version 300 es
+ precision highp float;in vec3 n,world;out vec4 frag;uniform vec3 color;uniform bool picking;
+ void main(){if(picking){frag=vec4(color,1.);return;}
+ vec3 face=normalize(cross(dFdx(world),dFdy(world)));vec3 v=normalize(n);
+ if(dot(face,v)<0.)v=-v;float cosine=dot(face,v);v=normalize(mix(face,v,smoothstep(.94,.999,cosine)));if(v.z<0.)v=-v;
+ vec3 r=reflect(vec3(0.,0.,-1.),v);
+ float diffuse=.52+.52*max(0.,dot(normalize(vec3(-.5,.65,.7)),v))+.12*v.y;
+ float high=.27*pow(max(0.,dot(r,normalize(vec3(-.4,.66,.67)))),20.)+.17*pow(max(0.,dot(r,normalize(vec3(.74,.48,-.25)))),12.);
+ frag=vec4(color*diffuse+vec3(high+.13*pow(1.-abs(v.z),3.)),1.);}`]]){
+ const s=gl.createShader(type);gl.shaderSource(s,code);gl.compileShader(s);
+ if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));gl.attachShader(program,s)}
+ gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+ gl.useProgram(program);gl.enable(gl.DEPTH_TEST);gl.disable(gl.DITHER);
+}
+const U=k=>gl.getUniformLocation(program,k);
+async function unpack(o){
+ const compressed=Uint8Array.from(atob(chunks[o.i]),s=>s.charCodeAt(0));
+ const stream=new Blob([compressed]).stream().pipeThrough(new DecompressionStream('deflate'));
+ const data=await new Response(stream).arrayBuffer(),nv=o.count*3;
+ const raw=new Uint16Array(data,0,nv),p=new Float32Array(nv),n=new Float32Array(nv);
+ const f=o.wide?new Uint32Array(data.slice(nv*2)):new Uint16Array(data,nv*2);
+ for(let i=0;i<nv;i++)p[i]=o.lo[i%3]+raw[i]*o.span[i%3]/65535;
+ for(let i=0;i<f.length;i+=3){
+ const a=3*f[i],b=3*f[i+1],c=3*f[i+2];
+ const x=p[b]-p[a],y=p[b+1]-p[a+1],z=p[b+2]-p[a+2],u=p[c]-p[a],v=p[c+1]-p[a+1],w=p[c+2]-p[a+2];
+ let nx=y*w-z*v,ny=z*u-x*w,nz=x*v-y*u,d=Math.hypot(nx,ny,nz)||1;
+ for(let j=i;j<i+3;j++){let k=3*f[j];n[k]+=nx/Math.sqrt(d);n[k+1]+=ny/Math.sqrt(d);n[k+2]+=nz/Math.sqrt(d)}}
+ o.vao=gl.createVertexArray();gl.bindVertexArray(o.vao);
+ for(const [i,array] of [p,n].entries()){
+ const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,array,gl.STATIC_DRAW);gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,3,gl.FLOAT,false,0,0)}
+ const idx=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,idx);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,f,gl.STATIC_DRAW);
+}
+function draw(at=null){
+ if(!ready||!active.length)return;
+ let d=Math.min(2,window.devicePixelRatio||1),w=Math.floor(canvas.clientWidth*d),h=Math.floor(canvas.clientHeight*d);
+ if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+ gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ const a=Math.cos(az),b=Math.sin(az),c=Math.cos(el),s=Math.sin(el),rot=[a,-b*s,b*c,b,a*s,-a*c,0,c,s];
+ let lo=[Infinity,Infinity,Infinity],hi=lo.map(x=>-x);
+ for(const o of active){
+ o.shift=o.offset.map(x=>x*(active.length>1?+$('range').value/100:0));
+ for(let i=0;i<3;i++){let center=0,rad=0;
+ for(let j=0;j<3;j++){const k=rot[i+3*j];center+=k*(o.lo[j]+o.span[j]/2+o.shift[j]);rad+=Math.abs(k)*o.span[j]/2}
+ lo[i]=Math.min(lo[i],center-rad);hi[i]=Math.max(hi[i],center+rad)}}
+ let mid=lo.map((_,i)=>lo.reduce((sum,x,j)=>sum+(x+hi[j])*.5*rot[i*3+j],0));
+ const size=1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
+ gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
+ gl.uniform1i(U('picking'),!!at);
+ for(const o of active){
+ gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
+ let id=o.i+1;
+ gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:o.rgb);
+ gl.drawElements(gl.TRIANGLES,o.faces*3,o.wide?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}
+ if(at){const rect=canvas.getBoundingClientRect(),px=new Uint8Array(4);gl.readPixels(Math.floor((at.clientX-rect.left)*w/rect.width),h-1-Math.floor((at.clientY-rect.top)*h/rect.height),1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);return catalog[px[0]+256*px[1]-1]||null}
+}
+
+function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
+function viewFor(o){
+ if(o.base)return 'service';
+ if(o.key==='Fullseat')return 'seat';if(o.key==='SeatFoam')return 'foam';
+ if(o.group==='Curved skins')return 'skins';if(o.key==='StockRoller')return 'roller';
+ return o.group;
+}
+function listing(){
+ let q=$('query').value.toLowerCase().replace(/[ .-]/g,''),shown=$('filter').value==='view'?active:catalog;
+ let entries=shown.filter(o=>[o.key,o.name,o.row,o.number,o.group].join(' ').toLowerCase().replace(/[ .-]/g,'').includes(q));
+ $('total').textContent=entries.length+' / '+catalog.length;
+ const list=$('list');list.replaceChildren();
+ for(const o of entries){
+ const button=document.createElement('button'),line=document.createElement('span');
+ line.textContent=(hidden.has(o)?'Hidden · ':'')+o.key+'   /   '+o.row;
+ button.append(line,document.createTextNode(o.name));button.classList.toggle('on',pick===o);
+ button.onclick=()=>{if(!active.includes(o)){G.value=viewFor(o);solo=false;hidden.clear();$('range').value=0;pose()}pick=o;show()};
+ button.ondblclick=()=>{pick=o;solo=true;pose();show()};list.appendChild(button)}
+ if(!entries.length)list.textContent='No matching parts';
+}
+async function show(){
+ const id=++seq;ready=false;
+ const [name,test,hint]=views[G.value];
+ active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&!hidden.has(o));
+ $('title').textContent=solo?pick.name:name;$('hint').textContent=hint;
+ $('visible').textContent=active.length+' / '+catalog.filter(test).length+' shown';
+ $('label').textContent=pick?pick.key+' · '+pick.name:'Select a component';
+ $('meta').textContent=pick?[pick.row,pick.number,pick.group,pick.size.join(' × ')+' mm'].filter(Boolean).join('   /   '):'Click the model or search the parts list.';
+ $('isolate').disabled=!pick||solo;$('hide').disabled=!pick||solo||active.length<2;$('back').disabled=!solo;
+ $('range').disabled=active.length<2;$('restore').disabled=!hidden.size;
+ listing();
+ try{
+ const todo=active.filter(o=>!o.vao);
+ for(let i=0;i<todo.length;i+=12){
+ if(id!==seq)return;
+ $('loading').hidden=false;$('loading').textContent='Preparing geometry · '+i+' / '+todo.length;
+ await Promise.all(todo.slice(i,i+12).map(o=>o.task||(o.task=unpack(o))))}
+ if(id!==seq)return;
+ $('loading').hidden=true;ready=true;draw()
+ }catch(e){problem(e)}
+}
+function change(){
+ solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
+ if(['front','rear','inner','outer','seal38','seal40','rearalt'].includes(G.value))pose(-.46,.38);else pose();
+ show();
+}
+G.onchange=()=>{history.replaceState(null,'','#'+encodeURIComponent(G.value));change()};$('query').oninput=listing;$('filter').onchange=listing;
+$('range').oninput=()=>draw();$('reset').onclick=change;
+$('restore').onclick=()=>{hidden.clear();show()};
+$('side').onclick=()=>pose(0,0);$('top').onclick=()=>pose(0,pi/2);$('bottom').onclick=()=>pose(0,-pi/2);
+$('turn').onclick=()=>{az+=pi;draw()};
+$('hide').onclick=()=>{hidden.add(pick);pick=null;show()};
+$('isolate').onclick=()=>{solo=true;pose();show()};$('back').onclick=()=>{solo=false;pose();show()};
+function magnify(x){zoom=Math.min(40,Math.max(.15,zoom*x));draw()}
+$('in').onclick=()=>magnify(1.3);$('out').onclick=()=>magnify(.77);
+canvas.onwheel=e=>{e.preventDefault();magnify(Math.exp(-e.deltaY*.001))};
+canvas.oncontextmenu=e=>e.preventDefault();
+let drag=null;
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,0,e.shiftKey||e.button===2]};
+canvas.onpointermove=e=>{
+ if(!drag||!canvas.hasPointerCapture(e.pointerId))return;
+ const x=e.clientX-drag[0],y=e.clientY-drag[1];
+ if(drag[3]){pan[0]+=2*x/canvas.clientWidth;pan[1]-=2*y/canvas.clientHeight}
+ else{az-=.008*x;el=Math.max(-pi/2,Math.min(pi/2,el+.008*y))}
+ drag=[e.clientX,e.clientY,drag[2]+Math.hypot(x,y),drag[3]];draw()};
+canvas.onpointerup=e=>{
+ if(drag&&drag[2]<5&&ready&&!solo){pick=draw(e);show();$('list').querySelector('.on')?.scrollIntoView({block:'nearest'})}drag=null};
+canvas.onpointercancel=()=>drag=null;
+canvas.ondblclick=()=>{if(solo){solo=false;pose();show()}else if(pick){solo=true;pose();show()}};
+window.onresize=()=>draw();
+window.onkeydown=e=>{if(e.key==='Escape'){solo=false;pick=null;pose();show()}};
+try{init();let start=decodeURIComponent(location.hash.slice(1));G.value=Object.hasOwn(views,start)?start:'service';change()}catch(e){problem(e)}

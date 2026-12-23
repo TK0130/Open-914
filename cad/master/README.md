@@ -1,0 +1,45 @@
+# Open 914 master assembly
+
+[Launch the browser viewer](https://tk0130.github.io/Open-914/) · [GitHub 3D preview](Open914-preview.stl) · [FreeCAD](Open914.FCStd) · [STEP](Open914.step) · [Occurrence list](parts.json)
+
+[![The service layout with four outboard brake assemblies](review.png)](https://tk0130.github.io/Open-914/)
+
+### Inspect a part
+
+Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surface or a search result to see its key, BOM reference and approximate axis-aligned extents in mm. Search accepts Porsche numbers with or without spaces. Double-click or press **Isolate** for a single part. **Return** restores the group. Use **Hide** to expose internal details and **Explode** to separate components. These offsets illustrate assembly relationships and are independent of service removal paths.
+
+| View | Contents |
+| --- | --- |
+| [Service layout](https://tk0130.github.io/Open-914/) | 387 active solid occurrences |
+| [Body and fittings](https://tk0130.github.io/Open-914/#body) | 297 components including the [118-piece structure](https://tk0130.github.io/Open-914/#structure), panels, roof, glass, seals, trim, lights and mirrors |
+| [Front corner](https://tk0130.github.io/Open-914/#front) | One integral disc and hub plus 24 inner and 17 outer bearing pieces per side |
+| [Rear corner](https://tk0130.github.io/Open-914/#rear) | One disc and two retaining screws per side |
+| [Curved skins](https://tk0130.github.io/Open-914/#skins) | 16 later photo-based body surfaces in a separate study frame |
+| [38 mm](https://tk0130.github.io/Open-914/#seal38) and [40 mm](https://tk0130.github.io/Open-914/#seal40) seal studies | Two mutually exclusive options, each with three components per side |
+| [Rear height study](https://tk0130.github.io/Open-914/#rearalt) | Two alternative 79.5 mm discs in place of the 72.5 mm pair |
+| [Trunk roller](https://tk0130.github.io/Open-914/#roller), [driver seat](https://tk0130.github.io/Open-914/#seat) and [seat foam](https://tk0130.github.io/Open-914/#foam) | One existing solid and two original scan meshes retained in local coordinates |
+
+### What the files represent
+
+* **FreeCAD** contains 420 entries in switchable groups. It opens with 387 visible solids and 33 hidden references or alternatives. Display one study at a time. The closed body comes from [the reviewed vehicle](../review/chassis/Vehicle/Vehicle.FCStd). The [curved panels](../review/outer/Outer.FCStd) need registration and interface checks before replacing the body panels. Prior revisions, cutaways and motion poses remain in their source folders.
+* **STEP** contains all 387 active solids with unique labels. Each occurrence represents one geometric component. Both sides and all individual bearing rollers count separately. These counts differ from the [BOM](../../bom/README.md), which includes unmodeled parts and variant rows.
+* **Browser** includes all 420 entries as reduced meshes with per-part position quantization. The [standalone viewer](../../viewer/index.html) works offline after downloading the viewer directory and opening index.html in a modern browser with WebGL 2 and DecompressionStream support. The smaller STL provides a single-color GitHub preview of only the active set. [Triangle ranges](preview-index.json) identify every component in the STL.
+* **Positioning** uses millimeters. Disc origins are at X −510 front and 1940 rear, Y ±940, Z 160. These are outboard inspection stations. Track, ride height and installed brake alignment are unverified. The [brake notes](../discs/README.md) and [bearing notes](../front-bearings/README.md) identify the measured or published inputs and assumptions. No complete vehicle clearance or factory tolerance validation has been performed. Do not use display meshes for measurement or fabrication.
+
+### Rebuild and check
+
+From the repository root, use FreeCAD 1.1 with NumPy, a separate Python with NumPy and fast-simplification 0.2.0, Blender 3.5 for the lightweight STL and Node.js for the tracker tests. The build reads the checked-in source documents, seat archives, [display settings](body-display.json) and BOM. Update the expected counts in the generators and checks when extending the assembly.
+
+```powershell
+$fc = 'C:/Program Files/FreeCAD 1.1/bin/python.exe'
+& $fc cad/master/make_master.py step
+& $fc cad/master/tessellate.py
+python cad/master/pack.py
+blender --background --factory-startup --python-exit-code 1 --python cad/master/pack.py -- --stl
+python scripts/verify.py
+python cad/master/browser-test.py
+```
+
+Open `build/master-test.html` in a WebGL 2 browser to exercise picking, hiding, search, isolation, view counts and the explode slider. The header reports the result.
+
+The generator reopens the native document and checks each STEP solid after export. Offline tests compare the saved documents, mesh payloads, preview ranges and part keys. The public GitHub Pages branch `codex/914-viewer` serves only the contents of [viewer](../../viewer). Publish that directory as the root of the Pages branch after updating the models.

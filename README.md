@@ -1,5 +1,13 @@
 # Open-914
 
+**[Explore the 1974 US 914-4 in 3D](https://tk0130.github.io/Open-914/)** | [GitHub STL preview](cad/master/Open914-preview.stl) | [Master FreeCAD](cad/master/Open914.FCStd) | [Master STEP](cad/master/Open914.step)
+
+[![Open 914 assembly explorer](cad/master/review.png)](https://tk0130.github.io/Open-914/)
+
+Search 420 components and references by name, part number or BOM row. Inspect the [bare chassis](https://tk0130.github.io/Open-914/#structure), [curved panel study](https://tk0130.github.io/Open-914/#skins), [front hub and bearings](https://tk0130.github.io/Open-914/#front) or [rear disc and screws](https://tk0130.github.io/Open-914/#rear).
+
+The [master assembly](cad/master/README.md) opens with 387 solids. The four brake assemblies sit outboard for inspection. The remaining 33 entries include alternative geometry and scans. The car is still in progress and physical fit remains unverified. See the [brake disc section drawings and dimensional sources](cad/discs/README.md).
+
 ## 1974 US 914-4 · engineering register
 
 Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.

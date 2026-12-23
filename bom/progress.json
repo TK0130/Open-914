@@ -1,4 +1,89 @@
 {
+  "P223-04": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "CrossTube Tubular carrier with rack pedestals and bored pivot sleeves. Estimated mounting pads."
+  },
+  "P223-40": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WishboneL Lower wishbone L. Static model. Check dimensions and application."
+  },
+  "P223-43": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WishboneR Lower wishbone R. Static model. Check dimensions and application."
+  },
+  "P223-47": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ArmClampR / ArmClampL Front pivot bracket. Static model. Check dimensions and application."
+  },
+  "P224-02": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TorsionL 17.9 mm torsion bar L. Static model. Check dimensions and application."
+  },
+  "P224-04": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TorsionR 17.9 mm torsion bar R. Static model. Check dimensions and application."
+  },
+  "P224-07": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "AdjustR / AdjustL Torsion bar adjuster. Static model. Check dimensions and application."
+  },
+  "P226-10": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "StrutL Left late wedge-pin strut with spindle, steering arm and 76 mm caliper ear spacing."
+  },
+  "P226-12": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "StrutR Right late wedge-pin strut with spindle, steering arm and 76 mm caliper ear spacing."
+  },
+  "P226-17": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "InsertR / InsertL Boge insert and gland. Static model. Check dimensions and application."
+  },
+  "P226-27": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BufferR / BufferL Damper compression stop. Static model. Check dimensions and application."
+  },
+  "P226-29": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ShieldR / ShieldL Telescoping dust shield. Static model. Check dimensions and application."
+  },
+  "P226-32": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TopMountR / TopMountL Three-hole strut top mount. Static model. Check dimensions and application."
+  },
+  "P226-38": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TopNutR / TopNutL Strut retaining nut M14. Static model. Check dimensions and application."
+  },
+  "P226-49": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BallR / BallL Lower ball joint and boot. Static model. Check dimensions and application."
+  },
+  "P226-62": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BallNutR / BallNutL Slotted ball joint retainer. Static model. Check dimensions and application."
+  },
+  "P227-14": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WedgeR / WedgeL Ball joint wedge pin. Static model. Check dimensions and application."
+  },
   "P228-06": {
     "state": "Study",
     "path": "cad/front-bearings/Inner.step",
@@ -13,6 +98,146 @@
     "state": "Study",
     "path": "cad/front-bearings/README.md",
     "note": "Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection."
+  },
+  "P228-15": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ThrustR / ThrustL Keyed thrust washer. Static model. Check dimensions and application."
+  },
+  "P228-17": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "HubNutL Split spindle clamp nut L. Static model. Check dimensions and application."
+  },
+  "P228-20": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "HubNutR Split spindle clamp nut R. Static model. Check dimensions and application."
+  },
+  "P228-35": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "HubCoverR / HubCoverL Grease cap. Static model. Check dimensions and application."
+  },
+  "P230-03": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "Rack Steering gear with pinion boss and lower flange. Rack travel and internal teeth omitted."
+  },
+  "P230-18": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TieBushR / TieBushL Tie rod pivot bush. Static model. Check dimensions and application."
+  },
+  "P230-19": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BellowsR / BellowsL Rack gaiter. Static model. Check dimensions and application."
+  },
+  "P230-20": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BandWideR / BandWideL Gaiter retaining band. Static model. Check dimensions and application."
+  },
+  "P230-21": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BandNarrowR / BandNarrowL Gaiter retaining band. Static model. Check dimensions and application."
+  },
+  "P230-23": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TieRodR / TieRodL Tie rod and adjusting flats. Static model. Check dimensions and application."
+  },
+  "P230-37": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "RodEndR / RodEndL Outer tie rod ball joint. Static model. Check dimensions and application."
+  },
+  "P230-38": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "RodNutR / RodNutL Castellated tie rod nut. Static model. Check dimensions and application."
+  },
+  "P230-43": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ForkR / ForkL Inner tie rod clevis. Static model. Check dimensions and application."
+  },
+  "P230-44": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ForkBoltR / ForkBoltL Clevis pivot bolt. Static model. Check dimensions and application."
+  },
+  "P230-49": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "LowerShaft Lower steering shaft and flange. Static model. Check dimensions and application."
+  },
+  "P230-50": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "Coupling Flexible steering disc. Static model. Check dimensions and application."
+  },
+  "P230-57": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ColumnBearing Lower shaft bearing. Static model. Check dimensions and application."
+  },
+  "P231-03": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ColumnBoot Steering shaft bellows. Static model. Check dimensions and application."
+  },
+  "P231-07": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "Intermediate Intermediate steering shaft. Static model. Check dimensions and application."
+  },
+  "P231-18": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "CardanLowerIn / CardanLowerSpider / CardanLowerOut / CardanUpperIn / CardanUpperSpider / CardanUpperOut Two three-piece universal joints, shared assembly number. Yokes and spiders only. Verify supersession."
+  },
+  "P238-04": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "MainShaft Steering wheel shaft. Static model. Check dimensions and application."
+  },
+  "P238-05": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "Guide Guide sleeve. Static model. Check dimensions and application."
+  },
+  "P238-09": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "Handwheel Four-spoke 380 mm wheel study. Grip, hub and dish need measurements."
+  },
+  "P238-18": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WheelNut Steering wheel nut M18. Static model. Check dimensions and application."
+  },
+  "P238-23": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "HornPad Unmarked butterfly horn pad. Porsche option has no dedicated number on this row."
+  },
+  "P238-25": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ColumnClip1 / ColumnClip2 Bearing circlip 1. Static model. Check dimensions and application."
+  },
+  "P238-27": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ColumnRace Column ball bearing envelope. Static model. Check dimensions and application."
+  },
+  "P238-34": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ColumnTube 1974 upper tube with two mounting tabs and four holes. Approximate hole pattern."
   },
   "P251-02": {
     "state": "Study",
@@ -48,6 +273,11 @@
     "state": "Study",
     "path": "cad/discs/Retainer.step",
     "note": "Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope."
+  },
+  "P291-04": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location."
   },
   "P298-36": {
     "state": "Study",
@@ -423,6 +653,21 @@
     "state": "Study",
     "path": "cad/targa/Targa.step",
     "note": "E13R Targa top to window seal R. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified."
+  },
+  "P428-02": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "SwitchShell Switch housing and lock boss. No wiring or ignition internals."
+  },
+  "P428-08": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "SignalLever Turn signal lever. Static model. Check dimensions and application."
+  },
+  "P428-09": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WiperLever Wiper lever. Static model. Check dimensions and application."
   },
   "P444-24": {
     "state": "Study",

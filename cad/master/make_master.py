@@ -90,6 +90,10 @@ assert set(rocker_info)==set(rockers) and len(rockers)==66
 hardware=set(rockers)-set(shapes)
 assert len(hardware)==58 and all(k.startswith('Sill') for k in hardware)
 shapes.update(rockers)
+axle_info=data(cad/'axle/parts.json')
+axle=load_doc(cad/'axle/FrontAxle.FCStd')
+assert set(axle_info)==set(axle) and set(axle)&set(shapes)=={'F01'}
+shapes.update(axle)
 
 for r in data(vehicle/'check.json')['parts']:
     k=r['key'];c,d=colors[k]
@@ -99,6 +103,7 @@ for r in data(vehicle/'check.json')['parts']:
     else:label=r['name']
     if k in tail_info:label,row,c,d=tail_info[k]
     if k in rocker_info:label,row,c,d=rocker_info[k]
+    if k in axle_info:label,row,c,d,_=axle_info[k]
     if k=='U01':c='#b93b2e'
     if k.startswith('L15'):label='Domed amber turn signal lens '+k[-1]
     add(k,label,bodygroup(r),shapes[k],row,c,d)
@@ -140,6 +145,9 @@ for s,letter in [(-1,'L'),(1,'R')]:
         if k!='SeatBase' and s>0:row='P351-34'
         add(k+letter,label+' '+letter,'Seats',at(seat[k],563,364*s,187),row,col,delta)
 assert len(items)==499
+for k,(label,row,col,offset,group) in axle_info.items():
+    if k!='F01':add(k,label,group,shapes[k],row,col,offset)
+assert len(items)==574
 for s,letter in [(-1,'L'),(1,'R')]:
     for part in ['Seal38','Seal40']:
         for name,b in bearing_set(part):
@@ -163,7 +171,9 @@ doc.recompute()
 print('Saving',len(links),'items',flush=True)
 doc.saveAs(str(here/'Open914.FCStd'))
 (here/'parts.json').write_text(json.dumps(links,indent=1)+'\n')
-if 'step' in sys.argv:export_checked(here/'Open914.step',items,interchange)
+if 'step' in sys.argv:
+    from compact import compact
+    export_checked(here/'Open914.step',items,interchange,postprocess=compact)
 App.closeDocument(doc.Name)
 doc=App.openDocument(str(here/'Open914.FCStd'))
 for i,row in enumerate(links):

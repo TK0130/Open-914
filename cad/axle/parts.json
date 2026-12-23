@@ -1,0 +1,838 @@
+{
+ "StrutR": [
+  "Wedge-pin strut and spindle R",
+  "P226-12",
+  "#373e43",
+  [
+   0,
+   0,
+   0
+  ],
+  "Front suspension"
+ ],
+ "StrutL": [
+  "Wedge-pin strut and spindle L",
+  "P226-10",
+  "#373e43",
+  [
+   0,
+   0,
+   0
+  ],
+  "Front suspension"
+ ],
+ "WedgeR": [
+  "Ball joint wedge pin R",
+  "P227-14",
+  "#bba274",
+  [
+   75,
+   0,
+   0
+  ],
+  "Front suspension"
+ ],
+ "WedgeL": [
+  "Ball joint wedge pin L",
+  "P227-14",
+  "#bba274",
+  [
+   75,
+   0,
+   0
+  ],
+  "Front suspension"
+ ],
+ "BallR": [
+  "Lower ball joint and boot R",
+  "P226-49",
+  "#596771",
+  [
+   0,
+   0,
+   -145
+  ],
+  "Front suspension"
+ ],
+ "BallL": [
+  "Lower ball joint and boot L",
+  "P226-49",
+  "#596771",
+  [
+   0,
+   0,
+   -145
+  ],
+  "Front suspension"
+ ],
+ "BallNutR": [
+  "Slotted ball joint retainer R",
+  "P226-62",
+  "#bba274",
+  [
+   0,
+   0,
+   -203
+  ],
+  "Front suspension"
+ ],
+ "BallNutL": [
+  "Slotted ball joint retainer L",
+  "P226-62",
+  "#bba274",
+  [
+   0,
+   0,
+   -203
+  ],
+  "Front suspension"
+ ],
+ "InsertR": [
+  "Boge insert and gland R",
+  "P226-17",
+  "#acb7bf",
+  [
+   0,
+   0,
+   178
+  ],
+  "Front suspension"
+ ],
+ "InsertL": [
+  "Boge insert and gland L",
+  "P226-17",
+  "#acb7bf",
+  [
+   0,
+   0,
+   178
+  ],
+  "Front suspension"
+ ],
+ "BufferR": [
+  "Damper compression stop R",
+  "P226-27",
+  "#b88951",
+  [
+   0,
+   0,
+   240
+  ],
+  "Front suspension"
+ ],
+ "BufferL": [
+  "Damper compression stop L",
+  "P226-27",
+  "#b88951",
+  [
+   0,
+   0,
+   240
+  ],
+  "Front suspension"
+ ],
+ "ShieldR": [
+  "Telescoping dust shield R",
+  "P226-29",
+  "#596771",
+  [
+   0,
+   0,
+   282
+  ],
+  "Front suspension"
+ ],
+ "ShieldL": [
+  "Telescoping dust shield L",
+  "P226-29",
+  "#596771",
+  [
+   0,
+   0,
+   282
+  ],
+  "Front suspension"
+ ],
+ "TopMountR": [
+  "Three-hole strut top mount R",
+  "P226-32",
+  "#373e43",
+  [
+   0,
+   0,
+   328
+  ],
+  "Front suspension"
+ ],
+ "TopMountL": [
+  "Three-hole strut top mount L",
+  "P226-32",
+  "#373e43",
+  [
+   0,
+   0,
+   328
+  ],
+  "Front suspension"
+ ],
+ "TopNutR": [
+  "Strut retaining nut M14 R",
+  "P226-38",
+  "#bba274",
+  [
+   0,
+   0,
+   390
+  ],
+  "Front suspension"
+ ],
+ "TopNutL": [
+  "Strut retaining nut M14 L",
+  "P226-38",
+  "#bba274",
+  [
+   0,
+   0,
+   390
+  ],
+  "Front suspension"
+ ],
+ "ThrustR": [
+  "Keyed thrust washer R",
+  "P228-15",
+  "#acb7bf",
+  [
+   0,
+   280,
+   0
+  ],
+  "Front suspension"
+ ],
+ "ThrustL": [
+  "Keyed thrust washer L",
+  "P228-15",
+  "#acb7bf",
+  [
+   0,
+   -280,
+   0
+  ],
+  "Front suspension"
+ ],
+ "HubNutR": [
+  "Split spindle clamp nut R",
+  "P228-20",
+  "#bba274",
+  [
+   0,
+   339,
+   0
+  ],
+  "Front suspension"
+ ],
+ "HubNutL": [
+  "Split spindle clamp nut L",
+  "P228-17",
+  "#bba274",
+  [
+   0,
+   -339,
+   0
+  ],
+  "Front suspension"
+ ],
+ "HubCoverR": [
+  "Grease cap R",
+  "P228-35",
+  "#596771",
+  [
+   0,
+   407,
+   0
+  ],
+  "Front suspension"
+ ],
+ "HubCoverL": [
+  "Grease cap L",
+  "P228-35",
+  "#596771",
+  [
+   0,
+   -407,
+   0
+  ],
+  "Front suspension"
+ ],
+ "WishboneR": [
+  "Lower wishbone R",
+  "P223-43",
+  "#596771",
+  [
+   0,
+   0,
+   -88
+  ],
+  "Front suspension"
+ ],
+ "WishboneL": [
+  "Lower wishbone L",
+  "P223-40",
+  "#596771",
+  [
+   0,
+   0,
+   -88
+  ],
+  "Front suspension"
+ ],
+ "ArmClampR": [
+  "Front pivot bracket R",
+  "P223-47",
+  "#373e43",
+  [
+   -65,
+   0,
+   -99
+  ],
+  "Front suspension"
+ ],
+ "ArmClampL": [
+  "Front pivot bracket L",
+  "P223-47",
+  "#373e43",
+  [
+   -65,
+   0,
+   -99
+  ],
+  "Front suspension"
+ ],
+ "CrossTube": [
+  "Front axle carrier",
+  "P223-04",
+  "#596771",
+  [
+   0,
+   0,
+   -187
+  ],
+  "Front suspension"
+ ],
+ "TorsionR": [
+  "17.9 mm torsion bar R",
+  "P224-04",
+  "#bba274",
+  [
+   -567,
+   0,
+   0
+  ],
+  "Front suspension"
+ ],
+ "TorsionL": [
+  "17.9 mm torsion bar L",
+  "P224-02",
+  "#bba274",
+  [
+   -567,
+   0,
+   0
+  ],
+  "Front suspension"
+ ],
+ "AdjustR": [
+  "Torsion bar adjuster R",
+  "P224-07",
+  "#373e43",
+  [
+   83,
+   0,
+   -97
+  ],
+  "Front suspension"
+ ],
+ "AdjustL": [
+  "Torsion bar adjuster L",
+  "P224-07",
+  "#373e43",
+  [
+   83,
+   0,
+   -97
+  ],
+  "Front suspension"
+ ],
+ "Rack": [
+  "Manual steering gear",
+  "P230-03",
+  "#596771",
+  [
+   0,
+   0,
+   0
+  ],
+  "Steering rack"
+ ],
+ "BellowsR": [
+  "Rack gaiter R",
+  "P230-19",
+  "#282d31",
+  [
+   0,
+   105,
+   0
+  ],
+  "Steering rack"
+ ],
+ "BellowsL": [
+  "Rack gaiter L",
+  "P230-19",
+  "#282d31",
+  [
+   0,
+   -105,
+   0
+  ],
+  "Steering rack"
+ ],
+ "BandWideR": [
+  "Gaiter retaining band R",
+  "P230-20",
+  "#bba274",
+  [
+   0,
+   43,
+   0
+  ],
+  "Steering rack"
+ ],
+ "BandWideL": [
+  "Gaiter retaining band L",
+  "P230-20",
+  "#bba274",
+  [
+   0,
+   -43,
+   0
+  ],
+  "Steering rack"
+ ],
+ "BandNarrowR": [
+  "Gaiter retaining band R",
+  "P230-21",
+  "#bba274",
+  [
+   0,
+   192,
+   0
+  ],
+  "Steering rack"
+ ],
+ "BandNarrowL": [
+  "Gaiter retaining band L",
+  "P230-21",
+  "#bba274",
+  [
+   0,
+   -192,
+   0
+  ],
+  "Steering rack"
+ ],
+ "ForkR": [
+  "Inner tie rod clevis R",
+  "P230-43",
+  "#596771",
+  [
+   0,
+   221,
+   0
+  ],
+  "Steering rack"
+ ],
+ "ForkL": [
+  "Inner tie rod clevis L",
+  "P230-43",
+  "#596771",
+  [
+   0,
+   -221,
+   0
+  ],
+  "Steering rack"
+ ],
+ "TieBushR": [
+  "Tie rod pivot bush R",
+  "P230-18",
+  "#bba274",
+  [
+   0,
+   246,
+   0
+  ],
+  "Steering rack"
+ ],
+ "TieBushL": [
+  "Tie rod pivot bush L",
+  "P230-18",
+  "#bba274",
+  [
+   0,
+   -246,
+   0
+  ],
+  "Steering rack"
+ ],
+ "ForkBoltR": [
+  "Clevis pivot bolt R",
+  "P230-44",
+  "#acb7bf",
+  [
+   -86,
+   236,
+   0
+  ],
+  "Steering rack"
+ ],
+ "ForkBoltL": [
+  "Clevis pivot bolt L",
+  "P230-44",
+  "#acb7bf",
+  [
+   -86,
+   -236,
+   0
+  ],
+  "Steering rack"
+ ],
+ "TieRodR": [
+  "Tie rod and adjusting flats R",
+  "P230-23",
+  "#acb7bf",
+  [
+   0,
+   262,
+   0
+  ],
+  "Steering rack"
+ ],
+ "TieRodL": [
+  "Tie rod and adjusting flats L",
+  "P230-23",
+  "#acb7bf",
+  [
+   0,
+   -262,
+   0
+  ],
+  "Steering rack"
+ ],
+ "RodEndR": [
+  "Outer tie rod ball joint R",
+  "P230-37",
+  "#373e43",
+  [
+   0,
+   310,
+   -72
+  ],
+  "Steering rack"
+ ],
+ "RodEndL": [
+  "Outer tie rod ball joint L",
+  "P230-37",
+  "#373e43",
+  [
+   0,
+   -310,
+   -72
+  ],
+  "Steering rack"
+ ],
+ "RodNutR": [
+  "Castellated tie rod nut R",
+  "P230-38",
+  "#bba274",
+  [
+   0,
+   310,
+   67
+  ],
+  "Steering rack"
+ ],
+ "RodNutL": [
+  "Castellated tie rod nut L",
+  "P230-38",
+  "#bba274",
+  [
+   0,
+   -310,
+   67
+  ],
+  "Steering rack"
+ ],
+ "F01": [
+  "Front pan and steering shaft aperture",
+  "P291-04",
+  "#89a5b1",
+  [
+   0,
+   0,
+   -76
+  ],
+  "Front structure"
+ ],
+ "Coupling": [
+  "Flexible steering disc",
+  "P230-50",
+  "#282d31",
+  [
+   -91,
+   0,
+   88
+  ],
+  "Steering column"
+ ],
+ "LowerShaft": [
+  "Lower steering shaft and flange",
+  "P230-49",
+  "#acb7bf",
+  [
+   0,
+   0,
+   77
+  ],
+  "Steering column"
+ ],
+ "ColumnBearing": [
+  "Lower shaft bearing",
+  "P230-57",
+  "#bba274",
+  [
+   0,
+   0,
+   168
+  ],
+  "Steering column"
+ ],
+ "ColumnBoot": [
+  "Steering shaft bellows",
+  "P231-03",
+  "#282d31",
+  [
+   0,
+   0,
+   128
+  ],
+  "Steering column"
+ ],
+ "CardanLowerIn": [
+  "Input yoke lower joint",
+  "P231-18",
+  "#596771",
+  [
+   -49.450702313545015,
+   35.39118891067437,
+   25.610676143046433
+  ],
+  "Steering column"
+ ],
+ "CardanLowerSpider": [
+  "Spider lower joint",
+  "P231-18",
+  "#bba274",
+  [
+   0.0,
+   0.0,
+   85.0
+  ],
+  "Steering column"
+ ],
+ "CardanLowerOut": [
+  "Output yoke lower joint",
+  "P231-18",
+  "#596771",
+  [
+   65.54473420873853,
+   -34.36669847701426,
+   126.80691154935755
+  ],
+  "Steering column"
+ ],
+ "Intermediate": [
+  "Intermediate steering shaft",
+  "P231-07",
+  "#acb7bf",
+  [
+   0,
+   0,
+   122
+  ],
+  "Steering column"
+ ],
+ "CardanUpperIn": [
+  "Input yoke upper joint",
+  "P231-18",
+  "#596771",
+  [
+   -65.54473420873853,
+   34.36669847701426,
+   124.19308845064245
+  ],
+  "Steering column"
+ ],
+ "CardanUpperSpider": [
+  "Spider upper joint",
+  "P231-18",
+  "#bba274",
+  [
+   0.0,
+   0.0,
+   166.0
+  ],
+  "Steering column"
+ ],
+ "CardanUpperOut": [
+  "Output yoke upper joint",
+  "P231-18",
+  "#596771",
+  [
+   77.22168847767884,
+   0.0,
+   201.52197669973228
+  ],
+  "Steering column"
+ ],
+ "MainShaft": [
+  "Steering wheel shaft",
+  "P238-04",
+  "#acb7bf",
+  [
+   93,
+   0,
+   84
+  ],
+  "Steering column"
+ ],
+ "ColumnTube": [
+  "1974 column tube and four-hole bracket",
+  "P238-34",
+  "#bba274",
+  [
+   0,
+   0,
+   215
+  ],
+  "Steering column"
+ ],
+ "ColumnRace": [
+  "Column ball bearing envelope",
+  "P238-27",
+  "#acb7bf",
+  [
+   0,
+   -80,
+   159
+  ],
+  "Steering column"
+ ],
+ "ColumnClip1": [
+  "Bearing circlip 1",
+  "P238-25",
+  "#373e43",
+  [
+   0,
+   -80,
+   145
+  ],
+  "Steering column"
+ ],
+ "ColumnClip2": [
+  "Bearing circlip 2",
+  "P238-25",
+  "#373e43",
+  [
+   0,
+   -80,
+   170
+  ],
+  "Steering column"
+ ],
+ "Guide": [
+  "Guide sleeve",
+  "P238-05",
+  "#c4bba0",
+  [
+   120,
+   0,
+   205
+  ],
+  "Steering column"
+ ],
+ "SwitchShell": [
+  "Combination switch and lock shell",
+  "P428-02",
+  "#373e43",
+  [
+   178,
+   0,
+   132
+  ],
+  "Steering column"
+ ],
+ "SignalLever": [
+  "Turn signal lever",
+  "P428-08",
+  "#282d31",
+  [
+   156,
+   -94,
+   136
+  ],
+  "Steering column"
+ ],
+ "WiperLever": [
+  "Wiper lever",
+  "P428-09",
+  "#282d31",
+  [
+   156,
+   94,
+   136
+  ],
+  "Steering column"
+ ],
+ "Handwheel": [
+  "Four-spoke hard-rubber steering wheel",
+  "P238-09",
+  "#282d31",
+  [
+   237,
+   0,
+   184
+  ],
+  "Steering column"
+ ],
+ "WheelNut": [
+  "Steering wheel nut M18",
+  "P238-18",
+  "#bba274",
+  [
+   278,
+   0,
+   200
+  ],
+  "Steering column"
+ ],
+ "HornPad": [
+  "Butterfly horn pad",
+  "P238-23",
+  "#373e43",
+  [
+   357,
+   0,
+   249
+  ],
+  "Steering column"
+ ]
+}

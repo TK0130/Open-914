@@ -2,7 +2,7 @@
  {
   "key": "F01",
   "native": "F01",
-  "name": "Front pan and raised rack shelf",
+  "name": "Front pan and steering shaft aperture",
   "group": "Front structure",
   "row": "P291-04",
   "category": "Crude placeholder",
@@ -10,9 +10,9 @@
   "number": "914 501 938 11",
   "color": "#89a5b1",
   "offset": [
-   -124.8,
-   0.0,
-   0.0
+   0,
+   0,
+   -76
   ],
   "base": true,
   "scan": false
@@ -8977,6 +8977,1356 @@
    65,
    0,
    -68
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "StrutR",
+  "native": "StrutR",
+  "name": "Wedge-pin strut and spindle R",
+  "group": "Front suspension",
+  "row": "P226-12",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 082 05",
+  "color": "#373e43",
+  "offset": [
+   0,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "StrutL",
+  "native": "StrutL",
+  "name": "Wedge-pin strut and spindle L",
+  "group": "Front suspension",
+  "row": "P226-10",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 081 05",
+  "color": "#373e43",
+  "offset": [
+   0,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WedgeR",
+  "native": "WedgeR",
+  "name": "Ball joint wedge pin R",
+  "group": "Front suspension",
+  "row": "P227-14",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "911 341 119 07",
+  "color": "#bba274",
+  "offset": [
+   75,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WedgeL",
+  "native": "WedgeL",
+  "name": "Ball joint wedge pin L",
+  "group": "Front suspension",
+  "row": "P227-14",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "911 341 119 07",
+  "color": "#bba274",
+  "offset": [
+   75,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BallR",
+  "native": "BallR",
+  "name": "Lower ball joint and boot R",
+  "group": "Front suspension",
+  "row": "P226-49",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "911 341 049 05",
+  "color": "#596771",
+  "offset": [
+   0,
+   0,
+   -145
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BallL",
+  "native": "BallL",
+  "name": "Lower ball joint and boot L",
+  "group": "Front suspension",
+  "row": "P226-49",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "911 341 049 05",
+  "color": "#596771",
+  "offset": [
+   0,
+   0,
+   -145
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BallNutR",
+  "native": "BallNutR",
+  "name": "Slotted ball joint retainer R",
+  "group": "Front suspension",
+  "row": "P226-62",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 341 425 01",
+  "color": "#bba274",
+  "offset": [
+   0,
+   0,
+   -203
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BallNutL",
+  "native": "BallNutL",
+  "name": "Slotted ball joint retainer L",
+  "group": "Front suspension",
+  "row": "P226-62",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 341 425 01",
+  "color": "#bba274",
+  "offset": [
+   0,
+   0,
+   -203
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InsertR",
+  "native": "InsertR",
+  "name": "Boge insert and gland R",
+  "group": "Front suspension",
+  "row": "P226-17",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 903 00",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   0,
+   178
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InsertL",
+  "native": "InsertL",
+  "name": "Boge insert and gland L",
+  "group": "Front suspension",
+  "row": "P226-17",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 903 00",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   0,
+   178
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BufferR",
+  "native": "BufferR",
+  "name": "Damper compression stop R",
+  "group": "Front suspension",
+  "row": "P226-27",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 343 301 00",
+  "color": "#b88951",
+  "offset": [
+   0,
+   0,
+   240
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BufferL",
+  "native": "BufferL",
+  "name": "Damper compression stop L",
+  "group": "Front suspension",
+  "row": "P226-27",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 343 301 00",
+  "color": "#b88951",
+  "offset": [
+   0,
+   0,
+   240
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldR",
+  "native": "ShieldR",
+  "name": "Telescoping dust shield R",
+  "group": "Front suspension",
+  "row": "P226-29",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 086 00",
+  "color": "#596771",
+  "offset": [
+   0,
+   0,
+   282
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldL",
+  "native": "ShieldL",
+  "name": "Telescoping dust shield L",
+  "group": "Front suspension",
+  "row": "P226-29",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 086 00",
+  "color": "#596771",
+  "offset": [
+   0,
+   0,
+   282
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TopMountR",
+  "native": "TopMountR",
+  "name": "Three-hole strut top mount R",
+  "group": "Front suspension",
+  "row": "P226-32",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "911 341 018 00",
+  "color": "#373e43",
+  "offset": [
+   0,
+   0,
+   328
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TopMountL",
+  "native": "TopMountL",
+  "name": "Three-hole strut top mount L",
+  "group": "Front suspension",
+  "row": "P226-32",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "911 341 018 00",
+  "color": "#373e43",
+  "offset": [
+   0,
+   0,
+   328
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TopNutR",
+  "native": "TopNutR",
+  "name": "Strut retaining nut M14 R",
+  "group": "Front suspension",
+  "row": "P226-38",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 011 021 3",
+  "color": "#bba274",
+  "offset": [
+   0,
+   0,
+   390
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TopNutL",
+  "native": "TopNutL",
+  "name": "Strut retaining nut M14 L",
+  "group": "Front suspension",
+  "row": "P226-38",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 011 021 3",
+  "color": "#bba274",
+  "offset": [
+   0,
+   0,
+   390
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ThrustR",
+  "native": "ThrustR",
+  "name": "Keyed thrust washer R",
+  "group": "Front suspension",
+  "row": "P228-15",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "311 405 661",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   280,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ThrustL",
+  "native": "ThrustL",
+  "name": "Keyed thrust washer L",
+  "group": "Front suspension",
+  "row": "P228-15",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "311 405 661",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -280,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HubNutR",
+  "native": "HubNutR",
+  "name": "Split spindle clamp nut R",
+  "group": "Front suspension",
+  "row": "P228-20",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "131 405 670",
+  "color": "#bba274",
+  "offset": [
+   0,
+   339,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HubNutL",
+  "native": "HubNutL",
+  "name": "Split spindle clamp nut L",
+  "group": "Front suspension",
+  "row": "P228-17",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "131 405 669",
+  "color": "#bba274",
+  "offset": [
+   0,
+   -339,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HubCoverR",
+  "native": "HubCoverR",
+  "name": "Grease cap R",
+  "group": "Front suspension",
+  "row": "P228-35",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "111 405 691 B",
+  "color": "#596771",
+  "offset": [
+   0,
+   407,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HubCoverL",
+  "native": "HubCoverL",
+  "name": "Grease cap L",
+  "group": "Front suspension",
+  "row": "P228-35",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "111 405 691 B",
+  "color": "#596771",
+  "offset": [
+   0,
+   -407,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WishboneR",
+  "native": "WishboneR",
+  "name": "Lower wishbone R",
+  "group": "Front suspension",
+  "row": "P223-43",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 902 00",
+  "color": "#596771",
+  "offset": [
+   0,
+   0,
+   -88
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WishboneL",
+  "native": "WishboneL",
+  "name": "Lower wishbone L",
+  "group": "Front suspension",
+  "row": "P223-40",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 901 00",
+  "color": "#596771",
+  "offset": [
+   0,
+   0,
+   -88
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ArmClampR",
+  "native": "ArmClampR",
+  "name": "Front pivot bracket R",
+  "group": "Front suspension",
+  "row": "P223-47",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "914 341 159 00",
+  "color": "#373e43",
+  "offset": [
+   -65,
+   0,
+   -99
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ArmClampL",
+  "native": "ArmClampL",
+  "name": "Front pivot bracket L",
+  "group": "Front suspension",
+  "row": "P223-47",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "914 341 159 00",
+  "color": "#373e43",
+  "offset": [
+   -65,
+   0,
+   -99
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CrossTube",
+  "native": "CrossTube",
+  "name": "Front axle carrier",
+  "group": "Front suspension",
+  "row": "P223-04",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 013 03",
+  "color": "#596771",
+  "offset": [
+   0,
+   0,
+   -187
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TorsionR",
+  "native": "TorsionR",
+  "name": "17.9 mm torsion bar R",
+  "group": "Front suspension",
+  "row": "P224-04",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 343 108 00",
+  "color": "#bba274",
+  "offset": [
+   -567,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TorsionL",
+  "native": "TorsionL",
+  "name": "17.9 mm torsion bar L",
+  "group": "Front suspension",
+  "row": "P224-02",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 343 107 00",
+  "color": "#bba274",
+  "offset": [
+   -567,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "AdjustR",
+  "native": "AdjustR",
+  "name": "Torsion bar adjuster R",
+  "group": "Front suspension",
+  "row": "P224-07",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "914 341 033 00",
+  "color": "#373e43",
+  "offset": [
+   83,
+   0,
+   -97
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "AdjustL",
+  "native": "AdjustL",
+  "name": "Torsion bar adjuster L",
+  "group": "Front suspension",
+  "row": "P224-07",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "914 341 033 00",
+  "color": "#373e43",
+  "offset": [
+   83,
+   0,
+   -97
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Rack",
+  "native": "Rack",
+  "name": "Manual steering gear",
+  "group": "Steering rack",
+  "row": "P230-03",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 347 010 06",
+  "color": "#596771",
+  "offset": [
+   0,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BellowsR",
+  "native": "BellowsR",
+  "name": "Rack gaiter R",
+  "group": "Steering rack",
+  "row": "P230-19",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "901 347 191 02",
+  "color": "#282d31",
+  "offset": [
+   0,
+   105,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BellowsL",
+  "native": "BellowsL",
+  "name": "Rack gaiter L",
+  "group": "Steering rack",
+  "row": "P230-19",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "901 347 191 02",
+  "color": "#282d31",
+  "offset": [
+   0,
+   -105,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BandWideR",
+  "native": "BandWideR",
+  "name": "Gaiter retaining band R",
+  "group": "Steering rack",
+  "row": "P230-20",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 347 308 00",
+  "color": "#bba274",
+  "offset": [
+   0,
+   43,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BandWideL",
+  "native": "BandWideL",
+  "name": "Gaiter retaining band L",
+  "group": "Steering rack",
+  "row": "P230-20",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 347 308 00",
+  "color": "#bba274",
+  "offset": [
+   0,
+   -43,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BandNarrowR",
+  "native": "BandNarrowR",
+  "name": "Gaiter retaining band R",
+  "group": "Steering rack",
+  "row": "P230-21",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 347 309 00",
+  "color": "#bba274",
+  "offset": [
+   0,
+   192,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BandNarrowL",
+  "native": "BandNarrowL",
+  "name": "Gaiter retaining band L",
+  "group": "Steering rack",
+  "row": "P230-21",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 347 309 00",
+  "color": "#bba274",
+  "offset": [
+   0,
+   -192,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ForkR",
+  "native": "ForkR",
+  "name": "Inner tie rod clevis R",
+  "group": "Steering rack",
+  "row": "P230-43",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 347 315 03",
+  "color": "#596771",
+  "offset": [
+   0,
+   221,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ForkL",
+  "native": "ForkL",
+  "name": "Inner tie rod clevis L",
+  "group": "Steering rack",
+  "row": "P230-43",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 347 315 03",
+  "color": "#596771",
+  "offset": [
+   0,
+   -221,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TieBushR",
+  "native": "TieBushR",
+  "name": "Tie rod pivot bush R",
+  "group": "Steering rack",
+  "row": "P230-18",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "914 347 057 00",
+  "color": "#bba274",
+  "offset": [
+   0,
+   246,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TieBushL",
+  "native": "TieBushL",
+  "name": "Tie rod pivot bush L",
+  "group": "Steering rack",
+  "row": "P230-18",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "914 347 057 00",
+  "color": "#bba274",
+  "offset": [
+   0,
+   -246,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ForkBoltR",
+  "native": "ForkBoltR",
+  "name": "Clevis pivot bolt R",
+  "group": "Steering rack",
+  "row": "P230-44",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "911 347 327 00",
+  "color": "#acb7bf",
+  "offset": [
+   -86,
+   236,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ForkBoltL",
+  "native": "ForkBoltL",
+  "name": "Clevis pivot bolt L",
+  "group": "Steering rack",
+  "row": "P230-44",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "911 347 327 00",
+  "color": "#acb7bf",
+  "offset": [
+   -86,
+   -236,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TieRodR",
+  "native": "TieRodR",
+  "name": "Tie rod and adjusting flats R",
+  "group": "Steering rack",
+  "row": "P230-23",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "911 347 031 01",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   262,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TieRodL",
+  "native": "TieRodL",
+  "name": "Tie rod and adjusting flats L",
+  "group": "Steering rack",
+  "row": "P230-23",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "911 347 031 01",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -262,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RodEndR",
+  "native": "RodEndR",
+  "name": "Outer tie rod ball joint R",
+  "group": "Steering rack",
+  "row": "P230-37",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "911 347 322 04",
+  "color": "#373e43",
+  "offset": [
+   0,
+   310,
+   -72
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RodEndL",
+  "native": "RodEndL",
+  "name": "Outer tie rod ball joint L",
+  "group": "Steering rack",
+  "row": "P230-37",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "911 347 322 04",
+  "color": "#373e43",
+  "offset": [
+   0,
+   -310,
+   -72
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RodNutR",
+  "native": "RodNutR",
+  "name": "Castellated tie rod nut R",
+  "group": "Steering rack",
+  "row": "P230-38",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 011 210 1",
+  "color": "#bba274",
+  "offset": [
+   0,
+   310,
+   67
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RodNutL",
+  "native": "RodNutL",
+  "name": "Castellated tie rod nut L",
+  "group": "Steering rack",
+  "row": "P230-38",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "N 011 210 1",
+  "color": "#bba274",
+  "offset": [
+   0,
+   -310,
+   67
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Coupling",
+  "native": "Coupling",
+  "name": "Flexible steering disc",
+  "group": "Steering column",
+  "row": "P230-50",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "901 347 201 02",
+  "color": "#282d31",
+  "offset": [
+   -91,
+   0,
+   88
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LowerShaft",
+  "native": "LowerShaft",
+  "name": "Lower steering shaft and flange",
+  "group": "Steering column",
+  "row": "P230-49",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 347 210 00",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   0,
+   77
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ColumnBearing",
+  "native": "ColumnBearing",
+  "name": "Lower shaft bearing",
+  "group": "Steering column",
+  "row": "P230-57",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "911 347 029 01",
+  "color": "#bba274",
+  "offset": [
+   0,
+   0,
+   168
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ColumnBoot",
+  "native": "ColumnBoot",
+  "name": "Steering shaft bellows",
+  "group": "Steering column",
+  "row": "P231-03",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "914 347 393 00",
+  "color": "#282d31",
+  "offset": [
+   0,
+   0,
+   128
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CardanLowerIn",
+  "native": "CardanLowerIn",
+  "name": "Input yoke lower joint",
+  "group": "Steering column",
+  "row": "P231-18",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "930 347 025 02",
+  "color": "#596771",
+  "offset": [
+   -49.450702313545015,
+   35.39118891067437,
+   25.610676143046433
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CardanLowerSpider",
+  "native": "CardanLowerSpider",
+  "name": "Spider lower joint",
+  "group": "Steering column",
+  "row": "P231-18",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "930 347 025 02",
+  "color": "#bba274",
+  "offset": [
+   0.0,
+   0.0,
+   85.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CardanLowerOut",
+  "native": "CardanLowerOut",
+  "name": "Output yoke lower joint",
+  "group": "Steering column",
+  "row": "P231-18",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "930 347 025 02",
+  "color": "#596771",
+  "offset": [
+   65.54473420873853,
+   -34.36669847701426,
+   126.80691154935755
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Intermediate",
+  "native": "Intermediate",
+  "name": "Intermediate steering shaft",
+  "group": "Steering column",
+  "row": "P231-07",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 347 214 02",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   0,
+   122
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CardanUpperIn",
+  "native": "CardanUpperIn",
+  "name": "Input yoke upper joint",
+  "group": "Steering column",
+  "row": "P231-18",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "930 347 025 02",
+  "color": "#596771",
+  "offset": [
+   -65.54473420873853,
+   34.36669847701426,
+   124.19308845064245
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CardanUpperSpider",
+  "native": "CardanUpperSpider",
+  "name": "Spider upper joint",
+  "group": "Steering column",
+  "row": "P231-18",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "930 347 025 02",
+  "color": "#bba274",
+  "offset": [
+   0.0,
+   0.0,
+   166.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CardanUpperOut",
+  "native": "CardanUpperOut",
+  "name": "Output yoke upper joint",
+  "group": "Steering column",
+  "row": "P231-18",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "930 347 025 02",
+  "color": "#596771",
+  "offset": [
+   77.22168847767884,
+   0.0,
+   201.52197669973228
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "MainShaft",
+  "native": "MainShaft",
+  "name": "Steering wheel shaft",
+  "group": "Steering column",
+  "row": "P238-04",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 347 061 18",
+  "color": "#acb7bf",
+  "offset": [
+   93,
+   0,
+   84
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ColumnTube",
+  "native": "ColumnTube",
+  "name": "1974 column tube and four-hole bracket",
+  "group": "Steering column",
+  "row": "P238-34",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 347 013 03",
+  "color": "#bba274",
+  "offset": [
+   0,
+   0,
+   215
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ColumnRace",
+  "native": "ColumnRace",
+  "name": "Column ball bearing envelope",
+  "group": "Steering column",
+  "row": "P238-27",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 052 031 00",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -80,
+   159
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ColumnClip1",
+  "native": "ColumnClip1",
+  "name": "Bearing circlip 1",
+  "group": "Steering column",
+  "row": "P238-25",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 042 008 00",
+  "color": "#373e43",
+  "offset": [
+   0,
+   -80,
+   145
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ColumnClip2",
+  "native": "ColumnClip2",
+  "name": "Bearing circlip 2",
+  "group": "Steering column",
+  "row": "P238-25",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 042 008 00",
+  "color": "#373e43",
+  "offset": [
+   0,
+   -80,
+   170
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Guide",
+  "native": "Guide",
+  "name": "Guide sleeve",
+  "group": "Steering column",
+  "row": "P238-05",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "111 953 535 D",
+  "color": "#c4bba0",
+  "offset": [
+   120,
+   0,
+   205
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SwitchShell",
+  "native": "SwitchShell",
+  "name": "Combination switch and lock shell",
+  "group": "Steering column",
+  "row": "P428-02",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 613 306 17",
+  "color": "#373e43",
+  "offset": [
+   178,
+   0,
+   132
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SignalLever",
+  "native": "SignalLever",
+  "name": "Turn signal lever",
+  "group": "Steering column",
+  "row": "P428-08",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 613 913 14",
+  "color": "#282d31",
+  "offset": [
+   156,
+   -94,
+   136
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WiperLever",
+  "native": "WiperLever",
+  "name": "Wiper lever",
+  "group": "Steering column",
+  "row": "P428-09",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 613 915 14",
+  "color": "#282d31",
+  "offset": [
+   156,
+   94,
+   136
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Handwheel",
+  "native": "Handwheel",
+  "name": "Four-spoke hard-rubber steering wheel",
+  "group": "Steering column",
+  "row": "P238-09",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 347 804 11",
+  "color": "#282d31",
+  "offset": [
+   237,
+   0,
+   184
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WheelNut",
+  "native": "WheelNut",
+  "name": "Steering wheel nut M18",
+  "group": "Steering column",
+  "row": "P238-18",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 078 007 02",
+  "color": "#bba274",
+  "offset": [
+   278,
+   0,
+   200
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HornPad",
+  "native": "HornPad",
+  "name": "Butterfly horn pad",
+  "group": "Steering column",
+  "row": "P238-23",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "",
+  "color": "#373e43",
+  "offset": [
+   357,
+   0,
+   249
   ],
   "base": true,
   "scan": false

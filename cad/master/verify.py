@@ -76,7 +76,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 532
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 607
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -164,7 +164,7 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 499 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 574 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_bytes())
@@ -229,6 +229,43 @@ for hand in "LR":
         assert rocker_fit["tire_distance_mm"]["Rubber"+axle+hand] > 0
     for pos, n in [(26,12),(27,2),(29,2),(30,2),(34,2),(35,3),(37,3),(41,3)]:
         assert sum(k.endswith(hand) and r[1]==f"P302-{pos}" for k,r in rocker_parts.items()) == n
+
+axle = here.parent / "axle"
+components = read(axle / "parts.json")
+assert len(components) == 76 and set(components) <= set(active)
+assert features(axle / "FrontAxle.FCStd") == {k:"Part::Feature" for k in components}
+step = (axle / "FrontAxle.step").read_bytes()
+for key, fields in components.items():
+    assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+    occurrence = next(r for r in parts if r["key"] == key)
+    assert [occurrence[k] for k in ("name","row","color","offset","group")] == fields
+    link = progress[fields[1]]
+    assert link["state"] == "Study" and link["path"] == "cad/axle/FrontAxle.step"
+for group, n in [("Front suspension",33),("Steering rack",19),("Steering column",23)]:
+    assert sum(r[-1] == group for r in components.values()) == n
+assert len({r[1] for r in components.values()}) == 49
+axle_fit = read(axle / "interference.json")
+assert len(axle_fit) == 402 and all(0 <= v < .01 for v in axle_fit.values())
+assert {"F01 ColumnBoot","Rack F01","Intermediate U18","Handwheel G01","LowerShaft CardanLowerIn"} <= axle_fit.keys()
+for side in "LR":
+    for a,b in [("Strut","InnerCone"),("Strut","OuterCone"),("Strut","FrontDisc"),
+                ("Strut","RubberF"),("Ball","Wishbone"),("TopMount","F06"),("Wishbone","CrossTube")]:
+        assert a+side+" "+b+("" if b=="CrossTube" else side) in axle_fit
+    assert components["Strut"+side][1] == ("P226-10" if side=="L" else "P226-12")
+    assert components["Wishbone"+side][1] == ("P223-40" if side=="L" else "P223-43")
+audit = read(axle / "exchange.json")
+surfaces = read(axle / "surfaces.json")
+assert {k.split("-",1)[0] for k in audit} == {"FrontAxle","Open914"}
+assert {k for k,r in audit.items() if r["adaptive_delta_mm3"]>.1} == set(surfaces)
+for tag,r in audit.items():
+    assert tag.split("-",1)[1] in components
+    assert max(r["edge_mm"],r["centroid_delta_mm"]) < .001
+    if tag in surfaces:
+        print(f"STEP mass check flagged {tag}: {r['adaptive_delta_mm3']:.4f} mm3. See axle/surfaces.json.")
+        assert tag.endswith("-CardanLowerSpider") and r["adaptive_delta_mm3"] < .31
+        surf = surfaces[tag]
+        assert surf["faces"] == 9 and surf["samples"] > 700
+        assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
 
 windshield = here.parent / "windshield"
 glass_keys = {"G01","G02","G03L","G03R","G04","G05L","G05R","G06","U01","U02","U04"}
@@ -340,4 +377,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

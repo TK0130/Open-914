@@ -2,7 +2,7 @@
 
 Open [BOM.html](../BOM.html) from a local checkout to search numbers, model codes, plates and CAD status. Expand a row to see notes and its catalog page. This file is generated. See [the workflow](../docs/method.md) for edits.
 
-**3,590 working lines** cover 2,521 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
+**3,592 working lines** cover 2,523 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Outside |
 |---|---:|---:|---:|---:|---:|---:|
@@ -10,13 +10,13 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [1 · Engine](1.jsonl) | 99 | 107 | 40 | 509 | 755 | 1053 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | 367 |
-| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 16 | 170 | 186 | 116 |
+| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | 114 |
 | [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | 17 |
 | [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 40 | 126 | 177 | 140 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | 400 |
-| **Total** | **162** | **241** | **477** | **2710** | **3590** | **3117** |
+| **Total** | **162** | **241** | **479** | **2710** | **3592** | **3115** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -24,9 +24,54 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 
 | Row | Catalog number | Part or reference | State |
 |---|---|---|---|
+| P223-04 | 914 341 013 03 | [CrossTube Tubular carrier with rack pedestals and bored pivot sleeves. Estimated mounting pads.](../cad/axle/FrontAxle.step) | Study |
+| P223-40 | 914 341 901 00 | [WishboneL Lower wishbone L. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P223-43 | 914 341 902 00 | [WishboneR Lower wishbone R. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P223-47 | 914 341 159 00 | [ArmClampR / ArmClampL Front pivot bracket. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P224-02 | 914 343 107 00 | [TorsionL 17.9 mm torsion bar L. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P224-04 | 914 343 108 00 | [TorsionR 17.9 mm torsion bar R. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P224-07 | 914 341 033 00 | [AdjustR / AdjustL Torsion bar adjuster. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-10 | 914 341 081 05 | [StrutL Left late wedge-pin strut with spindle, steering arm and 76 mm caliper ear spacing.](../cad/axle/FrontAxle.step) | Study |
+| P226-12 | 914 341 082 05 | [StrutR Right late wedge-pin strut with spindle, steering arm and 76 mm caliper ear spacing.](../cad/axle/FrontAxle.step) | Study |
+| P226-17 | 914 341 903 00 | [InsertR / InsertL Boge insert and gland. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-27 | 901 343 301 00 | [BufferR / BufferL Damper compression stop. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-29 | 914 341 086 00 | [ShieldR / ShieldL Telescoping dust shield. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-32 | 911 341 018 00 | [TopMountR / TopMountL Three-hole strut top mount. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-38 | N 011 021 3 | [TopNutR / TopNutL Strut retaining nut M14. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-49 | 911 341 049 05 | [BallR / BallL Lower ball joint and boot. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-62 | 901 341 425 01 | [BallNutR / BallNutL Slotted ball joint retainer. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P227-14 | 911 341 119 07 | [WedgeR / WedgeL Ball joint wedge pin. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P228-06 | 311 405 625 D | [Front inner tapered bearing, 914-4. Timken L45449 / L45410 reference, 21 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Inner.step) | Study |
 | P228-10 | 311 405 645 | [Front outer tapered bearing, 914-4. Timken LM11749 / LM11710 reference, 14 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Outer.step) | Study |
 | P228-13 | 311 405 641 B | [Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection.](../cad/front-bearings/README.md) | Study |
+| P228-15 | 311 405 661 | [ThrustR / ThrustL Keyed thrust washer. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P228-17 | 131 405 669 | [HubNutL Split spindle clamp nut L. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P228-20 | 131 405 670 | [HubNutR Split spindle clamp nut R. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P228-35 | 111 405 691 B | [HubCoverR / HubCoverL Grease cap. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-03 | 914 347 010 06 | [Rack Steering gear with pinion boss and lower flange. Rack travel and internal teeth omitted.](../cad/axle/FrontAxle.step) | Study |
+| P230-18 | 914 347 057 00 | [TieBushR / TieBushL Tie rod pivot bush. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-19 | 901 347 191 02 | [BellowsR / BellowsL Rack gaiter. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-20 | 901 347 308 00 | [BandWideR / BandWideL Gaiter retaining band. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-21 | 901 347 309 00 | [BandNarrowR / BandNarrowL Gaiter retaining band. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-23 | 911 347 031 01 | [TieRodR / TieRodL Tie rod and adjusting flats. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-37 | 911 347 322 04 | [RodEndR / RodEndL Outer tie rod ball joint. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-38 | N 011 210 1 | [RodNutR / RodNutL Castellated tie rod nut. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-43 | 901 347 315 03 | [ForkR / ForkL Inner tie rod clevis. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-44 | 911 347 327 00 | [ForkBoltR / ForkBoltL Clevis pivot bolt. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-49 | 914 347 210 00 | [LowerShaft Lower steering shaft and flange. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-50 | 901 347 201 02 | [Coupling Flexible steering disc. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-57 | 911 347 029 01 | [ColumnBearing Lower shaft bearing. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P231-03 | 914 347 393 00 | [ColumnBoot Steering shaft bellows. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P231-07 | 914 347 214 02 | [Intermediate Intermediate steering shaft. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P231-18 | 930 347 025 02 | [CardanLowerIn / CardanLowerSpider / CardanLowerOut / CardanUpperIn / CardanUpperSpider / CardanUpperOut Two three-piece universal joints, shared assembly number. Yokes and spiders only. Verify supersession.](../cad/axle/FrontAxle.step) | Study |
+| P238-04 | 914 347 061 18 | [MainShaft Steering wheel shaft. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P238-05 | 111 953 535 D | [Guide Guide sleeve. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P238-09 | 914 347 804 11 | [Handwheel Four-spoke 380 mm wheel study. Grip, hub and dish need measurements.](../cad/axle/FrontAxle.step) | Study |
+| P238-18 | 900 078 007 02 | [WheelNut Steering wheel nut M18. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P238-23 |  | [HornPad Unmarked butterfly horn pad. Porsche option has no dedicated number on this row.](../cad/axle/FrontAxle.step) | Study |
+| P238-25 | 900 042 008 00 | [ColumnClip1 / ColumnClip2 Bearing circlip 1. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P238-27 | 900 052 031 00 | [ColumnRace Column ball bearing envelope. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P238-34 | 914 347 013 03 | [ColumnTube 1974 upper tube with two mounting tabs and four holes. Approximate hole pattern.](../cad/axle/FrontAxle.step) | Study |
 | P251-02 | 999 985 056 X0 | [165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only.](../cad/fitments/Road.step) | Study |
 | P251-12 | 183 601 139 A | [Four bolts per steel wheel. Simplified shank and head. Verify thread and seat.](../cad/fitments/Road.step) | Study |
 | P251-29 | 914 361 016 00 | [1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled.](../cad/fitments/Road.step) | Study |
@@ -35,7 +80,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P258-06 | 914 352 401 10 | [Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification.](../cad/discs/README.md) | Study |
 | P258-07 | 900 013 037 02 | [Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope.](../cad/discs/Retainer.step) | Study |
 | P291-03 | 914 501 937 11 | [C01 Front cabin pan · PP344  /  C02 Rear cabin pan · PP345](../cad/center.step) | Study |
-| P291-04 | 914 501 938 11 | [F01 Front pan and raised rack shelf · 801-05/2 + RD PP337 repair region](../cad/front.step) | Study |
+| P291-04 | 914 501 938 11 | [F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location.](../cad/axle/FrontAxle.step) | Study |
 | P291-06 | 914 501 059 00 | [F10L Cross-tube seat insert L · 801-05/3, interface proxy  /  F10R Cross-tube seat insert R · 801-05/3, interface proxy](../cad/front.step) | Study |
 | P291-10 | 914 501 057 00 | [F08L A-arm front reinforcement L · RD PP337A, simplified bosses  /  F08R A-arm front reinforcement R · RD PP337A, simplified bosses](../cad/front.step) | Study |
 | P291-13 | 914 501 531 10 | [F12 Front towing lug · PP337D two apertures](../cad/front.step) | Study |
@@ -205,6 +250,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P369-16 | 914 531 866 10 | [E12R Upper window seal channel R. Window seal channel with four screw seats. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
 | P369-25 | 914 531 185 10 | [E13L Targa top to window seal L. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
 | P369-27 | 914 531 186 10 | [E13R Targa top to window seal R. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P428-02 | 914 613 306 17 | [SwitchShell Switch housing and lock boss. No wiring or ignition internals.](../cad/axle/FrontAxle.step) | Study |
+| P428-08 | 914 613 913 14 | [SignalLever Turn signal lever. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P428-09 | 914 613 915 14 | [WiperLever Wiper lever. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P444-16 | 914 631 011 10 | [L03L Pierced aiming bucket L · 905-00/2](../cad/headlights-closed.step) | Study |
 | P444-18 | 914 631 012 10 | [L03R Pierced aiming bucket R · 905-00/2](../cad/headlights-closed.step) | Study |
 | P444-24 | 914 750 131 10 | [E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow.](../cad/master/README.md) | Study |
@@ -323,7 +371,7 @@ The page links point to the first table page for each illustration in the US cat
 | 309-05 | [214](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=214) | Gears and shafts · Gear wheel sets | 0 | 50 |
 | 310-00 | [217](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=217) | Shift rods · shift forks | 0 | 56 |
 | 398-00 | [220](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) | Gasket set | 37 | 1 |
-| 401-00 | [223](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=223) | Front axle · Stabiliser | 47 | 8 |
+| 401-00 | [223](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=223) | Front axle · Stabiliser | 49 | 6 |
 | 402-00 | [226](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) | Shock absorber strut · Lubricants | 47 | 26 |
 | 403-00 | [230](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) | Steering gear · Steering linkage | 42 | 22 |
 | 403-05 | [233](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=233) | Steering shaft · Steering wheel | 0 | 36 |

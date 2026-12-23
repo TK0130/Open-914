@@ -211,6 +211,46 @@
         "B12R"
       ],
       "evidence": "cad/rockers/README.md"
+    },
+    {
+      "keys": [
+        "StrutR",
+        "StrutL",
+        "InsertR",
+        "InsertL",
+        "ShieldR",
+        "ShieldL",
+        "TopMountR",
+        "TopMountL",
+        "WishboneR",
+        "WishboneL",
+        "CrossTube",
+        "TorsionR",
+        "TorsionL",
+        "Rack",
+        "BellowsR",
+        "BellowsL",
+        "TieRodR",
+        "TieRodL",
+        "RodEndR",
+        "RodEndL",
+        "LowerShaft",
+        "CardanLowerIn",
+        "CardanLowerSpider",
+        "CardanLowerOut",
+        "Intermediate",
+        "CardanUpperIn",
+        "CardanUpperSpider",
+        "CardanUpperOut",
+        "MainShaft",
+        "ColumnTube",
+        "SwitchShell",
+        "SignalLever",
+        "WiperLever",
+        "Handwheel",
+        "HornPad"
+      ],
+      "evidence": "cad/axle/README.md"
     }
   ],
   "Crude placeholder": []

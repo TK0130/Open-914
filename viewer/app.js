@@ -4,6 +4,25 @@ const $=s=>document.getElementById(s),canvas=document.querySelector('canvas'),G=
 const gh='https://github.com/TK0130/Open-914',branch='codex/1974-us-bom-chassis',base=gh+'/tree/'+branch;
 $('repo').href=base;$('bom').href=base+'/bom/README.md';$('guide').href=base+'/cad/master/README.md';
 for(const [id,ext] of [['native','FCStd'],['step','step']])$(id).href='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/master/Open914.'+ext;
+// GitHub serves STEP as text/plain. Save the original bytes under the CAD filename.
+$('step').onclick=async e=>{
+ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();
+ const link=e.currentTarget,caption=link.textContent;
+ if(link.getAttribute('aria-busy')==='true')return;
+ link.setAttribute('aria-busy','true');link.textContent='STEP …';
+ try{
+  const response=await fetch(link.href);
+  if(!response.ok)throw Error(response.statusText);
+  const url=URL.createObjectURL(await response.blob());
+  const save=document.createElement('a');
+  save.href=url;save.download='Open914.step';
+  document.body.appendChild(save);save.click();save.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+ }catch(error){
+  location.assign(gh+'/blob/'+branch+'/cad/master/Open914.step');
+ }finally{link.removeAttribute('aria-busy');link.textContent=caption}
+};
 const byGroup=g=>o=>o.group===g,body=o=>o.base&&o.i<297,brakes=o=>o.base&&!body(o);
 const views={
  service:['Service layout',o=>o.base,'Four brake assemblies are spaced outboard for inspection. Hub positions are provisional.'],

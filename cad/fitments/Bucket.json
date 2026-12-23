@@ -1,0 +1,62 @@
+{
+ "SeatBase": [
+  "Pleated seat cushion",
+  "P352-47",
+  "#635a50",
+  [
+   0,
+   0,
+   150
+  ]
+ ],
+ "SeatBack": [
+  "Pleated backrest insert",
+  "P350-23",
+  "#635a50",
+  [
+   -163,
+   0,
+   20
+  ]
+ ],
+ "SeatHead": [
+  "Headrest pad",
+  "P350-23",
+  "#403c39",
+  [
+   0,
+   0,
+   190
+  ]
+ ],
+ "SeatWingA": [
+  "Right side bolster",
+  "P350-23",
+  "#403c39",
+  [
+   0,
+   140,
+   0
+  ]
+ ],
+ "SeatWingB": [
+  "Left side bolster",
+  "P350-23",
+  "#403c39",
+  [
+   0,
+   -140,
+   0
+  ]
+ ],
+ "SeatShell": [
+  "Seat bucket",
+  "P350-23",
+  "#383736",
+  [
+   65,
+   0,
+   -68
+  ]
+ ]
+}

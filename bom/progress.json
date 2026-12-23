@@ -14,6 +14,26 @@
     "path": "cad/front-bearings/README.md",
     "note": "Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection."
   },
+  "P251-02": {
+    "state": "Study",
+    "path": "cad/fitments/Road.step",
+    "note": "165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only."
+  },
+  "P251-12": {
+    "state": "Study",
+    "path": "cad/fitments/Road.step",
+    "note": "Four bolts per steel wheel. Simplified shank and head. Verify thread and seat."
+  },
+  "P251-29": {
+    "state": "Study",
+    "path": "cad/fitments/Road.step",
+    "note": "1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled."
+  },
+  "P251-31": {
+    "state": "Study",
+    "path": "cad/fitments/Road.step",
+    "note": "Wheel center cap. Retention inferred."
+  },
   "P254-18": {
     "state": "Study",
     "path": "cad/discs/FrontDisc.step",
@@ -88,6 +108,21 @@
     "state": "CAD on file",
     "path": "Stock parts/Mechanical/Trunk Roller Bushing/Trunk roller bearing.step",
     "note": "Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using."
+  },
+  "P350-23": {
+    "state": "Study",
+    "path": "cad/fitments/Bucket.step",
+    "note": "Driver comfort seat assembly from the repository scan and teardown photographs. Rails and warning contact omitted."
+  },
+  "P351-34": {
+    "state": "Study",
+    "path": "cad/fitments/Bucket.step",
+    "note": "Passenger side estimate from the driver scan. Confirm trim, year and applicability."
+  },
+  "P352-47": {
+    "state": "Study",
+    "path": "cad/fitments/Bucket.step",
+    "note": "Separate pleated bottom cushions. Warning contact and wiring omitted."
   },
   "P353-61": {
     "state": "Listed externally",
@@ -171,8 +206,8 @@
   },
   "P450-03": {
     "state": "Study",
-    "path": "cad/fenders/FrontSet.step",
-    "note": "L15L and L15R amber lenses. Front fender photo study. Mounting and catalog assignment provisional."
+    "path": "cad/fitments/Signals.step",
+    "note": "L15L and L15R domed US indicator lenses with internal prism ribs. Estimated curvature, no optical validation."
   },
   "P450-04": {
     "state": "Study",

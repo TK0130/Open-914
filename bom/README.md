@@ -27,6 +27,10 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P228-06 | 311 405 625 D | [Front inner tapered bearing, 914-4. Timken L45449 / L45410 reference, 21 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Inner.step) | Study |
 | P228-10 | 311 405 645 | [Front outer tapered bearing, 914-4. Timken LM11749 / LM11710 reference, 14 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Outer.step) | Study |
 | P228-13 | 311 405 641 B | [Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection.](../cad/front-bearings/README.md) | Study |
+| P251-02 | 999 985 056 X0 | [165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only.](../cad/fitments/Road.step) | Study |
+| P251-12 | 183 601 139 A | [Four bolts per steel wheel. Simplified shank and head. Verify thread and seat.](../cad/fitments/Road.step) | Study |
+| P251-29 | 914 361 016 00 | [1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled.](../cad/fitments/Road.step) | Study |
+| P251-31 | 914 361 305 00 | [Wheel center cap. Retention inferred.](../cad/fitments/Road.step) | Study |
 | P254-18 | 411 407 075 B | [Late 914-4 front rotor with integral bearing hub. 281 x 11 mm, 92.2 mm overall height. Bearing seats and register require measurement.](../cad/discs/FrontDisc.step) | Study |
 | P258-06 | 914 352 401 10 | [Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification.](../cad/discs/README.md) | Study |
 | P258-07 | 900 013 037 02 | [Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope.](../cad/discs/Retainer.step) | Study |
@@ -161,6 +165,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P335-16 | 914 542 326 10 | [G12R Triangle setting rubber R · 805-00/17](../cad/glazing.step) | Study |
 | P335-17 | 914 542 039 12 | [G11L Raised door window L · 805-00/18, late clear pane  /  G32L Glass clamp and sash rail L · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
 | P335-25 | 914 542 040 12 | [G11R Raised door window R · 805-00/18, late clear pane  /  G32R Glass clamp and sash rail R · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
+| P350-23 | 914 521 382 10 | [Driver comfort seat assembly from the repository scan and teardown photographs. Rails and warning contact omitted.](../cad/fitments/Bucket.step) | Study |
+| P351-34 | 914 521 381 12 | [Passenger side estimate from the driver scan. Confirm trim, year and applicability.](../cad/fitments/Bucket.step) | Study |
+| P352-47 | 914 521 333 12 | [Separate pleated bottom cushions. Warning contact and wiring omitted.](../cad/fitments/Bucket.step) | Study |
 | P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
 | P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
 | P358-34 | 914 731 039 10 | [L23L Mirror foot and pivot arm L · 809-00/7, late stem  /  L24L Pressed mirror housing L · 809-00/7, ruled shoulder sections  /  L25L Glass retaining lip L · 809-00/7, black insert  /  L26L Flat mirror glass L · 809-00/7, driver](../cad/lighting.step) | Study |
@@ -203,7 +210,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P445-47 | 914 624 115 00 | [L06L Output crank L · 905-00/30  /  L06R Output crank R · 905-00/30](../cad/headlights-closed.step) | Study |
 | P445-53 | 914 624 117 00 | [L13L Manual lift knob L · 905-00/33  /  L13R Manual lift knob R · 905-00/33](../cad/headlights-closed.step) | Study |
 | P450-02 | 914 631 401 11 | [L14L and L14R front signal pans. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
-| P450-03 | 914 631 934 11 | [L15L and L15R amber lenses. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-03 | 914 631 934 11 | [L15L and L15R domed US indicator lenses with internal prism ribs. Estimated curvature, no optical validation.](../cad/fitments/Signals.step) | Study |
 | P450-04 | 914 631 957 10 | [L16L and L16R gaskets. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P450-20 | 914 631 405 00 | [L17L left marker base. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P450-21 | 914 631 408 00 | [L17R right marker base. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |

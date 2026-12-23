@@ -9,7 +9,7 @@ native='--stl' in sys.argv
 if native:import bpy
 else:import fast_simplification as fs
 parts=json.loads((here/'parts.json').read_text())
-assert len(parts)==len({r['key'] for r in parts})==424
+assert len(parts)==len({r['key'] for r in parts})==464
 paths=[build/'master-mesh'/(r['key']+'.npz') for r in parts]
 def geometry(i):
     with np.load(paths[i]) as a:return a['v'],a['f']
@@ -47,7 +47,7 @@ def stl(v,f):
     t['normal']=n/np.maximum(length[:,None],1.e-15);t['vertices']=xyz
     return t[length>1e-10]
 # Allocate by detail and extent, reserving space even for individual fasteners.
-active=sum(r['base'] for r in parts);assert active==391
+active=sum(r['base'] for r in parts);assert active==431
 budget=169000-48*active
 arr=[];ranges=[];total=0;web=0;blobs=[]
 for i,r in enumerate(parts):
@@ -62,7 +62,7 @@ for i,r in enumerate(parts):
     # Preserve the much finer, separate browser level of detail. Positions use each
     # part's own box rather than vehicle-scale quantization.
     if r['key'] in ('E01L','E01R'):target=90000
-    elif r['key'].startswith(('B01','B02','B03','B04','B09','B06','E10','E11','E12','E13','E14','G39','E02','E08','E09','L15')):target=len(f)
+    elif r['key'].startswith(('B01','B02','B03','B04','B09','B06','E10','E11','E12','E13','E14','G39','SeatBase','SeatHead','SeatWing','SeatBack','Sport','Rubber','E02','E08','E09','L15')):target=len(f)
     elif r['scan']:target=85000
     elif r['group']=='Curved skins':target=20000
     else:target=max(1250,min(30000,int(len(f)*.54)))

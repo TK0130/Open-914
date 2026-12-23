@@ -9,6 +9,21 @@
         "SeatFoam"
       ],
       "evidence": "Stock parts"
+    },
+    {
+      "keys": [
+        "SeatBaseL",
+        "SeatBaseR",
+        "SeatBackL",
+        "SeatBackR",
+        "SeatHeadL",
+        "SeatHeadR",
+        "SeatWingAL",
+        "SeatWingAR",
+        "SeatWingBL",
+        "SeatWingBR"
+      ],
+      "evidence": "cad/fitments/README.md"
     }
   ],
   "image reference CAD": [
@@ -72,6 +87,43 @@
         "G39"
       ],
       "evidence": "cad/targa/README.md"
+    },
+    {
+      "keys": [
+        "L15L",
+        "L15R",
+        "SeatShellL",
+        "SeatShellR",
+        "SportFL",
+        "SportFR",
+        "SportRL",
+        "SportRR",
+        "RubberFL",
+        "RubberFR",
+        "RubberRL",
+        "RubberRR",
+        "CapFL",
+        "CapFR",
+        "CapRL",
+        "CapRR",
+        "Lug1FL",
+        "Lug1FR",
+        "Lug1RL",
+        "Lug1RR",
+        "Lug2FL",
+        "Lug2FR",
+        "Lug2RL",
+        "Lug2RR",
+        "Lug3FL",
+        "Lug3FR",
+        "Lug3RL",
+        "Lug3RR",
+        "Lug4FL",
+        "Lug4FR",
+        "Lug4RL",
+        "Lug4RR"
+      ],
+      "evidence": "cad/fitments/README.md"
     }
   ],
   "Crude placeholder": []

@@ -37,10 +37,13 @@ A classification describes evidence for one revision. It never certifies an enti
 
 ## Explore the model
 
-The [master assembly](cad/master/README.md) opens with 391 solids. Brakes are displayed outboard for inspection. There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
+The [master assembly](cad/master/README.md) opens with 431 solids. Hover over a part to see its name and catalog number. Six transparent panes reveal the seats. The wheels and brakes share their mounting planes, but the rear tires and rims still [intersect provisional chassis parts](cad/fitments/README.md#wheels-and-brakes). There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
 
 | Area | Browser | CAD and evidence |
 | --- | --- | --- |
+| Wheels, tires and brakes | [All corners](https://tk0130.github.io/Open-914/#running) · [Front wheel](https://tk0130.github.io/Open-914/#wheel) | [Track, offset and clearance checks](cad/fitments/README.md#wheels-and-brakes) |
+| Seats | [Driver seat](https://tk0130.github.io/Open-914/#driver) · [Open cabin](https://tk0130.github.io/Open-914/#interior) | [Scans, teardown and CAD comparison](cad/fitments/README.md#seat-reconstruction) |
+| Domed US turn signals | [Lens](https://tk0130.github.io/Open-914/#signal) · [Installed](https://tk0130.github.io/Open-914/#corner) | [Lens geometry and reference photos](cad/fitments/README.md#domed-us-indicator-lenses) |
 | Removable targa top | [Top](https://tk0130.github.io/Open-914/#targa) · [Underside](https://tk0130.github.io/Open-914/#roofunder) · [Installed](https://tk0130.github.io/Open-914/#roofline) | [Roof profile, seals and reference photos](cad/targa/README.md) |
 | Rear fenders, lid and bumper top | [Trunk](https://tk0130.github.io/Open-914/#trunk) · [Quarter panels](https://tk0130.github.io/Open-914/#quarters) · [Lid underside](https://tk0130.github.io/Open-914/#deck) | [Rear contours and photo comparison](cad/rear/README.md) |
 | Front fenders, signals and bumper | [Nose](https://tk0130.github.io/Open-914/#nose) · [Signal](https://tk0130.github.io/Open-914/#corner) · [Bumper](https://tk0130.github.io/Open-914/#bumper) | [Front contours and photo comparison](cad/fenders/README.md) |

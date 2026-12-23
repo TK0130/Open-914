@@ -23,7 +23,9 @@ $('step').onclick=async e=>{
   location.assign(gh+'/blob/'+branch+'/cad/master/Open914.step');
  }finally{link.removeAttribute('aria-busy');link.textContent=caption}
 };
-const byGroup=g=>o=>o.group===g,body=o=>o.base&&!['Front brakes','Rear brakes','Front bearings'].includes(o.group),brakes=o=>o.base&&!body(o);
+const byGroup=g=>o=>o.group===g,brakes=o=>o.base&&['Front brakes','Rear brakes','Front bearings'].includes(o.group),
+ body=o=>o.base&&!brakes(o)&&!['Road wheels','Seats'].includes(o.group);
+const glass=o=>/^(G01|G07|G1[01][LR])$/.test(o.key);
 const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
  'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
 const bumperKeys=new Set(['B01','B02','B03L','B03R','B04L','B04R','B09']);
@@ -38,7 +40,12 @@ for(const label of categories){
 }
 const matches=o=>!category.value||o.category===category.value;
 const views={
- service:['Service layout',o=>o.base,'Four brake assemblies are spaced outboard for inspection. Hub positions are provisional.'],
+ service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
+ driver:['Driver seat',o=>o.group==='Seats'&&o.key.endsWith('L'),'Scan-based reconstruction. Explode to separate the bucket, bolsters, headrest and pleated inserts.'],
+ interior:['Open cabin',o=>o.base&&!roofKeys.has(o.key)&&!glass(o)&&!brakes(o)&&o.group!=='Road wheels','Both seats shown with the removable roof and glass lifted out. Rails and catches are omitted.'],
+ wheel:['Front wheel and hub',o=>o.group==='Road wheels'&&o.key.endsWith('FL')||brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'Explode to inspect the steel rim, tire, four bolts, rotor and bearings.'],
+ running:['Wheels and brakes',o=>brakes(o)||o.group==='Road wheels','Four wheel assemblies at nominal track widths. Ride height and chassis clearance are unverified.'],
+ signal:['US signal lens',o=>o.key==='L15L','The amber lens has a shallow crown, two screw pockets and internal flutes. Orbit to check the profile.'],
  targa:['Removable targa top',o=>roofKeys.has(o.key),'Nine pieces. Orbit to see the rolled side edges. Explode separates the panel, lining, channels and seals.'],
  roofunder:['Targa underside',o=>roofKeys.has(o.key),'Inspect the two cross rails and four latch pads. The catches and screws are still missing.'],
  roofline:['Installed targa top',o=>fittedRoof.has(o.key),'Compare the top to the windshield, side glass and targa bar. Seal compression and fit are unverified.'],
@@ -54,7 +61,7 @@ const views={
  skins:['Curved skins',byGroup('Curved skins'),'Separate photo-based panels in their own reference frame. Interfaces with the body remain unverified.'],
  front:['Front hub and bearings',o=>brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'One front corner. Use Explode to separate the bearings from the late four-lug disc.'],
  rear:['Rear disc and screws',o=>o.group==='Rear brakes'&&o.key.includes('L'),'One rear corner with two countersunk screws. This disc uses the 72.5 mm Sebro height.'],
- allbrakes:['Four brake assemblies',brakes,'Service display positions only. No suspension geometry establishes the hub locations.'],
+ allbrakes:['Four brake assemblies',brakes,'Rotors aligned to the wheel mounting faces. Select a corner for a close inspection.'],
  inner:['Inner bearing',o=>o.group==='Front bearings'&&o.key.startsWith('Inner')&&o.key.endsWith('L'),'L45449 / L45410 · 21 tapered rollers. Scroll to inspect the raceways.'],
  outer:['Outer bearing',o=>o.group==='Front bearings'&&o.key.startsWith('Outer')&&o.key.endsWith('L'),'LM11749 / LM11710 · 14 tapered rollers. The cage is highlighted in gold.'],
  seat:['Driver seat scan',o=>o.key==='Fullseat','Original repository scan in local coordinates. This mesh is a reference only.'],
@@ -77,13 +84,19 @@ function init(){
  uniform mat3 rot;uniform vec3 off,sc;uniform vec2 pan;out vec3 world,n;
  void main(){world=rot*(p+off);n=rot*normal;gl_Position=vec4(world*sc+vec3(pan,0.),1.);}`],
  [gl.FRAGMENT_SHADER,`#version 300 es
- precision highp float;in vec3 n,world;out vec4 frag;uniform vec3 color;uniform bool picking,chrome,topFinish;
+ precision highp float;in vec3 n,world;out vec4 frag;uniform vec3 color;uniform bool picking,chrome,topFinish,glazing,amber;
  void main(){if(picking){frag=vec4(color,1.);return;}
  vec3 face=normalize(cross(dFdx(world),dFdy(world)));vec3 v=normalize(n);
  if(dot(face,v)<0.)v=-v;float cosine=dot(face,v);v=normalize(mix(face,v,smoothstep(.94,.999,cosine)));if(v.z<0.)v=-v;
  vec3 r=reflect(vec3(0.,0.,-1.),v);
  float diffuse=.52+.52*max(0.,dot(normalize(vec3(-.5,.65,.7)),v))+.12*v.y;
  float high=.27*pow(max(0.,dot(r,normalize(vec3(-.4,.66,.67)))),20.)+.17*pow(max(0.,dot(r,normalize(vec3(.74,.48,-.25)))),12.);
+ if(glazing){
+   float edge=pow(1.-abs(v.z),3.);
+   frag=vec4(mix(color,vec3(.83,.93,.97),.22)+vec3(high*.7),.155+.21*edge);
+   return;
+ }
+ if(amber)high+=.43*exp(-pow(abs(10.*(r.x-.23*r.y-.27)),2.));
  if(topFinish){
    // Broad reflected light across the dark panel makes the shallow crown legible.
    high=.32*high+.118*exp(-pow(abs(4.3*(r.x+.30*r.y-.19)),2.));
@@ -121,10 +134,33 @@ async function unpack(o){
  const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,array,gl.STATIC_DRAW);gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,3,gl.FLOAT,false,0,0)}
  const idx=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,idx);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,f,gl.STATIC_DRAW);
 }
+// Keep a single-sample ID buffer separate from the visible, antialiased image.
+// Each change invalidates the cache. Pointer movement then reads just one pixel.
+let hitBuffer,hitColor,hitDepth,hitWidth,hitHeight,hitValid=false;
+function beginPicking(w,h){
+ if(!hitBuffer){hitBuffer=gl.createFramebuffer();hitColor=gl.createRenderbuffer();hitDepth=gl.createRenderbuffer()}
+ gl.bindFramebuffer(gl.FRAMEBUFFER,hitBuffer);
+ if(w===hitWidth&&h===hitHeight)return;
+ hitWidth=w;hitHeight=h;hitValid=false;
+ for(const [buf,kind,attach] of [[hitColor,gl.RGBA8,gl.COLOR_ATTACHMENT0],[hitDepth,gl.DEPTH_COMPONENT24,gl.DEPTH_ATTACHMENT]]){
+   gl.bindRenderbuffer(gl.RENDERBUFFER,buf);gl.renderbufferStorage(gl.RENDERBUFFER,kind,w,h);
+   gl.framebufferRenderbuffer(gl.FRAMEBUFFER,attach,gl.RENDERBUFFER,buf)
+ }
+ if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('Picking buffer incomplete')
+}
+function readHit(at,w,h){
+ const rect=canvas.getBoundingClientRect(),px=new Uint8Array(4);
+ const x=Math.floor((at.clientX-rect.left)*w/rect.width),y=h-1-Math.floor((at.clientY-rect.top)*h/rect.height);
+ if(x>=0&&x<w&&y>=0&&y<h)gl.readPixels(x,y,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);
+ gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+ return catalog[px[0]+256*px[1]-1]||null
+}
 function draw(at=null){
  if(!ready||!active.length)return;
  let d=Math.min(2,window.devicePixelRatio||1),w=Math.floor(canvas.clientWidth*d),h=Math.floor(canvas.clientHeight*d);
  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+ if(at){beginPicking(w,h);if(hitValid)return readHit(at,w,h)}
+ else{hitValid=false;clearHover()}
  gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
  const a=Math.cos(az),b=Math.sin(az),c=Math.cos(el),s=Math.sin(el),rot=[a,-b*s,b*c,b,a*s,-a*c,0,c,s];
  let lo=[Infinity,Infinity,Infinity],hi=lo.map(x=>-x);
@@ -139,14 +175,27 @@ function draw(at=null){
  const size=detail?zoom*Math.min(w/655,h/445):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
  gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,detail?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
  gl.uniform1i(U('picking'),!!at);
- for(const o of active){
+ const panes=[];
+ function paint(o,transparent){
+ gl.uniform1i(U('glazing'),transparent);gl.uniform1i(U('amber'),o.key.startsWith('L15'));
  gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
  gl.uniform1i(U('topFinish'),o.key==='E10');
  gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')));
  let id=o.i+1;
  gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:o.rgb);
  gl.drawElements(gl.TRIANGLES,o.faces*3,o.wide?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}
- if(at){const rect=canvas.getBoundingClientRect(),px=new Uint8Array(4);gl.readPixels(Math.floor((at.clientX-rect.left)*w/rect.width),h-1-Math.floor((at.clientY-rect.top)*h/rect.height),1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);return catalog[px[0]+256*px[1]-1]||null}
+ for(const o of active){
+   if(!at&&glass(o)&&o!==pick&&!solo)panes.push(o);else paint(o,false)
+ }
+ if(at){hitValid=true;return readHit(at,w,h)}
+ if(panes.length){
+   const depth=o=>o.lo.reduce((sum,x,i)=>sum+rot[2+i*3]*(x+o.span[i]*.5+o.shift[i]),0);
+   panes.sort((a,b)=>depth(a)-depth(b));
+   gl.enable(gl.BLEND);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+   gl.depthMask(false);
+   for(const o of panes)paint(o,true);
+   gl.depthMask(true);gl.disable(gl.BLEND)
+ }
 }
 
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
@@ -170,6 +219,7 @@ function listing(){
  if(!entries.length)list.textContent='No matching parts';
 }
 async function show(){
+ clearHover();hitValid=false;
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
  active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
@@ -201,7 +251,11 @@ async function show(){
 }
 function change(){
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
- if(G.value==='targa')pose(1.09,.58);
+ if(G.value==='driver')pose(-.98,.36);
+ else if(G.value==='interior')pose(-.23,.97);
+ else if(G.value==='wheel')pose(-.48,.22);
+ else if(G.value==='signal')pose(-.26,.46);
+ else if(G.value==='targa')pose(1.09,.58);
  else if(G.value==='roofunder')pose(-1.39,-1.13);
  else if(G.value==='roofline')pose(.83,.34);
  else if(G.value==='trunk')pose(.76,.39);
@@ -233,10 +287,29 @@ function magnify(x){zoom=Math.min(40,Math.max(.15,zoom*x));draw()}
 $('in').onclick=()=>magnify(1.3);$('out').onclick=()=>magnify(.77);
 canvas.onwheel=e=>{e.preventDefault();magnify(Math.exp(-e.deltaY*.001))};
 canvas.oncontextmenu=e=>e.preventDefault();
-let drag=null;
-canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,0,e.shiftKey||e.button===2]};
+let drag=null,hoverRequest=0;
+const tip=$('hover');
+function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
+function partReference(o){
+ const parent=o.group==='Front bearings'||(o.group==='Seats'&&!o.key.startsWith('SeatBase'));
+ return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
+}
+function hover(e){
+ if(!ready||drag||e.pointerType==='touch')return;
+ const o=draw(e);
+ if(!o){clearHover();return}
+ $('hoverName').textContent=o.name;
+ $('hoverNumber').textContent=partReference(o);
+ tip.hidden=false;
+ tip.style.left=Math.max(5,Math.min(innerWidth-tip.offsetWidth-7,e.clientX+16))+'px';
+ tip.style.top=Math.max(5,e.clientY+tip.offsetHeight+22>innerHeight?e.clientY-tip.offsetHeight-14:e.clientY+18)+'px'
+}
+canvas.onpointerleave=clearHover;
+window.addEventListener('scroll',clearHover,true);window.addEventListener('blur',clearHover);
+canvas.onpointerdown=e=>{clearHover();canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,0,e.shiftKey||e.button===2]};
 canvas.onpointermove=e=>{
- if(!drag||!canvas.hasPointerCapture(e.pointerId))return;
+ if(!drag){cancelAnimationFrame(hoverRequest);hoverRequest=requestAnimationFrame(()=>hover(e));return}
+ if(!canvas.hasPointerCapture(e.pointerId))return;
  const x=e.clientX-drag[0],y=e.clientY-drag[1];
  if(drag[3]){pan[0]+=2*x/canvas.clientWidth;pan[1]-=2*y/canvas.clientHeight}
  else{az-=.008*x;el=Math.max(-pi/2,Math.min(pi/2,el+.008*y))}

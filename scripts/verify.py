@@ -39,7 +39,7 @@ for name, row, count in [("Inner", "P228-06", 21), ("Outer", "P228-10", 14),
     else:
         assert audit["alternative"] and audit["dimensions_mm"]["nominal_contact"] == int(name[-2:])
 print("Front wheel studies passed for two bearings and two alternative seal profiles.")
-for path in [ROOT/"README.md",ROOT/"bom/README.md",ROOT/"cad/fenders/README.md",ROOT/"cad/discs/README.md",ROOT/"cad/master/README.md",ROOT/"cad/targa/README.md",*list((ROOT/"cad").glob("*.md")),*list((ROOT/"docs").glob("*.md"))]:
+for path in [ROOT/"README.md",ROOT/"bom/README.md",ROOT/"cad/fenders/README.md",ROOT/"cad/discs/README.md",ROOT/"cad/master/README.md",ROOT/"cad/targa/README.md",ROOT/"cad/fitments/README.md",*list((ROOT/"cad").glob("*.md")),*list((ROOT/"docs").glob("*.md"))]:
     for link in re.findall(r"\]\(([^)]+)\)",path.read_text(encoding="utf-8")):
         if not link.startswith(("http:", "https:")):
             target=(path.parent/unquote(link.split("#")[0])).resolve()

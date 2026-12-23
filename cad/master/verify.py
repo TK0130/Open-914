@@ -76,7 +76,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 424
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 464
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -164,13 +164,32 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 391 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 431 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_bytes())
 assert products[0] == b"Open914"
 assert [p.split(b"  ")[0].decode() for p in products[1:]] == active
 
+fit = here.parent / "fitments"
+for name, count in (("Road", 7), ("Bucket", 6), ("Signals", 2)):
+    keys = read(fit / (name + ".json"))
+    assert len(keys) == count
+    assert features(fit / (name + ".FCStd")) == {k:"Part::Feature" for k in keys}
+    step = (fit / (name + ".step")).read_bytes()
+    for k in keys:
+        assert step.count(("PRODUCT('" + k + "  ").encode()) == 1
+for label, count in [("wheel",24),("seat",20),("lights",6)]:
+    tests_fit = read(fit / (label + "-checks.json"))
+    assert len(tests_fit) == count and all(0 <= v < .01 for v in tests_fit.values())
+for name, row in read(fit / "exchange.json").items():
+    assert row["adaptive_delta_mm3"] < .1 and row["centroid_delta_mm"] < .001 and row["edge_mm"] < .001, name
+assert len(read(fit / "exchange.json")) == 15
+known = {"RTire R06R","RTire R08R","RTire R12R","RTire R13R","RTire R14R","RRim R06R"}
+conflicts = {k for k,v in read(fit / "vehicle-checks.json").items() if v > .01}
+assert conflicts <= known
+if conflicts:
+    print("Unresolved rear chassis overlaps in mm3. See fitments/vehicle-checks.json.", sorted(conflicts))
 index = read(here / "preview-index.json")
 ranges = index["stl_ranges_key_first_count"]
 assert [k for k, _, _ in ranges] == active
@@ -186,6 +205,23 @@ script = (root / "viewer/model.js").read_text(encoding="utf8").strip()
 metadata, payload = script.removeprefix("const catalog=").removesuffix(";").split(",chunks=")
 catalog, chunks = json.loads(metadata), json.loads(payload)
 assert len(catalog) == len(chunks) == len(parts)
+by_key = {o["key"]:o for o in catalog}
+def middle(o,i):
+    return o["lo"][i]+o["span"][i]/2
+for sign, side in ((-1,"L"),(1,"R")):
+    for code,x,track,disc,face in [("F",-510,1343,"FrontDisc",74),("R",1940,1383,"RearDisc",72.5)]:
+        for part in ("Sport","Rubber"):
+            part_row = by_key[part + code + side]
+            assert part_row["number"] and part_row["base"]
+            assert abs(middle(part_row,1)*sign-track/2) < .05
+            assert abs(middle(part_row,0)-x) < .15 and abs(middle(part_row,2)-150) < .15
+        rotor = by_key[disc + side]
+        assert abs(middle(rotor,0)-x) < .1 and abs(middle(rotor,2)-150) < .1
+        inboard = middle(rotor,1)*sign - rotor["span"][1]/2
+        assert abs(inboard + face - (track/2 + 40)) < .01
+    assert by_key["B11"+side]["lo"][0]+by_key["B11"+side]["span"][0] < 1573
+    assert by_key["L15"+side]["number"] == "914 631 934 11"
+    assert abs(middle(by_key["SeatBase"+side],1)*sign-364) < 1
 for row, entry, chunk in zip(parts, catalog, chunks):
     assert all(entry[k] == v for k, v in row.items()), row["key"]
     data = zlib.decompress(base64.b64decode(chunk, validate=True))

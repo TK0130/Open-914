@@ -4898,11 +4898,11 @@
  {
   "key": "L15R",
   "native": "L15R",
-  "name": "Amber turn signal lens R",
+  "name": "Domed amber turn signal lens R",
   "group": "Lighting and mirrors",
   "row": "P450-03",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
   "number": "914 631 934 11",
   "color": "#e7871f",
   "offset": [
@@ -4952,11 +4952,11 @@
  {
   "key": "L15L",
   "native": "L15L",
-  "name": "Amber turn signal lens L",
+  "name": "Domed amber turn signal lens L",
   "group": "Lighting and mirrors",
   "row": "P450-03",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
   "number": "914 631 934 11",
   "color": "#e7871f",
   "offset": [
@@ -7033,6 +7033,726 @@
    0,
    530,
    0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SportFL",
+  "native": "SportFL",
+  "name": "Sport steel wheel 5.5J x 15 ET40 FL",
+  "group": "Road wheels",
+  "row": "P251-29",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 361 016 00",
+  "color": "#b5bbbe",
+  "offset": [
+   0,
+   -665,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RubberFL",
+  "native": "RubberFL",
+  "name": "165 R15 radial tire FL",
+  "group": "Road wheels",
+  "row": "P251-02",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "999 985 056 X0",
+  "color": "#343537",
+  "offset": [
+   0,
+   -885,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CapFL",
+  "native": "CapFL",
+  "name": "Wheel center cap FL",
+  "group": "Road wheels",
+  "row": "P251-31",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 361 305 00",
+  "color": "#323336",
+  "offset": [
+   0,
+   -1015,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug1FL",
+  "native": "Lug1FL",
+  "name": "Wheel bolt 1 FL",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   -945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug2FL",
+  "native": "Lug2FL",
+  "name": "Wheel bolt 2 FL",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   -945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug3FL",
+  "native": "Lug3FL",
+  "name": "Wheel bolt 3 FL",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   -945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug4FL",
+  "native": "Lug4FL",
+  "name": "Wheel bolt 4 FL",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   -945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SportRL",
+  "native": "SportRL",
+  "name": "Sport steel wheel 5.5J x 15 ET40 RL",
+  "group": "Road wheels",
+  "row": "P251-29",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 361 016 00",
+  "color": "#b5bbbe",
+  "offset": [
+   0,
+   -665,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RubberRL",
+  "native": "RubberRL",
+  "name": "165 R15 radial tire RL",
+  "group": "Road wheels",
+  "row": "P251-02",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "999 985 056 X0",
+  "color": "#343537",
+  "offset": [
+   0,
+   -885,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CapRL",
+  "native": "CapRL",
+  "name": "Wheel center cap RL",
+  "group": "Road wheels",
+  "row": "P251-31",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 361 305 00",
+  "color": "#323336",
+  "offset": [
+   0,
+   -1015,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug1RL",
+  "native": "Lug1RL",
+  "name": "Wheel bolt 1 RL",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   -945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug2RL",
+  "native": "Lug2RL",
+  "name": "Wheel bolt 2 RL",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   -945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug3RL",
+  "native": "Lug3RL",
+  "name": "Wheel bolt 3 RL",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   -945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug4RL",
+  "native": "Lug4RL",
+  "name": "Wheel bolt 4 RL",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   -945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatBaseL",
+  "native": "SeatBaseL",
+  "name": "Pleated seat cushion L",
+  "group": "Seats",
+  "row": "P352-47",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 333 12",
+  "color": "#635a50",
+  "offset": [
+   0,
+   0,
+   150
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatBackL",
+  "native": "SeatBackL",
+  "name": "Pleated backrest insert L",
+  "group": "Seats",
+  "row": "P350-23",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 382 10",
+  "color": "#635a50",
+  "offset": [
+   -163,
+   0,
+   20
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatHeadL",
+  "native": "SeatHeadL",
+  "name": "Headrest pad L",
+  "group": "Seats",
+  "row": "P350-23",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 382 10",
+  "color": "#403c39",
+  "offset": [
+   0,
+   0,
+   190
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatWingAL",
+  "native": "SeatWingAL",
+  "name": "Right side bolster L",
+  "group": "Seats",
+  "row": "P350-23",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 382 10",
+  "color": "#403c39",
+  "offset": [
+   0,
+   140,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatWingBL",
+  "native": "SeatWingBL",
+  "name": "Left side bolster L",
+  "group": "Seats",
+  "row": "P350-23",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 382 10",
+  "color": "#403c39",
+  "offset": [
+   0,
+   -140,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatShellL",
+  "native": "SeatShellL",
+  "name": "Seat bucket L",
+  "group": "Seats",
+  "row": "P350-23",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 382 10",
+  "color": "#383736",
+  "offset": [
+   65,
+   0,
+   -68
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SportFR",
+  "native": "SportFR",
+  "name": "Sport steel wheel 5.5J x 15 ET40 FR",
+  "group": "Road wheels",
+  "row": "P251-29",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 361 016 00",
+  "color": "#b5bbbe",
+  "offset": [
+   0,
+   665,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RubberFR",
+  "native": "RubberFR",
+  "name": "165 R15 radial tire FR",
+  "group": "Road wheels",
+  "row": "P251-02",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "999 985 056 X0",
+  "color": "#343537",
+  "offset": [
+   0,
+   885,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CapFR",
+  "native": "CapFR",
+  "name": "Wheel center cap FR",
+  "group": "Road wheels",
+  "row": "P251-31",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 361 305 00",
+  "color": "#323336",
+  "offset": [
+   0,
+   1015,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug1FR",
+  "native": "Lug1FR",
+  "name": "Wheel bolt 1 FR",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug2FR",
+  "native": "Lug2FR",
+  "name": "Wheel bolt 2 FR",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug3FR",
+  "native": "Lug3FR",
+  "name": "Wheel bolt 3 FR",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug4FR",
+  "native": "Lug4FR",
+  "name": "Wheel bolt 4 FR",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SportRR",
+  "native": "SportRR",
+  "name": "Sport steel wheel 5.5J x 15 ET40 RR",
+  "group": "Road wheels",
+  "row": "P251-29",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 361 016 00",
+  "color": "#b5bbbe",
+  "offset": [
+   0,
+   665,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RubberRR",
+  "native": "RubberRR",
+  "name": "165 R15 radial tire RR",
+  "group": "Road wheels",
+  "row": "P251-02",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "999 985 056 X0",
+  "color": "#343537",
+  "offset": [
+   0,
+   885,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CapRR",
+  "native": "CapRR",
+  "name": "Wheel center cap RR",
+  "group": "Road wheels",
+  "row": "P251-31",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 361 305 00",
+  "color": "#323336",
+  "offset": [
+   0,
+   1015,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug1RR",
+  "native": "Lug1RR",
+  "name": "Wheel bolt 1 RR",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug2RR",
+  "native": "Lug2RR",
+  "name": "Wheel bolt 2 RR",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug3RR",
+  "native": "Lug3RR",
+  "name": "Wheel bolt 3 RR",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Lug4RR",
+  "native": "Lug4RR",
+  "name": "Wheel bolt 4 RR",
+  "group": "Road wheels",
+  "row": "P251-12",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "183 601 139 A",
+  "color": "#707779",
+  "offset": [
+   0,
+   945,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatBaseR",
+  "native": "SeatBaseR",
+  "name": "Pleated seat cushion R",
+  "group": "Seats",
+  "row": "P352-47",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 333 12",
+  "color": "#635a50",
+  "offset": [
+   0,
+   0,
+   150
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatBackR",
+  "native": "SeatBackR",
+  "name": "Pleated backrest insert R",
+  "group": "Seats",
+  "row": "P351-34",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 381 12",
+  "color": "#635a50",
+  "offset": [
+   -163,
+   0,
+   20
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatHeadR",
+  "native": "SeatHeadR",
+  "name": "Headrest pad R",
+  "group": "Seats",
+  "row": "P351-34",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 381 12",
+  "color": "#403c39",
+  "offset": [
+   0,
+   0,
+   190
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatWingAR",
+  "native": "SeatWingAR",
+  "name": "Right side bolster R",
+  "group": "Seats",
+  "row": "P351-34",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 381 12",
+  "color": "#403c39",
+  "offset": [
+   0,
+   140,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatWingBR",
+  "native": "SeatWingBR",
+  "name": "Left side bolster R",
+  "group": "Seats",
+  "row": "P351-34",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 381 12",
+  "color": "#403c39",
+  "offset": [
+   0,
+   -140,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatShellR",
+  "native": "SeatShellR",
+  "name": "Seat bucket R",
+  "group": "Seats",
+  "row": "P351-34",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 381 12",
+  "color": "#383736",
+  "offset": [
+   65,
+   0,
+   -68
   ],
   "base": true,
   "scan": false

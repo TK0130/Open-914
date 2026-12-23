@@ -10,16 +10,22 @@ from rotors import bearing_set,at,X,Y,Z,O,v,export_checked,polar
 from body_tools import *
 sys.path.insert(0,str(cad/'fenders'))
 from export_set import check_splines
+fits=cad/'fitments'
+sys.path.insert(0,str(fits))
+from exchange import check_fit
+def interchange(*args):return check_fit(*args) or check_splines(*args)
 def data(p):return json.loads(p.read_text(encoding='utf-8-sig'))
 def load_doc(path):
     d=App.openDocument(str(path))
     shapes={o.Name:o.Shape.copy() for o in d.Objects if o.TypeId=='Part::Feature'}
     App.closeDocument(d.Name)
     return shapes
-def wheel(q,front,side):
-    # Separate the corners for inspection. Y is a service position, not a wheel track.
+def wheel(q,front,side,face=None):
+    # Wheel-local origin at bead midpoint. Rotor-local zero at inboard friction face.
+    if face is None:face=74 if front else 72.5
+    half_track=671.5 if front else 691.5
     b=q.copy();b.rotate(O,X,-90*side)
-    return at(b,-510 if front else 1940,side*940,160)
+    return at(b,-510 if front else 1940,side*(half_track+40-face),150)
 vehicle=cad/'review/chassis/Vehicle'
 colors=data(here/'body-display.json')
 categories={}
@@ -63,12 +69,21 @@ top=load_doc(cad/'targa/Targa.FCStd')
 roof_info=data(cad/'targa/members.json')
 assert set(top)==set(roof_info) and set(top)-set(shapes)=={'E14L','E14R'}
 shapes.update(top)
+shapes.update(load_doc(fits/'Signals.FCStd'))
+# End the covers just ahead of the rear wheel cutouts. Keep the historical
+# originals in Vehicle.FCStd and leave all suspension pickups untouched.
+for hand in 'LR':
+    k='B11'+hand
+    shapes[k]=shapes[k].cut(box(1572,-850,-50,300,1700,250))
+    assert len(shapes[k].Solids)==1
+
 for r in data(vehicle/'check.json')['parts']:
     k=r['key'];c,d=colors[k]
     if c=='#bc5f36':c='#b93b2e'
     row={'E07L':'P444-24','E07R':'P444-26'}.get(k,r['row'])
     if k in top:row,label,c,d=roof_info[k]
     else:label=r['name']
+    if k.startswith('L15'):label='Domed amber turn signal lens '+k[-1]
     add(k,label,bodygroup(r),shapes[k],row,c,d)
 for k in ('E14L','E14R'):
     row,label,c,d=roof_info[k]
@@ -92,12 +107,24 @@ for s,letter in [(-1,'L'),(1,'R')]:
             travel=1 if part=='Outer' else -1
             add(name+letter,label,'Front bearings',wheel(b,True,s),row,c,[0,s*(380+travel*(150+(75 if 'Cone' in name else -55 if 'Cup' in name else 0))),0])
 assert len(items)==391
+rim=load_doc(fits/'Road.FCStd')
+seat=load_doc(fits/'Bucket.FCStd')
+road_info=data(fits/'Road.json')
+seat_info=data(fits/'Bucket.json')
+for s,letter in [(-1,'L'),(1,'R')]:
+    for front,code in [(True,'F'),(False,'R')]:
+        for k,(label,row,col,spread) in road_info.items():
+            add(k+code+letter,label+' '+code+letter,'Road wheels',wheel(rim[k],front,s,40),row,col,[0,s*(535+spread),0])
+    for k,(label,row,col,delta) in seat_info.items():
+        if k!='SeatBase' and s>0:row='P351-34'
+        add(k+letter,label+' '+letter,'Seats',at(seat[k],563,364*s,187),row,col,delta)
+assert len(items)==431
 for s,letter in [(-1,'L'),(1,'R')]:
     for part in ['Seal38','Seal40']:
         for name,b in bearing_set(part):
             c='#38434a' if 'Body' in name else '#b0bbc2'
             add(name+letter,part+' '+name[len(part):]+' '+letter,part+' option',wheel(b,True,s),'P228-13',c,[0,s*110,0],False)
-    add('RearAlt'+letter,'Rear rotor 79.5 mm option '+letter,'Rear height option',wheel(discs['RearAlt'],False,s),'P258-06','#8295a3',[0,s*380,0],False)
+    add('RearAlt'+letter,'Rear rotor 79.5 mm option '+letter,'Rear height option',wheel(discs['RearAlt'],False,s,79.5),'P258-06','#8295a3',[0,s*380,0],False)
 panelpath=cad/'review/outer'
 alt=load_doc(panelpath/'Outer.FCStd')
 for row in data(panelpath/'check.json')['parts']:
@@ -115,7 +142,7 @@ doc.recompute()
 print('Saving',len(links),'items',flush=True)
 doc.saveAs(str(here/'Open914.FCStd'))
 (here/'parts.json').write_text(json.dumps(links,indent=1)+'\n')
-if 'step' in sys.argv:export_checked(here/'Open914.step',items,check_splines)
+if 'step' in sys.argv:export_checked(here/'Open914.step',items,interchange)
 App.closeDocument(doc.Name)
 doc=App.openDocument(str(here/'Open914.FCStd'))
 for i,row in enumerate(links):

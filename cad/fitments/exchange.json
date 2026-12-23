@@ -1,0 +1,122 @@
+{
+  "Road-Sport": {
+    "edge_mm": 9.958308540826488e-11,
+    "original_volume_delta_mm3": 10.141721449559554,
+    "original_centroid_delta_mm": 0.00022430054708580703,
+    "volume_mm3": 1371671.3211358713,
+    "adaptive_delta_mm3": 1.2492761015892029e-05,
+    "centroid_delta_mm": 6.185807460325019e-10
+  },
+  "Bucket-SeatHead": {
+    "edge_mm": 3.5277570268892787e-13,
+    "original_volume_delta_mm3": 1054.9069196814671,
+    "original_centroid_delta_mm": 0.005790530530893775,
+    "volume_mm3": 4543247.726744319,
+    "adaptive_delta_mm3": 0.0001615472137928009,
+    "centroid_delta_mm": 1.7000914386981239e-09
+  },
+  "Bucket-SeatWingB": {
+    "edge_mm": 6.664890863796954e-11,
+    "original_volume_delta_mm3": 0.3333698082715273,
+    "original_centroid_delta_mm": 0.0004672718794687339,
+    "volume_mm3": 5244371.914433853,
+    "adaptive_delta_mm3": 5.587935447692871e-09,
+    "centroid_delta_mm": 1.004859173557616e-12
+  },
+  "Signals-L15L": {
+    "edge_mm": 6.626799529618663e-10,
+    "original_volume_delta_mm3": 41.40031701015687,
+    "original_centroid_delta_mm": 0.008319964786059056,
+    "volume_mm3": 34843.92368316955,
+    "adaptive_delta_mm3": 0.0012342102636466734,
+    "centroid_delta_mm": 2.6486903552012372e-06
+  },
+  "Signals-L15R": {
+    "edge_mm": 5.188230467607993e-10,
+    "original_volume_delta_mm3": 0.10339117181138135,
+    "original_centroid_delta_mm": 4.549901938618838e-05,
+    "volume_mm3": 34843.92368316943,
+    "adaptive_delta_mm3": 0.0012337244697846472,
+    "centroid_delta_mm": 2.6487559486032033e-06
+  },
+  "Open914-L15L": {
+    "edge_mm": 6.626799529618663e-10,
+    "original_volume_delta_mm3": 41.40031700752297,
+    "original_centroid_delta_mm": 0.008319964786037725,
+    "volume_mm3": 34843.92368316954,
+    "adaptive_delta_mm3": 0.0012342076224740595,
+    "centroid_delta_mm": 2.6486903174011663e-06
+  },
+  "Open914-L15R": {
+    "edge_mm": 5.188230467607993e-10,
+    "original_volume_delta_mm3": 0.10339117160765454,
+    "original_centroid_delta_mm": 4.549901906617481e-05,
+    "volume_mm3": 34843.92368316938,
+    "adaptive_delta_mm3": 0.0012337247171672061,
+    "centroid_delta_mm": 2.6487555849549993e-06
+  },
+  "Open914-SeatHeadL": {
+    "edge_mm": 3.639754730461873e-13,
+    "original_volume_delta_mm3": 1054.9069196823984,
+    "original_centroid_delta_mm": 0.005790530530714796,
+    "volume_mm3": 4543247.726744319,
+    "adaptive_delta_mm3": 0.0001615472137928009,
+    "centroid_delta_mm": 1.7000173281445805e-09
+  },
+  "Open914-SeatHeadR": {
+    "edge_mm": 3.639754730461873e-13,
+    "original_volume_delta_mm3": 1054.9069196823984,
+    "original_centroid_delta_mm": 0.005790530530714796,
+    "volume_mm3": 4543247.726744319,
+    "adaptive_delta_mm3": 0.0001615472137928009,
+    "centroid_delta_mm": 1.7000469298931443e-09
+  },
+  "Open914-SeatWingBL": {
+    "edge_mm": 6.662048690486699e-11,
+    "original_volume_delta_mm3": 0.33336980920284986,
+    "original_centroid_delta_mm": 0.0004672718793929764,
+    "volume_mm3": 5244371.914433853,
+    "adaptive_delta_mm3": 3.725290298461914e-09,
+    "centroid_delta_mm": 1.0435064581705444e-12
+  },
+  "Open914-SeatWingBR": {
+    "edge_mm": 6.66489086142974e-11,
+    "original_volume_delta_mm3": 0.3333698073402047,
+    "original_centroid_delta_mm": 0.0004672718794390734,
+    "volume_mm3": 5244371.914433853,
+    "adaptive_delta_mm3": 4.6566128730773926e-09,
+    "centroid_delta_mm": 9.165725883006586e-13
+  },
+  "Open914-SportFL": {
+    "edge_mm": 9.957832971510798e-11,
+    "original_volume_delta_mm3": 10.141721446299925,
+    "original_centroid_delta_mm": 0.000224300547007126,
+    "volume_mm3": 1371671.3211358774,
+    "adaptive_delta_mm3": 1.2486707419157028e-05,
+    "centroid_delta_mm": 6.186261439908671e-10
+  },
+  "Open914-SportFR": {
+    "edge_mm": 9.952672311836255e-11,
+    "original_volume_delta_mm3": 10.141721450490877,
+    "original_centroid_delta_mm": 0.00022430054706777458,
+    "volume_mm3": 1371671.3211358737,
+    "adaptive_delta_mm3": 1.2491829693317413e-05,
+    "centroid_delta_mm": 6.185205967648069e-10
+  },
+  "Open914-SportRL": {
+    "edge_mm": 9.975275025768526e-11,
+    "original_volume_delta_mm3": 10.141721447231248,
+    "original_centroid_delta_mm": 0.0002243005470637988,
+    "volume_mm3": 1371671.3211358744,
+    "adaptive_delta_mm3": 1.2488337233662605e-05,
+    "centroid_delta_mm": 6.185930675386749e-10
+  },
+  "Open914-SportRR": {
+    "edge_mm": 9.975320374229404e-11,
+    "original_volume_delta_mm3": 10.14172144792974,
+    "original_centroid_delta_mm": 0.0002243005470899425,
+    "volume_mm3": 1371671.3211358746,
+    "adaptive_delta_mm3": 1.2489967048168182e-05,
+    "centroid_delta_mm": 6.185695153215637e-10
+  }
+}

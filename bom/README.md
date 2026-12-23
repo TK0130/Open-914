@@ -176,14 +176,16 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P366-13 |  | [G43 Targa bar covering · 810-00/39](../cad/glazing.step) | Study |
 | P366-16 |  | [G40L Textured sail facing L · 810-00/40](../cad/glazing.step) | Study |
 | P366-18 |  | [G40R Textured sail facing R · 810-00/40](../cad/glazing.step) | Study |
-| P368-07 | 914 563 901 11 | [E10 Removable targa panel · 811-00/1, late panel with perimeter lip](../cad/roof.step) | Study |
-| P368-15 | 914 563 321 13 | [E11 Roof inner lining · 811-00/2, late lining envelope, check GA applicability](../cad/roof.step) | Study |
+| P368-07 | 914 563 901 11 | [E10 Late removable targa roof. Crowned shell, drip rails and latch seats. No latch hardware. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P368-15 | 914 563 321 13 | [E11 Recessed roof lining. EC listing. Recess and padding estimated. Confirm GA applicability. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
 | P368-38 | 914 563 039 10 | [G38 Windshield frame top seal · 811-00/9, upper run only  /  G45L Windshield pillar seal run L · 811-00/9, same seal as G38  /  G45R Windshield pillar seal run R · 811-00/9, same seal as G38](../cad/glazing.step) | Study |
-| P368-57 |  | [G39 Rear roof seal · 811-00/14, late roll bar](../cad/glazing.step) | Study |
-| P369-02 | 914 563 203 10 | [E12L Roof lateral attachment strip L · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
-| P369-06 | 914 563 204 10 | [E12R Roof lateral attachment strip R · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
-| P369-25 | 914 531 185 10 | [E13L Roof side seal L · 811-00/20, uncompressed section](../cad/roof.step) | Study |
-| P369-27 | 914 531 186 10 | [E13R Roof side seal R · 811-00/20, uncompressed section](../cad/roof.step) | Study |
+| P368-57 |  | [G39 Rear targa gasket with side returns. The workshop supplement identifies 914 563 077 11. Contact profile and compression unmeasured. Image reference CAD.](../cad/targa/Targa.step) | Study |
+| P369-02 | 914 563 203 10 | [E14L Rear roof seal retaining strip L. Rear seal retaining strip. Split and drilling pattern estimated. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-06 | 914 563 204 10 | [E14R Rear roof seal retaining strip R. Rear seal retaining strip. Split and drilling pattern estimated. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-15 | 914 531 865 10 | [E12L Upper window seal channel L. Window seal channel with four screw seats. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-16 | 914 531 866 10 | [E12R Upper window seal channel R. Window seal channel with four screw seats. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-25 | 914 531 185 10 | [E13L Targa top to window seal L. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-27 | 914 531 186 10 | [E13R Targa top to window seal R. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
 | P444-16 | 914 631 011 10 | [L03L Pierced aiming bucket L · 905-00/2](../cad/headlights-closed.step) | Study |
 | P444-18 | 914 631 012 10 | [L03R Pierced aiming bucket R · 905-00/2](../cad/headlights-closed.step) | Study |
 | P444-24 | 914 750 131 10 | [E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow.](../cad/master/README.md) | Study |

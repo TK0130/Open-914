@@ -37,10 +37,11 @@ A classification describes evidence for one revision. It never certifies an enti
 
 ## Explore the model
 
-The [master assembly](cad/master/README.md) opens with 389 solids. Brakes are displayed outboard for inspection. There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
+The [master assembly](cad/master/README.md) opens with 391 solids. Brakes are displayed outboard for inspection. There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
 
 | Area | Browser | CAD and evidence |
 | --- | --- | --- |
+| Removable targa top | [Top](https://tk0130.github.io/Open-914/#targa) · [Underside](https://tk0130.github.io/Open-914/#roofunder) · [Installed](https://tk0130.github.io/Open-914/#roofline) | [Roof profile, seals and reference photos](cad/targa/README.md) |
 | Rear fenders, lid and bumper top | [Trunk](https://tk0130.github.io/Open-914/#trunk) · [Quarter panels](https://tk0130.github.io/Open-914/#quarters) · [Lid underside](https://tk0130.github.io/Open-914/#deck) | [Rear contours and photo comparison](cad/rear/README.md) |
 | Front fenders, signals and bumper | [Nose](https://tk0130.github.io/Open-914/#nose) · [Signal](https://tk0130.github.io/Open-914/#corner) · [Bumper](https://tk0130.github.io/Open-914/#bumper) | [Front contours and photo comparison](cad/fenders/README.md) |
 | Body and chassis | [Bare structure](https://tk0130.github.io/Open-914/#structure) · [Body](https://tk0130.github.io/Open-914/#body) | [Chassis studies](cad/review/chassis/README.md) · [Separate skin study](cad/review/outer/README.md) |

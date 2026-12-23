@@ -109,6 +109,51 @@
     "path": "cad/fenders/Bumper.step",
     "note": "B04R right horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified."
   },
+  "P368-07": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E10 Late removable targa roof. Crowned shell, drip rails and latch seats. No latch hardware. Image reference CAD. Fit unverified."
+  },
+  "P368-15": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E11 Recessed roof lining. EC listing. Recess and padding estimated. Confirm GA applicability. Image reference CAD. Fit unverified."
+  },
+  "P368-57": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "G39 Rear targa gasket with side returns. The workshop supplement identifies 914 563 077 11. Contact profile and compression unmeasured. Image reference CAD."
+  },
+  "P369-02": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E14L Rear roof seal retaining strip L. Rear seal retaining strip. Split and drilling pattern estimated. Image reference CAD. Fit unverified."
+  },
+  "P369-06": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E14R Rear roof seal retaining strip R. Rear seal retaining strip. Split and drilling pattern estimated. Image reference CAD. Fit unverified."
+  },
+  "P369-15": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E12L Upper window seal channel L. Window seal channel with four screw seats. Image reference CAD. Fit unverified."
+  },
+  "P369-16": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E12R Upper window seal channel R. Window seal channel with four screw seats. Image reference CAD. Fit unverified."
+  },
+  "P369-25": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E13L Targa top to window seal L. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified."
+  },
+  "P369-27": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E13R Targa top to window seal R. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified."
+  },
   "P444-24": {
     "state": "Study",
     "path": "cad/master/README.md",

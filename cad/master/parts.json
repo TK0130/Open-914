@@ -2378,17 +2378,17 @@
  {
   "key": "E10",
   "native": "E10",
-  "name": "Removable targa panel",
+  "name": "Late removable targa roof",
   "group": "Exterior",
   "row": "P368-07",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/targa/README.md",
   "number": "914 563 901 11",
-  "color": "#415c69",
+  "color": "#37383a",
   "offset": [
-   0.0,
-   0.0,
-   1170.0
+   0,
+   0,
+   1150
   ],
   "base": true,
   "scan": false
@@ -2396,17 +2396,17 @@
  {
   "key": "E11",
   "native": "E11",
-  "name": "Roof inner lining",
+  "name": "Recessed roof lining",
   "group": "Exterior",
   "row": "P368-15",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/targa/README.md",
   "number": "914 563 321 13",
-  "color": "#b6bfc1",
+  "color": "#626366",
   "offset": [
-   0.0,
-   0.0,
-   974.0
+   0,
+   0,
+   880
   ],
   "base": true,
   "scan": false
@@ -2414,17 +2414,17 @@
  {
   "key": "E12R",
   "native": "E12R",
-  "name": "Roof lateral attachment strip R",
+  "name": "Upper window seal channel R",
   "group": "Exterior",
-  "row": "P369-06",
-  "category": "Crude placeholder",
-  "evidence": "",
-  "number": "914 563 204 10",
-  "color": "#d1b388",
+  "row": "P369-16",
+  "category": "image reference CAD",
+  "evidence": "cad/targa/README.md",
+  "number": "914 531 866 10",
+  "color": "#adb4b5",
   "offset": [
-   0.0,
-   50.0,
-   1015.0
+   0,
+   85,
+   960
   ],
   "base": true,
   "scan": false
@@ -2432,17 +2432,17 @@
  {
   "key": "E13R",
   "native": "E13R",
-  "name": "Roof side seal R",
+  "name": "Targa top to window seal R",
   "group": "Exterior",
   "row": "P369-27",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/targa/README.md",
   "number": "914 531 186 10",
-  "color": "#253843",
+  "color": "#222426",
   "offset": [
-   0.0,
-   110.0,
-   1015.0
+   0,
+   136,
+   840
   ],
   "base": true,
   "scan": false
@@ -2450,17 +2450,17 @@
  {
   "key": "E12L",
   "native": "E12L",
-  "name": "Roof lateral attachment strip L",
+  "name": "Upper window seal channel L",
   "group": "Exterior",
-  "row": "P369-02",
-  "category": "Crude placeholder",
-  "evidence": "",
-  "number": "914 563 203 10",
-  "color": "#d1b388",
+  "row": "P369-15",
+  "category": "image reference CAD",
+  "evidence": "cad/targa/README.md",
+  "number": "914 531 865 10",
+  "color": "#adb4b5",
   "offset": [
-   0.0,
-   -50.0,
-   1015.0
+   0,
+   -85,
+   960
   ],
   "base": true,
   "scan": false
@@ -2468,17 +2468,17 @@
  {
   "key": "E13L",
   "native": "E13L",
-  "name": "Roof side seal L",
+  "name": "Targa top to window seal L",
   "group": "Exterior",
   "row": "P369-25",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/targa/README.md",
   "number": "914 531 185 10",
-  "color": "#253843",
+  "color": "#222426",
   "offset": [
-   0.0,
-   -110.0,
-   1015.0
+   0,
+   -136,
+   840
   ],
   "base": true,
   "scan": false
@@ -3080,17 +3080,17 @@
  {
   "key": "G39",
   "native": "G39",
-  "name": "Rear roof seal",
+  "name": "Rear targa gasket with side returns",
   "group": "Glass and seals",
   "row": "P368-57",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/targa/README.md",
   "number": "",
-  "color": "#253843",
+  "color": "#292c2e",
   "offset": [
-   -90.0,
-   0.0,
-   720.0
+   115,
+   0,
+   765
   ],
   "base": true,
   "scan": false
@@ -5341,6 +5341,42 @@
    93.0,
    -1325.0,
    0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E14L",
+  "native": "E14L",
+  "name": "Rear roof seal retaining strip L",
+  "group": "Exterior",
+  "row": "P369-02",
+  "category": "image reference CAD",
+  "evidence": "cad/targa/README.md",
+  "number": "914 563 203 10",
+  "color": "#b8bfc0",
+  "offset": [
+   92,
+   -52,
+   920
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E14R",
+  "native": "E14R",
+  "name": "Rear roof seal retaining strip R",
+  "group": "Exterior",
+  "row": "P369-06",
+  "category": "image reference CAD",
+  "evidence": "cad/targa/README.md",
+  "number": "914 563 204 10",
+  "color": "#b8bfc0",
+  "offset": [
+   92,
+   52,
+   920
   ],
   "base": true,
   "scan": false

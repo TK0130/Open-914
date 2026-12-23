@@ -12,8 +12,9 @@ Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surfa
 
 | View | Contents |
 | --- | --- |
-| [Service layout](https://tk0130.github.io/Open-914/) | 389 active solid occurrences |
-| [Body and fittings](https://tk0130.github.io/Open-914/#body) | 299 components including the [118-piece structure](https://tk0130.github.io/Open-914/#structure), panels, roof, glass, seals, trim, lights and mirrors |
+| [Service layout](https://tk0130.github.io/Open-914/) | 391 active solid occurrences |
+| [Body and fittings](https://tk0130.github.io/Open-914/#body) | 301 components including the [118-piece structure](https://tk0130.github.io/Open-914/#structure), panels, roof, glass, seals, trim, lights and mirrors |
+| [Removable targa top](https://tk0130.github.io/Open-914/#targa) | Nine components. Inspect the [underside](https://tk0130.github.io/Open-914/#roofunder) or the [assembled roof and glass](https://tk0130.github.io/Open-914/#roofline). |
 | [Rear fenders and trunk](https://tk0130.github.io/Open-914/#trunk) | 26 parts including the [rear quarters](https://tk0130.github.io/Open-914/#quarters), [lid and inner frame](https://tk0130.github.io/Open-914/#deck), lamps and bumper |
 | [Front fenders and hood](https://tk0130.github.io/Open-914/#nose) | 55 parts including the [two front fenders](https://tk0130.github.io/Open-914/#wings), lamps, moving covers, fixed eyebrows and bumper |
 | [Front bumper](https://tk0130.github.io/Open-914/#bumper) | Seven parts including both US guards, two horn grilles and the lower valance. Inspect the [turn signal detail](https://tk0130.github.io/Open-914/#corner) where the rubber cap meets the fender. |
@@ -26,9 +27,9 @@ Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surfa
 
 ### What the files represent
 
-* **FreeCAD** contains 422 entries in switchable groups. It opens with 389 visible solids and 33 hidden references or alternatives. Display one study at a time. The closed body combines [the reviewed vehicle](../review/chassis/Vehicle/Vehicle.FCStd) with [the front fender revision](../fenders/README.md), which replaces 19 solids and adds two fixed eyebrows. The [rear revision](../rear/README.md) replaces both quarters, the lid skin, its inner pressing and the bumper top. Each occurrence has a CADCategory property. The [curved panels](../review/outer/Outer.FCStd) need registration and interface checks before replacing the body panels. Prior revisions, cutaways and motion poses remain in their source folders.
-* **STEP** contains all 389 active solids with unique labels. Each occurrence represents one geometric component. Both sides and all individual bearing rollers count separately. These counts differ from the [BOM](../../bom/README.md), which includes unmodeled parts and variant rows.
-* **Browser** includes all 422 entries as reduced meshes with per-part position quantization. The [standalone viewer](../../viewer/index.html) works offline after downloading the viewer directory and opening index.html in a modern browser with WebGL 2 and DecompressionStream support. The smaller STL provides a single-color GitHub preview of only the active set. [Triangle ranges](preview-index.json) identify every component in the STL.
+* **FreeCAD** contains 424 entries in switchable groups. It opens with 391 visible solids and 33 hidden references or alternatives. Display one study at a time. The closed body combines [the reviewed vehicle](../review/chassis/Vehicle/Vehicle.FCStd) with [the front fender revision](../fenders/README.md), which replaces 19 solids and adds two fixed eyebrows. The [rear revision](../rear/README.md) replaces both quarters, the lid skin, its inner pressing and the bumper top. The [late roof](../targa/README.md) replaces seven components and adds two rear seal retainers. Each occurrence has a CADCategory property. The [curved panels](../review/outer/Outer.FCStd) need registration and interface checks before replacing the body panels. Prior revisions, cutaways and motion poses remain in their source folders.
+* **STEP** contains all 391 active solids with unique labels. Each occurrence represents one geometric component. Both sides and all individual bearing rollers count separately. These counts differ from the [BOM](../../bom/README.md), which includes unmodeled parts and variant rows.
+* **Browser** includes all 424 entries as reduced meshes with per-part position quantization. The [standalone viewer](../../viewer/index.html) works offline after downloading the viewer directory and opening index.html in a modern browser with WebGL 2 and DecompressionStream support. The smaller STL provides a single-color GitHub preview of only the active set. [Triangle ranges](preview-index.json) identify every component in the STL.
 * **Positioning** uses millimeters. Disc origins are at X −510 front and 1940 rear, Y ±940, Z 160. These are outboard inspection stations. Track, ride height and installed brake alignment are unverified. The [brake notes](../discs/README.md) and [bearing notes](../front-bearings/README.md) identify the measured or published inputs and assumptions. No complete vehicle clearance or factory tolerance validation has been performed. Do not use display meshes for measurement or fabrication.
 
 ### Rebuild and check
@@ -41,6 +42,8 @@ $fc = 'C:/Program Files/FreeCAD 1.1/bin/python.exe'
 python cad/fenders/mass.py
 python cad/rear/mass.py
 & $fc cad/rear/surfaces.py
+python cad/targa/interchange.py mass
+& $fc cad/targa/interchange.py surfaces
 & $fc cad/master/tessellate.py
 python cad/master/pack.py
 blender --background --factory-startup --python-exit-code 1 --python cad/master/pack.py -- --stl

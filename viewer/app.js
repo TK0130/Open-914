@@ -27,6 +27,8 @@ const byGroup=g=>o=>o.group===g,body=o=>o.base&&!['Front brakes','Rear brakes','
 const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
  'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
 const bumperKeys=new Set(['B01','B02','B03L','B03R','B04L','B04R','B09']);
+const roofKeys=new Set('E10 E11 E12L E12R E13L E13R E14L E14R G39'.split(' '));
+const fittedRoof=new Set([...roofKeys,...'U03 U04 U07 U08 U09 U10 U12L U12R U13L U13R U17L U17R G01 G02 G03L G03R G04 G05L G05R G06 G07 G08 G10L G10R G11L G11R G12L G12R G13L G13R G14L G14R G37L G37R G38 G40L G40R G41L G41R G42L G42R G43 G44 G45L G45R'.split(' ')]);
 const trunkKeys=new Set('E02L E02R E08 E09 R04 L19L L19R L20L L20R L21L L21R B05 B06 B07L B07R B08 B10 B13 B14 B15 B16L B16R B17L B17R B18L B18R'.split(' '));
 const category=$('category');
 const categories=['Tested CAD','Human reviewed CAD','Reverse engineered CAD','3D Scanned CAD','image reference CAD','Crude placeholder'];
@@ -37,6 +39,9 @@ for(const label of categories){
 const matches=o=>!category.value||o.category===category.value;
 const views={
  service:['Service layout',o=>o.base,'Four brake assemblies are spaced outboard for inspection. Hub positions are provisional.'],
+ targa:['Removable targa top',o=>roofKeys.has(o.key),'Nine pieces. Orbit to see the rolled side edges. Explode separates the panel, lining, channels and seals.'],
+ roofunder:['Targa underside',o=>roofKeys.has(o.key),'Inspect the two cross rails and four latch pads. The catches and screws are still missing.'],
+ roofline:['Installed targa top',o=>fittedRoof.has(o.key),'Compare the top to the windshield, side glass and targa bar. Seal compression and fit are unverified.'],
  trunk:['Rear fenders and trunk',o=>trunkKeys.has(o.key),'Orbit to inspect the sweep into the rear lamps. Use Plan to follow the widening lid seam.'],
  quarters:['Both rear fenders',o=>['E02L','E02R'].includes(o.key),'Inspect the rolled wheel openings, handle recesses and taillight cutouts.'],
  deck:['Rear trunk lid',o=>['E08','E09'].includes(o.key),'Choose Underbody to see the frame and latch opening. Use Explode to separate the two pressings.'],
@@ -72,13 +77,17 @@ function init(){
  uniform mat3 rot;uniform vec3 off,sc;uniform vec2 pan;out vec3 world,n;
  void main(){world=rot*(p+off);n=rot*normal;gl_Position=vec4(world*sc+vec3(pan,0.),1.);}`],
  [gl.FRAGMENT_SHADER,`#version 300 es
- precision highp float;in vec3 n,world;out vec4 frag;uniform vec3 color;uniform bool picking,chrome;
+ precision highp float;in vec3 n,world;out vec4 frag;uniform vec3 color;uniform bool picking,chrome,topFinish;
  void main(){if(picking){frag=vec4(color,1.);return;}
  vec3 face=normalize(cross(dFdx(world),dFdy(world)));vec3 v=normalize(n);
  if(dot(face,v)<0.)v=-v;float cosine=dot(face,v);v=normalize(mix(face,v,smoothstep(.94,.999,cosine)));if(v.z<0.)v=-v;
  vec3 r=reflect(vec3(0.,0.,-1.),v);
  float diffuse=.52+.52*max(0.,dot(normalize(vec3(-.5,.65,.7)),v))+.12*v.y;
  float high=.27*pow(max(0.,dot(r,normalize(vec3(-.4,.66,.67)))),20.)+.17*pow(max(0.,dot(r,normalize(vec3(.74,.48,-.25)))),12.);
+ if(topFinish){
+   // Broad reflected light across the dark panel makes the shallow crown legible.
+   high=.32*high+.118*exp(-pow(abs(4.3*(r.x+.30*r.y-.19)),2.));
+ }
  if(chrome){
    // Directional studio reflection emphasizes the long bow and both returns.
    float t=r.y+.17*r.x+.08;
@@ -132,6 +141,7 @@ function draw(at=null){
  gl.uniform1i(U('picking'),!!at);
  for(const o of active){
  gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
+ gl.uniform1i(U('topFinish'),o.key==='E10');
  gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')));
  let id=o.i+1;
  gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:o.rgb);
@@ -191,7 +201,10 @@ async function show(){
 }
 function change(){
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
- if(G.value==='trunk')pose(.76,.39);
+ if(G.value==='targa')pose(1.09,.58);
+ else if(G.value==='roofunder')pose(-1.39,-1.13);
+ else if(G.value==='roofline')pose(.83,.34);
+ else if(G.value==='trunk')pose(.76,.39);
  else if(G.value==='quarters')pose(.26,.17);
  else if(G.value==='deck')pose(.67,.65);
  else if(G.value==='corner')pose(-.99,.34);

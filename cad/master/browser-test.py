@@ -7,11 +7,11 @@ test = """<script>
 (async()=>{
  const check=(x,m)=>{if(!x)throw Error(m)};
  const wait=async()=>{while(!ready)await new Promise(r=>setTimeout(r,50))};await wait();
- check(active.length===389,'active');
+ check(active.length===391,'active');
  const xy=canvas.getBoundingClientRect(),pt={clientX:xy.left+xy.width*.5,clientY:xy.top+xy.height*.5};
- const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===388,'hide');
- $('restore').click();await wait();check(active.length===389,'restore');
- for(const [key,n] of Object.entries({trunk:26,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:299,front:42,rear:3,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
+ const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===390,'hide');
+ $('restore').click();await wait();check(active.length===391,'restore');
+ for(const [key,n] of Object.entries({targa:9,roofunder:9,roofline:54,trunk:26,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:301,front:42,rear:3,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
  G.value=key;change();await wait();check(active.length===n,key+active.length);if(key==='nose'){$('face').click();check(Math.abs(az+pi/2)<1e-6,'front view')}
  }
  G.value='service';change();await wait();
@@ -23,12 +23,14 @@ test = """<script>
   check($('list').childElementCount===list.length,name+' list');
   check($('loading').hidden===(expected.length>0),name+' empty state');
  }
- $('reset').click();await wait();check(active.length===389&&!category.value,'reset category');
+ $('reset').click();await wait();check(active.length===391&&!category.value,'reset category');
+ G.value='roofunder';change();await wait();check(el<0,'underside pose');
+ category.value='image reference CAD';category.onchange();await wait();check(active.length===9&&active.every(o=>roofKeys.has(o.key)),'roof studies');
  G.value='trunk';change();await wait();category.value='image reference CAD';category.onchange();await wait();
  check(active.length===catalog.filter(o=>trunkKeys.has(o.key)&&o.category===category.value).length,'rear studies');$('filter').value='view';listing();check($('list').childElementCount===active.length,'rear list');
  $('list').firstChild.click();await wait();check($('meta').textContent.includes('image reference CAD')&&$('report').href.includes(pick.key),'evidence');
  $('filter').value='all';G.value='service';$('reset').click();await wait();
- $('query').value="411407075B";listing();check($('list').childElementCount===2,'search');$('list').firstChild.click();await wait();$('isolate').click();await wait();check(active.length===1,'isolate');$('back').click();await wait();check(active.length===389,'return');
+ $('query').value="411407075B";listing();check($('list').childElementCount===2,'search');$('list').firstChild.click();await wait();$('isolate').click();await wait();check(active.length===1,'isolate');$('back').click();await wait();check(active.length===391,'return');
  G.value='front';change();await wait();$('range').value=52;draw();check(gl.getError()===0,'gl error');
  document.querySelector('h1').textContent='PASSED · '+catalog.length
 })().catch(e=>document.querySelector('h1').textContent='FAILED '+e.message)

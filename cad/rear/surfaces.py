@@ -44,10 +44,11 @@ def compare(tag):
         weight+=max(errors)*face.Area
     assert not rest and weight<.1,(tag,weight)
     return dict(faces=len(a.Faces),samples=total,max_surface_distance_mm=maximum,area_weighted_distance_mm3=weight)
-report={}
-for key,part in [('E09','Deck'),('B06','RearPad')]:
-    for name in (part,'RearSet','Open914'):
-        tag=name+'-'+key
-        report[tag]=compare(tag)
-        print(tag,report[tag],flush=True)
-(here/'surfaces.json').write_text(json.dumps(report,indent=2)+'\n')
+if __name__=='__main__':
+    report={}
+    for key,part in [('E09','Deck'),('B06','RearPad')]:
+        for name in (part,'RearSet','Open914'):
+            tag=name+'-'+key
+            report[tag]=compare(tag)
+            print(tag,report[tag],flush=True)
+    (here/'surfaces.json').write_text(json.dumps(report,indent=2)+'\n')

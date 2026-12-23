@@ -76,7 +76,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 422
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 424
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -94,6 +94,41 @@ for label, records in categories.items():
 assert assigned.keys() <= {r["key"] for r in parts}
 for row in parts:
     assert (row["category"], row["evidence"]) == assigned.get(row["key"], ("Crude placeholder", ""))
+
+roof = here.parent / "targa"
+members = read(roof / "members.json")
+assert set(members) == {"E10", "E11", "E12L", "E12R", "E13L", "E13R", "E14L", "E14R", "G39"} <= set(active)
+assert features(roof / "Targa.FCStd") == {key:"Part::Feature" for key in members}
+step = (roof / "Targa.step").read_bytes()
+for key, (row, label, color, offset) in members.items():
+    entry = next(o for o in parts if o["key"] == key)
+    assert [entry[k] for k in ("row", "name", "color", "offset")] == [row, label, color, offset]
+    assert entry["category"] == "image reference CAD"
+    assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+roof_fit = read(roof / "interference.json")
+assert len(roof_fit) == 34 and all(0 <= v < .01 for v in roof_fit.values())
+gaps = read(roof / "clearances.json")
+for side in "LR":
+    assert 0 < gaps[f"E13{side} G11{side}"] < .3
+    assert 0 < gaps[f"E14{side} G39"] < .1
+assert 0 < gaps["G39 G43"] < .5
+profile = read(roof / "dimensions.json")
+assert abs(profile["new"]["signed_difference_px"]) < abs(profile["old"]["signed_difference_px"])
+heights = [s["crest_z"] for s in profile["new"]["sections_mm"]]
+assert 11 < max(heights)-heights[0] < 13 and 24 < max(heights)-heights[-1] < 26
+mass = read(roof / "mass.json")
+surfaces = read(roof / "surfaces.json")
+assert set(mass) == set(surfaces) == {s+"-"+k for s in ("Targa","Open914") for k in ("E10","E11","E14L","E14R","G39")}
+for tag, row in mass.items():
+    assert row["max_knot_delta"] < 1e-8 and row["centroid_delta_mm"] < .001
+    assert max(row[k] for k in ("max_pole_delta_mm", "max_bounds_delta_mm", "max_edge_sample_delta_mm")) < .001
+    assert row["mass_check_passed"] == (row["volume_delta_mm3"] < .1)
+    if not row["mass_check_passed"]:
+        print(f"STEP mass check flagged {tag}: {row['volume_delta_mm3']:.4f} mm3. See targa/surfaces.json.")
+        assert tag.endswith("-E10") and row["volume_delta_mm3"] / row["brep_mm3"] < 1e-6
+    surf = surfaces[tag]
+    assert surf["faces"] >= 16 and surf["samples"] >= 1000
+    assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
 
 rear = here.parent / "rear"
 rear_keys = {"E02L","E02R","E08","E09","B06"}
@@ -129,7 +164,7 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 389 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 391 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_bytes())
@@ -163,4 +198,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof and {len(tests)} brake interference checks.")

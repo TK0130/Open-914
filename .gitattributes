@@ -9,3 +9,4 @@ cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary
 cad/rear/*.step binary
+cad/targa/*.step binary

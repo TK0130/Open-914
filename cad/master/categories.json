@@ -58,6 +58,20 @@
         "B06"
       ],
       "evidence": "cad/rear/README.md"
+    },
+    {
+      "keys": [
+        "E10",
+        "E11",
+        "E12L",
+        "E13L",
+        "E14L",
+        "E12R",
+        "E13R",
+        "E14R",
+        "G39"
+      ],
+      "evidence": "cad/targa/README.md"
     }
   ],
   "Crude placeholder": []

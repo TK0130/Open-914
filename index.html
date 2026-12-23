@@ -8,7 +8,7 @@
 <header><div class="row"><h1>OPEN <i>914</i></h1><span>1974 US &nbsp; / &nbsp; 914-4 &nbsp; / &nbsp; Assembly explorer</span></div>
 <nav><a id="repo">GitHub</a><a id="bom">BOM</a><a id="native">FreeCAD ↓</a><a id="step">STEP ↓</a></nav></header>
 <main><section id="scene"><div class="tools"><select id="group" aria-label="Assembly view"></select><nav>
-<button id="side">Side</button><button id="top">Plan</button><button id="bottom">Underbody</button><button id="turn">Reverse</button><button id="reset">Reset</button></nav></div>
+<button id="face">Front</button><button id="side">Side</button><button id="top">Plan</button><button id="bottom">Underbody</button><button id="turn">Reverse</button><button id="reset">Reset</button></nav></div>
 <h2 id="title">Service layout</h2><p id="hint">The four brake assemblies are displayed outboard for inspection.</p>
 <div class="stage"><canvas tabindex="0" aria-label="3D model. Drag to orbit, shift-drag to pan, scroll to zoom, click a part to select."></canvas><div id="loading">Loading the CAD preview…</div></div>
 <div class="tools"><nav><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><label>Explode <input id="range" type="range" min="0" max="100" value="0"></label></nav>
@@ -16,4 +16,4 @@
 <div class="row" id="detail"><div><p id="label">Select a component</p><p id="meta">Click the model or search the parts list.</p></div><nav><button id="isolate" disabled>Isolate</button><button id="hide" disabled>Hide</button><button id="back" disabled>Return</button></nav></div>
 </section><aside><div class="row"><b>Part navigator</b><output id="total"></output></div><input id="query" type="search" placeholder="Key, name, number or BOM row" aria-label="Search components"><select id="filter" aria-label="Search scope"><option value="all">Search all components</option><option value="view">Current view</option></select><div id="list"></div><p>Drag to orbit · Shift-drag to pan · Scroll to zoom<br>Click to select · Double-click to isolate</p></aside></main>
 <footer><span>Unmeasured CAD studies · Simplified display meshes · Verify against original parts before use.</span><a id="guide">Dimensions and assumptions ↗</a></footer>
-<script src="model.js"></script><script src="app.js?v=2"></script></html>
+<script src="model.js?v=3"></script><script src="app.js?v=3"></script></html>

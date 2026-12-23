@@ -36,7 +36,7 @@ vm.runInNewContext(html.split('<script>')[1].split('</script>')[0]+[
   "$('reset').onclick();$('query').value='91456390111';filter();assert.equal(list[0][11],'cad/targa/Targa.step')",
   "$('reset').onclick();$('query').value='91450390411';filter();assert.equal(list[0][11],'cad/rear/QuarterR.step');assert(list[0][12].includes('E02R') && list[0][12].includes('U12R'))",
   "$('reset').onclick();$('scope').value='supplement';filter();assert(list.some(r=>r[0]==='S25' && r[11]==='cad/fenders/FenderL.step' && r[12].includes('E01L')));assert(list.some(r=>r[0]==='S26' && r[11]==='cad/fenders/FenderR.step'))",
-  "$('reset').onclick();$('query').value='91450305710';filter();assert.equal(list[0][11],'cad/upper.step');assert(list[0][12].includes('U01'))",
+  "$('reset').onclick();$('query').value='91450305710';filter();assert.equal(list[0][11],'cad/windshield/Windshield.step');assert(list[0][12].includes('U01'))",
   "$('reset').onclick();$('query').value='91450194411';filter();assert.equal(list[0][11],'cad/chassis.step');assert(list[0][12].includes('U14R') && list[0][12].includes('R14R'))",
   "$('reset').onclick();$('query').value='91450103310';filter();assert.equal(list.length,1);assert.equal(list[0][11],'cad/front.step');assert(list[0][12].includes('F06L'))",
   "$('reset').onclick();$('query').value='91450701510';filter();assert.equal(list[0][11],'cad/rear.step');assert(list[0][12].includes('R02'))",

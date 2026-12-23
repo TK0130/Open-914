@@ -49,6 +49,16 @@
     "path": "cad/discs/Retainer.step",
     "note": "Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope."
   },
+  "P301-05": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "U02 extended intake trough and U04 curved glass seat. Shared firewall row. U03 and U18 remain in cad/upper.step. Individual part numbers unconfirmed."
+  },
+  "P301-08": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "U01 crowned cowl, front hood gutter, wiper dishes and rear return against the windshield frame. Photo study."
+  },
   "P301-16": {
     "state": "Study",
     "path": "cad/rear/QuarterL.step",
@@ -147,7 +157,7 @@
   "P334-59": {
     "state": "Study",
     "path": "cad/windshield/Windshield.step",
-    "note": "G02 provisional bonding envelope to the existing U04 bed. The actual sealing kit is incomplete."
+    "note": "G02 compressed butyl envelope. 8 mm cord reference, assumed 6.2 mm installed depth. Kit incomplete."
   },
   "P350-23": {
     "state": "Study",

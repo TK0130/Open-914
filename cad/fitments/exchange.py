@@ -3,7 +3,7 @@ from pathlib import Path
 import json,sys
 here=Path(__file__).resolve().parent
 build=here.parents[1]/'build'
-glass_keys={'G01','G02','G03L','G03R','G04','G05L','G05R','G06'}
+glass_keys={'G01','G02','G03L','G03R','G04','G05L','G05R','G06','U01','U02','U04'}
 def check_fit(path,key,a,b,dv,dc):
     if key not in glass_keys and dv<=.1 and dc<=.001:return False
     if key not in glass_keys and not key.startswith(('L15','Sport','Rubber','Lug','Cap','Seat','B11')):return False

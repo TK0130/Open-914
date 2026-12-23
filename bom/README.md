@@ -84,8 +84,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P298-55 | 914 501 073 10 | [R15 Battery pedestal · PP317](../cad/rear.step) | Study |
 | P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
 | P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
-| P301-05 | 914 501 195 10 | [U02 Fresh air trough · 801-20/1, estimated underside  /  U03 Windshield header and inclined A-pillars · 801-20/1, hollow formed surround  /  U04 Recessed windshield seating flange · 801-20/1, aperture subregion  /  U18 Front bulkhead and cowl lower shelf · 801-20/1, footwell envelope and service ports](../cad/upper.step) | Study |
-| P301-08 | 914 503 057 10 | [U01 Cowl grille and hood seal channel · 801-20/2, intake and wiper pockets](../cad/upper.step) | Study |
+| P301-05 | 914 501 195 10 | [U02 extended intake trough and U04 curved glass seat. Shared firewall row. U03 and U18 remain in cad/upper.step. Individual part numbers unconfirmed.](../cad/windshield/Windshield.step) | Study |
+| P301-08 | 914 503 057 10 | [U01 crowned cowl, front hood gutter, wiper dishes and rear return against the windshield frame. Photo study.](../cad/windshield/Windshield.step) | Study |
 | P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3, R09 rear lamp lands](../cad/rear.step) | Study |
 | P301-16 | 914 503 903 11 | [E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row.](../cad/rear/QuarterL.step) | Study |
 | P301-20 | 914 503 904 11 | [E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row.](../cad/rear/QuarterR.step) | Study |
@@ -157,7 +157,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P334-49 | 914 541 215 10 | [G04 lower moulding follows the revised windshield bow. Cross-section estimated.](../cad/windshield/Windshield.step) | Study |
 | P334-54 | 914 541 217 11 | [G05L and G05R lower joint sleeves. Cross-section and retention unverified.](../cad/windshield/Windshield.step) | Study |
 | P334-58 | 914 541 219 11 | [G06 upper centre joint sleeve. Cross-section and retention unverified.](../cad/windshield/Windshield.step) | Study |
-| P334-59 | 477 898 011 A | [G02 provisional bonding envelope to the existing U04 bed. The actual sealing kit is incomplete.](../cad/windshield/Windshield.step) | Study |
+| P334-59 | 477 898 011 A | [G02 compressed butyl envelope. 8 mm cord reference, assumed 6.2 mm installed depth. Kit incomplete.](../cad/windshield/Windshield.step) | Study |
 | P334-62 |  | [G08 Backlight bonding bead · 805-00, repair kit bead only](../cad/glazing.step) | Study |
 | P335-06 | 914 545 103 10 | [G07 Clear rear window · 805-00/14, unheated](../cad/glazing.step) | Study |
 | P335-11 | 914 541 907 10 | [G09L Rear setting block L · 805-00/15  /  G09R Rear setting block R · 805-00/15](../cad/glazing.step) | Study |

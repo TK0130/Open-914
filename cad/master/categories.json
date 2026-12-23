@@ -134,7 +134,10 @@
         "G04",
         "G05L",
         "G05R",
-        "G06"
+        "G06",
+        "U01",
+        "U02",
+        "U04"
       ],
       "evidence": "cad/windshield/README.md"
     }

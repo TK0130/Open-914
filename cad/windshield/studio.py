@@ -36,15 +36,22 @@ focus=Vector((330,0,854))
 scale=.0016
 for name in sys.argv[sys.argv.index('--')+1:]:
     fit=name=='Installed'
+    cowl=name in ('Cowl','Intake')
     focus=Vector((656,0,870) if fit else (330,0,854))
     rot=Vector((-.42,-1,.93) if fit else (-1,-.69,.38)).to_track_quat('Z','Y')
+    if cowl:
+        focus=Vector((-40,0,635))
+        rot=Vector((-1,-.45,1.15) if name=='Cowl' else (-1,-.56,.86)).to_track_quat('Z','Y')
     camera.rotation_euler=rot.to_euler()
     camera.location=rot@Vector((0,0,8))
     for row in parts:
         key=row['key'];col=row['color']
         pane=key=='G01'
         trim=key.startswith(('G03','G04','G05','G06'))
-        if not (trim or pane or key=='G02' or (fit and key in ('E10','U01','U03','U04','G38','G45L','G45R','E11'))):continue
+        if cowl:
+            if key not in ('U01','U02'):continue
+            if key=='U02':col='#64777e'
+        elif not (trim or pane or key=='G02' or (fit and key in ('E10','U01','U03','U04','G38','G45L','G45R','E11'))):continue
         folder='glass-old' if name=='Before' else 'master-mesh'
         with np.load(p/folder/(key+'.npz')) as data:vs,faces=data['v'],data['f']
         me=b.data.meshes.new(key)
@@ -82,6 +89,10 @@ for name in sys.argv[sys.argv.index('--')+1:]:
     cam.ortho_scale=4.45 if fit else 2.76
     scene.render.resolution_x=1540
     scene.render.resolution_y=1080
+    if cowl:
+        cam.ortho_scale=2.54 if name=='Cowl' else 1.17
+        scene.render.resolution_x=2200 if name=='Cowl' else 1400
+        scene.render.resolution_y=1240 if name=='Cowl' else 950
     scene.render.filepath=str((p/('glass-'+name+'.png')).resolve())
     b.ops.render.render(write_still=True)
     for ob in list(scene.objects):

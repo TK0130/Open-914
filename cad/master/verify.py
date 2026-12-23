@@ -172,7 +172,7 @@ assert products[0] == b"Open914"
 assert [p.split(b"  ")[0].decode() for p in products[1:]] == active
 
 windshield = here.parent / "windshield"
-glass_keys = {"G01","G02","G03L","G03R","G04","G05L","G05R","G06"}
+glass_keys = {"G01","G02","G03L","G03R","G04","G05L","G05R","G06","U01","U02","U04"}
 assert glass_keys <= set(active)
 assert features(windshield / "Windshield.FCStd") == {k:"Part::Feature" for k in glass_keys}
 step = (windshield / "Windshield.step").read_bytes()
@@ -180,8 +180,8 @@ for k in glass_keys:
     assert assigned[k] == ("image reference CAD", "cad/windshield/README.md")
     assert step.count(("PRODUCT('" + k + "  ").encode()) == 1
 glass_fit = read(windshield / "interference.json")
-assert len(glass_fit) == 76 and all(0 <= v < .01 for v in glass_fit.values())
-assert {"G01 U03","G01 U04","G01 G38","G01 G02","G01 G04"} <= glass_fit.keys()
+assert len(glass_fit) == 108 and all(0 <= v < .01 for v in glass_fit.values())
+assert {"G01 U03","U04 G01","U01 G04","U01 U02","U01 E05","U01 U03","U04 G02","G01 G38","G01 G02","G01 G04"} <= glass_fit.keys()
 glass_checks = read(windshield / "exchange.json")
 assert set(glass_checks) == {doc+"-"+k for doc in ("Windshield","Open914") for k in glass_keys}
 for name, row in glass_checks.items():
@@ -192,8 +192,12 @@ assert revised["mean_error_px"] < previous["mean_error_px"]
 assert 60 < revised["lower_sweep_to_600_mm"] < 63 and 7 < revised["longitudinal_bow_mm"] < 8
 assert revised["sections"][0]["crown_mm"] > revised["sections"][-1]["crown_mm"] > 10
 depths = glass_profile["bed_to_inner_glass_mm"]
-if depths["cowl"][2] > 20:
-    print(f"Unresolved windshield bed gap at lower centre: {depths['cowl'][2]:.1f} mm. See windshield/README.md.")
+assert all(abs(row[-1]-6.2) < .001 for row in depths.values())
+probes = glass_profile["perimeter_u_y_depth_lower_gap_upper_gap_mm"]
+assert len(probes) == 56
+assert all(abs(h-6.2)<.001 and max(abs(lo),abs(hi))<.001 for u,y,h,lo,hi in probes)
+prior_z, new_z = glass_profile["cowl_at_x_minus131_y0_mm"]
+assert 32 < new_z-prior_z < 33 and 643 < new_z < 644
 
 fit = here.parent / "fitments"
 for name, count in (("Road", 7), ("Bucket", 6), ("Signals", 2)):

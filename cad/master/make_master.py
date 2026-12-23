@@ -53,7 +53,7 @@ def add(k,label,group,q,row,col,offset,base=True,mesh=False):
         obj.addProperty('App::PropertyString',prop,'Open914');setattr(obj,prop,value)
     groups[group].addObject(obj);obj.Visibility=base
     if base:items.append(obj)
-    links.append(dict(key=k,native=obj.Name,name=label,group=group,row=row,category=category,evidence=evidence,number=catalog.get(row,''),color=col,offset=offset,base=base,scan=mesh))
+    links.append(dict(key=k,native=obj.Name,name=label,group=group,row=row,category=category,evidence=evidence,number='' if k in ('U02','U04') else catalog.get(row,''),color=col,offset=offset,base=base,scan=mesh))
 def bodygroup(r):
     k=r['key'];g=r['source_group']
     if g=='Body':return {'C':'Center structure','F':'Front structure','R':'Rear structure','U':'Upper structure','B':'Sills'}[k[0]]
@@ -71,7 +71,7 @@ assert set(top)==set(roof_info) and set(top)-set(shapes)=={'E14L','E14R'}
 shapes.update(top)
 shapes.update(load_doc(fits/'Signals.FCStd'))
 windshield=load_doc(cad/'windshield/Windshield.FCStd')
-assert set(windshield)=={'G01','G02','G03L','G03R','G04','G05L','G05R','G06'} <= set(shapes)
+assert set(windshield)=={'G01','G02','G03L','G03R','G04','G05L','G05R','G06','U01','U02','U04'} <= set(shapes)
 shapes.update(windshield)
 # End the covers just ahead of the rear wheel cutouts. Keep the historical
 # originals in Vehicle.FCStd and leave all suspension pickups untouched.
@@ -86,6 +86,7 @@ for r in data(vehicle/'check.json')['parts']:
     row={'E07L':'P444-24','E07R':'P444-26'}.get(k,r['row'])
     if k in top:row,label,c,d=roof_info[k]
     else:label=r['name']
+    if k=='U01':c='#b93b2e'
     if k.startswith('L15'):label='Domed amber turn signal lens '+k[-1]
     add(k,label,bodygroup(r),shapes[k],row,c,d)
 for k in ('E14L','E14R'):

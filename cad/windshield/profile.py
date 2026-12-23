@@ -41,20 +41,45 @@ def rounded(o):
     if isinstance(o,(list,tuple)):return [rounded(v) for v in o]
     return round(float(o),4)
 report=rounded(dict(photo_px=pixels,before=measure(previous['G01']),after=measure(current['G01'])))
-# Check the space taken by G02 at real sections through the existing steel
-# ledge. The middle of the bead is hollow. Sample the outer contact land.
-bed=read_doc(here.parent/'review/chassis/Screen/Screen.FCStd')['U04']
+# Sweep 56 independent normal lines through both contact faces of G02.
+# Each point is taken on the centre path of the bead footprint.
+def local(q):return spun(moved(q,-V(34,0,637)),Y,34)
+old_frame=read_doc(here.parent/'review/chassis/Screen/Screen.FCStd')
+old_cowl=read_doc(here.parent/'review/chassis/Cowl/Cowl.FCStd')
 def hits(q,u,y):
-    s=spun(moved(q,-V(34,0,637)),Y,34)
     seg=Part.makeLine(V(u,y,-22),V(u,y,60))
-    return sorted(v.Point.z for v in s.section(seg).Vertexes)
-depth={}
-for tag,u,y in [('cowl',33.5,0),('header',737.5,0),('pillar',360,655+7.5-69.5*(360-117.5)/560)]:
-    a,b=hits(bed,u,y),hits(current['G01'],u,y)
-    print(tag,a,b,flush=True)
-    depth[tag]=[u,y,b[0]-a[-1]]
-report['bed_to_inner_glass_mm']=rounded(depth)
-for k in ('before','after'):
-    a=report[k]
-    print(k,a['mean_error_px'],a['lower_sweep_to_600_mm'],a['longitudinal_bow_mm'],[s['crown_mm'] for s in a['sections']])
+    return sorted(v.Point.z for v in q.section(seg).Vertexes)
+bed,bead,pane=[local(current[k]) for k in ('U04','G02','G01')]
+past=local(old_frame['U04'])
+stations=[('cowl',33.5,0),('header',737.5,0),('pillar',360,655+7.5-69.5*(360-117.5)/560)]
+for tag,q in [('prior_bed_to_inner_glass_mm',past),('bed_to_inner_glass_mm',bed)]:
+    report[tag]=rounded({k:[u,y,hits(pane,u,y)[0]-hits(q,u,y)[-1]] for k,u,y in stations})
+print('Depth',report['bed_to_inner_glass_mm'],flush=True)
+path=screen_blank(41,730,585.5,655,4.6,0,1)
+edge=min(path.Faces,key=lambda f:f.CenterOfMass.z).OuterWire
+probes=[]
+for e in edge.OrderedEdges:
+    for t in np.linspace(*e.ParameterRange,15)[1::2]:
+        p=e.valueAt(float(t));u,y=p.x,p.y
+        land,seal,glass=[hits(q,u,y) for q in (bed,bead,pane)]
+        assert len(seal)==2 and land and glass,(p,land,seal,glass)
+        measurements=[glass[0]-land[-1],seal[0]-land[-1],glass[0]-seal[-1]]
+        assert max(abs(x-y0) for x,y0 in zip(measurements,[6.2,0.,0.]))<.001,(p,measurements)
+        probes.append([u,y]+measurements)
+print('Verified contact at',len(probes),'sections',flush=True)
+report['perimeter_u_y_depth_lower_gap_upper_gap_mm']=rounded(probes)
+
+# Extract the CAD centre cuts for the section plate, including the hood seam.
+plane=Part.makePlane(480,400,V(-250,0,500),-Y,X)
+def section(q):
+    return [[[round(v.x,4),round(v.z,4)] for v in e.discretize(Number=41)] for e in q.section(plane).Edges]
+sections={k:section(current[k]) for k in ('U01','U02','U04','G02','G04','G01')}
+sections.update(U03=section(old_frame['U03']),oldU01=section(old_cowl['U01']),oldU04=section(old_frame['U04']))
+def panel_height(q):
+    a=Part.makeLine(V(-131,0,570),V(-131,0,680))
+    return max(v.Point.z for v in q.section(a).Vertexes)
+report['cowl_at_x_minus131_y0_mm']=rounded([panel_height(old_cowl['U01']),panel_height(current['U01'])])
+print('Cowl',report['cowl_at_x_minus131_y0_mm'],flush=True)
+assert all(sections.values())
+(build/'scuttle-sections.json').write_text(json.dumps(sections))
 (here/'profile.json').write_text(json.dumps(report,indent=1)+'\n')

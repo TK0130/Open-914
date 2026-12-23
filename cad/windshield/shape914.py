@@ -62,10 +62,7 @@ def layer(q,lo,hi):
 def parts():
     pane=layer(blank(10),-6,0)
     yield 'G01',pane.cut(layer(band(11,9.6),-3.38,-2.62))
-    def bed(a):return screen_blank(41,730,585.5,655,a,-7.8,60)
-    # Existing U04 channel, with a recessed centre and two contact lands.
-    bead=bed(8).cut(bed(2)).common(cap(-6))
-    yield 'G02',bead.cut(bed(6.6).cut(bed(3.4)).common(cap(-8)))
+    # G02 and its matching flange are built together in ledge.py.
     metal=layer(band(17,3),0,1.5).cut(layer(band(15,5),-.2,.75))
     metal=metal.fuse(layer(band(14.5,13.5),-3.2,1.15))
     joint=layer(band(18,2),1.5,2.8).cut(layer(band(16.6,3.4),1.2,2.15))

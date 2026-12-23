@@ -62,7 +62,7 @@ for i,r in enumerate(parts):
     # Preserve the much finer, separate browser level of detail. Positions use each
     # part's own box rather than vehicle-scale quantization.
     if r['key'] in ('E01L','E01R'):target=90000
-    elif r['key'].startswith(('B01','B02','B03','B04','B09','B06','E10','E11','E12','E13','E14','G39','SeatBase','SeatHead','SeatWing','SeatBack','Sport','Rubber','E02','E08','E09','L15','G01','G02','G03','G04','G05','G06')):target=len(f)
+    elif r['key'].startswith(('B01','B02','B03','B04','B09','B06','E10','E11','E12','E13','E14','G39','SeatBase','SeatHead','SeatWing','SeatBack','Sport','Rubber','E02','E08','E09','L15','G01','G02','G03','G04','G05','G06','U01','U02','U04')):target=len(f)
     elif r['scan']:target=85000
     elif r['group']=='Curved skins':target=20000
     else:target=max(1250,min(30000,int(len(f)*.54)))

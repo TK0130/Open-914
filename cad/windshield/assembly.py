@@ -1,4 +1,4 @@
-"""Export the eight installed windshield components and check both formats."""
+"""Export the windshield, curved ledge and cowl and check both formats."""
 from shape914 import *
 from exchange import check_fit,glass_keys
 from body_tools import export_checked
@@ -16,7 +16,7 @@ if __name__=='__main__':
         obj=doc.addObject('Part::Feature',k)
         obj.Label=k+'  '+r['name']
         obj.Shape=parts[k]
-        for field,value in [('Tracker',r['row']),('PorscheNumber',r['number']),('DisplayColor',r['color']),
+        for field,value in [('Tracker',r['row']),('PorscheNumber','' if k in ('U02','U04') else r['number']),('DisplayColor','#b93b2e' if k=='U01' else r['color']),
                             ('Evidence','Photo study. Glass surface and installation unverified.')]:
             obj.addProperty('App::PropertyString',field,'Open914')
             setattr(obj,field,value)

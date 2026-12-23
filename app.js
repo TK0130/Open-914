@@ -3,7 +3,7 @@
 const $=s=>document.getElementById(s),canvas=document.querySelector('canvas'),G=$('group'),pi=Math.PI;
 const gh='https://github.com/TK0130/Open-914',branch='codex/1974-us-bom-chassis',base=gh+'/tree/'+branch;
 $('repo').href=base;$('bom').href=base+'/bom/README.md';$('guide').href=base+'/cad/master/README.md';
-for(const [id,ext] of [['native','FCStd'],['step','step']])$(id).href=gh+'/raw/refs/heads/'+branch+'/cad/master/Open914.'+ext;
+for(const [id,ext] of [['native','FCStd'],['step','step']])$(id).href='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/master/Open914.'+ext;
 const byGroup=g=>o=>o.group===g,body=o=>o.base&&o.i<297,brakes=o=>o.base&&!body(o);
 const views={
  service:['Service layout',o=>o.base,'Four brake assemblies are spaced outboard for inspection. Hub positions are provisional.'],
@@ -162,4 +162,3 @@ canvas.ondblclick=()=>{if(solo){solo=false;pose();show()}else if(pick){solo=true
 window.onresize=()=>draw();
 window.onkeydown=e=>{if(e.key==='Escape'){solo=false;pick=null;pose();show()}};
 try{init();let start=decodeURIComponent(location.hash.slice(1));G.value=Object.hasOwn(views,start)?start:'service';change()}catch(e){problem(e)}
-

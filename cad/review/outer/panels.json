@@ -1,0 +1,178 @@
+[
+  {
+    "key": "E05",
+    "module": "Upper panels",
+    "name": "Front luggage lid",
+    "row": "P314-03",
+    "part_number": "914 511 001 10",
+    "state": "Photo study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "E08",
+    "module": "Upper panels",
+    "name": "Rear luggage lid",
+    "row": "P320-03",
+    "part_number": "914 512 001 10",
+    "state": "Photo study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "B13",
+    "module": "Upper panels",
+    "name": "Engine lid leading skin",
+    "row": "P317-03",
+    "part_number": "914 512 022 10",
+    "state": "Photo study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "U01",
+    "module": "Upper panels",
+    "name": "Cowl top",
+    "row": "P301-08",
+    "part_number": "914 503 057 10",
+    "state": "Photo study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "E01R",
+    "module": "Flanks",
+    "name": "Front fender R",
+    "row": "S26",
+    "part_number": "PET 801-20 item 6 and 1974 photos",
+    "state": "Photo study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "E01L",
+    "module": "Flanks",
+    "name": "Front fender L",
+    "row": "S25",
+    "part_number": "PET 801-20 item 6 and 1974 photos",
+    "state": "Mirrored study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "E02R",
+    "module": "Flanks",
+    "name": "Rear quarter R",
+    "row": "P301-20",
+    "part_number": "914 503 904 11",
+    "state": "Photo study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "E02L",
+    "module": "Flanks",
+    "name": "Rear quarter L",
+    "row": "P301-16",
+    "part_number": "914 503 903 11",
+    "state": "Mirrored study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "E03R",
+    "module": "Flanks",
+    "name": "Door skin R",
+    "row": "P324-08",
+    "part_number": "914 531 168 10",
+    "state": "Photo study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "E03L",
+    "module": "Flanks",
+    "name": "Door skin L",
+    "row": "P324-06",
+    "part_number": "914 531 167 10",
+    "state": "Mirrored study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "E07R",
+    "module": "Upper panels",
+    "name": "Headlamp cover R",
+    "row": "P444-26",
+    "part_number": "914 750 132 10",
+    "state": "Photo study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "E07L",
+    "module": "Upper panels",
+    "name": "Headlamp cover L",
+    "row": "P444-24",
+    "part_number": "914 750 131 10",
+    "state": "Mirrored study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "BrowR",
+    "module": "Upper panels",
+    "name": "Fixed eyebrow R",
+    "row": "P302-19",
+    "part_number": "914 503 308 10",
+    "state": "Provisional BOM",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "BrowL",
+    "module": "Upper panels",
+    "name": "Fixed eyebrow L",
+    "row": "P302-16",
+    "part_number": "914 503 307 10",
+    "state": "Provisional BOM",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "B16R",
+    "module": "Upper panels",
+    "name": "Deck side cover R",
+    "row": "P302-47",
+    "part_number": "914 503 044 10",
+    "state": "Photo study",
+    "groups": [
+      "Outer"
+    ]
+  },
+  {
+    "key": "B16L",
+    "module": "Upper panels",
+    "name": "Deck side cover L",
+    "row": "P302-50",
+    "part_number": "914 503 043 10",
+    "state": "Mirrored study",
+    "groups": [
+      "Outer"
+    ]
+  }
+]

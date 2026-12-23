@@ -1,0 +1,129 @@
+{
+  "parts": [
+    {
+      "key": "F01",
+      "group": "Nose",
+      "row": "P291-04",
+      "name": "Front pan and raised rack shelf",
+      "size_mm": [
+        977.93,
+        1062.0,
+        166.866
+      ],
+      "volume_mm3": 1168976.079
+    },
+    {
+      "key": "F02",
+      "group": "Nose",
+      "row": "S24",
+      "name": "Spare wheel hold-down bridge",
+      "size_mm": [
+        32.0,
+        100.0,
+        25.75
+      ],
+      "volume_mm3": 13218.311
+    },
+    {
+      "key": "F02N",
+      "group": "Nose",
+      "row": "S24",
+      "name": "Captive hex nut",
+      "size_mm": [
+        17.0,
+        19.63,
+        8.0
+      ],
+      "volume_mm3": 1514.61
+    },
+    {
+      "key": "F08R",
+      "group": "Nose",
+      "row": "P291-10",
+      "name": "A-arm front reinforcement R",
+      "size_mm": [
+        98.032,
+        129.828,
+        22.6
+      ],
+      "volume_mm3": 36686.385
+    },
+    {
+      "key": "F09R",
+      "group": "Nose",
+      "row": "P291-43",
+      "name": "Cross-tube mounting saddle R",
+      "size_mm": [
+        90.0,
+        106.0,
+        18.0
+      ],
+      "volume_mm3": 19300.522
+    },
+    {
+      "key": "F10R",
+      "group": "Nose",
+      "row": "P291-06",
+      "name": "Cross-tube seat insert R",
+      "size_mm": [
+        33.0,
+        33.0,
+        22.6
+      ],
+      "volume_mm3": 8830.411
+    },
+    {
+      "key": "F08L",
+      "group": "Nose",
+      "row": "P291-10",
+      "name": "A-arm front reinforcement L",
+      "size_mm": [
+        98.032,
+        129.828,
+        22.6
+      ],
+      "volume_mm3": 36686.385
+    },
+    {
+      "key": "F09L",
+      "group": "Nose",
+      "row": "P291-40",
+      "name": "Cross-tube mounting saddle L",
+      "size_mm": [
+        90.0,
+        106.0,
+        18.0
+      ],
+      "volume_mm3": 19300.522
+    },
+    {
+      "key": "F10L",
+      "group": "Nose",
+      "row": "P291-06",
+      "name": "Cross-tube seat insert L",
+      "size_mm": [
+        33.0,
+        33.0,
+        22.6
+      ],
+      "volume_mm3": 8830.411
+    }
+  ],
+  "checks": {
+    "cross_span_mm": 726.0,
+    "front_pattern_mm": [
+      77,
+      62
+    ],
+    "bridge_land_Z_mm": 29,
+    "front_outer_axis_xy_mm": [
+      -858.9456094538234,
+      354.0
+    ],
+    "cross_axis_xy_mm": [
+      -397.6291739799785,
+      363.0
+    ],
+    "note": "XY carried over from R09. Z stack revised, original gauge endpoints do not apply."
+  }
+}

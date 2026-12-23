@@ -1,0 +1,57 @@
+{
+  "parts": [
+    {
+      "key": "G10R",
+      "group": "SideGlassR",
+      "row": "P334-07",
+      "name": "Fixed triangle R",
+      "size_mm": [
+        315.253,
+        66.937,
+        222.131
+      ],
+      "volume_mm3": 155570.999
+    },
+    {
+      "key": "G11R",
+      "group": "SideGlassR",
+      "row": "P335-25",
+      "name": "Raised door window R",
+      "size_mm": [
+        777.67,
+        142.364,
+        485.176
+      ],
+      "volume_mm3": 1292260.402
+    },
+    {
+      "key": "G12R",
+      "group": "SideGlassR",
+      "row": "P335-16",
+      "name": "Triangle setting rubber R",
+      "size_mm": [
+        356.85,
+        81.039,
+        245.698
+      ],
+      "volume_mm3": 69087.821
+    },
+    {
+      "key": "G13R",
+      "group": "SideGlassR",
+      "row": "P334-12",
+      "name": "Divider end cap R",
+      "size_mm": [
+        32.0,
+        24.187,
+        22.815
+      ],
+      "volume_mm3": 4043.491
+    }
+  ],
+  "checks": {
+    "pose": "Fully raised. Glass swept volume unchecked.",
+    "gauge_mm": 4,
+    "edge_radius": 0.85
+  }
+}

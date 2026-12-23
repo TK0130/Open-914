@@ -1,0 +1,70 @@
+{
+  "parts": [
+    {
+      "key": "L22L",
+      "group": "MirrorL",
+      "row": "P358-37",
+      "name": "Mirror base pad L",
+      "size_mm": [
+        70.0,
+        25.65,
+        25.65
+      ],
+      "volume_mm3": 5007.352
+    },
+    {
+      "key": "L23L",
+      "group": "MirrorL",
+      "row": "P358-34",
+      "name": "Mirror foot and pivot arm L",
+      "size_mm": [
+        64.8,
+        76.101,
+        50.09
+      ],
+      "volume_mm3": 24551.321
+    },
+    {
+      "key": "L24L",
+      "group": "MirrorL",
+      "row": "P358-34",
+      "name": "Pressed mirror housing L",
+      "size_mm": [
+        55.645,
+        151.088,
+        91.0
+      ],
+      "volume_mm3": 40266.722
+    },
+    {
+      "key": "L25L",
+      "group": "MirrorL",
+      "row": "P358-34",
+      "name": "Glass retaining lip L",
+      "size_mm": [
+        36.984,
+        145.826,
+        87.0
+      ],
+      "volume_mm3": 9592.747
+    },
+    {
+      "key": "L26L",
+      "group": "MirrorL",
+      "row": "P358-34",
+      "name": "Flat mirror glass L",
+      "size_mm": [
+        29.656,
+        138.789,
+        81.0
+      ],
+      "volume_mm3": 33996.831
+    }
+  ],
+  "checks": {
+    "hand": "L",
+    "glass": "Flat",
+    "pitch_mm": 40,
+    "seat_radius_mm": 53
+  }
+}

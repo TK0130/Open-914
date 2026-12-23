@@ -23,6 +23,6 @@
   ["S22","801-10","Rear trunk repair section","1","PP335","R02","Non-additive area of the US pan. Compare the repair boundaries and rear reinforcement."],
   ["S23","801-05","Front trunk repair section","1","PP337","F01","Front region only. Confirm interface with the center floor and nose. See F11 and F12 for the towing lug study."],
   ["S24","801-05","Spare wheel hold-down bridge","1","PP337H","F02","Estimate from repair part photo. Verify thread and center height."],
-  ["S25","801-20","Front fender left, US narrow body","1","PET 801-20 item 6 and 1974 photos","E01L","Confirm the 1974 service number. The catalog restricts P301-33 to earlier model codes. Check side-marker and indicator apertures."],
-  ["S26","801-20","Front fender right, US narrow body","1","PET 801-20 item 6 and 1974 photos","E01R","Confirm the 1974 service number. The catalog restricts P301-41 to earlier model codes. Check side-marker and indicator apertures."]
+  ["S25","801-20","Front fender left, US narrow body","1","PET 801-20 item 6 and 1974 photos","E01L","Confirm the 1974 service number. The catalog restricts P301-33 to earlier model codes. Master spline wing with a raised indicator ramp and rolled arch. Verify contour and aperture locations on the car."],
+  ["S26","801-20","Front fender right, US narrow body","1","PET 801-20 item 6 and 1974 photos","E01R","Confirm the 1974 service number. The catalog restricts P301-41 to earlier model codes. Master spline wing with a raised indicator ramp and rolled arch. Verify contour and aperture locations on the car."]
 ]

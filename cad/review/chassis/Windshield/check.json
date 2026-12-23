@@ -1,0 +1,109 @@
+{
+  "parts": [
+    {
+      "key": "G01",
+      "group": "Windshield",
+      "row": "P334-27",
+      "name": "Clear laminated windshield",
+      "size_mm": [
+        591.143,
+        1331.065,
+        401.442
+      ],
+      "volume_mm3": 5178555.425
+    },
+    {
+      "key": "G02",
+      "group": "Windshield",
+      "row": "P334-59",
+      "name": "Windshield bonding bead",
+      "size_mm": [
+        594.965,
+        1329.065,
+        408.448
+      ],
+      "volume_mm3": 295767.613
+    },
+    {
+      "key": "G04",
+      "group": "Windshield",
+      "row": "P334-49",
+      "name": "Windshield lower reveal",
+      "size_mm": [
+        84.565,
+        1345.065,
+        44.056
+      ],
+      "volume_mm3": 25670.896
+    },
+    {
+      "key": "G06",
+      "group": "Windshield",
+      "row": "P334-58",
+      "name": "Upper reveal joint",
+      "size_mm": [
+        14.034,
+        38.0,
+        10.065
+      ],
+      "volume_mm3": 464.384
+    },
+    {
+      "key": "G03L",
+      "group": "Windshield",
+      "row": "P334-43",
+      "name": "Windshield upper reveal L",
+      "size_mm": [
+        517.667,
+        670.04,
+        366.37
+      ],
+      "volume_mm3": 21182.461
+    },
+    {
+      "key": "G05L",
+      "group": "Windshield",
+      "row": "P334-54",
+      "name": "Lower reveal joint L",
+      "size_mm": [
+        29.27,
+        22.074,
+        20.588
+      ],
+      "volume_mm3": 414.885
+    },
+    {
+      "key": "G03R",
+      "group": "Windshield",
+      "row": "P334-47",
+      "name": "Windshield upper reveal R",
+      "size_mm": [
+        517.667,
+        670.04,
+        366.37
+      ],
+      "volume_mm3": 21182.461
+    },
+    {
+      "key": "G05R",
+      "group": "Windshield",
+      "row": "P334-54",
+      "name": "Lower reveal joint R",
+      "size_mm": [
+        29.27,
+        22.074,
+        20.588
+      ],
+      "volume_mm3": 414.885
+    }
+  ],
+  "checks": {
+    "laminate_mm": [
+      2.62,
+      0.76,
+      2.62
+    ],
+    "crown_mm": 12,
+    "note": "Recessed edge illustrates the ply break. Not optical surfaces."
+  }
+}

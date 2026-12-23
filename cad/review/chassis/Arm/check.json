@@ -1,0 +1,21 @@
+{
+  "parts": [
+    {
+      "key": "F08R",
+      "group": "Arm",
+      "row": "P291-10",
+      "name": "A-arm front reinforcement R",
+      "size_mm": [
+        129.828,
+        98.032,
+        22.6
+      ],
+      "volume_mm3": 36686.385
+    }
+  ],
+  "checks": {
+    "pitch_mm": 77,
+    "third_offset_mm": 62,
+    "pilot_mm": 8.5
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "parts": [
+    {
+      "key": "B01",
+      "group": "Bumper",
+      "row": "P305-05",
+      "name": "Front bumper, chrome",
+      "size_mm": [
+        235.0,
+        1688.0,
+        166.0
+      ],
+      "volume_mm3": 782919.017
+    },
+    {
+      "key": "B02",
+      "group": "Bumper",
+      "row": "P304-03",
+      "name": "Front rubber top",
+      "size_mm": [
+        246.0,
+        1700.0,
+        47.0
+      ],
+      "volume_mm3": 6181502.845
+    },
+    {
+      "key": "B09",
+      "group": "Bumper",
+      "row": "P304-23",
+      "name": "Front valance, standard",
+      "size_mm": [
+        230.0,
+        1670.0,
+        138.0
+      ],
+      "volume_mm3": 371489.734
+    },
+    {
+      "key": "B03R",
+      "group": "Bumper",
+      "row": "P305-38",
+      "name": "Front guard R",
+      "size_mm": [
+        119.602,
+        88.0,
+        150.0
+      ],
+      "volume_mm3": 870318.417
+    },
+    {
+      "key": "B03L",
+      "group": "Bumper",
+      "row": "P305-36",
+      "name": "Front guard L",
+      "size_mm": [
+        119.602,
+        88.0,
+        150.0
+      ],
+      "volume_mm3": 870318.417
+    },
+    {
+      "key": "B04L",
+      "group": "Bumper",
+      "row": "P364-63",
+      "name": "Horn grille L",
+      "size_mm": [
+        12.0,
+        230.0,
+        130.0
+      ],
+      "volume_mm3": 95117.612
+    },
+    {
+      "key": "B04R",
+      "group": "Bumper",
+      "row": "P365-08",
+      "name": "Horn grille R",
+      "size_mm": [
+        12.0,
+        230.0,
+        130.0
+      ],
+      "volume_mm3": 95117.612
+    }
+  ],
+  "checks": {
+    "guard_stud_span_mm": 76,
+    "guard_axes_Y": 390,
+    "stud_threads": "Plain shank only"
+  }
+}

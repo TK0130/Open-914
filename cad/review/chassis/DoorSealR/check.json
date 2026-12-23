@@ -1,0 +1,55 @@
+{
+  "parts": [
+    {
+      "key": "G35R",
+      "group": "DoorSealR",
+      "row": "P326-06",
+      "name": "Inner door seal R",
+      "size_mm": [
+        1013.0,
+        10.0,
+        428.0
+      ],
+      "volume_mm3": 104101.606
+    },
+    {
+      "key": "G36R",
+      "group": "DoorSealR",
+      "row": "P326-02",
+      "name": "Outer door perimeter seal R",
+      "size_mm": [
+        1029.0,
+        9.0,
+        436.0
+      ],
+      "volume_mm3": 98464.807
+    },
+    {
+      "key": "G37R",
+      "group": "DoorSealR",
+      "row": "P326-23",
+      "name": "Forward sail seal R",
+      "size_mm": [
+        204.619,
+        126.369,
+        382.95
+      ],
+      "volume_mm3": 61511.269
+    },
+    {
+      "key": "G45R",
+      "group": "DoorSealR",
+      "row": "P368-38",
+      "name": "Windshield pillar seal run R",
+      "size_mm": [
+        581.601,
+        130.504,
+        397.369
+      ],
+      "volume_mm3": 73651.027
+    }
+  ],
+  "checks": {
+    "condition": "Free profiles. No compression model."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "parts": [
+    {
+      "key": "U03",
+      "group": "Screen",
+      "row": "P301-05",
+      "name": "Windshield header and inclined A-pillars",
+      "size_mm": [
+        662.017,
+        1418.0,
+        458.285
+      ],
+      "volume_mm3": 637606.588
+    },
+    {
+      "key": "U04",
+      "group": "Screen",
+      "row": "P301-05",
+      "name": "Recessed windshield seating flange",
+      "size_mm": [
+        603.085,
+        1345.08,
+        409.768
+      ],
+      "volume_mm3": 125924.574
+    }
+  ],
+  "checks": {
+    "center_span_mm": 689,
+    "header_width_reference_mm": 1171,
+    "reveal_piercings": 22,
+    "screen_rake_from_horizontal_deg": 34,
+    "frame_depth_mm": 26
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parts": [
+    {
+      "key": "F09L",
+      "group": "Cross",
+      "row": "P291-40",
+      "name": "Cross-tube mounting saddle L",
+      "size_mm": [
+        90.0,
+        106.0,
+        18.0
+      ],
+      "volume_mm3": 19300.522
+    },
+    {
+      "key": "F10L",
+      "group": "Cross",
+      "row": "P291-06",
+      "name": "Cross-tube seat insert L",
+      "size_mm": [
+        33.0,
+        33.0,
+        22.6
+      ],
+      "volume_mm3": 8830.411
+    }
+  ],
+  "checks": {
+    "pilot_mm": 10.5,
+    "bore_mm": 24.2,
+    "register_mm": 23.8
+  }
+}

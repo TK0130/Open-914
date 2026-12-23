@@ -1,0 +1,47 @@
+{
+  "parts": [
+    {
+      "key": "R17R",
+      "group": "Pivot",
+      "row": "P298-29",
+      "name": "Rear lid hinge cup R",
+      "size_mm": [
+        78.0,
+        44.0,
+        16.0
+      ],
+      "volume_mm3": 5536.233
+    },
+    {
+      "key": "R17N",
+      "group": "Pivot",
+      "row": "P298-29",
+      "name": "PP312 weld insert",
+      "size_mm": [
+        20.0,
+        20.0,
+        11.25
+      ],
+      "volume_mm3": 1348.163
+    },
+    {
+      "key": "R18R",
+      "group": "Pivot",
+      "row": "P320-07",
+      "name": "Rear lid shoulder bolt R",
+      "size_mm": [
+        15.011,
+        13.0,
+        28.3
+      ],
+      "volume_mm3": 2512.975
+    }
+  ],
+  "checks": {
+    "nominal_thread_mm": 8,
+    "assumed_pitch_mm": 1.25,
+    "bearing_diameter_mm": 12,
+    "nominal_shoulder_length_mm": 12,
+    "stud_bore_clearance_model_only_mm": 0.1
+  }
+}

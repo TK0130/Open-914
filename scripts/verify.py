@@ -11,7 +11,35 @@ def run(*args):
 assert hashlib.sha256(PET.read_bytes()).hexdigest()==DIGEST
 run(sys.executable, "scripts/tracker.py", "--check")
 run("node", "scripts/test-tracker.cjs")
-for path in [ROOT/"README.md",ROOT/"bom/README.md",*list((ROOT/"cad").glob("*.md")),*list((ROOT/"docs").glob("*.md"))]:
+run(sys.executable, "cad/master/verify.py")
+wheel = ROOT / "cad/front-bearings"
+profiles = json.loads((wheel / "profiles.json").read_text())
+for name, row, count in [("Inner", "P228-06", 21), ("Outer", "P228-10", 14),
+                         ("Seal38", "P228-13", 0), ("Seal40", "P228-13", 0)]:
+    audit = json.loads((wheel / (name + ".json")).read_text())
+    assert audit["catalog_row"] == row and audit["step_and_native_checked"]
+    assert len(audit["parts"]) == count + 3
+    step = (wheel / (name + ".step")).read_text()
+    with zipfile.ZipFile(wheel / (name + ".FCStd")) as doc:
+        assert doc.testzip() is None
+        body = ElementTree.fromstring(doc.read("Document.xml"))
+        keys = {o.get("name") for o in body.findall("./Objects/Object")}
+    assert keys == {name + p["key"] for p in audit["parts"]}
+    for part in audit["parts"]:
+        assert part["volume_mm3"] > 0
+        assert step.count(f"PRODUCT('{name} {part['key']}'") == 1
+    if count:
+        assert audit["roller_count"] == count
+        assert sum(p["key"].startswith("Roller") for p in audit["parts"]) == count
+        distances = audit["distances_mm"]
+        assert max(distances["cone"], distances["cup"]) < 1e-5
+        assert min(distances["cage"], distances["neighbor"]) > .02
+        picks = profiles[name]["drawing_samples_z_r_error_mm"]
+        assert len(picks) == 30 and max(p[-1] for p in picks) < .01
+    else:
+        assert audit["alternative"] and audit["dimensions_mm"]["nominal_contact"] == int(name[-2:])
+print("Front wheel studies passed for two bearings and two alternative seal profiles.")
+for path in [ROOT/"README.md",ROOT/"bom/README.md",ROOT/"cad/fenders/README.md",ROOT/"cad/discs/README.md",ROOT/"cad/master/README.md",*list((ROOT/"cad").glob("*.md")),*list((ROOT/"docs").glob("*.md"))]:
     for link in re.findall(r"\]\(([^)]+)\)",path.read_text(encoding="utf-8")):
         if not link.startswith(("http:", "https:")):
             target=(path.parent/unquote(link.split("#")[0])).resolve()
@@ -131,6 +159,52 @@ with zipfile.ZipFile(ROOT/"cad/glazing.FCStd") as z:
     for key,volume in volumes.items():
         assert volume>0
         if key.endswith("L"):assert abs(volume-volumes[key[:-1]+"R"])<.02
+lighting=json.loads((ROOT/"cad/lighting-manifest.json").read_text())
+assert len(lighting)==52 and len({a["row"] for a in lighting})==30
+lamp_groups={"LampPods":range(1,6),"LampDrives":range(6,14),"FrontSignals":range(14,19),
+             "RearLights":range(19,22),"DoorMirrors":range(22,27)}
+all_parts+=lighting
+assert len({a["key"] for a in all_parts})==len(all_parts)==294
+service=[a for a in all_parts if a["key"][:3] in ("E07","F07") or
+         (a["key"].startswith("L") and int(a["key"][1:3])<=13)]
+assert len(service)==30
+def check_lights(tree,suffix):
+    for name,nums in lamp_groups.items():
+        path=f"./ObjectData/Object[@name='{name+suffix}']/Properties/Property[@name='Group']/LinkList/Link"
+        assert {a.get("value") for a in tree.findall(path)}=={a["key"] for a in lighting if int(a["key"][1:3]) in nums}
+with zipfile.ZipFile(ROOT/"cad/lighting.FCStd") as z:
+    assert z.testzip() is None
+    check_lights(ElementTree.fromstring(z.read("Document.xml")),"")
+    volumes={a["key"]:a["volume_mm3"] for a in lighting}
+    for key,volume in volumes.items():
+        assert volume>0
+        if key.endswith("L") and key!="L26L":assert abs(volume-volumes[key[:-1]+"R"])<.02
+    assert volumes["L26L"]!=volumes["L26R"]
+# Reproduce the scale comparison without downloading the reference image.
+from bisect import bisect_right
+survey=json.loads((ROOT/"cad/rear-lens-survey.json").read_text())
+for row in survey["rows"]:
+    grid=row["x"]
+    def inches(pixel):
+        i=bisect_right(grid,pixel)-1
+        assert 0<=i<len(grid)-1
+        return i+(pixel-grid[i])/(grid[i+1]-grid[i])
+    start,*points=map(inches,row["marks"])
+    spans=[(start-value)*survey["assumed_grid_mm"] for value in points]
+    assert len(spans)==4
+    assert all(abs(mm-target)<tol for mm,target,tol in zip(spans,survey["model_offsets_mm"],[2,2,2,8]))
+motion=json.loads((ROOT/"cad/lift-checks.json").read_text())
+study=json.loads((ROOT/"cad/lighting-dimensions.json").read_text())["study"]
+assert study["turn_break"]==survey["model_offsets_mm"][2]
+assert study["tail_tangent_y"]+study["tail_bend_radius"]+12-study["tail_start"]==survey["model_offsets_mm"][3]
+assert len(motion)==9 and abs(motion[0]["lid_deg"])<.0001 and abs(motion[-1]["lid_deg"]-study["lift_deg"])<.0001
+assert all(a["lid_deg"]<b["lid_deg"] for a,b in zip(motion,motion[1:]))
+for a in motion:
+    a["motor"]=[study["crank_x"],study["crank_z"]]
+    a["axle"]=[study["axle_x"],study["axle_z"]]
+for i,j in [("motor","crank_end"),("crank_end","rod_end"),("rod_end","axle")]:
+    lengths=[dist(a[i],a[j]) for a in motion]
+    assert max(lengths)-min(lengths)<.00003
 with zipfile.ZipFile(ROOT/"cad/chassis.FCStd") as z:
     assert z.testzip() is None
     doc=ElementTree.fromstring(z.read("Document.xml"))
@@ -139,8 +213,9 @@ with zipfile.ZipFile(ROOT/"cad/chassis.FCStd") as z:
     check_roof_group(doc,"RemovableRoofModule")
     check_trim(doc,"Module")
     check_glazing(doc,"Module")
-for path,assembly in [("front",front),("rear",rear),("upper",upper),("exterior",exterior),("roof",roof),("trim",trim),("engine-lid",engine),("glazing",glazing),("regulators",regulators),("chassis",all_parts)]:
+    check_lights(doc,"Module")
+for path,assembly in [("front",front),("rear",rear),("upper",upper),("exterior",exterior),("roof",roof),("trim",trim),("engine-lid",engine),("glazing",glazing),("regulators",regulators),("lighting",lighting),("headlights-closed",service),("headlights-raised",service),("chassis",all_parts)]:
     body=(ROOT/"cad"/(path+".step")).read_text()
     for a in assembly:
         assert body.count(f"PRODUCT('{a['key']}  {a['name']}'")==1,(path,a["key"])
-print("Source, index, links, eight native documents, 242 STEP products, mirror pairs and 22 front/rear/upper references passed.")
+print("Source, index, links, nine native documents, 294 STEP products, nine lift positions, mirror pairs and 22 front/rear/upper references passed.")

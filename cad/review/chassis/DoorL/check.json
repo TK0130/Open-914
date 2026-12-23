@@ -1,0 +1,33 @@
+{
+  "parts": [
+    {
+      "key": "E03L",
+      "group": "DoorL",
+      "row": "P324-06",
+      "name": "Door skin with folded hems L",
+      "size_mm": [
+        1031.0,
+        60.0,
+        472.0
+      ],
+      "volume_mm3": 575602.945
+    },
+    {
+      "key": "E04L",
+      "group": "DoorL",
+      "row": "P324-06",
+      "name": "Pierced inner door pressing L",
+      "size_mm": [
+        1021.0,
+        144.0,
+        461.0
+      ],
+      "volume_mm3": 629019.026
+    }
+  ],
+  "checks": {
+    "projection_mm": 1031,
+    "nominal_gap_mm": 4,
+    "evidence": "Five openings and diagonal web based on stripped panel. Latch pattern and hole sizes estimated."
+  }
+}

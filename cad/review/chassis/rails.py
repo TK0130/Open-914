@@ -1,0 +1,48 @@
+"""Rear box and welded console pair. X aft, Y right, Z up."""
+from pans import *
+from fit_center import read
+def rail():
+    # First section picks up the outside envelope of the revised center sill.
+    join=80+math.sqrt(1760**2-1228**2)
+    stations=[(join,614,731.75,1,133),(1360,614,731.75,1,133),(1382,604,721,11,146),
+        (1473,510,619,101,262),(1494,500,608,111,275),(1675,500,608,111,275),(1700,500,608,116,280),
+        (1720,500,608,127,291),(1900,500,608,250,414),(1920,500,608,260,424),(1940,500,608,264,428),
+        (2315,500,608,264,428),(2336,500,608,258,422),(2352,500,608,244,405),
+        (2432,500,608,187,304),(2456,500,608,178,297),(2660,500,608,178,297)]
+    def skin(inset):
+        wires=[]
+        for x,l,r,b,t in stations:
+            wires.append(outline([V(x,a,d) for a,d in [(l+inset,b+inset),(r-inset,b+inset),
+                                                       (r-inset,t-inset),(l+inset,t-inset)]],7-inset))
+        return Part.makeLoft(wires,True,True)
+    shape=skin(0).cut(skin(1.6)).removeSplitter()
+    # Place each tool against a wall in the flat Y region without cutting the opposite wall.
+    inside=[(1515,199,26,7.5,8,0,0),(1754,232,10,6,5,70,0),(1868,316,10,6,5,78,34),
+            (1921,339,9,5,4,54,-45)]
+    outside=[]
+    for x,y,h in [(1528,192,96),(1712,205,98),(1743,225,96),(1795,257,101),(1823,281,95),
+                  (1884,321,89),(1910,341,92),(2002,346,96),(2033,346,96)]:
+        outside.append((x,y,9,6,5,h,0))
+    for side,plane,features in [(1,500,inside),(-1,608,outside)]:
+        local=spun(moved(shape,-plane*Y),X,-90*side)
+        local=emboss(local,[(x,side*y,r,h,d,l,side*a) for x,y,r,h,d,l,a in features],1.6)
+        shape=moved(spun(local,X,90*side),plane*Y)
+    # Two different aperture treatments seen on the inner web and underside.
+    for x,y,z,r,d in [(1810,493,300,11,12),(1961,602,355,16,14),(2102,491,339,22,20),
+                      (2200,602,347,14,18),(2537,493,235,16,19)]:
+        shape=shape.cut(cyl(x,y,z,r,d,Y))
+    for x,z in [(2038,264),(2179,264),(2501,178)]:
+        # Form a short drawn collar, open through the bottom of the box.
+        ring=lathe([(17,-5),(20,-5),(23,0),(27,0),(27,1.6),(22,1.6),(19,-3.4),(17,-3.4)],
+                   [0,1.2,1.5,0,0,2,.65,0])
+        shape=shape.cut(cyl(x,554,z-7,25,12)).fuse(moved(ring,V(x,554,z)))
+    return shape.removeSplitter()
+if __name__=='__main__':
+    right=verify(rail(),'rail')
+    for k,hand in [(1,'R'),(-1,'L')]:
+        q=right if k>0 else right.mirror(O,Y)
+        a=read('Console'+hand)
+        export('Rail'+hand,[('R06'+hand,q,O,steel),('R07'+hand,a['R07'+hand],-165*k*Y,dark),
+                 ('R08'+hand,a['R08'+hand],160*k*Y,zinc)],{'rail_skin_mm':1.6,
+                 'pivot_station_estimate_mm':[1616,407*k,74],'ends':'Open sections, end closures unverified'})
+

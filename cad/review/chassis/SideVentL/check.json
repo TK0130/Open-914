@@ -1,0 +1,31 @@
+{
+  "parts": [
+    {
+      "key": "B16L",
+      "group": "SideVentL",
+      "row": "P302-50",
+      "name": "Fixed engine side cover L",
+      "size_mm": [
+        528.5,
+        107.0,
+        13.0
+      ],
+      "volume_mm3": 62770.43
+    },
+    {
+      "key": "B18L",
+      "group": "SideVentL",
+      "row": "P317-20",
+      "name": "Lateral grille piping L",
+      "size_mm": [
+        215.0,
+        10.0,
+        4.7
+      ],
+      "volume_mm3": 7122.264
+    }
+  ],
+  "checks": {
+    "cover_width_mm": 107
+  }
+}

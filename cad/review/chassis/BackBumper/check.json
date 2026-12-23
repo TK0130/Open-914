@@ -1,0 +1,81 @@
+{
+  "parts": [
+    {
+      "key": "B05",
+      "group": "BackBumper",
+      "row": "P306-04",
+      "name": "Rear bumper, chrome",
+      "size_mm": [
+        247.0,
+        1688.0,
+        182.0
+      ],
+      "volume_mm3": 957498.686
+    },
+    {
+      "key": "B06",
+      "group": "BackBumper",
+      "row": "P304-15",
+      "name": "Rear rubber top",
+      "size_mm": [
+        258.0,
+        1700.0,
+        56.0
+      ],
+      "volume_mm3": 6164299.437
+    },
+    {
+      "key": "B10",
+      "group": "BackBumper",
+      "row": "P305-49",
+      "name": "Rear valance, left exhaust relief",
+      "size_mm": [
+        235.0,
+        1670.0,
+        139.0
+      ],
+      "volume_mm3": 368458.34
+    },
+    {
+      "key": "B07R",
+      "group": "BackBumper",
+      "row": "P306-28",
+      "name": "Rear guard R",
+      "size_mm": [
+        119.653,
+        88.0,
+        166.0
+      ],
+      "volume_mm3": 957287.694
+    },
+    {
+      "key": "B07L",
+      "group": "BackBumper",
+      "row": "P306-27",
+      "name": "Rear guard L",
+      "size_mm": [
+        119.653,
+        88.0,
+        166.0
+      ],
+      "volume_mm3": 957287.694
+    },
+    {
+      "key": "B08",
+      "group": "BackBumper",
+      "row": "P306-15",
+      "name": "Tow socket plug",
+      "size_mm": [
+        18.0,
+        46.0,
+        46.0
+      ],
+      "volume_mm3": 10432.811
+    }
+  ],
+  "checks": {
+    "guard_stud_span_mm": 76,
+    "guard_axes_Y": 667,
+    "stud_threads": "Plain shank only"
+  }
+}

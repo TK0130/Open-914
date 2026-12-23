@@ -1,0 +1,46 @@
+{
+  "parts": [
+    {
+      "key": "U05R",
+      "group": "PostsR",
+      "row": "P297-37",
+      "name": "Lower A-pillar and hinge face R",
+      "size_mm": [
+        177.8,
+        164.6,
+        456.0
+      ],
+      "volume_mm3": 476422.351
+    },
+    {
+      "key": "U06R",
+      "group": "PostsR",
+      "row": "P297-38",
+      "name": "Cowl corner tie R",
+      "size_mm": [
+        178.8,
+        113.0,
+        18.8
+      ],
+      "volume_mm3": 33259.538
+    },
+    {
+      "key": "U11R",
+      "group": "PostsR",
+      "row": "P301-20",
+      "name": "Lock pillar and sail foot R",
+      "size_mm": [
+        168.8,
+        142.8,
+        478.0
+      ],
+      "volume_mm3": 319724.628
+    }
+  ],
+  "checks": {
+    "striker_plane_mm": 1139,
+    "hinge_plane_mm": 100,
+    "opening_reference_mm": 1039,
+    "hinge_reference_mm": 1503
+  }
+}

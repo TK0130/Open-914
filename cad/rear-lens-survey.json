@@ -1,0 +1,78 @@
+{
+  "source": "https://cimg8.ibsrv.net/gimg/rennlist.com-vbulletin/1200x1600/img_20220926_103035485_bf1709be628611ef338ef07da11f57694c5b5593.jpg",
+  "image_pixels": [
+    1200,
+    1600
+  ],
+  "assumed_grid_mm": 25.4,
+  "description": "Approximate straight-on projected spans only. Each row lists grid-line X coordinates at the indicated image Y and landmarks moving from clear inner edge to outer edge. Parallax and perspective are uncorrected.",
+  "rows": [
+    {
+      "x": [
+        197,
+        241,
+        285,
+        330,
+        375,
+        421,
+        467,
+        514,
+        561,
+        609,
+        657,
+        706,
+        755,
+        806,
+        856,
+        907,
+        959,
+        1012
+      ],
+      "marks": [
+        969,
+        827,
+        691,
+        448,
+        198
+      ],
+      "y": 740
+    },
+    {
+      "x": [
+        171,
+        214,
+        257,
+        301,
+        345,
+        390,
+        435,
+        481,
+        527,
+        574,
+        621,
+        668,
+        717,
+        766,
+        815,
+        864,
+        915,
+        966,
+        1018
+      ],
+      "marks": [
+        985,
+        844,
+        711,
+        469,
+        210
+      ],
+      "y": 1540
+    }
+  ],
+  "model_offsets_mm": [
+    70,
+    140,
+    269,
+    416
+  ]
+}

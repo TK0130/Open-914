@@ -1,0 +1,22 @@
+{
+  "parts": [
+    {
+      "key": "B14",
+      "group": "Grille",
+      "row": "P317-08",
+      "name": "Center engine grille",
+      "size_mm": [
+        215.0,
+        1138.0,
+        1.5
+      ],
+      "volume_mm3": 120446.63
+    }
+  ],
+  "checks": {
+    "rows": 21,
+    "apertures": 1397,
+    "thickness_mm": 1.5,
+    "construction": "Staggered cutouts. Strand twist and letter clips unmeasured."
+  }
+}

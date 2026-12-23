@@ -1,6 +1,6 @@
 # Center tub · R04
 
-[Glass and regulators · R08](glazing.md) · [Bumpers and engine lid · R07](trim.md) · [Exterior · R06](exterior.md) · [Upper body · R05](upper.md) · [Rear structure · R04](rear.md) · [Front structure and mount references · R04](front.md) · [Combined STEP](chassis.step)
+[Lighting and mirrors · R09](lighting.md) · [Glass and regulators · R08](glazing.md) · [Bumpers and engine lid · R07](trim.md) · [Exterior · R06](exterior.md) · [Upper body · R05](upper.md) · [Rear structure · R04](rear.md) · [Front structure and mount references · R04](front.md) · [Combined STEP](chassis.step)
 
 ![Oblique view of the 37 solid center assembly](../docs/center.png)
 

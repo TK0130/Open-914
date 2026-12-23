@@ -1,0 +1,385 @@
+{
+  "parts": [
+    {
+      "key": "R01",
+      "group": "RearModule",
+      "row": "P297-45",
+      "name": "Upper cabin back panel",
+      "size_mm": [
+        26.6,
+        1228.0,
+        403.0
+      ],
+      "volume_mm3": 642412.031
+    },
+    {
+      "key": "R09R",
+      "group": "RearModule",
+      "row": "P294-30",
+      "name": "Engine carrier seat R",
+      "size_mm": [
+        90.0,
+        95.25,
+        86.0
+      ],
+      "volume_mm3": 65159.073
+    },
+    {
+      "key": "R10R",
+      "group": "RearModule",
+      "row": "P294-11",
+      "name": "Engine sealing shelf R",
+      "size_mm": [
+        578.0,
+        222.0,
+        15.2
+      ],
+      "volume_mm3": 93962.576
+    },
+    {
+      "key": "R11R",
+      "group": "RearModule",
+      "row": "P294-42",
+      "name": "Engine seal channel R",
+      "size_mm": [
+        578.0,
+        68.2,
+        9.2
+      ],
+      "volume_mm3": 30934.649
+    },
+    {
+      "key": "R09L",
+      "group": "RearModule",
+      "row": "P294-27",
+      "name": "Engine carrier seat L",
+      "size_mm": [
+        90.0,
+        95.25,
+        86.0
+      ],
+      "volume_mm3": 65159.073
+    },
+    {
+      "key": "R10L",
+      "group": "RearModule",
+      "row": "P294-03",
+      "name": "Engine sealing shelf L",
+      "size_mm": [
+        578.0,
+        211.0,
+        15.2
+      ],
+      "volume_mm3": 77903.42
+    },
+    {
+      "key": "R11L",
+      "group": "RearModule",
+      "row": "P294-42",
+      "name": "Engine seal channel L",
+      "size_mm": [
+        578.0,
+        68.2,
+        9.2
+      ],
+      "volume_mm3": 30934.649
+    },
+    {
+      "key": "R06R",
+      "group": "RearModule",
+      "row": "P294-11",
+      "name": "Rising box section R",
+      "size_mm": [
+        1319.2,
+        239.25,
+        427.0
+      ],
+      "volume_mm3": 1069903.371
+    },
+    {
+      "key": "R07R",
+      "group": "RearModule",
+      "row": "P294-19",
+      "name": "Inner trailing-arm console R",
+      "size_mm": [
+        141.795,
+        115.95,
+        215.478
+      ],
+      "volume_mm3": 154323.679
+    },
+    {
+      "key": "R08R",
+      "group": "RearModule",
+      "row": "P294-19",
+      "name": "Outer console mounting pad R",
+      "size_mm": [
+        118.9,
+        102.1,
+        65.1
+      ],
+      "volume_mm3": 48839.323
+    },
+    {
+      "key": "R06L",
+      "group": "RearModule",
+      "row": "P294-03",
+      "name": "Rising box section L",
+      "size_mm": [
+        1319.2,
+        239.25,
+        427.0
+      ],
+      "volume_mm3": 1069903.371
+    },
+    {
+      "key": "R07L",
+      "group": "RearModule",
+      "row": "P294-23",
+      "name": "Inner trailing-arm console L",
+      "size_mm": [
+        141.795,
+        115.95,
+        215.478
+      ],
+      "volume_mm3": 154323.679
+    },
+    {
+      "key": "R08L",
+      "group": "RearModule",
+      "row": "P294-23",
+      "name": "Outer console mounting pad L",
+      "size_mm": [
+        118.9,
+        102.1,
+        65.1
+      ],
+      "volume_mm3": 48839.323
+    },
+    {
+      "key": "R15",
+      "group": "RearModule",
+      "row": "P298-55",
+      "name": "Battery pedestal",
+      "size_mm": [
+        260.0,
+        166.987,
+        170.282
+      ],
+      "volume_mm3": 51197.185
+    },
+    {
+      "key": "R16",
+      "group": "RearModule",
+      "row": "P298-54",
+      "name": "Battery tray",
+      "size_mm": [
+        261.6,
+        200.6,
+        46.0
+      ],
+      "volume_mm3": 76166.959
+    },
+    {
+      "key": "R05",
+      "group": "RearModule",
+      "row": "P295-12",
+      "name": "Underslung heat shield",
+      "size_mm": [
+        307.778,
+        892.0,
+        62.822
+      ],
+      "volume_mm3": 313905.134
+    },
+    {
+      "key": "R12R",
+      "group": "RearModule",
+      "row": "P295-01",
+      "name": "Upper shock tower R",
+      "size_mm": [
+        284.657,
+        207.0,
+        175.733
+      ],
+      "volume_mm3": 295926.531
+    },
+    {
+      "key": "R13R",
+      "group": "RearModule",
+      "row": "P298-08",
+      "name": "Luggage side wall and gutter R",
+      "size_mm": [
+        708.0,
+        62.705,
+        309.6
+      ],
+      "volume_mm3": 222543.199
+    },
+    {
+      "key": "R14R",
+      "group": "RearModule",
+      "row": "P298-08",
+      "name": "Engine bay side closing panel R",
+      "size_mm": [
+        553.848,
+        16.0,
+        321.2
+      ],
+      "volume_mm3": 196277.809
+    },
+    {
+      "key": "R12L",
+      "group": "RearModule",
+      "row": "P294-61",
+      "name": "Upper shock tower L",
+      "size_mm": [
+        284.657,
+        207.0,
+        175.733
+      ],
+      "volume_mm3": 295926.531
+    },
+    {
+      "key": "R13L",
+      "group": "RearModule",
+      "row": "P297-60",
+      "name": "Luggage side wall and gutter L",
+      "size_mm": [
+        708.0,
+        62.705,
+        309.6
+      ],
+      "volume_mm3": 222543.199
+    },
+    {
+      "key": "R14L",
+      "group": "RearModule",
+      "row": "P297-60",
+      "name": "Engine bay side closing panel L",
+      "size_mm": [
+        553.848,
+        16.0,
+        321.2
+      ],
+      "volume_mm3": 196277.809
+    },
+    {
+      "key": "R04",
+      "group": "RearModule",
+      "row": "P301-09",
+      "name": "Rear cross panel and lamp apertures",
+      "size_mm": [
+        74.006,
+        1443.687,
+        367.2
+      ],
+      "volume_mm3": 642335.385
+    },
+    {
+      "key": "R02",
+      "group": "RearModule",
+      "row": "P294-49",
+      "name": "US rear luggage floor",
+      "size_mm": [
+        778.0,
+        1410.0,
+        133.7
+      ],
+      "volume_mm3": 1192849.063
+    },
+    {
+      "key": "R03",
+      "group": "RearModule",
+      "row": "P294-49",
+      "name": "Forward trunk closing wall",
+      "size_mm": [
+        62.763,
+        902.0,
+        170.385
+      ],
+      "volume_mm3": 210269.459
+    },
+    {
+      "key": "R17R",
+      "group": "RearModule",
+      "row": "P298-29",
+      "name": "Rear lid hinge cup R",
+      "size_mm": [
+        78.0,
+        16.0,
+        44.0
+      ],
+      "volume_mm3": 5536.233
+    },
+    {
+      "key": "R17NR",
+      "group": "RearModule",
+      "row": "P298-29",
+      "name": "PP312 weld insert R",
+      "size_mm": [
+        20.0,
+        11.25,
+        20.0
+      ],
+      "volume_mm3": 1348.163
+    },
+    {
+      "key": "R18R",
+      "group": "RearModule",
+      "row": "P320-07",
+      "name": "Rear lid shoulder bolt R",
+      "size_mm": [
+        15.011,
+        28.3,
+        13.0
+      ],
+      "volume_mm3": 2512.975
+    },
+    {
+      "key": "R17L",
+      "group": "RearModule",
+      "row": "P298-29",
+      "name": "Rear lid hinge cup L",
+      "size_mm": [
+        78.0,
+        16.0,
+        44.0
+      ],
+      "volume_mm3": 5536.233
+    },
+    {
+      "key": "R17NL",
+      "group": "RearModule",
+      "row": "P298-29",
+      "name": "PP312 weld insert L",
+      "size_mm": [
+        20.0,
+        11.25,
+        20.0
+      ],
+      "volume_mm3": 1348.163
+    },
+    {
+      "key": "R18L",
+      "group": "RearModule",
+      "row": "P320-07",
+      "name": "Rear lid shoulder bolt L",
+      "size_mm": [
+        13.0,
+        28.3,
+        15.011
+      ],
+      "volume_mm3": 2512.975
+    }
+  ],
+  "checks": {
+    "registration": "Approximate PET layout, EC and GA suffixes unresolved",
+    "battery_xy_mm": [
+      1549,
+      500
+    ],
+    "battery_foot_minimum_gap_mm": 0.0,
+    "rear_floor_run_mm": 778
+  }
+}

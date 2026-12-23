@@ -1,0 +1,83 @@
+{
+  "parts": [
+    {
+      "key": "R17R",
+      "group": "Pivots",
+      "row": "P298-29",
+      "name": "Rear lid hinge cup R",
+      "size_mm": [
+        78.0,
+        16.0,
+        44.0
+      ],
+      "volume_mm3": 5536.233
+    },
+    {
+      "key": "R17NR",
+      "group": "Pivots",
+      "row": "P298-29",
+      "name": "PP312 weld insert R",
+      "size_mm": [
+        20.0,
+        11.25,
+        20.0
+      ],
+      "volume_mm3": 1348.163
+    },
+    {
+      "key": "R18R",
+      "group": "Pivots",
+      "row": "P320-07",
+      "name": "Rear lid shoulder bolt R",
+      "size_mm": [
+        15.011,
+        28.3,
+        13.0
+      ],
+      "volume_mm3": 2512.975
+    },
+    {
+      "key": "R17L",
+      "group": "Pivots",
+      "row": "P298-29",
+      "name": "Rear lid hinge cup L",
+      "size_mm": [
+        78.0,
+        16.0,
+        44.0
+      ],
+      "volume_mm3": 5536.233
+    },
+    {
+      "key": "R17NL",
+      "group": "Pivots",
+      "row": "P298-29",
+      "name": "PP312 weld insert L",
+      "size_mm": [
+        20.0,
+        11.25,
+        20.0
+      ],
+      "volume_mm3": 1348.163
+    },
+    {
+      "key": "R18L",
+      "group": "Pivots",
+      "row": "P320-07",
+      "name": "Rear lid shoulder bolt L",
+      "size_mm": [
+        13.0,
+        28.3,
+        15.011
+      ],
+      "volume_mm3": 2512.975
+    }
+  ],
+  "checks": {
+    "flange_stations_mm": [
+      -679.5,
+      679.5
+    ],
+    "layout": "R09 assumed width, same screw hand on both sides"
+  }
+}

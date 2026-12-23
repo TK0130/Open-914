@@ -61,5 +61,10 @@ Photograph each side with a scale in the same plane. Record at least two perpend
 | G10–20, G32 | Triangle template, sash alignment, guide bend, waist slot, glass contour and thickness at three heights | | |
 | G21–31, G33–34 | Crank axis, arm centers, sector pitch, spring wind, roller diameters, adjustment and full sweep | | |
 | G35–45 | Uncompressed and fitted seal profiles, corner joints, sail trim sections, coverings and fastener locations | | |
+| L01–05, E07 | Sealed-beam markings, actual flange and pad depths, ring clocking, carrier webs, lid edge sections and shroud fixings | | |
+| L06–13, F07 | Motor register, three slot axes, crank throw, rod centers, shaft stops, bearing heights and lid sweep on both sides | | |
+| L14–18, E01 | Oval aperture template, gasket crown, screw centers, round marker bore and lens diameter | | |
+| L19–21, E02, R04 | Rear lens height and four bay widths, wrap radius at three heights, gasket seat, stud pattern and side relief | | |
+| L22–26, E03 | Door insert pitch and angle, shoulder section, housing depth, pivot travel and convex glass radius | | |
 
 For each accepted change, record the BOM ID, CAD revision, evidence file, signed deviation, fit result and unresolved discrepancies. Review structural work with a qualified body specialist before any repair.

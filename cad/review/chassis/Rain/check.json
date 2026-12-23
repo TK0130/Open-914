@@ -1,0 +1,46 @@
+{
+  "parts": [
+    {
+      "key": "B19",
+      "group": "Rain",
+      "row": "P318-17",
+      "name": "Rain tray",
+      "size_mm": [
+        234.0,
+        1150.0,
+        83.0
+      ],
+      "volume_mm3": 722829.47
+    },
+    {
+      "key": "B20R",
+      "group": "Rain",
+      "row": "P318-25",
+      "name": "Rain drain funnel R",
+      "size_mm": [
+        42.0,
+        42.0,
+        48.0
+      ],
+      "volume_mm3": 9784.901
+    },
+    {
+      "key": "B20L",
+      "group": "Rain",
+      "row": "P318-25",
+      "name": "Rain drain funnel L",
+      "size_mm": [
+        42.0,
+        42.0,
+        48.0
+      ],
+      "volume_mm3": 9784.901
+    }
+  ],
+  "checks": {
+    "depth_mm": 48,
+    "reinforcing_channels": 2,
+    "drain_spacing_mm": 1010,
+    "funnel_bore_mm": 14
+  }
+}

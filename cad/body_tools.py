@@ -16,14 +16,14 @@ def rounded(x,y,z,l,w,h,r,axis=Z):
     a=box(x,y,z,l,w,h)
     return a.makeFillet(r,[e for e in a.Edges if abs(e.tangentAt(0).dot(axis))>.999])
 
-def export_checked(path,objects):
+def export_checked(path,objects,geometry_check=None):
     Import.export(objects,str(path))
     content=path.read_text()
     assert all(a.Label in content for a in objects)
     body=Part.read(str(path))
     # Compute each integral once. Re-evaluating it for every possible pair
     # makes verification of large crowned panels disproportionately expensive.
-    remaining=[(q.CenterOfMass,q.Volume) for q in body.Solids]
+    remaining=[(q.CenterOfMass,q.Volume,q) for q in body.Solids]
     assert body.isValid() and len(remaining)==len(objects)
     errors=[]
     for a in objects:
@@ -31,8 +31,10 @@ def export_checked(path,objects):
         center,volume=s.CenterOfMass,s.Volume
         index=min(range(len(remaining)),key=lambda i:
                   (remaining[i][0]-center).Length+abs(remaining[i][1]-volume)*.001)
-        point,size=remaining.pop(index)
+        point,size,imported=remaining.pop(index)
         dv,dc=abs(volume-size),(center-point).Length
+        if geometry_check and geometry_check(path,a.Name,s,imported,dv,dc):
+            continue
         if dv>.1 or dc>.001:errors.append((a.Name,dv,dc))
     print(path.name,len(objects),"solids. Deviations over limits:",errors,flush=True)
     assert not errors and not remaining

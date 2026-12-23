@@ -1,0 +1,51 @@
+{
+  "parts": [
+    {
+      "key": "U14R",
+      "group": "WheelhouseR",
+      "row": "P298-08",
+      "name": "Rear wheelhouse crown and arch lip R",
+      "size_mm": [
+        778.4,
+        82.8,
+        389.2
+      ],
+      "volume_mm3": 152521.039
+    },
+    {
+      "key": "U15R",
+      "group": "WheelhouseR",
+      "row": "P298-08",
+      "name": "Rear inner arch cheek and tie flanges R",
+      "size_mm": [
+        1186.433,
+        124.6,
+        450.0
+      ],
+      "volume_mm3": 388958.775
+    },
+    {
+      "key": "U16R",
+      "group": "WheelhouseR",
+      "row": "P298-08",
+      "name": "Sail base closing return R",
+      "size_mm": [
+        380.0,
+        36.0,
+        22.0
+      ],
+      "volume_mm3": 28582.802
+    }
+  ],
+  "checks": {
+    "envelope_radius_mm": 372,
+    "arch_center_xz_mm": [
+      1940,
+      160
+    ],
+    "lip_drill_count": 14,
+    "inner_face_Y_mm": 722,
+    "outer_lip_Y_mm": 806,
+    "note": "Wheel clearance is unverified"
+  }
+}

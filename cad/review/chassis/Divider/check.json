@@ -1,0 +1,20 @@
+{
+  "parts": [
+    {
+      "key": "F04",
+      "group": "Divider",
+      "row": "P297-16",
+      "name": "Strut bulkhead and top return",
+      "size_mm": [
+        99.747,
+        774.0,
+        390.085
+      ],
+      "volume_mm3": 423336.305
+    }
+  ],
+  "checks": {
+    "rake_deg": 12.55,
+    "source": "early 914 shell. Side fields provisional"
+  }
+}

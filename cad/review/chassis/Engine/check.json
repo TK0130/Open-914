@@ -1,0 +1,94 @@
+{
+  "parts": [
+    {
+      "key": "R01",
+      "group": "Engine",
+      "row": "P297-45",
+      "name": "Upper cabin back panel",
+      "size_mm": [
+        26.6,
+        1228.0,
+        403.0
+      ],
+      "volume_mm3": 642412.031
+    },
+    {
+      "key": "R09R",
+      "group": "Engine",
+      "row": "P294-30",
+      "name": "Engine carrier seat R",
+      "size_mm": [
+        90.0,
+        95.25,
+        86.0
+      ],
+      "volume_mm3": 65159.073
+    },
+    {
+      "key": "R10R",
+      "group": "Engine",
+      "row": "P294-11",
+      "name": "Engine sealing shelf R",
+      "size_mm": [
+        578.0,
+        222.0,
+        15.2
+      ],
+      "volume_mm3": 93962.576
+    },
+    {
+      "key": "R11R",
+      "group": "Engine",
+      "row": "P294-42",
+      "name": "Engine seal channel R",
+      "size_mm": [
+        578.0,
+        68.2,
+        9.2
+      ],
+      "volume_mm3": 30934.649
+    },
+    {
+      "key": "R09L",
+      "group": "Engine",
+      "row": "P294-27",
+      "name": "Engine carrier seat L",
+      "size_mm": [
+        90.0,
+        95.25,
+        86.0
+      ],
+      "volume_mm3": 65159.073
+    },
+    {
+      "key": "R10L",
+      "group": "Engine",
+      "row": "P294-03",
+      "name": "Engine sealing shelf L",
+      "size_mm": [
+        578.0,
+        211.0,
+        15.2
+      ],
+      "volume_mm3": 77903.42
+    },
+    {
+      "key": "R11L",
+      "group": "Engine",
+      "row": "P294-42",
+      "name": "Engine seal channel L",
+      "size_mm": [
+        578.0,
+        68.2,
+        9.2
+      ],
+      "volume_mm3": 30934.649
+    }
+  ],
+  "checks": {
+    "shelf_top_mm": 314,
+    "carrier_hole_mm": 52,
+    "carrier_identity": "Four-cylinder mount, fit unknown",
+    "seal_profile": "Approximate PP350 section, seal excluded"
+  }
+}

@@ -1,0 +1,1426 @@
+{
+  "parts": [
+    {
+      "key": "F01",
+      "group": "Body",
+      "row": "P291-04",
+      "name": "Front pan and raised rack shelf",
+      "size_mm": [
+        977.93,
+        1062.0,
+        166.866
+      ],
+      "volume_mm3": 1168976.079
+    },
+    {
+      "key": "F02",
+      "group": "Body",
+      "row": "S24",
+      "name": "Spare wheel hold-down bridge",
+      "size_mm": [
+        32.0,
+        100.0,
+        25.75
+      ],
+      "volume_mm3": 13218.311
+    },
+    {
+      "key": "F02N",
+      "group": "Body",
+      "row": "S24",
+      "name": "Captive hex nut",
+      "size_mm": [
+        17.0,
+        19.63,
+        8.0
+      ],
+      "volume_mm3": 1514.61
+    },
+    {
+      "key": "F08R",
+      "group": "Body",
+      "row": "P291-10",
+      "name": "A-arm front reinforcement R",
+      "size_mm": [
+        98.032,
+        129.828,
+        22.6
+      ],
+      "volume_mm3": 36686.385
+    },
+    {
+      "key": "F09R",
+      "group": "Body",
+      "row": "P291-43",
+      "name": "Cross-tube mounting saddle R",
+      "size_mm": [
+        90.0,
+        106.0,
+        18.0
+      ],
+      "volume_mm3": 19300.522
+    },
+    {
+      "key": "F10R",
+      "group": "Body",
+      "row": "P291-06",
+      "name": "Cross-tube seat insert R",
+      "size_mm": [
+        33.0,
+        33.0,
+        22.6
+      ],
+      "volume_mm3": 8830.411
+    },
+    {
+      "key": "F08L",
+      "group": "Body",
+      "row": "P291-10",
+      "name": "A-arm front reinforcement L",
+      "size_mm": [
+        98.032,
+        129.828,
+        22.6
+      ],
+      "volume_mm3": 36686.385
+    },
+    {
+      "key": "F09L",
+      "group": "Body",
+      "row": "P291-40",
+      "name": "Cross-tube mounting saddle L",
+      "size_mm": [
+        90.0,
+        106.0,
+        18.0
+      ],
+      "volume_mm3": 19300.522
+    },
+    {
+      "key": "F10L",
+      "group": "Body",
+      "row": "P291-06",
+      "name": "Cross-tube seat insert L",
+      "size_mm": [
+        33.0,
+        33.0,
+        22.6
+      ],
+      "volume_mm3": 8830.411
+    },
+    {
+      "key": "F11",
+      "group": "Body",
+      "row": "P292-07",
+      "name": "Tow lug saddle",
+      "size_mm": [
+        112.0,
+        70.5,
+        24.0
+      ],
+      "volume_mm3": 29314.009
+    },
+    {
+      "key": "F12",
+      "group": "Body",
+      "row": "P291-13",
+      "name": "Front towing lug",
+      "size_mm": [
+        93.38,
+        5.0,
+        128.5
+      ],
+      "volume_mm3": 36241.282
+    },
+    {
+      "key": "F03",
+      "group": "Body",
+      "row": "P297-07",
+      "name": "Front closing panel",
+      "size_mm": [
+        132.377,
+        1277.0,
+        297.2
+      ],
+      "volume_mm3": 488108.328
+    },
+    {
+      "key": "F04",
+      "group": "Body",
+      "row": "P297-16",
+      "name": "Strut bulkhead and top return",
+      "size_mm": [
+        99.747,
+        774.0,
+        390.085
+      ],
+      "volume_mm3": 423336.305
+    },
+    {
+      "key": "F05R",
+      "group": "Body",
+      "row": "P297-06",
+      "name": "Front wheelhouse R",
+      "size_mm": [
+        852.158,
+        217.0,
+        539.502
+      ],
+      "volume_mm3": 719109.65
+    },
+    {
+      "key": "F06R",
+      "group": "Body",
+      "row": "P297-06",
+      "name": "Upper strut seat R",
+      "size_mm": [
+        216.0,
+        180.0,
+        82.25
+      ],
+      "volume_mm3": 155176.581
+    },
+    {
+      "key": "F07R",
+      "group": "Body",
+      "row": "P297-27",
+      "name": "Headlamp pocket R",
+      "size_mm": [
+        219.06,
+        244.6,
+        195.6
+      ],
+      "volume_mm3": 151615.503
+    },
+    {
+      "key": "F05L",
+      "group": "Body",
+      "row": "P297-05",
+      "name": "Front wheelhouse L",
+      "size_mm": [
+        852.158,
+        217.0,
+        539.502
+      ],
+      "volume_mm3": 719109.65
+    },
+    {
+      "key": "F06L",
+      "group": "Body",
+      "row": "P297-05",
+      "name": "Upper strut seat L",
+      "size_mm": [
+        216.0,
+        180.0,
+        82.25
+      ],
+      "volume_mm3": 155176.581
+    },
+    {
+      "key": "F07L",
+      "group": "Body",
+      "row": "P297-24",
+      "name": "Headlamp pocket L",
+      "size_mm": [
+        219.06,
+        244.6,
+        195.6
+      ],
+      "volume_mm3": 151615.503
+    },
+    {
+      "key": "C01",
+      "group": "Body",
+      "row": "P291-03",
+      "name": "Front cabin pan",
+      "size_mm": [
+        782.0,
+        1228.0,
+        22.0
+      ],
+      "volume_mm3": 916731.552
+    },
+    {
+      "key": "C02",
+      "group": "Body",
+      "row": "P291-03",
+      "name": "Rear cabin pan",
+      "size_mm": [
+        790.8,
+        1228.0,
+        22.0
+      ],
+      "volume_mm3": 998961.252
+    },
+    {
+      "key": "C03",
+      "group": "Body",
+      "row": "P291-14",
+      "name": "Center tunnel",
+      "size_mm": [
+        1572.8,
+        236.0,
+        87.2
+      ],
+      "volume_mm3": 650054.824
+    },
+    {
+      "key": "C11",
+      "group": "Body",
+      "row": "P292-01",
+      "name": "Front tunnel access lid",
+      "size_mm": [
+        153.0,
+        119.0,
+        6.0
+      ],
+      "volume_mm3": 16262.211
+    },
+    {
+      "key": "C12",
+      "group": "Body",
+      "row": "P291-61",
+      "name": "Rear tunnel access lid",
+      "size_mm": [
+        158.0,
+        138.0,
+        6.0
+      ],
+      "volume_mm3": 20006.466
+    },
+    {
+      "key": "C04",
+      "group": "Body",
+      "row": "P291-16",
+      "name": "Seat crossmember",
+      "size_mm": [
+        116.0,
+        1225.3,
+        106.65
+      ],
+      "volume_mm3": 275243.221
+    },
+    {
+      "key": "C13LI",
+      "group": "Body",
+      "row": "S05",
+      "name": "Seat floor reinforcement L I",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567
+    },
+    {
+      "key": "C14LI",
+      "group": "Body",
+      "row": "S03",
+      "name": "Hinge saddle L I",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215
+    },
+    {
+      "key": "C15LI",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge fork L I",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078
+    },
+    {
+      "key": "C16LI",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge leaf L I",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639
+    },
+    {
+      "key": "C17LI",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge pin L I",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024
+    },
+    {
+      "key": "C13LO",
+      "group": "Body",
+      "row": "S05",
+      "name": "Seat floor reinforcement L O",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567
+    },
+    {
+      "key": "C14LO",
+      "group": "Body",
+      "row": "S03",
+      "name": "Hinge saddle L O",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215
+    },
+    {
+      "key": "C15LO",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge fork L O",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078
+    },
+    {
+      "key": "C16LO",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge leaf L O",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639
+    },
+    {
+      "key": "C17LO",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge pin L O",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024
+    },
+    {
+      "key": "C13RI",
+      "group": "Body",
+      "row": "S05",
+      "name": "Seat floor reinforcement R I",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567
+    },
+    {
+      "key": "C14RI",
+      "group": "Body",
+      "row": "S03",
+      "name": "Hinge saddle R I",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215
+    },
+    {
+      "key": "C15RI",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge fork R I",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078
+    },
+    {
+      "key": "C16RI",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge leaf R I",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639
+    },
+    {
+      "key": "C17RI",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge pin R I",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024
+    },
+    {
+      "key": "C13RO",
+      "group": "Body",
+      "row": "S05",
+      "name": "Seat floor reinforcement R O",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567
+    },
+    {
+      "key": "C14RO",
+      "group": "Body",
+      "row": "S03",
+      "name": "Hinge saddle R O",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215
+    },
+    {
+      "key": "C15RO",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge fork R O",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078
+    },
+    {
+      "key": "C16RO",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge leaf R O",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639
+    },
+    {
+      "key": "C17RO",
+      "group": "Body",
+      "row": "S04",
+      "name": "Hinge pin R O",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024
+    },
+    {
+      "key": "C06R",
+      "group": "Body",
+      "row": "P294-11",
+      "name": "Inner longitudinal R",
+      "size_mm": [
+        1390.0,
+        106.0,
+        132.5
+      ],
+      "volume_mm3": 663152.588
+    },
+    {
+      "key": "C07R",
+      "group": "Body",
+      "row": "P298-38",
+      "name": "Sill closure R",
+      "size_mm": [
+        1390.0,
+        25.0,
+        135.5
+      ],
+      "volume_mm3": 374333.83
+    },
+    {
+      "key": "C10R",
+      "group": "Body",
+      "row": "P298-43",
+      "name": "Door sill R",
+      "size_mm": [
+        1074.0,
+        134.25,
+        18.625
+      ],
+      "volume_mm3": 200618.626
+    },
+    {
+      "key": "C08R",
+      "group": "Body",
+      "row": "P299-02",
+      "name": "Jack receiver tube R",
+      "size_mm": [
+        30.0,
+        72.999,
+        30.0
+      ],
+      "volume_mm3": 21288.626
+    },
+    {
+      "key": "C09R",
+      "group": "Body",
+      "row": "P298-62",
+      "name": "Jack receiver reinforcement R",
+      "size_mm": [
+        116.0,
+        42.062,
+        145.595
+      ],
+      "volume_mm3": 34659.728
+    },
+    {
+      "key": "B11R",
+      "group": "Body",
+      "row": "P302-24",
+      "name": "Outer rocker cover R",
+      "size_mm": [
+        1692.0,
+        58.39,
+        149.012
+      ],
+      "volume_mm3": 339969.388
+    },
+    {
+      "key": "B12R",
+      "group": "Body",
+      "row": "P302-25",
+      "name": "Jack aperture cap R",
+      "size_mm": [
+        54.0,
+        30.0,
+        50.45
+      ],
+      "volume_mm3": 11778.361
+    },
+    {
+      "key": "C06L",
+      "group": "Body",
+      "row": "P294-03",
+      "name": "Inner longitudinal L",
+      "size_mm": [
+        1390.0,
+        106.0,
+        132.5
+      ],
+      "volume_mm3": 662719.65
+    },
+    {
+      "key": "C07L",
+      "group": "Body",
+      "row": "P298-36",
+      "name": "Sill closure L",
+      "size_mm": [
+        1390.0,
+        25.0,
+        135.5
+      ],
+      "volume_mm3": 374333.83
+    },
+    {
+      "key": "C10L",
+      "group": "Body",
+      "row": "P298-40",
+      "name": "Door sill L",
+      "size_mm": [
+        1074.0,
+        134.25,
+        18.625
+      ],
+      "volume_mm3": 200618.626
+    },
+    {
+      "key": "C08L",
+      "group": "Body",
+      "row": "P299-02",
+      "name": "Jack receiver tube L",
+      "size_mm": [
+        30.0,
+        72.999,
+        30.0
+      ],
+      "volume_mm3": 21288.626
+    },
+    {
+      "key": "C09L",
+      "group": "Body",
+      "row": "P298-62",
+      "name": "Jack receiver reinforcement L",
+      "size_mm": [
+        116.0,
+        42.062,
+        145.595
+      ],
+      "volume_mm3": 34659.728
+    },
+    {
+      "key": "B11L",
+      "group": "Body",
+      "row": "P302-23",
+      "name": "Outer rocker cover L",
+      "size_mm": [
+        1692.0,
+        58.39,
+        149.012
+      ],
+      "volume_mm3": 339969.388
+    },
+    {
+      "key": "B12L",
+      "group": "Body",
+      "row": "P302-25",
+      "name": "Jack aperture cap L",
+      "size_mm": [
+        54.0,
+        30.0,
+        50.45
+      ],
+      "volume_mm3": 11778.361
+    },
+    {
+      "key": "C05",
+      "group": "Body",
+      "row": "P297-53",
+      "name": "Lower engine firewall",
+      "size_mm": [
+        34.0,
+        1228.0,
+        288.697
+      ],
+      "volume_mm3": 337258.681
+    },
+    {
+      "key": "R01",
+      "group": "Body",
+      "row": "P297-45",
+      "name": "Upper cabin back panel",
+      "size_mm": [
+        26.6,
+        1228.0,
+        403.0
+      ],
+      "volume_mm3": 642412.031
+    },
+    {
+      "key": "R09R",
+      "group": "Body",
+      "row": "P294-30",
+      "name": "Engine carrier seat R",
+      "size_mm": [
+        90.0,
+        95.25,
+        86.0
+      ],
+      "volume_mm3": 65159.073
+    },
+    {
+      "key": "R10R",
+      "group": "Body",
+      "row": "P294-11",
+      "name": "Engine sealing shelf R",
+      "size_mm": [
+        578.0,
+        222.0,
+        15.2
+      ],
+      "volume_mm3": 93962.576
+    },
+    {
+      "key": "R11R",
+      "group": "Body",
+      "row": "P294-42",
+      "name": "Engine seal channel R",
+      "size_mm": [
+        578.0,
+        68.2,
+        9.2
+      ],
+      "volume_mm3": 30934.649
+    },
+    {
+      "key": "R09L",
+      "group": "Body",
+      "row": "P294-27",
+      "name": "Engine carrier seat L",
+      "size_mm": [
+        90.0,
+        95.25,
+        86.0
+      ],
+      "volume_mm3": 65159.073
+    },
+    {
+      "key": "R10L",
+      "group": "Body",
+      "row": "P294-03",
+      "name": "Engine sealing shelf L",
+      "size_mm": [
+        578.0,
+        211.0,
+        15.2
+      ],
+      "volume_mm3": 77903.42
+    },
+    {
+      "key": "R11L",
+      "group": "Body",
+      "row": "P294-42",
+      "name": "Engine seal channel L",
+      "size_mm": [
+        578.0,
+        68.2,
+        9.2
+      ],
+      "volume_mm3": 30934.649
+    },
+    {
+      "key": "R06R",
+      "group": "Body",
+      "row": "P294-11",
+      "name": "Rising box section R",
+      "size_mm": [
+        1319.2,
+        239.25,
+        427.0
+      ],
+      "volume_mm3": 1069903.371
+    },
+    {
+      "key": "R07R",
+      "group": "Body",
+      "row": "P294-19",
+      "name": "Inner trailing-arm console R",
+      "size_mm": [
+        141.795,
+        115.95,
+        215.478
+      ],
+      "volume_mm3": 154323.679
+    },
+    {
+      "key": "R08R",
+      "group": "Body",
+      "row": "P294-19",
+      "name": "Outer console mounting pad R",
+      "size_mm": [
+        118.9,
+        102.1,
+        65.1
+      ],
+      "volume_mm3": 48839.323
+    },
+    {
+      "key": "R06L",
+      "group": "Body",
+      "row": "P294-03",
+      "name": "Rising box section L",
+      "size_mm": [
+        1319.2,
+        239.25,
+        427.0
+      ],
+      "volume_mm3": 1069903.371
+    },
+    {
+      "key": "R07L",
+      "group": "Body",
+      "row": "P294-23",
+      "name": "Inner trailing-arm console L",
+      "size_mm": [
+        141.795,
+        115.95,
+        215.478
+      ],
+      "volume_mm3": 154323.679
+    },
+    {
+      "key": "R08L",
+      "group": "Body",
+      "row": "P294-23",
+      "name": "Outer console mounting pad L",
+      "size_mm": [
+        118.9,
+        102.1,
+        65.1
+      ],
+      "volume_mm3": 48839.323
+    },
+    {
+      "key": "R15",
+      "group": "Body",
+      "row": "P298-55",
+      "name": "Battery pedestal",
+      "size_mm": [
+        260.0,
+        166.987,
+        170.282
+      ],
+      "volume_mm3": 51197.185
+    },
+    {
+      "key": "R16",
+      "group": "Body",
+      "row": "P298-54",
+      "name": "Battery tray",
+      "size_mm": [
+        261.6,
+        200.6,
+        46.0
+      ],
+      "volume_mm3": 76166.959
+    },
+    {
+      "key": "R05",
+      "group": "Body",
+      "row": "P295-12",
+      "name": "Underslung heat shield",
+      "size_mm": [
+        307.778,
+        892.0,
+        62.822
+      ],
+      "volume_mm3": 313905.134
+    },
+    {
+      "key": "R12R",
+      "group": "Body",
+      "row": "P295-01",
+      "name": "Upper shock tower R",
+      "size_mm": [
+        284.657,
+        207.0,
+        175.733
+      ],
+      "volume_mm3": 295926.531
+    },
+    {
+      "key": "R13R",
+      "group": "Body",
+      "row": "P298-08",
+      "name": "Luggage side wall and gutter R",
+      "size_mm": [
+        708.0,
+        62.705,
+        309.6
+      ],
+      "volume_mm3": 222543.199
+    },
+    {
+      "key": "R14R",
+      "group": "Body",
+      "row": "P298-08",
+      "name": "Engine bay side closing panel R",
+      "size_mm": [
+        553.848,
+        16.0,
+        321.2
+      ],
+      "volume_mm3": 196277.809
+    },
+    {
+      "key": "R12L",
+      "group": "Body",
+      "row": "P294-61",
+      "name": "Upper shock tower L",
+      "size_mm": [
+        284.657,
+        207.0,
+        175.733
+      ],
+      "volume_mm3": 295926.531
+    },
+    {
+      "key": "R13L",
+      "group": "Body",
+      "row": "P297-60",
+      "name": "Luggage side wall and gutter L",
+      "size_mm": [
+        708.0,
+        62.705,
+        309.6
+      ],
+      "volume_mm3": 222543.199
+    },
+    {
+      "key": "R14L",
+      "group": "Body",
+      "row": "P297-60",
+      "name": "Engine bay side closing panel L",
+      "size_mm": [
+        553.848,
+        16.0,
+        321.2
+      ],
+      "volume_mm3": 196277.809
+    },
+    {
+      "key": "R04",
+      "group": "Body",
+      "row": "P301-09",
+      "name": "Rear cross panel and lamp apertures",
+      "size_mm": [
+        74.006,
+        1443.687,
+        367.2
+      ],
+      "volume_mm3": 642335.385
+    },
+    {
+      "key": "R02",
+      "group": "Body",
+      "row": "P294-49",
+      "name": "US rear luggage floor",
+      "size_mm": [
+        778.0,
+        1410.0,
+        133.7
+      ],
+      "volume_mm3": 1192849.063
+    },
+    {
+      "key": "R03",
+      "group": "Body",
+      "row": "P294-49",
+      "name": "Forward trunk closing wall",
+      "size_mm": [
+        62.763,
+        902.0,
+        170.385
+      ],
+      "volume_mm3": 210269.459
+    },
+    {
+      "key": "R17R",
+      "group": "Body",
+      "row": "P298-29",
+      "name": "Rear lid hinge cup R",
+      "size_mm": [
+        78.0,
+        16.0,
+        44.0
+      ],
+      "volume_mm3": 5536.233
+    },
+    {
+      "key": "R17NR",
+      "group": "Body",
+      "row": "P298-29",
+      "name": "PP312 weld insert R",
+      "size_mm": [
+        20.0,
+        11.25,
+        20.0
+      ],
+      "volume_mm3": 1348.163
+    },
+    {
+      "key": "R18R",
+      "group": "Body",
+      "row": "P320-07",
+      "name": "Rear lid shoulder bolt R",
+      "size_mm": [
+        15.011,
+        28.3,
+        13.0
+      ],
+      "volume_mm3": 2512.975
+    },
+    {
+      "key": "R17L",
+      "group": "Body",
+      "row": "P298-29",
+      "name": "Rear lid hinge cup L",
+      "size_mm": [
+        78.0,
+        16.0,
+        44.0
+      ],
+      "volume_mm3": 5536.233
+    },
+    {
+      "key": "R17NL",
+      "group": "Body",
+      "row": "P298-29",
+      "name": "PP312 weld insert L",
+      "size_mm": [
+        20.0,
+        11.25,
+        20.0
+      ],
+      "volume_mm3": 1348.163
+    },
+    {
+      "key": "R18L",
+      "group": "Body",
+      "row": "P320-07",
+      "name": "Rear lid shoulder bolt L",
+      "size_mm": [
+        13.0,
+        28.3,
+        15.011
+      ],
+      "volume_mm3": 2512.975
+    },
+    {
+      "key": "U01",
+      "group": "Body",
+      "row": "P301-08",
+      "name": "Cowl grille and hood seal channel",
+      "size_mm": [
+        183.666,
+        1469.673,
+        46.547
+      ],
+      "volume_mm3": 352743.375
+    },
+    {
+      "key": "U02",
+      "group": "Body",
+      "row": "P301-05",
+      "name": "Fresh air trough",
+      "size_mm": [
+        146.171,
+        496.0,
+        104.379
+      ],
+      "volume_mm3": 161193.665
+    },
+    {
+      "key": "U18",
+      "group": "Body",
+      "row": "P301-05",
+      "name": "Front bulkhead and cowl lower shelf",
+      "size_mm": [
+        257.412,
+        1228.0,
+        513.0
+      ],
+      "volume_mm3": 725986.197
+    },
+    {
+      "key": "U03",
+      "group": "Body",
+      "row": "P301-05",
+      "name": "Windshield header and inclined A-pillars",
+      "size_mm": [
+        662.017,
+        1418.0,
+        458.285
+      ],
+      "volume_mm3": 637606.588
+    },
+    {
+      "key": "U04",
+      "group": "Body",
+      "row": "P301-05",
+      "name": "Recessed windshield seating flange",
+      "size_mm": [
+        603.085,
+        1345.08,
+        409.768
+      ],
+      "volume_mm3": 125924.574
+    },
+    {
+      "key": "U05R",
+      "group": "Body",
+      "row": "P297-37",
+      "name": "Lower A-pillar and hinge face R",
+      "size_mm": [
+        177.8,
+        164.6,
+        456.0
+      ],
+      "volume_mm3": 476422.351
+    },
+    {
+      "key": "U06R",
+      "group": "Body",
+      "row": "P297-38",
+      "name": "Cowl corner tie R",
+      "size_mm": [
+        178.8,
+        113.0,
+        18.8
+      ],
+      "volume_mm3": 33259.538
+    },
+    {
+      "key": "U11R",
+      "group": "Body",
+      "row": "P301-20",
+      "name": "Lock pillar and sail foot R",
+      "size_mm": [
+        168.8,
+        142.8,
+        478.0
+      ],
+      "volume_mm3": 319724.628
+    },
+    {
+      "key": "U05L",
+      "group": "Body",
+      "row": "P297-36",
+      "name": "Lower A-pillar and hinge face L",
+      "size_mm": [
+        177.8,
+        164.6,
+        456.0
+      ],
+      "volume_mm3": 476422.351
+    },
+    {
+      "key": "U06L",
+      "group": "Body",
+      "row": "P297-38",
+      "name": "Cowl corner tie L",
+      "size_mm": [
+        178.8,
+        113.0,
+        18.8
+      ],
+      "volume_mm3": 33259.538
+    },
+    {
+      "key": "U11L",
+      "group": "Body",
+      "row": "P301-16",
+      "name": "Lock pillar and sail foot L",
+      "size_mm": [
+        168.8,
+        142.8,
+        478.0
+      ],
+      "volume_mm3": 319724.628
+    },
+    {
+      "key": "U14R",
+      "group": "Body",
+      "row": "P298-08",
+      "name": "Rear wheelhouse crown and arch lip R",
+      "size_mm": [
+        778.4,
+        82.8,
+        389.2
+      ],
+      "volume_mm3": 152521.039
+    },
+    {
+      "key": "U15R",
+      "group": "Body",
+      "row": "P298-08",
+      "name": "Rear inner arch cheek and tie flanges R",
+      "size_mm": [
+        1186.433,
+        124.6,
+        450.0
+      ],
+      "volume_mm3": 388958.775
+    },
+    {
+      "key": "U16R",
+      "group": "Body",
+      "row": "P298-08",
+      "name": "Sail base closing return R",
+      "size_mm": [
+        380.0,
+        36.0,
+        22.0
+      ],
+      "volume_mm3": 28582.802
+    },
+    {
+      "key": "U14L",
+      "group": "Body",
+      "row": "P297-60",
+      "name": "Rear wheelhouse crown and arch lip L",
+      "size_mm": [
+        778.4,
+        82.8,
+        389.2
+      ],
+      "volume_mm3": 152521.039
+    },
+    {
+      "key": "U15L",
+      "group": "Body",
+      "row": "P297-60",
+      "name": "Rear inner arch cheek and tie flanges L",
+      "size_mm": [
+        1186.433,
+        124.6,
+        450.0
+      ],
+      "volume_mm3": 388958.775
+    },
+    {
+      "key": "U16L",
+      "group": "Body",
+      "row": "P297-60",
+      "name": "Sail base closing return L",
+      "size_mm": [
+        380.0,
+        36.0,
+        22.0
+      ],
+      "volume_mm3": 28582.802
+    },
+    {
+      "key": "U07",
+      "group": "Body",
+      "row": "P301-30",
+      "name": "Targa bar outer crown",
+      "size_mm": [
+        175.2,
+        1270.079,
+        49.04
+      ],
+      "volume_mm3": 361195.236
+    },
+    {
+      "key": "U08",
+      "group": "Body",
+      "row": "P298-21",
+      "name": "Targa bar inner closing plate",
+      "size_mm": [
+        173.6,
+        1268.0,
+        5.6
+      ],
+      "volume_mm3": 374354.934
+    },
+    {
+      "key": "U09",
+      "group": "Body",
+      "row": "P297-45",
+      "name": "Rear window inner panel",
+      "size_mm": [
+        23.5,
+        1419.714,
+        371.2
+      ],
+      "volume_mm3": 216328.05
+    },
+    {
+      "key": "U10",
+      "group": "Body",
+      "row": "P297-45",
+      "name": "Rear window seat and return",
+      "size_mm": [
+        12.4,
+        1284.722,
+        271.0
+      ],
+      "volume_mm3": 104902.289
+    },
+    {
+      "key": "U12R",
+      "group": "Body",
+      "row": "P301-20",
+      "name": "Outer sail panel R",
+      "size_mm": [
+        675.0,
+        121.565,
+        403.099
+      ],
+      "volume_mm3": 230207.716
+    },
+    {
+      "key": "U13R",
+      "group": "Body",
+      "row": "P298-18",
+      "name": "Ribbed sail reinforcement R",
+      "size_mm": [
+        525.139,
+        122.956,
+        383.984
+      ],
+      "volume_mm3": 214379.194
+    },
+    {
+      "key": "U17R",
+      "group": "Body",
+      "row": "P298-27",
+      "name": "Upper sail corner tie R",
+      "size_mm": [
+        50.0,
+        49.761,
+        28.648
+      ],
+      "volume_mm3": 5291.174
+    },
+    {
+      "key": "U12L",
+      "group": "Body",
+      "row": "P301-16",
+      "name": "Outer sail panel L",
+      "size_mm": [
+        675.0,
+        121.565,
+        403.099
+      ],
+      "volume_mm3": 230207.716
+    },
+    {
+      "key": "U13L",
+      "group": "Body",
+      "row": "P298-15",
+      "name": "Ribbed sail reinforcement L",
+      "size_mm": [
+        525.139,
+        122.956,
+        383.984
+      ],
+      "volume_mm3": 214379.194
+    },
+    {
+      "key": "U17L",
+      "group": "Body",
+      "row": "P298-25",
+      "name": "Upper sail corner tie L",
+      "size_mm": [
+        50.0,
+        49.761,
+        28.648
+      ],
+      "volume_mm3": 5291.174
+    }
+  ],
+  "checks": {
+    "coordinates": "Global frame, X aft, Y right, Z up",
+    "original_keys": 115,
+    "extra_solids": 3,
+    "limitations": "No weld, seam continuity, glass, closure motion or dimensional validation."
+  }
+}

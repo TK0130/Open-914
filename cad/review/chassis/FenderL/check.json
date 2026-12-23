@@ -1,0 +1,20 @@
+{
+  "parts": [
+    {
+      "key": "E01L",
+      "group": "FenderL",
+      "row": "S25",
+      "name": "US front fender L",
+      "size_mm": [
+        1315.0,
+        147.5,
+        472.0
+      ],
+      "volume_mm3": 501453.345
+    }
+  ],
+  "checks": {
+    "arch_axis_X": -510,
+    "outline": "Tangent arc approximation. Center and belt stations retained from prior shell."
+  }
+}

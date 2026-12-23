@@ -1,0 +1,106 @@
+{
+  "parts": [
+    {
+      "key": "L06R",
+      "group": "LiftR",
+      "row": "P445-47",
+      "name": "Output crank R",
+      "size_mm": [
+        19.355,
+        17.0,
+        56.588
+      ],
+      "volume_mm3": 5301.346
+    },
+    {
+      "key": "L07R",
+      "group": "LiftR",
+      "row": "P445-32",
+      "name": "Headlight push rod R",
+      "size_mm": [
+        22.355,
+        6.7,
+        169.588
+      ],
+      "volume_mm3": 13594.897
+    },
+    {
+      "key": "L08R",
+      "group": "LiftR",
+      "row": "P445-33",
+      "name": "Rod sleeve lower R",
+      "size_mm": [
+        14.0,
+        6.4,
+        14.0
+      ],
+      "volume_mm3": 321.354
+    },
+    {
+      "key": "L09R",
+      "group": "LiftR",
+      "row": "P445-33",
+      "name": "Rod sleeve upper R",
+      "size_mm": [
+        14.0,
+        6.4,
+        14.0
+      ],
+      "volume_mm3": 321.354
+    },
+    {
+      "key": "L10R",
+      "group": "LiftR",
+      "row": "P444-38",
+      "name": "Inner hinge bracket R",
+      "size_mm": [
+        42.0,
+        35.0,
+        102.8
+      ],
+      "volume_mm3": 12579.001
+    },
+    {
+      "key": "L11R",
+      "group": "LiftR",
+      "row": "P444-34",
+      "name": "Outer hinge bracket R",
+      "size_mm": [
+        42.0,
+        19.5,
+        132.0
+      ],
+      "volume_mm3": 16336.518
+    },
+    {
+      "key": "L12R",
+      "group": "LiftR",
+      "row": "P445-41",
+      "name": "Lift motor and gearbox R",
+      "size_mm": [
+        86.0,
+        80.3,
+        152.239
+      ],
+      "volume_mm3": 413168.114
+    },
+    {
+      "key": "L13R",
+      "group": "LiftR",
+      "row": "P445-53",
+      "name": "Manual lift knob R",
+      "size_mm": [
+        29.812,
+        29.812,
+        12.0
+      ],
+      "volume_mm3": 6699.322
+    }
+  ],
+  "checks": {
+    "pose": "Closed",
+    "motor_throw_mm": 38.61076975344318,
+    "rod_centers_mm": 152.68092360623677,
+    "warning": "No motion clearance or load check"
+  }
+}

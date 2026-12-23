@@ -1,0 +1,37 @@
+{
+  "parts": [
+    {
+      "key": "R15",
+      "group": "Battery",
+      "row": "P298-55",
+      "name": "Battery pedestal",
+      "size_mm": [
+        260.0,
+        166.987,
+        170.282
+      ],
+      "volume_mm3": 51197.185
+    },
+    {
+      "key": "R16",
+      "group": "Battery",
+      "row": "P298-54",
+      "name": "Battery tray",
+      "size_mm": [
+        261.6,
+        200.6,
+        46.0
+      ],
+      "volume_mm3": 76166.959
+    }
+  ],
+  "checks": {
+    "registration": "Approximate bore projection only",
+    "gap_mm": 8.424372310855688e-13,
+    "R15_translation_mm": [
+      -85.12,
+      -78.2393,
+      -5.728062777349843
+    ]
+  }
+}

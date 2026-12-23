@@ -1,0 +1,71 @@
+{
+  "parts": [
+    {
+      "key": "L01R",
+      "group": "PodR",
+      "row": "P444-58",
+      "name": "US sealed beam R",
+      "size_mm": [
+        109.76,
+        178.0,
+        178.0
+      ],
+      "volume_mm3": 376368.315
+    },
+    {
+      "key": "L02R",
+      "group": "PodR",
+      "row": "P445-13",
+      "name": "Sealed beam retaining ring R",
+      "size_mm": [
+        12.3,
+        181.0,
+        190.5
+      ],
+      "volume_mm3": 12506.992
+    },
+    {
+      "key": "L03R",
+      "group": "PodR",
+      "row": "P444-18",
+      "name": "Pierced aiming bucket R",
+      "size_mm": [
+        66.0,
+        206.0,
+        206.0
+      ],
+      "volume_mm3": 107295.121
+    },
+    {
+      "key": "L04R",
+      "group": "PodR",
+      "row": "P445-20",
+      "name": "Headlamp surround R",
+      "size_mm": [
+        154.0,
+        208.0,
+        202.0
+      ],
+      "volume_mm3": 74903.333
+    },
+    {
+      "key": "L05R",
+      "group": "PodR",
+      "row": "P444-26",
+      "name": "Hinged carrier and cross tube R",
+      "size_mm": [
+        163.507,
+        230.0,
+        64.507
+      ],
+      "volume_mm3": 48323.083
+    }
+  ],
+  "checks": {
+    "pose": "Deployed, separate from closed lift mechanism",
+    "lens_radius_mm": 152.4,
+    "flange_diameter_mm": 178,
+    "root_diameter_mm": 168,
+    "terminal_count": 3
+  }
+}

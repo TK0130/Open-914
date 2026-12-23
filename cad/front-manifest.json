@@ -59,8 +59,8 @@
     "key": "F07L",
     "name": "Headlamp pocket L",
     "row": "P297-24",
-    "reference": "801-15/5, estimated piercing and rim",
-    "volume_mm3": 168850.54
+    "reference": "801-15/5, R09 drive register and adjusting slots",
+    "volume_mm3": 167654.7
   },
   {
     "key": "F08L",
@@ -101,8 +101,8 @@
     "key": "F07R",
     "name": "Headlamp pocket R",
     "row": "P297-27",
-    "reference": "801-15/5, estimated piercing and rim",
-    "volume_mm3": 168850.54
+    "reference": "801-15/5, R09 drive register and adjusting slots",
+    "volume_mm3": 167654.7
   },
   {
     "key": "F08R",

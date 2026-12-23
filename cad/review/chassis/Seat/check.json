@@ -1,0 +1,93 @@
+{
+  "parts": [
+    {
+      "key": "C13LI",
+      "group": "Seat",
+      "row": "S05",
+      "name": "Seat floor reinforcement L I",
+      "size_mm": [
+        534.0,
+        56.0,
+        7.5
+      ],
+      "volume_mm3": 38944.567
+    },
+    {
+      "key": "C14LI",
+      "group": "Seat",
+      "row": "S03",
+      "name": "Hinge saddle L I",
+      "size_mm": [
+        155.0,
+        58.0,
+        10.5
+      ],
+      "volume_mm3": 15590.215
+    },
+    {
+      "key": "C15LI",
+      "group": "Seat",
+      "row": "S04",
+      "name": "Hinge fork L I",
+      "size_mm": [
+        25.8,
+        34.0,
+        14.2
+      ],
+      "volume_mm3": 3675.078
+    },
+    {
+      "key": "C16LI",
+      "group": "Seat",
+      "row": "S04",
+      "name": "Hinge leaf L I",
+      "size_mm": [
+        48.6,
+        17.0,
+        14.2
+      ],
+      "volume_mm3": 4991.639
+    },
+    {
+      "key": "C17LI",
+      "group": "Seat",
+      "row": "S04",
+      "name": "Hinge pin L I",
+      "size_mm": [
+        7.48,
+        34.5,
+        7.48
+      ],
+      "volume_mm3": 1308.024
+    }
+  ],
+  "checks": {
+    "leaf_angles_deg": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40
+    ],
+    "pilot_spacing_mm": 20,
+    "shaft_diameter_mm": 6.94,
+    "radial_gap_mm": 0.13,
+    "common_volume_limit_mm3": 0.01
+  }
+}

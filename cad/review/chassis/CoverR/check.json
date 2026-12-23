@@ -1,0 +1,19 @@
+{
+  "parts": [
+    {
+      "key": "E07R",
+      "group": "CoverR",
+      "row": "P302-19",
+      "name": "Pop-up headlamp cover R",
+      "size_mm": [
+        215.0,
+        288.0,
+        81.733
+      ],
+      "volume_mm3": 84335.811
+    }
+  ],
+  "checks": {
+    "pose": "Closed. Side mounts provisional."
+  }
+}

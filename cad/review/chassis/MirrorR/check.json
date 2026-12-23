@@ -1,0 +1,70 @@
+{
+  "parts": [
+    {
+      "key": "L22R",
+      "group": "MirrorR",
+      "row": "P358-37",
+      "name": "Mirror base pad R",
+      "size_mm": [
+        70.0,
+        25.65,
+        25.65
+      ],
+      "volume_mm3": 5007.352
+    },
+    {
+      "key": "L23R",
+      "group": "MirrorR",
+      "row": "P358-35",
+      "name": "Mirror foot and pivot arm R",
+      "size_mm": [
+        64.8,
+        76.101,
+        50.09
+      ],
+      "volume_mm3": 24551.321
+    },
+    {
+      "key": "L24R",
+      "group": "MirrorR",
+      "row": "P358-35",
+      "name": "Pressed mirror housing R",
+      "size_mm": [
+        55.645,
+        151.088,
+        91.0
+      ],
+      "volume_mm3": 40266.722
+    },
+    {
+      "key": "L25R",
+      "group": "MirrorR",
+      "row": "P358-35",
+      "name": "Glass retaining lip R",
+      "size_mm": [
+        36.984,
+        145.826,
+        87.0
+      ],
+      "volume_mm3": 9592.747
+    },
+    {
+      "key": "L26R",
+      "group": "MirrorR",
+      "row": "P358-35",
+      "name": "Convex mirror glass R",
+      "size_mm": [
+        29.849,
+        138.982,
+        81.0
+      ],
+      "volume_mm3": 28983.776
+    }
+  ],
+  "checks": {
+    "hand": "R",
+    "glass": "Convex study",
+    "pitch_mm": 40,
+    "seat_radius_mm": 53
+  }
+}

@@ -24,6 +24,12 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 
 | Row | Catalog number | Part or reference | State |
 |---|---|---|---|
+| P228-06 | 311 405 625 D | [Front inner tapered bearing, 914-4. Timken L45449 / L45410 reference, 21 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Inner.step) | Study |
+| P228-10 | 311 405 645 | [Front outer tapered bearing, 914-4. Timken LM11749 / LM11710 reference, 14 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Outer.step) | Study |
+| P228-13 | 311 405 641 B | [Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection.](../cad/front-bearings/README.md) | Study |
+| P254-18 | 411 407 075 B | [Late 914-4 front rotor with integral bearing hub. 281 x 11 mm, 92.2 mm overall height. Bearing seats and register require measurement.](../cad/discs/FrontDisc.step) | Study |
+| P258-06 | 914 352 401 10 | [Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification.](../cad/discs/README.md) | Study |
+| P258-07 | 900 013 037 02 | [Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope.](../cad/discs/Retainer.step) | Study |
 | P291-03 | 914 501 937 11 | [C01 Front cabin pan · PP344  /  C02 Rear cabin pan · PP345](../cad/center.step) | Study |
 | P291-04 | 914 501 938 11 | [F01 Front pan and raised rack shelf · 801-05/2 + RD PP337 repair region](../cad/front.step) | Study |
 | P291-06 | 914 501 059 00 | [F10L Cross-tube seat insert L · 801-05/3, interface proxy  /  F10R Cross-tube seat insert R · 801-05/3, interface proxy](../cad/front.step) | Study |
@@ -51,8 +57,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P297-06 | 914 501 034 10 | [F05R Front wheelhouse R · 801-15/2 integrated cheek, arch and wing rail  /  F06R Upper strut seat R · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
 | P297-07 | 914 502 031 12 | [F03 Front closing panel · 801-15/3, through MY74](../cad/front.step) | Study |
 | P297-16 | 914 501 051 10 | [F04 Strut bulkhead and top return · 801-15/4, through MY74](../cad/front.step) | Study |
-| P297-24 | 914 502 041 11 | [F07L Headlamp pocket L · 801-15/5, estimated piercing and rim](../cad/front.step) | Study |
-| P297-27 | 914 502 042 11 | [F07R Headlamp pocket R · 801-15/5, estimated piercing and rim](../cad/front.step) | Study |
+| P297-24 | 914 502 041 11 | [F07L Headlamp pocket L · 801-15/5, R09 drive register and adjusting slots](../cad/front.step) | Study |
+| P297-27 | 914 502 042 11 | [F07R Headlamp pocket R · 801-15/5, R09 drive register and adjusting slots](../cad/front.step) | Study |
 | P297-36 | 914 501 903 10 | [U05L Lower A-pillar and hinge face L · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
 | P297-37 | 914 501 904 10 | [U05R Lower A-pillar and hinge face R · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
 | P297-38 | 914 502 425 10 | [U06L Cowl corner tie L · 801-15/8, approximate corner return  /  U06R Cowl corner tie R · 801-15/8, approximate corner return](../cad/upper.step) | Study |
@@ -76,23 +82,23 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
 | P301-05 | 914 501 195 10 | [U02 Fresh air trough · 801-20/1, estimated underside  /  U03 Windshield header and inclined A-pillars · 801-20/1, hollow formed surround  /  U04 Recessed windshield seating flange · 801-20/1, aperture subregion  /  U18 Front bulkhead and cowl lower shelf · 801-20/1, footwell envelope and service ports](../cad/upper.step) | Study |
 | P301-08 | 914 503 057 10 | [U01 Cowl grille and hood seal channel · 801-20/2, intake and wiper pockets](../cad/upper.step) | Study |
-| P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3](../cad/rear.step) | Study |
+| P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3, R09 rear lamp lands](../cad/rear.step) | Study |
 | P301-16 | 914 503 903 11 | [U11L Lock pillar and sail foot L · 801-20/4, jamb region only  /  U12L Outer sail panel L · 801-20/4, sail region only  /  E02L Rear quarter outer panel L · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
 | P301-20 | 914 503 904 11 | [U11R Lock pillar and sail foot R · 801-20/4, jamb region only  /  U12R Outer sail panel R · 801-20/4, sail region only  /  E02R Rear quarter outer panel R · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
 | P301-30 | 914 503 603 10 | [U07 Targa bar outer crown · 801-20/5, open roof cap](../cad/upper.step) | Study |
-| P302-16 | 914 503 307 10 | [E07L Pop-up headlamp cover L · 801-20/9, closed position](../cad/exterior.step) | Study |
-| P302-19 | 914 503 308 10 | [E07R Pop-up headlamp cover R · 801-20/9, closed position](../cad/exterior.step) | Study |
+| P302-16 | 914 503 307 10 | [BrowL fixed left eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P302-19 | 914 503 308 10 | [BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P302-23 | 914 503 125 10 | [B11L Outer rocker cover L · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
 | P302-24 | 914 503 126 10 | [B11R Outer rocker cover R · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
 | P302-25 | 914 559 267 10 | [B12L Jack aperture cap L · 801-20/10-1, see S16  /  B12R Jack aperture cap R · 801-20/10-1, see S16](../cad/trim.step) | Study |
 | P302-47 | 914 503 044 10 | [B16R Fixed engine side cover R · 801-20/21](../cad/engine-lid.step) | Study |
 | P302-50 | 914 503 043 10 | [B16L Fixed engine side cover L · 801-20/21](../cad/engine-lid.step) | Study |
-| P304-03 | 914 503 023 10 | [B02 Front rubber top · 802-00/1](../cad/trim.step) | Study |
+| P304-03 | 914 503 023 10 | [B02 sloped front rubber cap with moulded ridge and mounting sockets. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P304-15 | 914 503 027 10 | [B06 Rear rubber top · 802-00/5](../cad/trim.step) | Study |
-| P304-23 | 914 503 121 10 | [B09 Front valance, standard · 802-00/9](../cad/trim.step) | Study |
-| P305-05 | 914 505 084 10 | [B01 Front bumper, chrome · 802-00/15, through MY74](../cad/trim.step) | Study |
-| P305-36 | 914 505 063 10 | [B03L Front guard L · 802-00/27, US](../cad/trim.step) | Study |
-| P305-38 | 914 505 064 10 | [B03R Front guard R · 802-00/27, US](../cad/trim.step) | Study |
+| P304-23 | 914 503 121 10 | [B09 inset standard front valance with rolled lower edge. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
+| P305-05 | 914 505 084 10 | [B01 bowed chrome bumper shell, rolled returns and grille openings. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
+| P305-36 | 914 505 063 10 | [B03L left US rubber over-rider and studs. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
+| P305-38 | 914 505 064 10 | [B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P305-49 | 914 503 009 10 | [B10 Rear valance, left exhaust relief · 802-00/31](../cad/trim.step) | Study |
 | P306-04 | 914 505 092 10 | [B05 Rear bumper, chrome · 802-00/38, MY74](../cad/trim.step) | Study |
 | P306-15 | PCG 722 107 10 | [B08 Tow socket plug · 802-00/43](../cad/trim.step) | Study |
@@ -157,13 +163,16 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P335-25 | 914 542 040 12 | [G11R Raised door window R · 805-00/18, late clear pane  /  G32R Glass clamp and sash rail R · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
 | P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
 | P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
+| P358-34 | 914 731 039 10 | [L23L Mirror foot and pivot arm L · 809-00/7, late stem  /  L24L Pressed mirror housing L · 809-00/7, ruled shoulder sections  /  L25L Glass retaining lip L · 809-00/7, black insert  /  L26L Flat mirror glass L · 809-00/7, driver](../cad/lighting.step) | Study |
+| P358-35 | 914 731 040 10 | [L23R Mirror foot and pivot arm R · 809-00/7, late stem  /  L24R Pressed mirror housing R · 809-00/7, ruled shoulder sections  /  L25R Glass retaining lip R · 809-00/7, black insert  /  L26R Convex mirror glass R · 809-00/7, optional, radius unknown](../cad/lighting.step) | Study |
+| P358-37 | 914 731 116 10 | [L22L Mirror base pad L · 809-00/8, second pad for optional RH mirror  /  L22R Mirror base pad R · 809-00/8, second pad for optional RH mirror](../cad/lighting.step) | Study |
 | P364-08 | 914 559 103 10 | [G44 Rear targa bright strip · 810-00/1](../cad/glazing.step) | Study |
 | P364-14 |  | [G41L Curved sail moulding L · 810-00/3, optional anodised](../cad/glazing.step) | Study |
 | P364-18 |  | [G41R Curved sail moulding R · 810-00/3, optional anodised](../cad/glazing.step) | Study |
 | P364-49 |  | [G42L Sail base moulding L · 810-00/13](../cad/glazing.step) | Study |
 | P364-51 |  | [G42R Sail base moulding R · 810-00/13](../cad/glazing.step) | Study |
-| P364-63 | 914 559 257 10 | [B04L Horn grille L · No auxiliary lamp, item 18](../cad/trim.step) | Study |
-| P365-08 | 914 559 258 10 | [B04R Horn grille R · No auxiliary lamp, item 18](../cad/trim.step) | Study |
+| P364-63 | 914 559 257 10 | [B04L left horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
+| P365-08 | 914 559 258 10 | [B04R right horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P366-13 |  | [G43 Targa bar covering · 810-00/39](../cad/glazing.step) | Study |
 | P366-16 |  | [G40L Textured sail facing L · 810-00/40](../cad/glazing.step) | Study |
 | P366-18 |  | [G40R Textured sail facing R · 810-00/40](../cad/glazing.step) | Study |
@@ -175,6 +184,33 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P369-06 | 914 563 204 10 | [E12R Roof lateral attachment strip R · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
 | P369-25 | 914 531 185 10 | [E13L Roof side seal L · 811-00/20, uncompressed section](../cad/roof.step) | Study |
 | P369-27 | 914 531 186 10 | [E13R Roof side seal R · 811-00/20, uncompressed section](../cad/roof.step) | Study |
+| P444-16 | 914 631 011 10 | [L03L Pierced aiming bucket L · 905-00/2](../cad/headlights-closed.step) | Study |
+| P444-18 | 914 631 012 10 | [L03R Pierced aiming bucket R · 905-00/2](../cad/headlights-closed.step) | Study |
+| P444-24 | 914 750 131 10 | [E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow.](../cad/master/README.md) | Study |
+| P444-26 | 914 750 132 10 | [E07R moving lamp cover and L05R carrier. Verify catalog breakdown separately from fixed brow.](../cad/master/README.md) | Study |
+| P444-34 |  | [L11L Outer hinge bracket L · 905-00/6-7, post-1970  /  L11R Outer hinge bracket R · 905-00/6-7, post-1970](../cad/headlights-closed.step) | Study |
+| P444-38 |  | [L10L Inner hinge bracket L · 905-00/6-7, post-1970  /  L10R Inner hinge bracket R · 905-00/6-7, post-1970](../cad/headlights-closed.step) | Study |
+| P444-58 | 111 941 261 B | [L01L US sealed beam L · 905-00/12, 60/50 W. J571d Fig 1 envelope  /  L01R US sealed beam R · 905-00/12, 60/50 W. J571d Fig 1 envelope](../cad/headlights-closed.step) | Study |
+| P445-13 | 914 031 107 20 | [L02L Sealed beam retaining ring L · 905-00/16, through MY74  /  L02R Sealed beam retaining ring R · 905-00/16, through MY74](../cad/headlights-closed.step) | Study |
+| P445-19 | 914 750 225 11 | [L04L Headlamp surround L · 905-00/18, black](../cad/headlights-closed.step) | Study |
+| P445-20 | 914 750 226 11 | [L04R Headlamp surround R · 905-00/18, black](../cad/headlights-closed.step) | Study |
+| P445-32 | 914 750 185 11 | [L07L Headlight push rod L · 905-00/25  /  L07R Headlight push rod R · 905-00/25](../cad/headlights-closed.step) | Study |
+| P445-33 | 914 750 189 10 | [L08L Rod sleeve lower L · 905-00/26  /  L08R Rod sleeve lower R · 905-00/26  /  L09L Rod sleeve upper L · 905-00/26  /  L09R Rod sleeve upper R · 905-00/26](../cad/headlights-closed.step) | Study |
+| P445-41 | 914 624 113 11 | [L12R Lift motor and gearbox R · 905-00/29, exterior envelope](../cad/headlights-closed.step) | Study |
+| P445-44 | 914 624 114 11 | [L12L Lift motor and gearbox L · 905-00/29, exterior envelope](../cad/headlights-closed.step) | Study |
+| P445-47 | 914 624 115 00 | [L06L Output crank L · 905-00/30  /  L06R Output crank R · 905-00/30](../cad/headlights-closed.step) | Study |
+| P445-53 | 914 624 117 00 | [L13L Manual lift knob L · 905-00/33  /  L13R Manual lift knob R · 905-00/33](../cad/headlights-closed.step) | Study |
+| P450-02 | 914 631 401 11 | [L14L and L14R front signal pans. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-03 | 914 631 934 11 | [L15L and L15R amber lenses. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-04 | 914 631 957 10 | [L16L and L16R gaskets. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-20 | 914 631 405 00 | [L17L left marker base. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-21 | 914 631 408 00 | [L17R right marker base. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-22 |  | [L18L left marker lens. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-23 | 914 631 946 00 | [L18R right marker lens. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-31 | 914 631 403 14 | [L19L Rear lamp housing and dividers L · 905-05/17, four studs](../cad/lighting.step) | Study |
+| P450-32 | 914 631 404 14 | [L19R Rear lamp housing and dividers R · 905-05/17, four studs](../cad/lighting.step) | Study |
+| P450-33 | 914 631 939 11 | [L20L Reverse lens zone L · 905-05/18, clear inboard section  /  L21L US wraparound red lens L · 905-05/18, red outboard section](../cad/lighting.step) | Study |
+| P450-34 | 914 631 940 11 | [L20R Reverse lens zone R · 905-05/18, clear inboard section  /  L21R US wraparound red lens R · 905-05/18, red outboard section](../cad/lighting.step) | Study |
 
 ## Supplemental studies
 
@@ -191,8 +227,8 @@ These entries cover repair regions, hardware kits and panels awaiting confirmati
 | S22 | [Rear trunk repair section](../cad/rear.step) | R02 | Non-additive area of the US pan. Compare the repair boundaries and rear reinforcement. |
 | S23 | [Front trunk repair section](../cad/front.step) | F01 | Front region only. Confirm interface with the center floor and nose. See F11 and F12 for the towing lug study. |
 | S24 | [Spare wheel hold-down bridge](../cad/front.step) | F02 | Estimate from repair part photo. Verify thread and center height. |
-| S25 | [Front fender left, US narrow body](../cad/exterior.step) | E01L | Confirm the 1974 service number. The catalog restricts P301-33 to earlier model codes. Check side-marker and indicator apertures. |
-| S26 | [Front fender right, US narrow body](../cad/exterior.step) | E01R | Confirm the 1974 service number. The catalog restricts P301-41 to earlier model codes. Check side-marker and indicator apertures. |
+| S25 | [Front fender left, US narrow body](../cad/fenders/FenderL.step) | E01L | Confirm the 1974 service number. The catalog restricts P301-33 to earlier model codes. Master spline wing with a raised indicator ramp and rolled arch. Verify contour and aperture locations on the car. |
+| S26 | [Front fender right, US narrow body](../cad/fenders/FenderR.step) | E01R | Confirm the 1974 service number. The catalog restricts P301-41 to earlier model codes. Master spline wing with a raised indicator ramp and rolled arch. Verify contour and aperture locations on the car. |
 
 ## Illustration checklist
 

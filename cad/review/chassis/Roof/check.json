@@ -1,0 +1,82 @@
+{
+  "parts": [
+    {
+      "key": "E10",
+      "group": "Roof",
+      "row": "P368-07",
+      "name": "Removable targa panel",
+      "size_mm": [
+        682.0,
+        1300.0,
+        49.0
+      ],
+      "volume_mm3": 5429168.212
+    },
+    {
+      "key": "E11",
+      "group": "Roof",
+      "row": "P368-15",
+      "name": "Roof inner lining",
+      "size_mm": [
+        540.0,
+        1136.0,
+        23.783
+      ],
+      "volume_mm3": 1857499.123
+    },
+    {
+      "key": "E12R",
+      "group": "Roof",
+      "row": "P369-06",
+      "name": "Roof lateral attachment strip R",
+      "size_mm": [
+        586.0,
+        26.0,
+        7.0
+      ],
+      "volume_mm3": 30831.85
+    },
+    {
+      "key": "E13R",
+      "group": "Roof",
+      "row": "P369-27",
+      "name": "Roof side seal R",
+      "size_mm": [
+        584.0,
+        30.294,
+        17.411
+      ],
+      "volume_mm3": 113392.136
+    },
+    {
+      "key": "E12L",
+      "group": "Roof",
+      "row": "P369-02",
+      "name": "Roof lateral attachment strip L",
+      "size_mm": [
+        586.0,
+        26.0,
+        7.0
+      ],
+      "volume_mm3": 30831.85
+    },
+    {
+      "key": "E13L",
+      "group": "Roof",
+      "row": "P369-25",
+      "name": "Roof side seal L",
+      "size_mm": [
+        584.0,
+        30.294,
+        17.411
+      ],
+      "volume_mm3": 113392.136
+    }
+  ],
+  "checks": {
+    "type": "Late removable roof",
+    "fasteners_per_rail": 7,
+    "rail_length": 586,
+    "liner": "GA application pending"
+  }
+}

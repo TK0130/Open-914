@@ -1,0 +1,32 @@
+{
+  "parts": [
+    {
+      "key": "F02",
+      "group": "Spare",
+      "row": "S24",
+      "name": "Spare wheel hold-down bridge",
+      "size_mm": [
+        100.0,
+        32.0,
+        25.75
+      ],
+      "volume_mm3": 13218.311
+    },
+    {
+      "key": "F02N",
+      "group": "Spare",
+      "row": "S24",
+      "name": "Captive hex nut",
+      "size_mm": [
+        19.63,
+        17.0,
+        8.0
+      ],
+      "volume_mm3": 1514.61
+    }
+  ],
+  "checks": {
+    "bore_mm": 11.3,
+    "nominal_nut_flat_mm": 17
+  }
+}

@@ -1,4 +1,69 @@
 {
+  "P228-06": {
+    "state": "Study",
+    "path": "cad/front-bearings/Inner.step",
+    "note": "Front inner tapered bearing, 914-4. Timken L45449 / L45410 reference, 21 rollers. Cage pockets estimated. One bearing shown."
+  },
+  "P228-10": {
+    "state": "Study",
+    "path": "cad/front-bearings/Outer.step",
+    "note": "Front outer tapered bearing, 914-4. Timken LM11749 / LM11710 reference, 14 rollers. Cage pockets estimated. One bearing shown."
+  },
+  "P228-13": {
+    "state": "Study",
+    "path": "cad/front-bearings/README.md",
+    "note": "Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection."
+  },
+  "P254-18": {
+    "state": "Study",
+    "path": "cad/discs/FrontDisc.step",
+    "note": "Late 914-4 front rotor with integral bearing hub. 281 x 11 mm, 92.2 mm overall height. Bearing seats and register require measurement."
+  },
+  "P258-06": {
+    "state": "Study",
+    "path": "cad/discs/README.md",
+    "note": "Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification."
+  },
+  "P258-07": {
+    "state": "Study",
+    "path": "cad/discs/Retainer.step",
+    "note": "Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope."
+  },
+  "P302-16": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "BrowL fixed left eyebrow. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P302-19": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P304-03": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B02 sloped front rubber cap with moulded ridge and mounting sockets. Photo study, placement and dimensions unverified."
+  },
+  "P304-23": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B09 inset standard front valance with rolled lower edge. Photo study, placement and dimensions unverified."
+  },
+  "P305-05": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B01 bowed chrome bumper shell, rolled returns and grille openings. Photo study, placement and dimensions unverified."
+  },
+  "P305-36": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B03L left US rubber over-rider and studs. Photo study, placement and dimensions unverified."
+  },
+  "P305-38": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified."
+  },
   "P321-38": {
     "state": "CAD on file",
     "path": "Stock parts/Mechanical/Trunk Roller Bushing/Trunk roller bearing.step",
@@ -13,5 +78,60 @@
     "state": "Listed externally",
     "path": "Stock parts/Mechanical/Interior/Seats/Driver Seat/readme.md",
     "note": "Right rail in the seat assembly. Listing references this number. No released solid in this checkout."
+  },
+  "P364-63": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B04L left horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified."
+  },
+  "P365-08": {
+    "state": "Study",
+    "path": "cad/fenders/Bumper.step",
+    "note": "B04R right horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified."
+  },
+  "P444-24": {
+    "state": "Study",
+    "path": "cad/master/README.md",
+    "note": "E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow."
+  },
+  "P444-26": {
+    "state": "Study",
+    "path": "cad/master/README.md",
+    "note": "E07R moving lamp cover and L05R carrier. Verify catalog breakdown separately from fixed brow."
+  },
+  "P450-02": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L14L and L14R front signal pans. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-03": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L15L and L15R amber lenses. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-04": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L16L and L16R gaskets. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-20": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L17L left marker base. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-21": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L17R right marker base. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-22": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L18L left marker lens. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P450-23": {
+    "state": "Study",
+    "path": "cad/fenders/FrontSet.step",
+    "note": "L18R right marker lens. Front fender photo study. Mounting and catalog assignment provisional."
   }
 }

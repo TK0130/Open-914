@@ -1,0 +1,47 @@
+{
+  "parts": [
+    {
+      "key": "U01",
+      "group": "Cowl",
+      "row": "P301-08",
+      "name": "Cowl grille and hood seal channel",
+      "size_mm": [
+        183.666,
+        1469.673,
+        46.547
+      ],
+      "volume_mm3": 352743.375
+    },
+    {
+      "key": "U02",
+      "group": "Cowl",
+      "row": "P301-05",
+      "name": "Fresh air trough",
+      "size_mm": [
+        146.171,
+        496.0,
+        104.379
+      ],
+      "volume_mm3": 161193.665
+    },
+    {
+      "key": "U18",
+      "group": "Cowl",
+      "row": "P301-05",
+      "name": "Front bulkhead and cowl lower shelf",
+      "size_mm": [
+        257.412,
+        1228.0,
+        513.0
+      ],
+      "volume_mm3": 725986.197
+    }
+  ],
+  "checks": {
+    "slots": 16,
+    "pitch_mm": 19,
+    "wiper_spacing_mm": 364,
+    "vent_drain_bores_mm": 16,
+    "slope_degrees": 9.024540626222729
+  }
+}

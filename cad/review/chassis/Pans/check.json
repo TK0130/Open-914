@@ -1,0 +1,37 @@
+{
+  "parts": [
+    {
+      "key": "C01",
+      "group": "Pans",
+      "row": "P291-03",
+      "name": "Front cabin pan",
+      "size_mm": [
+        782.0,
+        1228.0,
+        22.0
+      ],
+      "volume_mm3": 916731.552
+    },
+    {
+      "key": "C02",
+      "group": "Pans",
+      "row": "P291-03",
+      "name": "Rear cabin pan",
+      "size_mm": [
+        790.8,
+        1228.0,
+        22.0
+      ],
+      "volume_mm3": 998961.252
+    }
+  ],
+  "checks": {
+    "front_cut_mm": -232,
+    "join_mm": 550,
+    "rear_cut_mm": 1340.7997461928678,
+    "overall_width_mm": 1228,
+    "drain_diameter_mm": 102,
+    "source_front": "91450193923",
+    "source_rear": "91450193924"
+  }
+}

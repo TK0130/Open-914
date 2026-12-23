@@ -1,0 +1,43 @@
+{
+  "parts": [
+    {
+      "key": "G18L",
+      "group": "ScrapersL",
+      "row": "P329-13",
+      "name": "Outer scraper retainer L",
+      "size_mm": [
+        1000.0,
+        12.6,
+        19.0
+      ],
+      "volume_mm3": 45449.728
+    },
+    {
+      "key": "G19L",
+      "group": "ScrapersL",
+      "row": "P329-12",
+      "name": "Outer window scraper L",
+      "size_mm": [
+        569.0,
+        13.284,
+        16.948
+      ],
+      "volume_mm3": 44496.314
+    },
+    {
+      "key": "G20L",
+      "group": "ScrapersL",
+      "row": "P329-15",
+      "name": "Inner belt felt L",
+      "size_mm": [
+        596.0,
+        14.722,
+        20.889
+      ],
+      "volume_mm3": 51550.098
+    }
+  ],
+  "checks": {
+    "retainer_pitch_mm": 138
+  }
+}

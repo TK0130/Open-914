@@ -1,0 +1,41 @@
+{
+  "dimensions_mm": {
+    "nominal_contact": 38,
+    "land": 52,
+    "flange": 58,
+    "width": 8.5
+  },
+  "alternative": true,
+  "catalog_row": "P228-13",
+  "reference": "311 405 641 B / 38 mm study",
+  "parts": [
+    {
+      "key": "Body",
+      "volume_mm3": 4127.223021,
+      "size_mm": [
+        58.0,
+        58.0,
+        8.5
+      ]
+    },
+    {
+      "key": "Case",
+      "volume_mm3": 762.89943,
+      "size_mm": [
+        51.12,
+        51.12,
+        6.55
+      ]
+    },
+    {
+      "key": "SpringEnvelope",
+      "volume_mm3": 129.004099,
+      "size_mm": [
+        42.8,
+        42.8,
+        1.12
+      ]
+    }
+  ],
+  "step_and_native_checked": true
+}

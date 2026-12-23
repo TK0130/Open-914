@@ -1,0 +1,6754 @@
+[
+ {
+  "key": "F01",
+  "native": "F01",
+  "name": "Front pan and raised rack shelf",
+  "group": "Front structure",
+  "row": "P291-04",
+  "number": "914 501 938 11",
+  "color": "#89a5b1",
+  "offset": [
+   -124.8,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F02",
+  "native": "F02",
+  "name": "Spare wheel hold-down bridge",
+  "group": "Front structure",
+  "row": "S24",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   -124.8,
+   0.0,
+   69.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F02N",
+  "native": "F02N",
+  "name": "Captive hex nut",
+  "group": "Front structure",
+  "row": "S24",
+  "number": "",
+  "color": "#d1b388",
+  "offset": [
+   -124.8,
+   0.0,
+   33.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F08R",
+  "native": "F08R",
+  "name": "A-arm front reinforcement R",
+  "group": "Front structure",
+  "row": "P291-10",
+  "number": "914 501 057 00",
+  "color": "#415c69",
+  "offset": [
+   -124.8,
+   -0.0,
+   -43.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F09R",
+  "native": "F09R",
+  "name": "Cross-tube mounting saddle R",
+  "group": "Front structure",
+  "row": "P291-43",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   -124.8,
+   -0.0,
+   -43.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F10R",
+  "native": "F10R",
+  "name": "Cross-tube seat insert R",
+  "group": "Front structure",
+  "row": "P291-06",
+  "number": "914 501 059 00",
+  "color": "#d1b388",
+  "offset": [
+   -124.8,
+   -0.0,
+   -72.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F08L",
+  "native": "F08L",
+  "name": "A-arm front reinforcement L",
+  "group": "Front structure",
+  "row": "P291-10",
+  "number": "914 501 057 00",
+  "color": "#415c69",
+  "offset": [
+   -124.8,
+   -0.0,
+   -43.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F09L",
+  "native": "F09L",
+  "name": "Cross-tube mounting saddle L",
+  "group": "Front structure",
+  "row": "P291-40",
+  "number": "914 501 164 10",
+  "color": "#415c69",
+  "offset": [
+   -124.8,
+   -0.0,
+   -43.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F10L",
+  "native": "F10L",
+  "name": "Cross-tube seat insert L",
+  "group": "Front structure",
+  "row": "P291-06",
+  "number": "914 501 059 00",
+  "color": "#d1b388",
+  "offset": [
+   -124.8,
+   -0.0,
+   -72.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F11",
+  "native": "F11",
+  "name": "Tow lug saddle",
+  "group": "Front structure",
+  "row": "P292-07",
+  "number": "914 501 408 10",
+  "color": "#415c69",
+  "offset": [
+   -124.8,
+   0.0,
+   -76.8
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F12",
+  "native": "F12",
+  "name": "Front towing lug",
+  "group": "Front structure",
+  "row": "P291-13",
+  "number": "914 501 531 10",
+  "color": "#89a5b1",
+  "offset": [
+   -124.8,
+   -0.0,
+   -99.84
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F03",
+  "native": "F03",
+  "name": "Front closing panel",
+  "group": "Front structure",
+  "row": "P297-07",
+  "number": "914 502 031 12",
+  "color": "#89a5b1",
+  "offset": [
+   -235.2,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F04",
+  "native": "F04",
+  "name": "Strut bulkhead and top return",
+  "group": "Front structure",
+  "row": "P297-16",
+  "number": "914 501 051 10",
+  "color": "#89a5b1",
+  "offset": [
+   -124.8,
+   0.0,
+   103.2
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F05R",
+  "native": "F05R",
+  "name": "Front wheelhouse R",
+  "group": "Front structure",
+  "row": "P297-06",
+  "number": "914 501 034 10",
+  "color": "#89a5b1",
+  "offset": [
+   -124.8,
+   91.2,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F06R",
+  "native": "F06R",
+  "name": "Upper strut seat R",
+  "group": "Front structure",
+  "row": "P297-06",
+  "number": "914 501 034 10",
+  "color": "#d1b388",
+  "offset": [
+   -124.8,
+   91.2,
+   64.8
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F07R",
+  "native": "F07R",
+  "name": "Headlamp pocket R",
+  "group": "Front structure",
+  "row": "P297-27",
+  "number": "914 502 042 11",
+  "color": "#b6bfc1",
+  "offset": [
+   -184.79999999999998,
+   91.2,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F05L",
+  "native": "F05L",
+  "name": "Front wheelhouse L",
+  "group": "Front structure",
+  "row": "P297-05",
+  "number": "914 501 033 10",
+  "color": "#89a5b1",
+  "offset": [
+   -124.8,
+   -91.2,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F06L",
+  "native": "F06L",
+  "name": "Upper strut seat L",
+  "group": "Front structure",
+  "row": "P297-05",
+  "number": "914 501 033 10",
+  "color": "#d1b388",
+  "offset": [
+   -124.8,
+   -91.2,
+   64.8
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "F07L",
+  "native": "F07L",
+  "name": "Headlamp pocket L",
+  "group": "Front structure",
+  "row": "P297-24",
+  "number": "914 502 041 11",
+  "color": "#b6bfc1",
+  "offset": [
+   -184.79999999999998,
+   -91.2,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C01",
+  "native": "C01",
+  "name": "Front cabin pan",
+  "group": "Center structure",
+  "row": "P291-03",
+  "number": "914 501 937 11",
+  "color": "#89a5b1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -28.799999999999997
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C02",
+  "native": "C02",
+  "name": "Rear cabin pan",
+  "group": "Center structure",
+  "row": "P291-03",
+  "number": "914 501 937 11",
+  "color": "#b6bfc1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -28.799999999999997
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C03",
+  "native": "C03",
+  "name": "Center tunnel",
+  "group": "Center structure",
+  "row": "P291-14",
+  "number": "914 501 062 13",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   28.799999999999997
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C11",
+  "native": "C11",
+  "name": "Front tunnel access lid",
+  "group": "Center structure",
+  "row": "P292-01",
+  "number": "914 504 025 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   91.2
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C12",
+  "native": "C12",
+  "name": "Rear tunnel access lid",
+  "group": "Center structure",
+  "row": "P291-61",
+  "number": "914 504 912 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   91.2
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C04",
+  "native": "C04",
+  "name": "Seat crossmember",
+  "group": "Center structure",
+  "row": "P291-16",
+  "number": "914 501 109 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   0.0,
+   105.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C13LI",
+  "native": "C13LI",
+  "name": "Seat floor reinforcement L I",
+  "group": "Center structure",
+  "row": "S05",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   -0.0,
+   -0.0,
+   -91.2
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C14LI",
+  "native": "C14LI",
+  "name": "Hinge saddle L I",
+  "group": "Center structure",
+  "row": "S03",
+  "number": "",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   0.0,
+   24.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C15LI",
+  "native": "C15LI",
+  "name": "Hinge fork L I",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   55.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C16LI",
+  "native": "C16LI",
+  "name": "Hinge leaf L I",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   89.28
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C17LI",
+  "native": "C17LI",
+  "name": "Hinge pin L I",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   55.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C13LO",
+  "native": "C13LO",
+  "name": "Seat floor reinforcement L O",
+  "group": "Center structure",
+  "row": "S05",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   -0.0,
+   -0.0,
+   -91.2
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C14LO",
+  "native": "C14LO",
+  "name": "Hinge saddle L O",
+  "group": "Center structure",
+  "row": "S03",
+  "number": "",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   0.0,
+   24.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C15LO",
+  "native": "C15LO",
+  "name": "Hinge fork L O",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   55.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C16LO",
+  "native": "C16LO",
+  "name": "Hinge leaf L O",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   89.28
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C17LO",
+  "native": "C17LO",
+  "name": "Hinge pin L O",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   55.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C13RI",
+  "native": "C13RI",
+  "name": "Seat floor reinforcement R I",
+  "group": "Center structure",
+  "row": "S05",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   -0.0,
+   -0.0,
+   -91.2
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C14RI",
+  "native": "C14RI",
+  "name": "Hinge saddle R I",
+  "group": "Center structure",
+  "row": "S03",
+  "number": "",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   0.0,
+   24.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C15RI",
+  "native": "C15RI",
+  "name": "Hinge fork R I",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   55.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C16RI",
+  "native": "C16RI",
+  "name": "Hinge leaf R I",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   89.28
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C17RI",
+  "native": "C17RI",
+  "name": "Hinge pin R I",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   55.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C13RO",
+  "native": "C13RO",
+  "name": "Seat floor reinforcement R O",
+  "group": "Center structure",
+  "row": "S05",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   -0.0,
+   -0.0,
+   -91.2
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C14RO",
+  "native": "C14RO",
+  "name": "Hinge saddle R O",
+  "group": "Center structure",
+  "row": "S03",
+  "number": "",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   0.0,
+   24.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C15RO",
+  "native": "C15RO",
+  "name": "Hinge fork R O",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   55.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C16RO",
+  "native": "C16RO",
+  "name": "Hinge leaf R O",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   89.28
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C17RO",
+  "native": "C17RO",
+  "name": "Hinge pin R O",
+  "group": "Center structure",
+  "row": "S04",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   55.199999999999996
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C06R",
+  "native": "C06R",
+  "name": "Inner longitudinal R",
+  "group": "Center structure",
+  "row": "P294-11",
+  "number": "914 501 436 12",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   50.4,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C07R",
+  "native": "C07R",
+  "name": "Sill closure R",
+  "group": "Center structure",
+  "row": "P298-38",
+  "number": "914 501 014 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   115.19999999999999,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C10R",
+  "native": "C10R",
+  "name": "Door sill R",
+  "group": "Center structure",
+  "row": "P298-43",
+  "number": "914 501 090 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   134.4,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C08R",
+  "native": "C08R",
+  "name": "Jack receiver tube R",
+  "group": "Center structure",
+  "row": "P299-02",
+  "number": "914 501 153 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   206.4,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C09R",
+  "native": "C09R",
+  "name": "Jack receiver reinforcement R",
+  "group": "Center structure",
+  "row": "P298-62",
+  "number": "914 501 151 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   170.4,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B11R",
+  "native": "B11R",
+  "name": "Outer rocker cover R",
+  "group": "Sills",
+  "row": "P302-24",
+  "number": "914 503 126 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   235.2,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B12R",
+  "native": "B12R",
+  "name": "Jack aperture cap R",
+  "group": "Sills",
+  "row": "P302-25",
+  "number": "914 559 267 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   290.88,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C06L",
+  "native": "C06L",
+  "name": "Inner longitudinal L",
+  "group": "Center structure",
+  "row": "P294-03",
+  "number": "914 501 435 10",
+  "color": "#89a5b1",
+  "offset": [
+   -0.0,
+   -50.4,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C07L",
+  "native": "C07L",
+  "name": "Sill closure L",
+  "group": "Center structure",
+  "row": "P298-36",
+  "number": "914 501 013 10",
+  "color": "#415c69",
+  "offset": [
+   -0.0,
+   -115.19999999999999,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C10L",
+  "native": "C10L",
+  "name": "Door sill L",
+  "group": "Center structure",
+  "row": "P298-40",
+  "number": "914 501 089 10",
+  "color": "#b6bfc1",
+  "offset": [
+   -0.0,
+   -134.4,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C08L",
+  "native": "C08L",
+  "name": "Jack receiver tube L",
+  "group": "Center structure",
+  "row": "P299-02",
+  "number": "914 501 153 10",
+  "color": "#d1b388",
+  "offset": [
+   -0.0,
+   -206.4,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C09L",
+  "native": "C09L",
+  "name": "Jack receiver reinforcement L",
+  "group": "Center structure",
+  "row": "P298-62",
+  "number": "914 501 151 10",
+  "color": "#89a5b1",
+  "offset": [
+   -0.0,
+   -170.4,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B11L",
+  "native": "B11L",
+  "name": "Outer rocker cover L",
+  "group": "Sills",
+  "row": "P302-23",
+  "number": "914 503 125 10",
+  "color": "#b6bfc1",
+  "offset": [
+   -0.0,
+   -235.2,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B12L",
+  "native": "B12L",
+  "name": "Jack aperture cap L",
+  "group": "Sills",
+  "row": "P302-25",
+  "number": "914 559 267 10",
+  "color": "#253843",
+  "offset": [
+   -0.0,
+   -290.88,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "C05",
+  "native": "C05",
+  "name": "Lower engine firewall",
+  "group": "Center structure",
+  "row": "P297-53",
+  "number": "914 501 119 14",
+  "color": "#89a5b1",
+  "offset": [
+   81.6,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R01",
+  "native": "R01",
+  "name": "Upper cabin back panel",
+  "group": "Rear structure",
+  "row": "P297-45",
+  "number": "914 502 011 11",
+  "color": "#b6bfc1",
+  "offset": [
+   91.2,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R09R",
+  "native": "R09R",
+  "name": "Engine carrier seat R",
+  "group": "Rear structure",
+  "row": "P294-30",
+  "number": "914 501 184 10",
+  "color": "#d1b388",
+  "offset": [
+   134.4,
+   0.0,
+   -50.879999999999995
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R10R",
+  "native": "R10R",
+  "name": "Engine sealing shelf R",
+  "group": "Rear structure",
+  "row": "P294-11",
+  "number": "914 501 436 12",
+  "color": "#89a5b1",
+  "offset": [
+   134.4,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R11R",
+  "native": "R11R",
+  "name": "Engine seal channel R",
+  "group": "Rear structure",
+  "row": "P294-42",
+  "number": "914 501 825 10",
+  "color": "#415c69",
+  "offset": [
+   134.4,
+   0.0,
+   24.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R09L",
+  "native": "R09L",
+  "name": "Engine carrier seat L",
+  "group": "Rear structure",
+  "row": "P294-27",
+  "number": "914 501 183 10",
+  "color": "#d1b388",
+  "offset": [
+   134.4,
+   0.0,
+   -50.879999999999995
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R10L",
+  "native": "R10L",
+  "name": "Engine sealing shelf L",
+  "group": "Rear structure",
+  "row": "P294-03",
+  "number": "914 501 435 10",
+  "color": "#89a5b1",
+  "offset": [
+   134.4,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R11L",
+  "native": "R11L",
+  "name": "Engine seal channel L",
+  "group": "Rear structure",
+  "row": "P294-42",
+  "number": "914 501 825 10",
+  "color": "#415c69",
+  "offset": [
+   134.4,
+   0.0,
+   24.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R06R",
+  "native": "R06R",
+  "name": "Rising box section R",
+  "group": "Rear structure",
+  "row": "P294-11",
+  "number": "914 501 436 12",
+  "color": "#89a5b1",
+  "offset": [
+   134.4,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R07R",
+  "native": "R07R",
+  "name": "Inner trailing-arm console R",
+  "group": "Rear structure",
+  "row": "P294-19",
+  "number": "914 501 044 11",
+  "color": "#415c69",
+  "offset": [
+   134.4,
+   -79.2,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R08R",
+  "native": "R08R",
+  "name": "Outer console mounting pad R",
+  "group": "Rear structure",
+  "row": "P294-19",
+  "number": "914 501 044 11",
+  "color": "#d1b388",
+  "offset": [
+   134.4,
+   76.8,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R06L",
+  "native": "R06L",
+  "name": "Rising box section L",
+  "group": "Rear structure",
+  "row": "P294-03",
+  "number": "914 501 435 10",
+  "color": "#89a5b1",
+  "offset": [
+   134.4,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R07L",
+  "native": "R07L",
+  "name": "Inner trailing-arm console L",
+  "group": "Rear structure",
+  "row": "P294-23",
+  "number": "914 501 017 10",
+  "color": "#415c69",
+  "offset": [
+   134.4,
+   79.2,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R08L",
+  "native": "R08L",
+  "name": "Outer console mounting pad L",
+  "group": "Rear structure",
+  "row": "P294-23",
+  "number": "914 501 017 10",
+  "color": "#d1b388",
+  "offset": [
+   134.4,
+   -76.8,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R15",
+  "native": "R15",
+  "name": "Battery pedestal",
+  "group": "Rear structure",
+  "row": "P298-55",
+  "number": "914 501 073 10",
+  "color": "#415c69",
+  "offset": [
+   134.4,
+   0.0,
+   52.8
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R16",
+  "native": "R16",
+  "name": "Battery tray",
+  "group": "Rear structure",
+  "row": "P298-54",
+  "number": "914 501 587 10",
+  "color": "#89a5b1",
+  "offset": [
+   134.4,
+   0.0,
+   95.03999999999999
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R05",
+  "native": "R05",
+  "name": "Underslung heat shield",
+  "group": "Rear structure",
+  "row": "P295-12",
+  "number": "914 501 594 11",
+  "color": "#415c69",
+  "offset": [
+   134.4,
+   0.0,
+   -48.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R12R",
+  "native": "R12R",
+  "name": "Upper shock tower R",
+  "group": "Rear structure",
+  "row": "P295-01",
+  "number": "914 501 078 10",
+  "color": "#d1b388",
+  "offset": [
+   134.4,
+   0.0,
+   136.79999999999998
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R13R",
+  "native": "R13R",
+  "name": "Luggage side wall and gutter R",
+  "group": "Rear structure",
+  "row": "P298-08",
+  "number": "914 501 944 11",
+  "color": "#89a5b1",
+  "offset": [
+   134.4,
+   59.519999999999996,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R14R",
+  "native": "R14R",
+  "name": "Engine bay side closing panel R",
+  "group": "Rear structure",
+  "row": "P298-08",
+  "number": "914 501 944 11",
+  "color": "#b6bfc1",
+  "offset": [
+   134.4,
+   60.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R12L",
+  "native": "R12L",
+  "name": "Upper shock tower L",
+  "group": "Rear structure",
+  "row": "P294-61",
+  "number": "914 501 077 10",
+  "color": "#d1b388",
+  "offset": [
+   134.4,
+   0.0,
+   136.79999999999998
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R13L",
+  "native": "R13L",
+  "name": "Luggage side wall and gutter L",
+  "group": "Rear structure",
+  "row": "P297-60",
+  "number": "914 501 941 11",
+  "color": "#89a5b1",
+  "offset": [
+   134.4,
+   -59.519999999999996,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R14L",
+  "native": "R14L",
+  "name": "Engine bay side closing panel L",
+  "group": "Rear structure",
+  "row": "P297-60",
+  "number": "914 501 941 11",
+  "color": "#b6bfc1",
+  "offset": [
+   134.4,
+   -60.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R04",
+  "native": "R04",
+  "name": "Rear cross panel and lamp apertures",
+  "group": "Rear structure",
+  "row": "P301-09",
+  "number": "914 503 065 11",
+  "color": "#415c69",
+  "offset": [
+   192.0,
+   0.0,
+   89.75999999999999
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R02",
+  "native": "R02",
+  "name": "US rear luggage floor",
+  "group": "Rear structure",
+  "row": "P294-49",
+  "number": "914 507 015 10",
+  "color": "#89a5b1",
+  "offset": [
+   134.4,
+   0.0,
+   89.75999999999999
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R03",
+  "native": "R03",
+  "name": "Forward trunk closing wall",
+  "group": "Rear structure",
+  "row": "P294-49",
+  "number": "914 507 015 10",
+  "color": "#b6bfc1",
+  "offset": [
+   91.2,
+   0.0,
+   89.75999999999999
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R17R",
+  "native": "R17R",
+  "name": "Rear lid hinge cup R",
+  "group": "Rear structure",
+  "row": "P298-29",
+  "number": "914 501 030 10",
+  "color": "#89a5b1",
+  "offset": [
+   134.4,
+   59.519999999999996,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R17NR",
+  "native": "R17NR",
+  "name": "PP312 weld insert R",
+  "group": "Rear structure",
+  "row": "P298-29",
+  "number": "914 501 030 10",
+  "color": "#415c69",
+  "offset": [
+   134.4,
+   71.52,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R18R",
+  "native": "R18R",
+  "name": "Rear lid shoulder bolt R",
+  "group": "Rear structure",
+  "row": "P320-07",
+  "number": "914 512 191 10",
+  "color": "#d1b388",
+  "offset": [
+   134.4,
+   49.44,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R17L",
+  "native": "R17L",
+  "name": "Rear lid hinge cup L",
+  "group": "Rear structure",
+  "row": "P298-29",
+  "number": "914 501 030 10",
+  "color": "#89a5b1",
+  "offset": [
+   134.4,
+   -59.519999999999996,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R17NL",
+  "native": "R17NL",
+  "name": "PP312 weld insert L",
+  "group": "Rear structure",
+  "row": "P298-29",
+  "number": "914 501 030 10",
+  "color": "#415c69",
+  "offset": [
+   134.4,
+   -71.52,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "R18L",
+  "native": "R18L",
+  "name": "Rear lid shoulder bolt L",
+  "group": "Rear structure",
+  "row": "P320-07",
+  "number": "914 512 191 10",
+  "color": "#d1b388",
+  "offset": [
+   134.4,
+   -49.44,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U01",
+  "native": "U01",
+  "name": "Cowl grille and hood seal channel",
+  "group": "Upper structure",
+  "row": "P301-08",
+  "number": "914 503 057 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   0.0,
+   216.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U02",
+  "native": "U02",
+  "name": "Fresh air trough",
+  "group": "Upper structure",
+  "row": "P301-05",
+  "number": "914 501 195 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   177.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U18",
+  "native": "U18",
+  "name": "Front bulkhead and cowl lower shelf",
+  "group": "Upper structure",
+  "row": "P301-05",
+  "number": "914 501 195 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   134.4
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U03",
+  "native": "U03",
+  "name": "Windshield header and inclined A-pillars",
+  "group": "Upper structure",
+  "row": "P301-05",
+  "number": "914 501 195 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   0.0,
+   177.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U04",
+  "native": "U04",
+  "name": "Recessed windshield seating flange",
+  "group": "Upper structure",
+  "row": "P301-05",
+  "number": "914 501 195 10",
+  "color": "#d1b388",
+  "offset": [
+   -35.519999999999996,
+   0.0,
+   234.23999999999998
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U05R",
+  "native": "U05R",
+  "name": "Lower A-pillar and hinge face R",
+  "group": "Upper structure",
+  "row": "P297-37",
+  "number": "914 501 904 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   74.39999999999999,
+   177.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U06R",
+  "native": "U06R",
+  "name": "Cowl corner tie R",
+  "group": "Upper structure",
+  "row": "P297-38",
+  "number": "914 502 425 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   74.39999999999999,
+   218.4
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U11R",
+  "native": "U11R",
+  "name": "Lock pillar and sail foot R",
+  "group": "Upper structure",
+  "row": "P301-20",
+  "number": "914 503 904 11",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   74.39999999999999,
+   177.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U05L",
+  "native": "U05L",
+  "name": "Lower A-pillar and hinge face L",
+  "group": "Upper structure",
+  "row": "P297-36",
+  "number": "914 501 903 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   -74.39999999999999,
+   177.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U06L",
+  "native": "U06L",
+  "name": "Cowl corner tie L",
+  "group": "Upper structure",
+  "row": "P297-38",
+  "number": "914 502 425 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -74.39999999999999,
+   218.4
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U11L",
+  "native": "U11L",
+  "name": "Lock pillar and sail foot L",
+  "group": "Upper structure",
+  "row": "P301-16",
+  "number": "914 503 903 11",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   -74.39999999999999,
+   177.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U14R",
+  "native": "U14R",
+  "name": "Rear wheelhouse crown and arch lip R",
+  "group": "Upper structure",
+  "row": "P298-08",
+  "number": "914 501 944 11",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   182.4,
+   177.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U15R",
+  "native": "U15R",
+  "name": "Rear inner arch cheek and tie flanges R",
+  "group": "Upper structure",
+  "row": "P298-08",
+  "number": "914 501 944 11",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   120.0,
+   177.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U16R",
+  "native": "U16R",
+  "name": "Sail base closing return R",
+  "group": "Upper structure",
+  "row": "P298-08",
+  "number": "914 501 944 11",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   120.0,
+   215.04
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U14L",
+  "native": "U14L",
+  "name": "Rear wheelhouse crown and arch lip L",
+  "group": "Upper structure",
+  "row": "P297-60",
+  "number": "914 501 941 11",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -182.4,
+   177.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U15L",
+  "native": "U15L",
+  "name": "Rear inner arch cheek and tie flanges L",
+  "group": "Upper structure",
+  "row": "P297-60",
+  "number": "914 501 941 11",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   -120.0,
+   177.6
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U16L",
+  "native": "U16L",
+  "name": "Sail base closing return L",
+  "group": "Upper structure",
+  "row": "P297-60",
+  "number": "914 501 941 11",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -120.0,
+   215.04
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U07",
+  "native": "U07",
+  "name": "Targa bar outer crown",
+  "group": "Upper structure",
+  "row": "P301-30",
+  "number": "914 503 603 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   0.0,
+   318.71999999999997
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U08",
+  "native": "U08",
+  "name": "Targa bar inner closing plate",
+  "group": "Upper structure",
+  "row": "P298-21",
+  "number": "914 502 033 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   280.32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U09",
+  "native": "U09",
+  "name": "Rear window inner panel",
+  "group": "Upper structure",
+  "row": "P297-45",
+  "number": "914 502 011 11",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   256.32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U10",
+  "native": "U10",
+  "name": "Rear window seat and return",
+  "group": "Upper structure",
+  "row": "P297-45",
+  "number": "914 502 011 11",
+  "color": "#d1b388",
+  "offset": [
+   43.199999999999996,
+   0.0,
+   256.32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U12R",
+  "native": "U12R",
+  "name": "Outer sail panel R",
+  "group": "Upper structure",
+  "row": "P301-20",
+  "number": "914 503 904 11",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   105.6,
+   256.32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U13R",
+  "native": "U13R",
+  "name": "Ribbed sail reinforcement R",
+  "group": "Upper structure",
+  "row": "P298-18",
+  "number": "914 502 036 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   48.0,
+   256.32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U17R",
+  "native": "U17R",
+  "name": "Upper sail corner tie R",
+  "group": "Upper structure",
+  "row": "P298-27",
+  "number": "914 502 244 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   21.599999999999998,
+   256.32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U12L",
+  "native": "U12L",
+  "name": "Outer sail panel L",
+  "group": "Upper structure",
+  "row": "P301-16",
+  "number": "914 503 903 11",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   -105.6,
+   256.32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U13L",
+  "native": "U13L",
+  "name": "Ribbed sail reinforcement L",
+  "group": "Upper structure",
+  "row": "P298-15",
+  "number": "914 502 035 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -48.0,
+   256.32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "U17L",
+  "native": "U17L",
+  "name": "Upper sail corner tie L",
+  "group": "Upper structure",
+  "row": "P298-25",
+  "number": "914 502 243 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -21.599999999999998,
+   256.32
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E01R",
+  "native": "E01R",
+  "name": "US front fender R",
+  "group": "Exterior",
+  "row": "S26",
+  "number": "",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   635.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E02R",
+  "native": "E02R",
+  "name": "Rear quarter outer panel R",
+  "group": "Exterior",
+  "row": "P301-20",
+  "number": "914 503 904 11",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   640.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E03R",
+  "native": "E03R",
+  "name": "Door skin with folded hems R",
+  "group": "Exterior",
+  "row": "P324-08",
+  "number": "914 531 168 10",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   1120.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E04R",
+  "native": "E04R",
+  "name": "Pierced inner door pressing R",
+  "group": "Exterior",
+  "row": "P324-08",
+  "number": "914 531 168 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   900.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E07R",
+  "native": "E07R",
+  "name": "Pop-up headlamp cover R",
+  "group": "Exterior",
+  "row": "P444-26",
+  "number": "914 750 132 10",
+  "color": "#b93b2e",
+  "offset": [
+   -250.0,
+   230.0,
+   615.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E01L",
+  "native": "E01L",
+  "name": "US front fender L",
+  "group": "Exterior",
+  "row": "S25",
+  "number": "",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   -635.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E02L",
+  "native": "E02L",
+  "name": "Rear quarter outer panel L",
+  "group": "Exterior",
+  "row": "P301-16",
+  "number": "914 503 903 11",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   -640.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E03L",
+  "native": "E03L",
+  "name": "Door skin with folded hems L",
+  "group": "Exterior",
+  "row": "P324-06",
+  "number": "914 531 167 10",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   -1120.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E04L",
+  "native": "E04L",
+  "name": "Pierced inner door pressing L",
+  "group": "Exterior",
+  "row": "P324-06",
+  "number": "914 531 167 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -900.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E07L",
+  "native": "E07L",
+  "name": "Pop-up headlamp cover L",
+  "group": "Exterior",
+  "row": "P444-24",
+  "number": "914 750 131 10",
+  "color": "#b93b2e",
+  "offset": [
+   -250.0,
+   -230.0,
+   615.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E05",
+  "native": "E05",
+  "name": "Front lid outer skin",
+  "group": "Exterior",
+  "row": "P314-03",
+  "number": "914 511 001 10",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   0.0,
+   726.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E06",
+  "native": "E06",
+  "name": "Front lid inner perimeter",
+  "group": "Exterior",
+  "row": "P314-03",
+  "number": "914 511 001 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   530.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E08",
+  "native": "E08",
+  "name": "Rear trunk lid skin",
+  "group": "Exterior",
+  "row": "P320-03",
+  "number": "914 512 001 10",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   0.0,
+   726.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E09",
+  "native": "E09",
+  "name": "Rear lid inner pressing",
+  "group": "Exterior",
+  "row": "P320-03",
+  "number": "914 512 001 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   530.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E10",
+  "native": "E10",
+  "name": "Removable targa panel",
+  "group": "Exterior",
+  "row": "P368-07",
+  "number": "914 563 901 11",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   1170.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E11",
+  "native": "E11",
+  "name": "Roof inner lining",
+  "group": "Exterior",
+  "row": "P368-15",
+  "number": "914 563 321 13",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   974.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E12R",
+  "native": "E12R",
+  "name": "Roof lateral attachment strip R",
+  "group": "Exterior",
+  "row": "P369-06",
+  "number": "914 563 204 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   50.0,
+   1015.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E13R",
+  "native": "E13R",
+  "name": "Roof side seal R",
+  "group": "Exterior",
+  "row": "P369-27",
+  "number": "914 531 186 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   110.0,
+   1015.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E12L",
+  "native": "E12L",
+  "name": "Roof lateral attachment strip L",
+  "group": "Exterior",
+  "row": "P369-02",
+  "number": "914 563 203 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -50.0,
+   1015.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "E13L",
+  "native": "E13L",
+  "name": "Roof side seal L",
+  "group": "Exterior",
+  "row": "P369-25",
+  "number": "914 531 185 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   -110.0,
+   1015.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B01",
+  "native": "B01",
+  "name": "Front bumper, chrome",
+  "group": "Trim and bumpers",
+  "row": "P305-05",
+  "number": "914 505 084 10",
+  "color": "#c2cbd1",
+  "offset": [
+   -740,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B02",
+  "native": "B02",
+  "name": "Front rubber top",
+  "group": "Trim and bumpers",
+  "row": "P304-03",
+  "number": "914 503 023 10",
+  "color": "#272b30",
+  "offset": [
+   -740,
+   0,
+   202
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B09",
+  "native": "B09",
+  "name": "Front valance, standard",
+  "group": "Trim and bumpers",
+  "row": "P304-23",
+  "number": "914 503 121 10",
+  "color": "#2e3338",
+  "offset": [
+   -740,
+   0,
+   -232
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B03R",
+  "native": "B03R",
+  "name": "Front guard R",
+  "group": "Trim and bumpers",
+  "row": "P305-38",
+  "number": "914 505 064 10",
+  "color": "#22272a",
+  "offset": [
+   -1110,
+   105,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B03L",
+  "native": "B03L",
+  "name": "Front guard L",
+  "group": "Trim and bumpers",
+  "row": "P305-36",
+  "number": "914 505 063 10",
+  "color": "#22272a",
+  "offset": [
+   -1110,
+   -105,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B04L",
+  "native": "B04L",
+  "name": "Horn grille L",
+  "group": "Trim and bumpers",
+  "row": "P364-63",
+  "number": "914 559 257 10",
+  "color": "#c4cacf",
+  "offset": [
+   -948,
+   -110,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B04R",
+  "native": "B04R",
+  "name": "Horn grille R",
+  "group": "Trim and bumpers",
+  "row": "P365-08",
+  "number": "914 559 258 10",
+  "color": "#c4cacf",
+  "offset": [
+   -948,
+   110,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B05",
+  "native": "B05",
+  "name": "Rear bumper, chrome",
+  "group": "Trim and bumpers",
+  "row": "P306-04",
+  "number": "914 505 092 10",
+  "color": "#b6bfc1",
+  "offset": [
+   740.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B06",
+  "native": "B06",
+  "name": "Rear rubber top",
+  "group": "Trim and bumpers",
+  "row": "P304-15",
+  "number": "914 503 027 10",
+  "color": "#253843",
+  "offset": [
+   740.0,
+   0.0,
+   100.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B10",
+  "native": "B10",
+  "name": "Rear valance, left exhaust relief",
+  "group": "Trim and bumpers",
+  "row": "P305-49",
+  "number": "914 503 009 10",
+  "color": "#415c69",
+  "offset": [
+   740.0,
+   0.0,
+   -90.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B07R",
+  "native": "B07R",
+  "name": "Rear guard R",
+  "group": "Trim and bumpers",
+  "row": "P306-28",
+  "number": "914 505 086 10",
+  "color": "#253843",
+  "offset": [
+   837.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B07L",
+  "native": "B07L",
+  "name": "Rear guard L",
+  "group": "Trim and bumpers",
+  "row": "P306-27",
+  "number": "914 505 085 10",
+  "color": "#253843",
+  "offset": [
+   837.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B08",
+  "native": "B08",
+  "name": "Tow socket plug",
+  "group": "Trim and bumpers",
+  "row": "P306-15",
+  "number": "PCG 722 107 10",
+  "color": "#253843",
+  "offset": [
+   864.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B14",
+  "native": "B14",
+  "name": "Center engine grille",
+  "group": "Trim and bumpers",
+  "row": "P317-08",
+  "number": "914 504 013 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   875.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B19",
+  "native": "B19",
+  "name": "Rain tray",
+  "group": "Trim and bumpers",
+  "row": "P318-17",
+  "number": "914 512 189 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   390.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B20R",
+  "native": "B20R",
+  "name": "Rain drain funnel R",
+  "group": "Trim and bumpers",
+  "row": "P318-25",
+  "number": "914 559 231 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   0.0,
+   442.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B20L",
+  "native": "B20L",
+  "name": "Rain drain funnel L",
+  "group": "Trim and bumpers",
+  "row": "P318-25",
+  "number": "914 559 231 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   0.0,
+   442.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B13",
+  "native": "B13",
+  "name": "Engine compartment lid",
+  "group": "Trim and bumpers",
+  "row": "P317-03",
+  "number": "914 512 022 10",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   0.0,
+   645.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B15",
+  "native": "B15",
+  "name": "Grille leading edge strip",
+  "group": "Trim and bumpers",
+  "row": "P317-10",
+  "number": "914 504 111 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   0.0,
+   730.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B21R",
+  "native": "B21R",
+  "name": "Lid hinge leaf R",
+  "group": "Trim and bumpers",
+  "row": "P317-59",
+  "number": "914 512 140 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   576.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B21L",
+  "native": "B21L",
+  "name": "Lid hinge leaf L",
+  "group": "Trim and bumpers",
+  "row": "P317-56",
+  "number": "914 512 139 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   576.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G01",
+  "native": "G01",
+  "name": "Clear laminated windshield",
+  "group": "Glass and seals",
+  "row": "P334-27",
+  "number": "914 541 101 10",
+  "color": "#85c1d0",
+  "offset": [
+   -16.8,
+   0.0,
+   609.9
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G02",
+  "native": "G02",
+  "name": "Windshield bonding bead",
+  "group": "Glass and seals",
+  "row": "P334-59",
+  "number": "477 898 011 A",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   0.0,
+   585.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G04",
+  "native": "G04",
+  "name": "Windshield lower reveal",
+  "group": "Glass and seals",
+  "row": "P334-49",
+  "number": "914 541 215 10",
+  "color": "#b6bfc1",
+  "offset": [
+   -42.56,
+   0.0,
+   648.08
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G06",
+  "native": "G06",
+  "name": "Upper reveal joint",
+  "group": "Glass and seals",
+  "row": "P334-58",
+  "number": "914 541 219 11",
+  "color": "#d1b388",
+  "offset": [
+   -68.88000000000001,
+   0.0,
+   687.09
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G03L",
+  "native": "G03L",
+  "name": "Windshield upper reveal L",
+  "group": "Glass and seals",
+  "row": "P334-43",
+  "number": "914 541 213 11",
+  "color": "#b6bfc1",
+  "offset": [
+   -42.56,
+   0.0,
+   648.08
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G05L",
+  "native": "G05L",
+  "name": "Lower reveal joint L",
+  "group": "Glass and seals",
+  "row": "P334-54",
+  "number": "914 541 217 11",
+  "color": "#d1b388",
+  "offset": [
+   -68.88000000000001,
+   0.0,
+   687.09
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G03R",
+  "native": "G03R",
+  "name": "Windshield upper reveal R",
+  "group": "Glass and seals",
+  "row": "P334-47",
+  "number": "914 541 214 11",
+  "color": "#b6bfc1",
+  "offset": [
+   -42.56,
+   0.0,
+   648.08
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G05R",
+  "native": "G05R",
+  "name": "Lower reveal joint R",
+  "group": "Glass and seals",
+  "row": "P334-54",
+  "number": "914 541 217 11",
+  "color": "#d1b388",
+  "offset": [
+   -68.88000000000001,
+   0.0,
+   687.09
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G07",
+  "native": "G07",
+  "name": "Clear rear window",
+  "group": "Glass and seals",
+  "row": "P335-06",
+  "number": "914 545 103 10",
+  "color": "#85c1d0",
+  "offset": [
+   85.0,
+   0.0,
+   555.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G08",
+  "native": "G08",
+  "name": "Backlight bonding bead",
+  "group": "Glass and seals",
+  "row": "P334-62",
+  "number": "",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   0.0,
+   555.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G09L",
+  "native": "G09L",
+  "name": "Rear setting block L",
+  "group": "Glass and seals",
+  "row": "P335-11",
+  "number": "914 541 907 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   495.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G09R",
+  "native": "G09R",
+  "name": "Rear setting block R",
+  "group": "Glass and seals",
+  "row": "P335-11",
+  "number": "914 541 907 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   495.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G39",
+  "native": "G39",
+  "name": "Rear roof seal",
+  "group": "Glass and seals",
+  "row": "P368-57",
+  "number": "",
+  "color": "#253843",
+  "offset": [
+   -90.0,
+   0.0,
+   720.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G43",
+  "native": "G43",
+  "name": "Targa bar covering",
+  "group": "Glass and seals",
+  "row": "P366-13",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   0.0,
+   810.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G44",
+  "native": "G44",
+  "name": "Rear targa bright strip",
+  "group": "Glass and seals",
+  "row": "P364-08",
+  "number": "914 559 103 10",
+  "color": "#b6bfc1",
+  "offset": [
+   82.0,
+   0.0,
+   720.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G38",
+  "native": "G38",
+  "name": "Windshield frame top seal",
+  "group": "Glass and seals",
+  "row": "P368-38",
+  "number": "914 563 039 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   0.0,
+   610.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B17R",
+  "native": "B17R",
+  "name": "Lateral engine grille R",
+  "group": "Trim and bumpers",
+  "row": "P317-18",
+  "number": "914 504 012 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   420.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B17L",
+  "native": "B17L",
+  "name": "Lateral engine grille L",
+  "group": "Trim and bumpers",
+  "row": "P317-16",
+  "number": "914 504 011 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   -420.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B16R",
+  "native": "B16R",
+  "name": "Fixed engine side cover R",
+  "group": "Trim and bumpers",
+  "row": "P302-47",
+  "number": "914 503 044 10",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   275.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B18R",
+  "native": "B18R",
+  "name": "Lateral grille piping R",
+  "group": "Trim and bumpers",
+  "row": "P317-21",
+  "number": "914 504 108 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   275.0,
+   303.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B16L",
+  "native": "B16L",
+  "name": "Fixed engine side cover L",
+  "group": "Trim and bumpers",
+  "row": "P302-50",
+  "number": "914 503 043 10",
+  "color": "#b93b2e",
+  "offset": [
+   0.0,
+   -275.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "B18L",
+  "native": "B18L",
+  "name": "Lateral grille piping L",
+  "group": "Trim and bumpers",
+  "row": "P317-20",
+  "number": "914 504 107 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   -275.0,
+   303.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G21R",
+  "native": "G21R",
+  "name": "Winder mounting bridge R",
+  "group": "Glass and seals",
+  "row": "P329-07",
+  "number": "914 542 044 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   350.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G22R",
+  "native": "G22R",
+  "name": "Pierced toothed sector R",
+  "group": "Glass and seals",
+  "row": "P329-07",
+  "number": "914 542 044 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   430.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G23R",
+  "native": "G23R",
+  "name": "Long lift arm R",
+  "group": "Glass and seals",
+  "row": "P329-07",
+  "number": "914 542 044 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   475.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G24R",
+  "native": "G24R",
+  "name": "Cross arm R",
+  "group": "Glass and seals",
+  "row": "P329-07",
+  "number": "914 542 044 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   524.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G25R",
+  "native": "G25R",
+  "name": "Cross pivot R",
+  "group": "Glass and seals",
+  "row": "P329-07",
+  "number": "914 542 044 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   574.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G26R",
+  "native": "G26R",
+  "name": "Sector pivot R",
+  "group": "Glass and seals",
+  "row": "P329-07",
+  "number": "914 542 044 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   562.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G27R",
+  "native": "G27R",
+  "name": "Crank spindle and drive boss R",
+  "group": "Glass and seals",
+  "row": "P329-07",
+  "number": "914 542 044 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   289.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G28R",
+  "native": "G28R",
+  "name": "Forward sash roller R",
+  "group": "Glass and seals",
+  "row": "P329-07",
+  "number": "914 542 044 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   602.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G29R",
+  "native": "G29R",
+  "name": "Rear sash roller R",
+  "group": "Glass and seals",
+  "row": "P329-07",
+  "number": "914 542 044 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   602.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G30R",
+  "native": "G30R",
+  "name": "Guide roller R",
+  "group": "Glass and seals",
+  "row": "P329-07",
+  "number": "914 542 044 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   602.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G31R",
+  "native": "G31R",
+  "name": "Fixed roller track R",
+  "group": "Glass and seals",
+  "row": "P329-09",
+  "number": "914 542 186 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   666.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G32R",
+  "native": "G32R",
+  "name": "Glass clamp and sash rail R",
+  "group": "Glass and seals",
+  "row": "P335-25",
+  "number": "914 542 040 12",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   666.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G33R",
+  "native": "G33R",
+  "name": "Window crank R",
+  "group": "Glass and seals",
+  "row": "P329-19",
+  "number": "321 837 581",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   209.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G34R",
+  "native": "G34R",
+  "name": "Crank escutcheon R",
+  "group": "Glass and seals",
+  "row": "P329-23",
+  "number": "111 837 595",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   253.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G21L",
+  "native": "G21L",
+  "name": "Winder mounting bridge L",
+  "group": "Glass and seals",
+  "row": "P329-06",
+  "number": "914 542 043 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   -350.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G22L",
+  "native": "G22L",
+  "name": "Pierced toothed sector L",
+  "group": "Glass and seals",
+  "row": "P329-06",
+  "number": "914 542 043 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -430.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G23L",
+  "native": "G23L",
+  "name": "Long lift arm L",
+  "group": "Glass and seals",
+  "row": "P329-06",
+  "number": "914 542 043 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   -475.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G24L",
+  "native": "G24L",
+  "name": "Cross arm L",
+  "group": "Glass and seals",
+  "row": "P329-06",
+  "number": "914 542 043 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -524.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G25L",
+  "native": "G25L",
+  "name": "Cross pivot L",
+  "group": "Glass and seals",
+  "row": "P329-06",
+  "number": "914 542 043 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -574.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G26L",
+  "native": "G26L",
+  "name": "Sector pivot L",
+  "group": "Glass and seals",
+  "row": "P329-06",
+  "number": "914 542 043 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   -562.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G27L",
+  "native": "G27L",
+  "name": "Crank spindle and drive boss L",
+  "group": "Glass and seals",
+  "row": "P329-06",
+  "number": "914 542 043 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -289.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G28L",
+  "native": "G28L",
+  "name": "Forward sash roller L",
+  "group": "Glass and seals",
+  "row": "P329-06",
+  "number": "914 542 043 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -602.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G29L",
+  "native": "G29L",
+  "name": "Rear sash roller L",
+  "group": "Glass and seals",
+  "row": "P329-06",
+  "number": "914 542 043 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -602.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G30L",
+  "native": "G30L",
+  "name": "Guide roller L",
+  "group": "Glass and seals",
+  "row": "P329-06",
+  "number": "914 542 043 10",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -602.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G31L",
+  "native": "G31L",
+  "name": "Fixed roller track L",
+  "group": "Glass and seals",
+  "row": "P329-08",
+  "number": "914 542 185 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -666.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G32L",
+  "native": "G32L",
+  "name": "Glass clamp and sash rail L",
+  "group": "Glass and seals",
+  "row": "P335-17",
+  "number": "914 542 039 12",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   -666.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G33L",
+  "native": "G33L",
+  "name": "Window crank L",
+  "group": "Glass and seals",
+  "row": "P329-19",
+  "number": "321 837 581",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   -209.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G34L",
+  "native": "G34L",
+  "name": "Crank escutcheon L",
+  "group": "Glass and seals",
+  "row": "P329-23",
+  "number": "111 837 595",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -253.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G10R",
+  "native": "G10R",
+  "name": "Fixed triangle R",
+  "group": "Glass and seals",
+  "row": "P334-07",
+  "number": "914 542 024 10",
+  "color": "#90c6d0",
+  "offset": [
+   0.0,
+   756.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G11R",
+  "native": "G11R",
+  "name": "Raised door window R",
+  "group": "Glass and seals",
+  "row": "P335-25",
+  "number": "914 542 040 12",
+  "color": "#7eafc2",
+  "offset": [
+   0.0,
+   700.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G12R",
+  "native": "G12R",
+  "name": "Triangle setting rubber R",
+  "group": "Glass and seals",
+  "row": "P335-16",
+  "number": "914 542 326 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   630.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G13R",
+  "native": "G13R",
+  "name": "Divider end cap R",
+  "group": "Glass and seals",
+  "row": "P334-12",
+  "number": "PCG 542 017 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   700.0,
+   320.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G10L",
+  "native": "G10L",
+  "name": "Fixed triangle L",
+  "group": "Glass and seals",
+  "row": "P334-02",
+  "number": "914 542 023 10",
+  "color": "#90c6d0",
+  "offset": [
+   0.0,
+   -756.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G11L",
+  "native": "G11L",
+  "name": "Raised door window L",
+  "group": "Glass and seals",
+  "row": "P335-17",
+  "number": "914 542 039 12",
+  "color": "#7eafc2",
+  "offset": [
+   0.0,
+   -700.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G12L",
+  "native": "G12L",
+  "name": "Triangle setting rubber L",
+  "group": "Glass and seals",
+  "row": "P335-15",
+  "number": "914 542 325 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   -630.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G13L",
+  "native": "G13L",
+  "name": "Divider end cap L",
+  "group": "Glass and seals",
+  "row": "P334-12",
+  "number": "PCG 542 017 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   -700.0,
+   320.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G14R",
+  "native": "G14R",
+  "name": "Divider guide R",
+  "group": "Glass and seals",
+  "row": "P331-48",
+  "number": "914 542 014 11",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G15R",
+  "native": "G15R",
+  "name": "Front glass run R",
+  "group": "Glass and seals",
+  "row": "P331-54",
+  "number": "914 542 161 12",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   480.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G16R",
+  "native": "G16R",
+  "name": "Rear guide R",
+  "group": "Glass and seals",
+  "row": "P331-52",
+  "number": "914 542 030 12",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G17R",
+  "native": "G17R",
+  "name": "Rear glass run R",
+  "group": "Glass and seals",
+  "row": "P331-56",
+  "number": "914 542 171 14",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   480.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G14L",
+  "native": "G14L",
+  "name": "Divider guide L",
+  "group": "Glass and seals",
+  "row": "P331-46",
+  "number": "914 542 013 11",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G15L",
+  "native": "G15L",
+  "name": "Front glass run L",
+  "group": "Glass and seals",
+  "row": "P331-54",
+  "number": "914 542 161 12",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   -480.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G16L",
+  "native": "G16L",
+  "name": "Rear guide L",
+  "group": "Glass and seals",
+  "row": "P331-50",
+  "number": "914 542 029 12",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G17L",
+  "native": "G17L",
+  "name": "Rear glass run L",
+  "group": "Glass and seals",
+  "row": "P331-56",
+  "number": "914 542 171 14",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   -480.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G18R",
+  "native": "G18R",
+  "name": "Outer scraper retainer R",
+  "group": "Glass and seals",
+  "row": "P329-14",
+  "number": "914 531 959 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   750.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G19R",
+  "native": "G19R",
+  "name": "Outer window scraper R",
+  "group": "Glass and seals",
+  "row": "P329-12",
+  "number": "914 531 957 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   750.0,
+   50.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G20R",
+  "native": "G20R",
+  "name": "Inner belt felt R",
+  "group": "Glass and seals",
+  "row": "P329-15",
+  "number": "914 531 939 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   710.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G18L",
+  "native": "G18L",
+  "name": "Outer scraper retainer L",
+  "group": "Glass and seals",
+  "row": "P329-13",
+  "number": "914 531 958 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -750.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G19L",
+  "native": "G19L",
+  "name": "Outer window scraper L",
+  "group": "Glass and seals",
+  "row": "P329-12",
+  "number": "914 531 957 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   -750.0,
+   50.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G20L",
+  "native": "G20L",
+  "name": "Inner belt felt L",
+  "group": "Glass and seals",
+  "row": "P329-15",
+  "number": "914 531 939 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   -710.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G40R",
+  "native": "G40R",
+  "name": "Textured sail facing R",
+  "group": "Glass and seals",
+  "row": "P366-18",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   660.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G41R",
+  "native": "G41R",
+  "name": "Curved sail moulding R",
+  "group": "Glass and seals",
+  "row": "P364-18",
+  "number": "",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   715.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G42R",
+  "native": "G42R",
+  "name": "Sail base moulding R",
+  "group": "Glass and seals",
+  "row": "P364-51",
+  "number": "",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   660.0,
+   235.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G40L",
+  "native": "G40L",
+  "name": "Textured sail facing L",
+  "group": "Glass and seals",
+  "row": "P366-16",
+  "number": "",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   -660.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G41L",
+  "native": "G41L",
+  "name": "Curved sail moulding L",
+  "group": "Glass and seals",
+  "row": "P364-14",
+  "number": "",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -715.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G42L",
+  "native": "G42L",
+  "name": "Sail base moulding L",
+  "group": "Glass and seals",
+  "row": "P364-49",
+  "number": "",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   -660.0,
+   235.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G35R",
+  "native": "G35R",
+  "name": "Inner door seal R",
+  "group": "Glass and seals",
+  "row": "P326-06",
+  "number": "914 531 822 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   235.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G36R",
+  "native": "G36R",
+  "name": "Outer door perimeter seal R",
+  "group": "Glass and seals",
+  "row": "P326-02",
+  "number": "914 531 814 11",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   320.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G37R",
+  "native": "G37R",
+  "name": "Forward sail seal R",
+  "group": "Glass and seals",
+  "row": "P326-23",
+  "number": "",
+  "color": "#253843",
+  "offset": [
+   73.0,
+   320.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G45R",
+  "native": "G45R",
+  "name": "Windshield pillar seal run R",
+  "group": "Glass and seals",
+  "row": "P368-38",
+  "number": "914 563 039 10",
+  "color": "#253843",
+  "offset": [
+   -73.0,
+   320.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G35L",
+  "native": "G35L",
+  "name": "Inner door seal L",
+  "group": "Glass and seals",
+  "row": "P326-04",
+  "number": "914 531 821 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   -235.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G36L",
+  "native": "G36L",
+  "name": "Outer door perimeter seal L",
+  "group": "Glass and seals",
+  "row": "P325-61",
+  "number": "914 531 813 11",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   -320.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G37L",
+  "native": "G37L",
+  "name": "Forward sail seal L",
+  "group": "Glass and seals",
+  "row": "P326-17",
+  "number": "",
+  "color": "#253843",
+  "offset": [
+   73.0,
+   -320.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "G45L",
+  "native": "G45L",
+  "name": "Windshield pillar seal run L",
+  "group": "Glass and seals",
+  "row": "P368-38",
+  "number": "914 563 039 10",
+  "color": "#253843",
+  "offset": [
+   -73.0,
+   -320.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L01R",
+  "native": "L01R",
+  "name": "US sealed beam R",
+  "group": "Lighting and mirrors",
+  "row": "P444-58",
+  "number": "111 941 261 B",
+  "color": "#c2dee3",
+  "offset": [
+   -337.0,
+   230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L02R",
+  "native": "L02R",
+  "name": "Sealed beam retaining ring R",
+  "group": "Lighting and mirrors",
+  "row": "P445-13",
+  "number": "914 031 107 20",
+  "color": "#b6bfc1",
+  "offset": [
+   -391.0,
+   230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L03R",
+  "native": "L03R",
+  "name": "Pierced aiming bucket R",
+  "group": "Lighting and mirrors",
+  "row": "P444-18",
+  "number": "914 631 012 10",
+  "color": "#89a5b1",
+  "offset": [
+   -250.0,
+   230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L04R",
+  "native": "L04R",
+  "name": "Headlamp surround R",
+  "group": "Lighting and mirrors",
+  "row": "P445-20",
+  "number": "914 750 226 11",
+  "color": "#415c69",
+  "offset": [
+   -452.0,
+   230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L05R",
+  "native": "L05R",
+  "name": "Hinged carrier and cross tube R",
+  "group": "Lighting and mirrors",
+  "row": "P444-26",
+  "number": "914 750 132 10",
+  "color": "#d1b388",
+  "offset": [
+   -146.0,
+   230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L01L",
+  "native": "L01L",
+  "name": "US sealed beam L",
+  "group": "Lighting and mirrors",
+  "row": "P444-58",
+  "number": "111 941 261 B",
+  "color": "#c2dee3",
+  "offset": [
+   -337.0,
+   -230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L02L",
+  "native": "L02L",
+  "name": "Sealed beam retaining ring L",
+  "group": "Lighting and mirrors",
+  "row": "P445-13",
+  "number": "914 031 107 20",
+  "color": "#b6bfc1",
+  "offset": [
+   -391.0,
+   -230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L03L",
+  "native": "L03L",
+  "name": "Pierced aiming bucket L",
+  "group": "Lighting and mirrors",
+  "row": "P444-16",
+  "number": "914 631 011 10",
+  "color": "#89a5b1",
+  "offset": [
+   -250.0,
+   -230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L04L",
+  "native": "L04L",
+  "name": "Headlamp surround L",
+  "group": "Lighting and mirrors",
+  "row": "P445-19",
+  "number": "914 750 225 11",
+  "color": "#415c69",
+  "offset": [
+   -452.0,
+   -230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L05L",
+  "native": "L05L",
+  "name": "Hinged carrier and cross tube L",
+  "group": "Lighting and mirrors",
+  "row": "P444-24",
+  "number": "914 750 131 10",
+  "color": "#d1b388",
+  "offset": [
+   -146.0,
+   -230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L06R",
+  "native": "L06R",
+  "name": "Output crank R",
+  "group": "Lighting and mirrors",
+  "row": "P445-47",
+  "number": "914 624 115 00",
+  "color": "#d1b388",
+  "offset": [
+   -250.0,
+   193.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L07R",
+  "native": "L07R",
+  "name": "Headlight push rod R",
+  "group": "Lighting and mirrors",
+  "row": "P445-32",
+  "number": "914 750 185 11",
+  "color": "#b6bfc1",
+  "offset": [
+   -250.0,
+   277.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L08R",
+  "native": "L08R",
+  "name": "Rod sleeve lower R",
+  "group": "Lighting and mirrors",
+  "row": "P445-33",
+  "number": "914 750 189 10",
+  "color": "#d1b388",
+  "offset": [
+   -250.0,
+   250.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L09R",
+  "native": "L09R",
+  "name": "Rod sleeve upper R",
+  "group": "Lighting and mirrors",
+  "row": "P445-33",
+  "number": "914 750 189 10",
+  "color": "#d1b388",
+  "offset": [
+   -250.0,
+   250.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L10R",
+  "native": "L10R",
+  "name": "Inner hinge bracket R",
+  "group": "Lighting and mirrors",
+  "row": "P444-38",
+  "number": "",
+  "color": "#89a5b1",
+  "offset": [
+   -250.0,
+   230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L11R",
+  "native": "L11R",
+  "name": "Outer hinge bracket R",
+  "group": "Lighting and mirrors",
+  "row": "P444-34",
+  "number": "",
+  "color": "#89a5b1",
+  "offset": [
+   -250.0,
+   298.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L12R",
+  "native": "L12R",
+  "name": "Lift motor and gearbox R",
+  "group": "Lighting and mirrors",
+  "row": "P445-41",
+  "number": "914 624 113 11",
+  "color": "#89a5b1",
+  "offset": [
+   -250.0,
+   123.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L13R",
+  "native": "L13R",
+  "name": "Manual lift knob R",
+  "group": "Lighting and mirrors",
+  "row": "P445-53",
+  "number": "914 624 117 00",
+  "color": "#253843",
+  "offset": [
+   -250.0,
+   230.0,
+   385.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L06L",
+  "native": "L06L",
+  "name": "Output crank L",
+  "group": "Lighting and mirrors",
+  "row": "P445-47",
+  "number": "914 624 115 00",
+  "color": "#d1b388",
+  "offset": [
+   -250.0,
+   -193.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L07L",
+  "native": "L07L",
+  "name": "Headlight push rod L",
+  "group": "Lighting and mirrors",
+  "row": "P445-32",
+  "number": "914 750 185 11",
+  "color": "#b6bfc1",
+  "offset": [
+   -250.0,
+   -277.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L08L",
+  "native": "L08L",
+  "name": "Rod sleeve lower L",
+  "group": "Lighting and mirrors",
+  "row": "P445-33",
+  "number": "914 750 189 10",
+  "color": "#d1b388",
+  "offset": [
+   -250.0,
+   -250.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L09L",
+  "native": "L09L",
+  "name": "Rod sleeve upper L",
+  "group": "Lighting and mirrors",
+  "row": "P445-33",
+  "number": "914 750 189 10",
+  "color": "#d1b388",
+  "offset": [
+   -250.0,
+   -250.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L10L",
+  "native": "L10L",
+  "name": "Inner hinge bracket L",
+  "group": "Lighting and mirrors",
+  "row": "P444-38",
+  "number": "",
+  "color": "#89a5b1",
+  "offset": [
+   -250.0,
+   -230.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L11L",
+  "native": "L11L",
+  "name": "Outer hinge bracket L",
+  "group": "Lighting and mirrors",
+  "row": "P444-34",
+  "number": "",
+  "color": "#89a5b1",
+  "offset": [
+   -250.0,
+   -298.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L12L",
+  "native": "L12L",
+  "name": "Lift motor and gearbox L",
+  "group": "Lighting and mirrors",
+  "row": "P445-44",
+  "number": "914 624 114 11",
+  "color": "#89a5b1",
+  "offset": [
+   -250.0,
+   -123.0,
+   340.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L13L",
+  "native": "L13L",
+  "name": "Manual lift knob L",
+  "group": "Lighting and mirrors",
+  "row": "P445-53",
+  "number": "914 624 117 00",
+  "color": "#253843",
+  "offset": [
+   -250.0,
+   -230.0,
+   385.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L14R",
+  "native": "L14R",
+  "name": "Turn signal reflector pan R",
+  "group": "Lighting and mirrors",
+  "row": "P450-02",
+  "number": "914 631 401 11",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   810.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L15R",
+  "native": "L15R",
+  "name": "Amber turn signal lens R",
+  "group": "Lighting and mirrors",
+  "row": "P450-03",
+  "number": "914 631 934 11",
+  "color": "#e7871f",
+  "offset": [
+   0.0,
+   810.0,
+   330.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L16R",
+  "native": "L16R",
+  "name": "Signal base gasket R",
+  "group": "Lighting and mirrors",
+  "row": "P450-04",
+  "number": "914 631 957 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   810.0,
+   231.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L14L",
+  "native": "L14L",
+  "name": "Turn signal reflector pan L",
+  "group": "Lighting and mirrors",
+  "row": "P450-02",
+  "number": "914 631 401 11",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   -810.0,
+   270.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L15L",
+  "native": "L15L",
+  "name": "Amber turn signal lens L",
+  "group": "Lighting and mirrors",
+  "row": "P450-03",
+  "number": "914 631 934 11",
+  "color": "#e7871f",
+  "offset": [
+   0.0,
+   -810.0,
+   330.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L16L",
+  "native": "L16L",
+  "name": "Signal base gasket L",
+  "group": "Lighting and mirrors",
+  "row": "P450-04",
+  "number": "914 631 957 10",
+  "color": "#253843",
+  "offset": [
+   0.0,
+   -810.0,
+   231.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L17R",
+  "native": "L17R",
+  "name": "Side marker base R",
+  "group": "Lighting and mirrors",
+  "row": "P450-21",
+  "number": "914 631 408 00",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   810.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L18R",
+  "native": "L18R",
+  "name": "Amber side marker lens R",
+  "group": "Lighting and mirrors",
+  "row": "P450-23",
+  "number": "914 631 946 00",
+  "color": "#e7871f",
+  "offset": [
+   0.0,
+   850.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L17L",
+  "native": "L17L",
+  "name": "Side marker base L",
+  "group": "Lighting and mirrors",
+  "row": "P450-20",
+  "number": "914 631 405 00",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -810.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L18L",
+  "native": "L18L",
+  "name": "Amber side marker lens L",
+  "group": "Lighting and mirrors",
+  "row": "P450-22",
+  "number": "",
+  "color": "#e7871f",
+  "offset": [
+   0.0,
+   -850.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L19R",
+  "native": "L19R",
+  "name": "Rear lamp housing and dividers R",
+  "group": "Lighting and mirrors",
+  "row": "P450-32",
+  "number": "914 631 404 14",
+  "color": "#415c69",
+  "offset": [
+   540.0,
+   320.0,
+   200.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L20R",
+  "native": "L20R",
+  "name": "Reverse lens zone R",
+  "group": "Lighting and mirrors",
+  "row": "P450-34",
+  "number": "914 631 940 11",
+  "color": "#c0d6df",
+  "offset": [
+   610.0,
+   320.0,
+   200.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L21R",
+  "native": "L21R",
+  "name": "US wraparound red lens R",
+  "group": "Lighting and mirrors",
+  "row": "P450-34",
+  "number": "914 631 940 11",
+  "color": "#ab3334",
+  "offset": [
+   627.0,
+   320.0,
+   200.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L19L",
+  "native": "L19L",
+  "name": "Rear lamp housing and dividers L",
+  "group": "Lighting and mirrors",
+  "row": "P450-31",
+  "number": "914 631 403 14",
+  "color": "#415c69",
+  "offset": [
+   540.0,
+   -320.0,
+   200.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L20L",
+  "native": "L20L",
+  "name": "Reverse lens zone L",
+  "group": "Lighting and mirrors",
+  "row": "P450-33",
+  "number": "914 631 939 11",
+  "color": "#c0d6df",
+  "offset": [
+   610.0,
+   -320.0,
+   200.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L21L",
+  "native": "L21L",
+  "name": "US wraparound red lens L",
+  "group": "Lighting and mirrors",
+  "row": "P450-33",
+  "number": "914 631 939 11",
+  "color": "#ab3334",
+  "offset": [
+   627.0,
+   -320.0,
+   200.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L22R",
+  "native": "L22R",
+  "name": "Mirror base pad R",
+  "group": "Lighting and mirrors",
+  "row": "P358-37",
+  "number": "914 731 116 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   1290.0,
+   -42.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L23R",
+  "native": "L23R",
+  "name": "Mirror foot and pivot arm R",
+  "group": "Lighting and mirrors",
+  "row": "P358-35",
+  "number": "914 731 040 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   1290.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L24R",
+  "native": "L24R",
+  "name": "Pressed mirror housing R",
+  "group": "Lighting and mirrors",
+  "row": "P358-35",
+  "number": "914 731 040 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   1325.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L25R",
+  "native": "L25R",
+  "name": "Glass retaining lip R",
+  "group": "Lighting and mirrors",
+  "row": "P358-35",
+  "number": "914 731 040 10",
+  "color": "#253843",
+  "offset": [
+   52.0,
+   1325.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L26R",
+  "native": "L26R",
+  "name": "Convex mirror glass R",
+  "group": "Lighting and mirrors",
+  "row": "P358-35",
+  "number": "914 731 040 10",
+  "color": "#b0d6da",
+  "offset": [
+   93.0,
+   1325.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L22L",
+  "native": "L22L",
+  "name": "Mirror base pad L",
+  "group": "Lighting and mirrors",
+  "row": "P358-37",
+  "number": "914 731 116 10",
+  "color": "#415c69",
+  "offset": [
+   0.0,
+   -1290.0,
+   -42.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L23L",
+  "native": "L23L",
+  "name": "Mirror foot and pivot arm L",
+  "group": "Lighting and mirrors",
+  "row": "P358-34",
+  "number": "914 731 039 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -1290.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L24L",
+  "native": "L24L",
+  "name": "Pressed mirror housing L",
+  "group": "Lighting and mirrors",
+  "row": "P358-34",
+  "number": "914 731 039 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   -1325.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L25L",
+  "native": "L25L",
+  "name": "Glass retaining lip L",
+  "group": "Lighting and mirrors",
+  "row": "P358-34",
+  "number": "914 731 039 10",
+  "color": "#253843",
+  "offset": [
+   52.0,
+   -1325.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "L26L",
+  "native": "L26L",
+  "name": "Flat mirror glass L",
+  "group": "Lighting and mirrors",
+  "row": "P358-34",
+  "number": "914 731 039 10",
+  "color": "#b0d6da",
+  "offset": [
+   93.0,
+   -1325.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BrowL",
+  "native": "BrowL",
+  "name": "Fixed headlamp eyebrow L",
+  "group": "Exterior",
+  "row": "P302-16",
+  "number": "914 503 307 10",
+  "color": "#b93b2e",
+  "offset": [
+   -190,
+   -85,
+   115
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BrowR",
+  "native": "BrowR",
+  "name": "Fixed headlamp eyebrow R",
+  "group": "Exterior",
+  "row": "P302-19",
+  "number": "914 503 308 10",
+  "color": "#b93b2e",
+  "offset": [
+   -190,
+   85,
+   115
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "FrontDiscL",
+  "native": "FrontDiscL",
+  "name": "Late front rotor and hub L",
+  "group": "Front brakes",
+  "row": "P254-18",
+  "number": "411 407 075 B",
+  "color": "#8295a3",
+  "offset": [
+   0,
+   -380,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RearDiscL",
+  "native": "RearDiscL",
+  "name": "Rear rotor L",
+  "group": "Rear brakes",
+  "row": "P258-06",
+  "number": "914 352 401 10",
+  "color": "#8295a3",
+  "offset": [
+   0,
+   -380,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RetainerL1",
+  "native": "RetainerL1",
+  "name": "M6 x 12 rear disc screw L",
+  "group": "Rear brakes",
+  "row": "P258-07",
+  "number": "900 013 037 02",
+  "color": "#d3bd8a",
+  "offset": [
+   0,
+   -458,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RetainerL2",
+  "native": "RetainerL2",
+  "name": "M6 x 12 rear disc screw L",
+  "group": "Rear brakes",
+  "row": "P258-07",
+  "number": "900 013 037 02",
+  "color": "#d3bd8a",
+  "offset": [
+   0,
+   -458,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerConeL",
+  "native": "InnerConeL",
+  "name": "Inner bearing Cone L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#98a8b6",
+  "offset": [
+   0,
+   -155,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerCupL",
+  "native": "InnerCupL",
+  "name": "Inner bearing Cup L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#98a8b6",
+  "offset": [
+   0,
+   -285,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerCageL",
+  "native": "InnerCageL",
+  "name": "Inner bearing Cage L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#c3a16c",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller01L",
+  "native": "InnerRoller01L",
+  "name": "Inner bearing Roller01 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller02L",
+  "native": "InnerRoller02L",
+  "name": "Inner bearing Roller02 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller03L",
+  "native": "InnerRoller03L",
+  "name": "Inner bearing Roller03 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller04L",
+  "native": "InnerRoller04L",
+  "name": "Inner bearing Roller04 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller05L",
+  "native": "InnerRoller05L",
+  "name": "Inner bearing Roller05 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller06L",
+  "native": "InnerRoller06L",
+  "name": "Inner bearing Roller06 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller07L",
+  "native": "InnerRoller07L",
+  "name": "Inner bearing Roller07 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller08L",
+  "native": "InnerRoller08L",
+  "name": "Inner bearing Roller08 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller09L",
+  "native": "InnerRoller09L",
+  "name": "Inner bearing Roller09 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller10L",
+  "native": "InnerRoller10L",
+  "name": "Inner bearing Roller10 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller11L",
+  "native": "InnerRoller11L",
+  "name": "Inner bearing Roller11 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller12L",
+  "native": "InnerRoller12L",
+  "name": "Inner bearing Roller12 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller13L",
+  "native": "InnerRoller13L",
+  "name": "Inner bearing Roller13 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller14L",
+  "native": "InnerRoller14L",
+  "name": "Inner bearing Roller14 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller15L",
+  "native": "InnerRoller15L",
+  "name": "Inner bearing Roller15 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller16L",
+  "native": "InnerRoller16L",
+  "name": "Inner bearing Roller16 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller17L",
+  "native": "InnerRoller17L",
+  "name": "Inner bearing Roller17 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller18L",
+  "native": "InnerRoller18L",
+  "name": "Inner bearing Roller18 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller19L",
+  "native": "InnerRoller19L",
+  "name": "Inner bearing Roller19 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller20L",
+  "native": "InnerRoller20L",
+  "name": "Inner bearing Roller20 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller21L",
+  "native": "InnerRoller21L",
+  "name": "Inner bearing Roller21 L",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterConeL",
+  "native": "OuterConeL",
+  "name": "Outer bearing Cone L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#98a8b6",
+  "offset": [
+   0,
+   -605,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterCupL",
+  "native": "OuterCupL",
+  "name": "Outer bearing Cup L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#98a8b6",
+  "offset": [
+   0,
+   -475,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterCageL",
+  "native": "OuterCageL",
+  "name": "Outer bearing Cage L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#c3a16c",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller01L",
+  "native": "OuterRoller01L",
+  "name": "Outer bearing Roller01 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller02L",
+  "native": "OuterRoller02L",
+  "name": "Outer bearing Roller02 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller03L",
+  "native": "OuterRoller03L",
+  "name": "Outer bearing Roller03 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller04L",
+  "native": "OuterRoller04L",
+  "name": "Outer bearing Roller04 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller05L",
+  "native": "OuterRoller05L",
+  "name": "Outer bearing Roller05 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller06L",
+  "native": "OuterRoller06L",
+  "name": "Outer bearing Roller06 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller07L",
+  "native": "OuterRoller07L",
+  "name": "Outer bearing Roller07 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller08L",
+  "native": "OuterRoller08L",
+  "name": "Outer bearing Roller08 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller09L",
+  "native": "OuterRoller09L",
+  "name": "Outer bearing Roller09 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller10L",
+  "native": "OuterRoller10L",
+  "name": "Outer bearing Roller10 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller11L",
+  "native": "OuterRoller11L",
+  "name": "Outer bearing Roller11 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller12L",
+  "native": "OuterRoller12L",
+  "name": "Outer bearing Roller12 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller13L",
+  "native": "OuterRoller13L",
+  "name": "Outer bearing Roller13 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller14L",
+  "native": "OuterRoller14L",
+  "name": "Outer bearing Roller14 L",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   -530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "FrontDiscR",
+  "native": "FrontDiscR",
+  "name": "Late front rotor and hub R",
+  "group": "Front brakes",
+  "row": "P254-18",
+  "number": "411 407 075 B",
+  "color": "#8295a3",
+  "offset": [
+   0,
+   380,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RearDiscR",
+  "native": "RearDiscR",
+  "name": "Rear rotor R",
+  "group": "Rear brakes",
+  "row": "P258-06",
+  "number": "914 352 401 10",
+  "color": "#8295a3",
+  "offset": [
+   0,
+   380,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RetainerR1",
+  "native": "RetainerR1",
+  "name": "M6 x 12 rear disc screw R",
+  "group": "Rear brakes",
+  "row": "P258-07",
+  "number": "900 013 037 02",
+  "color": "#d3bd8a",
+  "offset": [
+   0,
+   458,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RetainerR2",
+  "native": "RetainerR2",
+  "name": "M6 x 12 rear disc screw R",
+  "group": "Rear brakes",
+  "row": "P258-07",
+  "number": "900 013 037 02",
+  "color": "#d3bd8a",
+  "offset": [
+   0,
+   458,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerConeR",
+  "native": "InnerConeR",
+  "name": "Inner bearing Cone R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#98a8b6",
+  "offset": [
+   0,
+   155,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerCupR",
+  "native": "InnerCupR",
+  "name": "Inner bearing Cup R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#98a8b6",
+  "offset": [
+   0,
+   285,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerCageR",
+  "native": "InnerCageR",
+  "name": "Inner bearing Cage R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#c3a16c",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller01R",
+  "native": "InnerRoller01R",
+  "name": "Inner bearing Roller01 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller02R",
+  "native": "InnerRoller02R",
+  "name": "Inner bearing Roller02 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller03R",
+  "native": "InnerRoller03R",
+  "name": "Inner bearing Roller03 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller04R",
+  "native": "InnerRoller04R",
+  "name": "Inner bearing Roller04 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller05R",
+  "native": "InnerRoller05R",
+  "name": "Inner bearing Roller05 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller06R",
+  "native": "InnerRoller06R",
+  "name": "Inner bearing Roller06 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller07R",
+  "native": "InnerRoller07R",
+  "name": "Inner bearing Roller07 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller08R",
+  "native": "InnerRoller08R",
+  "name": "Inner bearing Roller08 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller09R",
+  "native": "InnerRoller09R",
+  "name": "Inner bearing Roller09 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller10R",
+  "native": "InnerRoller10R",
+  "name": "Inner bearing Roller10 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller11R",
+  "native": "InnerRoller11R",
+  "name": "Inner bearing Roller11 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller12R",
+  "native": "InnerRoller12R",
+  "name": "Inner bearing Roller12 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller13R",
+  "native": "InnerRoller13R",
+  "name": "Inner bearing Roller13 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller14R",
+  "native": "InnerRoller14R",
+  "name": "Inner bearing Roller14 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller15R",
+  "native": "InnerRoller15R",
+  "name": "Inner bearing Roller15 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller16R",
+  "native": "InnerRoller16R",
+  "name": "Inner bearing Roller16 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller17R",
+  "native": "InnerRoller17R",
+  "name": "Inner bearing Roller17 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller18R",
+  "native": "InnerRoller18R",
+  "name": "Inner bearing Roller18 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller19R",
+  "native": "InnerRoller19R",
+  "name": "Inner bearing Roller19 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller20R",
+  "native": "InnerRoller20R",
+  "name": "Inner bearing Roller20 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerRoller21R",
+  "native": "InnerRoller21R",
+  "name": "Inner bearing Roller21 R",
+  "group": "Front bearings",
+  "row": "P228-06",
+  "number": "311 405 625 D",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   230,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterConeR",
+  "native": "OuterConeR",
+  "name": "Outer bearing Cone R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#98a8b6",
+  "offset": [
+   0,
+   605,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterCupR",
+  "native": "OuterCupR",
+  "name": "Outer bearing Cup R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#98a8b6",
+  "offset": [
+   0,
+   475,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterCageR",
+  "native": "OuterCageR",
+  "name": "Outer bearing Cage R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#c3a16c",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller01R",
+  "native": "OuterRoller01R",
+  "name": "Outer bearing Roller01 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller02R",
+  "native": "OuterRoller02R",
+  "name": "Outer bearing Roller02 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller03R",
+  "native": "OuterRoller03R",
+  "name": "Outer bearing Roller03 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller04R",
+  "native": "OuterRoller04R",
+  "name": "Outer bearing Roller04 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller05R",
+  "native": "OuterRoller05R",
+  "name": "Outer bearing Roller05 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller06R",
+  "native": "OuterRoller06R",
+  "name": "Outer bearing Roller06 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller07R",
+  "native": "OuterRoller07R",
+  "name": "Outer bearing Roller07 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller08R",
+  "native": "OuterRoller08R",
+  "name": "Outer bearing Roller08 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller09R",
+  "native": "OuterRoller09R",
+  "name": "Outer bearing Roller09 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller10R",
+  "native": "OuterRoller10R",
+  "name": "Outer bearing Roller10 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller11R",
+  "native": "OuterRoller11R",
+  "name": "Outer bearing Roller11 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller12R",
+  "native": "OuterRoller12R",
+  "name": "Outer bearing Roller12 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller13R",
+  "native": "OuterRoller13R",
+  "name": "Outer bearing Roller13 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterRoller14R",
+  "native": "OuterRoller14R",
+  "name": "Outer bearing Roller14 R",
+  "group": "Front bearings",
+  "row": "P228-10",
+  "number": "311 405 645",
+  "color": "#dce4eb",
+  "offset": [
+   0,
+   530,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Seal38BodyL",
+  "native": "Seal38BodyL",
+  "name": "Seal38 Body L",
+  "group": "Seal38 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#38434a",
+  "offset": [
+   0,
+   -110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal38CaseL",
+  "native": "Seal38CaseL",
+  "name": "Seal38 Case L",
+  "group": "Seal38 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#b0bbc2",
+  "offset": [
+   0,
+   -110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal38SpringEnvelopeL",
+  "native": "Seal38SpringEnvelopeL",
+  "name": "Seal38 SpringEnvelope L",
+  "group": "Seal38 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#b0bbc2",
+  "offset": [
+   0,
+   -110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal40BodyL",
+  "native": "Seal40BodyL",
+  "name": "Seal40 Body L",
+  "group": "Seal40 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#38434a",
+  "offset": [
+   0,
+   -110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal40CaseL",
+  "native": "Seal40CaseL",
+  "name": "Seal40 Case L",
+  "group": "Seal40 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#b0bbc2",
+  "offset": [
+   0,
+   -110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal40SpringEnvelopeL",
+  "native": "Seal40SpringEnvelopeL",
+  "name": "Seal40 SpringEnvelope L",
+  "group": "Seal40 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#b0bbc2",
+  "offset": [
+   0,
+   -110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "RearAltL",
+  "native": "RearAltL",
+  "name": "Rear rotor 79.5 mm option L",
+  "group": "Rear height option",
+  "row": "P258-06",
+  "number": "914 352 401 10",
+  "color": "#8295a3",
+  "offset": [
+   0,
+   -380,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal38BodyR",
+  "native": "Seal38BodyR",
+  "name": "Seal38 Body R",
+  "group": "Seal38 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#38434a",
+  "offset": [
+   0,
+   110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal38CaseR",
+  "native": "Seal38CaseR",
+  "name": "Seal38 Case R",
+  "group": "Seal38 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#b0bbc2",
+  "offset": [
+   0,
+   110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal38SpringEnvelopeR",
+  "native": "Seal38SpringEnvelopeR",
+  "name": "Seal38 SpringEnvelope R",
+  "group": "Seal38 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#b0bbc2",
+  "offset": [
+   0,
+   110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal40BodyR",
+  "native": "Seal40BodyR",
+  "name": "Seal40 Body R",
+  "group": "Seal40 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#38434a",
+  "offset": [
+   0,
+   110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal40CaseR",
+  "native": "Seal40CaseR",
+  "name": "Seal40 Case R",
+  "group": "Seal40 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#b0bbc2",
+  "offset": [
+   0,
+   110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Seal40SpringEnvelopeR",
+  "native": "Seal40SpringEnvelopeR",
+  "name": "Seal40 SpringEnvelope R",
+  "group": "Seal40 option",
+  "row": "P228-13",
+  "number": "311 405 641 B",
+  "color": "#b0bbc2",
+  "offset": [
+   0,
+   110,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "RearAltR",
+  "native": "RearAltR",
+  "name": "Rear rotor 79.5 mm option R",
+  "group": "Rear height option",
+  "row": "P258-06",
+  "number": "914 352 401 10",
+  "color": "#8295a3",
+  "offset": [
+   0,
+   380,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinE05",
+  "native": "SkinE05",
+  "name": "Front luggage lid",
+  "group": "Curved skins",
+  "row": "P314-03",
+  "number": "914 511 001 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   0,
+   410
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinE08",
+  "native": "SkinE08",
+  "name": "Rear luggage lid",
+  "group": "Curved skins",
+  "row": "P320-03",
+  "number": "914 512 001 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   0,
+   410
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinB13",
+  "native": "SkinB13",
+  "name": "Engine lid leading skin",
+  "group": "Curved skins",
+  "row": "P317-03",
+  "number": "914 512 022 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   0,
+   410
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinU01",
+  "native": "SkinU01",
+  "name": "Cowl top",
+  "group": "Curved skins",
+  "row": "P301-08",
+  "number": "914 503 057 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   0,
+   410
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinE01R",
+  "native": "SkinE01R",
+  "name": "Front fender R",
+  "group": "Curved skins",
+  "row": "S26",
+  "number": "",
+  "color": "#c63622",
+  "offset": [
+   0,
+   370,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinE01L",
+  "native": "SkinE01L",
+  "name": "Front fender L",
+  "group": "Curved skins",
+  "row": "S25",
+  "number": "",
+  "color": "#c63622",
+  "offset": [
+   0,
+   -370,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinE02R",
+  "native": "SkinE02R",
+  "name": "Rear quarter R",
+  "group": "Curved skins",
+  "row": "P301-20",
+  "number": "914 503 904 11",
+  "color": "#c63622",
+  "offset": [
+   0,
+   370,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinE02L",
+  "native": "SkinE02L",
+  "name": "Rear quarter L",
+  "group": "Curved skins",
+  "row": "P301-16",
+  "number": "914 503 903 11",
+  "color": "#c63622",
+  "offset": [
+   0,
+   -370,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinE03R",
+  "native": "SkinE03R",
+  "name": "Door skin R",
+  "group": "Curved skins",
+  "row": "P324-08",
+  "number": "914 531 168 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   370,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinE03L",
+  "native": "SkinE03L",
+  "name": "Door skin L",
+  "group": "Curved skins",
+  "row": "P324-06",
+  "number": "914 531 167 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   -370,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinE07R",
+  "native": "SkinE07R",
+  "name": "Headlamp cover R",
+  "group": "Curved skins",
+  "row": "P444-26",
+  "number": "914 750 132 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   0,
+   410
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinE07L",
+  "native": "SkinE07L",
+  "name": "Headlamp cover L",
+  "group": "Curved skins",
+  "row": "P444-24",
+  "number": "914 750 131 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   0,
+   410
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinBrowR",
+  "native": "SkinBrowR",
+  "name": "Fixed eyebrow R",
+  "group": "Curved skins",
+  "row": "P302-19",
+  "number": "914 503 308 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   0,
+   410
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinBrowL",
+  "native": "SkinBrowL",
+  "name": "Fixed eyebrow L",
+  "group": "Curved skins",
+  "row": "P302-16",
+  "number": "914 503 307 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   0,
+   410
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinB16R",
+  "native": "SkinB16R",
+  "name": "Deck side cover R",
+  "group": "Curved skins",
+  "row": "P302-47",
+  "number": "914 503 044 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   0,
+   410
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "SkinB16L",
+  "native": "SkinB16L",
+  "name": "Deck side cover L",
+  "group": "Curved skins",
+  "row": "P302-50",
+  "number": "914 503 043 10",
+  "color": "#c63622",
+  "offset": [
+   0,
+   0,
+   410
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "StockRoller",
+  "native": "StockRoller",
+  "name": "Trunk roller bushing",
+  "group": "Stock roller",
+  "row": "P321-38",
+  "number": "914 512 263 11",
+  "color": "#cba056",
+  "offset": [
+   0,
+   0,
+   0
+  ],
+  "base": false,
+  "scan": false
+ },
+ {
+  "key": "Fullseat",
+  "native": "Fullseat",
+  "name": "Driver seat scan",
+  "group": "Seat scans",
+  "row": "S13",
+  "number": "",
+  "color": "#c6956c",
+  "offset": [
+   0,
+   0,
+   0
+  ],
+  "base": false,
+  "scan": true
+ },
+ {
+  "key": "SeatFoam",
+  "native": "SeatFoam",
+  "name": "Seat foam scan",
+  "group": "Seat scans",
+  "row": "S13",
+  "number": "",
+  "color": "#c6956c",
+  "offset": [
+   0,
+   0,
+   0
+  ],
+  "base": false,
+  "scan": true
+ }
+]

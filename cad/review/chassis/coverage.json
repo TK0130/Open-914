@@ -1,0 +1,3942 @@
+[
+  {
+    "key": "C01",
+    "module": "center",
+    "name": "Front cabin pan",
+    "row": "P291-03",
+    "part_number": "914 501 937 11",
+    "state": "Photo study",
+    "groups": [
+      "Pans",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C02",
+    "module": "center",
+    "name": "Rear cabin pan",
+    "row": "P291-03",
+    "part_number": "914 501 937 11",
+    "state": "Photo study",
+    "groups": [
+      "Pans",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C11",
+    "module": "center",
+    "name": "Front tunnel access lid",
+    "row": "P292-01",
+    "part_number": "914 504 025 10",
+    "state": "Catalog inference",
+    "groups": [
+      "Cabin",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C12",
+    "module": "center",
+    "name": "Rear tunnel access lid",
+    "row": "P291-61",
+    "part_number": "914 504 912 10",
+    "state": "Photo study",
+    "groups": [
+      "Cabin",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C03",
+    "module": "center",
+    "name": "Center tunnel",
+    "row": "P291-14",
+    "part_number": "914 501 062 13",
+    "state": "Photo study",
+    "groups": [
+      "Cabin",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C04",
+    "module": "center",
+    "name": "Seat crossmember",
+    "row": "P291-16",
+    "part_number": "914 501 109 10",
+    "state": "Photo study",
+    "groups": [
+      "Cabin",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C05",
+    "module": "center",
+    "name": "Lower engine firewall",
+    "row": "P297-53",
+    "part_number": "914 501 119 14",
+    "state": "Photo study",
+    "groups": [
+      "Firewall",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C06L",
+    "module": "center",
+    "name": "Inner longitudinal L",
+    "row": "P294-03",
+    "part_number": "914 501 435 10",
+    "state": "Photo study",
+    "groups": [
+      "SillsL",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C10L",
+    "module": "center",
+    "name": "Door sill L",
+    "row": "P298-40",
+    "part_number": "914 501 089 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SillsL",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C07L",
+    "module": "center",
+    "name": "Sill closure L",
+    "row": "P298-36",
+    "part_number": "914 501 013 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SillsL",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C08L",
+    "module": "center",
+    "name": "Jack receiver tube L",
+    "row": "P299-02",
+    "part_number": "914 501 153 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SillsL",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C09L",
+    "module": "center",
+    "name": "Jack receiver reinforcement L",
+    "row": "P298-62",
+    "part_number": "914 501 151 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SillsL",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C06R",
+    "module": "center",
+    "name": "Inner longitudinal R",
+    "row": "P294-11",
+    "part_number": "914 501 436 12",
+    "state": "Photo study",
+    "groups": [
+      "SillsR",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C10R",
+    "module": "center",
+    "name": "Door sill R",
+    "row": "P298-43",
+    "part_number": "914 501 090 10",
+    "state": "Photo study",
+    "groups": [
+      "SillsR",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C07R",
+    "module": "center",
+    "name": "Sill closure R",
+    "row": "P298-38",
+    "part_number": "914 501 014 10",
+    "state": "Photo study",
+    "groups": [
+      "SillsR",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C08R",
+    "module": "center",
+    "name": "Jack receiver tube R",
+    "row": "P299-02",
+    "part_number": "914 501 153 10",
+    "state": "Photo study",
+    "groups": [
+      "Jack",
+      "SillsR",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C09R",
+    "module": "center",
+    "name": "Jack receiver reinforcement R",
+    "row": "P298-62",
+    "part_number": "914 501 151 10",
+    "state": "Photo study",
+    "groups": [
+      "Jack",
+      "SillsR",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C13LI",
+    "module": "center",
+    "name": "Seat floor reinforcement L I",
+    "row": "S05",
+    "part_number": "PP341",
+    "state": "Photo study",
+    "groups": [
+      "Seat",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C14LI",
+    "module": "center",
+    "name": "Hinge saddle L I",
+    "row": "S03",
+    "part_number": "PP313",
+    "state": "Photo study",
+    "groups": [
+      "Seat",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C15LI",
+    "module": "center",
+    "name": "Hinge fork L I",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Photo study",
+    "groups": [
+      "Seat",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C16LI",
+    "module": "center",
+    "name": "Hinge leaf L I",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Photo study",
+    "groups": [
+      "Seat",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C17LI",
+    "module": "center",
+    "name": "Hinge pin L I",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Photo study",
+    "groups": [
+      "Seat",
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C13LO",
+    "module": "center",
+    "name": "Seat floor reinforcement L O",
+    "row": "S05",
+    "part_number": "PP341",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C14LO",
+    "module": "center",
+    "name": "Hinge saddle L O",
+    "row": "S03",
+    "part_number": "PP313",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C15LO",
+    "module": "center",
+    "name": "Hinge fork L O",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C16LO",
+    "module": "center",
+    "name": "Hinge leaf L O",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C17LO",
+    "module": "center",
+    "name": "Hinge pin L O",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C13RI",
+    "module": "center",
+    "name": "Seat floor reinforcement R I",
+    "row": "S05",
+    "part_number": "PP341",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C14RI",
+    "module": "center",
+    "name": "Hinge saddle R I",
+    "row": "S03",
+    "part_number": "PP313",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C15RI",
+    "module": "center",
+    "name": "Hinge fork R I",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C16RI",
+    "module": "center",
+    "name": "Hinge leaf R I",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C17RI",
+    "module": "center",
+    "name": "Hinge pin R I",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C13RO",
+    "module": "center",
+    "name": "Seat floor reinforcement R O",
+    "row": "S05",
+    "part_number": "PP341",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C14RO",
+    "module": "center",
+    "name": "Hinge saddle R O",
+    "row": "S03",
+    "part_number": "PP313",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C15RO",
+    "module": "center",
+    "name": "Hinge fork R O",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C16RO",
+    "module": "center",
+    "name": "Hinge leaf R O",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "C17RO",
+    "module": "center",
+    "name": "Hinge pin R O",
+    "row": "S04",
+    "part_number": "PP347",
+    "state": "Repeated or handed",
+    "groups": [
+      "Tub",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F01",
+    "module": "front",
+    "name": "Front pan and raised rack shelf",
+    "row": "P291-04",
+    "part_number": "914 501 938 11",
+    "state": "Photo study",
+    "groups": [
+      "Nose",
+      "Front",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F02",
+    "module": "front",
+    "name": "Spare wheel hold-down bridge",
+    "row": "S24",
+    "part_number": "PP337H",
+    "state": "Photo study",
+    "groups": [
+      "Spare",
+      "Nose",
+      "Front",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F11",
+    "module": "front",
+    "name": "Tow lug saddle",
+    "row": "P292-07",
+    "part_number": "914 501 408 10",
+    "state": "Catalog inference",
+    "groups": [
+      "TowMount",
+      "Front",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F12",
+    "module": "front",
+    "name": "Front towing lug",
+    "row": "P291-13",
+    "part_number": "914 501 531 10",
+    "state": "Photo study",
+    "groups": [
+      "Tow",
+      "TowMount",
+      "Front",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F03",
+    "module": "front",
+    "name": "Front closing panel",
+    "row": "P297-07",
+    "part_number": "914 502 031 12",
+    "state": "Photo study",
+    "groups": [
+      "Closing",
+      "Front",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F04",
+    "module": "front",
+    "name": "Strut bulkhead and top return",
+    "row": "P297-16",
+    "part_number": "914 501 051 10",
+    "state": "Photo study",
+    "groups": [
+      "Divider",
+      "Front",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F05L",
+    "module": "front",
+    "name": "Front wheelhouse L",
+    "row": "P297-05",
+    "part_number": "914 501 033 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "ArchL",
+      "Front",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F06L",
+    "module": "front",
+    "name": "Upper strut seat L",
+    "row": "P297-05",
+    "part_number": "914 501 033 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "ArchL",
+      "Front",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F07L",
+    "module": "front",
+    "name": "Headlamp pocket L",
+    "row": "P297-24",
+    "part_number": "914 502 041 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "ArchL",
+      "Front",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F08L",
+    "module": "front",
+    "name": "A-arm front reinforcement L",
+    "row": "P291-10",
+    "part_number": "914 501 057 00",
+    "state": "Repeated or handed",
+    "groups": [
+      "Nose",
+      "Front",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F09L",
+    "module": "front",
+    "name": "Cross-tube mounting saddle L",
+    "row": "P291-40",
+    "part_number": "914 501 164 10",
+    "state": "Photo study",
+    "groups": [
+      "Cross",
+      "Nose",
+      "Front",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F10L",
+    "module": "front",
+    "name": "Cross-tube seat insert L",
+    "row": "P291-06",
+    "part_number": "914 501 059 00",
+    "state": "Photo study",
+    "groups": [
+      "Cross",
+      "Nose",
+      "Front",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F05R",
+    "module": "front",
+    "name": "Front wheelhouse R",
+    "row": "P297-06",
+    "part_number": "914 501 034 10",
+    "state": "Photo study",
+    "groups": [
+      "ArchR",
+      "Front",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F06R",
+    "module": "front",
+    "name": "Upper strut seat R",
+    "row": "P297-06",
+    "part_number": "914 501 034 10",
+    "state": "Photo study",
+    "groups": [
+      "ArchR",
+      "Front",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F07R",
+    "module": "front",
+    "name": "Headlamp pocket R",
+    "row": "P297-27",
+    "part_number": "914 502 042 11",
+    "state": "Photo study",
+    "groups": [
+      "ArchR",
+      "Front",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F08R",
+    "module": "front",
+    "name": "A-arm front reinforcement R",
+    "row": "P291-10",
+    "part_number": "914 501 057 00",
+    "state": "Photo study",
+    "groups": [
+      "Arm",
+      "Nose",
+      "Front",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F09R",
+    "module": "front",
+    "name": "Cross-tube mounting saddle R",
+    "row": "P291-43",
+    "part_number": "",
+    "state": "Repeated or handed",
+    "groups": [
+      "Nose",
+      "Front",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "F10R",
+    "module": "front",
+    "name": "Cross-tube seat insert R",
+    "row": "P291-06",
+    "part_number": "914 501 059 00",
+    "state": "Repeated or handed",
+    "groups": [
+      "Nose",
+      "Front",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R01",
+    "module": "rear",
+    "name": "Upper cabin back panel",
+    "row": "P297-45",
+    "part_number": "914 502 011 11",
+    "state": "Photo study",
+    "groups": [
+      "Engine",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R02",
+    "module": "rear",
+    "name": "US rear luggage floor",
+    "row": "P294-49",
+    "part_number": "914 507 015 10",
+    "state": "Photo study",
+    "groups": [
+      "Luggage",
+      "Trunk",
+      "RearModule",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R03",
+    "module": "rear",
+    "name": "Forward trunk closing wall",
+    "row": "P294-49",
+    "part_number": "914 507 015 10",
+    "state": "Photo study",
+    "groups": [
+      "Luggage",
+      "Trunk",
+      "RearModule",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R04",
+    "module": "rear",
+    "name": "Rear cross panel and lamp apertures",
+    "row": "P301-09",
+    "part_number": "914 503 065 11",
+    "state": "Photo study",
+    "groups": [
+      "Trunk",
+      "RearModule",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R05",
+    "module": "rear",
+    "name": "Underslung heat shield",
+    "row": "P295-12",
+    "part_number": "914 501 594 11",
+    "state": "Catalog inference",
+    "groups": [
+      "RearSides",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R06L",
+    "module": "rear",
+    "name": "Rising box section L",
+    "row": "P294-03",
+    "part_number": "914 501 435 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RailL",
+      "RearModule",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R07L",
+    "module": "rear",
+    "name": "Inner trailing-arm console L",
+    "row": "P294-23",
+    "part_number": "914 501 017 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "ConsoleL",
+      "RailL",
+      "RearModule",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R08L",
+    "module": "rear",
+    "name": "Outer console mounting pad L",
+    "row": "P294-23",
+    "part_number": "914 501 017 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "ConsoleL",
+      "RailL",
+      "RearModule",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R09L",
+    "module": "rear",
+    "name": "Engine carrier seat L",
+    "row": "P294-27",
+    "part_number": "914 501 183 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Engine",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R10L",
+    "module": "rear",
+    "name": "Engine sealing shelf L",
+    "row": "P294-03",
+    "part_number": "914 501 435 10",
+    "state": "Photo study",
+    "groups": [
+      "Engine",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R11L",
+    "module": "rear",
+    "name": "Engine seal channel L",
+    "row": "P294-42",
+    "part_number": "914 501 825 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Engine",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R12L",
+    "module": "rear",
+    "name": "Upper shock tower L",
+    "row": "P294-61",
+    "part_number": "914 501 077 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RearSides",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R13L",
+    "module": "rear",
+    "name": "Luggage side wall and gutter L",
+    "row": "P297-60",
+    "part_number": "914 501 941 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "RearSides",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R17L",
+    "module": "rear",
+    "name": "Rear lid hinge cup L",
+    "row": "P298-29",
+    "part_number": "914 501 030 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Pivots",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R18L",
+    "module": "rear",
+    "name": "Rear lid shoulder bolt L",
+    "row": "P320-07",
+    "part_number": "914 512 191 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Pivots",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R14L",
+    "module": "rear",
+    "name": "Engine bay side closing panel L",
+    "row": "P297-60",
+    "part_number": "914 501 941 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "RearSides",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R06R",
+    "module": "rear",
+    "name": "Rising box section R",
+    "row": "P294-11",
+    "part_number": "914 501 436 12",
+    "state": "Photo study",
+    "groups": [
+      "RailR",
+      "RearModule",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R07R",
+    "module": "rear",
+    "name": "Inner trailing-arm console R",
+    "row": "P294-19",
+    "part_number": "914 501 044 11",
+    "state": "Photo study",
+    "groups": [
+      "ConsoleR",
+      "RailR",
+      "RearModule",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R08R",
+    "module": "rear",
+    "name": "Outer console mounting pad R",
+    "row": "P294-19",
+    "part_number": "914 501 044 11",
+    "state": "Photo study",
+    "groups": [
+      "ConsoleR",
+      "RailR",
+      "RearModule",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R09R",
+    "module": "rear",
+    "name": "Engine carrier seat R",
+    "row": "P294-30",
+    "part_number": "914 501 184 10",
+    "state": "Photo study",
+    "groups": [
+      "Engine",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R10R",
+    "module": "rear",
+    "name": "Engine sealing shelf R",
+    "row": "P294-11",
+    "part_number": "914 501 436 12",
+    "state": "Photo study",
+    "groups": [
+      "Engine",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R11R",
+    "module": "rear",
+    "name": "Engine seal channel R",
+    "row": "P294-42",
+    "part_number": "914 501 825 10",
+    "state": "Photo study",
+    "groups": [
+      "Engine",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R12R",
+    "module": "rear",
+    "name": "Upper shock tower R",
+    "row": "P295-01",
+    "part_number": "914 501 078 10",
+    "state": "Photo study",
+    "groups": [
+      "RearSides",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R13R",
+    "module": "rear",
+    "name": "Luggage side wall and gutter R",
+    "row": "P298-08",
+    "part_number": "914 501 944 11",
+    "state": "Photo study",
+    "groups": [
+      "RearSides",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R17R",
+    "module": "rear",
+    "name": "Rear lid hinge cup R",
+    "row": "P298-29",
+    "part_number": "914 501 030 10",
+    "state": "Photo study",
+    "groups": [
+      "Pivot",
+      "Pivots",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R18R",
+    "module": "rear",
+    "name": "Rear lid shoulder bolt R",
+    "row": "P320-07",
+    "part_number": "914 512 191 10",
+    "state": "Photo study",
+    "groups": [
+      "Pivot",
+      "Pivots",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R14R",
+    "module": "rear",
+    "name": "Engine bay side closing panel R",
+    "row": "P298-08",
+    "part_number": "914 501 944 11",
+    "state": "Photo study",
+    "groups": [
+      "RearSides",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R15",
+    "module": "rear",
+    "name": "Battery pedestal",
+    "row": "P298-55",
+    "part_number": "914 501 073 10",
+    "state": "Prior review",
+    "groups": [
+      "Battery",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "R16",
+    "module": "rear",
+    "name": "Battery tray",
+    "row": "P298-54",
+    "part_number": "914 501 587 10",
+    "state": "Photo study",
+    "groups": [
+      "Tray",
+      "Battery",
+      "RearModule",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U01",
+    "module": "upper",
+    "name": "Cowl grille and hood seal channel",
+    "row": "P301-08",
+    "part_number": "914 503 057 10",
+    "state": "Photo study",
+    "groups": [
+      "Cowl",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U02",
+    "module": "upper",
+    "name": "Fresh air trough",
+    "row": "P301-05",
+    "part_number": "914 501 195 10",
+    "state": "Interface study",
+    "groups": [
+      "Cowl",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U03",
+    "module": "upper",
+    "name": "Windshield header and inclined A-pillars",
+    "row": "P301-05",
+    "part_number": "914 501 195 10",
+    "state": "Photo study",
+    "groups": [
+      "Screen",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U04",
+    "module": "upper",
+    "name": "Recessed windshield seating flange",
+    "row": "P301-05",
+    "part_number": "914 501 195 10",
+    "state": "Photo study",
+    "groups": [
+      "Screen",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U05L",
+    "module": "upper",
+    "name": "Lower A-pillar and hinge face L",
+    "row": "P297-36",
+    "part_number": "914 501 903 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "PostsL",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U05R",
+    "module": "upper",
+    "name": "Lower A-pillar and hinge face R",
+    "row": "P297-37",
+    "part_number": "914 501 904 10",
+    "state": "Photo study",
+    "groups": [
+      "PostsR",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U06L",
+    "module": "upper",
+    "name": "Cowl corner tie L",
+    "row": "P297-38",
+    "part_number": "914 502 425 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "PostsL",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U06R",
+    "module": "upper",
+    "name": "Cowl corner tie R",
+    "row": "P297-38",
+    "part_number": "914 502 425 10",
+    "state": "Photo study",
+    "groups": [
+      "PostsR",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U18",
+    "module": "upper",
+    "name": "Front bulkhead and cowl lower shelf",
+    "row": "P301-05",
+    "part_number": "914 501 195 10",
+    "state": "Interface study",
+    "groups": [
+      "Cowl",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U07",
+    "module": "upper",
+    "name": "Targa bar outer crown",
+    "row": "P301-30",
+    "part_number": "914 503 603 10",
+    "state": "Photo study",
+    "groups": [
+      "Targa",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U08",
+    "module": "upper",
+    "name": "Targa bar inner closing plate",
+    "row": "P298-21",
+    "part_number": "914 502 033 10",
+    "state": "Photo study",
+    "groups": [
+      "Targa",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U09",
+    "module": "upper",
+    "name": "Rear window inner panel",
+    "row": "P297-45",
+    "part_number": "914 502 011 11",
+    "state": "Photo study",
+    "groups": [
+      "Targa",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U10",
+    "module": "upper",
+    "name": "Rear window seat and return",
+    "row": "P297-45",
+    "part_number": "914 502 011 11",
+    "state": "Photo study",
+    "groups": [
+      "Targa",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U11L",
+    "module": "upper",
+    "name": "Lock pillar and sail foot L",
+    "row": "P301-16",
+    "part_number": "914 503 903 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "PostsL",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U11R",
+    "module": "upper",
+    "name": "Lock pillar and sail foot R",
+    "row": "P301-20",
+    "part_number": "914 503 904 11",
+    "state": "Photo study",
+    "groups": [
+      "PostsR",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U12L",
+    "module": "upper",
+    "name": "Outer sail panel L",
+    "row": "P301-16",
+    "part_number": "914 503 903 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "Targa",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U12R",
+    "module": "upper",
+    "name": "Outer sail panel R",
+    "row": "P301-20",
+    "part_number": "914 503 904 11",
+    "state": "Photo study",
+    "groups": [
+      "Targa",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U13L",
+    "module": "upper",
+    "name": "Ribbed sail reinforcement L",
+    "row": "P298-15",
+    "part_number": "914 502 035 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Targa",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U13R",
+    "module": "upper",
+    "name": "Ribbed sail reinforcement R",
+    "row": "P298-18",
+    "part_number": "914 502 036 10",
+    "state": "Interface study",
+    "groups": [
+      "Targa",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U17L",
+    "module": "upper",
+    "name": "Upper sail corner tie L",
+    "row": "P298-25",
+    "part_number": "914 502 243 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Targa",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U17R",
+    "module": "upper",
+    "name": "Upper sail corner tie R",
+    "row": "P298-27",
+    "part_number": "914 502 244 10",
+    "state": "Interface study",
+    "groups": [
+      "Targa",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U14L",
+    "module": "upper",
+    "name": "Rear wheelhouse crown and arch lip L",
+    "row": "P297-60",
+    "part_number": "914 501 941 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "WheelhouseL",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U14R",
+    "module": "upper",
+    "name": "Rear wheelhouse crown and arch lip R",
+    "row": "P298-08",
+    "part_number": "914 501 944 11",
+    "state": "Photo study",
+    "groups": [
+      "WheelhouseR",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U15L",
+    "module": "upper",
+    "name": "Rear inner arch cheek and tie flanges L",
+    "row": "P297-60",
+    "part_number": "914 501 941 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "WheelhouseL",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U15R",
+    "module": "upper",
+    "name": "Rear inner arch cheek and tie flanges R",
+    "row": "P298-08",
+    "part_number": "914 501 944 11",
+    "state": "Photo study",
+    "groups": [
+      "WheelhouseR",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U16L",
+    "module": "upper",
+    "name": "Sail base closing return L",
+    "row": "P297-60",
+    "part_number": "914 501 941 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "WheelhouseL",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "U16R",
+    "module": "upper",
+    "name": "Sail base closing return R",
+    "row": "P298-08",
+    "part_number": "914 501 944 11",
+    "state": "Photo study",
+    "groups": [
+      "WheelhouseR",
+      "Upper",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E01L",
+    "module": "exterior",
+    "name": "US front fender L",
+    "row": "S25",
+    "part_number": "PET 801-20 item 6 and 1974 photos",
+    "state": "Repeated or handed",
+    "groups": [
+      "FenderL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E01R",
+    "module": "exterior",
+    "name": "US front fender R",
+    "row": "S26",
+    "part_number": "PET 801-20 item 6 and 1974 photos",
+    "state": "Photo study",
+    "groups": [
+      "FenderR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E02L",
+    "module": "exterior",
+    "name": "Rear quarter outer panel L",
+    "row": "P301-16",
+    "part_number": "914 503 903 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "QuarterL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E02R",
+    "module": "exterior",
+    "name": "Rear quarter outer panel R",
+    "row": "P301-20",
+    "part_number": "914 503 904 11",
+    "state": "Photo study",
+    "groups": [
+      "QuarterR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E03L",
+    "module": "exterior",
+    "name": "Door skin with folded hems L",
+    "row": "P324-06",
+    "part_number": "914 531 167 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "DoorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E03R",
+    "module": "exterior",
+    "name": "Door skin with folded hems R",
+    "row": "P324-08",
+    "part_number": "914 531 168 10",
+    "state": "Photo study",
+    "groups": [
+      "DoorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E04L",
+    "module": "exterior",
+    "name": "Pierced inner door pressing L",
+    "row": "P324-06",
+    "part_number": "914 531 167 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "DoorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E04R",
+    "module": "exterior",
+    "name": "Pierced inner door pressing R",
+    "row": "P324-08",
+    "part_number": "914 531 168 10",
+    "state": "Photo study",
+    "groups": [
+      "DoorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E05",
+    "module": "exterior",
+    "name": "Front lid outer skin",
+    "row": "P314-03",
+    "part_number": "914 511 001 10",
+    "state": "Photo study",
+    "groups": [
+      "Hood",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E06",
+    "module": "exterior",
+    "name": "Front lid inner perimeter",
+    "row": "P314-03",
+    "part_number": "914 511 001 10",
+    "state": "Photo study",
+    "groups": [
+      "Hood",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E07L",
+    "module": "exterior",
+    "name": "Pop-up headlamp cover L",
+    "row": "P302-16",
+    "part_number": "914 503 307 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "CoverL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E07R",
+    "module": "exterior",
+    "name": "Pop-up headlamp cover R",
+    "row": "P302-19",
+    "part_number": "914 503 308 10",
+    "state": "Interface study",
+    "groups": [
+      "CoverR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E08",
+    "module": "exterior",
+    "name": "Rear trunk lid skin",
+    "row": "P320-03",
+    "part_number": "914 512 001 10",
+    "state": "Photo study",
+    "groups": [
+      "Deck",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E09",
+    "module": "exterior",
+    "name": "Rear lid inner pressing",
+    "row": "P320-03",
+    "part_number": "914 512 001 10",
+    "state": "Photo study",
+    "groups": [
+      "Deck",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E10",
+    "module": "exterior",
+    "name": "Removable targa panel",
+    "row": "P368-07",
+    "part_number": "914 563 901 11",
+    "state": "Photo study",
+    "groups": [
+      "Roof",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E11",
+    "module": "exterior",
+    "name": "Roof inner lining",
+    "row": "P368-15",
+    "part_number": "914 563 321 13",
+    "state": "Photo study",
+    "groups": [
+      "Roof",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E12L",
+    "module": "exterior",
+    "name": "Roof lateral attachment strip L",
+    "row": "P369-02",
+    "part_number": "914 563 203 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Roof",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E12R",
+    "module": "exterior",
+    "name": "Roof lateral attachment strip R",
+    "row": "P369-06",
+    "part_number": "914 563 204 10",
+    "state": "Photo study",
+    "groups": [
+      "Roof",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E13L",
+    "module": "exterior",
+    "name": "Roof side seal L",
+    "row": "P369-25",
+    "part_number": "914 531 185 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Roof",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "E13R",
+    "module": "exterior",
+    "name": "Roof side seal R",
+    "row": "P369-27",
+    "part_number": "914 531 186 10",
+    "state": "Photo study",
+    "groups": [
+      "Roof",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B01",
+    "module": "trim",
+    "name": "Front bumper, chrome",
+    "row": "P305-05",
+    "part_number": "914 505 084 10",
+    "state": "Photo study",
+    "groups": [
+      "Bumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B02",
+    "module": "trim",
+    "name": "Front rubber top",
+    "row": "P304-03",
+    "part_number": "914 503 023 10",
+    "state": "Photo study",
+    "groups": [
+      "Bumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B03L",
+    "module": "trim",
+    "name": "Front guard L",
+    "row": "P305-36",
+    "part_number": "914 505 063 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Bumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B03R",
+    "module": "trim",
+    "name": "Front guard R",
+    "row": "P305-38",
+    "part_number": "914 505 064 10",
+    "state": "Photo study",
+    "groups": [
+      "Bumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B04L",
+    "module": "trim",
+    "name": "Horn grille L",
+    "row": "P364-63",
+    "part_number": "914 559 257 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Bumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B04R",
+    "module": "trim",
+    "name": "Horn grille R",
+    "row": "P365-08",
+    "part_number": "914 559 258 10",
+    "state": "Photo study",
+    "groups": [
+      "Bumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B09",
+    "module": "trim",
+    "name": "Front valance, standard",
+    "row": "P304-23",
+    "part_number": "914 503 121 10",
+    "state": "Photo study",
+    "groups": [
+      "Bumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B05",
+    "module": "trim",
+    "name": "Rear bumper, chrome",
+    "row": "P306-04",
+    "part_number": "914 505 092 10",
+    "state": "Photo study",
+    "groups": [
+      "BackBumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B06",
+    "module": "trim",
+    "name": "Rear rubber top",
+    "row": "P304-15",
+    "part_number": "914 503 027 10",
+    "state": "Photo study",
+    "groups": [
+      "BackBumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B07L",
+    "module": "trim",
+    "name": "Rear guard L",
+    "row": "P306-27",
+    "part_number": "914 505 085 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "BackBumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B07R",
+    "module": "trim",
+    "name": "Rear guard R",
+    "row": "P306-28",
+    "part_number": "914 505 086 10",
+    "state": "Photo study",
+    "groups": [
+      "BackBumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B08",
+    "module": "trim",
+    "name": "Tow socket plug",
+    "row": "P306-15",
+    "part_number": "PCG 722 107 10",
+    "state": "Interface study",
+    "groups": [
+      "BackBumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B10",
+    "module": "trim",
+    "name": "Rear valance, left exhaust relief",
+    "row": "P305-49",
+    "part_number": "914 503 009 10",
+    "state": "Photo study",
+    "groups": [
+      "BackBumper",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B11L",
+    "module": "trim",
+    "name": "Outer rocker cover L",
+    "row": "P302-23",
+    "part_number": "914 503 125 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SillsL",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B11R",
+    "module": "trim",
+    "name": "Outer rocker cover R",
+    "row": "P302-24",
+    "part_number": "914 503 126 10",
+    "state": "Photo study",
+    "groups": [
+      "SillsR",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B12L",
+    "module": "trim",
+    "name": "Jack aperture cap L",
+    "row": "P302-25",
+    "part_number": "914 559 267 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SillsL",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B12R",
+    "module": "trim",
+    "name": "Jack aperture cap R",
+    "row": "P302-25",
+    "part_number": "914 559 267 10",
+    "state": "Photo study",
+    "groups": [
+      "Jack",
+      "SillsR",
+      "Structure",
+      "Underbody",
+      "Chassis",
+      "Body",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B13",
+    "module": "trim",
+    "name": "Engine compartment lid",
+    "row": "P317-03",
+    "part_number": "914 512 022 10",
+    "state": "Photo study",
+    "groups": [
+      "Hatch",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B14",
+    "module": "trim",
+    "name": "Center engine grille",
+    "row": "P317-08",
+    "part_number": "914 504 013 10",
+    "state": "Photo study",
+    "groups": [
+      "Grille",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B15",
+    "module": "trim",
+    "name": "Grille leading edge strip",
+    "row": "P317-10",
+    "part_number": "914 504 111 10",
+    "state": "Photo study",
+    "groups": [
+      "Hatch",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B16L",
+    "module": "trim",
+    "name": "Fixed engine side cover L",
+    "row": "P302-50",
+    "part_number": "914 503 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SideVentL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B16R",
+    "module": "trim",
+    "name": "Fixed engine side cover R",
+    "row": "P302-47",
+    "part_number": "914 503 044 10",
+    "state": "Photo study",
+    "groups": [
+      "SideVentR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B17L",
+    "module": "trim",
+    "name": "Lateral engine grille L",
+    "row": "P317-16",
+    "part_number": "914 504 011 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SideMeshL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B17R",
+    "module": "trim",
+    "name": "Lateral engine grille R",
+    "row": "P317-18",
+    "part_number": "914 504 012 10",
+    "state": "Photo study",
+    "groups": [
+      "SideMeshR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B18L",
+    "module": "trim",
+    "name": "Lateral grille piping L",
+    "row": "P317-20",
+    "part_number": "914 504 107 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SideVentL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B18R",
+    "module": "trim",
+    "name": "Lateral grille piping R",
+    "row": "P317-21",
+    "part_number": "914 504 108 10",
+    "state": "Photo study",
+    "groups": [
+      "SideVentR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B19",
+    "module": "trim",
+    "name": "Rain tray",
+    "row": "P318-17",
+    "part_number": "914 512 189 10",
+    "state": "Photo study",
+    "groups": [
+      "Rain",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B20L",
+    "module": "trim",
+    "name": "Rain drain funnel L",
+    "row": "P318-25",
+    "part_number": "914 559 231 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Rain",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B20R",
+    "module": "trim",
+    "name": "Rain drain funnel R",
+    "row": "P318-25",
+    "part_number": "914 559 231 10",
+    "state": "Interface study",
+    "groups": [
+      "Rain",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B21L",
+    "module": "trim",
+    "name": "Lid hinge leaf L",
+    "row": "P317-56",
+    "part_number": "914 512 139 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "Hatch",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "B21R",
+    "module": "trim",
+    "name": "Lid hinge leaf R",
+    "row": "P317-59",
+    "part_number": "914 512 140 10",
+    "state": "Photo study",
+    "groups": [
+      "Hatch",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G01",
+    "module": "glazing",
+    "name": "Clear laminated windshield",
+    "row": "P334-27",
+    "part_number": "914 541 101 10",
+    "state": "Interface study",
+    "groups": [
+      "Windshield",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G02",
+    "module": "glazing",
+    "name": "Windshield bonding bead",
+    "row": "P334-59",
+    "part_number": "477 898 011 A",
+    "state": "Interface study",
+    "groups": [
+      "Windshield",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G03L",
+    "module": "glazing",
+    "name": "Windshield upper reveal L",
+    "row": "P334-43",
+    "part_number": "914 541 213 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "Windshield",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G03R",
+    "module": "glazing",
+    "name": "Windshield upper reveal R",
+    "row": "P334-47",
+    "part_number": "914 541 214 11",
+    "state": "Photo study",
+    "groups": [
+      "Windshield",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G04",
+    "module": "glazing",
+    "name": "Windshield lower reveal",
+    "row": "P334-49",
+    "part_number": "914 541 215 10",
+    "state": "Photo study",
+    "groups": [
+      "Windshield",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G05L",
+    "module": "glazing",
+    "name": "Lower reveal joint L",
+    "row": "P334-54",
+    "part_number": "914 541 217 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "Windshield",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G05R",
+    "module": "glazing",
+    "name": "Lower reveal joint R",
+    "row": "P334-54",
+    "part_number": "914 541 217 11",
+    "state": "Interface study",
+    "groups": [
+      "Windshield",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G06",
+    "module": "glazing",
+    "name": "Upper reveal joint",
+    "row": "P334-58",
+    "part_number": "914 541 219 11",
+    "state": "Interface study",
+    "groups": [
+      "Windshield",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G07",
+    "module": "glazing",
+    "name": "Clear rear window",
+    "row": "P335-06",
+    "part_number": "914 545 103 10",
+    "state": "Interface study",
+    "groups": [
+      "RearGlass",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G08",
+    "module": "glazing",
+    "name": "Backlight bonding bead",
+    "row": "P334-62",
+    "part_number": "",
+    "state": "Interface study",
+    "groups": [
+      "RearGlass",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G09L",
+    "module": "glazing",
+    "name": "Rear setting block L",
+    "row": "P335-11",
+    "part_number": "914 541 907 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RearGlass",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G09R",
+    "module": "glazing",
+    "name": "Rear setting block R",
+    "row": "P335-11",
+    "part_number": "914 541 907 10",
+    "state": "Interface study",
+    "groups": [
+      "RearGlass",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G10L",
+    "module": "glazing",
+    "name": "Fixed triangle L",
+    "row": "P334-02",
+    "part_number": "914 542 023 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SideGlassL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G10R",
+    "module": "glazing",
+    "name": "Fixed triangle R",
+    "row": "P334-07",
+    "part_number": "914 542 024 10",
+    "state": "Interface study",
+    "groups": [
+      "SideGlassR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G11L",
+    "module": "glazing",
+    "name": "Raised door window L",
+    "row": "P335-17",
+    "part_number": "914 542 039 12",
+    "state": "Repeated or handed",
+    "groups": [
+      "SideGlassL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G11R",
+    "module": "glazing",
+    "name": "Raised door window R",
+    "row": "P335-25",
+    "part_number": "914 542 040 12",
+    "state": "Interface study",
+    "groups": [
+      "SideGlassR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G12L",
+    "module": "glazing",
+    "name": "Triangle setting rubber L",
+    "row": "P335-15",
+    "part_number": "914 542 325 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SideGlassL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G12R",
+    "module": "glazing",
+    "name": "Triangle setting rubber R",
+    "row": "P335-16",
+    "part_number": "914 542 326 10",
+    "state": "Photo study",
+    "groups": [
+      "SideGlassR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G13L",
+    "module": "glazing",
+    "name": "Divider end cap L",
+    "row": "P334-12",
+    "part_number": "PCG 542 017 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "SideGlassL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G13R",
+    "module": "glazing",
+    "name": "Divider end cap R",
+    "row": "P334-12",
+    "part_number": "PCG 542 017 10",
+    "state": "Interface study",
+    "groups": [
+      "SideGlassR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G14L",
+    "module": "glazing",
+    "name": "Divider guide L",
+    "row": "P331-46",
+    "part_number": "914 542 013 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "GuidesL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G14R",
+    "module": "glazing",
+    "name": "Divider guide R",
+    "row": "P331-48",
+    "part_number": "914 542 014 11",
+    "state": "Interface study",
+    "groups": [
+      "GuidesR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G15L",
+    "module": "glazing",
+    "name": "Front glass run L",
+    "row": "P331-54",
+    "part_number": "914 542 161 12",
+    "state": "Repeated or handed",
+    "groups": [
+      "GuidesL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G15R",
+    "module": "glazing",
+    "name": "Front glass run R",
+    "row": "P331-54",
+    "part_number": "914 542 161 12",
+    "state": "Photo study",
+    "groups": [
+      "GuidesR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G16L",
+    "module": "glazing",
+    "name": "Rear guide L",
+    "row": "P331-50",
+    "part_number": "914 542 029 12",
+    "state": "Repeated or handed",
+    "groups": [
+      "GuidesL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G16R",
+    "module": "glazing",
+    "name": "Rear guide R",
+    "row": "P331-52",
+    "part_number": "914 542 030 12",
+    "state": "Interface study",
+    "groups": [
+      "GuidesR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G17L",
+    "module": "glazing",
+    "name": "Rear glass run L",
+    "row": "P331-56",
+    "part_number": "914 542 171 14",
+    "state": "Repeated or handed",
+    "groups": [
+      "GuidesL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G17R",
+    "module": "glazing",
+    "name": "Rear glass run R",
+    "row": "P331-56",
+    "part_number": "914 542 171 14",
+    "state": "Photo study",
+    "groups": [
+      "GuidesR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G18L",
+    "module": "glazing",
+    "name": "Outer scraper retainer L",
+    "row": "P329-13",
+    "part_number": "914 531 958 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "ScrapersL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G18R",
+    "module": "glazing",
+    "name": "Outer scraper retainer R",
+    "row": "P329-14",
+    "part_number": "914 531 959 10",
+    "state": "Photo study",
+    "groups": [
+      "ScrapersR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G19L",
+    "module": "glazing",
+    "name": "Outer window scraper L",
+    "row": "P329-12",
+    "part_number": "914 531 957 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "ScrapersL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G19R",
+    "module": "glazing",
+    "name": "Outer window scraper R",
+    "row": "P329-12",
+    "part_number": "914 531 957 10",
+    "state": "Photo study",
+    "groups": [
+      "ScrapersR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G20L",
+    "module": "glazing",
+    "name": "Inner belt felt L",
+    "row": "P329-15",
+    "part_number": "914 531 939 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "ScrapersL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G20R",
+    "module": "glazing",
+    "name": "Inner belt felt R",
+    "row": "P329-15",
+    "part_number": "914 531 939 10",
+    "state": "Photo study",
+    "groups": [
+      "ScrapersR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G21L",
+    "module": "glazing",
+    "name": "Winder mounting bridge L",
+    "row": "P329-06",
+    "part_number": "914 542 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G21R",
+    "module": "glazing",
+    "name": "Winder mounting bridge R",
+    "row": "P329-07",
+    "part_number": "914 542 044 10",
+    "state": "Photo study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G22L",
+    "module": "glazing",
+    "name": "Pierced toothed sector L",
+    "row": "P329-06",
+    "part_number": "914 542 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G22R",
+    "module": "glazing",
+    "name": "Pierced toothed sector R",
+    "row": "P329-07",
+    "part_number": "914 542 044 10",
+    "state": "Photo study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G23L",
+    "module": "glazing",
+    "name": "Long lift arm L",
+    "row": "P329-06",
+    "part_number": "914 542 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G23R",
+    "module": "glazing",
+    "name": "Long lift arm R",
+    "row": "P329-07",
+    "part_number": "914 542 044 10",
+    "state": "Photo study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G24L",
+    "module": "glazing",
+    "name": "Cross arm L",
+    "row": "P329-06",
+    "part_number": "914 542 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G24R",
+    "module": "glazing",
+    "name": "Cross arm R",
+    "row": "P329-07",
+    "part_number": "914 542 044 10",
+    "state": "Photo study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G25L",
+    "module": "glazing",
+    "name": "Cross pivot L",
+    "row": "P329-06",
+    "part_number": "914 542 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G25R",
+    "module": "glazing",
+    "name": "Cross pivot R",
+    "row": "P329-07",
+    "part_number": "914 542 044 10",
+    "state": "Interface study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G26L",
+    "module": "glazing",
+    "name": "Sector pivot L",
+    "row": "P329-06",
+    "part_number": "914 542 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G26R",
+    "module": "glazing",
+    "name": "Sector pivot R",
+    "row": "P329-07",
+    "part_number": "914 542 044 10",
+    "state": "Photo study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G27L",
+    "module": "glazing",
+    "name": "Crank spindle and drive boss L",
+    "row": "P329-06",
+    "part_number": "914 542 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G27R",
+    "module": "glazing",
+    "name": "Crank spindle and drive boss R",
+    "row": "P329-07",
+    "part_number": "914 542 044 10",
+    "state": "Interface study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G28L",
+    "module": "glazing",
+    "name": "Forward sash roller L",
+    "row": "P329-06",
+    "part_number": "914 542 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G28R",
+    "module": "glazing",
+    "name": "Forward sash roller R",
+    "row": "P329-07",
+    "part_number": "914 542 044 10",
+    "state": "Interface study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G29L",
+    "module": "glazing",
+    "name": "Rear sash roller L",
+    "row": "P329-06",
+    "part_number": "914 542 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G29R",
+    "module": "glazing",
+    "name": "Rear sash roller R",
+    "row": "P329-07",
+    "part_number": "914 542 044 10",
+    "state": "Interface study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G30L",
+    "module": "glazing",
+    "name": "Guide roller L",
+    "row": "P329-06",
+    "part_number": "914 542 043 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G30R",
+    "module": "glazing",
+    "name": "Guide roller R",
+    "row": "P329-07",
+    "part_number": "914 542 044 10",
+    "state": "Interface study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G31L",
+    "module": "glazing",
+    "name": "Fixed roller track L",
+    "row": "P329-08",
+    "part_number": "914 542 185 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G31R",
+    "module": "glazing",
+    "name": "Fixed roller track R",
+    "row": "P329-09",
+    "part_number": "914 542 186 10",
+    "state": "Interface study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G32L",
+    "module": "glazing",
+    "name": "Glass clamp and sash rail L",
+    "row": "P335-17",
+    "part_number": "914 542 039 12",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G32R",
+    "module": "glazing",
+    "name": "Glass clamp and sash rail R",
+    "row": "P335-25",
+    "part_number": "914 542 040 12",
+    "state": "Interface study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G33L",
+    "module": "glazing",
+    "name": "Window crank L",
+    "row": "P329-19",
+    "part_number": "321 837 581",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G33R",
+    "module": "glazing",
+    "name": "Window crank R",
+    "row": "P329-19",
+    "part_number": "321 837 581",
+    "state": "Interface study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G34L",
+    "module": "glazing",
+    "name": "Crank escutcheon L",
+    "row": "P329-23",
+    "part_number": "111 837 595",
+    "state": "Repeated or handed",
+    "groups": [
+      "RegulatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G34R",
+    "module": "glazing",
+    "name": "Crank escutcheon R",
+    "row": "P329-23",
+    "part_number": "111 837 595",
+    "state": "Interface study",
+    "groups": [
+      "RegulatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G35L",
+    "module": "glazing",
+    "name": "Inner door seal L",
+    "row": "P326-04",
+    "part_number": "914 531 821 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "DoorSealL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G35R",
+    "module": "glazing",
+    "name": "Inner door seal R",
+    "row": "P326-06",
+    "part_number": "914 531 822 10",
+    "state": "Interface study",
+    "groups": [
+      "DoorSealR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G36L",
+    "module": "glazing",
+    "name": "Outer door perimeter seal L",
+    "row": "P325-61",
+    "part_number": "914 531 813 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "DoorSealL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G36R",
+    "module": "glazing",
+    "name": "Outer door perimeter seal R",
+    "row": "P326-02",
+    "part_number": "914 531 814 11",
+    "state": "Photo study",
+    "groups": [
+      "DoorSealR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G37L",
+    "module": "glazing",
+    "name": "Forward sail seal L",
+    "row": "P326-17",
+    "part_number": "",
+    "state": "Repeated or handed",
+    "groups": [
+      "DoorSealL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G37R",
+    "module": "glazing",
+    "name": "Forward sail seal R",
+    "row": "P326-23",
+    "part_number": "",
+    "state": "Interface study",
+    "groups": [
+      "DoorSealR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G38",
+    "module": "glazing",
+    "name": "Windshield frame top seal",
+    "row": "P368-38",
+    "part_number": "914 563 039 10",
+    "state": "Interface study",
+    "groups": [
+      "Header",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G39",
+    "module": "glazing",
+    "name": "Rear roof seal",
+    "row": "P368-57",
+    "part_number": "",
+    "state": "Interface study",
+    "groups": [
+      "BarFinish",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G40L",
+    "module": "glazing",
+    "name": "Textured sail facing L",
+    "row": "P366-16",
+    "part_number": "",
+    "state": "Repeated or handed",
+    "groups": [
+      "SailL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G40R",
+    "module": "glazing",
+    "name": "Textured sail facing R",
+    "row": "P366-18",
+    "part_number": "",
+    "state": "Photo study",
+    "groups": [
+      "SailR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G41L",
+    "module": "glazing",
+    "name": "Curved sail moulding L",
+    "row": "P364-14",
+    "part_number": "",
+    "state": "Repeated or handed",
+    "groups": [
+      "SailL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G41R",
+    "module": "glazing",
+    "name": "Curved sail moulding R",
+    "row": "P364-18",
+    "part_number": "",
+    "state": "Photo study",
+    "groups": [
+      "SailR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G42L",
+    "module": "glazing",
+    "name": "Sail base moulding L",
+    "row": "P364-49",
+    "part_number": "",
+    "state": "Repeated or handed",
+    "groups": [
+      "SailL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G42R",
+    "module": "glazing",
+    "name": "Sail base moulding R",
+    "row": "P364-51",
+    "part_number": "",
+    "state": "Photo study",
+    "groups": [
+      "SailR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G43",
+    "module": "glazing",
+    "name": "Targa bar covering",
+    "row": "P366-13",
+    "part_number": "",
+    "state": "Photo study",
+    "groups": [
+      "BarFinish",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G44",
+    "module": "glazing",
+    "name": "Rear targa bright strip",
+    "row": "P364-08",
+    "part_number": "914 559 103 10",
+    "state": "Photo study",
+    "groups": [
+      "BarFinish",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G45L",
+    "module": "glazing",
+    "name": "Windshield pillar seal run L",
+    "row": "P368-38",
+    "part_number": "914 563 039 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "DoorSealL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "G45R",
+    "module": "glazing",
+    "name": "Windshield pillar seal run R",
+    "row": "P368-38",
+    "part_number": "914 563 039 10",
+    "state": "Interface study",
+    "groups": [
+      "DoorSealR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L01L",
+    "module": "lighting",
+    "name": "US sealed beam L",
+    "row": "P444-58",
+    "part_number": "111 941 261 B",
+    "state": "Repeated or handed",
+    "groups": [
+      "PodL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L01R",
+    "module": "lighting",
+    "name": "US sealed beam R",
+    "row": "P444-58",
+    "part_number": "111 941 261 B",
+    "state": "Photo study",
+    "groups": [
+      "PodR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L02L",
+    "module": "lighting",
+    "name": "Sealed beam retaining ring L",
+    "row": "P445-13",
+    "part_number": "914 031 107 20",
+    "state": "Repeated or handed",
+    "groups": [
+      "PodL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L02R",
+    "module": "lighting",
+    "name": "Sealed beam retaining ring R",
+    "row": "P445-13",
+    "part_number": "914 031 107 20",
+    "state": "Photo study",
+    "groups": [
+      "PodR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L03L",
+    "module": "lighting",
+    "name": "Pierced aiming bucket L",
+    "row": "P444-16",
+    "part_number": "914 631 011 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "PodL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L03R",
+    "module": "lighting",
+    "name": "Pierced aiming bucket R",
+    "row": "P444-18",
+    "part_number": "914 631 012 10",
+    "state": "Photo study",
+    "groups": [
+      "PodR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L04L",
+    "module": "lighting",
+    "name": "Headlamp surround L",
+    "row": "P445-19",
+    "part_number": "914 750 225 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "PodL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L04R",
+    "module": "lighting",
+    "name": "Headlamp surround R",
+    "row": "P445-20",
+    "part_number": "914 750 226 11",
+    "state": "Photo study",
+    "groups": [
+      "PodR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L05L",
+    "module": "lighting",
+    "name": "Hinged carrier and cross tube L",
+    "row": "P444-24",
+    "part_number": "914 750 131 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "PodL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L05R",
+    "module": "lighting",
+    "name": "Hinged carrier and cross tube R",
+    "row": "P444-26",
+    "part_number": "914 750 132 10",
+    "state": "Photo study",
+    "groups": [
+      "PodR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L06L",
+    "module": "lighting",
+    "name": "Output crank L",
+    "row": "P445-47",
+    "part_number": "914 624 115 00",
+    "state": "Repeated or handed",
+    "groups": [
+      "LiftL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L06R",
+    "module": "lighting",
+    "name": "Output crank R",
+    "row": "P445-47",
+    "part_number": "914 624 115 00",
+    "state": "Interface study",
+    "groups": [
+      "LiftR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L07L",
+    "module": "lighting",
+    "name": "Headlight push rod L",
+    "row": "P445-32",
+    "part_number": "914 750 185 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "LiftL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L07R",
+    "module": "lighting",
+    "name": "Headlight push rod R",
+    "row": "P445-32",
+    "part_number": "914 750 185 11",
+    "state": "Interface study",
+    "groups": [
+      "LiftR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L08L",
+    "module": "lighting",
+    "name": "Rod sleeve lower L",
+    "row": "P445-33",
+    "part_number": "914 750 189 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "LiftL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L08R",
+    "module": "lighting",
+    "name": "Rod sleeve lower R",
+    "row": "P445-33",
+    "part_number": "914 750 189 10",
+    "state": "Interface study",
+    "groups": [
+      "LiftR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L09L",
+    "module": "lighting",
+    "name": "Rod sleeve upper L",
+    "row": "P445-33",
+    "part_number": "914 750 189 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "LiftL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L09R",
+    "module": "lighting",
+    "name": "Rod sleeve upper R",
+    "row": "P445-33",
+    "part_number": "914 750 189 10",
+    "state": "Interface study",
+    "groups": [
+      "LiftR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L10L",
+    "module": "lighting",
+    "name": "Inner hinge bracket L",
+    "row": "P444-38",
+    "part_number": "",
+    "state": "Repeated or handed",
+    "groups": [
+      "LiftL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L10R",
+    "module": "lighting",
+    "name": "Inner hinge bracket R",
+    "row": "P444-38",
+    "part_number": "",
+    "state": "Interface study",
+    "groups": [
+      "LiftR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L11L",
+    "module": "lighting",
+    "name": "Outer hinge bracket L",
+    "row": "P444-34",
+    "part_number": "",
+    "state": "Repeated or handed",
+    "groups": [
+      "LiftL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L11R",
+    "module": "lighting",
+    "name": "Outer hinge bracket R",
+    "row": "P444-34",
+    "part_number": "",
+    "state": "Interface study",
+    "groups": [
+      "LiftR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L12L",
+    "module": "lighting",
+    "name": "Lift motor and gearbox L",
+    "row": "P445-44",
+    "part_number": "914 624 114 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "LiftL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L12R",
+    "module": "lighting",
+    "name": "Lift motor and gearbox R",
+    "row": "P445-41",
+    "part_number": "914 624 113 11",
+    "state": "Photo study",
+    "groups": [
+      "LiftR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L13L",
+    "module": "lighting",
+    "name": "Manual lift knob L",
+    "row": "P445-53",
+    "part_number": "914 624 117 00",
+    "state": "Repeated or handed",
+    "groups": [
+      "LiftL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L13R",
+    "module": "lighting",
+    "name": "Manual lift knob R",
+    "row": "P445-53",
+    "part_number": "914 624 117 00",
+    "state": "Interface study",
+    "groups": [
+      "LiftR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L14L",
+    "module": "lighting",
+    "name": "Turn signal reflector pan L",
+    "row": "P450-02",
+    "part_number": "914 631 401 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "IndicatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L14R",
+    "module": "lighting",
+    "name": "Turn signal reflector pan R",
+    "row": "P450-02",
+    "part_number": "914 631 401 11",
+    "state": "Photo study",
+    "groups": [
+      "IndicatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L15L",
+    "module": "lighting",
+    "name": "Amber turn signal lens L",
+    "row": "P450-03",
+    "part_number": "914 631 934 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "IndicatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L15R",
+    "module": "lighting",
+    "name": "Amber turn signal lens R",
+    "row": "P450-03",
+    "part_number": "914 631 934 11",
+    "state": "Photo study",
+    "groups": [
+      "IndicatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L16L",
+    "module": "lighting",
+    "name": "Signal base gasket L",
+    "row": "P450-04",
+    "part_number": "914 631 957 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "IndicatorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L16R",
+    "module": "lighting",
+    "name": "Signal base gasket R",
+    "row": "P450-04",
+    "part_number": "914 631 957 10",
+    "state": "Photo study",
+    "groups": [
+      "IndicatorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L17L",
+    "module": "lighting",
+    "name": "Side marker base L",
+    "row": "P450-20",
+    "part_number": "914 631 405 00",
+    "state": "Repeated or handed",
+    "groups": [
+      "MarkerL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L17R",
+    "module": "lighting",
+    "name": "Side marker base R",
+    "row": "P450-21",
+    "part_number": "914 631 408 00",
+    "state": "Photo study",
+    "groups": [
+      "MarkerR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L18L",
+    "module": "lighting",
+    "name": "Amber side marker lens L",
+    "row": "P450-22",
+    "part_number": "",
+    "state": "Repeated or handed",
+    "groups": [
+      "MarkerL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L18R",
+    "module": "lighting",
+    "name": "Amber side marker lens R",
+    "row": "P450-23",
+    "part_number": "914 631 946 00",
+    "state": "Photo study",
+    "groups": [
+      "MarkerR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L19L",
+    "module": "lighting",
+    "name": "Rear lamp housing and dividers L",
+    "row": "P450-31",
+    "part_number": "914 631 403 14",
+    "state": "Repeated or handed",
+    "groups": [
+      "TailLampL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L19R",
+    "module": "lighting",
+    "name": "Rear lamp housing and dividers R",
+    "row": "P450-32",
+    "part_number": "914 631 404 14",
+    "state": "Photo study",
+    "groups": [
+      "TailLampR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L20L",
+    "module": "lighting",
+    "name": "Reverse lens zone L",
+    "row": "P450-33",
+    "part_number": "914 631 939 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "TailLampL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L20R",
+    "module": "lighting",
+    "name": "Reverse lens zone R",
+    "row": "P450-34",
+    "part_number": "914 631 940 11",
+    "state": "Photo study",
+    "groups": [
+      "TailLampR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L21L",
+    "module": "lighting",
+    "name": "US wraparound red lens L",
+    "row": "P450-33",
+    "part_number": "914 631 939 11",
+    "state": "Repeated or handed",
+    "groups": [
+      "TailLampL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L21R",
+    "module": "lighting",
+    "name": "US wraparound red lens R",
+    "row": "P450-34",
+    "part_number": "914 631 940 11",
+    "state": "Photo study",
+    "groups": [
+      "TailLampR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L22L",
+    "module": "lighting",
+    "name": "Mirror base pad L",
+    "row": "P358-37",
+    "part_number": "914 731 116 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "MirrorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L22R",
+    "module": "lighting",
+    "name": "Mirror base pad R",
+    "row": "P358-37",
+    "part_number": "914 731 116 10",
+    "state": "Photo study",
+    "groups": [
+      "MirrorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L23L",
+    "module": "lighting",
+    "name": "Mirror foot and pivot arm L",
+    "row": "P358-34",
+    "part_number": "914 731 039 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "MirrorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L23R",
+    "module": "lighting",
+    "name": "Mirror foot and pivot arm R",
+    "row": "P358-35",
+    "part_number": "914 731 040 10",
+    "state": "Photo study",
+    "groups": [
+      "MirrorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L24L",
+    "module": "lighting",
+    "name": "Pressed mirror housing L",
+    "row": "P358-34",
+    "part_number": "914 731 039 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "MirrorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L24R",
+    "module": "lighting",
+    "name": "Pressed mirror housing R",
+    "row": "P358-35",
+    "part_number": "914 731 040 10",
+    "state": "Photo study",
+    "groups": [
+      "MirrorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L25L",
+    "module": "lighting",
+    "name": "Glass retaining lip L",
+    "row": "P358-34",
+    "part_number": "914 731 039 10",
+    "state": "Repeated or handed",
+    "groups": [
+      "MirrorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L25R",
+    "module": "lighting",
+    "name": "Glass retaining lip R",
+    "row": "P358-35",
+    "part_number": "914 731 040 10",
+    "state": "Photo study",
+    "groups": [
+      "MirrorR",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L26L",
+    "module": "lighting",
+    "name": "Flat mirror glass L",
+    "row": "P358-34",
+    "part_number": "914 731 039 10",
+    "state": "Interface study",
+    "groups": [
+      "MirrorL",
+      "Vehicle"
+    ]
+  },
+  {
+    "key": "L26R",
+    "module": "lighting",
+    "name": "Convex mirror glass R",
+    "row": "P358-35",
+    "part_number": "914 731 040 10",
+    "state": "Interface study",
+    "groups": [
+      "MirrorR",
+      "Vehicle"
+    ]
+  }
+]

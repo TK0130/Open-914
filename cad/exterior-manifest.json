@@ -18,28 +18,28 @@
     "name": "Rear quarter outer panel L",
     "row": "P301-16",
     "reference": "801-20/4, narrow body and tail lamp return",
-    "volume_mm3": 717437.68
+    "volume_mm3": 716655.51
   },
   {
     "key": "E02R",
     "name": "Rear quarter outer panel R",
     "row": "P301-20",
     "reference": "801-20/4, narrow body and tail lamp return",
-    "volume_mm3": 717437.68
+    "volume_mm3": 716655.51
   },
   {
     "key": "E03L",
     "name": "Door skin with folded hems L",
     "row": "P324-06",
     "reference": "804-00/1, skin region",
-    "volume_mm3": 567859.78
+    "volume_mm3": 567783.26
   },
   {
     "key": "E03R",
     "name": "Door skin with folded hems R",
     "row": "P324-08",
     "reference": "804-00/1, skin region",
-    "volume_mm3": 567859.78
+    "volume_mm3": 567783.26
   },
   {
     "key": "E04L",
@@ -73,15 +73,15 @@
     "key": "E07L",
     "name": "Pop-up headlamp cover L",
     "row": "P302-16",
-    "reference": "801-20/9, closed position",
-    "volume_mm3": 83184.02
+    "reference": "801-20/9, R09 relieved hinge edge",
+    "volume_mm3": 80718.92
   },
   {
     "key": "E07R",
     "name": "Pop-up headlamp cover R",
     "row": "P302-19",
-    "reference": "801-20/9, closed position",
-    "volume_mm3": 83184.02
+    "reference": "801-20/9, R09 relieved hinge edge",
+    "volume_mm3": 80718.92
   },
   {
     "key": "E08",

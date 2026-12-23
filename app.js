@@ -24,7 +24,7 @@ $('step').onclick=async e=>{
  }finally{link.removeAttribute('aria-busy');link.textContent=caption}
 };
 const byGroup=g=>o=>o.group===g,brakes=o=>o.base&&['Front brakes','Rear brakes','Front bearings'].includes(o.group),
- body=o=>o.base&&!brakes(o)&&!['Road wheels','Seats'].includes(o.group);
+ body=o=>o.base&&!brakes(o)&&!['Road wheels','Seats','Steering column','Steering rack','Front suspension'].includes(o.group);
 const glass=o=>/^(G01|G07|G1[01][LR])$/.test(o.key);
 const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
  'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
@@ -45,8 +45,19 @@ for(const label of categories){
  category.add(new Option(label+' · '+count,label));
 }
 const matches=o=>!category.value||o.category===category.value;
+const axlePart=o=>['Front suspension','Steering rack','Steering column'].includes(o.group);
+const frontHub=o=>brakes(o)&&o.group.startsWith('Front');
 const views={
  service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
+ frontaxle:['Front axle and steering',o=>axlePart(o)||frontHub(o),'Both front corners, torsion bars, steering gear and column in the straight-ahead position. Suspension travel is unverified.'],
+ suspension:['Front suspension',byGroup('Front suspension'),'Inspect the crossmember, wishbones and torsion bars. Explode to pull the bars out of the pivot tubes.'],
+ spindle:['Left spindle and hub',o=>o.key.endsWith('L')&&(frontHub(o)||o.group==='Front suspension'&&!/^(Wishbone|ArmClamp|Torsion|Adjust)/.test(o.key)),'The spindle belongs to the strut forging. Explode to inspect its two bearing journals and keyed thrust washer.'],
+ steering:['Wheel to tie rods',o=>o.group.startsWith('Steering '),'Follow the two universal joints from the steering wheel to the manual rack. Static study only.'],
+ rack:['Rack and tie rods',byGroup('Steering rack'),'Inspect the flexible gaiters, fork pivots and outer tie rod ends. Internal gearing and adjustment are unverified.'],
+ column:['Steering column',byGroup('Steering column'),'US left-hand drive. Inspect the column tube, bracket, switch stalks, intermediate shaft and flexible disc.'],
+ handwheel:['Steering wheel and controls',o=>o.group==='Steering column'&&!/^(Cardan|Intermediate|LowerShaft|ColumnBoot|ColumnBearing|Coupling)/.test(o.key),'Explode the four-spoke wheel, horn pad, switches and column tube. No verified part number for the horn pad.'],
+ universal:['Lower universal joint',o=>o.key.startsWith('CardanLower'),'Explode to separate both yokes from the spider. All three share one catalog number.'],
+ columnfit:['Column in the body',o=>o.group==='Steering column'||['F01','U18','Rack','G01','U04'].includes(o.key),'Inspect the intermediate shaft through the bulkhead and the new rack shelf opening. Hide the glass to look down.'],
  rockers:['Rocker covers',o=>/^B11[LR]$/.test(o.key),'Two removable covers. Rotate underneath to see the drainage scallops, narrow rear return and three lower screw holes.'],
  leftsill:['Left longitudinal and cover',o=>sill(o)&&o.key.endsWith('L'),'Explode to lift the rivets, separate the cap and pull the rocker away from the left longitudinal.'],
  rightsill:['Right longitudinal and cover',o=>sill(o)&&o.key.endsWith('R'),'Inspect the right-hand return and jack opening. The receiver location follows the existing shell.'],
@@ -64,7 +75,7 @@ const views={
  windshield:['Windshield and trim',o=>windshieldKeys.has(o.key),'Orbit to compare the wrap at the cowl and header. Select the glass to see the surface without transparency.'],
  glassfit:['Installed windshield',o=>screenFit.has(o.key),'Inspect the lower bow above the wipers and the transitions into both pillars. The bond depth and rake still need measurement.'],
  driver:['Driver seat',o=>o.group==='Seats'&&o.key.endsWith('L'),'Scan-based reconstruction. Explode to separate the bucket, bolsters, headrest and pleated inserts.'],
- interior:['Open cabin',o=>o.base&&!roofKeys.has(o.key)&&!glass(o)&&!brakes(o)&&o.group!=='Road wheels','Both seats shown with the removable roof and glass lifted out. Rails and catches are omitted.'],
+ interior:['Open cabin',o=>o.base&&!roofKeys.has(o.key)&&!glass(o)&&!brakes(o)&&!['Road wheels','Steering rack','Front suspension'].includes(o.group),'Both seats shown with the removable roof and glass lifted out. Rails and catches are omitted.'],
  wheel:['Front wheel and hub',o=>o.group==='Road wheels'&&o.key.endsWith('FL')||brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'Explode to inspect the steel rim, tire, four bolts, rotor and bearings.'],
  running:['Wheels and brakes',o=>brakes(o)||o.group==='Road wheels','Four wheel assemblies at nominal track widths. Ride height and chassis clearance are unverified.'],
  signal:['US signal lens',o=>o.key==='L15L','The amber lens has a shallow crown, two screw pockets and internal flutes. Orbit to check the profile.'],
@@ -307,6 +318,15 @@ function change(){
  else if(G.value==='glassfit')pose(-.25,.73);
  else if(G.value==='driver')pose(-.98,.36);
  else if(G.value==='interior')pose(-.23,.97);
+ else if(G.value==='frontaxle')pose(2.25,.45);
+ else if(G.value==='suspension')pose(-1.13,.45);
+ else if(G.value==='spindle')pose(-.88,.29);
+ else if(G.value==='steering')pose(2.06,.48);
+ else if(G.value==='rack')pose(1.32,.63);
+ else if(G.value==='column')pose(.68,.25);
+ else if(G.value==='handwheel')pose(1.19,.56);
+ else if(G.value==='universal')pose(.16,.49);
+ else if(G.value==='columnfit')pose(1.09,.36);
  else if(G.value==='wheel')pose(-.48,.22);
  else if(G.value==='signal')pose(-.26,.46);
  else if(G.value==='targa')pose(1.09,.58);
@@ -345,7 +365,7 @@ let drag=null,hoverRequest=0;
 const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
- const parent=/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||(o.group==='Seats'&&!o.key.startsWith('SeatBase'));
+ const parent=o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||(o.group==='Seats'&&!o.key.startsWith('SeatBase'));
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

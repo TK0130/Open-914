@@ -30,7 +30,8 @@ const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR',
  'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
 const bumperKeys=new Set(['B01','B02','B03L','B03R','B04L','B04R','B09']);
 const windshieldKeys=new Set('G01 G02 G03L G03R G04 G05L G05R G06'.split(' '));
-const screenFit=new Set([...windshieldKeys,...'U01 U03 U04 G38 G45L G45R E10 E11'.split(' ')]);
+const cowlKeys=new Set([...windshieldKeys,...'U01 U02 U03 U04 E05 E01L E01R'.split(' ')]);
+const screenFit=new Set([...windshieldKeys,...'U01 U02 U03 U04 G38 G45L G45R E10 E11'.split(' ')]);
 const roofKeys=new Set('E10 E11 E12L E12R E13L E13R E14L E14R G39'.split(' '));
 const fittedRoof=new Set([...roofKeys,...'U03 U04 U07 U08 U09 U10 U12L U12R U13L U13R U17L U17R G01 G02 G03L G03R G04 G05L G05R G06 G07 G08 G10L G10R G11L G11R G12L G12R G13L G13R G14L G14R G37L G37R G38 G40L G40R G41L G41R G42L G42R G43 G44 G45L G45R'.split(' ')]);
 const trunkKeys=new Set('E02L E02R E08 E09 R04 L19L L19R L20L L20R L21L L21R B05 B06 B07L B07R B08 B10 B13 B14 B15 B16L B16R B17L B17R B18L B18R'.split(' '));
@@ -43,6 +44,8 @@ for(const label of categories){
 const matches=o=>!category.value||o.category===category.value;
 const views={
  service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
+ cowl:['Cowl and air intake',o=>o.key==='U01'||o.key==='U02','Orbit underneath to inspect the hood gutter, folded rear wall, intake trough and twin drains.'],
+ cowlfit:['Cowl and glass fit',o=>cowlKeys.has(o.key),'Inspect the transition from the hood to the glass. Hide the windshield to see the curved ledge. The 6.2 mm seal depth is provisional.'],
  windshield:['Windshield and trim',o=>windshieldKeys.has(o.key),'Orbit to compare the wrap at the cowl and header. Select the glass to see the surface without transparency.'],
  glassfit:['Installed windshield',o=>screenFit.has(o.key),'Inspect the lower bow above the wipers and the transitions into both pillars. The bond depth and rake still need measurement.'],
  driver:['Driver seat',o=>o.group==='Seats'&&o.key.endsWith('L'),'Scan-based reconstruction. Explode to separate the bucket, bolsters, headrest and pleated inserts.'],
@@ -182,10 +185,11 @@ function draw(at=null){
  for(let j=0;j<3;j++){const k=rot[i+3*j];center+=k*(o.lo[j]+o.span[j]/2+o.shift[j]);rad+=Math.abs(k)*o.span[j]/2}
  lo[i]=Math.min(lo[i],center-rad);hi[i]=Math.max(hi[i],center+rad)}}
  let mid=lo.map((_,i)=>lo.reduce((sum,x,j)=>sum+(x+hi[j])*.5*rot[i*3+j],0));
- const detail=G.value==='corner'&&!solo&&+$('range').value===0;
+ const fixed=!solo&&+$('range').value===0,detail=G.value==='corner'&&fixed,cowlFit=G.value==='cowlfit'&&fixed;
  if(detail)mid=[-1128,-733,445];
- const size=detail?zoom*Math.min(w/655,h/445):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
- gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,detail?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
+ if(cowlFit)mid=[-5,0,680];
+ const size=detail?zoom*Math.min(w/655,h/445):cowlFit?zoom*Math.min(w/925,h/510):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
+ gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,detail||cowlFit?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
  gl.uniform1i(U('picking'),!!at);gl.uniform1i(U('installed'),G.value==='glassfit');
  const panes=[];
  function paint(o,transparent){
@@ -265,6 +269,8 @@ async function show(){
 function change(){
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
  if(G.value==='windshield')pose(-.93,.47);
+ else if(G.value==='cowl')pose(-1.25,.90);
+ else if(G.value==='cowlfit')pose(-1.27,.89);
  else if(G.value==='glassfit')pose(-.25,.73);
  else if(G.value==='driver')pose(-.98,.36);
  else if(G.value==='interior')pose(-.23,.97);

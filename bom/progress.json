@@ -252,7 +252,7 @@
   "P251-02": {
     "state": "Study",
     "path": "cad/fitments/Road.step",
-    "note": "165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only."
+    "note": "165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber."
   },
   "P251-12": {
     "state": "Study",
@@ -262,7 +262,7 @@
   "P251-29": {
     "state": "Study",
     "path": "cad/fitments/Road.step",
-    "note": "1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled."
+    "note": "1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber."
   },
   "P251-31": {
     "state": "Study",
@@ -2172,12 +2172,12 @@
   "P294-03": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "C06L Inner longitudinal L · PP352L / cabin section | R06L Rising box section L · 801-10/1 rear continuation / PP351 | R10L Engine sealing shelf L · RD PP319L shape, PET side precedence RegRailL. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06L / TubR06L in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey."
+    "note": "C06L Inner longitudinal L · PP352L / cabin section | R06L Rising box section L · 801-10/1 rear continuation / PP351 | R10L Engine sealing shelf L · RD PP319L shape, PET side precedence RegRailL. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06L / TubR06L in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber."
   },
   "P294-11": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey."
+    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber."
   },
   "P297-45": {
     "state": "Study",
@@ -2198,5 +2198,65 @@
     "state": "Study",
     "path": "cad/center.step",
     "note": "C12 Rear tunnel access lid · PET 801-05 rear C12 repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
+  },
+  "P245-38": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutCoil Rear coil spring, one of pair, free length. PET 502-00. One spring from the pair. Free length 471 mm, 95 mm mean diameter, 9.6 mm wire, 11.5 turns with 10 active. End pitch and grinding estimated."
+  },
+  "P245-22": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutCup Lower spring seat, Boge. PET 502-00. Lower plate for the Boge study. Confirm section and drain holes."
+  },
+  "P245-41": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutHat Dished upper spring seat. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-34": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutStop Rear damper compression buffer. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-33": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutStopDisc Bump stop backing washer. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-43": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutSeatDisc Upper seat load washer. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-44": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutSleeve Flanged threaded sleeve M12 x 1.5. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-45": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutLower Lower articulated ring. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-46": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutUpper Upper articulated ring. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-48": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutTopDisc Dished top washer. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-50": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutNut Upper locking nut M12 x 1.5, thread envelope. PET 502-00. M12 x 1.5 envelope from Group 5. No confirmed four-cylinder service number."
+  },
+  "P245-53": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutCap Domed rear strut dust cap. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
   }
 }

@@ -6,7 +6,7 @@ here=Path(__file__).resolve().parent
 root=here.parents[1]
 sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
-catalog={r['id']:r['number'] for f in ("1","3","8") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
+catalog={r['id']:r['number'] for f in ("1","3","5","8") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
 def publish(title):
     data=json.loads((here/(title+'.json')).read_text())
     rows=[];chunks=[]
@@ -30,6 +30,9 @@ def publish(title):
                          size=span.round(1).tolist(),lo=low.tolist(),span=span.tolist(),faces=len(f),count=len(v),wide=wide))
     def compact(v):return json.dumps(v,separators=(',',':'))
     script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
+    if title=='strut':
+        gaps=json.loads((here/'rear-sections.json').read_text())['rail_gap_at_z400']
+        script+='const rearRailGaps='+compact(gaps)+';\n'
     if title=='tub':
         def read(name):return json.loads((here/(name+'.json')).read_text())
         assembly=read('tub-assembly')
@@ -52,3 +55,4 @@ if __name__=='__main__':
     publish('transmission')
     publish('datums')
     publish('tub')
+    publish('strut')

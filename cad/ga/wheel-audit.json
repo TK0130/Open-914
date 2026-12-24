@@ -1,0 +1,380 @@
+{
+  "wheel_centers": {
+    "FL": [
+      -510.0,
+      -671.5,
+      150.0
+    ],
+    "FR": [
+      -510.0,
+      671.5,
+      150.0
+    ],
+    "RL": [
+      1940.0,
+      -691.5,
+      150.0
+    ],
+    "RR": [
+      1940.0,
+      691.5,
+      150.0
+    ]
+  },
+  "overhang_with_guards": [
+    930.873,
+    1015.0
+  ],
+  "bumper_faces": [
+    839.717,
+    919.895
+  ],
+  "roof_z": 1101.5,
+  "rear_quarter_width": 1658.476,
+  "mount_xy": [
+    2075,
+    558
+  ],
+  "camber_minutes": {
+    "0": {
+      "SportRR R02": {
+        "volume": 0
+      },
+      "SportRR TubR06R": {
+        "volume": 0
+      },
+      "SportRR R13R": {
+        "volume": 0
+      },
+      "SportRR R14R": {
+        "volume": 0
+      },
+      "SportRR U14R": {
+        "volume": 0
+      },
+      "SportRR U15R": {
+        "volume": 0
+      },
+      "SportRR E02R": {
+        "volume": 0
+      },
+      "RubberRR R02": {
+        "volume": 0
+      },
+      "RubberRR TubR06R": {
+        "volume": 0
+      },
+      "RubberRR R08R": {
+        "volume": 4793.0057,
+        "region": [
+          1618.99,
+          1661.37,
+          615.34,
+          710.1,
+          97.0,
+          115.3
+        ]
+      },
+      "RubberRR R12R": {
+        "volume": 5129.1324,
+        "region": [
+          1972.25,
+          2087.8,
+          616.19,
+          659.0,
+          436.0,
+          470.34
+        ]
+      },
+      "RubberRR R13R": {
+        "volume": 1143.519,
+        "region": [
+          1960.0,
+          2079.57,
+          679.5,
+          680.7,
+          434.0,
+          465.81
+        ]
+      },
+      "RubberRR R14R": {
+        "volume": 6557.355,
+        "region": [
+          1670.25,
+          1921.58,
+          626.86,
+          631.0,
+          315.02,
+          465.39
+        ]
+      },
+      "RubberRR U14R": {
+        "volume": 0
+      },
+      "RubberRR U15R": {
+        "volume": 0
+      },
+      "RubberRR E02R": {
+        "volume": 0
+      },
+      "SportRL R02": {
+        "volume": 0
+      },
+      "SportRL TubR06L": {
+        "volume": 0
+      },
+      "SportRL R13L": {
+        "volume": 0
+      },
+      "SportRL R14L": {
+        "volume": 0
+      },
+      "SportRL U14L": {
+        "volume": 0
+      },
+      "SportRL U15L": {
+        "volume": 0
+      },
+      "SportRL E02L": {
+        "volume": 0
+      },
+      "RubberRL R02": {
+        "volume": 0
+      },
+      "RubberRL TubR06L": {
+        "volume": 0
+      },
+      "RubberRL R08L": {
+        "volume": 4793.0055,
+        "region": [
+          1618.99,
+          1661.37,
+          -710.1,
+          -615.34,
+          97.0,
+          115.3
+        ]
+      },
+      "RubberRL R12L": {
+        "volume": 5126.2077,
+        "region": [
+          1972.25,
+          2087.8,
+          -659.0,
+          -616.19,
+          436.0,
+          470.34
+        ]
+      },
+      "RubberRL R13L": {
+        "volume": 1143.5191,
+        "region": [
+          1960.0,
+          2079.57,
+          -680.7,
+          -679.5,
+          434.0,
+          465.81
+        ]
+      },
+      "RubberRL R14L": {
+        "volume": 6557.2144,
+        "region": [
+          1670.25,
+          1921.58,
+          -631.0,
+          -626.82,
+          315.02,
+          465.39
+        ]
+      },
+      "RubberRL U14L": {
+        "volume": 0
+      },
+      "RubberRL U15L": {
+        "volume": 0
+      },
+      "RubberRL E02L": {
+        "volume": 0
+      }
+    },
+    "-30": {
+      "SportRR R02": {
+        "volume": 0
+      },
+      "SportRR TubR06R": {
+        "volume": 0
+      },
+      "SportRR R13R": {
+        "volume": 0
+      },
+      "SportRR R14R": {
+        "volume": 0
+      },
+      "SportRR U14R": {
+        "volume": 0
+      },
+      "SportRR U15R": {
+        "volume": 0
+      },
+      "SportRR E02R": {
+        "volume": 0
+      },
+      "RubberRR R02": {
+        "volume": 0
+      },
+      "RubberRR TubR06R": {
+        "volume": 3779.5429,
+        "region": [
+          1714.35,
+          2163.76,
+          606.8,
+          608.0,
+          264.23,
+          412.02
+        ]
+      },
+      "RubberRR R08R": {
+        "volume": 4782.2739,
+        "region": [
+          1618.99,
+          1661.46,
+          615.61,
+          710.1,
+          97.0,
+          115.3
+        ]
+      },
+      "RubberRR R12R": {
+        "volume": 5328.4271,
+        "region": [
+          1971.93,
+          2087.18,
+          613.81,
+          659.0,
+          436.0,
+          470.26
+        ]
+      },
+      "RubberRR R13R": {
+        "volume": 2164.7504,
+        "region": [
+          1960.0,
+          2093.46,
+          679.5,
+          680.7,
+          434.0,
+          472.18
+        ]
+      },
+      "RubberRR R14R": {
+        "volume": 5661.6162,
+        "region": [
+          1669.68,
+          1920.58,
+          625.93,
+          631.0,
+          315.0,
+          466.27
+        ]
+      },
+      "RubberRR U14R": {
+        "volume": 0
+      },
+      "RubberRR U15R": {
+        "volume": 0
+      },
+      "RubberRR E02R": {
+        "volume": 0
+      },
+      "SportRL R02": {
+        "volume": 0
+      },
+      "SportRL TubR06L": {
+        "volume": 0
+      },
+      "SportRL R13L": {
+        "volume": 0
+      },
+      "SportRL R14L": {
+        "volume": 0
+      },
+      "SportRL U14L": {
+        "volume": 0
+      },
+      "SportRL U15L": {
+        "volume": 0
+      },
+      "SportRL E02L": {
+        "volume": 0
+      },
+      "RubberRL R02": {
+        "volume": 0
+      },
+      "RubberRL TubR06L": {
+        "volume": 3779.3627,
+        "region": [
+          1714.35,
+          2163.76,
+          -608.0,
+          -606.8,
+          264.23,
+          412.02
+        ]
+      },
+      "RubberRL R08L": {
+        "volume": 4782.2739,
+        "region": [
+          1618.99,
+          1661.46,
+          -710.1,
+          -615.61,
+          97.0,
+          115.3
+        ]
+      },
+      "RubberRL R12L": {
+        "volume": 5308.2286,
+        "region": [
+          1971.93,
+          2087.18,
+          -659.0,
+          -613.81,
+          436.0,
+          470.26
+        ]
+      },
+      "RubberRL R13L": {
+        "volume": 2165.671,
+        "region": [
+          1960.0,
+          2093.46,
+          -680.7,
+          -679.5,
+          434.0,
+          472.18
+        ]
+      },
+      "RubberRL R14L": {
+        "volume": 5662.1848,
+        "region": [
+          1669.68,
+          1920.58,
+          -631.0,
+          -625.92,
+          315.0,
+          466.27
+        ]
+      },
+      "RubberRL U14L": {
+        "volume": 0
+      },
+      "RubberRL U15L": {
+        "volume": 0
+      },
+      "RubberRL E02L": {
+        "volume": 0
+      }
+    }
+  }
+}

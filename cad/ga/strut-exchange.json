@@ -1,0 +1,16 @@
+{
+  "Strut-StrutCoil": {
+    "faces": 5,
+    "edges": [
+      9,
+      9
+    ],
+    "boundary_mm": 4.7794508045604e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 10.557905983238015,
+    "centroid_delta_mm": 4.5317747809138375e-06,
+    "original_centroid_delta_mm": 0.0020026656203828977,
+    "volume_mm3": 248208.6296326289,
+    "adaptive_delta_mm3": 0.008147122454829514
+  }
+}

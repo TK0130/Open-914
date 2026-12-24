@@ -1,0 +1,19 @@
+{
+  "StrutCoil StrutCup": 0,
+  "StrutCoil StrutHat": 0,
+  "StrutCoil StrutStop": 0,
+  "StrutCoil StrutStopDisc": 0,
+  "StrutHat StrutStop": 0,
+  "StrutHat StrutSeatDisc": 0,
+  "StrutStop StrutStopDisc": 0,
+  "StrutSeatDisc StrutSleeve": 0,
+  "StrutSleeve StrutLower": 0,
+  "StrutSleeve StrutUpper": 0,
+  "StrutSleeve StrutTopDisc": 0,
+  "StrutSleeve StrutCap": 0,
+  "StrutUpper StrutTopDisc": 0,
+  "StrutUpper StrutCap": 0,
+  "StrutTopDisc StrutNut": 0,
+  "StrutTopDisc StrutCap": 0,
+  "StrutNut StrutCap": 0
+}

@@ -445,6 +445,56 @@ for o,blob in zip(trows,tblobs):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==o['count']*6+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+# Rear wheel comparisons intentionally report interference. Preserve the
+# actual intersecting pairs instead of treating the upright margin as fit.
+wheel_report=read(ga_folder/'wheel-audit.json')
+centers=wheel_report['wheel_centers']
+for end,x,track in [('F',-510,1343),('R',1940,1383)]:
+    for side,sign in [('L',-1),('R',1)]:
+        assert centers[end+side]==[x,sign*track/2,150]
+assert abs(sum(wheel_report['overhang_with_guards'])+2450-4395.873)<.001
+for minutes in ['0','-30']:
+    checks=wheel_report['camber_minutes'][minutes]
+    expected=['R08','R12','R13','R14']+(['TubR06'] if minutes=='-30' else [])
+    assert len(checks)==32
+    assert {k for k,p in checks.items() if p['volume']>.001}=={
+        'RubberR'+s+' '+k+s for k in expected for s in 'LR'}
+    assert all(len(p['region'])==6 for p in checks.values() if p['volume']>.001)
+rear_probe=read(ga_folder/'rear-sections.json')
+assert rear_probe['rail_gap_at_z400']=={'0':1,'10':.27243,'30':-1.18486,'50':-2.64509}
+mount=rear_probe['mount']
+assert mount['seat_z']==[578.8,581] and mount['free_height']==471
+assert len(mount['wire_crossings'])==12 and set(mount['spring_contacts_mm'].values())=={0}
+assert mount['tower_gaps_mm']['StrutLower']==mount['tower_gaps_mm']['StrutUpper']==0
+spring=read(ga_folder/'strut.json')
+assert len(spring)==12 and features(ga_folder/'Strut.FCStd')=={k:'Part::Feature' for k in spring}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Strut.step').read_bytes())==[b'Strut']+[(k+'  '+v[0]).encode() for k,v in spring.items()]
+case_set={'RubberRR','SportRR','TubR06R','R08R','R12R','R13R','R14R'}|{k for k,v in spring.items() if v[-1]=='Rear damper mount'}
+assert len(case_set)==17 and features(ga_folder/'RearWheelCheck.FCStd')=={k:'Part::Feature' for k in case_set}
+stations_report=read(ga_folder/'body-stations.json')
+assert stations_report['length_error']==300.873 and stations_report['cad_x'][1:5]==[-510,104,1135,1940]
+for ref in ('manual','brochure'):
+    x=stations_report[ref]['x']
+    assert x[1]==-510 and x[-2]==1940 and x[2]<104 and x[3]<1135
+spairs=read(ga_folder/'strut-fit.json')
+assert len(spairs)==17 and max(spairs.values())<.001
+wound=read(ga_folder/'strut-exchange.json')['Strut-StrutCoil']
+assert wound['adaptive_delta_mm3']<.1 and wound['boundary_mm']<.001 and wound['centroid_delta_mm']<.001
+sjs=(root/'viewer/strut.js').read_text(encoding='utf8').splitlines()
+srows=json.loads(sjs[0].removeprefix('catalog.push(...').removesuffix(');'))
+sblobs=json.loads(sjs[1].removeprefix('chunks.push(...').removesuffix(');'))
+assert len(sblobs)==12 and [o['key'] for o in srows]==list(spring)
+assert json.loads(sjs[2].removeprefix('const rearRailGaps=').removesuffix(';'))==rear_probe['rail_gap_at_z400']
+for item,blob in zip(srows,sblobs):
+    name=item['key']
+    assert [item[n] for n in ('name','row','color','offset','group')]==spring[name]
+    assert not item['base'] and item['category']=='image reference CAD'
+    entry=progress[item['row']]
+    assert name in entry['note'] and entry['path']=='cad/ga/Strut.step'
+    stream=zlib.decompress(base64.b64decode(blob,validate=True))
+    n=item['count']
+    assert len(stream)==n*6+item['faces']*(12 if item['wide'] else 6)
+    assert max(memoryview(stream)[n*6:].cast('I' if item['wide'] else 'H'))<n
 reg_pairs=read(ga_folder/'datums-fit.json')
 assert len(reg_pairs)==106 and all(0<=v<.001 for v in reg_pairs.values())
 reg_fit=read(ga_folder/'datums-space.json')
@@ -851,4 +901,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

@@ -6,7 +6,7 @@
 
 [![GA engine, crank group, case section and both faces of the cylinder head](review.png)](https://tk0130.github.io/Open-914/#engine)
 
-[Review the cabin and mounted drivetrain](#cabin-registration) or [compare the previous mounting study](#mounting-datums).
+[Check rear wheel clearance and the spring stack](#rear-wheel-validation). [Review the cabin and mounted drivetrain](#cabin-registration) or [compare the previous mounting study](#mounting-datums).
 
 ## Inspect the assembly
 
@@ -131,6 +131,58 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Rear wheel validation
+
+[Rear tire interference](https://tk0130.github.io/Open-914/#wheelcheck) · [Rail gap](https://tk0130.github.io/Open-914/#railcheck) · [FreeCAD interference assembly](RearWheelCheck.FCStd) · [Wheel audit](wheel-audit.json) · [Section probes](rear-sections.json) · [Body stations](body-stations.json)
+
+**The registered rear wheel does not clear the surrounding model.** The prior 1 mm result describes only an upright tire beside the revised rail. The wider check finds four other conflicts per side even with the wheels upright. At the reference camber of −30′ (−0.5°), the tire also crosses each rail. The [previous 64-pair comparison](#cabin-registration) covered different pairs and a different pose.
+
+### Body to axle measurements
+
+![Side projection from the exterior CAD with axle stations and two independent image traces](body-stations.png)
+
+The [1974 owner's manual diagram](https://p914.org/p914_dim_74.htm) and the [1974 US brochure, p. 4](https://xr793.com/wp-content/uploads/2020/07/1974-Porsche-914-V2.pdf#page=4) establish the overall dimensions. The manual also gives the axle spacing and tracks on 5½ J rims. Distances are in mm. The CAD coordinate system uses X aft, Y right and Z up.
+
+| Check | Published | CAD | Assessment |
+|---|---:|---:|---|
+| Wheelbase | 2450 | 2450 | Wheel centers at X −510 and +1940. This validates their separation only. |
+| Front and rear track | 1343 / 1383 | 1343 / 1383 | Upright wheel midplanes. The ET40 rear wheel face is at absolute Y 731.5. |
+| Overall length | 4095 | 4395.87 | **300.87 too long** across guards B03 and B07. Even the two bumper faces span 4209.61. |
+| Combined overhang | 1645 derived | 1945.87 | CAD front 930.87 and rear 1015.00. The absolute split needs a body fixture reference. |
+| Overall width | 1650 | 1658.48 at rear quarter skins alone | A section already exceeds the overall width. The skins remain provisional. |
+| Empty height | 1230 | 1274.5 using a 323 radius | Conditional estimate from roof Z 1101.5 and hub Z 150. The loaded tire radius and hub-to-floor height remain unknown. |
+
+[Trace calculation](body_stations.py) uses the 724 × 500 manual illustration and a separate [US brochure cover photograph](https://xr793.com/wp-content/uploads/2020/07/1974-Porsche-914-V2.pdf#page=1) rendered at 1800 × 1272. For each, X = −510 + 2450 × (column − front wheel column) / (rear wheel column − front wheel column). The photograph faces the opposite way. No length correction was applied. Their projected lengths differ from the printed length by +81 and −127. Both place the lower door corners roughly 100 mm ahead of the CAD. Perspective, scale and drawn edges prevent a precise adjustment. Keep the axle, door, guards and rear hard points fixed until measured. The upper mount is currently 135 aft of the axle and the inboard arm pivot 324 forward. Neither offset is confirmed.
+
+### Rear tire and wheel
+
+![Right rear wheel and longitudinal sections with camber sensitivity](wheel-section.png)
+
+The [Porsche workshop manual, Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) gives −30′ ±20′ at curb weight and 0° to 15′ toe-in per wheel in the 1973 and 1975 tables. Those adjacent years agree. We use them as an alignment reference for 1974. We did not apply the 1975 full-load track or wheelbase. The [wheel study](../fitments/README.md#wheels-and-brakes) uses a representative 165 × 646 casing. Check the particular tire, rim and mounted width.
+
+The viewer rotates the right wheel around its fixed center, with zero toe. FreeCAD opens the seven comparison solids at −30′ and ten upper mounting parts. The wheel view STEP link supplies the standalone wheel set. The camber control samples a line at X 1940 and Z 400. The right rail outer skin lies at Y 608. A negative difference means the inside tire surface is inboard of the rail face. The readout comes from the native CAD. The screen mesh is for inspection.
+
+| Camber | Signed gap at probe | Additional result |
+|---|---:|---|
+| 0° | +1.00 | Upright comparison |
+| −10′ | +0.27 | Probe only |
+| −30′ | −1.18 | Rail penetration on both sides |
+| −50′ | −2.65 | Probe only |
+
+The [solid check](wheel_audit.py) tests each rim and tire against the revised longitudinal, consoles, shelves, tower, closing panels, luggage floor, battery stand and tray, rear wheelhouses, quarter and rocker. It retains the cabin trial and excludes superseded rails. At 0° and −30′ there are 32 candidate pairs per pose after bounding box rejection. Both rims clear the tested panels. Both tires intersect R08 (outer console pad), R12 (tower), R13 (luggage wall) and R14 (engine closing panel) in both poses. At −30′ add TubR06 on both sides. [Intersection regions and common volumes](wheel-audit.json) identify where to inspect. Volume is sensitive to tread cuts and is not the distance a panel must move.
+
+Changing camber around the wheel center is a sensitivity test. Track at ground level, loaded radius, bushing deflection, toe, travel and CV articulation are outside it. The exposed error could come from the wheel, the body, or both. No panel has been cut to the tire envelope. For a useful [measurement report](https://github.com/TK0130/Open-914/issues/new), record tire model, inflation, vehicle load and alignment, measure hub center to floor and tower, then measure the inner sidewall to the rail and the hub to each bumper guard. Include a side photograph with a scale in the same plane.
+
+### Rear spring and mounts
+
+[Spring and plates](https://tk0130.github.io/Open-914/#strut) · [Upper bearing stack](https://tk0130.github.io/Open-914/#struthead) · [Right tower](https://tk0130.github.io/Open-914/#strutbearing) · [12 parts in FreeCAD](Strut.FCStd) · [STEP](Strut.step)
+
+![Unloaded rear spring with upper mounting parts and two seats](strut.png)
+
+[PET 502-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=244) supplies the part order and the four-cylinder spring set 914 333 901 00. This assembly shows one spring from that pair. The [Group 5 tables](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) agree on 471 free length, 95 mean coil diameter, 9.6 wire diameter, 11.5 total turns and 10 active. The pitch transitions, end grinding and handedness are estimated. The [lower ring](https://914rubber.com/rear-shock-mounting-bushing-articulated-ring), [upper ring](https://914rubber.com/rear-upper-shock-mounting-bushing-articulated-ring-upper) and [buffer and cover photos](https://old.stoddard.com/914/rear-suspension/rear-shocks-and-components.html) inform the shapes. The lower seat follows the Boge branch. The sleeve and locking nut use M12 × 1.5 envelopes. The four-cylinder nut has no confirmed number in this PET row.
+
+The [reopened spring](rear-sections.json) spans 471 with both ground lands touching their seats. The two articulated rings bear on opposite faces of the provisional right tower at Z 578.8 and 581.0. The ten upper parts clear the tower in the static test. The unloaded coil and bottom seat are excluded from that tower fit. No installed spring length, preload, spring rate, damper or trailing arm is implied. [17 internal checks](strut-fit.json) pass the 0.001 mm³ limit. Standard STEP quadrature flagged the helix. [Edge sampling and adaptive integration](strut-exchange.json) reduce the measured differences to under 0.009 mm³ in volume and 0.000005 mm at the centroid. These checks establish file consistency. Spring and suspension fit still require physical verification.
+
 ## Cabin registration
 
 [813-part assembly](https://tk0130.github.io/Open-914/#tubfit) · [Complete comparison car](https://tk0130.github.io/Open-914/#tubcar) · [FreeCAD assembly](CabinDrive.FCStd) · [11 revised parts in STEP](Tub.step) · [FreeCAD parts](Tub.FCStd) · [Previous interference view](https://tk0130.github.io/Open-914/#datumwall)
@@ -154,7 +206,7 @@ X increases aft, Y to the passenger side, Z up. All distances are in mm. The fla
 
 * [Mounting checks](tub-datums.json) intersect the cylindrical axes of all four tracks at Y ±220 and ±455. The front holes at X 417 and 447 and rear holes at 825.5 and 845.5 coincide with the beam and moving leaves. All four hinge axes are at X 860, Z 17.6. Five line probes meet the wall, including X 1079.8 at the pan center and 1069.8 at the tunnel crown.
 * [Clearances](tub-space.json) include 38.96 from each fiberglass shell to the upper sheet, 48.80 to the lower sheet and 204.24 from the inlet to the tunnel. The model retains small gaps at the seat interfaces, including 1.64 from shell to inner slider and 0.20 from beam to outer lower runner. Fasteners, shims and load-bearing contact need inspection.
-* **Rear tire margin is only 1.0 mm.** The rim has 3.5 mm. These are lateral envelope separations across X 1500–2400 in the static model. Tire flex, suspension motion and body tolerances could consume them. No road clearance or structural safety is established.
+* **The upright tire has a 1.0 mm lateral margin at the rail only.** The [camber check](#rear-wheel-validation) finds interference. The rim has 3.5 mm. These are lateral envelope separations across X 1500–2400 in the static model. Tire flex, suspension motion and body tolerances could consume them. No road clearance or structural safety is established.
 * The [previous 64 contacts](datums-space.json) each have a [replacement pair](tub-datums.json). Fifteen have disjoint exact bounds and 49 pass a solid intersection check. The [11 revised solids](tub-fit.json) pass 24 internal candidate pairs. Another 342 candidate pairs involving the changes or [62 moved occurrences](tub-placement.json) pass at 0.001 mm³. The comparison uses 1511 occurrences, excludes superseded geometry and skips unchanged pairs within the rigid seat group. It does not certify the whole car.
 * The [813-part assembly](tub-assembly.json) was reopened and checked by name, solid count, volume and centroid. All 11 STEP parts reopened as valid solids. Standard quadrature flagged the tunnel at the compound trim. [Bidirectional edge sampling and adaptive integration](tub-exchange.json) compare 349 edges per solid and give differences below 0.001 mm³ and 0.000001 mm in centroid. These comparisons test the file exchange only.
 
@@ -340,6 +392,14 @@ python cad/fitments/exchange.py Tub
 & $fc cad/ga/tub_datums.py
 blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAtub GApans GAhinges GAports
 python cad/ga/tub_plate.py
+& $fc cad/ga/wheel_audit.py
+& $fc cad/ga/strut.py
+python cad/fitments/exchange.py Strut
+& $fc cad/ga/rear_sections.py
+& $fc cad/ga/wheel_case.py
+python cad/ga/body_stations.py
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAstrut GAstack GAcup GAhat
+python cad/ga/rear_plates.py
 python cad/ga/cooler_web.py
 # After tessellating the master, render the inspection plates.
 blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface GAair GAfanSplit GAimpeller GAairFlaps GAstat GAtins GAcarrier GAend GAendOpen GAplatePair GAmount GAwall GAtransmount GAtransfork GAtranscore GAtransend GAtranssplit GAregister GAregisterBar GAregisterPad GAregisterBay

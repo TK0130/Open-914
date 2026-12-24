@@ -19,6 +19,7 @@ def shot(name,keys,angle,w,h,offsets=None):
             low.append(pts.min(0));high.append(pts.max(0))
     lo=np.min(low,axis=0);hi=np.max(high,axis=0)
     width=max(hi[0]-lo[0],(hi[1]-lo[1])*w/h)*1.10
+    if name in ('GAstrut','GAstack'):width*=h/w
     frames[name]=(keys,((hi+lo)/2) @ m.T,angle,width,w,h)
 shot('GAfull',list(meta),(-.78,-.96,.61),2048,1170)
 shot('GAbare',select('GA crankshaft','GA piston group'),(-.46,-1,1.1),1280,962)
@@ -131,3 +132,11 @@ shot('GAtub',shell+runners+seats+bridge+list(air)+gear+[k for k in engine if not
 shot('GApans',shell+runners+['ShiftHousing','GearLever','ShiftGaiter','ShiftKnob'],(-.56,-.35,1.12),1536,1050,moved_seats)
 shot('GAhinges',[k for k in runners if k.endswith('L') or k.endswith(('LI','LO'))]+['TubC04','TubC03','C12'],(.47,-.74,.66),1250,850,moved_seats)
 shot('GAports',['TubC05','TubClutchTube','TubThrottleTube','TubC03','C12','SelectorRod','TubeSupport3'],(.86,-.46,.53),1400,790,moved_seats)
+
+strut=json.loads(Path('cad/ga/strut.json').read_text())
+meta.update(strut)
+head=[k for k in strut if strut[k][-1]=='Rear damper mount']
+shot('GAstrut',list(strut),(-.42,-1,.21),920,2040)
+shot('GAstack',head,(-.33,-1,.29),960,1740,{k:strut[k][3] for k in head})
+shot('GAcup',['StrutCup'],(-.54,-.71,.82),920,650)
+shot('GAhat',[k for k in head if k!='StrutCap'],(-.75,-.55,.55),920,765)

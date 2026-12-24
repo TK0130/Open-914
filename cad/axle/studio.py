@@ -38,7 +38,15 @@ susp={k for k,v in groups.items() if v[-1]=='Front suspension'}
 steer={k for k,v in groups.items() if v[-1]=='Steering rack'}
 column={k for k,v in groups.items() if v[-1]=='Steering column'}
 wheel=set("Handwheel WheelNut HornPad SwitchShell SignalLever WiperLever ColumnTube MainShaft ColumnRace ColumnClip1 ColumnClip2 Guide".split())
-views={'Front':((1.15,.55,.78),susp|steer|column|{'FrontDiscR','FrontDiscL'}),
+brake={k for k,v in groups.items() if v[-1]=='Front calipers and shields' and k.endswith('L')}
+plate={k for k in brake if k.startswith(('Splash','ShieldBolt','ShieldLock'))}
+caliper=brake-plate
+views={'Disc':((-.61,-1,.52),brake|{'FrontDiscL','HubCoverL'}),
+       'Caliper':((-.9,-1,.52),caliper),
+       'Spread':((-.88,-.49,.51),caliper),
+       'Guard':((.32,-1,.5),plate),
+       'Pivots':((-.52,-.76,1.2),{'WishboneL','FrontPivotBushL','RearPivotBushL','ArmClampL','TorsionL','AdjustL'}),
+       'Front':((1.15,.55,.78),susp|steer|column|{'FrontDiscR','FrontDiscL'}),
        'Frame':((.61,-.28,1.4),susp|steer|{'FrontDiscR','FrontDiscL'}),
        'Wheel':((1,-.50,.55),wheel),
        'Post':((-.26,-1,.48),column),
@@ -58,6 +66,10 @@ for name in sys.argv[sys.argv.index('--')+1:]:
         if key in ('Handwheel','HornPad','SwitchShell'):col={'Handwheel':'#323436','HornPad':'#464a4e','SwitchShell':'#383d42'}[key]
         with np.load(p/'master-mesh'/(key+'.npz')) as d:vs,faces=d['v'],d['f'].tolist()
         delta=Vector()
+        if name=='Spread':delta=Vector(row['offset'])*.48
+        if name=='Pivots' and 'Bush' in key:delta=Vector(row['offset'])*.45
+        if name=='Pivots' and key=='ArmClampL':delta=Vector((-154,17,-92))
+        if name=='Pivots' and key=='TorsionL':delta=Vector((-140,14,-7))
         if name=='Cross':delta=Vector(row['offset'])*.26
         if name=='Stub':delta=Vector(row['offset'])*.32
         if name=='Arm' and key=='TorsionL':delta=Vector((-133,-14,-6))
@@ -80,6 +92,9 @@ for name in sys.argv[sys.argv.index('--')+1:]:
         metal.inputs['Base Color'].default_value=tuple((int(col[i:i+2],16)/255)**2.2*.94 for i in (1,3,5))+(1,)
         metal.inputs['Metallic'].default_value=.78 if key.startswith(('Insert','FrontDisc','Torsion','Strut','Cardan','Wedge','TopNut','LowerShaft','Rack','TieRod','ColumnTube','Thrust','Hub')) else .06
         metal.inputs['Roughness'].default_value=.19 if key.startswith(('Insert','FrontDisc','Torsion','Strut','Cardan','Wedge','TopNut','LowerShaft','Rack','TieRod','ColumnTube','Thrust','Hub')) else .48
+        if key.startswith(('Caliper','BridgeBolt','Backing','Piston','PadPin','BoltLock','Splash')):
+            metal.inputs['Metallic'].default_value=.56
+            metal.inputs['Roughness'].default_value=.35
         if key.startswith(('Handwheel','HornPad')):metal.inputs['Clearcoat'].default_value=.14
         ob.data.materials.append(mat)
     lo=Vector([min(v[i] for v in coords) for i in range(3)])

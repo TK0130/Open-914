@@ -1,6 +1,13 @@
 {
   "Tested CAD": [],
-  "Human reviewed CAD": [],
+  "Human reviewed CAD": [
+    {
+      "keys": [
+        "StockRoller"
+      ],
+      "evidence": "Stock parts/Mechanical/Trunk Roller Bushing/readme"
+    }
+  ],
   "Reverse engineered CAD": [],
   "3D Scanned CAD": [
     {
@@ -249,6 +256,92 @@
         "WiperLever",
         "Handwheel",
         "HornPad"
+      ],
+      "evidence": "cad/axle/README.md"
+    },
+    {
+      "keys": [
+        "SeatBaseFoamL",
+        "SeatBaseFoamR",
+        "SeatBackFoamL",
+        "SeatBackFoamR",
+        "SeatHeadFoamL",
+        "SeatHeadFoamR",
+        "SeatWingAFoamL",
+        "SeatWingAFoamR",
+        "SeatWingBFoamL",
+        "SeatWingBFoamR"
+      ],
+      "evidence": "cad/fitments/README.md"
+    },
+    {
+      "keys": [
+        "FrontPivotBushR",
+        "FrontPivotBushL",
+        "RearPivotBushR",
+        "RearPivotBushL",
+        "ShieldBolt1R",
+        "ShieldBolt1L",
+        "ShieldLock1R",
+        "ShieldLock1L",
+        "ShieldBolt2R",
+        "ShieldBolt2L",
+        "ShieldLock2R",
+        "ShieldLock2L",
+        "ShieldBolt3R",
+        "ShieldBolt3L",
+        "ShieldLock3R",
+        "ShieldLock3L",
+        "SplashR",
+        "SplashL",
+        "CaliperInR",
+        "CaliperInL",
+        "PistonInR",
+        "PistonInL",
+        "BoreSealInR",
+        "BoreSealInL",
+        "BackingInR",
+        "BackingInL",
+        "LiningInR",
+        "LiningInL",
+        "CaliperOutR",
+        "CaliperOutL",
+        "PistonOutR",
+        "PistonOutL",
+        "BoreSealOutR",
+        "BoreSealOutL",
+        "BackingOutR",
+        "BackingOutL",
+        "LiningOutR",
+        "LiningOutL",
+        "PadPin1R",
+        "PadPin1L",
+        "PadPin2R",
+        "PadPin2L",
+        "PadSpringR",
+        "PadSpringL",
+        "BridgeBolt1R",
+        "BridgeBolt1L",
+        "BridgeBolt2R",
+        "BridgeBolt2L",
+        "BridgeBolt3R",
+        "BridgeBolt3L",
+        "BridgeBolt4R",
+        "BridgeBolt4L",
+        "BleederBottomR",
+        "BleederBottomL",
+        "BleedCapBottomR",
+        "BleedCapBottomL",
+        "CaliperBoltBottomR",
+        "CaliperBoltBottomL",
+        "BleederTopR",
+        "BleederTopL",
+        "BleedCapTopR",
+        "BleedCapTopL",
+        "CaliperBoltTopR",
+        "CaliperBoltTopL",
+        "BoltLockR",
+        "BoltLockL"
       ],
       "evidence": "cad/axle/README.md"
     }

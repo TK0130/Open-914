@@ -35,14 +35,17 @@ Choose **All CAD categories** in the 3D viewer to filter the visible geometry an
 
 A classification describes evidence for one revision. It never certifies an entire part or assembly. Automated STEP, mesh and interference checks do not count as physical testing or human review. The [evidence register](cad/master/categories.json) records assignments. Unlisted parts default to **Crude placeholder**.
 
+The project owner marked the [rear trunk roller bushing](https://tk0130.github.io/Open-914/#roller) as **Human reviewed CAD**. The [original STEP and Printables link](Stock%20parts/Mechanical/Trunk%20Roller%20Bushing) are available for comparison. No physical fit test has been recorded.
+
 ## Explore the model
 
-The [master assembly](cad/master/README.md) opens with 574 solids. Hover over a part to see its name and catalog number. Six transparent panes reveal the seats. The wheels and brakes share their mounting planes, but the rear tires and rims still [intersect provisional chassis parts](cad/fitments/README.md#wheels-and-brakes). There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
+The [master assembly](cad/master/README.md) opens with 654 solids. Hover over a part to see its name and catalog number. Six transparent panes reveal the seats. The wheels and brakes share their mounting planes, but the rear tires and rims still [intersect provisional chassis parts](cad/fitments/README.md#wheels-and-brakes). There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
 
 | Area | Browser | CAD and evidence |
 | --- | --- | --- |
 | Wheels, tires and brakes | [All corners](https://tk0130.github.io/Open-914/#running) · [Front wheel](https://tk0130.github.io/Open-914/#wheel) | [Track, offset and clearance checks](cad/fitments/README.md#wheels-and-brakes) |
-| Seats | [Driver seat](https://tk0130.github.io/Open-914/#driver) · [Open cabin](https://tk0130.github.io/Open-914/#interior) | [Scans, teardown and CAD comparison](cad/fitments/README.md#seat-reconstruction) |
+| Seats | [Driver seat](https://tk0130.github.io/Open-914/#driver) · [Fiberglass shell](https://tk0130.github.io/Open-914/#shell) · [Foam](https://tk0130.github.io/Open-914/#padding) · [Covers](https://tk0130.github.io/Open-914/#trimseat) | [Scan sections and teardown](cad/fitments/README.md#seat-reconstruction) |
+| Front brakes and suspension | [Caliper](https://tk0130.github.io/Open-914/#caliper) · [Disc and shield](https://tk0130.github.io/Open-914/#discfit) · [Bushings](https://tk0130.github.io/Open-914/#pivots) | [Parts and static clearances](cad/axle/README.md#front-brakes-and-pivots) |
 | Domed US turn signals | [Lens](https://tk0130.github.io/Open-914/#signal) · [Installed](https://tk0130.github.io/Open-914/#corner) | [Lens geometry and reference photos](cad/fitments/README.md#domed-us-indicator-lenses) |
 | Cowl and air intake | [Cowl](https://tk0130.github.io/Open-914/#cowl) · [Installed close-up](https://tk0130.github.io/Open-914/#cowlfit) | [Formed ledge and estimated seal depth](cad/windshield/README.md#how-the-cowl-meets-the-glass) |
 | Windshield | [Glass and trim](https://tk0130.github.io/Open-914/#windshield) · [Installed](https://tk0130.github.io/Open-914/#glassfit) | [Glass curvature and frame sections](cad/windshield/README.md) |

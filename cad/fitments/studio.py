@@ -31,7 +31,7 @@ light((3,-1,.5),140,1.8,4,(.9,.95,1))
 light((-3,1,-1),135,.8,4,(.78,.91,1))
 light((0,-4,-2.5),65,3,1,(1,1,1))
 import numpy as np
-views={'Seat':(-1.4,-.95,.63),'Scan':(-1.4,-.95,.63),'Loose':(-1.3,-1,.63),
+views={'Mould':(-1.4,-.95,.63),'Padding':(-1.4,-.95,.63),'Seat':(-1.4,-.95,.63),'Scan':(-1.4,-.95,.63),'Loose':(-1.3,-1,.63),
        'Wheel':(-.44,-1,.24),'Signal':(-.42,-1,.37),'SignalFace':(-1,-.29,.53)}
 parts=json.loads(Path("cad/master/parts.json").read_text())
 for name in sys.argv[sys.argv.index('--')+1:]:
@@ -39,6 +39,8 @@ for name in sys.argv[sys.argv.index('--')+1:]:
     for row in parts:
         key=row['key'];col=row['color']
         if name=='Scan':use=key=='Fullseat'
+        elif name=='Mould':use=key=='SeatShellL'
+        elif name=='Padding':use=key=='SeatShellL' or key.endswith('FoamL')
         elif name in ('Seat','Loose'):use=row['group']=='Seats' and key.endswith('L')
         elif name=='Wheel':use=key.endswith('FL') or key=='FrontDiscL'
         else:use=key in ('L14L','L15L','L16L') if name=='SignalFace' else key=='L15L'

@@ -1,0 +1,18 @@
+{
+  "LiningInL FrontDiscL": 0.25,
+  "LiningOutL FrontDiscL": 0.25,
+  "SplashL FrontDiscL": 5.5171,
+  "CaliperInL FrontDiscL": 1.5,
+  "CaliperOutL FrontDiscL": 1.5,
+  "CaliperOutL SportFL": 5.69691,
+  "PadSpringL BackingInL": 0.05,
+  "PadSpringL BackingOutL": 0.05,
+  "LiningInR FrontDiscR": 0.25,
+  "LiningOutR FrontDiscR": 0.25,
+  "SplashR FrontDiscR": 5.5171,
+  "CaliperInR FrontDiscR": 1.5,
+  "CaliperOutR FrontDiscR": 1.5,
+  "CaliperOutR SportFR": 5.69691,
+  "PadSpringR BackingInR": 0.05,
+  "PadSpringR BackingOutR": 0.05
+}

@@ -33,17 +33,17 @@ def carrier():
     for y in (-107,107):
         support=strip([V(x,y-15,z) for x,z in [(-429,62),(-429,78),(-354,78),(-354,58),(-410,58)]],30*Y,3.2,4)
         q=q.fuse(support.cut(cyl(-370,y,50,5.5,34)))
-    sleeve=pivot(ring(22,31,span-42,span+21))
+    sleeve=pivot(ring(26.5,31,span-42,span+21))
     stand=profile([V(x,348,z) for x,z in [(-434,23),(-430,82),(-417,125),(-379,125),(-374,31),(-390,17)]],5,30*Y)
     stand=stand.fuse(cyl(b.x,363,119,19,11)).cut(cyl(b.x,363,75,6.25,58))
     stand=stand.cut(box(-381,340,86,20,48,30))
-    stand=stand.fuse(sleeve).cut(pivot(cyl(0,0,span-58,22,110)))
+    stand=stand.fuse(sleeve).cut(pivot(cyl(0,0,span-58,26.5,110)))
     return q.fuse(stand).fuse(stand.mirror(O,Y)).removeSplitter()
 def bracket():
     plate=profile([V(a.x+x,a.y+y,17) for x,y in [(-78,0),(-3,-55),(16,-52),(20,52),(-3,55)]],8,4*Z)
     for x,y in [(0,38.5),(0,-38.5),(-62,0)]:plate=plate.cut(cyl(a.x+x,a.y+y,15,5.7,9))
-    shell=pivot(ring(22.2,29,-33,13))
-    return plate.fuse(shell.fuse(box(a.x-24,a.y-12,8,31,24,10)))
+    shell=pivot(ring(26.5,30,-33,13))
+    return plate.fuse(shell.fuse(box(a.x-24,a.y-12,8,31,24,10))).cut(pivot(cyl(0,0,-45,26.5,72)))
 if __name__=='__main__':
     axle('Wishbone',lower(),'Lower wishbone',('P223-40','P223-43'),iron,(0,0,-88))
     axle('ArmClamp',bracket(),'Front pivot bracket','P223-47',dark,(-65,0,-99))
@@ -55,4 +55,7 @@ if __name__=='__main__':
     lever=profile([V(x,y,span+22) for x,y in [(-19,-16),(10,-20),(49,-11),(49,10),(12,17),(-18,18)]],7,13*Z)
     lever=lever.cut(cyl(0,0,span+21,11.7,16)).cut(cyl(38,0,span+21,5.3,17))
     axle('Adjust',pivot(lever),'Torsion bar adjuster','P224-07',dark,(83,0,-97))
+    for k,lo,hi,shift in [('Front',-33,13,-153),('Rear',span-42,span+16,172)]:
+        bush=lathe([(21.6,lo),(25,lo),(26.4,lo+1.5),(26.4,hi-1.5),(25,hi),(21.6,hi)],.45)
+        axle(k+'PivotBush',pivot(bush),k+' rubber wishbone bushing',('P223-40','P223-43'),rubber,(shift,0,-108))
     finish('arms')

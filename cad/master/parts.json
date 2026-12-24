@@ -8514,19 +8514,73 @@
   "scan": false
  },
  {
+  "key": "SeatShellL",
+  "native": "SeatShellL",
+  "name": "One-piece fiberglass seat shell L",
+  "group": "Seats",
+  "row": "P350-23",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 382 10",
+  "color": "#8a7861",
+  "offset": [
+   134,
+   0,
+   -100
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatBaseFoamL",
+  "native": "SeatBaseFoamL",
+  "name": "Foam for removable cushion L",
+  "group": "Seats",
+  "row": "P352-47",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 333 12",
+  "color": "#d2a76d",
+  "offset": [
+   0.0,
+   0.0,
+   104.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
   "key": "SeatBaseL",
   "native": "SeatBaseL",
-  "name": "Pleated seat cushion L",
+  "name": "Upholstery for removable cushion L",
   "group": "Seats",
   "row": "P352-47",
   "category": "3D Scanned CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 333 12",
-  "color": "#635a50",
+  "color": "#514a44",
   "offset": [
-   0,
-   0,
-   150
+   0.0,
+   0.0,
+   248.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatBackFoamL",
+  "native": "SeatBackFoamL",
+  "name": "Foam for back insert L",
+  "group": "Seats",
+  "row": "P350-23",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 382 10",
+  "color": "#d2a76d",
+  "offset": [
+   -117.65,
+   0.0,
+   26.0
   ],
   "base": true,
   "scan": false
@@ -8534,35 +8588,35 @@
  {
   "key": "SeatBackL",
   "native": "SeatBackL",
-  "name": "Pleated backrest insert L",
+  "name": "Upholstery for back insert L",
   "group": "Seats",
   "row": "P350-23",
   "category": "3D Scanned CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 382 10",
-  "color": "#635a50",
+  "color": "#514a44",
   "offset": [
-   -163,
-   0,
-   20
+   -280.55,
+   0.0,
+   62.0
   ],
   "base": true,
   "scan": false
  },
  {
-  "key": "SeatHeadL",
-  "native": "SeatHeadL",
-  "name": "Headrest pad L",
+  "key": "SeatWingAFoamL",
+  "native": "SeatWingAFoamL",
+  "name": "Foam for right bolster L",
   "group": "Seats",
   "row": "P350-23",
-  "category": "3D Scanned CAD",
+  "category": "image reference CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 382 10",
-  "color": "#403c39",
+  "color": "#d2a76d",
   "offset": [
-   0,
-   0,
-   190
+   0.0,
+   105.95,
+   0.0
   ],
   "base": true,
   "scan": false
@@ -8570,17 +8624,35 @@
  {
   "key": "SeatWingAL",
   "native": "SeatWingAL",
-  "name": "Right side bolster L",
+  "name": "Upholstery for right bolster L",
   "group": "Seats",
   "row": "P350-23",
   "category": "3D Scanned CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 382 10",
-  "color": "#403c39",
+  "color": "#312e2c",
   "offset": [
-   0,
-   140,
-   0
+   0.0,
+   252.65,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatWingBFoamL",
+  "native": "SeatWingBFoamL",
+  "name": "Foam for left bolster L",
+  "group": "Seats",
+  "row": "P350-23",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 382 10",
+  "color": "#d2a76d",
+  "offset": [
+   0.0,
+   -105.95,
+   0.0
   ],
   "base": true,
   "scan": false
@@ -8588,35 +8660,53 @@
  {
   "key": "SeatWingBL",
   "native": "SeatWingBL",
-  "name": "Left side bolster L",
+  "name": "Upholstery for left bolster L",
   "group": "Seats",
   "row": "P350-23",
   "category": "3D Scanned CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 382 10",
-  "color": "#403c39",
+  "color": "#312e2c",
   "offset": [
-   0,
-   -140,
-   0
+   0.0,
+   -252.65,
+   0.0
   ],
   "base": true,
   "scan": false
  },
  {
-  "key": "SeatShellL",
-  "native": "SeatShellL",
-  "name": "Seat bucket L",
+  "key": "SeatHeadFoamL",
+  "native": "SeatHeadFoamL",
+  "name": "Foam for headrest L",
   "group": "Seats",
   "row": "P350-23",
   "category": "image reference CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 382 10",
-  "color": "#383736",
+  "color": "#d2a76d",
   "offset": [
-   65,
-   0,
-   -68
+   0.0,
+   0.0,
+   100.75
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatHeadL",
+  "native": "SeatHeadL",
+  "name": "Upholstery for headrest L",
+  "group": "Seats",
+  "row": "P350-23",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 382 10",
+  "color": "#312e2c",
+  "offset": [
+   0.0,
+   0.0,
+   240.25
   ],
   "base": true,
   "scan": false
@@ -8874,19 +8964,73 @@
   "scan": false
  },
  {
+  "key": "SeatShellR",
+  "native": "SeatShellR",
+  "name": "One-piece fiberglass seat shell R",
+  "group": "Seats",
+  "row": "P351-34",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 381 12",
+  "color": "#8a7861",
+  "offset": [
+   134,
+   0,
+   -100
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatBaseFoamR",
+  "native": "SeatBaseFoamR",
+  "name": "Foam for removable cushion R",
+  "group": "Seats",
+  "row": "P352-47",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 333 12",
+  "color": "#d2a76d",
+  "offset": [
+   0.0,
+   0.0,
+   104.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
   "key": "SeatBaseR",
   "native": "SeatBaseR",
-  "name": "Pleated seat cushion R",
+  "name": "Upholstery for removable cushion R",
   "group": "Seats",
   "row": "P352-47",
   "category": "3D Scanned CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 333 12",
-  "color": "#635a50",
+  "color": "#514a44",
   "offset": [
-   0,
-   0,
-   150
+   0.0,
+   0.0,
+   248.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatBackFoamR",
+  "native": "SeatBackFoamR",
+  "name": "Foam for back insert R",
+  "group": "Seats",
+  "row": "P351-34",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 381 12",
+  "color": "#d2a76d",
+  "offset": [
+   -117.65,
+   0.0,
+   26.0
   ],
   "base": true,
   "scan": false
@@ -8894,35 +9038,35 @@
  {
   "key": "SeatBackR",
   "native": "SeatBackR",
-  "name": "Pleated backrest insert R",
+  "name": "Upholstery for back insert R",
   "group": "Seats",
   "row": "P351-34",
   "category": "3D Scanned CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 381 12",
-  "color": "#635a50",
+  "color": "#514a44",
   "offset": [
-   -163,
-   0,
-   20
+   -280.55,
+   0.0,
+   62.0
   ],
   "base": true,
   "scan": false
  },
  {
-  "key": "SeatHeadR",
-  "native": "SeatHeadR",
-  "name": "Headrest pad R",
+  "key": "SeatWingAFoamR",
+  "native": "SeatWingAFoamR",
+  "name": "Foam for right bolster R",
   "group": "Seats",
   "row": "P351-34",
-  "category": "3D Scanned CAD",
+  "category": "image reference CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 381 12",
-  "color": "#403c39",
+  "color": "#d2a76d",
   "offset": [
-   0,
-   0,
-   190
+   0.0,
+   105.95,
+   0.0
   ],
   "base": true,
   "scan": false
@@ -8930,17 +9074,35 @@
  {
   "key": "SeatWingAR",
   "native": "SeatWingAR",
-  "name": "Right side bolster R",
+  "name": "Upholstery for right bolster R",
   "group": "Seats",
   "row": "P351-34",
   "category": "3D Scanned CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 381 12",
-  "color": "#403c39",
+  "color": "#312e2c",
   "offset": [
-   0,
-   140,
-   0
+   0.0,
+   252.65,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatWingBFoamR",
+  "native": "SeatWingBFoamR",
+  "name": "Foam for left bolster R",
+  "group": "Seats",
+  "row": "P351-34",
+  "category": "image reference CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 381 12",
+  "color": "#d2a76d",
+  "offset": [
+   0.0,
+   -105.95,
+   0.0
   ],
   "base": true,
   "scan": false
@@ -8948,35 +9110,53 @@
  {
   "key": "SeatWingBR",
   "native": "SeatWingBR",
-  "name": "Left side bolster R",
+  "name": "Upholstery for left bolster R",
   "group": "Seats",
   "row": "P351-34",
   "category": "3D Scanned CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 381 12",
-  "color": "#403c39",
+  "color": "#312e2c",
   "offset": [
-   0,
-   -140,
-   0
+   0.0,
+   -252.65,
+   0.0
   ],
   "base": true,
   "scan": false
  },
  {
-  "key": "SeatShellR",
-  "native": "SeatShellR",
-  "name": "Seat bucket R",
+  "key": "SeatHeadFoamR",
+  "native": "SeatHeadFoamR",
+  "name": "Foam for headrest R",
   "group": "Seats",
   "row": "P351-34",
   "category": "image reference CAD",
   "evidence": "cad/fitments/README.md",
   "number": "914 521 381 12",
-  "color": "#383736",
+  "color": "#d2a76d",
   "offset": [
-   65,
-   0,
-   -68
+   0.0,
+   0.0,
+   100.75
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatHeadR",
+  "native": "SeatHeadR",
+  "name": "Upholstery for headrest R",
+  "group": "Seats",
+  "row": "P351-34",
+  "category": "3D Scanned CAD",
+  "evidence": "cad/fitments/README.md",
+  "number": "914 521 381 12",
+  "color": "#312e2c",
+  "offset": [
+   0.0,
+   0.0,
+   240.25
   ],
   "base": true,
   "scan": false
@@ -9047,6 +9227,78 @@
   "color": "#bba274",
   "offset": [
    75,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WedgeWasherR",
+  "native": "WedgeWasherR",
+  "name": "Wedge pin washer R",
+  "group": "Front suspension",
+  "row": "P227-18",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 089 006 02",
+  "color": "#acb7bf",
+  "offset": [
+   103,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WedgeWasherL",
+  "native": "WedgeWasherL",
+  "name": "Wedge pin washer L",
+  "group": "Front suspension",
+  "row": "P227-18",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 089 006 02",
+  "color": "#acb7bf",
+  "offset": [
+   103,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WedgeNutR",
+  "native": "WedgeNutR",
+  "name": "Wedge pin locknut R",
+  "group": "Front suspension",
+  "row": "P227-26",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 910 022 09",
+  "color": "#bba274",
+  "offset": [
+   130,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WedgeNutL",
+  "native": "WedgeNutL",
+  "name": "Wedge pin locknut L",
+  "group": "Front suspension",
+  "row": "P227-26",
+  "category": "Crude placeholder",
+  "evidence": "",
+  "number": "900 910 022 09",
+  "color": "#bba274",
+  "offset": [
+   130,
    0,
    0
   ],
@@ -9571,6 +9823,78 @@
    83,
    0,
    -97
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "FrontPivotBushR",
+  "native": "FrontPivotBushR",
+  "name": "Front rubber wishbone bushing R",
+  "group": "Front suspension",
+  "row": "P223-43",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 902 00",
+  "color": "#282d31",
+  "offset": [
+   -153,
+   0,
+   -108
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "FrontPivotBushL",
+  "native": "FrontPivotBushL",
+  "name": "Front rubber wishbone bushing L",
+  "group": "Front suspension",
+  "row": "P223-40",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 901 00",
+  "color": "#282d31",
+  "offset": [
+   -153,
+   0,
+   -108
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RearPivotBushR",
+  "native": "RearPivotBushR",
+  "name": "Rear rubber wishbone bushing R",
+  "group": "Front suspension",
+  "row": "P223-43",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 902 00",
+  "color": "#282d31",
+  "offset": [
+   172,
+   0,
+   -108
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RearPivotBushL",
+  "native": "RearPivotBushL",
+  "name": "Rear rubber wishbone bushing L",
+  "group": "Front suspension",
+  "row": "P223-40",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 341 901 00",
+  "color": "#282d31",
+  "offset": [
+   172,
+   0,
+   -108
   ],
   "base": true,
   "scan": false
@@ -10332,6 +10656,1122 @@
   "scan": false
  },
  {
+  "key": "ShieldBolt1R",
+  "native": "ShieldBolt1R",
+  "name": "M8 splash plate screw 1 R",
+  "group": "Front calipers and shields",
+  "row": "P254-34",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "N 010 235 3",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   157,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldBolt1L",
+  "native": "ShieldBolt1L",
+  "name": "M8 splash plate screw 1 L",
+  "group": "Front calipers and shields",
+  "row": "P254-34",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "N 010 235 3",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -157,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldLock1R",
+  "native": "ShieldLock1R",
+  "name": "B8 split washer 1 R",
+  "group": "Front calipers and shields",
+  "row": "P254-40",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "900 027 015 02",
+  "color": "#596771",
+  "offset": [
+   0,
+   112,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldLock1L",
+  "native": "ShieldLock1L",
+  "name": "B8 split washer 1 L",
+  "group": "Front calipers and shields",
+  "row": "P254-40",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "900 027 015 02",
+  "color": "#596771",
+  "offset": [
+   0,
+   -112,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldBolt2R",
+  "native": "ShieldBolt2R",
+  "name": "M8 splash plate screw 2 R",
+  "group": "Front calipers and shields",
+  "row": "P254-34",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "N 010 235 3",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   157,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldBolt2L",
+  "native": "ShieldBolt2L",
+  "name": "M8 splash plate screw 2 L",
+  "group": "Front calipers and shields",
+  "row": "P254-34",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "N 010 235 3",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -157,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldLock2R",
+  "native": "ShieldLock2R",
+  "name": "B8 split washer 2 R",
+  "group": "Front calipers and shields",
+  "row": "P254-40",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "900 027 015 02",
+  "color": "#596771",
+  "offset": [
+   0,
+   112,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldLock2L",
+  "native": "ShieldLock2L",
+  "name": "B8 split washer 2 L",
+  "group": "Front calipers and shields",
+  "row": "P254-40",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "900 027 015 02",
+  "color": "#596771",
+  "offset": [
+   0,
+   -112,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldBolt3R",
+  "native": "ShieldBolt3R",
+  "name": "M8 splash plate screw 3 R",
+  "group": "Front calipers and shields",
+  "row": "P254-34",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "N 010 235 3",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   157,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldBolt3L",
+  "native": "ShieldBolt3L",
+  "name": "M8 splash plate screw 3 L",
+  "group": "Front calipers and shields",
+  "row": "P254-34",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "N 010 235 3",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -157,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldLock3R",
+  "native": "ShieldLock3R",
+  "name": "B8 split washer 3 R",
+  "group": "Front calipers and shields",
+  "row": "P254-40",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "900 027 015 02",
+  "color": "#596771",
+  "offset": [
+   0,
+   112,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShieldLock3L",
+  "native": "ShieldLock3L",
+  "name": "B8 split washer 3 L",
+  "group": "Front calipers and shields",
+  "row": "P254-40",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "900 027 015 02",
+  "color": "#596771",
+  "offset": [
+   0,
+   -112,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SplashR",
+  "native": "SplashR",
+  "name": "Formed front brake splash plate R",
+  "group": "Front calipers and shields",
+  "row": "P254-24",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 801 02",
+  "color": "#535e61",
+  "offset": [
+   0,
+   77,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SplashL",
+  "native": "SplashL",
+  "name": "Formed front brake splash plate L",
+  "group": "Front calipers and shields",
+  "row": "P254-24",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 801 02",
+  "color": "#535e61",
+  "offset": [
+   0,
+   -77,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CaliperInR",
+  "native": "CaliperInR",
+  "name": "Inboard caliper casting R",
+  "group": "Front calipers and shields",
+  "row": "P254-58",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 426 00",
+  "color": "#ad905b",
+  "offset": [
+   0,
+   -296,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CaliperInL",
+  "native": "CaliperInL",
+  "name": "Inboard caliper casting L",
+  "group": "Front calipers and shields",
+  "row": "P254-54",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 425 00",
+  "color": "#ad905b",
+  "offset": [
+   0,
+   296,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PistonInR",
+  "native": "PistonInR",
+  "name": "Inboard 42 mm cup piston R",
+  "group": "Front calipers and shields",
+  "row": "P255-22",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 918 00",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -207,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PistonInL",
+  "native": "PistonInL",
+  "name": "Inboard 42 mm cup piston L",
+  "group": "Front calipers and shields",
+  "row": "P255-22",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 918 00",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   207,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BoreSealInR",
+  "native": "BoreSealInR",
+  "name": "Inboard piston seal R",
+  "group": "Front calipers and shields",
+  "row": "P256-26",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 698 471 A",
+  "color": "#282d31",
+  "offset": [
+   0,
+   -237,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BoreSealInL",
+  "native": "BoreSealInL",
+  "name": "Inboard piston seal L",
+  "group": "Front calipers and shields",
+  "row": "P256-26",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 698 471 A",
+  "color": "#282d31",
+  "offset": [
+   0,
+   237,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BackingInR",
+  "native": "BackingInR",
+  "name": "Inboard brake pad backing plate R",
+  "group": "Front calipers and shields",
+  "row": "P256-16",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 905 01",
+  "color": "#50575b",
+  "offset": [
+   0,
+   -133,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BackingInL",
+  "native": "BackingInL",
+  "name": "Inboard brake pad backing plate L",
+  "group": "Front calipers and shields",
+  "row": "P256-16",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 905 01",
+  "color": "#50575b",
+  "offset": [
+   0,
+   133,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LiningInR",
+  "native": "LiningInR",
+  "name": "Inboard friction material R",
+  "group": "Front calipers and shields",
+  "row": "P256-16",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 905 01",
+  "color": "#403c37",
+  "offset": [
+   0,
+   -88,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LiningInL",
+  "native": "LiningInL",
+  "name": "Inboard friction material L",
+  "group": "Front calipers and shields",
+  "row": "P256-16",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 905 01",
+  "color": "#403c37",
+  "offset": [
+   0,
+   88,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CaliperOutR",
+  "native": "CaliperOutR",
+  "name": "Outboard caliper casting R",
+  "group": "Front calipers and shields",
+  "row": "P254-58",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 426 00",
+  "color": "#ad905b",
+  "offset": [
+   0,
+   296,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CaliperOutL",
+  "native": "CaliperOutL",
+  "name": "Outboard caliper casting L",
+  "group": "Front calipers and shields",
+  "row": "P254-54",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 425 00",
+  "color": "#ad905b",
+  "offset": [
+   0,
+   -296,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PistonOutR",
+  "native": "PistonOutR",
+  "name": "Outboard 42 mm cup piston R",
+  "group": "Front calipers and shields",
+  "row": "P255-22",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 918 00",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   207,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PistonOutL",
+  "native": "PistonOutL",
+  "name": "Outboard 42 mm cup piston L",
+  "group": "Front calipers and shields",
+  "row": "P255-22",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 918 00",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -207,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BoreSealOutR",
+  "native": "BoreSealOutR",
+  "name": "Outboard piston seal R",
+  "group": "Front calipers and shields",
+  "row": "P256-26",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 698 471 A",
+  "color": "#282d31",
+  "offset": [
+   0,
+   237,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BoreSealOutL",
+  "native": "BoreSealOutL",
+  "name": "Outboard piston seal L",
+  "group": "Front calipers and shields",
+  "row": "P256-26",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 698 471 A",
+  "color": "#282d31",
+  "offset": [
+   0,
+   -237,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BackingOutR",
+  "native": "BackingOutR",
+  "name": "Outboard brake pad backing plate R",
+  "group": "Front calipers and shields",
+  "row": "P256-16",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 905 01",
+  "color": "#50575b",
+  "offset": [
+   0,
+   133,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BackingOutL",
+  "native": "BackingOutL",
+  "name": "Outboard brake pad backing plate L",
+  "group": "Front calipers and shields",
+  "row": "P256-16",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 905 01",
+  "color": "#50575b",
+  "offset": [
+   0,
+   -133,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LiningOutR",
+  "native": "LiningOutR",
+  "name": "Outboard friction material R",
+  "group": "Front calipers and shields",
+  "row": "P256-16",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 905 01",
+  "color": "#403c37",
+  "offset": [
+   0,
+   88,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LiningOutL",
+  "native": "LiningOutL",
+  "name": "Outboard friction material L",
+  "group": "Front calipers and shields",
+  "row": "P256-16",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "914 351 905 01",
+  "color": "#403c37",
+  "offset": [
+   0,
+   -88,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PadPin1R",
+  "native": "PadPin1R",
+  "name": "Pad retaining pin 1 R",
+  "group": "Front calipers and shields",
+  "row": "P255-29",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 261 A",
+  "color": "#acb7bf",
+  "offset": [
+   -85,
+   -182,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PadPin1L",
+  "native": "PadPin1L",
+  "name": "Pad retaining pin 1 L",
+  "group": "Front calipers and shields",
+  "row": "P255-29",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 261 A",
+  "color": "#acb7bf",
+  "offset": [
+   -85,
+   182,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PadPin2R",
+  "native": "PadPin2R",
+  "name": "Pad retaining pin 2 R",
+  "group": "Front calipers and shields",
+  "row": "P255-29",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 261 A",
+  "color": "#acb7bf",
+  "offset": [
+   -85,
+   -182,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PadPin2L",
+  "native": "PadPin2L",
+  "name": "Pad retaining pin 2 L",
+  "group": "Front calipers and shields",
+  "row": "P255-29",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 261 A",
+  "color": "#acb7bf",
+  "offset": [
+   -85,
+   182,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PadSpringR",
+  "native": "PadSpringR",
+  "name": "Pad expansion spring R",
+  "group": "Front calipers and shields",
+  "row": "P255-51",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 269 A",
+  "color": "#b0a585",
+  "offset": [
+   -161,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PadSpringL",
+  "native": "PadSpringL",
+  "name": "Pad expansion spring L",
+  "group": "Front calipers and shields",
+  "row": "P255-51",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 269 A",
+  "color": "#b0a585",
+  "offset": [
+   -161,
+   0,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BridgeBolt1R",
+  "native": "BridgeBolt1R",
+  "name": "Caliper through bolt 1 R",
+  "group": "Front calipers and shields",
+  "row": "P255-03",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 141 A",
+  "color": "#596771",
+  "offset": [
+   -33,
+   -379,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BridgeBolt1L",
+  "native": "BridgeBolt1L",
+  "name": "Caliper through bolt 1 L",
+  "group": "Front calipers and shields",
+  "row": "P255-03",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 141 A",
+  "color": "#596771",
+  "offset": [
+   -33,
+   379,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BridgeBolt2R",
+  "native": "BridgeBolt2R",
+  "name": "Caliper through bolt 2 R",
+  "group": "Front calipers and shields",
+  "row": "P255-03",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 141 A",
+  "color": "#596771",
+  "offset": [
+   -33,
+   -379,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BridgeBolt2L",
+  "native": "BridgeBolt2L",
+  "name": "Caliper through bolt 2 L",
+  "group": "Front calipers and shields",
+  "row": "P255-03",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 141 A",
+  "color": "#596771",
+  "offset": [
+   -33,
+   379,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BridgeBolt3R",
+  "native": "BridgeBolt3R",
+  "name": "Caliper through bolt 3 R",
+  "group": "Front calipers and shields",
+  "row": "P255-11",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 143 A",
+  "color": "#596771",
+  "offset": [
+   -33,
+   -379,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BridgeBolt3L",
+  "native": "BridgeBolt3L",
+  "name": "Caliper through bolt 3 L",
+  "group": "Front calipers and shields",
+  "row": "P255-11",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 143 A",
+  "color": "#596771",
+  "offset": [
+   -33,
+   379,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BridgeBolt4R",
+  "native": "BridgeBolt4R",
+  "name": "Caliper through bolt 4 R",
+  "group": "Front calipers and shields",
+  "row": "P255-11",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 143 A",
+  "color": "#596771",
+  "offset": [
+   -33,
+   -379,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BridgeBolt4L",
+  "native": "BridgeBolt4L",
+  "name": "Caliper through bolt 4 L",
+  "group": "Front calipers and shields",
+  "row": "P255-11",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 143 A",
+  "color": "#596771",
+  "offset": [
+   -33,
+   379,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BleederBottomR",
+  "native": "BleederBottomR",
+  "name": "Bottom bleeder screw R",
+  "group": "Front calipers and shields",
+  "row": "P255-35",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -349,
+   -39
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BleederBottomL",
+  "native": "BleederBottomL",
+  "name": "Bottom bleeder screw L",
+  "group": "Front calipers and shields",
+  "row": "P255-35",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   349,
+   -39
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BleedCapBottomR",
+  "native": "BleedCapBottomR",
+  "name": "Bottom bleeder dust cap R",
+  "group": "Front calipers and shields",
+  "row": "P255-38",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "",
+  "color": "#282d31",
+  "offset": [
+   0,
+   -394,
+   -39
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BleedCapBottomL",
+  "native": "BleedCapBottomL",
+  "name": "Bottom bleeder dust cap L",
+  "group": "Front calipers and shields",
+  "row": "P255-38",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "",
+  "color": "#282d31",
+  "offset": [
+   0,
+   394,
+   -39
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CaliperBoltBottomR",
+  "native": "CaliperBoltBottomR",
+  "name": "Bottom M12 caliper bolt R",
+  "group": "Front calipers and shields",
+  "row": "P255-59",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "N 010 127 4",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -414,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CaliperBoltBottomL",
+  "native": "CaliperBoltBottomL",
+  "name": "Bottom M12 caliper bolt L",
+  "group": "Front calipers and shields",
+  "row": "P255-59",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "N 010 127 4",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   414,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BleederTopR",
+  "native": "BleederTopR",
+  "name": "Top bleeder screw R",
+  "group": "Front calipers and shields",
+  "row": "P255-35",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -349,
+   39
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BleederTopL",
+  "native": "BleederTopL",
+  "name": "Top bleeder screw L",
+  "group": "Front calipers and shields",
+  "row": "P255-35",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   349,
+   39
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BleedCapTopR",
+  "native": "BleedCapTopR",
+  "name": "Top bleeder dust cap R",
+  "group": "Front calipers and shields",
+  "row": "P255-38",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "",
+  "color": "#282d31",
+  "offset": [
+   0,
+   -394,
+   39
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BleedCapTopL",
+  "native": "BleedCapTopL",
+  "name": "Top bleeder dust cap L",
+  "group": "Front calipers and shields",
+  "row": "P255-38",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "",
+  "color": "#282d31",
+  "offset": [
+   0,
+   394,
+   39
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CaliperBoltTopR",
+  "native": "CaliperBoltTopR",
+  "name": "Top M12 caliper bolt R",
+  "group": "Front calipers and shields",
+  "row": "P255-59",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "N 010 127 4",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   -414,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CaliperBoltTopL",
+  "native": "CaliperBoltTopL",
+  "name": "Top M12 caliper bolt L",
+  "group": "Front calipers and shields",
+  "row": "P255-59",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "N 010 127 4",
+  "color": "#acb7bf",
+  "offset": [
+   0,
+   414,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BoltLockR",
+  "native": "BoltLockR",
+  "name": "Paired caliper tab washer R",
+  "group": "Front calipers and shields",
+  "row": "P255-56",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 291",
+  "color": "#bba274",
+  "offset": [
+   0,
+   -315,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BoltLockL",
+  "native": "BoltLockL",
+  "name": "Paired caliper tab washer L",
+  "group": "Front calipers and shields",
+  "row": "P255-56",
+  "category": "image reference CAD",
+  "evidence": "cad/axle/README.md",
+  "number": "411 615 291",
+  "color": "#bba274",
+  "offset": [
+   0,
+   315,
+   0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
   "key": "Seal38BodyL",
   "native": "Seal38BodyL",
   "name": "Seal38 Body L",
@@ -10877,8 +12317,8 @@
   "name": "Trunk roller bushing",
   "group": "Stock roller",
   "row": "P321-38",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "Human reviewed CAD",
+  "evidence": "Stock parts/Mechanical/Trunk Roller Bushing/readme",
   "number": "914 512 263 11",
   "color": "#cba056",
   "offset": [

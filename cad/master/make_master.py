@@ -142,12 +142,12 @@ for s,letter in [(-1,'L'),(1,'R')]:
         for k,(label,row,col,spread) in road_info.items():
             add(k+code+letter,label+' '+code+letter,'Road wheels',wheel(rim[k],front,s,40),row,col,[0,s*(535+spread),0])
     for k,(label,row,col,delta) in seat_info.items():
-        if k!='SeatBase' and s>0:row='P351-34'
+        if not k.startswith('SeatBase') and s>0:row='P351-34'
         add(k+letter,label+' '+letter,'Seats',at(seat[k],563,364*s,187),row,col,delta)
-assert len(items)==499
+assert len(items)==509
 for k,(label,row,col,offset,group) in axle_info.items():
     if k!='F01':add(k,label,group,shapes[k],row,col,offset)
-assert len(items)==574
+assert len(items)==654
 for s,letter in [(-1,'L'),(1,'R')]:
     for part in ['Seal38','Seal40']:
         for name,b in bearing_set(part):

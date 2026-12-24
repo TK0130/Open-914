@@ -18,8 +18,16 @@ def strut():
     web=profile([V(x,600,z) for x,z in [(-610,105),(-601,98),(-537,114),(-493,139),
         (-500,175),(-587,202),(-610,195),(-610,181),(-588,161),(-588,139),(-610,119)]],5,15*Y)
     for z in [112,188]:
-        web=web.fuse(cyl(-597,596,z,13,22,Y)).cut(cyl(-597,594,z,5.25,28,Y))
-    s=s.fuse(web)
+        web=web.fuse(cyl(-597,596,z,13,22,Y)).cut(cyl(-597,594,z,6.4,28,Y))
+    # Three tabs at the spindle root carry the late 914-4 splash plate.
+    face=ring(26,53,611,620)
+    for x,y in [(-44,0),(22,38),(22,-38)]:
+        face=face.cut(cyl(x,y,607,4.15,17))
+    # The recess around the spindle needs a positive overlap with the forging.
+    face=face.fuse(ring(19,32,612,619))
+    s=s.fuse(web).fuse(orient(face,hub,Y,-X))
+    for x,z in [(-44,0),(22,38),(22,-38)]:
+        s=s.cut(cyl(-510-x,609,150+z,4.15,12,Y))
     # Forged rear steering arm with taper seat and a raised boss for the rod end.
     arm=profile([V(x,y,118) for x,y in [(-532,562),(-487,551),(-397,537),(-382,534),
         (-376,554),(-426,560),(-498,590),(-523,587)]],6,16*Z)
@@ -31,8 +39,10 @@ def strut():
     return s.fuse(upright(tab)).cut(upright(cyl(0,0,101,22.5,204))).removeSplitter()
 def suspension():
     axle('Strut',strut(),'Wedge-pin strut and spindle',('P226-10','P226-12'),dark)
-    pin=cyl(-20,9,58,4.1,43,X).fuse(cyl(-22,9,58,5,2,X))
+    pin=cyl(-20,9,58,4.1,51,X).fuse(cyl(-22,9,58,5,2,X))
     axle('Wedge',upright(pin),'Ball joint wedge pin','P227-14',zinc,(75,0,0))
+    axle('WedgeWasher',upright(orient(ring(4.15,7.5,20,21.6),9*Y+58*Z,X)),'Wedge pin washer','P227-18',steel,(103,0,0))
+    axle('WedgeNut',upright(orient(nut(4.15,13,21.6,29.8),9*Y+58*Z,X)),'Wedge pin locknut','P227-26',zinc,(130,0,0))
     q=lathe([(0,-16),(18,-16),(20,-14),(20,7),(25,7),(25,12),(20,13),(20,15),
              (22,18),(22,22),(18,24),(19,28),(18,31),(12,34),(11,40),(9,41),(9,76),(8,77),(0,77)],
              [0,1,.5,0,1,.5,0,.7,1.3,1.4,1.1,1.1,1,1,1,.5,.3,.3,0])

@@ -8,13 +8,26 @@
 
 ## Seat reconstruction
 
-[Six solids in FreeCAD](Bucket.FCStd) · [STEP](Bucket.step) · [Full-seat scan](https://tk0130.github.io/Open-914/#seat) · [Loose foam scan](https://tk0130.github.io/Open-914/#foam) · [Cabin](https://tk0130.github.io/Open-914/#interior)
+[Eleven solids in FreeCAD](Bucket.FCStd) · [STEP](Bucket.step) · [Full-seat scan](https://tk0130.github.io/Open-914/#seat) · [Loose foam scan](https://tk0130.github.io/Open-914/#foam) · [Cabin](https://tk0130.github.io/Open-914/#interior)
 
 [Sample extraction](sample.py) reads both original STL archives from the [driver seat folder](../../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/3Dscans). The reconstruction assumes millimeters and uses a 19° alignment estimated from the base angle and symmetry plane. The full scan includes torn or missing material. [Cross sections](scan.json) sample the base every 30 mm and the back every 35 mm. The foam scan supplies a robust width estimate from its principal axes. It was captured separately and has no common origin with the seat.
 
-The [teardown guide](https://ninemotoring.com/2020/05/02/914-how-to-914-seat-recovery-part-1/) and [cushion rebuild](https://ninemotoring.com/2020/05/03/914-how-to-914-seat-recovery-part-2/), [exposed bolster and removable cushion](https://forums.pelicanparts.com/uploads26/IMG_43241761179721.jpg) and [bare pan and fastener holes](https://playgroundpar.com/cdn/shop/files/39885_01.jpg?v=1718246507) informed the division into a bucket, two bolsters, back insert, headrest pad and bottom cushion. The smooth cubic sections bridge missing samples. The pleat pattern and shell thickness are estimates. The visible upholstery follows the scans. The hidden bucket is an image-based approximation.
+The [teardown guide](https://ninemotoring.com/2020/05/02/914-how-to-914-seat-recovery-part-1/) and [cushion rebuild](https://ninemotoring.com/2020/05/03/914-how-to-914-seat-recovery-part-2/), [exposed bolster and removable cushion](https://forums.pelicanparts.com/uploads26/IMG_43241761179721.jpg) and [bare pan and fastener holes](https://playgroundpar.com/cdn/shop/files/39885_01.jpg?v=1718246507) show the molded seat and how the covering comes off. The [one-piece fiberglass shell](https://tk0130.github.io/Open-914/#shell) runs from the cushion pan around the hips into raised flanks, a cupped back and headrest support. Four provisional bores pierce the base. The rear step, exposed edge, laminate thickness and holes need measurement on a bare seat.
 
-The master puts the same reconstruction on both sides, centered at Y ±364 mm. The passenger side is an assumption. PET rows P350-23 and P351-34 identify the parent seats. The latter refers to a particular passenger trim listing. P352-47 identifies the US cushion. Individual padding components inherit the parent number when they lack separate listings. Trim color, seat adjustment, rails, fasteners, upholstery layers and seat-belt warning switches have not been reconstructed. [Stationary seat checks](seat-checks.json) cover the driver's side and nearby body geometry.
+[Five foam pieces](https://tk0130.github.io/Open-914/#padding) sit directly on the inner shell. Each has a separate [cover with turned edges](https://tk0130.github.io/Open-914/#trimseat). Use Explode in the [driver view](https://tk0130.github.io/Open-914/#driver) to lift the removable cushion, back insert, both bolsters and headrest. The cover and foam share trimmed surfaces. The nominal 1.35 mm separation of the cover control points is a modeling assumption. Vinyl versus leather, stitching, hidden wire, backing cloth, prongs, foam compression, underside trim and the warning switch remain unverified or omitted.
+
+### Scan comparison
+
+[Cross-section results](seat-sections.json) compare the finished center profile with the same worn driver scan used to shape it. Each row gives the station in mm, vertex count, median visible scan position, CAD position and signed CAD minus scan difference. The [sampling script](sections.py) takes a 50 mm wide strip, groups scan depths at gaps over 7 mm, drops clusters with fewer than ten points and selects the top of the cushion or the front of the backrest. This keeps separate surfaces on the rear of the seat out of the comparison.
+
+| Surface | Stations | Median absolute difference | Maximum absolute difference |
+|---|---:|---:|---:|
+| Cushion height | 14 | 0.52 mm | 2.27 mm |
+| Back and headrest depth | 19 | 0.79 mm | 3.93 mm |
+
+These are residuals at the center of one scan used for fitting. They do not establish original dimensions, side profile accuracy or production tolerance. The [layer check](seat-layers.json) samples the direction of separation between the surfaces at three depths through each layer. Positive projections help detect folds. This test does not measure true wall thickness, edge wrapping or global self-intersection. [Cabin checks](seat-checks.json) report 42 candidate comparisons against the earlier body study.
+
+Both seats use the driver geometry centered at Y ±364 mm. The passenger geometry is an assumption. P350-23 and P351-34 are the respective seat references, and P352-47 identifies the removable cushion. Foam and trim use their parent assembly numbers. Seat rails and adjustment hardware are still absent.
 
 ## Wheels and brakes
 
@@ -47,6 +60,8 @@ Run from the repository root with the [master dependencies](../master/README.md#
 $fc = 'C:/Program Files/FreeCAD 1.1/bin/python.exe'
 python cad/fitments/sample.py
 & $fc cad/fitments/seats.py
+& $fc cad/fitments/checkgrid.py
+& $fc cad/fitments/sections.py
 & $fc cad/fitments/road.py
 & $fc cad/fitments/indicator.py
 & $fc cad/fitments/save.py wheel
@@ -59,7 +74,7 @@ python cad/fitments/sample.py
 & $fc cad/fitments/audit.py vehicle
 python cad/fitments/exchange.py Road Bucket Signals Open914
 & $fc cad/master/tessellate.py
-blender --background --factory-startup --python-exit-code 1 --python cad/fitments/studio.py -- Seat Scan Loose Wheel Signal SignalFace
+blender --background --factory-startup --python-exit-code 1 --python cad/fitments/studio.py -- Seat Scan Loose Mould Padding Wheel Signal SignalFace
 python cad/fitments/board.py
 ```
 

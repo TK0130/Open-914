@@ -1,84 +1,182 @@
-"""Continuous cubic upholstery surfaces. Local X points aft, Z up, Y across."""
+"""Moulded seat shell and matching trim. X aft, Z up, Y across, in mm."""
 from common914 import *
-import numpy as np
 from save import prepare
-data=json.loads((folder/'scan.json').read_text())
-base=np.asarray(data['base_x_top_halfwidth'])
-back=np.asarray(data['back_z_front_halfwidth'])
-def interp(a,u,i=1):return float(np.interp(u,a[:,0],a[:,i]))
-# Closed section around a padded panel. Denser control near the stitched edges.
-section=[(0,1),(.66,1.02),(.89,1.04),(.98,1),(1,.87),(1,.48),(.997,.16),(.91,.02),(.72,0),(0,0)]
-section+=[(-u,v) for u,v in section[-2:0:-1]]
-def pad(rows):
-    n=len(section);m=len(rows)
+from math import sin,cos,radians
+import numpy as np
+
+# Successive transverse sections from the front roll through the lumbar bend to
+# the head. Each section is (x,z,normal angle,width/2,seam y,centre pad depth,
+# centre edge rise,bolster depth,shell lip rise). Rear and side returns are
+# inferred from aligned scan slices. The driver scan is incomplete at the base.
+stations=[]
+scan=json.loads((folder/'scan.json').read_text())
+X0,H,W=np.array(scan['base_x_top_halfwidth']).T
+def bottom(x,tuft=0):
+    t=x/435
+    z=-41-43*t+10*t*t
+    h=np.interp(x,X0,H)-z
+    w=np.interp(x,X0,W)
+    stations.append((x,z,0,w,scan['foam_middle_98pct'][1]/2-36*t,h,3+6*t,
+                     31+48*t*t+10*t,16+40*t*t,tuft))
+stations.extend([(3,-30,0,211,181,22,1,15,6,0),(5,-39,0,222,185,55,2,27,12,0)])
+bottom(21);bottom(45);bottom(72)
+for x in (111,163,215,267,319,371):
+    for dx,groove in [(-16,0),(-4,0),(0,7),(4,0),(16,0)]:bottom(x+dx,groove)
+bottom(411)
+# Continuous turn at the hips. A normal in the XZ plane rotates from +Z to -X.
+hip=len(stations)
+stations.extend([(438,-75,6,235,152,53,6,96,62,6),
+                 (466,-72,19,235,151,54,7,97,63,15),
+                 (490,-56,40,234,151,50,8,103,67,6),
+                 (503,-27,63,234,151,41,10,112,72,0),
+                 (511,6,84,233,151,39,17,120,74,0)])
+# The scan has a pronounced transverse hollow below the shoulder line.
+Z0,F,W0=np.array(scan['back_z_front_halfwidth']).T
+def back(z,tuft=0):
+    xp=np.interp(z,[0,55,175,290,410,450,480],[510,521,561,603,649,662,658])
+    dish=np.interp(z,[0,65,170,300,380,440],[15,22,27,17,4,-4])
+    peak=np.interp(z,[0,55,160,290,370,450,480],[117,131,117,103,78,79,78])
+    w=np.interp(z,Z0,W0) if z<375 else np.interp(z,[375,450,480],[207,199,181])
+    front=np.interp(z,Z0,F)+dish*.63
+    stations.append((xp,z,90,w,151+min(z/54,6),xp-front,dish,peak,peak*.57,tuft))
+for z in [46,108,170,232,294,356,418]:
+    for dz,groove in [(-16,0),(-4,0),(0,7),(4,0),(16,0)]:back(z+dz,groove)
+back(452);back(468)
+neck=len(stations)
+stations.extend([(658,482,90,181,146,99,-5,74,42,3),
+                 (657,490,90,164,134,98,-5,72,40,4),
+                 (656,499,90,154,126,97,-3,80,40,0),
+                 (654,524,90,144,116,91,0,85,38,0),
+                 (652,568,90,129,103,82,1,77,35,0),
+                 (650,599,90,124,99,76,0,72,32,0),
+                 (654,612,90,121,96,77,0,73,32,0),
+                 (675,621,90,118,94,96,0,90,39,0),
+                 (675,663,90,113,89,91,0,86,38,0),
+                 (672,680,90,110,85,77,0,68,29,0),
+                 (670,692,90,106,83,58,-1,43,21,0),
+                 (658,696,90,100,79,25,-1,20,9,0)])
+
+def section(i,layer):
+    x,z,deg,w,s,h,d,b,l,t=stations[i]
+    n=V(-sin(radians(deg)),0,cos(radians(deg)))
+    # Keep the tip of each flank moving forward through the bend. These
+    # intermediate control points are independent of the centre insert.
+    # Guide the raised rim around a tighter arc than the base of the tub.
+    crest=[(334,3),(344,4),(354,6),(359,7),(363,8),(368,10),
+           (374,12),(379,15),(383,18),(386,22),(388,26),(391,33)]
+    rim=[(335,-30),(350,-29),(360,-28),(368,-27),(379,-25),(393,-23),
+         (410,-19),(424,-13),(433,-6),(439,4),(442,16),(445,30)]
+    fall=min(1,max(0,(neck+3-i)/4))
+    # Tuple of transverse position, amount of rise and blend into sidewall.
+    # Three close poles at the piping line make a narrow upholstered valley.
+    xs=[0,s*.42,s*.74,s-12,s-4,s,s+3,s+(w-s)*.28,s+(w-s)*.61,w-3,w]
+    trim=[h-t,h-t,h+.68*d-t,h+d-.68*t,h+d-1-.35*t,
+          h+d-13*fall,h+d-4*fall,.48*(h+d)+.52*b,b+1,b-3,l+12]
+    mould=[0,.02*l,.05*l,.08*l,.11*l,.145*l,.21*l,.32*l,.50*l,.72*l,l]
+    # Centre dip from the aligned scan. Leave seam heights and the lateral
+    # support unchanged. Taper to zero at the rolled nose and hip transition.
+    if i<=hip:
+        dip=np.interp(x,[3,30,82,145,280,330,390,429],[0,2,2.5,6.8,6.1,7.1,4.6,0])
+    else:
+        dip=np.interp(z,[25,90,175,235,310,375,440,485,535,600,633,667,696],
+                      [0,0,1,4.5,3.8,2.4,1,0,3.2,3,0,3.5,0])
+    trim[0]-=dip
+    trim[1]-=.65*dip
+    trim[2]-=.18*dip
+    out=[]
+    for j,(y,f,g) in enumerate(zip(xs,trim,mould)):
+        r=j/10
+        glass=V(x,y*(1-.008*r),z)+n*g
+        outer=V(x,y,z)+n*f
+        if 30<=i<42:
+            u,v=crest[i-30]; xx,zz=rim[i-30]
+            guide=V(xx,0,zz)-V(x,0,z)-n*l
+            glass+=guide*(g/l)
+            if j==10:
+                outer=V(xx,w,zz)+12*(V(u,0,v)-V(xx,0,zz)).normalize()
+            else:
+                outer+=(V(u,0,v)-V(x,0,z)-n*b)*[0,0,0,0,0,0,.08,.56,.98,1][j]
+        if layer=='outside':p=glass+Y*(3.2*r**4)-n*(4-3*r**4)
+        elif layer=='inside':p=glass
+        elif layer=='foam':p=outer+(glass-outer)*(1.35/(glass-outer).Length)
+        else:p=outer
+        out.append(p)
+    return [V(p.x,-p.y,p.z) for p in out[:0:-1]]+out
+
+def surface(layer):
     surf=Part.BSplineSurface()
-    surf.buildFromPolesMultsKnots([list(a) for a in zip(*rows)],[1]*(n+1),[4]+[1]*(m-4)+[4],
-                                list(range(n+1)),list(range(m-2)),True,False,3,3)
-    caps=[Part.Face(Part.Wire([surf.vIso(h).toShape()])) for h in (0,m-3)]
-    q=Part.makeSolid(Part.makeShell([surf.toShape(),*caps]))
+    net=[section(i,layer) for i in range(len(stations))]
+    def knots(n):return [4]+[1]*(n-4)+[4],list(range(n-2))
+    u,ku=knots(len(net[0]));v,kv=knots(len(net))
+    surf.buildFromPolesMultsKnots([list(col) for col in zip(*net)],u,v,ku,kv,False,False,3,3)
+    return surf
+
+def panel(a,b,bounds):
+    a=a.copy();b=b.copy()
+    a.segment(*bounds);b.segment(*bounds)
+    sides=[a.toShape(),b.toShape()]
+    for curve,limits in [('uIso',bounds[:2]),('vIso',bounds[2:])]:
+        for t in limits:
+            edges=[getattr(p,curve)(t).toShape() for p in (a,b)]
+            sides.append(Part.makeRuledSurface(*edges))
+    q=Part.makeSolid(Part.makeShell(sides))
     if q.Volume<0:q.reverse()
-    return verify(q,'upholstery')
-def cushion():
-    rows=[]
-    w0=data['foam_middle_98pct'][1]/2
-    def add(x,drop=0,taper=1):
-        z=interp(base,x)-drop
-        w=(w0-4-.081*x)*taper
-        bottom=-32-.088*x
-        rows.append([V(x,y*w,(z+bottom)/2+(f-.5)*(z-bottom)*taper) for y,f in section])
-    add(2,10,.80);add(3,7,.95);add(12);add(52);add(94)
-    for x in [124,175,225,275,325,375]:
-        for d,r in [(-16,0),(-4,1),(0,8),(4,1),(16,0)]:add(x+d,r)
-    add(424);add(439,2,.96);add(442,7,.84)
-    return pad(rows)
-def seatback():
-    rows=[]
-    def add(z,drop=0,taper=1):
-        x=interp(back,z)+drop
-        w=(146+.034*z)*taper
-        rear=497+.305*z
-        rows.append([V((x+rear)/2+(.5-f)*(rear-x)*taper,y*w,z) for y,f in section])
-    add(-31,5,.84);add(-24,2,.99);add(0)
-    for z in [40,100,160,220,280,340,400]:
-        for d,r in [(-18,0),(-4,1),(0,9),(4,1),(18,0)]:add(z+d,r)
-    add(461);add(484,3,.985);add(490,9,.84)
-    return pad(rows)
-def head():
-    rows=[]
-    for h,x,r,w in [(491,582,646,106),(493,560,654,136),(509,557,655,143),(544,564,655,136),
-                    (600,571,655,123),(631,576,676,119),(672,586,675,113),(693,610,674,110),(696,628,657,101)]:
-        rows.append([V(r-f*(r-x),y*w,h) for y,f in section])
-    return pad(rows)
-def bolster():
-    rows=[]
-    for x,lo,hi,inside,outside in [(12,-27,-16,199,221),(21,-34,12,192,231),(52,-38,22,189,236),
-            (145,-52,6,179,234),(238,-68,5,174,233),(318,-76,12,165,234),(365,-79,23,161,234)]:
-        rows.append([V(x,inside+(y+1)*(outside-inside)/2,lo+f*(hi-lo)) for y,f in section])
-    for x,z,dx,dz in [(432,-75,-53,111),(482,-64,-86,118),(512,-33,-107,101)]:
-        rows.append([V(x+dx*f,196+37*y,z+dz*f) for y,f in section])
-    for h,front,rear,inside,outer in [(83,420,530,157,227),(145,439,555,157,224),(245,478,589,159,219),
-           (345,520,622,162,210),(420,547,651,164,202),(467,562,659,165,195),
-           (484,575,651,166,187),(489,605,633,170,181)]:
-        rows.append([V(rear-f*(rear-front),inside+(y+1)*(outer-inside)/2,h) for y,f in section])
-    return pad(rows)
-def bucket():
-    # Inferred return behind the scanned seat. Flexure and hardware omitted.
-    p=[(20,-42),(282,-82),(450,-83),(497,-61),(536,25),(672,488),(672,491),
-       (666,491),(666,489),(530,27),(492,-56),(449,-77),(283,-76),(20,-36)]
-    q=profile([V(x,-147,z) for x,z in p],[0,55,58,55,130,0,0,0,0,125,51,51,49,0],294*Y)
-    for x in (83,232,375):
-        for y in (-116,116):q=q.cut(cyl(x,y,-115,9,125))
-    for x in (61,390):
-        for y in (-83,83):q=q.cut(cyl(x,y,-115,4.2,125))
     return q
+
+def cover(inner,foam,skin,rect):
+    # Continue the cover around all four exposed foam edges. The inner and
+    # outer faces of each return follow the same trim lines as the neighbouring
+    # panel. No overlapping solids or boolean subtraction at the seams.
+    a,b,c,d=rect
+    u=lambda x: .05 if x in (0,18) else .21
+    v=lambda x: .065 if x in (0,skin.bounds()[-1]) else .105
+    i,j,k,l=a+u(a),b-u(b),c+v(c),d-v(d)
+    inset=(i,j,k,l)
+    pad=panel(inner,foam,inset)
+    outside=panel(inner,skin,rect)
+    # Remove each seating face and close the narrow return with four strips.
+    # Identify that face by the known inner corner of the tensor patch.
+    def top(q,r):
+        def on_back(f):
+            return sum(any((v.Point-inner.value(x,y)).Length<1e-5 for v in f.Vertexes)
+                       for x in r[:2] for y in r[2:])==4
+        picked=[f for f in q.Faces if not on_back(f)]
+        assert len(picked)==5
+        return picked
+    faces=top(outside,rect)+top(pad,inset)
+    for limits in [(a,i,c,d),(j,b,c,d),(i,j,c,k),(i,j,l,d)]:
+        patch=inner.copy();patch.segment(*limits)
+        faces.append(patch.toShape())
+    shell=Part.makeCompound(faces)
+    shell.sewShape()
+    assert len(shell.Shells)==1 and shell.Shells[0].isClosed()
+    q=Part.makeSolid(shell.Shells[0])
+    if q.Volume<0:q.reverse()
+    return pad,q
+
 def parts():
-    a=bolster()
-    return {'SeatBase':cushion(),'SeatBack':seatback(),'SeatHead':head(),'SeatWingA':a,'SeatWingB':a.mirror(O,Y),'SeatShell':bucket()}
+    out={}
+    outer,inner,foam,skin=map(surface,['outside','inside','foam','cover'])
+    full=outer.bounds()
+    shell=panel(outer,inner,full)
+    for x in [61,390]:
+        for y in [-83,83]:shell=shell.cut(cyl(x,y,-120,4.2,110))
+    out['SeatShell']=(shell,'One-piece fiberglass seat shell','P350-23','#8a7861',[134,0,-100])
+    # At cubic interior knot i-1 the cross section is centred on pole i.
+    turn=hip;shoulder=neck
+    for key,name,rect,offset in [
+        ('Base','removable cushion',(4,14,0,turn),[0,0,160]),
+        ('Back','back insert',(4,14,turn,shoulder),[-181,0,40]),
+        ('WingA','right bolster',(14,18,0,shoulder),[0,163,0]),
+        ('WingB','left bolster',(0,4,0,shoulder),[0,-163,0]),
+        ('Head','headrest',(0,18,shoulder,full[3]),[0,0,155])]:
+        row='P352-47' if key=='Base' else 'P350-23'
+        pad,trim=cover(inner,foam,skin,rect)
+        out['Seat'+key+'Foam']=(pad,'Foam for '+name,row,'#d2a76d',[a*.65 for a in offset])
+        out['Seat'+key]=(trim,'Upholstery for '+name,row,
+                         '#514a44' if key in ('Base','Back') else '#312e2c',[a*1.55 for a in offset])
+    return out
 if __name__=='__main__':
-    q=parts()
-    for k,s in q.items():put(k,s)
-    names=['Pleated seat cushion','Pleated backrest insert','Headrest pad','Right side bolster','Left side bolster','Seat bucket']
-    colors=['#635a50','#635a50','#403c39','#403c39','#403c39','#383736']
-    offsets=[[0,0,150],[-163,0,20],[0,0,190],[0,140,0],[0,-140,0],[65,0,-68]]
-    out={k:(s,n,'P352-47' if k=='SeatBase' else 'P350-23',c,d) for (k,s),n,c,d in zip(q.items(),names,colors,offsets)}
+    out=parts()
+    for k,(q,*_) in out.items():put(k,q)
     prepare('Bucket',out)

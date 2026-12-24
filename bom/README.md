@@ -2,7 +2,7 @@
 
 Open [BOM.html](../BOM.html) from a local checkout to search numbers, model codes, plates and CAD status. Expand a row to see notes and its catalog page. This file is generated. See [the workflow](../docs/method.md) for edits.
 
-**3,592 working lines** cover 2,523 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
+**3,595 working lines** cover 2,525 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Outside |
 |---|---:|---:|---:|---:|---:|---:|
@@ -12,11 +12,11 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | 114 |
 | [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | 17 |
-| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 40 | 126 | 177 | 140 |
+| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | 137 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | 400 |
-| **Total** | **162** | **241** | **479** | **2710** | **3592** | **3115** |
+| **Total** | **162** | **241** | **482** | **2710** | **3595** | **3112** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -25,8 +25,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | Row | Catalog number | Part or reference | State |
 |---|---|---|---|
 | P223-04 | 914 341 013 03 | [CrossTube Tubular carrier with rack pedestals and bored pivot sleeves. Estimated mounting pads.](../cad/axle/FrontAxle.step) | Study |
-| P223-40 | 914 341 901 00 | [WishboneL Lower wishbone L. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
-| P223-43 | 914 341 902 00 | [WishboneR Lower wishbone R. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P223-40 | 914 341 901 00 | [WishboneL Lower wishbone L. Static model. Check dimensions and application. Includes both pivot bushings by parent reference.](../cad/axle/FrontAxle.step) | Study |
+| P223-43 | 914 341 902 00 | [WishboneR Lower wishbone R. Static model. Check dimensions and application. Includes both pivot bushings by parent reference.](../cad/axle/FrontAxle.step) | Study |
 | P223-47 | 914 341 159 00 | [ArmClampR / ArmClampL Front pivot bracket. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P224-02 | 914 343 107 00 | [TorsionL 17.9 mm torsion bar L. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P224-04 | 914 343 108 00 | [TorsionR 17.9 mm torsion bar R. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
@@ -41,6 +41,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P226-49 | 911 341 049 05 | [BallR / BallL Lower ball joint and boot. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P226-62 | 901 341 425 01 | [BallNutR / BallNutL Slotted ball joint retainer. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P227-14 | 911 341 119 07 | [WedgeR / WedgeL Ball joint wedge pin. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P227-18 | 900 089 006 02 | [WedgeWasherR Wedge pin washer R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P227-26 | 900 910 022 09 | [WedgeNutR Wedge pin locknut R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
 | P228-06 | 311 405 625 D | [Front inner tapered bearing, 914-4. Timken L45449 / L45410 reference, 21 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Inner.step) | Study |
 | P228-10 | 311 405 645 | [Front outer tapered bearing, 914-4. Timken LM11749 / LM11710 reference, 14 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Outer.step) | Study |
 | P228-13 | 311 405 641 B | [Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection.](../cad/front-bearings/README.md) | Study |
@@ -77,6 +79,22 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P251-29 | 914 361 016 00 | [1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled.](../cad/fitments/Road.step) | Study |
 | P251-31 | 914 361 305 00 | [Wheel center cap. Retention inferred.](../cad/fitments/Road.step) | Study |
 | P254-18 | 411 407 075 B | [Late 914-4 front rotor with integral bearing hub. 281 x 11 mm, 92.2 mm overall height. Bearing seats and register require measurement.](../cad/discs/FrontDisc.step) | Study |
+| P254-24 | 914 351 801 02 | [SplashR Formed front brake splash plate R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P254-34 | N 010 235 3 | [ShieldBolt1R M8 splash plate screw 1 R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P254-40 | 900 027 015 02 | [ShieldLock1R B8 split washer 1 R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P254-54 | 914 351 425 00 | [CaliperInL Inboard caliper casting L. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P254-58 | 914 351 426 00 | [CaliperInR Inboard caliper casting R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-03 | 411 615 141 A | [BridgeBolt1R Caliper through bolt 1 R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-11 | 411 615 143 A | [BridgeBolt3R Caliper through bolt 3 R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-22 | 914 351 918 00 | [PistonInR Inboard 42 mm cup piston R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-29 | 411 615 261 A | [PadPin1R Pad retaining pin 1 R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-35 |  | [BleederBottomR Bottom bleeder screw R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-38 |  | [BleedCapBottomR Bottom bleeder dust cap R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-51 | 411 615 269 A | [PadSpringR Pad expansion spring R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-56 | 411 615 291 | [BoltLockR Paired caliper tab washer R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-59 | N 010 127 4 | [CaliperBoltBottomR Bottom M12 caliper bolt R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P256-16 | 914 351 905 01 | [BackingInR Inboard brake pad backing plate R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P256-26 | 411 698 471 A | [BoreSealInR Inboard piston seal R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
 | P258-06 | 914 352 401 10 | [Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification.](../cad/discs/README.md) | Study |
 | P258-07 | 900 013 037 02 | [Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope.](../cad/discs/Retainer.step) | Study |
 | P291-03 | 914 501 937 11 | [C01 Front cabin pan · PP344  /  C02 Rear cabin pan · PP345](../cad/center.step) | Study |
@@ -178,7 +196,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P318-25 | 914 559 231 10 | [B20L / B20R Paired barbed drain funnels relocated with the rain tray. Hoses omitted.](../cad/tail/Hatch.step) | Study |
 | P320-03 | 914 512 001 10 | [E08 and E09 Rear trunk lid with compound crown and matching inner pressing. Image reference CAD. Verify against original parts.](../cad/rear/Deck.step) | Study |
 | P320-07 | 914 512 191 10 | [R18L Rear lid shoulder bolt L · PET 803-10 item 3, plain shank  /  R18R Rear lid shoulder bolt R · PET 803-10 item 3, plain shank](../cad/rear.step) | Study |
-| P321-38 | 914 512 263 11 | [Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
+| P321-38 | 914 512 263 11 | [Human reviewed CAD per project owner. Printables model 827644. Physical fit and catalog match unconfirmed.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
 | P324-06 | 914 531 167 10 | [E03L Door skin with folded hems L · 804-00/1, skin region  /  E04L Pierced inner door pressing L · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
 | P324-08 | 914 531 168 10 | [E03R Door skin with folded hems R · 804-00/1, skin region  /  E04R Pierced inner door pressing R · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
 | P325-61 | 914 531 813 11 | [G36L Outer door perimeter seal L · 804-00/33](../cad/glazing.step) | Study |
@@ -221,9 +239,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P335-16 | 914 542 326 10 | [G12R Triangle setting rubber R · 805-00/17](../cad/glazing.step) | Study |
 | P335-17 | 914 542 039 12 | [G11L Raised door window L · 805-00/18, late clear pane  /  G32L Glass clamp and sash rail L · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
 | P335-25 | 914 542 040 12 | [G11R Raised door window R · 805-00/18, late clear pane  /  G32R Glass clamp and sash rail R · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
-| P350-23 | 914 521 382 10 | [Driver comfort seat assembly from the repository scan and teardown photographs. Rails and warning contact omitted.](../cad/fitments/Bucket.step) | Study |
-| P351-34 | 914 521 381 12 | [Passenger side estimate from the driver scan. Confirm trim, year and applicability.](../cad/fitments/Bucket.step) | Study |
-| P352-47 | 914 521 333 12 | [Separate pleated bottom cushions. Warning contact and wiring omitted.](../cad/fitments/Bucket.step) | Study |
+| P350-23 | 914 521 382 10 | [Continuous fiberglass shell, five foam pieces and five cover panels. Scan-based trim and inferred shell. Seat rails and warning contact omitted.](../cad/fitments/Bucket.step) | Study |
+| P351-34 | 914 521 381 12 | [Eleven-piece passenger seat based on the driver study. Confirm trim, dimensions and application.](../cad/fitments/Bucket.step) | Study |
+| P352-47 | 914 521 333 12 | [Removable seat cushion with separate foam and wrapped upholstery. Warning contact omitted.](../cad/fitments/Bucket.step) | Study |
 | P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
 | P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
 | P358-34 | 914 731 039 10 | [L23L Mirror foot and pivot arm L · 809-00/7, late stem  /  L24L Pressed mirror housing L · 809-00/7, ruled shoulder sections  /  L25L Glass retaining lip L · 809-00/7, black insert  /  L26L Flat mirror glass L · 809-00/7, driver](../cad/lighting.step) | Study |
@@ -382,7 +400,7 @@ The page links point to the first table page for each illustration in the US cat
 | 502-00 | [245](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) | Vibration damper · Stabiliser | 35 | 5 |
 | 601-00 | [248](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=248) | Wheels | 0 | 36 |
 | 601-05 | [251](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=251) | Wheels | 29 | 5 |
-| 602-00 | [254](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=254) | Disc brake · Front | 17 | 47 |
+| 602-00 | [254](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=254) | Disc brake · Front | 20 | 44 |
 | 603-00 | [258](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) | Disc brake · Rear | 31 | 14 |
 | 604-00 | [261](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) | Brake fluid reservoir · Brake master cylinder | 32 | 7 |
 | 604-05 | [264](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=264) | Brake lines | 44 | 26 |

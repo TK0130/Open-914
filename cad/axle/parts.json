@@ -43,6 +43,50 @@
   ],
   "Front suspension"
  ],
+ "WedgeWasherR": [
+  "Wedge pin washer R",
+  "P227-18",
+  "#acb7bf",
+  [
+   103,
+   0,
+   0
+  ],
+  "Front suspension"
+ ],
+ "WedgeWasherL": [
+  "Wedge pin washer L",
+  "P227-18",
+  "#acb7bf",
+  [
+   103,
+   0,
+   0
+  ],
+  "Front suspension"
+ ],
+ "WedgeNutR": [
+  "Wedge pin locknut R",
+  "P227-26",
+  "#bba274",
+  [
+   130,
+   0,
+   0
+  ],
+  "Front suspension"
+ ],
+ "WedgeNutL": [
+  "Wedge pin locknut L",
+  "P227-26",
+  "#bba274",
+  [
+   130,
+   0,
+   0
+  ],
+  "Front suspension"
+ ],
  "BallR": [
   "Lower ball joint and boot R",
   "P226-49",
@@ -359,6 +403,50 @@
    83,
    0,
    -97
+  ],
+  "Front suspension"
+ ],
+ "FrontPivotBushR": [
+  "Front rubber wishbone bushing R",
+  "P223-43",
+  "#282d31",
+  [
+   -153,
+   0,
+   -108
+  ],
+  "Front suspension"
+ ],
+ "FrontPivotBushL": [
+  "Front rubber wishbone bushing L",
+  "P223-40",
+  "#282d31",
+  [
+   -153,
+   0,
+   -108
+  ],
+  "Front suspension"
+ ],
+ "RearPivotBushR": [
+  "Rear rubber wishbone bushing R",
+  "P223-43",
+  "#282d31",
+  [
+   172,
+   0,
+   -108
+  ],
+  "Front suspension"
+ ],
+ "RearPivotBushL": [
+  "Rear rubber wishbone bushing L",
+  "P223-40",
+  "#282d31",
+  [
+   172,
+   0,
+   -108
   ],
   "Front suspension"
  ],
@@ -834,5 +922,687 @@
    249
   ],
   "Steering column"
+ ],
+ "ShieldBolt1R": [
+  "M8 splash plate screw 1 R",
+  "P254-34",
+  "#acb7bf",
+  [
+   0,
+   157,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldBolt1L": [
+  "M8 splash plate screw 1 L",
+  "P254-34",
+  "#acb7bf",
+  [
+   0,
+   -157,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldLock1R": [
+  "B8 split washer 1 R",
+  "P254-40",
+  "#596771",
+  [
+   0,
+   112,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldLock1L": [
+  "B8 split washer 1 L",
+  "P254-40",
+  "#596771",
+  [
+   0,
+   -112,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldBolt2R": [
+  "M8 splash plate screw 2 R",
+  "P254-34",
+  "#acb7bf",
+  [
+   0,
+   157,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldBolt2L": [
+  "M8 splash plate screw 2 L",
+  "P254-34",
+  "#acb7bf",
+  [
+   0,
+   -157,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldLock2R": [
+  "B8 split washer 2 R",
+  "P254-40",
+  "#596771",
+  [
+   0,
+   112,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldLock2L": [
+  "B8 split washer 2 L",
+  "P254-40",
+  "#596771",
+  [
+   0,
+   -112,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldBolt3R": [
+  "M8 splash plate screw 3 R",
+  "P254-34",
+  "#acb7bf",
+  [
+   0,
+   157,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldBolt3L": [
+  "M8 splash plate screw 3 L",
+  "P254-34",
+  "#acb7bf",
+  [
+   0,
+   -157,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldLock3R": [
+  "B8 split washer 3 R",
+  "P254-40",
+  "#596771",
+  [
+   0,
+   112,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "ShieldLock3L": [
+  "B8 split washer 3 L",
+  "P254-40",
+  "#596771",
+  [
+   0,
+   -112,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "SplashR": [
+  "Formed front brake splash plate R",
+  "P254-24",
+  "#535e61",
+  [
+   0,
+   77,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "SplashL": [
+  "Formed front brake splash plate L",
+  "P254-24",
+  "#535e61",
+  [
+   0,
+   -77,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "CaliperInR": [
+  "Inboard caliper casting R",
+  "P254-58",
+  "#ad905b",
+  [
+   0,
+   -296,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "CaliperInL": [
+  "Inboard caliper casting L",
+  "P254-54",
+  "#ad905b",
+  [
+   0,
+   296,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "PistonInR": [
+  "Inboard 42 mm cup piston R",
+  "P255-22",
+  "#acb7bf",
+  [
+   0,
+   -207,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "PistonInL": [
+  "Inboard 42 mm cup piston L",
+  "P255-22",
+  "#acb7bf",
+  [
+   0,
+   207,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BoreSealInR": [
+  "Inboard piston seal R",
+  "P256-26",
+  "#282d31",
+  [
+   0,
+   -237,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BoreSealInL": [
+  "Inboard piston seal L",
+  "P256-26",
+  "#282d31",
+  [
+   0,
+   237,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BackingInR": [
+  "Inboard brake pad backing plate R",
+  "P256-16",
+  "#50575b",
+  [
+   0,
+   -133,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BackingInL": [
+  "Inboard brake pad backing plate L",
+  "P256-16",
+  "#50575b",
+  [
+   0,
+   133,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "LiningInR": [
+  "Inboard friction material R",
+  "P256-16",
+  "#403c37",
+  [
+   0,
+   -88,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "LiningInL": [
+  "Inboard friction material L",
+  "P256-16",
+  "#403c37",
+  [
+   0,
+   88,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "CaliperOutR": [
+  "Outboard caliper casting R",
+  "P254-58",
+  "#ad905b",
+  [
+   0,
+   296,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "CaliperOutL": [
+  "Outboard caliper casting L",
+  "P254-54",
+  "#ad905b",
+  [
+   0,
+   -296,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "PistonOutR": [
+  "Outboard 42 mm cup piston R",
+  "P255-22",
+  "#acb7bf",
+  [
+   0,
+   207,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "PistonOutL": [
+  "Outboard 42 mm cup piston L",
+  "P255-22",
+  "#acb7bf",
+  [
+   0,
+   -207,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BoreSealOutR": [
+  "Outboard piston seal R",
+  "P256-26",
+  "#282d31",
+  [
+   0,
+   237,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BoreSealOutL": [
+  "Outboard piston seal L",
+  "P256-26",
+  "#282d31",
+  [
+   0,
+   -237,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BackingOutR": [
+  "Outboard brake pad backing plate R",
+  "P256-16",
+  "#50575b",
+  [
+   0,
+   133,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BackingOutL": [
+  "Outboard brake pad backing plate L",
+  "P256-16",
+  "#50575b",
+  [
+   0,
+   -133,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "LiningOutR": [
+  "Outboard friction material R",
+  "P256-16",
+  "#403c37",
+  [
+   0,
+   88,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "LiningOutL": [
+  "Outboard friction material L",
+  "P256-16",
+  "#403c37",
+  [
+   0,
+   -88,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "PadPin1R": [
+  "Pad retaining pin 1 R",
+  "P255-29",
+  "#acb7bf",
+  [
+   -85,
+   -182,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "PadPin1L": [
+  "Pad retaining pin 1 L",
+  "P255-29",
+  "#acb7bf",
+  [
+   -85,
+   182,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "PadPin2R": [
+  "Pad retaining pin 2 R",
+  "P255-29",
+  "#acb7bf",
+  [
+   -85,
+   -182,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "PadPin2L": [
+  "Pad retaining pin 2 L",
+  "P255-29",
+  "#acb7bf",
+  [
+   -85,
+   182,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "PadSpringR": [
+  "Pad expansion spring R",
+  "P255-51",
+  "#b0a585",
+  [
+   -161,
+   0,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "PadSpringL": [
+  "Pad expansion spring L",
+  "P255-51",
+  "#b0a585",
+  [
+   -161,
+   0,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BridgeBolt1R": [
+  "Caliper through bolt 1 R",
+  "P255-03",
+  "#596771",
+  [
+   -33,
+   -379,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BridgeBolt1L": [
+  "Caliper through bolt 1 L",
+  "P255-03",
+  "#596771",
+  [
+   -33,
+   379,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BridgeBolt2R": [
+  "Caliper through bolt 2 R",
+  "P255-03",
+  "#596771",
+  [
+   -33,
+   -379,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BridgeBolt2L": [
+  "Caliper through bolt 2 L",
+  "P255-03",
+  "#596771",
+  [
+   -33,
+   379,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BridgeBolt3R": [
+  "Caliper through bolt 3 R",
+  "P255-11",
+  "#596771",
+  [
+   -33,
+   -379,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BridgeBolt3L": [
+  "Caliper through bolt 3 L",
+  "P255-11",
+  "#596771",
+  [
+   -33,
+   379,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BridgeBolt4R": [
+  "Caliper through bolt 4 R",
+  "P255-11",
+  "#596771",
+  [
+   -33,
+   -379,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BridgeBolt4L": [
+  "Caliper through bolt 4 L",
+  "P255-11",
+  "#596771",
+  [
+   -33,
+   379,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BleederBottomR": [
+  "Bottom bleeder screw R",
+  "P255-35",
+  "#acb7bf",
+  [
+   0,
+   -349,
+   -39
+  ],
+  "Front calipers and shields"
+ ],
+ "BleederBottomL": [
+  "Bottom bleeder screw L",
+  "P255-35",
+  "#acb7bf",
+  [
+   0,
+   349,
+   -39
+  ],
+  "Front calipers and shields"
+ ],
+ "BleedCapBottomR": [
+  "Bottom bleeder dust cap R",
+  "P255-38",
+  "#282d31",
+  [
+   0,
+   -394,
+   -39
+  ],
+  "Front calipers and shields"
+ ],
+ "BleedCapBottomL": [
+  "Bottom bleeder dust cap L",
+  "P255-38",
+  "#282d31",
+  [
+   0,
+   394,
+   -39
+  ],
+  "Front calipers and shields"
+ ],
+ "CaliperBoltBottomR": [
+  "Bottom M12 caliper bolt R",
+  "P255-59",
+  "#acb7bf",
+  [
+   0,
+   -414,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "CaliperBoltBottomL": [
+  "Bottom M12 caliper bolt L",
+  "P255-59",
+  "#acb7bf",
+  [
+   0,
+   414,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BleederTopR": [
+  "Top bleeder screw R",
+  "P255-35",
+  "#acb7bf",
+  [
+   0,
+   -349,
+   39
+  ],
+  "Front calipers and shields"
+ ],
+ "BleederTopL": [
+  "Top bleeder screw L",
+  "P255-35",
+  "#acb7bf",
+  [
+   0,
+   349,
+   39
+  ],
+  "Front calipers and shields"
+ ],
+ "BleedCapTopR": [
+  "Top bleeder dust cap R",
+  "P255-38",
+  "#282d31",
+  [
+   0,
+   -394,
+   39
+  ],
+  "Front calipers and shields"
+ ],
+ "BleedCapTopL": [
+  "Top bleeder dust cap L",
+  "P255-38",
+  "#282d31",
+  [
+   0,
+   394,
+   39
+  ],
+  "Front calipers and shields"
+ ],
+ "CaliperBoltTopR": [
+  "Top M12 caliper bolt R",
+  "P255-59",
+  "#acb7bf",
+  [
+   0,
+   -414,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "CaliperBoltTopL": [
+  "Top M12 caliper bolt L",
+  "P255-59",
+  "#acb7bf",
+  [
+   0,
+   414,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BoltLockR": [
+  "Paired caliper tab washer R",
+  "P255-56",
+  "#bba274",
+  [
+   0,
+   -315,
+   0
+  ],
+  "Front calipers and shields"
+ ],
+ "BoltLockL": [
+  "Paired caliper tab washer L",
+  "P255-56",
+  "#bba274",
+  [
+   0,
+   315,
+   0
+  ],
+  "Front calipers and shields"
  ]
 }

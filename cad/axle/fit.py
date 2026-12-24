@@ -6,7 +6,7 @@ meta=json.loads((here/'parts.json').read_text())
 rows=json.loads((master/'parts.json').read_text())
 doc=App.openDocument(str(master/'Open914.FCStd'))
 items={r['key']:doc.getObject(r['native']).Shape for r in rows if r['base']}
-assert len(meta)==76 and meta.keys()<=items.keys()
+assert len(meta)==146 and meta.keys()<=items.keys()
 report={}
 boxes={k:q.optimalBoundingBox(False) for k,q in items.items() if k in meta}
 def check(a,b):

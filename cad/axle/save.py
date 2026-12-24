@@ -3,7 +3,7 @@ from axial import *
 from body_tools import export_checked
 import shutil
 data={}
-for name in ['corner','arms','steering','column']:
+for name in ['corner','arms','steering','column','calipers']:
     stage=json.loads((build/('ax-'+name+'.json')).read_text())
     assert not set(stage)&set(data)
     data.update(stage)

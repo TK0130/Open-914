@@ -76,7 +76,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 607
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 687
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -164,7 +164,7 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 574 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 654 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_bytes())
@@ -232,7 +232,7 @@ for hand in "LR":
 
 axle = here.parent / "axle"
 components = read(axle / "parts.json")
-assert len(components) == 76 and set(components) <= set(active)
+assert len(components) == 146 and set(components) <= set(active)
 assert features(axle / "FrontAxle.FCStd") == {k:"Part::Feature" for k in components}
 step = (axle / "FrontAxle.step").read_bytes()
 for key, fields in components.items():
@@ -241,11 +241,11 @@ for key, fields in components.items():
     assert [occurrence[k] for k in ("name","row","color","offset","group")] == fields
     link = progress[fields[1]]
     assert link["state"] == "Study" and link["path"] == "cad/axle/FrontAxle.step"
-for group, n in [("Front suspension",33),("Steering rack",19),("Steering column",23)]:
+for group, n in [("Front suspension",41),("Front calipers and shields",62),("Steering rack",19),("Steering column",23)]:
     assert sum(r[-1] == group for r in components.values()) == n
-assert len({r[1] for r in components.values()}) == 49
+assert len({r[1] for r in components.values()}) == 67
 axle_fit = read(axle / "interference.json")
-assert len(axle_fit) == 402 and all(0 <= v < .01 for v in axle_fit.values())
+assert len(axle_fit) == 818 and all(0 <= v < .01 for v in axle_fit.values())
 assert {"F01 ColumnBoot","Rack F01","Intermediate U18","Handwheel G01","LowerShaft CardanLowerIn"} <= axle_fit.keys()
 for side in "LR":
     for a,b in [("Strut","InnerCone"),("Strut","OuterCone"),("Strut","FrontDisc"),
@@ -253,6 +253,18 @@ for side in "LR":
         assert a+side+" "+b+("" if b=="CrossTube" else side) in axle_fit
     assert components["Strut"+side][1] == ("P226-10" if side=="L" else "P226-12")
     assert components["Wishbone"+side][1] == ("P223-40" if side=="L" else "P223-43")
+clearance=read(axle / "clearance.json")
+assert len(clearance)==16 and min(clearance.values())>0
+for side in "LR":
+    for label in ("In","Out"):
+        assert clearance["Lining"+label+side+" FrontDisc"+side]==.25
+        assert clearance["PadSpring"+side+" Backing"+label+side]==.05
+        assert components["Caliper"+label+side][1]==("P254-54" if side=="L" else "P254-58")
+    assert clearance["CaliperOut"+side+" SportF"+side]>5
+    for first,second in [("Strut","CaliperIn"),("Splash","FrontDisc"),("Wishbone","FrontPivotBush"),
+                         ("Wishbone","RearPivotBush"),("CaliperIn","LiningIn"),("CaliperOut","PadSpring")]:
+        a,b=first+side,second+side
+        assert a+" "+b in axle_fit or b+" "+a in axle_fit
 audit = read(axle / "exchange.json")
 surfaces = read(axle / "surfaces.json")
 assert {k.split("-",1)[0] for k in audit} == {"FrontAxle","Open914"}
@@ -296,19 +308,36 @@ prior_z, new_z = glass_profile["cowl_at_x_minus131_y0_mm"]
 assert 32 < new_z-prior_z < 33 and 643 < new_z < 644
 
 fit = here.parent / "fitments"
-for name, count in (("Road", 7), ("Bucket", 6), ("Signals", 2)):
+for name, count in (("Road", 7), ("Bucket", 11), ("Signals", 2)):
     keys = read(fit / (name + ".json"))
     assert len(keys) == count
     assert features(fit / (name + ".FCStd")) == {k:"Part::Feature" for k in keys}
     step = (fit / (name + ".step")).read_bytes()
     for k in keys:
         assert step.count(("PRODUCT('" + k + "  ").encode()) == 1
-for label, count in [("wheel",24),("seat",20),("lights",6)]:
+for label, count in [("wheel",24),("seat",42),("lights",6)]:
     tests_fit = read(fit / (label + "-checks.json"))
     assert len(tests_fit) == count and all(0 <= v < .01 for v in tests_fit.values())
 for name, row in read(fit / "exchange.json").items():
     assert row["adaptive_delta_mm3"] < .1 and row["centroid_delta_mm"] < .001 and row["edge_mm"] < .001, name
-assert len(read(fit / "exchange.json")) == 15
+assert len(read(fit / "exchange.json")) == 12
+assert assigned["StockRoller"][0] == "Human reviewed CAD"
+assert [r["key"] for r in parts if r["category"]=="Human reviewed CAD"] == ["StockRoller"]
+shells=read(fit / "Bucket.json")
+assert set(shells)=={"SeatShell"} | {"Seat"+k+t for k in ("WingA","WingB","Head","Base","Back") for t in ("","Foam")}
+sections=read(fit / "seat-sections.json")
+for name,n,limit in (("base",14,2.3),("back",19,4)):
+    samples=sections[name]["stations"]
+    assert len(samples)==n and max(abs(r[-1]) for r in samples)<limit
+    assert all(r[1]>=10 and abs(r[3]-r[2]-r[4])<.011 for r in samples)
+layers=read(fit / "seat-layers.json")
+assert len(layers)==9 and all(r["samples"]>50000 and r["min_projected_step_mm"]>0 for r in layers.values())
+for key in shells:
+    for hand in "LR":
+        row=next(r for r in parts if r["key"]==key+hand)
+        assert row["group"]=="Seats" and row["base"]
+        assert row["row"]==("P352-47" if key.startswith("SeatBase") else ("P350-23" if hand=="L" else "P351-34"))
+        assert row["category"]==("image reference CAD" if key.endswith(("Foam","Shell")) else "3D Scanned CAD")
 known = {"RTire R06R","RTire R08R","RTire R12R","RTire R13R","RTire R14R","RRim R06R"}
 conflicts = {k for k,v in read(fit / "vehicle-checks.json").items() if v > .01}
 assert conflicts <= known

@@ -7,12 +7,12 @@
   "P223-40": {
     "state": "Study",
     "path": "cad/axle/FrontAxle.step",
-    "note": "WishboneL Lower wishbone L. Static model. Check dimensions and application."
+    "note": "WishboneL Lower wishbone L. Static model. Check dimensions and application. Includes both pivot bushings by parent reference."
   },
   "P223-43": {
     "state": "Study",
     "path": "cad/axle/FrontAxle.step",
-    "note": "WishboneR Lower wishbone R. Static model. Check dimensions and application."
+    "note": "WishboneR Lower wishbone R. Static model. Check dimensions and application. Includes both pivot bushings by parent reference."
   },
   "P223-47": {
     "state": "Study",
@@ -83,6 +83,16 @@
     "state": "Study",
     "path": "cad/axle/FrontAxle.step",
     "note": "WedgeR / WedgeL Ball joint wedge pin. Static model. Check dimensions and application."
+  },
+  "P227-18": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WedgeWasherR Wedge pin washer R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P227-26": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WedgeNutR Wedge pin locknut R. Photo reconstruction. Dimensions and fit unverified."
   },
   "P228-06": {
     "state": "Study",
@@ -263,6 +273,86 @@
     "state": "Study",
     "path": "cad/discs/FrontDisc.step",
     "note": "Late 914-4 front rotor with integral bearing hub. 281 x 11 mm, 92.2 mm overall height. Bearing seats and register require measurement."
+  },
+  "P254-24": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "SplashR Formed front brake splash plate R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P254-34": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ShieldBolt1R M8 splash plate screw 1 R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P254-40": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ShieldLock1R B8 split washer 1 R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P254-54": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "CaliperInL Inboard caliper casting L. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P254-58": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "CaliperInR Inboard caliper casting R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-03": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BridgeBolt1R Caliper through bolt 1 R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-11": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BridgeBolt3R Caliper through bolt 3 R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-22": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "PistonInR Inboard 42 mm cup piston R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-29": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "PadPin1R Pad retaining pin 1 R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-35": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BleederBottomR Bottom bleeder screw R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-38": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BleedCapBottomR Bottom bleeder dust cap R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-51": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "PadSpringR Pad expansion spring R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-56": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BoltLockR Paired caliper tab washer R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-59": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "CaliperBoltBottomR Bottom M12 caliper bolt R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P256-16": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BackingInR Inboard brake pad backing plate R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P256-26": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BoreSealInR Inboard piston seal R. Photo reconstruction. Dimensions and fit unverified."
   },
   "P258-06": {
     "state": "Study",
@@ -527,7 +617,7 @@
   "P321-38": {
     "state": "CAD on file",
     "path": "Stock parts/Mechanical/Trunk Roller Bushing/Trunk roller bearing.step",
-    "note": "Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using."
+    "note": "Human reviewed CAD per project owner. Printables model 827644. Physical fit and catalog match unconfirmed."
   },
   "P334-27": {
     "state": "Study",
@@ -572,17 +662,17 @@
   "P350-23": {
     "state": "Study",
     "path": "cad/fitments/Bucket.step",
-    "note": "Driver comfort seat assembly from the repository scan and teardown photographs. Rails and warning contact omitted."
+    "note": "Continuous fiberglass shell, five foam pieces and five cover panels. Scan-based trim and inferred shell. Seat rails and warning contact omitted."
   },
   "P351-34": {
     "state": "Study",
     "path": "cad/fitments/Bucket.step",
-    "note": "Passenger side estimate from the driver scan. Confirm trim, year and applicability."
+    "note": "Eleven-piece passenger seat based on the driver study. Confirm trim, dimensions and application."
   },
   "P352-47": {
     "state": "Study",
     "path": "cad/fitments/Bucket.step",
-    "note": "Separate pleated bottom cushions. Warning contact and wiring omitted."
+    "note": "Removable seat cushion with separate foam and wrapped upholstery. Warning contact omitted."
   },
   "P353-61": {
     "state": "Listed externally",

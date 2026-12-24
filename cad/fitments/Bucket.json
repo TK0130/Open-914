@@ -1,62 +1,112 @@
 {
- "SeatBase": [
-  "Pleated seat cushion",
-  "P352-47",
-  "#635a50",
+ "SeatShell": [
+  "One-piece fiberglass seat shell",
+  "P350-23",
+  "#8a7861",
   [
+   134,
    0,
-   0,
-   150
+   -100
+  ]
+ ],
+ "SeatBaseFoam": [
+  "Foam for removable cushion",
+  "P352-47",
+  "#d2a76d",
+  [
+   0.0,
+   0.0,
+   104.0
+  ]
+ ],
+ "SeatBase": [
+  "Upholstery for removable cushion",
+  "P352-47",
+  "#514a44",
+  [
+   0.0,
+   0.0,
+   248.0
+  ]
+ ],
+ "SeatBackFoam": [
+  "Foam for back insert",
+  "P350-23",
+  "#d2a76d",
+  [
+   -117.65,
+   0.0,
+   26.0
   ]
  ],
  "SeatBack": [
-  "Pleated backrest insert",
+  "Upholstery for back insert",
   "P350-23",
-  "#635a50",
+  "#514a44",
   [
-   -163,
-   0,
-   20
+   -280.55,
+   0.0,
+   62.0
   ]
  ],
- "SeatHead": [
-  "Headrest pad",
+ "SeatWingAFoam": [
+  "Foam for right bolster",
   "P350-23",
-  "#403c39",
+  "#d2a76d",
   [
-   0,
-   0,
-   190
+   0.0,
+   105.95,
+   0.0
   ]
  ],
  "SeatWingA": [
-  "Right side bolster",
+  "Upholstery for right bolster",
   "P350-23",
-  "#403c39",
+  "#312e2c",
   [
-   0,
-   140,
-   0
+   0.0,
+   252.65,
+   0.0
+  ]
+ ],
+ "SeatWingBFoam": [
+  "Foam for left bolster",
+  "P350-23",
+  "#d2a76d",
+  [
+   0.0,
+   -105.95,
+   0.0
   ]
  ],
  "SeatWingB": [
-  "Left side bolster",
+  "Upholstery for left bolster",
   "P350-23",
-  "#403c39",
+  "#312e2c",
   [
-   0,
-   -140,
-   0
+   0.0,
+   -252.65,
+   0.0
   ]
  ],
- "SeatShell": [
-  "Seat bucket",
+ "SeatHeadFoam": [
+  "Foam for headrest",
   "P350-23",
-  "#383736",
+  "#d2a76d",
   [
-   65,
-   0,
-   -68
+   0.0,
+   0.0,
+   100.75
+  ]
+ ],
+ "SeatHead": [
+  "Upholstery for headrest",
+  "P350-23",
+  "#312e2c",
+  [
+   0.0,
+   0.0,
+   240.25
   ]
  ]
 }

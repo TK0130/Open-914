@@ -1,0 +1,420 @@
+{
+  "MountBar": [
+    "Side-shift engine carrier with linkage window",
+    "P132-19",
+    "#554e46",
+    [
+      -0.0,
+      -0.0,
+      -64.0
+    ],
+    "Engine carrier"
+  ],
+  "MountWall": [
+    "Two-stage lower firewall pressing",
+    "P297-53",
+    "#769da7",
+    [
+      -180.0,
+      -0.0,
+      -0.0
+    ],
+    "Firewall trial"
+  ],
+  "MountRubberL": [
+    "Bonded engine isolator and asymmetric studs L",
+    "P132-06",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      15.0
+    ],
+    "Engine isolators"
+  ],
+  "MountLowerL": [
+    "Lower M8 isolator nut L",
+    "P132-16",
+    "#625d52",
+    [
+      -0.0,
+      -0.0,
+      -100.0
+    ],
+    "Engine isolators"
+  ],
+  "MountBracketL": [
+    "Crankcase support plate L",
+    "P132-02",
+    "#99988c",
+    [
+      36.0,
+      0.0,
+      76.0
+    ],
+    "Engine isolators"
+  ],
+  "MountSpringL": [
+    "B8 spring washer L",
+    "P132-14",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      106.0
+    ],
+    "Engine isolators"
+  ],
+  "MountUpperL": [
+    "Upper M8 isolator nut L",
+    "P132-12",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      132.0
+    ],
+    "Engine isolators"
+  ],
+  "MountCaseBolt1L": [
+    "M8 x 20 case bolt 1 L",
+    "P132-09",
+    "#a2a9aa",
+    [
+      -58.0,
+      0.0,
+      76.0
+    ],
+    "Engine isolators"
+  ],
+  "MountCaseBolt2L": [
+    "M8 x 20 case bolt 2 L",
+    "P132-09",
+    "#a2a9aa",
+    [
+      -58.0,
+      0.0,
+      76.0
+    ],
+    "Engine isolators"
+  ],
+  "MountSeatL": [
+    "Trial engine carrier pocket L",
+    "P294-27",
+    "#709b99",
+    [
+      0.0,
+      0.0,
+      155.0
+    ],
+    "Carrier ends"
+  ],
+  "MountBaseL": [
+    "Offset solid outer base L",
+    "P132-22",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Carrier ends"
+  ],
+  "MountPinL": [
+    "M10 x 85 carrier bolt L",
+    "P132-36",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -162.0
+    ],
+    "Carrier ends"
+  ],
+  "MountRingL": [
+    "10.5 carrier washer L",
+    "P132-40",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      94.0
+    ],
+    "Carrier ends"
+  ],
+  "MountNutL": [
+    "Self-locking M10 carrier nut L",
+    "P132-48",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      122.0
+    ],
+    "Carrier ends"
+  ],
+  "MountFix1L": [
+    "M8 x 20 base bolt 1 L",
+    "P132-51",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      203.0
+    ],
+    "Carrier ends"
+  ],
+  "MountPad1L": [
+    "Base retaining plate 1 L",
+    "P132-57",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      -55.0
+    ],
+    "Carrier ends"
+  ],
+  "MountLock1L": [
+    "Base lock nut 1 L",
+    "P132-59",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      -89.0
+    ],
+    "Carrier ends"
+  ],
+  "MountFix2L": [
+    "M8 x 20 base bolt 2 L",
+    "P132-51",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      203.0
+    ],
+    "Carrier ends"
+  ],
+  "MountPad2L": [
+    "Base retaining plate 2 L",
+    "P132-57",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      -55.0
+    ],
+    "Carrier ends"
+  ],
+  "MountLock2L": [
+    "Base lock nut 2 L",
+    "P132-59",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      -89.0
+    ],
+    "Carrier ends"
+  ],
+  "MountRubberR": [
+    "Bonded engine isolator and asymmetric studs R",
+    "P132-06",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      15.0
+    ],
+    "Engine isolators"
+  ],
+  "MountLowerR": [
+    "Lower M8 isolator nut R",
+    "P132-16",
+    "#625d52",
+    [
+      -0.0,
+      -0.0,
+      -100.0
+    ],
+    "Engine isolators"
+  ],
+  "MountBracketR": [
+    "Crankcase support plate R",
+    "P132-04",
+    "#99988c",
+    [
+      36.0,
+      0.0,
+      76.0
+    ],
+    "Engine isolators"
+  ],
+  "MountSpringR": [
+    "B8 spring washer R",
+    "P132-14",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      106.0
+    ],
+    "Engine isolators"
+  ],
+  "MountUpperR": [
+    "Upper M8 isolator nut R",
+    "P132-12",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      132.0
+    ],
+    "Engine isolators"
+  ],
+  "MountCaseBolt1R": [
+    "M8 x 20 case bolt 1 R",
+    "P132-09",
+    "#a2a9aa",
+    [
+      -58.0,
+      0.0,
+      76.0
+    ],
+    "Engine isolators"
+  ],
+  "MountCaseBolt2R": [
+    "M8 x 20 case bolt 2 R",
+    "P132-09",
+    "#a2a9aa",
+    [
+      -58.0,
+      0.0,
+      76.0
+    ],
+    "Engine isolators"
+  ],
+  "MountSeatR": [
+    "Trial engine carrier pocket R",
+    "P294-30",
+    "#709b99",
+    [
+      0.0,
+      0.0,
+      155.0
+    ],
+    "Carrier ends"
+  ],
+  "MountBaseR": [
+    "Offset solid outer base R",
+    "P132-22",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Carrier ends"
+  ],
+  "MountPinR": [
+    "M10 x 85 carrier bolt R",
+    "P132-36",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -162.0
+    ],
+    "Carrier ends"
+  ],
+  "MountRingR": [
+    "10.5 carrier washer R",
+    "P132-40",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      94.0
+    ],
+    "Carrier ends"
+  ],
+  "MountNutR": [
+    "Self-locking M10 carrier nut R",
+    "P132-48",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      122.0
+    ],
+    "Carrier ends"
+  ],
+  "MountFix1R": [
+    "M8 x 20 base bolt 1 R",
+    "P132-51",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      203.0
+    ],
+    "Carrier ends"
+  ],
+  "MountPad1R": [
+    "Base retaining plate 1 R",
+    "P132-57",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      -55.0
+    ],
+    "Carrier ends"
+  ],
+  "MountLock1R": [
+    "Base lock nut 1 R",
+    "P132-59",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      -89.0
+    ],
+    "Carrier ends"
+  ],
+  "MountFix2R": [
+    "M8 x 20 base bolt 2 R",
+    "P132-51",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      203.0
+    ],
+    "Carrier ends"
+  ],
+  "MountPad2R": [
+    "Base retaining plate 2 R",
+    "P132-57",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      -55.0
+    ],
+    "Carrier ends"
+  ],
+  "MountLock2R": [
+    "Base lock nut 2 R",
+    "P132-59",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      -89.0
+    ],
+    "Carrier ends"
+  ]
+}

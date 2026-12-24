@@ -81,3 +81,18 @@ shot('GAimpeller',fan,(-1,.39,.31),1120,915)
 shot('GAairFlaps',select('GA air flaps'),(.38,-.21,.31),1400,690)
 shot('GAstat',[k for k in select('GA thermostat') if k!='GAStatWire'],(.39,-1,.46),1240,670)
 shot('GAtins',select('GA cylinder tins'),(-.36,-.54,1),1310,1010)
+
+carrier=json.loads(Path('cad/ga/carrier.json').read_text())
+meta.update(carrier)
+supports=select('Engine carrier','Engine isolators','Carrier ends')
+end=[k for k in select('Carrier ends') if k.endswith('R')]
+mounts=select('Engine isolators')
+left=[k for k in mounts if k.endswith('L')]
+shot('GAcarrier',supports,(-1,-.31,.38),2070,752)
+shot('GAend',end,(-.76,-1,.88),945,876)
+shot('GAendOpen',end,(-1,-.62,.49),1030,1100,
+    {k:[0,0,z] for k,z in zip(end,[0,77,-65,106,133,104,-32,-48,104,-32,-48])})
+shot('GAplatePair',mounts,(-.69,-.35,.49),1200,806)
+shot('GAmount',left,(-.55,-.92,.46),1000,968,
+     {k:np.asarray(meta[k][3])*.58 for k in left})
+shot('GAwall',['MountWall'],(1,-.3,.47),2040,770)

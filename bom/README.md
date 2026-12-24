@@ -145,6 +145,21 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P111-47 | 021 119 769 A | [GAStatWheel. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P111-48 | 271 821 767 | [GAStatBolt. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P111-50 | 021 119 955 | [GAStatSeal. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P132-02 | 039 199 221 | [MountBracketL. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-04 | 039 199 222 | [MountBracketR. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-06 | 039 199 231 | [MountRubberL / MountRubberR. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-09 | N 014 329 1 | [MountCaseBolt1L / MountCaseBolt2L / MountCaseBolt1R / MountCaseBolt2R. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-12 | N 011 008 8 | [MountUpperL / MountUpperR. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-14 | N 012 228 3 | [MountSpringL / MountSpringR. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-16 | 311 101 463 | [MountLowerL / MountLowerR. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-19 | 914 375 161 05 | [MountBar. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-22 | 914 375 181 00 | [MountBaseL / MountBaseR. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-36 | N 010 472 4 | [MountPinL / MountPinR. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-40 | 900 025 008 02 | [MountRingL / MountRingR. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-48 | N 021 195 1 | [MountNutL / MountNutR. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-51 | 900 075 085 02 | [MountFix1L / MountFix2L / MountFix1R / MountFix2R. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-57 | 914 375 162 00 | [MountPad1L / MountPad2L / MountPad1R / MountPad2R. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
+| P132-59 | 900 910 022 02 | [MountLock1L / MountLock2L / MountLock1R / MountLock2R. Side-shift engine support. Image reference only. Case position and fit unresolved.](../cad/ga/Carrier.step) | Study |
 | P139-57 | 039 101 301 C | [GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P141-62 |  | [GACamBearing1R / GACamBearing1L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |
 | P142-03 |  | [GACamBearing2R / GACamBearing2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |
@@ -300,8 +315,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P294-11 | 914 501 436 12 | [C06R Inner longitudinal R · PP352R / cabin section  /  R06R Rising box section R · 801-10/1 rear continuation / PP351  /  R10R Engine sealing shelf R · RD PP319R shape, PET side precedence](../cad/chassis.step) | Study |
 | P294-19 | 914 501 044 11 | [R07R Inner trailing-arm console R · PP318 form, mirror provisional  /  R08R Outer console mounting pad R · Body-side three-hole support, PET 501-00/2 interface](../cad/rear.step) | Study |
 | P294-23 | 914 501 017 10 | [R07L Inner trailing-arm console L · PP318 form, mirror provisional  /  R08L Outer console mounting pad L · Body-side three-hole support, PET 501-00/2 interface](../cad/rear.step) | Study |
-| P294-27 | 914 501 183 10 | [R09L Engine carrier seat L · 801-10/3](../cad/rear.step) | Study |
-| P294-30 | 914 501 184 10 | [R09R Engine carrier seat R · 801-10/3](../cad/rear.step) | Study |
+| P294-27 | 914 501 183 10 | [MountSeatL. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores.](../cad/rear.step) | Study |
+| P294-30 | 914 501 184 10 | [MountSeatR. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores.](../cad/rear.step) | Study |
 | P294-42 | 914 501 825 10 | [R11L Engine seal channel L · PP350  /  R11R Engine seal channel R · PP350](../cad/rear.step) | Study |
 | P294-49 | 914 507 015 10 | [R02 Rear luggage floor to side walls. R03 partition remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P294-61 | 914 501 077 10 | [R12L Upper shock tower L · 801-10/15 tower and reinforcement study](../cad/rear.step) | Study |
@@ -317,7 +332,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P297-37 | 914 501 904 10 | [U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P297-38 | 914 502 425 10 | [U06L Cowl corner tie L · 801-15/8, approximate corner return  /  U06R Cowl corner tie R · 801-15/8, approximate corner return](../cad/upper.step) | Study |
 | P297-45 | 914 502 011 11 | [R01 Upper cabin back panel · 801-15/10  /  U09 Rear window inner panel · 801-15/10, upper continuation  /  U10 Rear window seat and return · 801-15/10, folded aperture edge](../cad/chassis.step) | Study |
-| P297-53 | 914 501 119 14 | [C05 Lower engine firewall · PP326](../cad/center.step) | Study |
+| P297-53 | 914 501 119 14 | [MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial.](../cad/center.step) | Study |
 | P297-60 | 914 501 941 11 | [R13L Luggage side wall and gutter L · 801-15/13, aft return  /  R14L Engine bay side closing panel L · PP331 region / 801-15/13  /  U14L Rear wheelhouse crown and arch lip L · 801-15/13, estimated wheel envelope  /  U15L Rear inner arch cheek and tie flanges L · 801-15/13, forward ports and aft return  /  U16L Sail base closing return L · 801-15/13, estimated wheelhouse to sail joint](../cad/chassis.step) | Study |
 | P298-08 | 914 501 944 11 | [R13R Luggage side wall and gutter R · 801-15/13, aft return  /  R14R Engine bay side closing panel R · PP331 region / 801-15/13  /  U14R Rear wheelhouse crown and arch lip R · 801-15/13, estimated wheel envelope  /  U15R Rear inner arch cheek and tie flanges R · 801-15/13, forward ports and aft return  /  U16R Sail base closing return R · 801-15/13, estimated wheelhouse to sail joint](../cad/chassis.step) | Study |
 | P298-15 | 914 502 035 10 | [U13L Ribbed sail reinforcement L · 801-15/14, fan beads](../cad/upper.step) | Study |

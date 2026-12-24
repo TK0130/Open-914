@@ -129,6 +129,39 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Engine support
+
+[Carrier in 3D](https://tk0130.github.io/Open-914/#carrier) · [Drivetrain position](https://tk0130.github.io/Open-914/#mountfit) · [Fan clearance](https://tk0130.github.io/Open-914/#wallfit) · [FreeCAD](Carrier.FCStd) · [STEP](Carrier.step) · [38 occurrences](carrier.json)
+
+**The two mounting references disagree by 123 mm in this model.** With the carrier registered to both chassis pockets, its support plates reach X 1515. The existing engine case face lies at X 1392. The bar position, bracket depth, case length and gearbox stations are all provisional. Neither the current layout nor the translated trial establishes the position of a real drivetrain. The installed master has not moved.
+
+[![Side-shift carrier and pockets, support plates, isolators, hardware and firewall](carrier.png)](https://tk0130.github.io/Open-914/#carrier)
+
+### Compare the two positions
+
+Use **Move aft** in the two trial views. The engine, cooling assembly, clutch and transaxle move as one unit. The body, carrier and half-shafts stay fixed. The files contain 35 support components and three alternative panels. Load them at the existing origin with C05, R09L and R09R hidden. The slider is a diagnostic comparison. It does not model suspension travel or CV articulation.
+
+| Model check | Existing axle alignment | Case against trial plates |
+|---|---:|---:|
+| Drivetrain translation | 0 mm | +123 mm |
+| Gearbox output axis X | 1,940 mm | 2,063 mm |
+| Fan rim gap at Y ±110, Z 216 | −68 mm | +55 mm |
+| Lower tie gap at Y 0, Z 108 | −79 mm | +44 mm |
+| Support and firewall intersections with moving unit | 31 | 8 |
+
+The [solid comparisons and seven probes](carrier-space.json) use 457 moving parts. Four case samples agree on the same offset. All seven probes show positive gaps at full travel, while the gearbox case intersects 18 inner CV components and the tail housing crosses heat shield R05. Of the eight support conflicts at this end, four are bolts entering undrilled case material. The other four involve the oil filter and bar, both brackets against the fan casting, and the right bracket against the case. The [84 internal comparisons](carrier-fit.json) found no common volume above 0.001 mm³. Nine further candidate pairs with the retained stationary structure also cleared. Only the two endpoints were checked for intersections.
+
+[![B-rep sections through the right support and right pocket](carrier.svg)](carrier.svg)
+
+### Sources and open dimensions
+
+* [Porsche USA plate 119-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=131) distinguishes carrier 914 375 161 05 and plates 039 199 221 and 222 from the early straight bar. The [loose side-shift assembly](https://forums.pelicanparts.com/uploads7/914%2BShift%2BLinkage1140904600.jpg) shows the flanges, two bosses, cored web and raised linkage opening. The eye centers at image columns 73 and 747 map to the model’s 900 mm pocket span. A roughly 88 pixel pitch between rubber mounts gives about 118 mm, rounded to 120 mm in the trial. This is a perspective estimate. Confirm the span, section thickness, aperture profile and loaded height on an original bar.
+* [Inboard isolators](https://tk0130.github.io/Open-914/#isolators) use the [AASE photos of 039 199 231](https://www.aasesales.com/collections/porsche-914/products/h2c-u64-10i-101138) for unequal stud lengths and body proportions. The 44 × 30 mm body is estimated using M8 as a scale reference. The [side-shift mount description](https://forums.pelicanparts.com/12407565-post2.html) confirms the rubber inboard and solid outboard arrangement. Bracket gussets, 22 mm face offset, two bolt heights and the unloaded isolator shape require a sample. No threaded engagement, rubber compliance, strength or fatigue calculation is implied.
+* [Right pocket](https://tk0130.github.io/Open-914/#outermount) follows [plate 801-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=293) and the [painted shell](https://images.squarespace-cdn.com/content/v1/61f95edf3a460c6aed398fb5/ec52e70b-5174-4001-b9b9-f7fa6c7fe72c/914-engine-bay-paint.jpeg). The trial keeps the 52 mm center opening and 70 mm screw spacing. The installed 7 mm holes cannot pass the catalog M8 × 20 fasteners, so only the comparison copies use 8.7 mm clearance. The offset base, retainer relief, washer variant and M10 × 85 bolt seating need inspection. The BOM uses one row per fastener position where the catalog lists alternatives.
+* [Lower firewall](https://tk0130.github.io/Open-914/#lowerwall) retains the [floor reference network](../README.md#coordinates-and-evidence) and 1,228 mm span. The [repair panel](https://www.design911.co.uk/uploads/products/af5ab04d-3a71-4965-8a1a-a01f62da7d58/91450111910_1-3.jpeg) shows a shoulder across the tunnel pressing and two raised port seats. The inner step is about four-fifths of the outer width. The 11 and 21 mm draws and 1.2 mm sheet are estimates. This changes the lower probe by 4.6 mm and leaves the two rim probes unchanged. Check the panel suffix against the original car.
+
+**Most useful measurements** — On a level, identified side-shift car, record the carrier through-bolt centers relative to the rear axle, the bar-to-case offset and the bell face to differential axis. Include the engine and gearbox codes, the loaded mount height, and a ruler across the two steps in the firewall. [Submit a fit report](../../CONTRIBUTING.md) before using these studies for fabrication or repair.
+
 ## Design evidence
 
 | Source | Application and limits |
@@ -150,7 +183,7 @@ The model places the main axis at Y 0, Z 216. The provisional crank midpoint is 
 * [Motion samples](motion.json) check five solid pairs at nine angles on the forward right throw. The rod, crank, piston, case and barrel use the same slider-crank dimensions as the viewer. The bush and pin centres must coincide. This excludes continuous sweep, other throws, tolerances, oil films, flex, balance and valve timing.
 * [Mesh audit](checks.json) and [STEP audit](exchange.json) check reproduction of the model. The exchange audit compares both sets of trimmed boundaries and independently integrates volume and centroid where the initial STEP comparison exceeds tolerance.
 * On the four intake rocker sockets, the CAD kernel reports different integrals across the seam of the same spherical cap. The [socket audit](socket_mass.py) reads the sphere and circular trim independently in each file, integrates the remaining faces with a disk over the opening and subtracts the exact cap volume and first moment. It also checks the result against the native solid's original integral. The report preserves the raw discrepancies alongside the corrected values. These are export checks only.
-* The pushrod tube retaining wires, complete oil circuit, fasteners beyond the illustrated subset, remaining cooling ducts, injection, exhaust, supports, internal transmission gears and EC engine remain open. Please contribute scaled photos of the case split and head faces, cylinder-base to deck measurements, crank journal station widths and bell-to-fan dimensions through [a fit report](../../CONTRIBUTING.md).
+* The pushrod tube retaining wires, complete oil circuit, fasteners beyond the illustrated subset, remaining cooling ducts, injection, exhaust, confirmed support positions, internal transmission gears and EC engine remain open. Please contribute scaled photos of the case split and head faces, cylinder-base to deck measurements, crank journal station widths and bell-to-fan dimensions through [a fit report](../../CONTRIBUTING.md).
 
 ## Rebuild
 
@@ -167,15 +200,24 @@ python cad/ga/oil_plate.py
 & $fc cad/ga/cooler.py
 & $fc cad/ga/cooling.py
 python cad/fitments/exchange.py Cooling
-python cad/ga/cooler_web.py
+& $fc cad/ga/carrier.py
+& $fc cad/ga/carrier_sections.py
 & $fc cad/ga/axis_check.py
 python cad/ga/pushrod_plate.py
 & $fc cad/ga/valve_sections.py
 python cad/ga/valve_plate.py
 & $fc cad/ga/motion.py
 python cad/ga/drawing.py
-blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface GAair GAfanSplit GAimpeller GAairFlaps GAstat GAtins
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface GAair GAfanSplit GAimpeller GAairFlaps GAstat GAtins GAcarrier GAend GAendOpen GAplatePair GAmount GAwall
 python cad/ga/board.py
 ```
 
-After the master export, run `& $fc cad/ga/check.py`, `& $fc cad/ga/cooler_space.py`, `& $fc cad/ga/cooling_space.py` and `python cad/ga/cooling_plate.py`, then `python cad/fitments/exchange.py GA20 ValveDrive Lubrication Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.
+After the master export, rebuild the two pose checks, carrier sections and detached browser entries in this order.
+
+```powershell
+& $fc cad/ga/carrier_check.py
+python cad/ga/carrier_plate.py
+python cad/ga/cooler_web.py
+```
+
+Also run `& $fc cad/ga/check.py`, `& $fc cad/ga/cooler_space.py`, `& $fc cad/ga/cooling_space.py` and `python cad/ga/cooling_plate.py`, then `python cad/fitments/exchange.py GA20 ValveDrive Lubrication Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.

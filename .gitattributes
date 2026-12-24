@@ -8,6 +8,7 @@ viewer/model.js binary
 viewer/engine.js binary
 viewer/cooler.js binary
 viewer/cooling.js binary
+viewer/carrier.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary

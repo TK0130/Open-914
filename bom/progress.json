@@ -2033,5 +2033,95 @@
     "state": "Study",
     "path": "cad/ga/Cooling.step",
     "note": "GATinL. Early GA through GA0 016 000. Pressing and plug centers unverified."
+  },
+  "P132-19": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountBar. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P297-53": {
+    "state": "Study",
+    "path": "cad/center.step",
+    "note": "MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial."
+  },
+  "P132-06": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountRubberL / MountRubberR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-16": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountLowerL / MountLowerR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-02": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountBracketL. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-14": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountSpringL / MountSpringR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-12": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountUpperL / MountUpperR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-09": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountCaseBolt1L / MountCaseBolt2L / MountCaseBolt1R / MountCaseBolt2R. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P294-27": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "MountSeatL. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores."
+  },
+  "P132-22": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountBaseL / MountBaseR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-36": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountPinL / MountPinR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-40": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountRingL / MountRingR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-48": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountNutL / MountNutR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-51": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountFix1L / MountFix2L / MountFix1R / MountFix2R. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-57": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountPad1L / MountPad2L / MountPad1R / MountPad2R. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-59": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountLock1L / MountLock2L / MountLock1R / MountLock2R. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P132-04": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountBracketR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+  },
+  "P294-30": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "MountSeatR. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores."
   }
 }

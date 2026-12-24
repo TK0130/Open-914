@@ -275,6 +275,44 @@ for entry,payload in zip(air_rows,payloads):
     n=entry["count"]
     assert len(stream)==n*6+entry["faces"]*(12 if entry["wide"] else 6)
     assert max(memoryview(stream)[n*6:].cast("I" if entry["wide"] else "H"))<n
+carrier=read(ga_folder/"carrier.json")
+assert len(carrier)==38 and not set(carrier).intersection(set(active)|set(cooler)|set(air))
+assert features(ga_folder/"Carrier.FCStd")=={k:"Part::Feature" for k in carrier}
+carrier_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"Carrier.step").read_bytes())
+assert carrier_products==[b"Carrier"]+[(k+"  "+v[0]).encode() for k,v in carrier.items()]
+carrier_pairs=read(ga_folder/"carrier-fit.json")
+assert len(carrier_pairs)==84 and all(0<=v<.001 for v in carrier_pairs.values())
+fit=read(ga_folder/"carrier-space.json")
+assert fit["master_count"]==len(active) and fit["moving_count"]==457
+assert len(fit["samples"])==4 and len(fit["probes"])==7
+assert fit["trial_shift_x"]==123 and fit["output_axis_x"]==[1940,2063]
+for sample in fit["samples"]:
+    assert sample["plate_x"]-sample["case_x"]==sample["offset"]==fit["trial_shift_x"]
+for p in fit["probes"]:
+    assert abs(p["shifted_gap"]-p["revised_gap"]-fit["trial_shift_x"])<.001
+    assert p["shifted_gap"]>0
+assert not fit["body"]["intersections_mm3"]
+assert "MountWall GAFanWheel" in fit["current"]["intersections_mm3"]
+assert "MountBar GAFilterCan" in fit["seat_trial"]["intersections_mm3"]
+assert "TailCase R05" in fit["trial_vehicle"]["intersections_mm3"]
+assert len(ElementTree.parse(ga_folder/"carrier.svg").findall(".//{*}title"))==20
+js=(root/"viewer/carrier.js").read_text(encoding="utf8").splitlines()
+rows=json.loads(js[0].removeprefix("catalog.push(...").removesuffix(");"))
+payloads=json.loads(js[1].removeprefix("chunks.push(...").removesuffix(");"))
+travel=json.loads(js[2].removeprefix("const carrierTravel=").removesuffix(";"))
+assert travel["dx"]==fit["trial_shift_x"] and travel["gap"]==next(p["revised_gap"] for p in fit["probes"] if p["y"]==110)
+assert len(rows)==len(payloads)==len(carrier) and [o["key"] for o in rows]==list(carrier)
+assert len({o["row"] for o in rows})==18
+for entry,payload in zip(rows,payloads):
+    k=entry["key"]
+    assert not entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[n] for n in ("name","row","color","offset","group")]==carrier[k]
+    record=progress[entry["row"]]
+    assert k in record["note"] and "cad/ga/Carrier.step" in (record["path"]+record["note"])
+    stream=zlib.decompress(base64.b64decode(payload,validate=True))
+    n=entry["count"]
+    assert len(stream)==n*6+entry["faces"]*(12 if entry["wide"] else 6)
+    assert max(memoryview(stream)[n*6:].cast("I" if entry["wide"] else "H"))<n
 ga_pairs=read(ga_folder/"interference.json")
 assert len(ga_pairs)==1340 and all(0<=v<.001 for v in ga_pairs.values())
 ga_gaps=read(ga_folder/"dimensions.json")
@@ -677,4 +715,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

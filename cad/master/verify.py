@@ -76,7 +76,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 847
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 1057
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -164,7 +164,7 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 814 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 1024 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (here / "Open914.step").read_bytes())
@@ -174,6 +174,47 @@ assert [p.split(b"  ")[0].decode() for p in products[1:]] == active
 tail = here.parent / "tail"
 groups = read(tail / "groups.json")
 progress = read(root / "bom/progress.json")
+drive = here.parent / "drive"
+driveline = read(drive/"parts.json")
+meshing = read(drive/"checks.json")
+assert len(driveline)==210 and set(driveline)==set(meshing)
+assert set(driveline)=={r["key"] for r in parts if r["evidence"]=="cad/drive/README.md"}
+assert features(drive/"Drivetrain.FCStd")=={k:"Part::Feature" for k in driveline}
+products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (drive / "Drivetrain.step").read_bytes())
+assert products == [b"Drivetrain"] + [(k+"  "+v[0]).encode() for k,v in driveline.items()]
+for k,(label,row,col,offset,group) in driveline.items():
+    entry = next(o for o in parts if o["key"]==k)
+    assert entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[a] for a in ("name","row","color","offset","group")]==driveline[k]
+    assert progress[row]["path"]=="cad/drive/Drivetrain.step" and k in progress[row]["note"]
+    q=meshing[k]
+    assert q["closed"] and q["mesh_area_delta"]<.002 and q["volume_mm3"]>0
+interfaces=read(drive/"interfaces.json")
+assert interfaces==dict(rear_axle_X=1940,rear_axle_Z=150,metal_output_span=236,inboard_joint_span=237,
+                        shaft_across_races=515,pilot_projection=5,release_depth=62.25,bell_to_output_axis=196,
+                        input_above_output=66,disc_diameter=215,wheel_bearing_width=37,wheel_bearing_od=75)
+assert len(ElementTree.parse(drive/"section.svg").findall(".//{*}title"))>60
+drive_tests=read(drive/"interference.json")
+assert len(drive_tests)==1190 and all(0<=v<.001 for v in drive_tests.values())
+for pair in ("GearCase DiffCover","InputEnd ClutchDisc","HalfShaftR CVStarInR","CVStarInR CVCageInR",
+             "RearDiscL RearHubL","RetainerL2 RearHubL","Lug1RL RearHubL","RearStubR RBInner2R"):
+    assert pair in drive_tests,pair
+drive_gaps=read(drive/"dimensions.json")
+assert len(drive_gaps)==23 and min(drive_gaps.values())>0
+for side in "LR":
+    assert abs(drive_gaps["RearHub"+side+" RearDisc"+side]-.1)<1e-4
+    assert abs(drive_gaps["CVRaceIn"+side+" DriveFlange"+side]-.5)<1e-4
+    assert abs(drive_gaps["CVRaceOut"+side+" RearStub"+side]-.5)<1e-4
+    assert sum(k.startswith("RBBall") and k.endswith(side) for k in driveline)==28
+    for joint in ("In","Out"):
+        assert sum(k.startswith("CVBall") and k.endswith(joint+side) for k in driveline)==6
+        assert sum(k.startswith("CVScrew") and k.endswith(joint+side) for k in driveline)==4
+        assert sum(k.startswith("CVDowel") and k.endswith(joint+side) for k in driveline)==2
+mass_checks=read(drive/"exchange.json")
+assert set(mass_checks)=={name+"-"+k for name in ("Open914","Drivetrain")
+                         for k in ("GearCase","TailCase","ClutchCover","DiffCarrier")}
+for key,r in mass_checks.items():
+    assert r["boundary_mm"]<.001 and r["adaptive_delta_mm3"]<.1 and r["centroid_delta_mm"]<.001,key
 controls = here.parent / "controls"
 mechanisms = read(controls/"parts.json")
 meshing = read(controls/"checks.json")
@@ -455,6 +496,8 @@ for i, letter in enumerate("PORSCHE"):
     assert all(abs(x-y) < .05 for x,y in zip(badge["span"], (20,48,13)))
 assert abs(middle(by_key["B08"],1) + 578) < .05
 assert abs(middle(by_key["SpringR"],2)-middle(by_key["SpringL"],2)-7) < .05
+assert abs(by_key["GearCase"]["lo"][0]-by_key["InputEnd"]["lo"][0]-5)<.01
+assert abs(by_key["ReleaseBearing"]["lo"][0]-by_key["GearCase"]["lo"][0]-62.25)<.01
 for sign, side in ((-1,"L"),(1,"R")):
     assert abs(middle(by_key["B07"+side],1) - sign*678) < .05
     for code,x,track,disc,face in [("F",-510,1343,"FrontDisc",74),("R",1940,1383,"RearDisc",72.5)]:
@@ -467,6 +510,12 @@ for sign, side in ((-1,"L"),(1,"R")):
         assert abs(middle(rotor,0)-x) < .1 and abs(middle(rotor,2)-150) < .1
         inboard = middle(rotor,1)*sign - rotor["span"][1]/2
         assert abs(inboard + face - (track/2 + 40)) < .01
+    for key,od in (("RBOuter",75),("CVRaceIn",94),("CVRaceOut",94)):
+        part=by_key[key+side]
+        assert abs(part["span"][0]-od)<.1 and abs(part["span"][2]-od)<.1
+        assert abs(middle(part,0)-1940)<.01 and abs(middle(part,2)-150)<.01
+    assert abs(by_key["RBOuter"+side]["span"][1]-37)<.01
+    assert abs(sign*(middle(by_key["CVRaceOut"+side],1)-middle(by_key["CVRaceIn"+side],1))+32-515)<.01
     panel = by_key["B11"+side]
     assert abs(panel["lo"][0]+155) < .05 and abs(panel["span"][0]-1725) < .05
     assert abs(middle(by_key["B12"+side],0)-middle(by_key["C08"+side],0)) < .05
@@ -495,4 +544,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

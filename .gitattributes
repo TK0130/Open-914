@@ -18,3 +18,4 @@ cad/axle/*.step binary
 cad/seams/*.step binary
 cad/cabin/*.step binary
 cad/controls/*.step binary
+cad/drive/*.step binary

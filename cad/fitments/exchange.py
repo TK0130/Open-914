@@ -6,13 +6,14 @@ build=here.parents[1]/'build'
 glass_keys={'G01','G02','G03L','G03R','G04','G05L','G05R','G06','U01','U02','U03','U04','G38','G45L','G45R','PostRailL','PostRailR'}
 seam_keys={'F04','F05L','F05R','F07L','F07R','U05L','U05R','U11L','U11R','U18','R02'}
 tail_keys={'B13','B05','B06','B07L','B07R','B08','B10','B19','B16L','B16R','B21L','B21R'}
+drive_keys={'GearCase','TailCase','DiffCarrier','ClutchCover'}
 axle_keys=set(json.loads((here.parent/'axle/parts.json').read_text()))
-def check_seam(path,key,a,b,dv,dc):
+def check_seam(path,key,a,b,dv,dc,adaptive=False):
     # STEP can sew duplicate edges on a trimmed face. Test the actual
     # edge loci both ways while keeping the normal solid tolerances.
     import numpy as np
     import Part
-    assert len(a.Faces)==len(b.Faces) and dv<.1 and dc<.001,(key,dv,dc)
+    assert len(a.Faces)==len(b.Faces) and (adaptive or dv<.1) and dc<.001,(key,dv,dc)
     def samples(q):
         return np.array([[list(e.valueAt(float(t))) for t in np.linspace(*e.ParameterRange,13)] for e in q.Edges])
     projected=[]
@@ -45,12 +46,22 @@ def check_seam(path,key,a,b,dv,dc):
         return worst
     error=max(check(a,b),check(b,a))
     info=dict(faces=len(a.Faces),edges=[len(a.Edges),len(b.Edges)],boundary_mm=error,face_probes=len(projected),volume_delta_mm3=dv,centroid_delta_mm=dc)
+    if adaptive:return info
     (build/'seams').mkdir(exist_ok=True,parents=True)
     (build/'seams'/(path.stem+'-'+key+'.json')).write_text(json.dumps(info))
     print('Seam',key,dv,dc,error,flush=True)
     return False
 
 def check_fit(path,key,a,b,dv,dc):
+    if key in drive_keys:
+        # STEP can split a periodic edge on the bell. Probe both trimmed
+        # boundaries and send both solids to the independent OCP integrator.
+        row=check_seam(path,key,a,b,dv,dc,adaptive=True)
+        tag=path.stem+'-'+key
+        for label,q in [('source',a),('reopened',b)]:q.exportBrep(str(build/(tag+'-'+label+'.brp')))
+        (build/(tag+'.drive')).write_text(json.dumps(row))
+        print('Drivetrain boundary',key,row,flush=True)
+        return True
     if key in seam_keys:return check_seam(path,key,a,b,dv,dc)
     if key=='B06' and path.stem=='Open914':return False
     if key not in glass_keys and dv<=.1 and dc<=.001:return False
@@ -87,15 +98,18 @@ if __name__=='__main__':
     glazing='Windshield' in sys.argv
     tail='Hatch' in sys.argv or 'Bumper' in sys.argv
     axle='FrontAxle' in sys.argv
-    pattern='-*.axle' if axle else '-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
+    drive='Drivetrain' in sys.argv
+    pattern='-*.drive' if drive else '-*.axle' if axle else '-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
     for name in sys.argv[1:]:
         for src in sorted(build.glob(name+pattern)):
             tag=src.stem;row=json.loads(src.read_text())
             a,x,_=volume(tag,'-source',measure);b,y,_=volume(tag,'-reopened',measure)
             row.update(volume_mm3=a,adaptive_delta_mm3=abs(a-b),centroid_delta_mm=x.Distance(y))
+            if drive:assert row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001,tag
             print(tag,row,flush=True);report[tag]=row
     if 'Open914' in sys.argv:
+        if drive:assert set(report)=={doc+'-'+k for doc in ('Drivetrain','Open914') for k in drive_keys}
         if glazing:
             assert set(report)=={doc+'-'+k for doc in ('Windshield','Open914') for k in glass_keys}
-        output=here.parent/'axle' if axle else here.parent/'windshield' if glazing else here.parent/'tail' if tail else here
+        output=here.parent/'drive' if drive else here.parent/'axle' if axle else here.parent/'windshield' if glazing else here.parent/'tail' if tail else here
         (output/'exchange.json').write_text(json.dumps(report,indent=2)+'\n')

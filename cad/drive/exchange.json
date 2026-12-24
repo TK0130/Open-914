@@ -1,0 +1,106 @@
+{
+  "Drivetrain-ClutchCover": {
+    "faces": 140,
+    "edges": [
+      429,
+      429
+    ],
+    "boundary_mm": 6.000000290914757e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 3.1457169307977892,
+    "centroid_delta_mm": 1.2172668953078493e-06,
+    "volume_mm3": 200437.22872372408,
+    "adaptive_delta_mm3": 0.015870311064645648
+  },
+  "Drivetrain-DiffCarrier": {
+    "faces": 79,
+    "edges": [
+      208,
+      208
+    ],
+    "boundary_mm": 1.5364753613761177e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.589472709049005,
+    "centroid_delta_mm": 5.532985066105345e-09,
+    "volume_mm3": 302192.73788286746,
+    "adaptive_delta_mm3": 8.773116860538721e-05
+  },
+  "Drivetrain-GearCase": {
+    "faces": 523,
+    "edges": [
+      1612,
+      1611
+    ],
+    "boundary_mm": 9.520063730990017e-08,
+    "face_probes": 11,
+    "volume_delta_mm3": 16.361755814868957,
+    "centroid_delta_mm": 3.261257955280153e-08,
+    "volume_mm3": 3521935.6905334024,
+    "adaptive_delta_mm3": 0.000723627395927906
+  },
+  "Drivetrain-TailCase": {
+    "faces": 165,
+    "edges": [
+      481,
+      475
+    ],
+    "boundary_mm": 9.443673569987503e-11,
+    "face_probes": 70,
+    "volume_delta_mm3": 27.41911157523282,
+    "centroid_delta_mm": 4.0894457421466825e-08,
+    "volume_mm3": 1571205.2119532865,
+    "adaptive_delta_mm3": 0.004756046691909432
+  },
+  "Open914-ClutchCover": {
+    "faces": 140,
+    "edges": [
+      429,
+      429
+    ],
+    "boundary_mm": 6.000000290914757e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 3.145716930186609,
+    "centroid_delta_mm": 1.2172659865533362e-06,
+    "volume_mm3": 200437.22872372408,
+    "adaptive_delta_mm3": 0.01587031112285331
+  },
+  "Open914-DiffCarrier": {
+    "faces": 79,
+    "edges": [
+      208,
+      208
+    ],
+    "boundary_mm": 1.5364753613761177e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.5894727102131583,
+    "centroid_delta_mm": 5.533031330659568e-09,
+    "volume_mm3": 302192.7378828675,
+    "adaptive_delta_mm3": 8.77298298291862e-05
+  },
+  "Open914-GearCase": {
+    "faces": 523,
+    "edges": [
+      1612,
+      1611
+    ],
+    "boundary_mm": 9.520063730990017e-08,
+    "face_probes": 11,
+    "volume_delta_mm3": 16.36175579857081,
+    "centroid_delta_mm": 3.2612506183332615e-08,
+    "volume_mm3": 3521935.690533404,
+    "adaptive_delta_mm3": 0.0007236390374600887
+  },
+  "Open914-TailCase": {
+    "faces": 165,
+    "edges": [
+      481,
+      475
+    ],
+    "boundary_mm": 9.443673569987503e-11,
+    "face_probes": 70,
+    "volume_delta_mm3": 27.41911158966832,
+    "centroid_delta_mm": 4.0894790686551394e-08,
+    "volume_mm3": 1571205.2119532865,
+    "adaptive_delta_mm3": 0.004756031557917595
+  }
+}

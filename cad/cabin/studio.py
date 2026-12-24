@@ -58,7 +58,16 @@ frames={
     'Bench':(dash,(166,0,590),(1,.17,.44),1520,1970,1100),
     'Instruments':([k for k in cabin if cabin[k][-1]=='Instruments'],(181,-378,647),(1,.32,.185),415,1420,695)
 }
-for mode in sys.argv[sys.argv.index('--')+1:]:
+modes=sys.argv[sys.argv.index('--')+1:]
+shifts={}
+drive={}
+if any(mode not in frames for mode in modes):
+    import runpy
+    extra=runpy.run_path('cad/drive/views.py')
+    drive=extra['meta']
+    frames.update(extra['frames'])
+    shifts=extra['shifts']
+for mode in modes:
     selected,focus,direction,width,rx,ry=frames[mode]
     rot=Vector(direction).to_track_quat('Z','Y')
     camera.rotation_euler=rot.to_euler()
@@ -68,8 +77,9 @@ for mode in sys.argv[sys.argv.index('--')+1:]:
     scene.render.resolution_y=ry
     for key in selected:
         row=keys[key]
-        with np.load(p/('cabin' if key in cabin else 'controls' if key in controls else 'master-mesh')/(key+'.npz')) as data:
+        with np.load(p/('cabin' if key in cabin else 'controls' if key in controls else 'drive' if key in drive else 'master-mesh')/(key+'.npz')) as data:
             vs,faces=data['v'],data['f']
+        if mode in shifts and key in shifts[mode]:vs=vs+np.array(shifts[mode][key])
         if mode=='Bench':vs=vs+np.array(row['offset'])*1.82
         me=b.data.meshes.new(key)
         me.from_pydata(((vs-np.asarray(focus))*(3.35/width)).tolist(),[],faces.tolist());me.update()
@@ -82,6 +92,9 @@ for mode in sys.argv[sys.argv.index('--')+1:]:
         shader.inputs['Base Color'].default_value=tuple((int(col[i:i+2],16)/255)**2.2 for i in (1,3,5))+(1,)
         shader.inputs['Metallic'].default_value=.67 if col in ('#aeb4b4','#60676a','#939891') else .05
         shader.inputs['Roughness'].default_value=.41
+        if key in drive and col not in ('#25282c','#a56947','#594c42'):
+            shader.inputs['Metallic'].default_value=.68
+            shader.inputs['Roughness'].default_value=.20 if 'Ball' in key or col=='#c3caca' else .33 if col!='#928e83' else .49
         if key.startswith(('ReleaseLever','ReleaseLock','ReleasePivot','GearLever')):
             shader.inputs['Metallic'].default_value=.88
             shader.inputs['Roughness'].default_value=.235
@@ -112,7 +125,7 @@ for mode in sys.argv[sys.argv.index('--')+1:]:
             nt.links.new(texture.outputs['Fac'],bump.inputs['Height'])
             nt.links.new(bump.outputs['Normal'],shader.inputs['Normal'])
         ob.data.materials.append(mat)
-    scene.render.filepath=str((p/'cabin'/(mode+'.png')).resolve())
+    scene.render.filepath=str((p/('drive' if mode in shifts else 'cabin')/(mode+'.png')).resolve())
     b.ops.render.render(write_still=True)
     for ob in list(scene.objects):
         if ob.type=='MESH':b.data.objects.remove(ob,do_unlink=True)

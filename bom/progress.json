@@ -1233,5 +1233,175 @@
     "state": "Study",
     "path": "cad/controls/Controls.step",
     "note": "SeatGripL / SeatGripR. Seat adjuster grip L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P180-36": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "GearCase. Side shift transaxle case and clutch bell. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P182-08": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DiffCover. Ribbed differential side cover. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P182-18": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DiffFastener1 / DiffFastener2 / DiffFastener3 / DiffFastener4 / DiffFastener5 / DiffFastener6 / DiffFastener7 / DiffFastener8 / DiffFastener9 / DiffFastener10. Side cover stud and nut 1. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P181-36": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "GearPlate. Intermediate bearing carrier. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P184-07": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P194-30": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ShiftConsole. Recessed side shift bearing bracket. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P194-40": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ShiftBall. Exterior shift finger and ball. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P194-32": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ConsoleSeal. Side shift seal 15 x 24 x 7. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P197-08": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DiffCarrier. Open differential carrier with twelve ring gear holes. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P197-20": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DiffCrossPin. Differential cross pin. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P187-19": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "InputEnd. Transmission input spline and pilot end. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P176-03": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ClutchDisc / Friction1 / Friction2. Rigid driven plate with 24 spline hub. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P176-02": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ClutchRing / ClutchCover / Diaphragm. Pressure ring. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P178-02": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ReleaseGuide. Release bearing guide sleeve. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P178-20": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ReleaseBearing. Clutch release bearing with two ears. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P198-07": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DriveFlangeL / DriveFlangeR. Differential output flange L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P181-02": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DriveSealL / DriveSealR. Radial shaft seal 45 x 68 x 10 L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P198-09": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DriveWasherL / DriveWasherR. Output flange washer L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P198-10": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DriveScrewL / DriveScrewR. Waisted differential flange fastener L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-14": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "RearStubL / RearStubR. Rear stub axle with 37 spline shank L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-45": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "RearHubL / RearHubR. Four lug wheel hub with turned register L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-49": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "StubWasherL / StubWasherR. Hardened stub axle washer L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-48": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "StubNutL / StubNutR. Slotted rear wheel nut L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-50": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "StubPinL / StubPinR. 4 x 40 split pin, straight legs L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-29": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "RBOuterL / RBOuterR / RBInner1L / RBInner1R / RBSeal1L / RBSeal1R / RBBall1N1L / RBBall1N1R / RBBall1N2L / RBBall1N2R / RBBall1N3L / RBBall1N3R / RBBall1N4L / RBBall1N4R / RBBall1N5L / RBBall1N5R / RBBall1N6L / RBBall1N6R / RBBall1N7L / RBBall1N7R / RBBall1N8L / RBBall1N8R / RBBall1N9L / RBBall1N9R / RBBall1N10L / RBBall1N10R / RBBall1N11L / RBBall1N11R / RBBall1N12L / RBBall1N12R / RBBall1N13L / RBBall1N13R / RBBall1N14L / RBBall1N14R / RBInner2L / RBInner2R / RBSeal2L / RBSeal2R / RBBall2N1L / RBBall2N1R / RBBall2N2L / RBBall2N2R / RBBall2N3L / RBBall2N3R / RBBall2N4L / RBBall2N4R / RBBall2N5L / RBBall2N5R / RBBall2N6L / RBBall2N6R / RBBall2N7L / RBBall2N7R / RBBall2N8L / RBBall2N8R / RBBall2N9L / RBBall2N9R / RBBall2N10L / RBBall2N10R / RBBall2N11L / RBBall2N11R / RBBall2N12L / RBBall2N12R / RBBall2N13L / RBBall2N13R / RBBall2N14L / RBBall2N14R. Double row wheel bearing outer ring L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-52": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "HalfShaftL / HalfShaftR / CVCapInL / CVCapInR / CVCapOutL / CVCapOutR / CVBootInL / CVBootInR / CVBootOutL / CVBootOutR / CVBandInL / CVBandInR / CVBandOutL / CVBandOutR. Drive bar with two 33 spline ends L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-63": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVRaceInL / CVRaceInR / CVRaceOutL / CVRaceOutR / CVStarInL / CVStarInR / CVStarOutL / CVStarOutR / CVCageInL / CVCageInR / CVCageOutL / CVCageOutR / CVBall1InL / CVBall1InR / CVBall1OutL / CVBall1OutR / CVBall2InL / CVBall2InR / CVBall2OutL / CVBall2OutR / CVBall3InL / CVBall3InR / CVBall3OutL / CVBall3OutR / CVBall4InL / CVBall4InR / CVBall4OutL / CVBall4OutR / CVBall5InL / CVBall5InR / CVBall5OutL / CVBall5OutR / CVBall6InL / CVBall6InR / CVBall6OutL / CVBall6OutR. Inner CV outer race with six tracks L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-57": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVClipInL / CVClipInR / CVClipOutL / CVClipOutR. Inner shaft retaining clip L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-60": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVSpringInL / CVSpringInR / CVSpringOutL / CVSpringOutR. Inner conical spring washer L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-12": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVSealInL / CVSealInR / CVSealOutL / CVSealOutR. Inner flange paper gasket L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-03": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVLinerInL / CVLinerInR / CVLinerOutL / CVLinerOutR. Inner boot joint seal L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-10": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVDowel1InL / CVDowel1InR / CVDowel1OutL / CVDowel1OutR / CVDowel2InL / CVDowel2InR / CVDowel2OutL / CVDowel2OutR. Inner split locating pin 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-24": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVBridge1InL / CVBridge1InR / CVBridge1OutL / CVBridge1OutR / CVBridge2InL / CVBridge2InR / CVBridge2OutL / CVBridge2OutR. Inner paired bolt plate 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-18": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVScrew1InL / CVScrew1InR / CVScrew1OutL / CVScrew1OutR / CVScrew2InL / CVScrew2InR / CVScrew2OutL / CVScrew2OutR / CVScrew3InL / CVScrew3InR / CVScrew3OutL / CVScrew3OutR / CVScrew4InL / CVScrew4InR / CVScrew4OutL / CVScrew4OutR. Inner M8 x 45 multiple tooth screw 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
   }
 }

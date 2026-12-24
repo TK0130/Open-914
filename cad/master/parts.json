@@ -14652,6 +14652,3786 @@
   "scan": false
  },
  {
+  "key": "GearCase",
+  "native": "GearCase",
+  "name": "Side shift transaxle case and clutch bell",
+  "group": "Transaxle",
+  "row": "P180-36",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 301 010 01",
+  "color": "#928e83",
+  "offset": [
+   -105.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffCover",
+  "native": "DiffCover",
+  "name": "Ribbed differential side cover",
+  "group": "Transaxle",
+  "row": "P182-08",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 301 311 01",
+  "color": "#928e83",
+  "offset": [
+   -0.0,
+   -155.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffFastener1",
+  "native": "DiffFastener1",
+  "name": "Side cover stud and nut 1",
+  "group": "Transaxle",
+  "row": "P182-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 090 101 02",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -221.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffFastener2",
+  "native": "DiffFastener2",
+  "name": "Side cover stud and nut 2",
+  "group": "Transaxle",
+  "row": "P182-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 090 101 02",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -221.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffFastener3",
+  "native": "DiffFastener3",
+  "name": "Side cover stud and nut 3",
+  "group": "Transaxle",
+  "row": "P182-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 090 101 02",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -221.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffFastener4",
+  "native": "DiffFastener4",
+  "name": "Side cover stud and nut 4",
+  "group": "Transaxle",
+  "row": "P182-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 090 101 02",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -221.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffFastener5",
+  "native": "DiffFastener5",
+  "name": "Side cover stud and nut 5",
+  "group": "Transaxle",
+  "row": "P182-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 090 101 02",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -221.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffFastener6",
+  "native": "DiffFastener6",
+  "name": "Side cover stud and nut 6",
+  "group": "Transaxle",
+  "row": "P182-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 090 101 02",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -221.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffFastener7",
+  "native": "DiffFastener7",
+  "name": "Side cover stud and nut 7",
+  "group": "Transaxle",
+  "row": "P182-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 090 101 02",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -221.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffFastener8",
+  "native": "DiffFastener8",
+  "name": "Side cover stud and nut 8",
+  "group": "Transaxle",
+  "row": "P182-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 090 101 02",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -221.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffFastener9",
+  "native": "DiffFastener9",
+  "name": "Side cover stud and nut 9",
+  "group": "Transaxle",
+  "row": "P182-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 090 101 02",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -221.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffFastener10",
+  "native": "DiffFastener10",
+  "name": "Side cover stud and nut 10",
+  "group": "Transaxle",
+  "row": "P182-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 090 101 02",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -221.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GearPlate",
+  "native": "GearPlate",
+  "name": "Intermediate bearing carrier",
+  "group": "Transaxle",
+  "row": "P181-36",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "911 301 221 00",
+  "color": "#a2a9aa",
+  "offset": [
+   105.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TailCase",
+  "native": "TailCase",
+  "name": "Rear cover with forked transmission supports",
+  "group": "Transaxle",
+  "row": "P184-07",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 301 032 00",
+  "color": "#928e83",
+  "offset": [
+   217.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftConsole",
+  "native": "ShiftConsole",
+  "name": "Recessed side shift bearing bracket",
+  "group": "Transaxle",
+  "row": "P194-30",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 303 127 01",
+  "color": "#928e83",
+  "offset": [
+   -0.0,
+   -98.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftBall",
+  "native": "ShiftBall",
+  "name": "Exterior shift finger and ball",
+  "group": "Transaxle",
+  "row": "P194-40",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 303 129 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -169.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ConsoleSeal",
+  "native": "ConsoleSeal",
+  "name": "Side shift seal 15 x 24 x 7",
+  "group": "Transaxle",
+  "row": "P194-32",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "900 112 001 50",
+  "color": "#25282c",
+  "offset": [
+   -0.0,
+   -139.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffCarrier",
+  "native": "DiffCarrier",
+  "name": "Open differential carrier with twelve ring gear holes",
+  "group": "Transaxle",
+  "row": "P197-08",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 212 00",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   80.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DiffCrossPin",
+  "native": "DiffCrossPin",
+  "name": "Differential cross pin",
+  "group": "Transaxle",
+  "row": "P197-20",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "911 332 207 00",
+  "color": "#a2a9aa",
+  "offset": [
+   95.0,
+   80.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InputEnd",
+  "native": "InputEnd",
+  "name": "Transmission input spline and pilot end",
+  "group": "Clutch",
+  "row": "P187-19",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "016 311 103",
+  "color": "#666b6c",
+  "offset": [
+   68.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ClutchDisc",
+  "native": "ClutchDisc",
+  "name": "Rigid driven plate with 24 spline hub",
+  "group": "Clutch",
+  "row": "P176-03",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "PCG 116 011 05",
+  "color": "#666b6c",
+  "offset": [
+   -169.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Friction1",
+  "native": "Friction1",
+  "name": "Clutch lining 1",
+  "group": "Clutch",
+  "row": "P176-03",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "PCG 116 011 05",
+  "color": "#594c42",
+  "offset": [
+   -220.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Friction2",
+  "native": "Friction2",
+  "name": "Clutch lining 2",
+  "group": "Clutch",
+  "row": "P176-03",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "PCG 116 011 05",
+  "color": "#594c42",
+  "offset": [
+   -122.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ClutchRing",
+  "native": "ClutchRing",
+  "name": "Pressure ring",
+  "group": "Clutch",
+  "row": "P176-02",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 116 001 01",
+  "color": "#a2a9aa",
+  "offset": [
+   -89.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ClutchCover",
+  "native": "ClutchCover",
+  "name": "Pressed pressure plate cover",
+  "group": "Clutch",
+  "row": "P176-02",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 116 001 01",
+  "color": "#928e83",
+  "offset": [
+   -27.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Diaphragm",
+  "native": "Diaphragm",
+  "name": "Slotted diaphragm spring",
+  "group": "Clutch",
+  "row": "P176-02",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 116 001 01",
+  "color": "#444b50",
+  "offset": [
+   -56.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ReleaseGuide",
+  "native": "ReleaseGuide",
+  "name": "Release bearing guide sleeve",
+  "group": "Clutch",
+  "row": "P178-02",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 116 087 11",
+  "color": "#a2a9aa",
+  "offset": [
+   54.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ReleaseBearing",
+  "native": "ReleaseBearing",
+  "name": "Clutch release bearing with two ears",
+  "group": "Clutch",
+  "row": "P178-20",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 116 081 11",
+  "color": "#666b6c",
+  "offset": [
+   19.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DriveFlangeL",
+  "native": "DriveFlangeL",
+  "name": "Differential output flange L",
+  "group": "Gearbox outputs",
+  "row": "P198-07",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 209 01",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   58.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DriveFlangeR",
+  "native": "DriveFlangeR",
+  "name": "Differential output flange R",
+  "group": "Gearbox outputs",
+  "row": "P198-07",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 209 01",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   -58.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DriveSealL",
+  "native": "DriveSealL",
+  "name": "Radial shaft seal 45 x 68 x 10 L",
+  "group": "Gearbox outputs",
+  "row": "P181-02",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 113 183 40",
+  "color": "#25282c",
+  "offset": [
+   -0.0,
+   95.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DriveSealR",
+  "native": "DriveSealR",
+  "name": "Radial shaft seal 45 x 68 x 10 R",
+  "group": "Gearbox outputs",
+  "row": "P181-02",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 113 183 40",
+  "color": "#25282c",
+  "offset": [
+   -0.0,
+   -95.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DriveWasherL",
+  "native": "DriveWasherL",
+  "name": "Output flange washer L",
+  "group": "Gearbox outputs",
+  "row": "P198-09",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 261 00",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -32.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DriveWasherR",
+  "native": "DriveWasherR",
+  "name": "Output flange washer R",
+  "group": "Gearbox outputs",
+  "row": "P198-09",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 261 00",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   32.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DriveScrewL",
+  "native": "DriveScrewL",
+  "name": "Waisted differential flange fastener L",
+  "group": "Gearbox outputs",
+  "row": "P198-10",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 275 12",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   -68.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DriveScrewR",
+  "native": "DriveScrewR",
+  "name": "Waisted differential flange fastener R",
+  "group": "Gearbox outputs",
+  "row": "P198-10",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 275 12",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   68.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RearStubL",
+  "native": "RearStubL",
+  "name": "Rear stub axle with 37 spline shank L",
+  "group": "Rear hubs",
+  "row": "P243-14",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 223 01",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   75.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RearStubR",
+  "native": "RearStubR",
+  "name": "Rear stub axle with 37 spline shank R",
+  "group": "Rear hubs",
+  "row": "P243-14",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 223 01",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -75.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RearHubL",
+  "native": "RearHubL",
+  "name": "Four lug wheel hub with turned register L",
+  "group": "Rear hubs",
+  "row": "P242-45",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 331 605 07",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -92.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RearHubR",
+  "native": "RearHubR",
+  "name": "Four lug wheel hub with turned register R",
+  "group": "Rear hubs",
+  "row": "P242-45",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 331 605 07",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   92.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "StubWasherL",
+  "native": "StubWasherL",
+  "name": "Hardened stub axle washer L",
+  "group": "Rear hubs",
+  "row": "P242-49",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 025 046 01",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   -128.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "StubWasherR",
+  "native": "StubWasherR",
+  "name": "Hardened stub axle washer R",
+  "group": "Rear hubs",
+  "row": "P242-49",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 025 046 01",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   128.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "StubNutL",
+  "native": "StubNutL",
+  "name": "Slotted rear wheel nut L",
+  "group": "Rear hubs",
+  "row": "P242-48",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 806 01",
+  "color": "#b9a16c",
+  "offset": [
+   0.0,
+   -158.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "StubNutR",
+  "native": "StubNutR",
+  "name": "Slotted rear wheel nut R",
+  "group": "Rear hubs",
+  "row": "P242-48",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 806 01",
+  "color": "#b9a16c",
+  "offset": [
+   0.0,
+   158.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "StubPinL",
+  "native": "StubPinL",
+  "name": "4 x 40 split pin, straight legs L",
+  "group": "Rear hubs",
+  "row": "P242-50",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 012 538 1",
+  "color": "#c3caca",
+  "offset": [
+   61.0,
+   -158.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "StubPinR",
+  "native": "StubPinR",
+  "name": "4 x 40 split pin, straight legs R",
+  "group": "Rear hubs",
+  "row": "P242-50",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 012 538 1",
+  "color": "#c3caca",
+  "offset": [
+   61.0,
+   158.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBOuterL",
+  "native": "RBOuterL",
+  "name": "Double row wheel bearing outer ring L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   25.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBOuterR",
+  "native": "RBOuterR",
+  "name": "Double row wheel bearing outer ring R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   -25.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBInner1L",
+  "native": "RBInner1L",
+  "name": "Wheel bearing inner ring 1 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   88.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBInner1R",
+  "native": "RBInner1R",
+  "name": "Wheel bearing inner ring 1 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -88.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBSeal1L",
+  "native": "RBSeal1L",
+  "name": "Bearing dust seal 1 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#25282c",
+  "offset": [
+   -0.0,
+   130.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBSeal1R",
+  "native": "RBSeal1R",
+  "name": "Bearing dust seal 1 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#25282c",
+  "offset": [
+   -0.0,
+   -130.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N1L",
+  "native": "RBBall1N1L",
+  "name": "Wheel bearing ball 1.1 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   32.120000000000005,
+   53.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N1R",
+  "native": "RBBall1N1R",
+  "name": "Wheel bearing ball 1.1 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   32.120000000000005,
+   -53.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N2L",
+  "native": "RBBall1N2L",
+  "name": "Wheel bearing ball 1.2 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   28.939120037025702,
+   53.0,
+   13.936345700455968
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N2R",
+  "native": "RBBall1N2R",
+  "name": "Wheel bearing ball 1.2 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   28.939120037025702,
+   -53.0,
+   -13.936345700455968
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N3L",
+  "native": "RBBall1N3L",
+  "name": "Wheel bearing ball 1.3 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   20.026492435702526,
+   53.0,
+   25.11242721687312
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N3R",
+  "native": "RBBall1N3R",
+  "name": "Wheel bearing ball 1.3 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   20.026492435702526,
+   -53.0,
+   -25.11242721687312
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N4L",
+  "native": "RBBall1N4L",
+  "name": "Wheel bearing ball 1.4 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   7.14737239867682,
+   53.0,
+   31.314684539280176
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N4R",
+  "native": "RBBall1N4R",
+  "name": "Wheel bearing ball 1.4 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   7.14737239867682,
+   -53.0,
+   -31.314684539280176
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N5L",
+  "native": "RBBall1N5L",
+  "name": "Wheel bearing ball 1.5 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -7.147372398676817,
+   53.0,
+   31.314684539280176
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N5R",
+  "native": "RBBall1N5R",
+  "name": "Wheel bearing ball 1.5 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -7.147372398676817,
+   -53.0,
+   -31.314684539280176
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N6L",
+  "native": "RBBall1N6L",
+  "name": "Wheel bearing ball 1.6 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -20.026492435702533,
+   53.0,
+   25.11242721687311
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N6R",
+  "native": "RBBall1N6R",
+  "name": "Wheel bearing ball 1.6 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -20.026492435702533,
+   -53.0,
+   -25.11242721687311
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N7L",
+  "native": "RBBall1N7L",
+  "name": "Wheel bearing ball 1.7 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -28.9391200370257,
+   53.0,
+   13.93634570045597
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N7R",
+  "native": "RBBall1N7R",
+  "name": "Wheel bearing ball 1.7 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -28.9391200370257,
+   -53.0,
+   -13.93634570045597
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N8L",
+  "native": "RBBall1N8L",
+  "name": "Wheel bearing ball 1.8 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -32.120000000000005,
+   53.0,
+   3.933565518861299e-15
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N8R",
+  "native": "RBBall1N8R",
+  "name": "Wheel bearing ball 1.8 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -32.120000000000005,
+   -53.0,
+   -3.933565518861299e-15
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N9L",
+  "native": "RBBall1N9L",
+  "name": "Wheel bearing ball 1.9 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -28.939120037025702,
+   53.0,
+   -13.936345700455965
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N9R",
+  "native": "RBBall1N9R",
+  "name": "Wheel bearing ball 1.9 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -28.939120037025702,
+   -53.0,
+   13.936345700455965
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N10L",
+  "native": "RBBall1N10L",
+  "name": "Wheel bearing ball 1.10 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -20.02649243570253,
+   53.0,
+   -25.112427216873115
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N10R",
+  "native": "RBBall1N10R",
+  "name": "Wheel bearing ball 1.10 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -20.02649243570253,
+   -53.0,
+   25.112427216873115
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N11L",
+  "native": "RBBall1N11L",
+  "name": "Wheel bearing ball 1.11 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -7.147372398676796,
+   53.0,
+   -31.31468453928018
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N11R",
+  "native": "RBBall1N11R",
+  "name": "Wheel bearing ball 1.11 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -7.147372398676796,
+   -53.0,
+   31.31468453928018
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N12L",
+  "native": "RBBall1N12L",
+  "name": "Wheel bearing ball 1.12 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   7.147372398676813,
+   53.0,
+   -31.314684539280176
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N12R",
+  "native": "RBBall1N12R",
+  "name": "Wheel bearing ball 1.12 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   7.147372398676813,
+   -53.0,
+   31.314684539280176
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N13L",
+  "native": "RBBall1N13L",
+  "name": "Wheel bearing ball 1.13 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   20.026492435702515,
+   53.0,
+   -25.112427216873122
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N13R",
+  "native": "RBBall1N13R",
+  "name": "Wheel bearing ball 1.13 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   20.026492435702515,
+   -53.0,
+   25.112427216873122
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N14L",
+  "native": "RBBall1N14L",
+  "name": "Wheel bearing ball 1.14 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   28.9391200370257,
+   53.0,
+   -13.936345700455975
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall1N14R",
+  "native": "RBBall1N14R",
+  "name": "Wheel bearing ball 1.14 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   28.9391200370257,
+   -53.0,
+   13.936345700455975
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBInner2L",
+  "native": "RBInner2L",
+  "name": "Wheel bearing inner ring 2 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -88.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBInner2R",
+  "native": "RBInner2R",
+  "name": "Wheel bearing inner ring 2 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   88.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBSeal2L",
+  "native": "RBSeal2L",
+  "name": "Bearing dust seal 2 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#25282c",
+  "offset": [
+   0.0,
+   -130.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBSeal2R",
+  "native": "RBSeal2R",
+  "name": "Bearing dust seal 2 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#25282c",
+  "offset": [
+   0.0,
+   130.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N1L",
+  "native": "RBBall2N1L",
+  "name": "Wheel bearing ball 2.1 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   31.314684539280176,
+   -53.0,
+   7.1473723986768185
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N1R",
+  "native": "RBBall2N1R",
+  "name": "Wheel bearing ball 2.1 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   31.314684539280176,
+   53.0,
+   -7.1473723986768185
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N2L",
+  "native": "RBBall2N2L",
+  "name": "Wheel bearing ball 2.2 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   25.11242721687312,
+   -53.0,
+   20.026492435702522
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N2R",
+  "native": "RBBall2N2R",
+  "name": "Wheel bearing ball 2.2 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   25.11242721687312,
+   53.0,
+   -20.026492435702522
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N3L",
+  "native": "RBBall2N3L",
+  "name": "Wheel bearing ball 2.3 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   13.936345700455963,
+   -53.0,
+   28.93912003702571
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N3R",
+  "native": "RBBall2N3R",
+  "name": "Wheel bearing ball 2.3 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   13.936345700455963,
+   53.0,
+   -28.93912003702571
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N4L",
+  "native": "RBBall2N4L",
+  "name": "Wheel bearing ball 2.4 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   1.9667827594306494e-15,
+   -53.0,
+   32.120000000000005
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N4R",
+  "native": "RBBall2N4R",
+  "name": "Wheel bearing ball 2.4 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   1.9667827594306494e-15,
+   53.0,
+   -32.120000000000005
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N5L",
+  "native": "RBBall2N5L",
+  "name": "Wheel bearing ball 2.5 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -13.936345700455966,
+   -53.0,
+   28.939120037025702
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N5R",
+  "native": "RBBall2N5R",
+  "name": "Wheel bearing ball 2.5 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -13.936345700455966,
+   53.0,
+   -28.939120037025702
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N6L",
+  "native": "RBBall2N6L",
+  "name": "Wheel bearing ball 2.6 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -25.112427216873115,
+   -53.0,
+   20.026492435702526
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N6R",
+  "native": "RBBall2N6R",
+  "name": "Wheel bearing ball 2.6 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -25.112427216873115,
+   53.0,
+   -20.026492435702526
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N7L",
+  "native": "RBBall2N7L",
+  "name": "Wheel bearing ball 2.7 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -31.314684539280176,
+   -53.0,
+   7.147372398676822
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N7R",
+  "native": "RBBall2N7R",
+  "name": "Wheel bearing ball 2.7 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -31.314684539280176,
+   53.0,
+   -7.147372398676822
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N8L",
+  "native": "RBBall2N8L",
+  "name": "Wheel bearing ball 2.8 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -31.314684539280176,
+   -53.0,
+   -7.147372398676816
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N8R",
+  "native": "RBBall2N8R",
+  "name": "Wheel bearing ball 2.8 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -31.314684539280176,
+   53.0,
+   7.147372398676816
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N9L",
+  "native": "RBBall2N9L",
+  "name": "Wheel bearing ball 2.9 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -25.112427216873122,
+   -53.0,
+   -20.026492435702515
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N9R",
+  "native": "RBBall2N9R",
+  "name": "Wheel bearing ball 2.9 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -25.112427216873122,
+   53.0,
+   20.026492435702515
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N10L",
+  "native": "RBBall2N10L",
+  "name": "Wheel bearing ball 2.10 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -13.936345700455972,
+   -53.0,
+   -28.9391200370257
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N10R",
+  "native": "RBBall2N10R",
+  "name": "Wheel bearing ball 2.10 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -13.936345700455972,
+   53.0,
+   28.9391200370257
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N11L",
+  "native": "RBBall2N11L",
+  "name": "Wheel bearing ball 2.11 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -5.900348278291948e-15,
+   -53.0,
+   -32.120000000000005
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N11R",
+  "native": "RBBall2N11R",
+  "name": "Wheel bearing ball 2.11 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   -5.900348278291948e-15,
+   53.0,
+   32.120000000000005
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N12L",
+  "native": "RBBall2N12L",
+  "name": "Wheel bearing ball 2.12 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   13.936345700455963,
+   -53.0,
+   -28.93912003702571
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N12R",
+  "native": "RBBall2N12R",
+  "name": "Wheel bearing ball 2.12 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   13.936345700455963,
+   53.0,
+   28.93912003702571
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N13L",
+  "native": "RBBall2N13L",
+  "name": "Wheel bearing ball 2.13 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   25.112427216873115,
+   -53.0,
+   -20.02649243570253
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N13R",
+  "native": "RBBall2N13R",
+  "name": "Wheel bearing ball 2.13 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   25.112427216873115,
+   53.0,
+   20.02649243570253
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N14L",
+  "native": "RBBall2N14L",
+  "name": "Wheel bearing ball 2.14 L",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   31.314684539280176,
+   -53.0,
+   -7.1473723986768265
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RBBall2N14R",
+  "native": "RBBall2N14R",
+  "name": "Wheel bearing ball 2.14 R",
+  "group": "Rear wheel bearings",
+  "row": "P242-29",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 053 034 00",
+  "color": "#c3caca",
+  "offset": [
+   31.314684539280176,
+   53.0,
+   7.1473723986768265
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HalfShaftL",
+  "native": "HalfShaftL",
+  "name": "Drive bar with two 33 spline ends L",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   -50.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HalfShaftR",
+  "native": "HalfShaftR",
+  "name": "Drive bar with two 33 spline ends R",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   50.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVRaceInL",
+  "native": "CVRaceInL",
+  "name": "Inner CV outer race with six tracks L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   70.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVRaceInR",
+  "native": "CVRaceInR",
+  "name": "Inner CV outer race with six tracks R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   -70.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVRaceOutL",
+  "native": "CVRaceOutL",
+  "name": "Outer CV outer race with six tracks L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   -70.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVRaceOutR",
+  "native": "CVRaceOutR",
+  "name": "Outer CV outer race with six tracks R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   70.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVStarInL",
+  "native": "CVStarInL",
+  "name": "Inner CV splined ball hub L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -42.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVStarInR",
+  "native": "CVStarInR",
+  "name": "Inner CV splined ball hub R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   42.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVStarOutL",
+  "native": "CVStarOutL",
+  "name": "Outer CV splined ball hub L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   42.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVStarOutR",
+  "native": "CVStarOutR",
+  "name": "Outer CV splined ball hub R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -42.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVCageInL",
+  "native": "CVCageInL",
+  "name": "Inner CV ball cage L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#b9a16c",
+  "offset": [
+   0.0,
+   -105.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVCageInR",
+  "native": "CVCageInR",
+  "name": "Inner CV ball cage R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#b9a16c",
+  "offset": [
+   0.0,
+   105.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVCageOutL",
+  "native": "CVCageOutL",
+  "name": "Outer CV ball cage L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#b9a16c",
+  "offset": [
+   0.0,
+   105.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVCageOutR",
+  "native": "CVCageOutR",
+  "name": "Outer CV ball cage R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#b9a16c",
+  "offset": [
+   0.0,
+   -105.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall1InL",
+  "native": "CVBall1InL",
+  "name": "Inner CV ball 1 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   51.44190898479566,
+   -105.0,
+   29.7
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall1InR",
+  "native": "CVBall1InR",
+  "name": "Inner CV ball 1 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   51.44190898479566,
+   105.0,
+   -29.7
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall1OutL",
+  "native": "CVBall1OutL",
+  "name": "Outer CV ball 1 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   51.44190898479566,
+   105.0,
+   -29.7
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall1OutR",
+  "native": "CVBall1OutR",
+  "name": "Outer CV ball 1 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   51.44190898479566,
+   -105.0,
+   29.7
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall2InL",
+  "native": "CVBall2InL",
+  "name": "Inner CV ball 2 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   3.637200993467639e-15,
+   -105.0,
+   59.400000000000006
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall2InR",
+  "native": "CVBall2InR",
+  "name": "Inner CV ball 2 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   3.637200993467639e-15,
+   105.0,
+   -59.400000000000006
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall2OutL",
+  "native": "CVBall2OutL",
+  "name": "Outer CV ball 2 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   3.637200993467639e-15,
+   105.0,
+   -59.400000000000006
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall2OutR",
+  "native": "CVBall2OutR",
+  "name": "Outer CV ball 2 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   3.637200993467639e-15,
+   -105.0,
+   59.400000000000006
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall3InL",
+  "native": "CVBall3InL",
+  "name": "Inner CV ball 3 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -51.44190898479566,
+   -105.0,
+   29.7
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall3InR",
+  "native": "CVBall3InR",
+  "name": "Inner CV ball 3 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -51.44190898479566,
+   105.0,
+   -29.7
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall3OutL",
+  "native": "CVBall3OutL",
+  "name": "Outer CV ball 3 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -51.44190898479566,
+   105.0,
+   -29.7
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall3OutR",
+  "native": "CVBall3OutR",
+  "name": "Outer CV ball 3 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -51.44190898479566,
+   -105.0,
+   29.7
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall4InL",
+  "native": "CVBall4InL",
+  "name": "Inner CV ball 4 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -51.44190898479565,
+   -105.0,
+   -29.70000000000001
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall4InR",
+  "native": "CVBall4InR",
+  "name": "Inner CV ball 4 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -51.44190898479565,
+   105.0,
+   29.70000000000001
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall4OutL",
+  "native": "CVBall4OutL",
+  "name": "Outer CV ball 4 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -51.44190898479565,
+   105.0,
+   29.70000000000001
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall4OutR",
+  "native": "CVBall4OutR",
+  "name": "Outer CV ball 4 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -51.44190898479565,
+   -105.0,
+   -29.70000000000001
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall5InL",
+  "native": "CVBall5InL",
+  "name": "Inner CV ball 5 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -1.0911602980402917e-14,
+   -105.0,
+   -59.400000000000006
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall5InR",
+  "native": "CVBall5InR",
+  "name": "Inner CV ball 5 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -1.0911602980402917e-14,
+   105.0,
+   59.400000000000006
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall5OutL",
+  "native": "CVBall5OutL",
+  "name": "Outer CV ball 5 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -1.0911602980402917e-14,
+   105.0,
+   59.400000000000006
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall5OutR",
+  "native": "CVBall5OutR",
+  "name": "Outer CV ball 5 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   -1.0911602980402917e-14,
+   -105.0,
+   -59.400000000000006
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall6InL",
+  "native": "CVBall6InL",
+  "name": "Inner CV ball 6 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   51.441908984795646,
+   -105.0,
+   -29.70000000000003
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall6InR",
+  "native": "CVBall6InR",
+  "name": "Inner CV ball 6 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   51.441908984795646,
+   105.0,
+   29.70000000000003
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall6OutL",
+  "native": "CVBall6OutL",
+  "name": "Outer CV ball 6 L",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   51.441908984795646,
+   105.0,
+   29.70000000000003
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBall6OutR",
+  "native": "CVBall6OutR",
+  "name": "Outer CV ball 6 R",
+  "group": "Half-shafts",
+  "row": "P242-63",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 029 03",
+  "color": "#c3caca",
+  "offset": [
+   51.441908984795646,
+   -105.0,
+   -29.70000000000003
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVClipInL",
+  "native": "CVClipInL",
+  "name": "Inner shaft retaining clip L",
+  "group": "Half-shafts",
+  "row": "P242-57",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "113 517 279",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   119.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVClipInR",
+  "native": "CVClipInR",
+  "name": "Inner shaft retaining clip R",
+  "group": "Half-shafts",
+  "row": "P242-57",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "113 517 279",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -119.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVClipOutL",
+  "native": "CVClipOutL",
+  "name": "Outer shaft retaining clip L",
+  "group": "Half-shafts",
+  "row": "P242-57",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "113 517 279",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -119.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVClipOutR",
+  "native": "CVClipOutR",
+  "name": "Outer shaft retaining clip R",
+  "group": "Half-shafts",
+  "row": "P242-57",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "113 517 279",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   119.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVSpringInL",
+  "native": "CVSpringInL",
+  "name": "Inner conical spring washer L",
+  "group": "Half-shafts",
+  "row": "P242-60",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "113 501 327",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -145.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVSpringInR",
+  "native": "CVSpringInR",
+  "name": "Inner conical spring washer R",
+  "group": "Half-shafts",
+  "row": "P242-60",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "113 501 327",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   145.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVSpringOutL",
+  "native": "CVSpringOutL",
+  "name": "Outer conical spring washer L",
+  "group": "Half-shafts",
+  "row": "P242-60",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "113 501 327",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   145.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVSpringOutR",
+  "native": "CVSpringOutR",
+  "name": "Outer conical spring washer R",
+  "group": "Half-shafts",
+  "row": "P242-60",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "113 501 327",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -145.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVSealInL",
+  "native": "CVSealInL",
+  "name": "Inner flange paper gasket L",
+  "group": "Half-shafts",
+  "row": "P243-12",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 237 01",
+  "color": "#a56947",
+  "offset": [
+   -0.0,
+   147.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVSealInR",
+  "native": "CVSealInR",
+  "name": "Inner flange paper gasket R",
+  "group": "Half-shafts",
+  "row": "P243-12",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 237 01",
+  "color": "#a56947",
+  "offset": [
+   -0.0,
+   -147.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVSealOutL",
+  "native": "CVSealOutL",
+  "name": "Outer flange paper gasket L",
+  "group": "Half-shafts",
+  "row": "P243-12",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 237 01",
+  "color": "#a56947",
+  "offset": [
+   -0.0,
+   -147.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVSealOutR",
+  "native": "CVSealOutR",
+  "name": "Outer flange paper gasket R",
+  "group": "Half-shafts",
+  "row": "P243-12",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 237 01",
+  "color": "#a56947",
+  "offset": [
+   -0.0,
+   147.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVLinerInL",
+  "native": "CVLinerInL",
+  "name": "Inner boot joint seal L",
+  "group": "Half-shafts",
+  "row": "P243-03",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 035 00",
+  "color": "#a56947",
+  "offset": [
+   0.0,
+   -165.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVLinerInR",
+  "native": "CVLinerInR",
+  "name": "Inner boot joint seal R",
+  "group": "Half-shafts",
+  "row": "P243-03",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 035 00",
+  "color": "#a56947",
+  "offset": [
+   0.0,
+   165.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVLinerOutL",
+  "native": "CVLinerOutL",
+  "name": "Outer boot joint seal L",
+  "group": "Half-shafts",
+  "row": "P243-03",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 035 00",
+  "color": "#a56947",
+  "offset": [
+   0.0,
+   165.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVLinerOutR",
+  "native": "CVLinerOutR",
+  "name": "Outer boot joint seal R",
+  "group": "Half-shafts",
+  "row": "P243-03",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 035 00",
+  "color": "#a56947",
+  "offset": [
+   0.0,
+   -165.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVCapInL",
+  "native": "CVCapInL",
+  "name": "Inner boot clamping flange L",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -190.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVCapInR",
+  "native": "CVCapInR",
+  "name": "Inner boot clamping flange R",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   190.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVCapOutL",
+  "native": "CVCapOutL",
+  "name": "Outer boot clamping flange L",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   190.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVCapOutR",
+  "native": "CVCapOutR",
+  "name": "Outer boot clamping flange R",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -190.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBootInL",
+  "native": "CVBootInL",
+  "name": "Inner molded axle boot L",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#25282c",
+  "offset": [
+   0.0,
+   -235.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBootInR",
+  "native": "CVBootInR",
+  "name": "Inner molded axle boot R",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#25282c",
+  "offset": [
+   0.0,
+   235.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBootOutL",
+  "native": "CVBootOutL",
+  "name": "Outer molded axle boot L",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#25282c",
+  "offset": [
+   0.0,
+   235.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBootOutR",
+  "native": "CVBootOutR",
+  "name": "Outer molded axle boot R",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#25282c",
+  "offset": [
+   0.0,
+   -235.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBandInL",
+  "native": "CVBandInL",
+  "name": "Inner boot neck band L",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -264.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBandInR",
+  "native": "CVBandInR",
+  "name": "Inner boot neck band R",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   264.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBandOutL",
+  "native": "CVBandOutL",
+  "name": "Outer boot neck band L",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   264.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBandOutR",
+  "native": "CVBandOutR",
+  "name": "Outer boot neck band R",
+  "group": "Half-shafts",
+  "row": "P242-52",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "914 332 009 03",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   -264.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVDowel1InL",
+  "native": "CVDowel1InL",
+  "name": "Inner split locating pin 1 L",
+  "group": "Half-shafts",
+  "row": "P243-10",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 095 019 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   185.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVDowel1InR",
+  "native": "CVDowel1InR",
+  "name": "Inner split locating pin 1 R",
+  "group": "Half-shafts",
+  "row": "P243-10",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 095 019 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -185.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVDowel1OutL",
+  "native": "CVDowel1OutL",
+  "name": "Outer split locating pin 1 L",
+  "group": "Half-shafts",
+  "row": "P243-10",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 095 019 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -185.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVDowel1OutR",
+  "native": "CVDowel1OutR",
+  "name": "Outer split locating pin 1 R",
+  "group": "Half-shafts",
+  "row": "P243-10",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 095 019 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   185.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVDowel2InL",
+  "native": "CVDowel2InL",
+  "name": "Inner split locating pin 2 L",
+  "group": "Half-shafts",
+  "row": "P243-10",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 095 019 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   185.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVDowel2InR",
+  "native": "CVDowel2InR",
+  "name": "Inner split locating pin 2 R",
+  "group": "Half-shafts",
+  "row": "P243-10",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 095 019 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -185.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVDowel2OutL",
+  "native": "CVDowel2OutL",
+  "name": "Outer split locating pin 2 L",
+  "group": "Half-shafts",
+  "row": "P243-10",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 095 019 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -185.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVDowel2OutR",
+  "native": "CVDowel2OutR",
+  "name": "Outer split locating pin 2 R",
+  "group": "Half-shafts",
+  "row": "P243-10",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "999 095 019 00",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   185.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBridge1InL",
+  "native": "CVBridge1InL",
+  "name": "Inner paired bolt plate 1 L",
+  "group": "Half-shafts",
+  "row": "P243-24",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 191 00",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   -210.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBridge1InR",
+  "native": "CVBridge1InR",
+  "name": "Inner paired bolt plate 1 R",
+  "group": "Half-shafts",
+  "row": "P243-24",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 191 00",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   210.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBridge1OutL",
+  "native": "CVBridge1OutL",
+  "name": "Outer paired bolt plate 1 L",
+  "group": "Half-shafts",
+  "row": "P243-24",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 191 00",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   210.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBridge1OutR",
+  "native": "CVBridge1OutR",
+  "name": "Outer paired bolt plate 1 R",
+  "group": "Half-shafts",
+  "row": "P243-24",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 191 00",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   -210.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBridge2InL",
+  "native": "CVBridge2InL",
+  "name": "Inner paired bolt plate 2 L",
+  "group": "Half-shafts",
+  "row": "P243-24",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 191 00",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   -210.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBridge2InR",
+  "native": "CVBridge2InR",
+  "name": "Inner paired bolt plate 2 R",
+  "group": "Half-shafts",
+  "row": "P243-24",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 191 00",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   210.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBridge2OutL",
+  "native": "CVBridge2OutL",
+  "name": "Outer paired bolt plate 2 L",
+  "group": "Half-shafts",
+  "row": "P243-24",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 191 00",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   210.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVBridge2OutR",
+  "native": "CVBridge2OutR",
+  "name": "Outer paired bolt plate 2 R",
+  "group": "Half-shafts",
+  "row": "P243-24",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "901 332 191 00",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   -210.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew1InL",
+  "native": "CVScrew1InL",
+  "name": "Inner M8 x 45 multiple tooth screw 1 L",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   -285.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew1InR",
+  "native": "CVScrew1InR",
+  "name": "Inner M8 x 45 multiple tooth screw 1 R",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   285.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew1OutL",
+  "native": "CVScrew1OutL",
+  "name": "Outer M8 x 45 multiple tooth screw 1 L",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   285.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew1OutR",
+  "native": "CVScrew1OutR",
+  "name": "Outer M8 x 45 multiple tooth screw 1 R",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   -285.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew2InL",
+  "native": "CVScrew2InL",
+  "name": "Inner M8 x 45 multiple tooth screw 2 L",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   -285.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew2InR",
+  "native": "CVScrew2InR",
+  "name": "Inner M8 x 45 multiple tooth screw 2 R",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   285.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew2OutL",
+  "native": "CVScrew2OutL",
+  "name": "Outer M8 x 45 multiple tooth screw 2 L",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   285.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew2OutR",
+  "native": "CVScrew2OutR",
+  "name": "Outer M8 x 45 multiple tooth screw 2 R",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   -285.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew3InL",
+  "native": "CVScrew3InL",
+  "name": "Inner M8 x 45 multiple tooth screw 3 L",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   -285.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew3InR",
+  "native": "CVScrew3InR",
+  "name": "Inner M8 x 45 multiple tooth screw 3 R",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   285.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew3OutL",
+  "native": "CVScrew3OutL",
+  "name": "Outer M8 x 45 multiple tooth screw 3 L",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   285.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew3OutR",
+  "native": "CVScrew3OutR",
+  "name": "Outer M8 x 45 multiple tooth screw 3 R",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   -285.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew4InL",
+  "native": "CVScrew4InL",
+  "name": "Inner M8 x 45 multiple tooth screw 4 L",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   -285.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew4InR",
+  "native": "CVScrew4InR",
+  "name": "Inner M8 x 45 multiple tooth screw 4 R",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   285.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew4OutL",
+  "native": "CVScrew4OutL",
+  "name": "Outer M8 x 45 multiple tooth screw 4 L",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   285.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CVScrew4OutR",
+  "native": "CVScrew4OutR",
+  "name": "Outer M8 x 45 multiple tooth screw 4 R",
+  "group": "Half-shafts",
+  "row": "P243-18",
+  "category": "image reference CAD",
+  "evidence": "cad/drive/README.md",
+  "number": "N 911 082 01",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   -285.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
   "key": "Seal38BodyL",
   "native": "Seal38BodyL",
   "name": "Seal38 Body L",

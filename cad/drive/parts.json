@@ -1,0 +1,2312 @@
+{
+  "GearCase": [
+    "Side shift transaxle case and clutch bell",
+    "P180-36",
+    "#928e83",
+    [
+      -105.0,
+      -0.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffCover": [
+    "Ribbed differential side cover",
+    "P182-08",
+    "#928e83",
+    [
+      -0.0,
+      -155.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffFastener1": [
+    "Side cover stud and nut 1",
+    "P182-18",
+    "#b9a16c",
+    [
+      -0.0,
+      -221.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffFastener2": [
+    "Side cover stud and nut 2",
+    "P182-18",
+    "#b9a16c",
+    [
+      -0.0,
+      -221.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffFastener3": [
+    "Side cover stud and nut 3",
+    "P182-18",
+    "#b9a16c",
+    [
+      -0.0,
+      -221.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffFastener4": [
+    "Side cover stud and nut 4",
+    "P182-18",
+    "#b9a16c",
+    [
+      -0.0,
+      -221.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffFastener5": [
+    "Side cover stud and nut 5",
+    "P182-18",
+    "#b9a16c",
+    [
+      -0.0,
+      -221.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffFastener6": [
+    "Side cover stud and nut 6",
+    "P182-18",
+    "#b9a16c",
+    [
+      -0.0,
+      -221.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffFastener7": [
+    "Side cover stud and nut 7",
+    "P182-18",
+    "#b9a16c",
+    [
+      -0.0,
+      -221.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffFastener8": [
+    "Side cover stud and nut 8",
+    "P182-18",
+    "#b9a16c",
+    [
+      -0.0,
+      -221.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffFastener9": [
+    "Side cover stud and nut 9",
+    "P182-18",
+    "#b9a16c",
+    [
+      -0.0,
+      -221.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffFastener10": [
+    "Side cover stud and nut 10",
+    "P182-18",
+    "#b9a16c",
+    [
+      -0.0,
+      -221.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "GearPlate": [
+    "Intermediate bearing carrier",
+    "P181-36",
+    "#a2a9aa",
+    [
+      105.0,
+      0.0,
+      0.0
+    ],
+    "Transaxle"
+  ],
+  "TailCase": [
+    "Rear cover with forked transmission supports",
+    "P184-07",
+    "#928e83",
+    [
+      217.0,
+      0.0,
+      0.0
+    ],
+    "Transaxle"
+  ],
+  "ShiftConsole": [
+    "Recessed side shift bearing bracket",
+    "P194-30",
+    "#928e83",
+    [
+      -0.0,
+      -98.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "ShiftBall": [
+    "Exterior shift finger and ball",
+    "P194-40",
+    "#a2a9aa",
+    [
+      -0.0,
+      -169.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "ConsoleSeal": [
+    "Side shift seal 15 x 24 x 7",
+    "P194-32",
+    "#25282c",
+    [
+      -0.0,
+      -139.0,
+      -0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffCarrier": [
+    "Open differential carrier with twelve ring gear holes",
+    "P197-08",
+    "#666b6c",
+    [
+      0.0,
+      80.0,
+      0.0
+    ],
+    "Transaxle"
+  ],
+  "DiffCrossPin": [
+    "Differential cross pin",
+    "P197-20",
+    "#a2a9aa",
+    [
+      95.0,
+      80.0,
+      0.0
+    ],
+    "Transaxle"
+  ],
+  "InputEnd": [
+    "Transmission input spline and pilot end",
+    "P187-19",
+    "#666b6c",
+    [
+      68.0,
+      0.0,
+      0.0
+    ],
+    "Clutch"
+  ],
+  "ClutchDisc": [
+    "Rigid driven plate with 24 spline hub",
+    "P176-03",
+    "#666b6c",
+    [
+      -169.0,
+      -0.0,
+      -0.0
+    ],
+    "Clutch"
+  ],
+  "Friction1": [
+    "Clutch lining 1",
+    "P176-03",
+    "#594c42",
+    [
+      -220.0,
+      -0.0,
+      -0.0
+    ],
+    "Clutch"
+  ],
+  "Friction2": [
+    "Clutch lining 2",
+    "P176-03",
+    "#594c42",
+    [
+      -122.0,
+      -0.0,
+      -0.0
+    ],
+    "Clutch"
+  ],
+  "ClutchRing": [
+    "Pressure ring",
+    "P176-02",
+    "#a2a9aa",
+    [
+      -89.0,
+      -0.0,
+      -0.0
+    ],
+    "Clutch"
+  ],
+  "ClutchCover": [
+    "Pressed pressure plate cover",
+    "P176-02",
+    "#928e83",
+    [
+      -27.0,
+      -0.0,
+      -0.0
+    ],
+    "Clutch"
+  ],
+  "Diaphragm": [
+    "Slotted diaphragm spring",
+    "P176-02",
+    "#444b50",
+    [
+      -56.0,
+      -0.0,
+      -0.0
+    ],
+    "Clutch"
+  ],
+  "ReleaseGuide": [
+    "Release bearing guide sleeve",
+    "P178-02",
+    "#a2a9aa",
+    [
+      54.0,
+      0.0,
+      0.0
+    ],
+    "Clutch"
+  ],
+  "ReleaseBearing": [
+    "Clutch release bearing with two ears",
+    "P178-20",
+    "#666b6c",
+    [
+      19.0,
+      0.0,
+      0.0
+    ],
+    "Clutch"
+  ],
+  "DriveFlangeL": [
+    "Differential output flange L",
+    "P198-07",
+    "#666b6c",
+    [
+      -0.0,
+      58.0,
+      -0.0
+    ],
+    "Gearbox outputs"
+  ],
+  "DriveFlangeR": [
+    "Differential output flange R",
+    "P198-07",
+    "#666b6c",
+    [
+      -0.0,
+      -58.0,
+      0.0
+    ],
+    "Gearbox outputs"
+  ],
+  "DriveSealL": [
+    "Radial shaft seal 45 x 68 x 10 L",
+    "P181-02",
+    "#25282c",
+    [
+      -0.0,
+      95.0,
+      -0.0
+    ],
+    "Gearbox outputs"
+  ],
+  "DriveSealR": [
+    "Radial shaft seal 45 x 68 x 10 R",
+    "P181-02",
+    "#25282c",
+    [
+      -0.0,
+      -95.0,
+      0.0
+    ],
+    "Gearbox outputs"
+  ],
+  "DriveWasherL": [
+    "Output flange washer L",
+    "P198-09",
+    "#a2a9aa",
+    [
+      0.0,
+      -32.0,
+      0.0
+    ],
+    "Gearbox outputs"
+  ],
+  "DriveWasherR": [
+    "Output flange washer R",
+    "P198-09",
+    "#a2a9aa",
+    [
+      0.0,
+      32.0,
+      -0.0
+    ],
+    "Gearbox outputs"
+  ],
+  "DriveScrewL": [
+    "Waisted differential flange fastener L",
+    "P198-10",
+    "#444b50",
+    [
+      0.0,
+      -68.0,
+      0.0
+    ],
+    "Gearbox outputs"
+  ],
+  "DriveScrewR": [
+    "Waisted differential flange fastener R",
+    "P198-10",
+    "#444b50",
+    [
+      0.0,
+      68.0,
+      -0.0
+    ],
+    "Gearbox outputs"
+  ],
+  "RearStubL": [
+    "Rear stub axle with 37 spline shank L",
+    "P243-14",
+    "#444b50",
+    [
+      -0.0,
+      75.0,
+      -0.0
+    ],
+    "Rear hubs"
+  ],
+  "RearStubR": [
+    "Rear stub axle with 37 spline shank R",
+    "P243-14",
+    "#444b50",
+    [
+      -0.0,
+      -75.0,
+      0.0
+    ],
+    "Rear hubs"
+  ],
+  "RearHubL": [
+    "Four lug wheel hub with turned register L",
+    "P242-45",
+    "#a2a9aa",
+    [
+      0.0,
+      -92.0,
+      0.0
+    ],
+    "Rear hubs"
+  ],
+  "RearHubR": [
+    "Four lug wheel hub with turned register R",
+    "P242-45",
+    "#a2a9aa",
+    [
+      0.0,
+      92.0,
+      -0.0
+    ],
+    "Rear hubs"
+  ],
+  "StubWasherL": [
+    "Hardened stub axle washer L",
+    "P242-49",
+    "#666b6c",
+    [
+      0.0,
+      -128.0,
+      0.0
+    ],
+    "Rear hubs"
+  ],
+  "StubWasherR": [
+    "Hardened stub axle washer R",
+    "P242-49",
+    "#666b6c",
+    [
+      0.0,
+      128.0,
+      -0.0
+    ],
+    "Rear hubs"
+  ],
+  "StubNutL": [
+    "Slotted rear wheel nut L",
+    "P242-48",
+    "#b9a16c",
+    [
+      0.0,
+      -158.0,
+      0.0
+    ],
+    "Rear hubs"
+  ],
+  "StubNutR": [
+    "Slotted rear wheel nut R",
+    "P242-48",
+    "#b9a16c",
+    [
+      0.0,
+      158.0,
+      -0.0
+    ],
+    "Rear hubs"
+  ],
+  "StubPinL": [
+    "4 x 40 split pin, straight legs L",
+    "P242-50",
+    "#c3caca",
+    [
+      61.0,
+      -158.0,
+      0.0
+    ],
+    "Rear hubs"
+  ],
+  "StubPinR": [
+    "4 x 40 split pin, straight legs R",
+    "P242-50",
+    "#c3caca",
+    [
+      61.0,
+      158.0,
+      -0.0
+    ],
+    "Rear hubs"
+  ],
+  "RBOuterL": [
+    "Double row wheel bearing outer ring L",
+    "P242-29",
+    "#666b6c",
+    [
+      -0.0,
+      25.0,
+      -0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBOuterR": [
+    "Double row wheel bearing outer ring R",
+    "P242-29",
+    "#666b6c",
+    [
+      -0.0,
+      -25.0,
+      0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBInner1L": [
+    "Wheel bearing inner ring 1 L",
+    "P242-29",
+    "#a2a9aa",
+    [
+      -0.0,
+      88.0,
+      -0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBInner1R": [
+    "Wheel bearing inner ring 1 R",
+    "P242-29",
+    "#a2a9aa",
+    [
+      -0.0,
+      -88.0,
+      0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBSeal1L": [
+    "Bearing dust seal 1 L",
+    "P242-29",
+    "#25282c",
+    [
+      -0.0,
+      130.0,
+      -0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBSeal1R": [
+    "Bearing dust seal 1 R",
+    "P242-29",
+    "#25282c",
+    [
+      -0.0,
+      -130.0,
+      0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N1L": [
+    "Wheel bearing ball 1.1 L",
+    "P242-29",
+    "#c3caca",
+    [
+      32.120000000000005,
+      53.0,
+      0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N1R": [
+    "Wheel bearing ball 1.1 R",
+    "P242-29",
+    "#c3caca",
+    [
+      32.120000000000005,
+      -53.0,
+      -0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N2L": [
+    "Wheel bearing ball 1.2 L",
+    "P242-29",
+    "#c3caca",
+    [
+      28.939120037025702,
+      53.0,
+      13.936345700455968
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N2R": [
+    "Wheel bearing ball 1.2 R",
+    "P242-29",
+    "#c3caca",
+    [
+      28.939120037025702,
+      -53.0,
+      -13.936345700455968
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N3L": [
+    "Wheel bearing ball 1.3 L",
+    "P242-29",
+    "#c3caca",
+    [
+      20.026492435702526,
+      53.0,
+      25.11242721687312
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N3R": [
+    "Wheel bearing ball 1.3 R",
+    "P242-29",
+    "#c3caca",
+    [
+      20.026492435702526,
+      -53.0,
+      -25.11242721687312
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N4L": [
+    "Wheel bearing ball 1.4 L",
+    "P242-29",
+    "#c3caca",
+    [
+      7.14737239867682,
+      53.0,
+      31.314684539280176
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N4R": [
+    "Wheel bearing ball 1.4 R",
+    "P242-29",
+    "#c3caca",
+    [
+      7.14737239867682,
+      -53.0,
+      -31.314684539280176
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N5L": [
+    "Wheel bearing ball 1.5 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -7.147372398676817,
+      53.0,
+      31.314684539280176
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N5R": [
+    "Wheel bearing ball 1.5 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -7.147372398676817,
+      -53.0,
+      -31.314684539280176
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N6L": [
+    "Wheel bearing ball 1.6 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -20.026492435702533,
+      53.0,
+      25.11242721687311
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N6R": [
+    "Wheel bearing ball 1.6 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -20.026492435702533,
+      -53.0,
+      -25.11242721687311
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N7L": [
+    "Wheel bearing ball 1.7 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -28.9391200370257,
+      53.0,
+      13.93634570045597
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N7R": [
+    "Wheel bearing ball 1.7 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -28.9391200370257,
+      -53.0,
+      -13.93634570045597
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N8L": [
+    "Wheel bearing ball 1.8 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -32.120000000000005,
+      53.0,
+      3.933565518861299e-15
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N8R": [
+    "Wheel bearing ball 1.8 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -32.120000000000005,
+      -53.0,
+      -3.933565518861299e-15
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N9L": [
+    "Wheel bearing ball 1.9 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -28.939120037025702,
+      53.0,
+      -13.936345700455965
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N9R": [
+    "Wheel bearing ball 1.9 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -28.939120037025702,
+      -53.0,
+      13.936345700455965
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N10L": [
+    "Wheel bearing ball 1.10 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -20.02649243570253,
+      53.0,
+      -25.112427216873115
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N10R": [
+    "Wheel bearing ball 1.10 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -20.02649243570253,
+      -53.0,
+      25.112427216873115
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N11L": [
+    "Wheel bearing ball 1.11 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -7.147372398676796,
+      53.0,
+      -31.31468453928018
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N11R": [
+    "Wheel bearing ball 1.11 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -7.147372398676796,
+      -53.0,
+      31.31468453928018
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N12L": [
+    "Wheel bearing ball 1.12 L",
+    "P242-29",
+    "#c3caca",
+    [
+      7.147372398676813,
+      53.0,
+      -31.314684539280176
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N12R": [
+    "Wheel bearing ball 1.12 R",
+    "P242-29",
+    "#c3caca",
+    [
+      7.147372398676813,
+      -53.0,
+      31.314684539280176
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N13L": [
+    "Wheel bearing ball 1.13 L",
+    "P242-29",
+    "#c3caca",
+    [
+      20.026492435702515,
+      53.0,
+      -25.112427216873122
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N13R": [
+    "Wheel bearing ball 1.13 R",
+    "P242-29",
+    "#c3caca",
+    [
+      20.026492435702515,
+      -53.0,
+      25.112427216873122
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N14L": [
+    "Wheel bearing ball 1.14 L",
+    "P242-29",
+    "#c3caca",
+    [
+      28.9391200370257,
+      53.0,
+      -13.936345700455975
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall1N14R": [
+    "Wheel bearing ball 1.14 R",
+    "P242-29",
+    "#c3caca",
+    [
+      28.9391200370257,
+      -53.0,
+      13.936345700455975
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBInner2L": [
+    "Wheel bearing inner ring 2 L",
+    "P242-29",
+    "#a2a9aa",
+    [
+      0.0,
+      -88.0,
+      0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBInner2R": [
+    "Wheel bearing inner ring 2 R",
+    "P242-29",
+    "#a2a9aa",
+    [
+      0.0,
+      88.0,
+      -0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBSeal2L": [
+    "Bearing dust seal 2 L",
+    "P242-29",
+    "#25282c",
+    [
+      0.0,
+      -130.0,
+      0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBSeal2R": [
+    "Bearing dust seal 2 R",
+    "P242-29",
+    "#25282c",
+    [
+      0.0,
+      130.0,
+      -0.0
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N1L": [
+    "Wheel bearing ball 2.1 L",
+    "P242-29",
+    "#c3caca",
+    [
+      31.314684539280176,
+      -53.0,
+      7.1473723986768185
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N1R": [
+    "Wheel bearing ball 2.1 R",
+    "P242-29",
+    "#c3caca",
+    [
+      31.314684539280176,
+      53.0,
+      -7.1473723986768185
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N2L": [
+    "Wheel bearing ball 2.2 L",
+    "P242-29",
+    "#c3caca",
+    [
+      25.11242721687312,
+      -53.0,
+      20.026492435702522
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N2R": [
+    "Wheel bearing ball 2.2 R",
+    "P242-29",
+    "#c3caca",
+    [
+      25.11242721687312,
+      53.0,
+      -20.026492435702522
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N3L": [
+    "Wheel bearing ball 2.3 L",
+    "P242-29",
+    "#c3caca",
+    [
+      13.936345700455963,
+      -53.0,
+      28.93912003702571
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N3R": [
+    "Wheel bearing ball 2.3 R",
+    "P242-29",
+    "#c3caca",
+    [
+      13.936345700455963,
+      53.0,
+      -28.93912003702571
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N4L": [
+    "Wheel bearing ball 2.4 L",
+    "P242-29",
+    "#c3caca",
+    [
+      1.9667827594306494e-15,
+      -53.0,
+      32.120000000000005
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N4R": [
+    "Wheel bearing ball 2.4 R",
+    "P242-29",
+    "#c3caca",
+    [
+      1.9667827594306494e-15,
+      53.0,
+      -32.120000000000005
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N5L": [
+    "Wheel bearing ball 2.5 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -13.936345700455966,
+      -53.0,
+      28.939120037025702
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N5R": [
+    "Wheel bearing ball 2.5 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -13.936345700455966,
+      53.0,
+      -28.939120037025702
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N6L": [
+    "Wheel bearing ball 2.6 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -25.112427216873115,
+      -53.0,
+      20.026492435702526
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N6R": [
+    "Wheel bearing ball 2.6 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -25.112427216873115,
+      53.0,
+      -20.026492435702526
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N7L": [
+    "Wheel bearing ball 2.7 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -31.314684539280176,
+      -53.0,
+      7.147372398676822
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N7R": [
+    "Wheel bearing ball 2.7 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -31.314684539280176,
+      53.0,
+      -7.147372398676822
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N8L": [
+    "Wheel bearing ball 2.8 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -31.314684539280176,
+      -53.0,
+      -7.147372398676816
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N8R": [
+    "Wheel bearing ball 2.8 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -31.314684539280176,
+      53.0,
+      7.147372398676816
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N9L": [
+    "Wheel bearing ball 2.9 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -25.112427216873122,
+      -53.0,
+      -20.026492435702515
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N9R": [
+    "Wheel bearing ball 2.9 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -25.112427216873122,
+      53.0,
+      20.026492435702515
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N10L": [
+    "Wheel bearing ball 2.10 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -13.936345700455972,
+      -53.0,
+      -28.9391200370257
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N10R": [
+    "Wheel bearing ball 2.10 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -13.936345700455972,
+      53.0,
+      28.9391200370257
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N11L": [
+    "Wheel bearing ball 2.11 L",
+    "P242-29",
+    "#c3caca",
+    [
+      -5.900348278291948e-15,
+      -53.0,
+      -32.120000000000005
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N11R": [
+    "Wheel bearing ball 2.11 R",
+    "P242-29",
+    "#c3caca",
+    [
+      -5.900348278291948e-15,
+      53.0,
+      32.120000000000005
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N12L": [
+    "Wheel bearing ball 2.12 L",
+    "P242-29",
+    "#c3caca",
+    [
+      13.936345700455963,
+      -53.0,
+      -28.93912003702571
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N12R": [
+    "Wheel bearing ball 2.12 R",
+    "P242-29",
+    "#c3caca",
+    [
+      13.936345700455963,
+      53.0,
+      28.93912003702571
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N13L": [
+    "Wheel bearing ball 2.13 L",
+    "P242-29",
+    "#c3caca",
+    [
+      25.112427216873115,
+      -53.0,
+      -20.02649243570253
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N13R": [
+    "Wheel bearing ball 2.13 R",
+    "P242-29",
+    "#c3caca",
+    [
+      25.112427216873115,
+      53.0,
+      20.02649243570253
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N14L": [
+    "Wheel bearing ball 2.14 L",
+    "P242-29",
+    "#c3caca",
+    [
+      31.314684539280176,
+      -53.0,
+      -7.1473723986768265
+    ],
+    "Rear wheel bearings"
+  ],
+  "RBBall2N14R": [
+    "Wheel bearing ball 2.14 R",
+    "P242-29",
+    "#c3caca",
+    [
+      31.314684539280176,
+      53.0,
+      7.1473723986768265
+    ],
+    "Rear wheel bearings"
+  ],
+  "HalfShaftL": [
+    "Drive bar with two 33 spline ends L",
+    "P242-52",
+    "#666b6c",
+    [
+      0.0,
+      -50.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "HalfShaftR": [
+    "Drive bar with two 33 spline ends R",
+    "P242-52",
+    "#666b6c",
+    [
+      0.0,
+      50.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVRaceInL": [
+    "Inner CV outer race with six tracks L",
+    "P242-63",
+    "#666b6c",
+    [
+      -0.0,
+      70.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVRaceInR": [
+    "Inner CV outer race with six tracks R",
+    "P242-63",
+    "#666b6c",
+    [
+      -0.0,
+      -70.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVRaceOutL": [
+    "Outer CV outer race with six tracks L",
+    "P242-63",
+    "#666b6c",
+    [
+      -0.0,
+      -70.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVRaceOutR": [
+    "Outer CV outer race with six tracks R",
+    "P242-63",
+    "#666b6c",
+    [
+      -0.0,
+      70.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVStarInL": [
+    "Inner CV splined ball hub L",
+    "P242-63",
+    "#a2a9aa",
+    [
+      0.0,
+      -42.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVStarInR": [
+    "Inner CV splined ball hub R",
+    "P242-63",
+    "#a2a9aa",
+    [
+      0.0,
+      42.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVStarOutL": [
+    "Outer CV splined ball hub L",
+    "P242-63",
+    "#a2a9aa",
+    [
+      0.0,
+      42.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVStarOutR": [
+    "Outer CV splined ball hub R",
+    "P242-63",
+    "#a2a9aa",
+    [
+      0.0,
+      -42.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVCageInL": [
+    "Inner CV ball cage L",
+    "P242-63",
+    "#b9a16c",
+    [
+      0.0,
+      -105.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVCageInR": [
+    "Inner CV ball cage R",
+    "P242-63",
+    "#b9a16c",
+    [
+      0.0,
+      105.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVCageOutL": [
+    "Outer CV ball cage L",
+    "P242-63",
+    "#b9a16c",
+    [
+      0.0,
+      105.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVCageOutR": [
+    "Outer CV ball cage R",
+    "P242-63",
+    "#b9a16c",
+    [
+      0.0,
+      -105.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBall1InL": [
+    "Inner CV ball 1 L",
+    "P242-63",
+    "#c3caca",
+    [
+      51.44190898479566,
+      -105.0,
+      29.7
+    ],
+    "Half-shafts"
+  ],
+  "CVBall1InR": [
+    "Inner CV ball 1 R",
+    "P242-63",
+    "#c3caca",
+    [
+      51.44190898479566,
+      105.0,
+      -29.7
+    ],
+    "Half-shafts"
+  ],
+  "CVBall1OutL": [
+    "Outer CV ball 1 L",
+    "P242-63",
+    "#c3caca",
+    [
+      51.44190898479566,
+      105.0,
+      -29.7
+    ],
+    "Half-shafts"
+  ],
+  "CVBall1OutR": [
+    "Outer CV ball 1 R",
+    "P242-63",
+    "#c3caca",
+    [
+      51.44190898479566,
+      -105.0,
+      29.7
+    ],
+    "Half-shafts"
+  ],
+  "CVBall2InL": [
+    "Inner CV ball 2 L",
+    "P242-63",
+    "#c3caca",
+    [
+      3.637200993467639e-15,
+      -105.0,
+      59.400000000000006
+    ],
+    "Half-shafts"
+  ],
+  "CVBall2InR": [
+    "Inner CV ball 2 R",
+    "P242-63",
+    "#c3caca",
+    [
+      3.637200993467639e-15,
+      105.0,
+      -59.400000000000006
+    ],
+    "Half-shafts"
+  ],
+  "CVBall2OutL": [
+    "Outer CV ball 2 L",
+    "P242-63",
+    "#c3caca",
+    [
+      3.637200993467639e-15,
+      105.0,
+      -59.400000000000006
+    ],
+    "Half-shafts"
+  ],
+  "CVBall2OutR": [
+    "Outer CV ball 2 R",
+    "P242-63",
+    "#c3caca",
+    [
+      3.637200993467639e-15,
+      -105.0,
+      59.400000000000006
+    ],
+    "Half-shafts"
+  ],
+  "CVBall3InL": [
+    "Inner CV ball 3 L",
+    "P242-63",
+    "#c3caca",
+    [
+      -51.44190898479566,
+      -105.0,
+      29.7
+    ],
+    "Half-shafts"
+  ],
+  "CVBall3InR": [
+    "Inner CV ball 3 R",
+    "P242-63",
+    "#c3caca",
+    [
+      -51.44190898479566,
+      105.0,
+      -29.7
+    ],
+    "Half-shafts"
+  ],
+  "CVBall3OutL": [
+    "Outer CV ball 3 L",
+    "P242-63",
+    "#c3caca",
+    [
+      -51.44190898479566,
+      105.0,
+      -29.7
+    ],
+    "Half-shafts"
+  ],
+  "CVBall3OutR": [
+    "Outer CV ball 3 R",
+    "P242-63",
+    "#c3caca",
+    [
+      -51.44190898479566,
+      -105.0,
+      29.7
+    ],
+    "Half-shafts"
+  ],
+  "CVBall4InL": [
+    "Inner CV ball 4 L",
+    "P242-63",
+    "#c3caca",
+    [
+      -51.44190898479565,
+      -105.0,
+      -29.70000000000001
+    ],
+    "Half-shafts"
+  ],
+  "CVBall4InR": [
+    "Inner CV ball 4 R",
+    "P242-63",
+    "#c3caca",
+    [
+      -51.44190898479565,
+      105.0,
+      29.70000000000001
+    ],
+    "Half-shafts"
+  ],
+  "CVBall4OutL": [
+    "Outer CV ball 4 L",
+    "P242-63",
+    "#c3caca",
+    [
+      -51.44190898479565,
+      105.0,
+      29.70000000000001
+    ],
+    "Half-shafts"
+  ],
+  "CVBall4OutR": [
+    "Outer CV ball 4 R",
+    "P242-63",
+    "#c3caca",
+    [
+      -51.44190898479565,
+      -105.0,
+      -29.70000000000001
+    ],
+    "Half-shafts"
+  ],
+  "CVBall5InL": [
+    "Inner CV ball 5 L",
+    "P242-63",
+    "#c3caca",
+    [
+      -1.0911602980402917e-14,
+      -105.0,
+      -59.400000000000006
+    ],
+    "Half-shafts"
+  ],
+  "CVBall5InR": [
+    "Inner CV ball 5 R",
+    "P242-63",
+    "#c3caca",
+    [
+      -1.0911602980402917e-14,
+      105.0,
+      59.400000000000006
+    ],
+    "Half-shafts"
+  ],
+  "CVBall5OutL": [
+    "Outer CV ball 5 L",
+    "P242-63",
+    "#c3caca",
+    [
+      -1.0911602980402917e-14,
+      105.0,
+      59.400000000000006
+    ],
+    "Half-shafts"
+  ],
+  "CVBall5OutR": [
+    "Outer CV ball 5 R",
+    "P242-63",
+    "#c3caca",
+    [
+      -1.0911602980402917e-14,
+      -105.0,
+      -59.400000000000006
+    ],
+    "Half-shafts"
+  ],
+  "CVBall6InL": [
+    "Inner CV ball 6 L",
+    "P242-63",
+    "#c3caca",
+    [
+      51.441908984795646,
+      -105.0,
+      -29.70000000000003
+    ],
+    "Half-shafts"
+  ],
+  "CVBall6InR": [
+    "Inner CV ball 6 R",
+    "P242-63",
+    "#c3caca",
+    [
+      51.441908984795646,
+      105.0,
+      29.70000000000003
+    ],
+    "Half-shafts"
+  ],
+  "CVBall6OutL": [
+    "Outer CV ball 6 L",
+    "P242-63",
+    "#c3caca",
+    [
+      51.441908984795646,
+      105.0,
+      29.70000000000003
+    ],
+    "Half-shafts"
+  ],
+  "CVBall6OutR": [
+    "Outer CV ball 6 R",
+    "P242-63",
+    "#c3caca",
+    [
+      51.441908984795646,
+      -105.0,
+      -29.70000000000003
+    ],
+    "Half-shafts"
+  ],
+  "CVClipInL": [
+    "Inner shaft retaining clip L",
+    "P242-57",
+    "#444b50",
+    [
+      -0.0,
+      119.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVClipInR": [
+    "Inner shaft retaining clip R",
+    "P242-57",
+    "#444b50",
+    [
+      -0.0,
+      -119.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVClipOutL": [
+    "Outer shaft retaining clip L",
+    "P242-57",
+    "#444b50",
+    [
+      -0.0,
+      -119.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVClipOutR": [
+    "Outer shaft retaining clip R",
+    "P242-57",
+    "#444b50",
+    [
+      -0.0,
+      119.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVSpringInL": [
+    "Inner conical spring washer L",
+    "P242-60",
+    "#a2a9aa",
+    [
+      0.0,
+      -145.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVSpringInR": [
+    "Inner conical spring washer R",
+    "P242-60",
+    "#a2a9aa",
+    [
+      0.0,
+      145.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVSpringOutL": [
+    "Outer conical spring washer L",
+    "P242-60",
+    "#a2a9aa",
+    [
+      0.0,
+      145.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVSpringOutR": [
+    "Outer conical spring washer R",
+    "P242-60",
+    "#a2a9aa",
+    [
+      0.0,
+      -145.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVSealInL": [
+    "Inner flange paper gasket L",
+    "P243-12",
+    "#a56947",
+    [
+      -0.0,
+      147.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVSealInR": [
+    "Inner flange paper gasket R",
+    "P243-12",
+    "#a56947",
+    [
+      -0.0,
+      -147.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVSealOutL": [
+    "Outer flange paper gasket L",
+    "P243-12",
+    "#a56947",
+    [
+      -0.0,
+      -147.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVSealOutR": [
+    "Outer flange paper gasket R",
+    "P243-12",
+    "#a56947",
+    [
+      -0.0,
+      147.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVLinerInL": [
+    "Inner boot joint seal L",
+    "P243-03",
+    "#a56947",
+    [
+      0.0,
+      -165.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVLinerInR": [
+    "Inner boot joint seal R",
+    "P243-03",
+    "#a56947",
+    [
+      0.0,
+      165.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVLinerOutL": [
+    "Outer boot joint seal L",
+    "P243-03",
+    "#a56947",
+    [
+      0.0,
+      165.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVLinerOutR": [
+    "Outer boot joint seal R",
+    "P243-03",
+    "#a56947",
+    [
+      0.0,
+      -165.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVCapInL": [
+    "Inner boot clamping flange L",
+    "P242-52",
+    "#a2a9aa",
+    [
+      0.0,
+      -190.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVCapInR": [
+    "Inner boot clamping flange R",
+    "P242-52",
+    "#a2a9aa",
+    [
+      0.0,
+      190.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVCapOutL": [
+    "Outer boot clamping flange L",
+    "P242-52",
+    "#a2a9aa",
+    [
+      0.0,
+      190.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVCapOutR": [
+    "Outer boot clamping flange R",
+    "P242-52",
+    "#a2a9aa",
+    [
+      0.0,
+      -190.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBootInL": [
+    "Inner molded axle boot L",
+    "P242-52",
+    "#25282c",
+    [
+      0.0,
+      -235.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBootInR": [
+    "Inner molded axle boot R",
+    "P242-52",
+    "#25282c",
+    [
+      0.0,
+      235.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBootOutL": [
+    "Outer molded axle boot L",
+    "P242-52",
+    "#25282c",
+    [
+      0.0,
+      235.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBootOutR": [
+    "Outer molded axle boot R",
+    "P242-52",
+    "#25282c",
+    [
+      0.0,
+      -235.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBandInL": [
+    "Inner boot neck band L",
+    "P242-52",
+    "#a2a9aa",
+    [
+      0.0,
+      -264.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBandInR": [
+    "Inner boot neck band R",
+    "P242-52",
+    "#a2a9aa",
+    [
+      0.0,
+      264.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBandOutL": [
+    "Outer boot neck band L",
+    "P242-52",
+    "#a2a9aa",
+    [
+      0.0,
+      264.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBandOutR": [
+    "Outer boot neck band R",
+    "P242-52",
+    "#a2a9aa",
+    [
+      0.0,
+      -264.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVDowel1InL": [
+    "Inner split locating pin 1 L",
+    "P243-10",
+    "#a2a9aa",
+    [
+      -0.0,
+      185.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVDowel1InR": [
+    "Inner split locating pin 1 R",
+    "P243-10",
+    "#a2a9aa",
+    [
+      -0.0,
+      -185.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVDowel1OutL": [
+    "Outer split locating pin 1 L",
+    "P243-10",
+    "#a2a9aa",
+    [
+      -0.0,
+      -185.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVDowel1OutR": [
+    "Outer split locating pin 1 R",
+    "P243-10",
+    "#a2a9aa",
+    [
+      -0.0,
+      185.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVDowel2InL": [
+    "Inner split locating pin 2 L",
+    "P243-10",
+    "#a2a9aa",
+    [
+      -0.0,
+      185.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVDowel2InR": [
+    "Inner split locating pin 2 R",
+    "P243-10",
+    "#a2a9aa",
+    [
+      -0.0,
+      -185.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVDowel2OutL": [
+    "Outer split locating pin 2 L",
+    "P243-10",
+    "#a2a9aa",
+    [
+      -0.0,
+      -185.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVDowel2OutR": [
+    "Outer split locating pin 2 R",
+    "P243-10",
+    "#a2a9aa",
+    [
+      -0.0,
+      185.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBridge1InL": [
+    "Inner paired bolt plate 1 L",
+    "P243-24",
+    "#666b6c",
+    [
+      0.0,
+      -210.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBridge1InR": [
+    "Inner paired bolt plate 1 R",
+    "P243-24",
+    "#666b6c",
+    [
+      0.0,
+      210.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBridge1OutL": [
+    "Outer paired bolt plate 1 L",
+    "P243-24",
+    "#666b6c",
+    [
+      0.0,
+      210.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBridge1OutR": [
+    "Outer paired bolt plate 1 R",
+    "P243-24",
+    "#666b6c",
+    [
+      0.0,
+      -210.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBridge2InL": [
+    "Inner paired bolt plate 2 L",
+    "P243-24",
+    "#666b6c",
+    [
+      0.0,
+      -210.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBridge2InR": [
+    "Inner paired bolt plate 2 R",
+    "P243-24",
+    "#666b6c",
+    [
+      0.0,
+      210.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBridge2OutL": [
+    "Outer paired bolt plate 2 L",
+    "P243-24",
+    "#666b6c",
+    [
+      0.0,
+      210.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVBridge2OutR": [
+    "Outer paired bolt plate 2 R",
+    "P243-24",
+    "#666b6c",
+    [
+      0.0,
+      -210.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew1InL": [
+    "Inner M8 x 45 multiple tooth screw 1 L",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      -285.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew1InR": [
+    "Inner M8 x 45 multiple tooth screw 1 R",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      285.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew1OutL": [
+    "Outer M8 x 45 multiple tooth screw 1 L",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      285.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew1OutR": [
+    "Outer M8 x 45 multiple tooth screw 1 R",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      -285.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew2InL": [
+    "Inner M8 x 45 multiple tooth screw 2 L",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      -285.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew2InR": [
+    "Inner M8 x 45 multiple tooth screw 2 R",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      285.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew2OutL": [
+    "Outer M8 x 45 multiple tooth screw 2 L",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      285.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew2OutR": [
+    "Outer M8 x 45 multiple tooth screw 2 R",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      -285.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew3InL": [
+    "Inner M8 x 45 multiple tooth screw 3 L",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      -285.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew3InR": [
+    "Inner M8 x 45 multiple tooth screw 3 R",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      285.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew3OutL": [
+    "Outer M8 x 45 multiple tooth screw 3 L",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      285.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew3OutR": [
+    "Outer M8 x 45 multiple tooth screw 3 R",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      -285.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew4InL": [
+    "Inner M8 x 45 multiple tooth screw 4 L",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      -285.0,
+      0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew4InR": [
+    "Inner M8 x 45 multiple tooth screw 4 R",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      285.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew4OutL": [
+    "Outer M8 x 45 multiple tooth screw 4 L",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      285.0,
+      -0.0
+    ],
+    "Half-shafts"
+  ],
+  "CVScrew4OutR": [
+    "Outer M8 x 45 multiple tooth screw 4 R",
+    "P243-18",
+    "#444b50",
+    [
+      0.0,
+      -285.0,
+      0.0
+    ],
+    "Half-shafts"
+  ]
+}

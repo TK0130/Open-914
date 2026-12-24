@@ -170,6 +170,12 @@ assert len(items)==745
 for k,(label,row,col,offset,group) in controls_info.items():
     if k not in shared:add(k,label,group,controls[k],row,col,offset)
 assert len(items)==814
+drive_info=data(cad/'drive/parts.json')
+drive=load_doc(cad/'drive/Drivetrain.FCStd')
+assert set(drive)==set(drive_info) and len(drive)==210
+for k,(label,row,col,offset,group) in drive_info.items():
+    add(k,label,group,drive[k],row,col,offset)
+assert len(items)==1024
 for s,letter in [(-1,'L'),(1,'R')]:
     for part in ['Seal38','Seal40']:
         for name,b in bearing_set(part):

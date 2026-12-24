@@ -1,0 +1,29 @@
+"""Inspection frames shared with the cabin studio. Edges come from the CAD meshes."""
+import json
+from pathlib import Path
+import numpy as np
+from mathutils import Vector
+meta=json.loads(Path('cad/ga/parts.json').read_text())
+def select(*groups):return [k for k,v in meta.items() if v[-1] in groups]
+frames={}
+shifts={}
+def shot(name,keys,angle,w,h,offsets=None):
+    offsets=offsets or {}
+    shifts[name]=offsets
+    rot=Vector(angle).to_track_quat('Z','Y').to_matrix()
+    m=np.array(rot)
+    low=[];high=[]
+    for k in keys:
+        with np.load('build/ga/'+k+'.npz') as data:
+            pts=(data['v']+np.array(offsets.get(k,[0,0,0]))) @ m
+            low.append(pts.min(0));high.append(pts.max(0))
+    lo=np.min(low,axis=0);hi=np.max(high,axis=0)
+    width=max(hi[0]-lo[0],(hi[1]-lo[1])*w/h)*1.10
+    frames[name]=(keys,((hi+lo)/2) @ m.T,angle,width,w,h)
+shot('GAfull',list(meta),(-.78,-.96,.61),2048,1170)
+shot('GAbare',select('GA crankshaft','GA piston group'),(-.46,-1,1.1),1280,962)
+shot('GAhalf',['GACaseR'],(.45,-1,.46),1216,942)
+shot('GAhead',['GAHeadR'],(.36,-1,.66),1190,830)
+shot('GArocker',['GAHeadL'],(.24,-1,.66),1190,830)
+shot('GAcylinder',['GABarrelAR','GAPistonRF','GARing1RF','GARing2RF','GARing3RF','GAPinRF','GARodRF'],(.5,-.49,1),1640,880,
+     {k:[0,160,0] if 'Barrel' in k else [-78,0,0] if 'Pin' in k else [0,15*(3-i),0] for i,k in enumerate(['GARing1RF','GARing2RF','GARing3RF','GABarrelAR','GAPinRF'])})

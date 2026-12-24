@@ -63,8 +63,10 @@ shifts={}
 drive={}
 if any(mode not in frames for mode in modes):
     import runpy
-    extra=runpy.run_path('cad/drive/views.py')
+    study='ga' if modes[0].startswith('GA') else 'drive'
+    extra=runpy.run_path('cad/'+study+'/views.py')
     drive=extra['meta']
+    keys.update({k:dict(color=r[2],offset=r[3]) for k,r in drive.items()})
     frames.update(extra['frames'])
     shifts=extra['shifts']
 for mode in modes:
@@ -77,7 +79,7 @@ for mode in modes:
     scene.render.resolution_y=ry
     for key in selected:
         row=keys[key]
-        with np.load(p/('cabin' if key in cabin else 'controls' if key in controls else 'drive' if key in drive else 'master-mesh')/(key+'.npz')) as data:
+        with np.load(p/('cabin' if key in cabin else 'controls' if key in controls else study if key in drive else 'master-mesh')/(key+'.npz')) as data:
             vs,faces=data['v'],data['f']
         if mode in shifts and key in shifts[mode]:vs=vs+np.array(shifts[mode][key])
         if mode=='Bench':vs=vs+np.array(row['offset'])*1.82
@@ -125,7 +127,7 @@ for mode in modes:
             nt.links.new(texture.outputs['Fac'],bump.inputs['Height'])
             nt.links.new(bump.outputs['Normal'],shader.inputs['Normal'])
         ob.data.materials.append(mat)
-    scene.render.filepath=str((p/('drive' if mode in shifts else 'cabin')/(mode+'.png')).resolve())
+    scene.render.filepath=str((p/(study if mode in shifts else 'cabin')/(mode+'.png')).resolve())
     b.ops.render.render(write_still=True)
     for ob in list(scene.objects):
         if ob.type=='MESH':b.data.objects.remove(ob,do_unlink=True)

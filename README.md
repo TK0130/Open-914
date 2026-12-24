@@ -6,7 +6,7 @@ A community CAD project for people maintaining and restoring the **1974 US Porsc
 
 Use these files for research and comparison. Before fabricating, drilling or fitting anything, verify the relevant geometry against an identified original part. Never rely on this model alone for lifting, alignment, structural work, braking or suspension repairs.
 
-[Explore the car in 3D](https://tk0130.github.io/Open-914/) · [Parts register](bom/README.md) · [Master FreeCAD](cad/master/Open914.FCStd) · [Master STEP](cad/master/Open914.step) · [Lightweight STL](cad/master/Open914-preview.stl)
+[Explore the car in 3D](https://tk0130.github.io/Open-914/) · [Parts register](bom/README.md) · [Master FreeCAD](cad/master/Open914.FCStd) · [Master STEP, gzip](cad/master/Open914.step.gz) · [Lightweight STL](cad/master/Open914-preview.stl)
 
 [![Open-914 assembly viewer with a CAD category filter](cad/master/review.png)](https://tk0130.github.io/Open-914/)
 
@@ -39,7 +39,7 @@ The project owner marked the [rear trunk roller bushing](https://tk0130.github.i
 
 ## Explore the model
 
-The [master assembly](cad/master/README.md) opens with 1,024 solids. Hover over a part to see its name and catalog number. Six transparent panes reveal the seats. The wheels and brakes share their mounting planes, but the rear tires and rims still [intersect provisional chassis parts](cad/fitments/README.md#wheels-and-brakes). There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
+The [master assembly](cad/master/README.md) opens with 1,136 solids. Hover over a part to see its name and catalog number. Six transparent panes reveal the seats. The wheels and brakes share their mounting planes, but the rear tires and rims still [intersect provisional chassis parts](cad/fitments/README.md#wheels-and-brakes). There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
 
 | Area | Browser | CAD and evidence |
 | --- | --- | --- |
@@ -58,6 +58,7 @@ The [master assembly](cad/master/README.md) opens with 1,024 solids. Hover over 
 | Rear bumper and valance | [Exterior](https://tk0130.github.io/Open-914/#rearbumper) · [Mounts](https://tk0130.github.io/Open-914/#bumperback) | [Plate recess, guards and tow plug](cad/tail/README.md#rear-bumper) |
 | Rear fenders and trunk lid | [Trunk](https://tk0130.github.io/Open-914/#trunk) · [Quarter panels](https://tk0130.github.io/Open-914/#quarters) · [Lid underside](https://tk0130.github.io/Open-914/#deck) | [Rear contours and photo comparison](cad/rear/README.md) |
 | Front fenders, signals and bumper | [Nose](https://tk0130.github.io/Open-914/#nose) · [Signal](https://tk0130.github.io/Open-914/#corner) · [Bumper](https://tk0130.github.io/Open-914/#bumper) | [Front contours and photo comparison](cad/fenders/README.md) |
+| GA 2.0 engine | [Engine](https://tk0130.github.io/Open-914/#engine) · [Turn the crank](https://tk0130.github.io/Open-914/#crank) · [Single cylinder](https://tk0130.github.io/Open-914/#piston) · [Head](https://tk0130.github.io/Open-914/#gahead) · [Powertrain](https://tk0130.github.io/Open-914/#powertrain) | [112 solids, measurements and assumptions](cad/ga/) · [Section](cad/ga/section.svg) |
 | Drivetrain | [Installed](https://tk0130.github.io/Open-914/#drivetrain) · [Gearbox](https://tk0130.github.io/Open-914/#transaxle) · [Clutch](https://tk0130.github.io/Open-914/#clutch) · [Half-shaft](https://tk0130.github.io/Open-914/#shaft) · [CV internals](https://tk0130.github.io/Open-914/#cvcore) · [Rear hub](https://tk0130.github.io/Open-914/#rearfit) | [Evidence and checked interfaces](cad/drive/) |
 | Floor controls | [Pedals](https://tk0130.github.io/Open-914/#pedals) · [Footboards](https://tk0130.github.io/Open-914/#boards) · [Shifter](https://tk0130.github.io/Open-914/#shifter) · [Tunnel](https://tk0130.github.io/Open-914/#tunnel) · [Handbrake](https://tk0130.github.io/Open-914/#handbrake) · [Seat rails](https://tk0130.github.io/Open-914/#runners) | [Controls and seat position](cad/controls/) |
 | Door hardware | [Inside release](https://tk0130.github.io/Open-914/#release) · [Window crank](https://tk0130.github.io/Open-914/#winder) · [Passenger pull](https://tk0130.github.io/Open-914/#grab) | [Handle details](cad/controls/handles.png) |

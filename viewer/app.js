@@ -3,8 +3,8 @@
 const $=s=>document.getElementById(s),canvas=document.querySelector('canvas'),G=$('group'),pi=Math.PI;
 const gh='https://github.com/TK0130/Open-914',branch='codex/1974-us-bom-chassis',base=gh+'/tree/'+branch;
 $('repo').href=base;$('bom').href=base+'/bom/README.md';$('guide').href=base+'/cad/master/README.md';
-for(const [id,ext] of [['native','FCStd'],['step','step']])$(id).href='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/master/Open914.'+ext;
-// GitHub serves STEP as text/plain. Save the original bytes under the CAD filename.
+for(const [id,ext] of [['native','FCStd'],['step','step.gz']])$(id).href='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/master/Open914.'+ext;
+// The repository stores the lossless gzip. Hand normal clicks a plain STEP.
 $('step').onclick=async e=>{
  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
  e.preventDefault();
@@ -14,17 +14,17 @@ $('step').onclick=async e=>{
  try{
   const response=await fetch(link.href);
   if(!response.ok)throw Error(response.statusText);
-  const url=URL.createObjectURL(await response.blob());
+  const url=URL.createObjectURL(await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).blob());
   const save=document.createElement('a');
   save.href=url;save.download='Open914.step';
   document.body.appendChild(save);save.click();save.remove();
   setTimeout(()=>URL.revokeObjectURL(url),60000);
  }catch(error){
-  location.assign(gh+'/blob/'+branch+'/cad/master/Open914.step');
+  location.assign(gh+'/blob/'+branch+'/cad/master/Open914.step.gz');
  }finally{link.removeAttribute('aria-busy');link.textContent=caption}
 };
 const byGroup=g=>o=>o.group===g,brakes=o=>o.base&&['Front brakes','Rear brakes','Front bearings','Front calipers and shields'].includes(o.group),
- body=o=>o.base&&!drivePart(o)&&o.evidence!=='cad/cabin/README.md'&&(o.evidence!=='cad/controls/README.md'||/^(C03|G3[34][LR])$/.test(o.key))&&!brakes(o)&&!['Road wheels','Seats','Steering column','Steering rack','Front suspension'].includes(o.group);
+ body=o=>o.base&&!gaPart(o)&&!drivePart(o)&&o.evidence!=='cad/cabin/README.md'&&(o.evidence!=='cad/controls/README.md'||/^(C03|G3[34][LR])$/.test(o.key))&&!brakes(o)&&!['Road wheels','Seats','Steering column','Steering rack','Front suspension'].includes(o.group);
 const glass=o=>dialLens(o)||/^(G01|G07|G1[01][LR])$/.test(o.key);
 const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
  'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
@@ -51,6 +51,8 @@ const axlePart=o=>['Front suspension','Steering rack','Steering column'].include
 const frontHub=o=>o.group==='Front brakes'||o.group==='Front bearings';
 const cornerBrake=o=>o.group==='Front calipers and shields'&&o.key.endsWith('L');
 const plate=o=>/^(Splash|ShieldBolt|ShieldLock)/.test(o.key);
+const gaPart=o=>o.evidence==='cad/ga/README.md';
+const gaMoving=o=>['GA crankshaft','GA piston group'].includes(o.group);
 const drivePart=o=>o.evidence==='cad/drive/README.md';
 const gearbox=o=>['Transaxle','Gearbox outputs'].includes(o.group);
 const rearHub=o=>['Rear hubs','Rear wheel bearings'].includes(o.group);
@@ -105,7 +107,15 @@ function cabinPrints(){
 }
 const views={
  service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
- drivetrain:['Drivetrain',drivePart,'Four-cylinder manual drivetrain study. The engine, gear train, final drive gears and operating linkages are still open.'],
+ powertrain:['Engine to rear hubs',o=>gaPart(o)||drivePart(o),'GA 2.0 with clutch, transmission case and rear axles. Mounts, valve train, internal gearing and accessories remain open.'],
+ engine:['GA 2.0 engine',gaPart,'1974 US flat four. Explode to separate the heads, barrels and split case. Dimensions outside the documented interfaces are provisional.'],
+ gacase:['Split crankcase',o=>o.group==='GA crankcase','Explode the two castings to see the bearing webs, cylinder registers and cam tunnel.'],
+ crank:['Crank and pistons',gaMoving,'71 mm stroke, 131 mm rods and 24 mm pins. Move Crank to inspect the slider-crank motion. No continuous clearance or timing validation.'],
+ piston:['Piston and barrel',o=>o.key==='GABarrelAR'||o.group==='GA piston group'&&o.key.endsWith('RF'),'94 mm cylinder and dished piston. Use Explode to see the pin, ring lands and rod shells.'],
+ gahead:['Three-stud cylinder head',o=>o.key==='GAHeadR','View from the cylinder registers. Reverse to inspect the rocker gallery and pushrod openings. Port shapes are estimates.'],
+ gabank:['Head and barrels',o=>['GA cylinder hardware','GA cylinders','GA heads'].includes(o.group)&&o.key.endsWith('R'),'Right bank. Explode to see the upper and lower stud lengths and the cork gasket under the pressed cover.'],
+ flywheel:['Flywheel and clutch',o=>o.group==='Clutch'||/^GA(Fly|LockPlate|Pilot)/.test(o.key),'215 mm clutch, starter rim, five flywheel bolts and pilot bearing. No end float or release travel validation.'],
+ drivetrain:['Drivetrain',drivePart,'Clutch to rear hubs. Choose Engine to rear hubs for the GA engine. Internal gearing and operating linkages remain open.'],
  transaxle:['Side-shift transaxle',gearbox,'Clutch bell, ribbed case, intermediate plate and rear cover. Explode to inspect the driver-side selector and the output flanges.'],
  diff:['Differential and outputs',o=>o.group==='Gearbox outputs'||o.key.startsWith('Diff'),'Open carrier, cross pin, side cover, flanges and seals. Ring and pinion gears are omitted.'],
  clutch:['Clutch and input shaft',o=>o.group==='Clutch','215 mm disc, 24-tooth input end, facings, cover, diaphragm, pressure ring and release assembly.'],
@@ -166,7 +176,7 @@ const views={
  doorleft:['Driver door trim',o=>doorSet(o,'L'),'Driver side with lidded map pocket. Explode the backing, covering and release from the existing crank.'],
  doorright:['Passenger door trim',o=>doorSet(o,'R'),'Passenger side with rising door pull, arm pad and sloped pocket.'],
  cockpit:['Cabin fittings',o=>dashboard(o)||driverControls.has(o.key)||doorSet(o,'L')||doorSet(o,'R'),'Dashboard, wheel, column and door furniture in their installed positions. See Open cabin for the seats and body.'],
- interior:['Open cabin',o=>o.base&&!drivePart(o)&&!roofKeys.has(o.key)&&(!glass(o)||dialLens(o))&&!brakes(o)&&!['Road wheels','Steering rack','Front suspension'].includes(o.group),'Both seats shown with the removable roof and glass lifted out. Seat positions are estimates from the hinges and rails.'],
+ interior:['Open cabin',o=>o.base&&!gaPart(o)&&!drivePart(o)&&!roofKeys.has(o.key)&&(!glass(o)||dialLens(o))&&!brakes(o)&&!['Road wheels','Steering rack','Front suspension'].includes(o.group),'Both seats shown with the removable roof and glass lifted out. Seat positions are estimates from the hinges and rails.'],
  wheel:['Front wheel and hub',o=>o.group==='Road wheels'&&o.key.endsWith('FL')||brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'Explode to inspect the steel rim, tire, caliper, shield, rotor and bearings.'],
  running:['Wheels and brakes',o=>brakes(o)||o.group==='Road wheels','Four wheel assemblies at nominal track widths. Ride height and chassis clearance are unverified.'],
  signal:['US signal lens',o=>o.key==='L15L','The amber lens has a shallow crown, two screw pockets and internal flutes. Orbit to check the profile.'],
@@ -210,7 +220,11 @@ function init(){
  for(const [type,code] of [[gl.VERTEX_SHADER,`#version 300 es
  layout(location=0) in vec3 p;layout(location=1) in vec3 normal;
  uniform mat3 rot;uniform vec3 off,sc;uniform vec2 pan;out vec3 world,n,local;
- void main(){local=p;world=rot*(p+off);n=rot*normal;gl_Position=vec4(world*sc+vec3(pan,0.),1.);}`],
+ uniform vec4 joint;
+ void main(){local=p;
+ mat2 tilt=mat2(joint.x,joint.y,-joint.y,joint.x);
+ vec3 pos=vec3(p.x,tilt*(p.yz-vec2(0.,216.))+joint.zw+vec2(0.,216.));
+ world=rot*(pos+off);n=rot*vec3(normal.x,tilt*normal.yz);gl_Position=vec4(world*sc+vec3(pan,0.),1.);}`],
  [gl.FRAGMENT_SHADER,`#version 300 es
  precision highp float;in vec3 n,world,local;uniform bool printed,lens;uniform int weave;uniform vec4 paper;uniform sampler2D ink;out vec4 frag;uniform vec3 color;uniform bool picking,chrome,topFinish,glazing,amber,screenStudy,installed;
  void main(){if(picking){frag=vec4(color,1.);return;}
@@ -310,6 +324,18 @@ function readHit(at,w,h){
  gl.bindFramebuffer(gl.FRAMEBUFFER,null);
  return catalog[px[0]+256*px[1]-1]||null
 }
+// Rigid rotations about vehicle X. Translation is relative to the main axis, Z 216.
+function gaPose(o,t){
+ if(!t)return [1,0,0,0];
+ const c=Math.cos(t),s=Math.sin(t);
+ if(/^GA(Crank|Fly|LockPlate|Pilot)/.test(o.key))return [c,s,0,0];
+ if(o.group!=='GA piston group')return [1,0,0,0];
+ const bank=o.key.at(-2)==='R'?1:-1,phase=o.key.endsWith('F')?1:-1;
+ const radius=35.5,rod=131,cy=bank*phase*radius;
+ const sinRod=-phase*radius*s/rod,cosRod=Math.sqrt(1-sinRod*sinRod);
+ if(/^GA(Rod|Bush|Shell)/.test(o.key))return [cosRod,sinRod,cy*(c-cosRod),cy*(s-sinRod)];
+ return [1,0,cy*(c-1)+bank*rod*(cosRod-1),0];
+}
 function draw(at=null){
  if(!ready||!active.length)return;
  let d=Math.min(2,window.devicePixelRatio||1),w=Math.floor(canvas.clientWidth*d),h=Math.floor(canvas.clientHeight*d);
@@ -321,6 +347,7 @@ function draw(at=null){
  let lo=[Infinity,Infinity,Infinity],hi=lo.map(x=>-x);
  for(const o of active){
  const shift=o.offset.slice();
+ o.joint=gaPose(o,$('angleControl').hidden?0:+$('crankAngle').value*pi/180);
  if(['sillend','sillbase','sillpin'].includes(G.value)){
   shift[1]=0;shift[2]=(shift[2]+({sillend:0,sillbase:52,sillpin:-42})[G.value])*.52;
  }
@@ -328,8 +355,11 @@ function draw(at=null){
  if(G.value==='hatch'||G.value==='hatchunder'||G.value==='rain')shift[2]-=645;
  if(G.value==='rearbumper'||G.value==='bumperback')shift[0]-=745;
  o.shift=shift.map(x=>x*(active.length>1?+$('range').value/100:0));
- for(let i=0;i<3;i++){let center=0,rad=0;
- for(let j=0;j<3;j++){const k=rot[i+3*j];center+=k*(o.lo[j]+o.span[j]/2+o.shift[j]);rad+=Math.abs(k)*o.span[j]/2}
+ const [co,si,dy,dz]=o.joint;
+ for(let i=0;i<3;i++){
+ const u=rot[i],v=rot[i+3],w=rot[i+6],y=v*co+w*si,z=w*co-v*si;
+ const center=u*(o.lo[0]+o.span[0]/2+o.shift[0])+y*(o.lo[1]+o.span[1]/2)+z*(o.lo[2]+o.span[2]/2-216)+v*(dy+o.shift[1])+w*(dz+216+o.shift[2]);
+ const rad=(Math.abs(u)*o.span[0]+Math.abs(y)*o.span[1]+Math.abs(z)*o.span[2])/2;
  lo[i]=Math.min(lo[i],center-rad);hi[i]=Math.max(hi[i],center+rad)}}
  let mid=lo.map((_,i)=>lo.reduce((sum,x,j)=>sum+(x+hi[j])*.5*rot[i*3+j],0));
  const fixed=!solo&&+$('range').value===0,detail=G.value==='corner'&&fixed,cowlFit=G.value==='cowlfit'&&fixed,post=G.value==='post'&&fixed;
@@ -348,6 +378,7 @@ function draw(at=null){
  const tx=prints.get(o.key);gl.uniform1i(U('printed'),!!tx);
  if(tx){gl.bindTexture(gl.TEXTURE_2D,tx);gl.uniform4f(U('paper'),o.lo[1],o.lo[2],o.span[1],o.span[2])}
  gl.uniform1i(U('glazing'),transparent);gl.uniform1i(U('amber'),o.key.startsWith('L15'));
+ gl.uniform4fv(U('joint'),o.joint);
  gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
  gl.uniform1i(U('topFinish'),o.key==='E10');
  gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')||/^G0[3456]|^Release(Lever|Lock|Pivot)|^GearLever$/.test(o.key)));
@@ -397,6 +428,7 @@ async function show(){
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
   body:'Part and BOM row: '+(pick?pick.key+' '+pick.row+' '+pick.number:'')+'\nCAD revision or file: \nVehicle year, market, side and part markings: \nOriginal or replacement: \nReference points, tools and uncertainty: \nMeasured vs CAD (mm): \nFit result or mismatch: \nPhotos or scan and permission to share: '
  });
+ $('angleControl').hidden=solo||!['crank','piston'].includes(G.value);
  $('title').textContent=solo?pick.name:name;$('hint').textContent=hint;
  $('visible').textContent=active.length+' / '+catalog.filter(test).length+' shown';
  $('label').textContent=pick?pick.key+' · '+pick.name:'Select a component';
@@ -419,12 +451,21 @@ async function show(){
  }else{$('loading').hidden=true;draw()}
  }catch(e){problem(e)}
 }
+$('crankAngle').oninput=()=>{$('degrees').textContent=$('crankAngle').value+'°';draw()};
 function change(){
+ $('crankAngle').value=0;$('degrees').textContent='0°';
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
  if(G.value==='dashboard')pose(1.66,.24);
  else if(G.value==='instruments')pose(1.58,.05);
  else if(G.value==='dashpanel')pose(1.55,.03);
- else if(G.value==='drivetrain')pose(-1.13,.62);
+ else if(G.value==='engine')pose(-.72,.52);
+ else if(G.value==='crank')pose(-.52,.91);
+ else if(G.value==='piston')pose(.84,.68);
+ else if(G.value==='gahead')pose(.28,.45);
+ else if(G.value==='gabank')pose(2.62,.49);
+ else if(G.value==='gacase')pose(.77,.58);
+ else if(G.value==='flywheel')pose(-.97,.36);
+ else if(G.value==='powertrain'||G.value==='drivetrain')pose(-1.13,.62);
  else if(G.value==='transaxle')pose(-.63,.42);
  else if(G.value==='diff')pose(.53,.29);
  else if(G.value==='clutch')pose(1.09,.36);
@@ -514,7 +555,7 @@ let drag=null,hoverRequest=0;
 const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
- const parent=(drivePart(o)&&/^(CV(Star|Cage|Ball|Race|Band|Cap|Boot)|HalfShaft|RB|Clutch|Friction|Diaphragm|InputEnd|DiffFastener)/.test(o.key))||(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
+ const parent=/^GA(Piston|Ring)/.test(o.key)||(drivePart(o)&&/^(CV(Star|Cage|Ball|Race|Band|Cap|Boot)|HalfShaft|RB|Clutch|Friction|Diaphragm|InputEnd|DiffFastener)/.test(o.key))||(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

@@ -1,0 +1,1234 @@
+{
+  "GACaseR": [
+    "Split crankcase R",
+    "P077-08",
+    "#99988c",
+    [
+      0.0,
+      245.0,
+      0.0
+    ],
+    "GA crankcase"
+  ],
+  "GACaseL": [
+    "Split crankcase L",
+    "P077-08",
+    "#99988c",
+    [
+      -0.0,
+      -245.0,
+      -0.0
+    ],
+    "GA crankcase"
+  ],
+  "GACrank": [
+    "71 mm crankshaft with drilled pins",
+    "P083-04",
+    "#666b6c",
+    [
+      -85.0,
+      -0.0,
+      -0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAMain1": [
+    "Main bearing 1",
+    "P084-10",
+    "#c3caca",
+    [
+      0.0,
+      75.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAMain2A": [
+    "Main bearing 2A",
+    "P084-30",
+    "#c3caca",
+    [
+      0.0,
+      75.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAMain2B": [
+    "Main bearing 2B",
+    "P084-30",
+    "#c3caca",
+    [
+      -0.0,
+      -75.0,
+      -0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAMain3": [
+    "Main bearing 3",
+    "P084-58",
+    "#c3caca",
+    [
+      0.0,
+      75.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAMain4": [
+    "Main bearing 4",
+    "P085-15",
+    "#c3caca",
+    [
+      0.0,
+      75.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAFlywheel": [
+    "215 mm flywheel and 130 tooth starter rim",
+    "P083-30",
+    "#444b50",
+    [
+      155.0,
+      0.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAPilot": [
+    "Input shaft needle bearing envelope",
+    "P083-56",
+    "#c3caca",
+    [
+      238.0,
+      0.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GALockPlate": [
+    "Flywheel bolt retaining washer",
+    "P083-31",
+    "#a2a9aa",
+    [
+      188.0,
+      0.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAFlyBolt1": [
+    "M12 flywheel bolt 1",
+    "P083-49",
+    "#a2a9aa",
+    [
+      214.0,
+      0.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAFlyBolt2": [
+    "M12 flywheel bolt 2",
+    "P083-49",
+    "#a2a9aa",
+    [
+      214.0,
+      0.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAFlyBolt3": [
+    "M12 flywheel bolt 3",
+    "P083-49",
+    "#a2a9aa",
+    [
+      214.0,
+      0.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAFlyBolt4": [
+    "M12 flywheel bolt 4",
+    "P083-49",
+    "#a2a9aa",
+    [
+      214.0,
+      0.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GAFlyBolt5": [
+    "M12 flywheel bolt 5",
+    "P083-49",
+    "#a2a9aa",
+    [
+      214.0,
+      0.0,
+      0.0
+    ],
+    "GA crankshaft"
+  ],
+  "GARodRF": [
+    "131 mm connecting rod RF",
+    "P083-63",
+    "#666b6c",
+    [
+      -55.0,
+      104.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GABushRF": [
+    "Little end bush RF",
+    "P084-09",
+    "#c49a5d",
+    [
+      -55.0,
+      104.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAShellARF": [
+    "Big end half shell A RF",
+    "P085-37",
+    "#c3caca",
+    [
+      -55.0,
+      65.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAShellBRF": [
+    "Big end half shell B RF",
+    "P085-37",
+    "#c3caca",
+    [
+      -55.0,
+      10.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAPistonRF": [
+    "Dished piston, 94 mm kit RF",
+    "P087-07",
+    "#c3caca",
+    [
+      -55.0,
+      217.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAPinRF": [
+    "24 mm hollow piston pin RF",
+    "P087-28",
+    "#444b50",
+    [
+      -55.0,
+      168.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing1RF": [
+    "Top ring RF",
+    "P087-21",
+    "#494748",
+    [
+      -55.0,
+      305.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing2RF": [
+    "Second ring RF",
+    "P087-21",
+    "#494748",
+    [
+      -55.0,
+      276.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing3RF": [
+    "Oil control ring RF",
+    "P087-21",
+    "#494748",
+    [
+      -55.0,
+      247.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARodLF": [
+    "131 mm connecting rod LF",
+    "P083-63",
+    "#666b6c",
+    [
+      -55.0,
+      -104.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GABushLF": [
+    "Little end bush LF",
+    "P084-09",
+    "#c49a5d",
+    [
+      -55.0,
+      -104.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAShellALF": [
+    "Big end half shell A LF",
+    "P085-37",
+    "#c3caca",
+    [
+      -55.0,
+      -65.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAShellBLF": [
+    "Big end half shell B LF",
+    "P085-37",
+    "#c3caca",
+    [
+      -55.0,
+      -10.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAPistonLF": [
+    "Dished piston, 94 mm kit LF",
+    "P087-07",
+    "#c3caca",
+    [
+      -55.0,
+      -217.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAPinLF": [
+    "24 mm hollow piston pin LF",
+    "P087-28",
+    "#444b50",
+    [
+      -55.0,
+      -168.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing1LF": [
+    "Top ring LF",
+    "P087-21",
+    "#494748",
+    [
+      -55.0,
+      -305.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing2LF": [
+    "Second ring LF",
+    "P087-21",
+    "#494748",
+    [
+      -55.0,
+      -276.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing3LF": [
+    "Oil control ring LF",
+    "P087-21",
+    "#494748",
+    [
+      -55.0,
+      -247.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARodRA": [
+    "131 mm connecting rod RA",
+    "P083-63",
+    "#666b6c",
+    [
+      55.0,
+      104.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GABushRA": [
+    "Little end bush RA",
+    "P084-09",
+    "#c49a5d",
+    [
+      55.0,
+      104.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAShellARA": [
+    "Big end half shell A RA",
+    "P085-37",
+    "#c3caca",
+    [
+      55.0,
+      65.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAShellBRA": [
+    "Big end half shell B RA",
+    "P085-37",
+    "#c3caca",
+    [
+      55.0,
+      10.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAPistonRA": [
+    "Dished piston, 94 mm kit RA",
+    "P087-07",
+    "#c3caca",
+    [
+      55.0,
+      217.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAPinRA": [
+    "24 mm hollow piston pin RA",
+    "P087-28",
+    "#444b50",
+    [
+      55.0,
+      168.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing1RA": [
+    "Top ring RA",
+    "P087-21",
+    "#494748",
+    [
+      55.0,
+      305.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing2RA": [
+    "Second ring RA",
+    "P087-21",
+    "#494748",
+    [
+      55.0,
+      276.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing3RA": [
+    "Oil control ring RA",
+    "P087-21",
+    "#494748",
+    [
+      55.0,
+      247.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARodLA": [
+    "131 mm connecting rod LA",
+    "P083-63",
+    "#666b6c",
+    [
+      55.0,
+      -104.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GABushLA": [
+    "Little end bush LA",
+    "P084-09",
+    "#c49a5d",
+    [
+      55.0,
+      -104.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAShellALA": [
+    "Big end half shell A LA",
+    "P085-37",
+    "#c3caca",
+    [
+      55.0,
+      -65.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAShellBLA": [
+    "Big end half shell B LA",
+    "P085-37",
+    "#c3caca",
+    [
+      55.0,
+      -10.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAPistonLA": [
+    "Dished piston, 94 mm kit LA",
+    "P087-07",
+    "#c3caca",
+    [
+      55.0,
+      -217.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GAPinLA": [
+    "24 mm hollow piston pin LA",
+    "P087-28",
+    "#444b50",
+    [
+      55.0,
+      -168.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing1LA": [
+    "Top ring LA",
+    "P087-21",
+    "#494748",
+    [
+      55.0,
+      -305.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing2LA": [
+    "Second ring LA",
+    "P087-21",
+    "#494748",
+    [
+      55.0,
+      -276.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GARing3LA": [
+    "Oil control ring LA",
+    "P087-21",
+    "#494748",
+    [
+      55.0,
+      -247.0,
+      0.0
+    ],
+    "GA piston group"
+  ],
+  "GABarrelAR": [
+    "Finned 94 mm cylinder A R",
+    "P139-57",
+    "#666b6c",
+    [
+      -24.8,
+      320.0,
+      0.0
+    ],
+    "GA cylinders"
+  ],
+  "GABarrelAL": [
+    "Finned 94 mm cylinder A L",
+    "P139-57",
+    "#666b6c",
+    [
+      24.8,
+      -320.0,
+      0.0
+    ],
+    "GA cylinders"
+  ],
+  "GABarrelBR": [
+    "Finned 94 mm cylinder B R",
+    "P139-57",
+    "#666b6c",
+    [
+      24.8,
+      320.0,
+      0.0
+    ],
+    "GA cylinders"
+  ],
+  "GABarrelBL": [
+    "Finned 94 mm cylinder B L",
+    "P139-57",
+    "#666b6c",
+    [
+      -24.8,
+      -320.0,
+      0.0
+    ],
+    "GA cylinders"
+  ],
+  "GAStud1R": [
+    "Lower cylinder head stud 1 R",
+    "P079-47",
+    "#444b50",
+    [
+      -33.0,
+      170.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud1L": [
+    "Lower cylinder head stud 1 L",
+    "P079-47",
+    "#444b50",
+    [
+      33.0,
+      -170.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher1R": [
+    "Head washer A10.5 1 R",
+    "P090-22",
+    "#c3caca",
+    [
+      -33.0,
+      480.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher1L": [
+    "Head washer A10.5 1 L",
+    "P090-22",
+    "#c3caca",
+    [
+      33.0,
+      -480.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut1R": [
+    "M10 cylinder head nut 1 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -33.0,
+      520.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut1L": [
+    "M10 cylinder head nut 1 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      33.0,
+      -520.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud2R": [
+    "Upper cylinder head stud 2 R",
+    "P079-36",
+    "#444b50",
+    [
+      -33.0,
+      170.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud2L": [
+    "Upper cylinder head stud 2 L",
+    "P079-36",
+    "#444b50",
+    [
+      33.0,
+      -170.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher2R": [
+    "Head washer A10.5 2 R",
+    "P090-22",
+    "#c3caca",
+    [
+      -33.0,
+      480.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher2L": [
+    "Head washer A10.5 2 L",
+    "P090-22",
+    "#c3caca",
+    [
+      33.0,
+      -480.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut2R": [
+    "M10 cylinder head nut 2 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -33.0,
+      520.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut2L": [
+    "M10 cylinder head nut 2 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      33.0,
+      -520.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud3R": [
+    "Lower cylinder head stud 3 R",
+    "P079-47",
+    "#444b50",
+    [
+      -4.2,
+      170.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud3L": [
+    "Lower cylinder head stud 3 L",
+    "P079-47",
+    "#444b50",
+    [
+      4.2,
+      -170.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher3R": [
+    "Head washer A10.5 3 R",
+    "P090-22",
+    "#c3caca",
+    [
+      -4.2,
+      480.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher3L": [
+    "Head washer A10.5 3 L",
+    "P090-22",
+    "#c3caca",
+    [
+      4.2,
+      -480.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut3R": [
+    "M10 cylinder head nut 3 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -4.2,
+      520.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut3L": [
+    "M10 cylinder head nut 3 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      4.2,
+      -520.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud4R": [
+    "Upper cylinder head stud 4 R",
+    "P079-36",
+    "#444b50",
+    [
+      -4.2,
+      170.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud4L": [
+    "Upper cylinder head stud 4 L",
+    "P079-36",
+    "#444b50",
+    [
+      4.2,
+      -170.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher4R": [
+    "Head washer A10.5 4 R",
+    "P090-22",
+    "#c3caca",
+    [
+      -4.2,
+      480.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher4L": [
+    "Head washer A10.5 4 L",
+    "P090-22",
+    "#c3caca",
+    [
+      4.2,
+      -480.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut4R": [
+    "M10 cylinder head nut 4 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -4.2,
+      520.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut4L": [
+    "M10 cylinder head nut 4 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      4.2,
+      -520.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud5R": [
+    "Lower cylinder head stud 5 R",
+    "P079-47",
+    "#444b50",
+    [
+      4.2,
+      170.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud5L": [
+    "Lower cylinder head stud 5 L",
+    "P079-47",
+    "#444b50",
+    [
+      -4.2,
+      -170.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher5R": [
+    "Head washer A10.5 5 R",
+    "P090-22",
+    "#c3caca",
+    [
+      4.2,
+      480.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher5L": [
+    "Head washer A10.5 5 L",
+    "P090-22",
+    "#c3caca",
+    [
+      -4.2,
+      -480.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut5R": [
+    "M10 cylinder head nut 5 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      4.2,
+      520.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut5L": [
+    "M10 cylinder head nut 5 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -4.2,
+      -520.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud6R": [
+    "Upper cylinder head stud 6 R",
+    "P079-36",
+    "#444b50",
+    [
+      4.2,
+      170.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud6L": [
+    "Upper cylinder head stud 6 L",
+    "P079-36",
+    "#444b50",
+    [
+      -4.2,
+      -170.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher6R": [
+    "Head washer A10.5 6 R",
+    "P090-22",
+    "#c3caca",
+    [
+      4.2,
+      480.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher6L": [
+    "Head washer A10.5 6 L",
+    "P090-22",
+    "#c3caca",
+    [
+      -4.2,
+      -480.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut6R": [
+    "M10 cylinder head nut 6 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      4.2,
+      520.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut6L": [
+    "M10 cylinder head nut 6 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -4.2,
+      -520.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud7R": [
+    "Lower cylinder head stud 7 R",
+    "P079-47",
+    "#444b50",
+    [
+      33.0,
+      170.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud7L": [
+    "Lower cylinder head stud 7 L",
+    "P079-47",
+    "#444b50",
+    [
+      -33.0,
+      -170.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher7R": [
+    "Head washer A10.5 7 R",
+    "P090-22",
+    "#c3caca",
+    [
+      33.0,
+      480.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher7L": [
+    "Head washer A10.5 7 L",
+    "P090-22",
+    "#c3caca",
+    [
+      -33.0,
+      -480.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut7R": [
+    "M10 cylinder head nut 7 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      33.0,
+      520.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut7L": [
+    "M10 cylinder head nut 7 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -33.0,
+      -520.0,
+      -35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud8R": [
+    "Upper cylinder head stud 8 R",
+    "P079-36",
+    "#444b50",
+    [
+      33.0,
+      170.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAStud8L": [
+    "Upper cylinder head stud 8 L",
+    "P079-36",
+    "#444b50",
+    [
+      -33.0,
+      -170.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher8R": [
+    "Head washer A10.5 8 R",
+    "P090-22",
+    "#c3caca",
+    [
+      33.0,
+      480.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAWasher8L": [
+    "Head washer A10.5 8 L",
+    "P090-22",
+    "#c3caca",
+    [
+      -33.0,
+      -480.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut8R": [
+    "M10 cylinder head nut 8 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      33.0,
+      520.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GANut8L": [
+    "M10 cylinder head nut 8 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -33.0,
+      -520.0,
+      35.1
+    ],
+    "GA cylinder hardware"
+  ],
+  "GAHeadR": [
+    "2.0 three-stud cylinder head R",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      395.0,
+      0.0
+    ],
+    "GA heads"
+  ],
+  "GAHeadL": [
+    "2.0 three-stud cylinder head L",
+    "P089-46",
+    "#b0aea3",
+    [
+      -0.0,
+      -395.0,
+      0.0
+    ],
+    "GA heads"
+  ],
+  "GACorkR": [
+    "Rocker cover gasket R",
+    "P090-53",
+    "#ad8156",
+    [
+      0.0,
+      510.0,
+      0.0
+    ],
+    "GA heads"
+  ],
+  "GACorkL": [
+    "Rocker cover gasket L",
+    "P090-53",
+    "#ad8156",
+    [
+      -0.0,
+      -510.0,
+      0.0
+    ],
+    "GA heads"
+  ],
+  "GACoverR": [
+    "Pressed rocker box cover R",
+    "P090-52",
+    "#444b50",
+    [
+      0.0,
+      551.0,
+      0.0
+    ],
+    "GA heads"
+  ],
+  "GACoverL": [
+    "Pressed rocker box cover L",
+    "P090-52",
+    "#444b50",
+    [
+      -0.0,
+      -551.0,
+      0.0
+    ],
+    "GA heads"
+  ],
+  "GABailR": [
+    "Spring wire cover retainer R",
+    "P090-54",
+    "#a2a9aa",
+    [
+      0.0,
+      590.0,
+      0.0
+    ],
+    "GA heads"
+  ],
+  "GABailL": [
+    "Spring wire cover retainer L",
+    "P090-54",
+    "#a2a9aa",
+    [
+      -0.0,
+      -590.0,
+      0.0
+    ],
+    "GA heads"
+  ]
+}

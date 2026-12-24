@@ -1,0 +1,60 @@
+# 1974 US 914-4  |  GA 2.0 engine
+
+[Open engine in 3D](https://tk0130.github.io/Open-914/#engine) · [Crank angle](https://tk0130.github.io/Open-914/#crank) · [Installed powertrain](https://tk0130.github.io/Open-914/#powertrain) · [FreeCAD](GA20.FCStd) · [STEP](GA20.step) · [112 occurrences](parts.json)
+
+**Image reference CAD.** This is a partial Type 4 engine for visual review. Its casting shapes, deck stack, port geometry and installation coordinates need measurement on an identified GA engine. Do not take machining, compression, bearing, cooling or assembly specifications from these files.
+
+[![GA engine, crank group, case section and both faces of the cylinder head](review.png)](https://tk0130.github.io/Open-914/#engine)
+
+## Inspect the assembly
+
+| View | What to inspect |
+|---|---|
+| [Case halves](https://tk0130.github.io/Open-914/#gacase) | Separate the two halves to inspect the main bearing webs, lower cam tunnel, sump opening, breather tower and cylinder registers. |
+| [Crank and pistons](https://tk0130.github.io/Open-914/#crank) | Move **Crank** with **Explode** at zero. The adjacent car-forward throws reach outer dead centre together while the other pair is at inner dead centre. |
+| [Single cylinder](https://tk0130.github.io/Open-914/#piston) | Explode the forward right barrel to expose the three rings, relieved skirt, oil drillings, pin bosses, pin, bush, rod and bearing shells. |
+| [Right bank](https://tk0130.github.io/Open-914/#gabank) · [Bare head](https://tk0130.github.io/Open-914/#gahead) | Inspect the two registers, chambers, intake face, underside exhaust openings, pushrod holes, stud rows, cover lip, gasket and wire clip. |
+| [Clutch interface](https://tk0130.github.io/Open-914/#flywheel) | Check the starter rim, stepped flywheel, retaining plate, five bolts and pilot sleeve against the [previous drivetrain study](../drive/). |
+
+![Horizontal section through the four cylinder axes](section.svg)
+
+The [section](section.svg) comes from the closed wires cut at vehicle Z 216 mm through the saved FreeCAD solids. X increases toward the rear. Positive Y is the passenger side. F and A mean forward and aft in the car. Barrel suffixes A and B identify a local casting pattern rotated 180° on the other bank. They do not denote factory cylinder numbers.
+
+[![Right forward piston and barrel separated for inspection](piston.png)](https://tk0130.github.io/Open-914/#piston)
+
+## Design evidence
+
+| Source | Application and limits |
+|---|---|
+| [1974 Porsche US brochure, technical data](https://dev.stuttcars.com/wp-content/uploads/2021/05/Porsche_US-914_1974.pdf#page=4) | GA study uses 94 mm bore and 71 mm stroke. The [saved-model measurements](stations.json) give 1,970.897 cm³ swept volume. The chamber and dished crown have not been adjusted to reproduce the published compression ratio. The 93 × 66 mm EC is a separate variant. |
+| Porsche US catalog [111-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=76), [112-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=82), [112-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=86), [113-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=88) and [198-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139) | Exploded views and [catalog lines](../../bom/1.jsonl) establish the split, bearing sequence, shell counts, 70/50 mm saddle families, five M12 × 1.5 × 25 bolts and upper/lower M10/M12 studs at 172.5/221.5 mm. Threads use clearance envelopes. P077-08 gives no verified case number. |
+| [Type 4 main and rod journals](https://rodpenroseracing.com.au/blog/technical-articles/case-crank-and-conrod-bearings-sizing-information), [914 workshop reference](https://www.scribd.com/document/968307588/Porsche-914-Owners-Workshop-Manual), [SCAT catalog](https://scatvw.com/wp-content/uploads/2016/06/10313-16scatvw_cat_vol48_ed3-80pg%2BCover.compressed.pdf#page=22) and [rod discussion](https://shoptalkforums.com/viewtopic.php?t=103841) | Nominal 60 mm mains, 40 mm nose, 50 mm crankpins, 131 mm centres and 24 mm pins. The crank webs, rod sections, bearing widths and axial stations are reconstructed. Rod and cap are a single solid. |
+| [BBT cylinder kit](https://shop.bbt4vw.com/catalogue/5-motor/2-motorblok/zuiger-en-cilindersets/zuiger-en-cilinderset-t4-914-2000cc-94-mm/), [AA replacement kit](https://aapistons.com/collections/aa-performance-products/products/vw-porsche-2-0-94mm-piston-cylinder-kit-914-type-4), [Type 4 case measurement](https://www.thesamba.com/vw/forum/viewtopic.php?p=9081119) | 100 mm case and 105 mm head barrel ODs. The 35.2 mm pin-to-crown height comes from a replacement flat-top kit. Dish, ring pack, fins and skirt are estimates. The provisional 124 mm pitch is from another Type 4 case. Verify on a GA. |
+| [AA 039 101 351 E head photographs](https://aapistons.com/products/aa-2-0l-porsche-914-912e-aircooled-cylinder-head-3-stud) | Both faces inform the rounded casting, three intake stud holes, paired chambers and rocker opening. The 42/36 mm valve sizes inform the projected pocket diameters only. Simplified intersecting passages, fins and plug holes need sections or a scan. |
+| [914-4 flywheel comparison](https://www.ddk-online.com/phpBB2/viewtopic.php?p=101343&sid=7f14329485fe7097fa35757c170ae58b) and [clutch construction](../drive/clutch.py) | Provisional 130-tooth rim with straight facets. The pilot, friction and cover planes follow the existing gearbox and 215 mm clutch. Tooth form, balance, bolt circle and starter engagement need measurements. |
+
+The [25 register lines](../../BOM.html) include parent sets. The project uses 039 198 075 for the piston study and PCG 198 175 for the ring set. The US fitment split against 039 198 075 A remains unresolved. The rod and pin selections use the overlapping catalog range GA0 006 766 through GA0 016 000. Verify markings and serial number before applying those entries to a car.
+
+## Checks and open work
+
+The model places the main axis at Y 0, Z 216. The provisional crank midpoint is X 1558 and the bell face is X 1744. At outer dead centre the pin is 166.5 mm from the axis, the crown is at 201.7 and the barrel ends at 203.1. The 40 mm bank stagger, case width, barrel base at 110 mm, cover planes and 1.4 mm deck gap are layout assumptions. Reserve judgement on firewall clearance until the fan, shroud and engine support are in place.
+
+* [Static check](interference.json) covers all 364 overlapping bounding-box pairs involving the engine in the active master. No pair exceeded 0.001 mm³ common volume. [18 separations](dimensions.json) include 0.10 mm at the clutch lining, 0.08 mm at the pilot and 0.20 mm at the bell. These are intentional CAD gaps. No clamping loads or running fits are represented.
+* [Motion samples](motion.json) check five solid pairs at nine angles on the forward right throw. The rod, crank, piston, case and barrel use the same slider-crank dimensions as the viewer. The bush and pin centres must coincide. This excludes continuous sweep, other throws, tolerances, oil films, flex, balance and valve timing.
+* [Mesh audit](checks.json) and [STEP audit](exchange.json) check reproduction of the model. The exchange audit compares both sets of trimmed boundaries and independently integrates volume and centroid where the initial STEP comparison exceeds tolerance.
+* The camshaft, valve gear, complete oil circuit, fasteners beyond the illustrated subset, cooling system, injection, exhaust, supports, internal transmission gears and EC engine remain open. Please contribute scaled photos of the case split and head faces, cylinder-base to deck measurements, crank journal station widths and bell-to-fan dimensions through [a fit report](../../CONTRIBUTING.md).
+
+## Rebuild
+
+From the root, use the [master environment](../master/README.md#rebuild-and-check). Run the following before the master export.
+
+```powershell
+& $fc cad/ga/assembly.py
+& $fc cad/ga/section.py
+& $fc cad/ga/motion.py
+python cad/ga/drawing.py
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder
+python cad/ga/board.py
+```
+
+After the master export, run `& $fc cad/ga/check.py` and then `python cad/fitments/exchange.py GA20 Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.

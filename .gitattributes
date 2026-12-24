@@ -5,6 +5,7 @@ cad/*.step binary
 *.html text eol=lf
 *.stl binary
 viewer/model.js binary
+viewer/engine.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary
@@ -19,3 +20,5 @@ cad/seams/*.step binary
 cad/cabin/*.step binary
 cad/controls/*.step binary
 cad/drive/*.step binary
+cad/ga/*.step binary
+cad/master/*.gz binary

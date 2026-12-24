@@ -1,0 +1,674 @@
+{
+  "GACaseR": {
+    "volume_mm3": 3286856.112993044,
+    "faces": 382,
+    "closed": true,
+    "mesh_area_delta": 1.5009202598337268e-05
+  },
+  "GACaseL": {
+    "volume_mm3": 3286496.0027412144,
+    "faces": 386,
+    "closed": true,
+    "mesh_area_delta": 8.706411456038676e-05
+  },
+  "GACrank": {
+    "volume_mm3": 1091033.0984920484,
+    "faces": 357,
+    "closed": true,
+    "mesh_area_delta": 1.2235867427046188e-06
+  },
+  "GAMain1": {
+    "volume_mm3": 27083.290670154005,
+    "faces": 17,
+    "closed": true,
+    "mesh_area_delta": 0.00016187047313109826
+  },
+  "GAMain2A": {
+    "volume_mm3": 11679.908466302004,
+    "faces": 14,
+    "closed": true,
+    "mesh_area_delta": 0.000146293987787538
+  },
+  "GAMain2B": {
+    "volume_mm3": 11679.910238247088,
+    "faces": 14,
+    "closed": true,
+    "mesh_area_delta": 0.00014625278224156268
+  },
+  "GAMain3": {
+    "volume_mm3": 21344.250114336155,
+    "faces": 13,
+    "closed": true,
+    "mesh_area_delta": 0.0001435846549174835
+  },
+  "GAMain4": {
+    "volume_mm3": 9856.606282945428,
+    "faces": 13,
+    "closed": true,
+    "mesh_area_delta": 0.00022887919975844717
+  },
+  "GAFlywheel": {
+    "volume_mm3": 1209493.0406648107,
+    "faces": 563,
+    "closed": true,
+    "mesh_area_delta": 7.670045539764914e-05
+  },
+  "GAPilot": {
+    "volume_mm3": 3673.7807210036954,
+    "faces": 8,
+    "closed": true,
+    "mesh_area_delta": 0.00039418993493511856
+  },
+  "GALockPlate": {
+    "volume_mm3": 3500.5510301890145,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002872125768035305
+  },
+  "GAFlyBolt1": {
+    "volume_mm3": 4329.121438393031,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 0.00011501081641174249
+  },
+  "GAFlyBolt2": {
+    "volume_mm3": 4329.12143839303,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 0.00011453514158943356
+  },
+  "GAFlyBolt3": {
+    "volume_mm3": 4329.121438393032,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 0.00011514672350376731
+  },
+  "GAFlyBolt4": {
+    "volume_mm3": 4329.121438393031,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 0.00011473900222758182
+  },
+  "GAFlyBolt5": {
+    "volume_mm3": 4329.12143839303,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 0.00011453514158943356
+  },
+  "GARodRF": {
+    "volume_mm3": 54564.94241432443,
+    "faces": 52,
+    "closed": true,
+    "mesh_area_delta": 7.50098136167443e-05
+  },
+  "GABushRF": {
+    "volume_mm3": 3564.5128340513047,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00025206865158045044
+  },
+  "GAShellARF": {
+    "volume_mm3": 3433.392551728768,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00016460380079375003
+  },
+  "GAShellBRF": {
+    "volume_mm3": 3433.39255172875,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00016435913058254759
+  },
+  "GAPistonRF": {
+    "volume_mm3": 144974.36134860828,
+    "faces": 42,
+    "closed": true,
+    "mesh_area_delta": 0.00013512410816984843
+  },
+  "GAPinRF": {
+    "volume_mm3": 18578.519015190326,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.000452366288597128
+  },
+  "GARing1RF": {
+    "volume_mm3": 1669.2256650329045,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00016709570313389044
+  },
+  "GARing2RF": {
+    "volume_mm3": 1854.6951833699022,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00017203195963189089
+  },
+  "GARing3RF": {
+    "volume_mm3": 3819.9902587932,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 0.000163741877718393
+  },
+  "GARodLF": {
+    "volume_mm3": 54564.94241432445,
+    "faces": 52,
+    "closed": true,
+    "mesh_area_delta": 7.50098136167443e-05
+  },
+  "GABushLF": {
+    "volume_mm3": 3564.512834051304,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00025206865158045044
+  },
+  "GAShellALF": {
+    "volume_mm3": 3433.392551728768,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00016460380079375003
+  },
+  "GAShellBLF": {
+    "volume_mm3": 3433.39255172875,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00016435913058254759
+  },
+  "GAPistonLF": {
+    "volume_mm3": 144974.36134860828,
+    "faces": 42,
+    "closed": true,
+    "mesh_area_delta": 0.00013512410816984843
+  },
+  "GAPinLF": {
+    "volume_mm3": 18578.51901519033,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.000452366288597128
+  },
+  "GARing1LF": {
+    "volume_mm3": 1669.2256650329082,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00016709570313389044
+  },
+  "GARing2LF": {
+    "volume_mm3": 1854.6951833698986,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00017203195963189089
+  },
+  "GARing3LF": {
+    "volume_mm3": 3819.9902587931983,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 0.000163741877718393
+  },
+  "GARodRA": {
+    "volume_mm3": 54564.94241432442,
+    "faces": 52,
+    "closed": true,
+    "mesh_area_delta": 7.508597991812138e-05
+  },
+  "GABushRA": {
+    "volume_mm3": 3564.512834051312,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00025164649511277837
+  },
+  "GAShellARA": {
+    "volume_mm3": 3433.392551728768,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00016448146568837085
+  },
+  "GAShellBRA": {
+    "volume_mm3": 3433.39255172875,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00016460380079330594
+  },
+  "GAPistonRA": {
+    "volume_mm3": 144974.36134860825,
+    "faces": 42,
+    "closed": true,
+    "mesh_area_delta": 0.00013505275105563097
+  },
+  "GAPinRA": {
+    "volume_mm3": 18578.519015190326,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.00045246649198515954
+  },
+  "GARing1RA": {
+    "volume_mm3": 1669.2256650329064,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.0001715722539923359
+  },
+  "GARing2RA": {
+    "volume_mm3": 1854.6951833699004,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00017203195963189089
+  },
+  "GARing3RA": {
+    "volume_mm3": 3819.990258793197,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 0.00016393605772613284
+  },
+  "GARodLA": {
+    "volume_mm3": 54564.94241432443,
+    "faces": 52,
+    "closed": true,
+    "mesh_area_delta": 7.508597991812138e-05
+  },
+  "GABushLA": {
+    "volume_mm3": 3564.51283405131,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00025164649511277837
+  },
+  "GAShellALA": {
+    "volume_mm3": 3433.3925517287644,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00016448146568837085
+  },
+  "GAShellBLA": {
+    "volume_mm3": 3433.39255172875,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00016460380079330594
+  },
+  "GAPistonLA": {
+    "volume_mm3": 144974.36134860828,
+    "faces": 42,
+    "closed": true,
+    "mesh_area_delta": 0.00013505275105563097
+  },
+  "GAPinLA": {
+    "volume_mm3": 18578.51901519033,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.00045246649198515954
+  },
+  "GARing1LA": {
+    "volume_mm3": 1669.2256650329082,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.0001715722539923359
+  },
+  "GARing2LA": {
+    "volume_mm3": 1854.6951833699004,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.00017203195963189089
+  },
+  "GARing3LA": {
+    "volume_mm3": 3819.9902587931965,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 0.00016393605772613284
+  },
+  "GABarrelAR": {
+    "volume_mm3": 266079.2721150508,
+    "faces": 183,
+    "closed": true,
+    "mesh_area_delta": 4.669890166697499e-05
+  },
+  "GABarrelAL": {
+    "volume_mm3": 266079.27211505105,
+    "faces": 183,
+    "closed": true,
+    "mesh_area_delta": 4.669890166697499e-05
+  },
+  "GABarrelBR": {
+    "volume_mm3": 266079.27211505093,
+    "faces": 183,
+    "closed": true,
+    "mesh_area_delta": 4.669890166697499e-05
+  },
+  "GABarrelBL": {
+    "volume_mm3": 266079.2721150509,
+    "faces": 183,
+    "closed": true,
+    "mesh_area_delta": 4.669890166697499e-05
+  },
+  "GAStud1R": {
+    "volume_mm3": 16581.341733610196,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002453953337567816
+  },
+  "GAStud1L": {
+    "volume_mm3": 16581.341733610232,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002453953337567816
+  },
+  "GAWasher1R": {
+    "volume_mm3": 432.38132390438034,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006825618699267677
+  },
+  "GAWasher1L": {
+    "volume_mm3": 432.38132390438005,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006825618699267677
+  },
+  "GANut1R": {
+    "volume_mm3": 1685.6851677383224,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.7328775439957624e-05
+  },
+  "GANut1L": {
+    "volume_mm3": 1685.6851677383215,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.7328775439957624e-05
+  },
+  "GAStud2R": {
+    "volume_mm3": 13180.850429438071,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002517947409946819
+  },
+  "GAStud2L": {
+    "volume_mm3": 13180.850429438096,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.00025188333745196356
+  },
+  "GAWasher2R": {
+    "volume_mm3": 432.3813239043807,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006824660824580331
+  },
+  "GAWasher2L": {
+    "volume_mm3": 432.3813239043808,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006824660824580331
+  },
+  "GANut2R": {
+    "volume_mm3": 1685.6851677383215,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.772050456487321e-05
+  },
+  "GANut2L": {
+    "volume_mm3": 1685.6851677383193,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.772050456487321e-05
+  },
+  "GAStud3R": {
+    "volume_mm3": 16581.341733610196,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002453953337567816
+  },
+  "GAStud3L": {
+    "volume_mm3": 16581.341733610232,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002453953337567816
+  },
+  "GAWasher3R": {
+    "volume_mm3": 432.38132390438034,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006825618699267677
+  },
+  "GAWasher3L": {
+    "volume_mm3": 432.38132390438005,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006825618699267677
+  },
+  "GANut3R": {
+    "volume_mm3": 1685.6851677383224,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.7328775439957624e-05
+  },
+  "GANut3L": {
+    "volume_mm3": 1685.6851677383215,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.7328775439957624e-05
+  },
+  "GAStud4R": {
+    "volume_mm3": 13180.850429438071,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002517947409946819
+  },
+  "GAStud4L": {
+    "volume_mm3": 13180.850429438096,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.00025188333745196356
+  },
+  "GAWasher4R": {
+    "volume_mm3": 432.3813239043807,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006824660824580331
+  },
+  "GAWasher4L": {
+    "volume_mm3": 432.3813239043808,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006824660824580331
+  },
+  "GANut4R": {
+    "volume_mm3": 1685.6851677383215,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.772050456487321e-05
+  },
+  "GANut4L": {
+    "volume_mm3": 1685.6851677383193,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.772050456487321e-05
+  },
+  "GAStud5R": {
+    "volume_mm3": 16581.341733610196,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002453953337567816
+  },
+  "GAStud5L": {
+    "volume_mm3": 16581.341733610232,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002453953337567816
+  },
+  "GAWasher5R": {
+    "volume_mm3": 432.38132390438034,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006825618699267677
+  },
+  "GAWasher5L": {
+    "volume_mm3": 432.38132390438005,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006825618699267677
+  },
+  "GANut5R": {
+    "volume_mm3": 1685.6851677383224,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.7328775439957624e-05
+  },
+  "GANut5L": {
+    "volume_mm3": 1685.6851677383215,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.7328775439957624e-05
+  },
+  "GAStud6R": {
+    "volume_mm3": 13180.850429438071,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002517947409946819
+  },
+  "GAStud6L": {
+    "volume_mm3": 13180.850429438096,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.00025188333745196356
+  },
+  "GAWasher6R": {
+    "volume_mm3": 432.3813239043807,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006824660824580331
+  },
+  "GAWasher6L": {
+    "volume_mm3": 432.3813239043808,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006824660824580331
+  },
+  "GANut6R": {
+    "volume_mm3": 1685.6851677383215,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.772050456487321e-05
+  },
+  "GANut6L": {
+    "volume_mm3": 1685.6851677383193,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.772050456487321e-05
+  },
+  "GAStud7R": {
+    "volume_mm3": 16581.341733610196,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002453953337567816
+  },
+  "GAStud7L": {
+    "volume_mm3": 16581.341733610232,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002453953337567816
+  },
+  "GAWasher7R": {
+    "volume_mm3": 432.38132390438034,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006825618699267677
+  },
+  "GAWasher7L": {
+    "volume_mm3": 432.38132390438005,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006825618699267677
+  },
+  "GANut7R": {
+    "volume_mm3": 1685.6851677383224,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.7328775439957624e-05
+  },
+  "GANut7L": {
+    "volume_mm3": 1685.6851677383215,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.7328775439957624e-05
+  },
+  "GAStud8R": {
+    "volume_mm3": 13180.850429438071,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.0002517947409946819
+  },
+  "GAStud8L": {
+    "volume_mm3": 13180.850429438096,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.00025188333745196356
+  },
+  "GAWasher8R": {
+    "volume_mm3": 432.3813239043807,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006824660824580331
+  },
+  "GAWasher8L": {
+    "volume_mm3": 432.3813239043808,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006824660824580331
+  },
+  "GANut8R": {
+    "volume_mm3": 1685.6851677383215,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.772050456487321e-05
+  },
+  "GANut8L": {
+    "volume_mm3": 1685.6851677383193,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 5.772050456487321e-05
+  },
+  "GAHeadR": {
+    "volume_mm3": 2372767.6173884487,
+    "faces": 501,
+    "closed": true,
+    "mesh_area_delta": 7.26873547507445e-05
+  },
+  "GAHeadL": {
+    "volume_mm3": 2372767.6173884473,
+    "faces": 501,
+    "closed": true,
+    "mesh_area_delta": 7.26873547507445e-05
+  },
+  "GACorkR": {
+    "volume_mm3": 14571.832515146434,
+    "faces": 18,
+    "closed": true,
+    "mesh_area_delta": 3.327984873524592e-05
+  },
+  "GACorkL": {
+    "volume_mm3": 14571.832515146434,
+    "faces": 18,
+    "closed": true,
+    "mesh_area_delta": 3.327984873524592e-05
+  },
+  "GACoverR": {
+    "volume_mm3": 106061.64431170703,
+    "faces": 62,
+    "closed": true,
+    "mesh_area_delta": 0.00012229078158532136
+  },
+  "GACoverL": {
+    "volume_mm3": 106061.64431170687,
+    "faces": 62,
+    "closed": true,
+    "mesh_area_delta": 0.00012206570754169643
+  },
+  "GABailR": {
+    "volume_mm3": 8298.036748138742,
+    "faces": 15,
+    "closed": true,
+    "mesh_area_delta": 0.00025380365001392846
+  },
+  "GABailL": {
+    "volume_mm3": 8298.036748138737,
+    "faces": 15,
+    "closed": true,
+    "mesh_area_delta": 0.00025351691582731206
+  }
+}

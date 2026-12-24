@@ -9,7 +9,7 @@ native='--stl' in sys.argv
 if native:import bpy
 else:import fast_simplification as fs
 parts=json.loads((here/'parts.json').read_text())
-assert len(parts)==len({r['key'] for r in parts})==1057
+assert len(parts)==len({r['key'] for r in parts})==1169
 paths=[build/'master-mesh'/(r['key']+'.npz') for r in parts]
 def geometry(i):
     with np.load(paths[i]) as a:return a['v'],a['f']
@@ -70,7 +70,7 @@ def stl(v,f):
     t['normal']=n/np.maximum(length[:,None],1.e-15);t['vertices']=xyz
     return t[length>1e-10]
 # Allocate by detail and extent, reserving space even for individual fasteners.
-active=sum(r['base'] for r in parts);assert active==1024
+active=sum(r['base'] for r in parts);assert active==1136
 budget=169000-48*active
 arr=[];ranges=[];total=0;web=0;blobs=[]
 for i,r in enumerate(parts):
@@ -84,7 +84,9 @@ for i,r in enumerate(parts):
         continue
     # Preserve the much finer, separate browser level of detail. Positions use each
     # part's own box rather than vehicle-scale quantization.
-    if r['evidence']=='cad/drive/README.md':
+    if r['evidence']=='cad/ga/README.md':
+        target=min(len(f),88000 if r['key'].startswith(('GAHead','GACase','GACrank')) else 26000)
+    elif r['evidence']=='cad/drive/README.md':
         # Preserve the spline edges and bolt seats. Reduce smooth revolved surfaces.
         target=min(len(f),1100 if 'Ball' in r['key'] else 88000 if r['key']=='GearCase' else 22000)
     elif r['key'] in ('E01L','E01R'):target=90000
@@ -98,7 +100,7 @@ for i,r in enumerate(parts):
     elif r['group']=='Curved skins':target=20000
     else:target=max(1250,min(30000,int(len(f)*.54)))
     v,f=reduced(v,f,target)
-    if r['evidence'] in ('cad/seams/README.md','cad/cabin/README.md','cad/controls/README.md','cad/drive/README.md') or r['key'].startswith(('PostRail','U03','U04','G03','G04','G05','G06','B11','C10','B13','B16','B05','B07','B10','B06','Letter')):v,f=split_creases(v,f)
+    if r['evidence'] in ('cad/seams/README.md','cad/cabin/README.md','cad/controls/README.md','cad/drive/README.md','cad/ga/README.md') or r['key'].startswith(('PostRail','U03','U04','G03','G04','G05','G06','B11','C10','B13','B16','B05','B07','B10','B06','Letter')):v,f=split_creases(v,f)
     assert len(f)>0 and f.max()<len(v)
     lo=v.min(0);span=np.maximum(np.ptp(v,axis=0),1e-10)
     p=np.rint((v-lo)*65535/span).astype('<u2')
@@ -116,7 +118,12 @@ for i,r in enumerate(parts):
 print('Triangles',web,total,flush=True)
 site.mkdir(exist_ok=True)
 if not native:
+    # Keep each offline script below the GitHub per-file size limit.
+    engine={i:blobs[i] for i,r in enumerate(parts) if r['evidence']=='cad/ga/README.md'}
+    for i in engine:blobs[i]=None
+    (site/'engine.js').write_text('Object.assign(chunks,'+json.dumps(engine,separators=(',',':'))+');\n',encoding='utf8')
     (site/'model.js').write_text('const catalog='+json.dumps(parts,separators=(',',':'))+',chunks='+json.dumps(blobs,separators=(',',':'))+';\n',encoding='utf8')
+    assert max((site/f).stat().st_size for f in ('model.js','engine.js'))<104857600
     sys.exit(0)
 assert total<199990,total
 target=here/'Open914-preview.stl'

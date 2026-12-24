@@ -53,13 +53,14 @@ def check_seam(path,key,a,b,dv,dc,adaptive=False):
     return False
 
 def check_fit(path,key,a,b,dv,dc):
-    if key in drive_keys:
+    engine=key.startswith('GA') and (dv>.1 or dc>.001)
+    if key in drive_keys or engine:
         # STEP can split a periodic edge on the bell. Probe both trimmed
         # boundaries and send both solids to the independent OCP integrator.
         row=check_seam(path,key,a,b,dv,dc,adaptive=True)
         tag=path.stem+'-'+key
         for label,q in [('source',a),('reopened',b)]:q.exportBrep(str(build/(tag+'-'+label+'.brp')))
-        (build/(tag+'.drive')).write_text(json.dumps(row))
+        (build/(tag+('.ga' if engine else '.drive'))).write_text(json.dumps(row))
         print('Drivetrain boundary',key,row,flush=True)
         return True
     if key in seam_keys:return check_seam(path,key,a,b,dv,dc)
@@ -99,17 +100,18 @@ if __name__=='__main__':
     tail='Hatch' in sys.argv or 'Bumper' in sys.argv
     axle='FrontAxle' in sys.argv
     drive='Drivetrain' in sys.argv
-    pattern='-*.drive' if drive else '-*.axle' if axle else '-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
+    ga='GA20' in sys.argv
+    pattern='-*.ga' if ga else '-*.drive' if drive else '-*.axle' if axle else '-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
     for name in sys.argv[1:]:
         for src in sorted(build.glob(name+pattern)):
             tag=src.stem;row=json.loads(src.read_text())
             a,x,_=volume(tag,'-source',measure);b,y,_=volume(tag,'-reopened',measure)
             row.update(volume_mm3=a,adaptive_delta_mm3=abs(a-b),centroid_delta_mm=x.Distance(y))
-            if drive:assert row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001,tag
+            if ga or drive:assert row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001,tag
             print(tag,row,flush=True);report[tag]=row
     if 'Open914' in sys.argv:
         if drive:assert set(report)=={doc+'-'+k for doc in ('Drivetrain','Open914') for k in drive_keys}
         if glazing:
             assert set(report)=={doc+'-'+k for doc in ('Windshield','Open914') for k in glass_keys}
-        output=here.parent/'drive' if drive else here.parent/'axle' if axle else here.parent/'windshield' if glazing else here.parent/'tail' if tail else here
+        output=here.parent/'ga' if ga else here.parent/'drive' if drive else here.parent/'axle' if axle else here.parent/'windshield' if glazing else here.parent/'tail' if tail else here
         (output/'exchange.json').write_text(json.dumps(report,indent=2)+'\n')

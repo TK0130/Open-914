@@ -1,0 +1,56 @@
+[
+  {
+    "crank_deg": 0,
+    "rod_deg": -0.0,
+    "pin_travel_mm": 0.0,
+    "max_overlap_mm3": 0
+  },
+  {
+    "crank_deg": 45,
+    "rod_deg": -11.047372,
+    "pin_travel_mm": -12.825259,
+    "max_overlap_mm3": 0
+  },
+  {
+    "crank_deg": 90,
+    "rod_deg": -15.723327,
+    "pin_travel_mm": -40.401824,
+    "max_overlap_mm3": 0
+  },
+  {
+    "crank_deg": 135,
+    "rod_deg": -11.047372,
+    "pin_travel_mm": -63.02984,
+    "max_overlap_mm3": 0
+  },
+  {
+    "crank_deg": 180,
+    "rod_deg": -0.0,
+    "pin_travel_mm": -71.0,
+    "max_overlap_mm3": 0
+  },
+  {
+    "crank_deg": 225,
+    "rod_deg": 11.047372,
+    "pin_travel_mm": -63.02984,
+    "max_overlap_mm3": 0
+  },
+  {
+    "crank_deg": 270,
+    "rod_deg": 15.723327,
+    "pin_travel_mm": -40.401824,
+    "max_overlap_mm3": 0
+  },
+  {
+    "crank_deg": 315,
+    "rod_deg": 11.047372,
+    "pin_travel_mm": -12.825259,
+    "max_overlap_mm3": 0
+  },
+  {
+    "crank_deg": 360,
+    "rod_deg": 0.0,
+    "pin_travel_mm": 0.0,
+    "max_overlap_mm3": 0
+  }
+]

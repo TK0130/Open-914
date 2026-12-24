@@ -10,7 +10,7 @@
 | Right front fender, passenger side | E01R · S26 | [Right](FenderR.FCStd) | [Right](FenderR.step) |
 | Front bumper, rubber cap, guards, horn grilles and valance | 7 solids | [Bumper](Bumper.FCStd) | [Bumper](Bumper.step) |
 | Both wings, both eyebrows, US lamps and the seven pieces above | 21 solids | [Front set](FrontSet.FCStd) | [Front set](FrontSet.step) |
-| Closed pose with hood and retractable headlamps | 389 active solids | [Master](../master/Open914.FCStd) | [Master](../master/Open914.step) |
+| Closed pose with hood and retractable headlamps | 389 active solids | [Master](../master/Open914.FCStd) | [Master](../master/Open914.step.gz) |
 
 ### Shape and evidence
 

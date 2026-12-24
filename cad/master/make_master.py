@@ -176,6 +176,12 @@ assert set(drive)==set(drive_info) and len(drive)==210
 for k,(label,row,col,offset,group) in drive_info.items():
     add(k,label,group,drive[k],row,col,offset)
 assert len(items)==1024
+ga_info=data(cad/'ga/parts.json')
+ga=load_doc(cad/'ga/GA20.FCStd')
+assert set(ga)==set(ga_info) and len(ga)==112
+for k,(label,row,col,offset,group) in ga_info.items():
+    add(k,label,group,ga[k],row,col,offset)
+assert len(items)==1136
 for s,letter in [(-1,'L'),(1,'R')]:
     for part in ['Seal38','Seal40']:
         for name,b in bearing_set(part):
@@ -201,7 +207,12 @@ doc.saveAs(str(here/'Open914.FCStd'))
 (here/'parts.json').write_text(json.dumps(links,indent=1)+'\n')
 if 'step' in sys.argv:
     from compact import compact
-    export_checked(here/'Open914.step',items,interchange,postprocess=compact)
+    import gzip
+    full=build/'Open914.step'
+    export_checked(full,items,interchange,postprocess=compact)
+    archive=here/'Open914.step.gz'
+    archive.write_bytes(gzip.compress(full.read_bytes(),compresslevel=6,mtime=0))
+    assert gzip.decompress(archive.read_bytes())==full.read_bytes()
 App.closeDocument(doc.Name)
 doc=App.openDocument(str(here/'Open914.FCStd'))
 for i,row in enumerate(links):

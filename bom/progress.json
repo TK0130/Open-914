@@ -1403,5 +1403,130 @@
     "state": "Study",
     "path": "cad/drive/Drivetrain.step",
     "note": "CVScrew1InL / CVScrew1InR / CVScrew1OutL / CVScrew1OutR / CVScrew2InL / CVScrew2InR / CVScrew2OutL / CVScrew2OutR / CVScrew3InL / CVScrew3InR / CVScrew3OutL / CVScrew3OutR / CVScrew4InL / CVScrew4InR / CVScrew4OutL / CVScrew4OutR. Inner M8 x 45 multiple tooth screw 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P077-08": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-04": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACrank. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P084-10": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAMain1. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P084-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAMain2A / GAMain2B. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P084-58": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAMain3. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P085-15": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAMain4. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFlywheel. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-56": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPilot. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-31": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GALockPlate. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-49": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFlyBolt1 / GAFlyBolt2 / GAFlyBolt3 / GAFlyBolt4 / GAFlyBolt5. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-63": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARodRF / GARodLF / GARodRA / GARodLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P084-09": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GABushRF / GABushLF / GABushRA / GABushLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P085-37": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAShellARF / GAShellBRF / GAShellALF / GAShellBLF / GAShellARA / GAShellBRA / GAShellALA / GAShellBLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P087-07": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPistonRF / GAPistonLF / GAPistonRA / GAPistonLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P087-28": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPinRF / GAPinLF / GAPinRA / GAPinLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P087-21": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARing1RF / GARing2RF / GARing3RF / GARing1LF / GARing2LF / GARing3LF / GARing1RA / GARing2RA / GARing3RA / GARing1LA / GARing2LA / GARing3LA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P139-57": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P079-47": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAStud1R / GAStud1L / GAStud3R / GAStud3L / GAStud5R / GAStud5L / GAStud7R / GAStud7L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P090-22": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAWasher1R / GAWasher1L / GAWasher2R / GAWasher2L / GAWasher3R / GAWasher3L / GAWasher4R / GAWasher4L / GAWasher5R / GAWasher5L / GAWasher6R / GAWasher6L / GAWasher7R / GAWasher7L / GAWasher8R / GAWasher8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P090-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GANut1R / GANut1L / GANut2R / GANut2L / GANut3R / GANut3L / GANut4R / GANut4L / GANut5R / GANut5L / GANut6R / GANut6L / GANut7R / GANut7L / GANut8R / GANut8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P079-36": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAStud2R / GAStud2L / GAStud4R / GAStud4L / GAStud6R / GAStud6L / GAStud8R / GAStud8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P089-46": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAHeadR / GAHeadL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P090-53": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACorkR / GACorkL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P090-52": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACoverR / GACoverL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P090-54": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GABailR / GABailL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
   }
 }

@@ -18432,6 +18432,2022 @@
   "scan": false
  },
  {
+  "key": "GACaseR",
+  "native": "GACaseR",
+  "name": "Split crankcase R",
+  "group": "GA crankcase",
+  "row": "P077-08",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#99988c",
+  "offset": [
+   0.0,
+   245.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACaseL",
+  "native": "GACaseL",
+  "name": "Split crankcase L",
+  "group": "GA crankcase",
+  "row": "P077-08",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#99988c",
+  "offset": [
+   -0.0,
+   -245.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACrank",
+  "native": "GACrank",
+  "name": "71 mm crankshaft with drilled pins",
+  "group": "GA crankshaft",
+  "row": "P083-04",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 101 A",
+  "color": "#666b6c",
+  "offset": [
+   -85.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAMain1",
+  "native": "GAMain1",
+  "name": "Main bearing 1",
+  "group": "GA crankshaft",
+  "row": "P084-10",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 501 B",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   75.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAMain2A",
+  "native": "GAMain2A",
+  "name": "Main bearing 2A",
+  "group": "GA crankshaft",
+  "row": "P084-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 531 E",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   75.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAMain2B",
+  "native": "GAMain2B",
+  "name": "Main bearing 2B",
+  "group": "GA crankshaft",
+  "row": "P084-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 531 E",
+  "color": "#c3caca",
+  "offset": [
+   -0.0,
+   -75.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAMain3",
+  "native": "GAMain3",
+  "name": "Main bearing 3",
+  "group": "GA crankshaft",
+  "row": "P084-58",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 561 A",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   75.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAMain4",
+  "native": "GAMain4",
+  "name": "Main bearing 4",
+  "group": "GA crankshaft",
+  "row": "P085-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 591",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   75.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFlywheel",
+  "native": "GAFlywheel",
+  "name": "215 mm flywheel and 130 tooth starter rim",
+  "group": "GA crankshaft",
+  "row": "P083-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 105 273 A",
+  "color": "#444b50",
+  "offset": [
+   155.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPilot",
+  "native": "GAPilot",
+  "name": "Input shaft needle bearing envelope",
+  "group": "GA crankshaft",
+  "row": "P083-56",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "111 105 313 A",
+  "color": "#c3caca",
+  "offset": [
+   238.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALockPlate",
+  "native": "GALockPlate",
+  "name": "Flywheel bolt retaining washer",
+  "group": "GA crankshaft",
+  "row": "P083-31",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 275",
+  "color": "#a2a9aa",
+  "offset": [
+   188.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFlyBolt1",
+  "native": "GAFlyBolt1",
+  "name": "M12 flywheel bolt 1",
+  "group": "GA crankshaft",
+  "row": "P083-49",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 336 1",
+  "color": "#a2a9aa",
+  "offset": [
+   214.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFlyBolt2",
+  "native": "GAFlyBolt2",
+  "name": "M12 flywheel bolt 2",
+  "group": "GA crankshaft",
+  "row": "P083-49",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 336 1",
+  "color": "#a2a9aa",
+  "offset": [
+   214.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFlyBolt3",
+  "native": "GAFlyBolt3",
+  "name": "M12 flywheel bolt 3",
+  "group": "GA crankshaft",
+  "row": "P083-49",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 336 1",
+  "color": "#a2a9aa",
+  "offset": [
+   214.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFlyBolt4",
+  "native": "GAFlyBolt4",
+  "name": "M12 flywheel bolt 4",
+  "group": "GA crankshaft",
+  "row": "P083-49",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 336 1",
+  "color": "#a2a9aa",
+  "offset": [
+   214.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFlyBolt5",
+  "native": "GAFlyBolt5",
+  "name": "M12 flywheel bolt 5",
+  "group": "GA crankshaft",
+  "row": "P083-49",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 336 1",
+  "color": "#a2a9aa",
+  "offset": [
+   214.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARodRF",
+  "native": "GARodRF",
+  "name": "131 mm connecting rod RF",
+  "group": "GA piston group",
+  "row": "P083-63",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 401",
+  "color": "#666b6c",
+  "offset": [
+   -55.0,
+   104.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABushRF",
+  "native": "GABushRF",
+  "name": "Little end bush RF",
+  "group": "GA piston group",
+  "row": "P084-09",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 431 A",
+  "color": "#c49a5d",
+  "offset": [
+   -55.0,
+   104.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAShellARF",
+  "native": "GAShellARF",
+  "name": "Big end half shell A RF",
+  "group": "GA piston group",
+  "row": "P085-37",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 701",
+  "color": "#c3caca",
+  "offset": [
+   -55.0,
+   65.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAShellBRF",
+  "native": "GAShellBRF",
+  "name": "Big end half shell B RF",
+  "group": "GA piston group",
+  "row": "P085-37",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 701",
+  "color": "#c3caca",
+  "offset": [
+   -55.0,
+   10.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPistonRF",
+  "native": "GAPistonRF",
+  "name": "Dished piston, 94 mm kit RF",
+  "group": "GA piston group",
+  "row": "P087-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 198 075",
+  "color": "#c3caca",
+  "offset": [
+   -55.0,
+   217.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPinRF",
+  "native": "GAPinRF",
+  "name": "24 mm hollow piston pin RF",
+  "group": "GA piston group",
+  "row": "P087-28",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 107 411 A",
+  "color": "#444b50",
+  "offset": [
+   -55.0,
+   168.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing1RF",
+  "native": "GARing1RF",
+  "name": "Top ring RF",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   -55.0,
+   305.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing2RF",
+  "native": "GARing2RF",
+  "name": "Second ring RF",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   -55.0,
+   276.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing3RF",
+  "native": "GARing3RF",
+  "name": "Oil control ring RF",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   -55.0,
+   247.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARodLF",
+  "native": "GARodLF",
+  "name": "131 mm connecting rod LF",
+  "group": "GA piston group",
+  "row": "P083-63",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 401",
+  "color": "#666b6c",
+  "offset": [
+   -55.0,
+   -104.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABushLF",
+  "native": "GABushLF",
+  "name": "Little end bush LF",
+  "group": "GA piston group",
+  "row": "P084-09",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 431 A",
+  "color": "#c49a5d",
+  "offset": [
+   -55.0,
+   -104.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAShellALF",
+  "native": "GAShellALF",
+  "name": "Big end half shell A LF",
+  "group": "GA piston group",
+  "row": "P085-37",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 701",
+  "color": "#c3caca",
+  "offset": [
+   -55.0,
+   -65.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAShellBLF",
+  "native": "GAShellBLF",
+  "name": "Big end half shell B LF",
+  "group": "GA piston group",
+  "row": "P085-37",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 701",
+  "color": "#c3caca",
+  "offset": [
+   -55.0,
+   -10.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPistonLF",
+  "native": "GAPistonLF",
+  "name": "Dished piston, 94 mm kit LF",
+  "group": "GA piston group",
+  "row": "P087-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 198 075",
+  "color": "#c3caca",
+  "offset": [
+   -55.0,
+   -217.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPinLF",
+  "native": "GAPinLF",
+  "name": "24 mm hollow piston pin LF",
+  "group": "GA piston group",
+  "row": "P087-28",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 107 411 A",
+  "color": "#444b50",
+  "offset": [
+   -55.0,
+   -168.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing1LF",
+  "native": "GARing1LF",
+  "name": "Top ring LF",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   -55.0,
+   -305.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing2LF",
+  "native": "GARing2LF",
+  "name": "Second ring LF",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   -55.0,
+   -276.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing3LF",
+  "native": "GARing3LF",
+  "name": "Oil control ring LF",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   -55.0,
+   -247.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARodRA",
+  "native": "GARodRA",
+  "name": "131 mm connecting rod RA",
+  "group": "GA piston group",
+  "row": "P083-63",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 401",
+  "color": "#666b6c",
+  "offset": [
+   55.0,
+   104.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABushRA",
+  "native": "GABushRA",
+  "name": "Little end bush RA",
+  "group": "GA piston group",
+  "row": "P084-09",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 431 A",
+  "color": "#c49a5d",
+  "offset": [
+   55.0,
+   104.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAShellARA",
+  "native": "GAShellARA",
+  "name": "Big end half shell A RA",
+  "group": "GA piston group",
+  "row": "P085-37",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 701",
+  "color": "#c3caca",
+  "offset": [
+   55.0,
+   65.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAShellBRA",
+  "native": "GAShellBRA",
+  "name": "Big end half shell B RA",
+  "group": "GA piston group",
+  "row": "P085-37",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 701",
+  "color": "#c3caca",
+  "offset": [
+   55.0,
+   10.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPistonRA",
+  "native": "GAPistonRA",
+  "name": "Dished piston, 94 mm kit RA",
+  "group": "GA piston group",
+  "row": "P087-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 198 075",
+  "color": "#c3caca",
+  "offset": [
+   55.0,
+   217.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPinRA",
+  "native": "GAPinRA",
+  "name": "24 mm hollow piston pin RA",
+  "group": "GA piston group",
+  "row": "P087-28",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 107 411 A",
+  "color": "#444b50",
+  "offset": [
+   55.0,
+   168.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing1RA",
+  "native": "GARing1RA",
+  "name": "Top ring RA",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   55.0,
+   305.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing2RA",
+  "native": "GARing2RA",
+  "name": "Second ring RA",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   55.0,
+   276.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing3RA",
+  "native": "GARing3RA",
+  "name": "Oil control ring RA",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   55.0,
+   247.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARodLA",
+  "native": "GARodLA",
+  "name": "131 mm connecting rod LA",
+  "group": "GA piston group",
+  "row": "P083-63",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 401",
+  "color": "#666b6c",
+  "offset": [
+   55.0,
+   -104.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABushLA",
+  "native": "GABushLA",
+  "name": "Little end bush LA",
+  "group": "GA piston group",
+  "row": "P084-09",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 431 A",
+  "color": "#c49a5d",
+  "offset": [
+   55.0,
+   -104.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAShellALA",
+  "native": "GAShellALA",
+  "name": "Big end half shell A LA",
+  "group": "GA piston group",
+  "row": "P085-37",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 701",
+  "color": "#c3caca",
+  "offset": [
+   55.0,
+   -65.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAShellBLA",
+  "native": "GAShellBLA",
+  "name": "Big end half shell B LA",
+  "group": "GA piston group",
+  "row": "P085-37",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 105 701",
+  "color": "#c3caca",
+  "offset": [
+   55.0,
+   -10.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPistonLA",
+  "native": "GAPistonLA",
+  "name": "Dished piston, 94 mm kit LA",
+  "group": "GA piston group",
+  "row": "P087-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 198 075",
+  "color": "#c3caca",
+  "offset": [
+   55.0,
+   -217.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPinLA",
+  "native": "GAPinLA",
+  "name": "24 mm hollow piston pin LA",
+  "group": "GA piston group",
+  "row": "P087-28",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 107 411 A",
+  "color": "#444b50",
+  "offset": [
+   55.0,
+   -168.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing1LA",
+  "native": "GARing1LA",
+  "name": "Top ring LA",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   55.0,
+   -305.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing2LA",
+  "native": "GARing2LA",
+  "name": "Second ring LA",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   55.0,
+   -276.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARing3LA",
+  "native": "GARing3LA",
+  "name": "Oil control ring LA",
+  "group": "GA piston group",
+  "row": "P087-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 198 175",
+  "color": "#494748",
+  "offset": [
+   55.0,
+   -247.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABarrelAR",
+  "native": "GABarrelAR",
+  "name": "Finned 94 mm cylinder A R",
+  "group": "GA cylinders",
+  "row": "P139-57",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 301 C",
+  "color": "#666b6c",
+  "offset": [
+   -24.8,
+   320.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABarrelAL",
+  "native": "GABarrelAL",
+  "name": "Finned 94 mm cylinder A L",
+  "group": "GA cylinders",
+  "row": "P139-57",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 301 C",
+  "color": "#666b6c",
+  "offset": [
+   24.8,
+   -320.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABarrelBR",
+  "native": "GABarrelBR",
+  "name": "Finned 94 mm cylinder B R",
+  "group": "GA cylinders",
+  "row": "P139-57",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 301 C",
+  "color": "#666b6c",
+  "offset": [
+   24.8,
+   320.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABarrelBL",
+  "native": "GABarrelBL",
+  "name": "Finned 94 mm cylinder B L",
+  "group": "GA cylinders",
+  "row": "P139-57",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 301 C",
+  "color": "#666b6c",
+  "offset": [
+   -24.8,
+   -320.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud1R",
+  "native": "GAStud1R",
+  "name": "Lower cylinder head stud 1 R",
+  "group": "GA cylinder hardware",
+  "row": "P079-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   -33.0,
+   170.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud1L",
+  "native": "GAStud1L",
+  "name": "Lower cylinder head stud 1 L",
+  "group": "GA cylinder hardware",
+  "row": "P079-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   33.0,
+   -170.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher1R",
+  "native": "GAWasher1R",
+  "name": "Head washer A10.5 1 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   -33.0,
+   480.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher1L",
+  "native": "GAWasher1L",
+  "name": "Head washer A10.5 1 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   33.0,
+   -480.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut1R",
+  "native": "GANut1R",
+  "name": "M10 cylinder head nut 1 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   -33.0,
+   520.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut1L",
+  "native": "GANut1L",
+  "name": "M10 cylinder head nut 1 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   33.0,
+   -520.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud2R",
+  "native": "GAStud2R",
+  "name": "Upper cylinder head stud 2 R",
+  "group": "GA cylinder hardware",
+  "row": "P079-36",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "025 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   -33.0,
+   170.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud2L",
+  "native": "GAStud2L",
+  "name": "Upper cylinder head stud 2 L",
+  "group": "GA cylinder hardware",
+  "row": "P079-36",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "025 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   33.0,
+   -170.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher2R",
+  "native": "GAWasher2R",
+  "name": "Head washer A10.5 2 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   -33.0,
+   480.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher2L",
+  "native": "GAWasher2L",
+  "name": "Head washer A10.5 2 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   33.0,
+   -480.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut2R",
+  "native": "GANut2R",
+  "name": "M10 cylinder head nut 2 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   -33.0,
+   520.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut2L",
+  "native": "GANut2L",
+  "name": "M10 cylinder head nut 2 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   33.0,
+   -520.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud3R",
+  "native": "GAStud3R",
+  "name": "Lower cylinder head stud 3 R",
+  "group": "GA cylinder hardware",
+  "row": "P079-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   -4.2,
+   170.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud3L",
+  "native": "GAStud3L",
+  "name": "Lower cylinder head stud 3 L",
+  "group": "GA cylinder hardware",
+  "row": "P079-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   4.2,
+   -170.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher3R",
+  "native": "GAWasher3R",
+  "name": "Head washer A10.5 3 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   -4.2,
+   480.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher3L",
+  "native": "GAWasher3L",
+  "name": "Head washer A10.5 3 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   4.2,
+   -480.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut3R",
+  "native": "GANut3R",
+  "name": "M10 cylinder head nut 3 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   -4.2,
+   520.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut3L",
+  "native": "GANut3L",
+  "name": "M10 cylinder head nut 3 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   4.2,
+   -520.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud4R",
+  "native": "GAStud4R",
+  "name": "Upper cylinder head stud 4 R",
+  "group": "GA cylinder hardware",
+  "row": "P079-36",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "025 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   -4.2,
+   170.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud4L",
+  "native": "GAStud4L",
+  "name": "Upper cylinder head stud 4 L",
+  "group": "GA cylinder hardware",
+  "row": "P079-36",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "025 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   4.2,
+   -170.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher4R",
+  "native": "GAWasher4R",
+  "name": "Head washer A10.5 4 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   -4.2,
+   480.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher4L",
+  "native": "GAWasher4L",
+  "name": "Head washer A10.5 4 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   4.2,
+   -480.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut4R",
+  "native": "GANut4R",
+  "name": "M10 cylinder head nut 4 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   -4.2,
+   520.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut4L",
+  "native": "GANut4L",
+  "name": "M10 cylinder head nut 4 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   4.2,
+   -520.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud5R",
+  "native": "GAStud5R",
+  "name": "Lower cylinder head stud 5 R",
+  "group": "GA cylinder hardware",
+  "row": "P079-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   4.2,
+   170.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud5L",
+  "native": "GAStud5L",
+  "name": "Lower cylinder head stud 5 L",
+  "group": "GA cylinder hardware",
+  "row": "P079-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   -4.2,
+   -170.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher5R",
+  "native": "GAWasher5R",
+  "name": "Head washer A10.5 5 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   4.2,
+   480.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher5L",
+  "native": "GAWasher5L",
+  "name": "Head washer A10.5 5 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   -4.2,
+   -480.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut5R",
+  "native": "GANut5R",
+  "name": "M10 cylinder head nut 5 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   4.2,
+   520.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut5L",
+  "native": "GANut5L",
+  "name": "M10 cylinder head nut 5 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   -4.2,
+   -520.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud6R",
+  "native": "GAStud6R",
+  "name": "Upper cylinder head stud 6 R",
+  "group": "GA cylinder hardware",
+  "row": "P079-36",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "025 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   4.2,
+   170.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud6L",
+  "native": "GAStud6L",
+  "name": "Upper cylinder head stud 6 L",
+  "group": "GA cylinder hardware",
+  "row": "P079-36",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "025 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   -4.2,
+   -170.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher6R",
+  "native": "GAWasher6R",
+  "name": "Head washer A10.5 6 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   4.2,
+   480.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher6L",
+  "native": "GAWasher6L",
+  "name": "Head washer A10.5 6 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   -4.2,
+   -480.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut6R",
+  "native": "GANut6R",
+  "name": "M10 cylinder head nut 6 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   4.2,
+   520.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut6L",
+  "native": "GANut6L",
+  "name": "M10 cylinder head nut 6 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   -4.2,
+   -520.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud7R",
+  "native": "GAStud7R",
+  "name": "Lower cylinder head stud 7 R",
+  "group": "GA cylinder hardware",
+  "row": "P079-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   33.0,
+   170.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud7L",
+  "native": "GAStud7L",
+  "name": "Lower cylinder head stud 7 L",
+  "group": "GA cylinder hardware",
+  "row": "P079-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   -33.0,
+   -170.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher7R",
+  "native": "GAWasher7R",
+  "name": "Head washer A10.5 7 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   33.0,
+   480.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher7L",
+  "native": "GAWasher7L",
+  "name": "Head washer A10.5 7 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   -33.0,
+   -480.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut7R",
+  "native": "GANut7R",
+  "name": "M10 cylinder head nut 7 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   33.0,
+   520.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut7L",
+  "native": "GANut7L",
+  "name": "M10 cylinder head nut 7 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   -33.0,
+   -520.0,
+   -35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud8R",
+  "native": "GAStud8R",
+  "name": "Upper cylinder head stud 8 R",
+  "group": "GA cylinder hardware",
+  "row": "P079-36",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "025 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   33.0,
+   170.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAStud8L",
+  "native": "GAStud8L",
+  "name": "Upper cylinder head stud 8 L",
+  "group": "GA cylinder hardware",
+  "row": "P079-36",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "025 101 147 A",
+  "color": "#444b50",
+  "offset": [
+   -33.0,
+   -170.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher8R",
+  "native": "GAWasher8R",
+  "name": "Head washer A10.5 8 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   33.0,
+   480.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAWasher8L",
+  "native": "GAWasher8L",
+  "name": "Head washer A10.5 8 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 025 008 02",
+  "color": "#c3caca",
+  "offset": [
+   -33.0,
+   -480.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut8R",
+  "native": "GANut8R",
+  "name": "M10 cylinder head nut 8 R",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   33.0,
+   520.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GANut8L",
+  "native": "GANut8L",
+  "name": "M10 cylinder head nut 8 L",
+  "group": "GA cylinder hardware",
+  "row": "P090-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 457",
+  "color": "#a2a9aa",
+  "offset": [
+   -33.0,
+   -520.0,
+   35.1
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAHeadR",
+  "native": "GAHeadR",
+  "name": "2.0 three-stud cylinder head R",
+  "group": "GA heads",
+  "row": "P089-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 351 E",
+  "color": "#b0aea3",
+  "offset": [
+   0.0,
+   395.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAHeadL",
+  "native": "GAHeadL",
+  "name": "2.0 three-stud cylinder head L",
+  "group": "GA heads",
+  "row": "P089-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 351 E",
+  "color": "#b0aea3",
+  "offset": [
+   -0.0,
+   -395.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACorkR",
+  "native": "GACorkR",
+  "name": "Rocker cover gasket R",
+  "group": "GA heads",
+  "row": "P090-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 481",
+  "color": "#ad8156",
+  "offset": [
+   0.0,
+   510.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACorkL",
+  "native": "GACorkL",
+  "name": "Rocker cover gasket L",
+  "group": "GA heads",
+  "row": "P090-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 481",
+  "color": "#ad8156",
+  "offset": [
+   -0.0,
+   -510.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACoverR",
+  "native": "GACoverR",
+  "name": "Pressed rocker box cover R",
+  "group": "GA heads",
+  "row": "P090-52",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 471",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   551.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACoverL",
+  "native": "GACoverL",
+  "name": "Pressed rocker box cover L",
+  "group": "GA heads",
+  "row": "P090-52",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 471",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -551.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABailR",
+  "native": "GABailR",
+  "name": "Spring wire cover retainer R",
+  "group": "GA heads",
+  "row": "P090-54",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 487",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   590.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABailL",
+  "native": "GABailL",
+  "name": "Spring wire cover retainer L",
+  "group": "GA heads",
+  "row": "P090-54",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 487",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -590.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
   "key": "Seal38BodyL",
   "native": "Seal38BodyL",
   "name": "Seal38 Body L",

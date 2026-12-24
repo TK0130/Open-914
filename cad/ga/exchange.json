@@ -1,0 +1,418 @@
+{
+  "GA20-GACrank": {
+    "faces": 357,
+    "edges": [
+      835,
+      835
+    ],
+    "boundary_mm": 8.870390014702726e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.6023152638226748,
+    "centroid_delta_mm": 1.1016288800123217e-08,
+    "volume_mm3": 1091034.0078253336,
+    "adaptive_delta_mm3": 2.0884908735752106e-07
+  },
+  "GA20-GAHeadL": {
+    "faces": 501,
+    "edges": [
+      1493,
+      1493
+    ],
+    "boundary_mm": 1.0043074347882597e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.12252792483195662,
+    "centroid_delta_mm": 9.25472442209731e-09,
+    "volume_mm3": 2372766.4551557736,
+    "adaptive_delta_mm3": 0.0002760607749223709
+  },
+  "GA20-GAHeadR": {
+    "faces": 501,
+    "edges": [
+      1493,
+      1493
+    ],
+    "boundary_mm": 1.0043074347882597e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.1225279257632792,
+    "centroid_delta_mm": 9.254759748492335e-09,
+    "volume_mm3": 2372766.455155774,
+    "adaptive_delta_mm3": 0.0002760603092610836
+  },
+  "GA20-GAMain1": {
+    "faces": 17,
+    "edges": [
+      46,
+      46
+    ],
+    "boundary_mm": 1.1422468705826232e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.45374297359376214,
+    "centroid_delta_mm": 1.3357543853860754e-08,
+    "volume_mm3": 27082.872969709693,
+    "adaptive_delta_mm3": 8.18261833046563e-06
+  },
+  "GA20-GAMain2A": {
+    "faces": 14,
+    "edges": [
+      36,
+      36
+    ],
+    "boundary_mm": 8.538630814030238e-12,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.2104981816610234,
+    "centroid_delta_mm": 2.5383613181106004e-08,
+    "volume_mm3": 11679.716672575265,
+    "adaptive_delta_mm3": 1.4425146218854934e-05
+  },
+  "GA20-GAMain2B": {
+    "faces": 14,
+    "edges": [
+      36,
+      36
+    ],
+    "boundary_mm": 8.538630814563289e-12,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.2124588129699987,
+    "centroid_delta_mm": 2.54031284409235e-08,
+    "volume_mm3": 11679.71667248696,
+    "adaptive_delta_mm3": 1.4434794138651341e-05
+  },
+  "GA20-GAMain3": {
+    "faces": 13,
+    "edges": [
+      40,
+      40
+    ],
+    "boundary_mm": 9.094971513834918e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.4523047863840475,
+    "centroid_delta_mm": 1.8060362269002335e-08,
+    "volume_mm3": 21343.83412960049,
+    "adaptive_delta_mm3": 9.966119250748307e-06
+  },
+  "GA20-GAMain4": {
+    "faces": 13,
+    "edges": [
+      40,
+      40
+    ],
+    "boundary_mm": 9.936256064420218e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.2328116973003489,
+    "centroid_delta_mm": 2.2059064627072338e-08,
+    "volume_mm3": 9856.391128631105,
+    "adaptive_delta_mm3": 7.120153895812109e-06
+  },
+  "GA20-GAPistonLA": {
+    "faces": 42,
+    "edges": [
+      112,
+      110
+    ],
+    "boundary_mm": 5.304502245307312e-11,
+    "face_probes": 24,
+    "volume_delta_mm3": 2.399108446406899,
+    "centroid_delta_mm": 1.6245662020213538e-08,
+    "volume_mm3": 144972.93991075642,
+    "adaptive_delta_mm3": 5.710954428650439e-05
+  },
+  "GA20-GAPistonLF": {
+    "faces": 42,
+    "edges": [
+      112,
+      110
+    ],
+    "boundary_mm": 5.304502245307312e-11,
+    "face_probes": 24,
+    "volume_delta_mm3": 2.399108446436003,
+    "centroid_delta_mm": 1.6245669776646924e-08,
+    "volume_mm3": 144972.93991075637,
+    "adaptive_delta_mm3": 5.710963159799576e-05
+  },
+  "GA20-GAPistonRA": {
+    "faces": 42,
+    "edges": [
+      112,
+      110
+    ],
+    "boundary_mm": 5.304502245307312e-11,
+    "face_probes": 24,
+    "volume_delta_mm3": 2.3991084464942105,
+    "centroid_delta_mm": 1.6245653885416603e-08,
+    "volume_mm3": 144972.93991075642,
+    "adaptive_delta_mm3": 5.7109573390334845e-05
+  },
+  "GA20-GAPistonRF": {
+    "faces": 42,
+    "edges": [
+      112,
+      110
+    ],
+    "boundary_mm": 5.304502245307312e-11,
+    "face_probes": 24,
+    "volume_delta_mm3": 2.3991084465233143,
+    "centroid_delta_mm": 1.6245669776646924e-08,
+    "volume_mm3": 144972.93991075645,
+    "adaptive_delta_mm3": 5.7109486078843474e-05
+  },
+  "GA20-GARodLA": {
+    "faces": 52,
+    "edges": [
+      159,
+      159
+    ],
+    "boundary_mm": 2.4136378488885526e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.1750598227372393,
+    "centroid_delta_mm": 2.7468656337154155e-09,
+    "volume_mm3": 54564.59207011988,
+    "adaptive_delta_mm3": 2.534172381274402e-06
+  },
+  "GA20-GARodLF": {
+    "faces": 52,
+    "edges": [
+      159,
+      159
+    ],
+    "boundary_mm": 2.413942622731308e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.17505982278089505,
+    "centroid_delta_mm": 2.7468497407133378e-09,
+    "volume_mm3": 54564.592070119914,
+    "adaptive_delta_mm3": 2.534085069783032e-06
+  },
+  "GA20-GARodRA": {
+    "faces": 52,
+    "edges": [
+      159,
+      159
+    ],
+    "boundary_mm": 2.4136378488885526e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.1750598227372393,
+    "centroid_delta_mm": 2.7468656337154155e-09,
+    "volume_mm3": 54564.59207011988,
+    "adaptive_delta_mm3": 2.534172381274402e-06
+  },
+  "GA20-GARodRF": {
+    "faces": 52,
+    "edges": [
+      159,
+      159
+    ],
+    "boundary_mm": 2.413942622731308e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.17505982278089505,
+    "centroid_delta_mm": 2.7468497407133378e-09,
+    "volume_mm3": 54564.592070119914,
+    "adaptive_delta_mm3": 2.534085069783032e-06
+  },
+  "Open914-GACrank": {
+    "faces": 357,
+    "edges": [
+      835,
+      835
+    ],
+    "boundary_mm": 8.870390014702726e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.602315264288336,
+    "centroid_delta_mm": 1.1016288791816861e-08,
+    "volume_mm3": 1091034.0078253336,
+    "adaptive_delta_mm3": 2.086162567138672e-07
+  },
+  "Open914-GAHeadL": {
+    "faces": 501,
+    "edges": [
+      1493,
+      1493
+    ],
+    "boundary_mm": 1.0043074347882597e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.12252792390063405,
+    "centroid_delta_mm": 9.254636107047285e-09,
+    "volume_mm3": 2372766.4551557726,
+    "adaptive_delta_mm3": 0.0002760598435997963
+  },
+  "Open914-GAHeadR": {
+    "faces": 501,
+    "edges": [
+      1493,
+      1493
+    ],
+    "boundary_mm": 1.0043074347882597e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.12252792483195662,
+    "centroid_delta_mm": 9.254618444198004e-09,
+    "volume_mm3": 2372766.4551557726,
+    "adaptive_delta_mm3": 0.0002760589122772217
+  },
+  "Open914-GAMain1": {
+    "faces": 17,
+    "edges": [
+      46,
+      46
+    ],
+    "boundary_mm": 1.1422468705826232e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.4537429803312989,
+    "centroid_delta_mm": 1.3357003098878063e-08,
+    "volume_mm3": 27082.872969709686,
+    "adaptive_delta_mm3": 8.189366781152785e-06
+  },
+  "Open914-GAMain2A": {
+    "faces": 14,
+    "edges": [
+      36,
+      36
+    ],
+    "boundary_mm": 8.538630814030238e-12,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.2104981816610234,
+    "centroid_delta_mm": 2.53836309446696e-08,
+    "volume_mm3": 11679.716672575269,
+    "adaptive_delta_mm3": 1.4425146218854934e-05
+  },
+  "Open914-GAMain2B": {
+    "faces": 14,
+    "edges": [
+      36,
+      36
+    ],
+    "boundary_mm": 8.538630814506724e-12,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.21245881297727465,
+    "centroid_delta_mm": 2.5403124888237142e-08,
+    "volume_mm3": 11679.716672486964,
+    "adaptive_delta_mm3": 1.4434792319661938e-05
+  },
+  "Open914-GAMain3": {
+    "faces": 13,
+    "edges": [
+      40,
+      40
+    ],
+    "boundary_mm": 9.094971513834918e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.45230478639132343,
+    "centroid_delta_mm": 1.806036226568949e-08,
+    "volume_mm3": 21343.83412960048,
+    "adaptive_delta_mm3": 9.966104698833078e-06
+  },
+  "Open914-GAMain4": {
+    "faces": 13,
+    "edges": [
+      40,
+      40
+    ],
+    "boundary_mm": 9.936256064420218e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.23281169729307294,
+    "centroid_delta_mm": 2.205904023036216e-08,
+    "volume_mm3": 9856.391128631116,
+    "adaptive_delta_mm3": 7.120166628737934e-06
+  },
+  "Open914-GAPistonLA": {
+    "faces": 42,
+    "edges": [
+      112,
+      110
+    ],
+    "boundary_mm": 5.3082516878514806e-11,
+    "face_probes": 24,
+    "volume_delta_mm3": 2.399108446436003,
+    "centroid_delta_mm": 1.6245653885416603e-08,
+    "volume_mm3": 144972.9399107564,
+    "adaptive_delta_mm3": 5.7109573390334845e-05
+  },
+  "Open914-GAPistonLF": {
+    "faces": 42,
+    "edges": [
+      112,
+      110
+    ],
+    "boundary_mm": 5.3082516878514806e-11,
+    "face_probes": 24,
+    "volume_delta_mm3": 2.3991084464651067,
+    "centroid_delta_mm": 1.6245669776646924e-08,
+    "volume_mm3": 144972.93991075634,
+    "adaptive_delta_mm3": 5.7109660701826215e-05
+  },
+  "Open914-GAPistonRA": {
+    "faces": 42,
+    "edges": [
+      112,
+      110
+    ],
+    "boundary_mm": 5.307190337721374e-11,
+    "face_probes": 24,
+    "volume_delta_mm3": 2.3991084464942105,
+    "centroid_delta_mm": 1.6245645750628026e-08,
+    "volume_mm3": 144972.9399107564,
+    "adaptive_delta_mm3": 5.71096024941653e-05
+  },
+  "Open914-GAPistonRF": {
+    "faces": 42,
+    "edges": [
+      112,
+      110
+    ],
+    "boundary_mm": 5.3082516878514806e-11,
+    "face_probes": 24,
+    "volume_delta_mm3": 2.3991084464942105,
+    "centroid_delta_mm": 1.624565312872174e-08,
+    "volume_mm3": 144972.93991075634,
+    "adaptive_delta_mm3": 5.71096024941653e-05
+  },
+  "Open914-GARodLA": {
+    "faces": 52,
+    "edges": [
+      159,
+      159
+    ],
+    "boundary_mm": 2.4136378488885526e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.17505982271541143,
+    "centroid_delta_mm": 2.7468560978700634e-09,
+    "volume_mm3": 54564.59207011987,
+    "adaptive_delta_mm3": 2.5341796572320163e-06
+  },
+  "Open914-GARodLF": {
+    "faces": 52,
+    "edges": [
+      159,
+      159
+    ],
+    "boundary_mm": 2.413942622731308e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.17505982275906717,
+    "centroid_delta_mm": 2.7468815270850336e-09,
+    "volume_mm3": 54564.59207011987,
+    "adaptive_delta_mm3": 2.534128725528717e-06
+  },
+  "Open914-GARodRA": {
+    "faces": 52,
+    "edges": [
+      159,
+      159
+    ],
+    "boundary_mm": 2.4136378488885526e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.17505982271541143,
+    "centroid_delta_mm": 2.7468560978700634e-09,
+    "volume_mm3": 54564.59207011987,
+    "adaptive_delta_mm3": 2.5341796572320163e-06
+  },
+  "Open914-GARodRF": {
+    "faces": 52,
+    "edges": [
+      159,
+      159
+    ],
+    "boundary_mm": 2.413942622731308e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.17505982275906717,
+    "centroid_delta_mm": 2.7468815270850336e-09,
+    "volume_mm3": 54564.59207011987,
+    "adaptive_delta_mm3": 2.534128725528717e-06
+  }
+}

@@ -1,0 +1,816 @@
+{
+  "ShiftScrew1": [
+    "M8 x 15 gearshift flange screw 1",
+    "P274-40",
+    "#d1b388",
+    [
+      0.0,
+      0.0,
+      115.0
+    ],
+    "Gearshift"
+  ],
+  "ShiftRing1": [
+    "B8 lock washer 1",
+    "P274-44",
+    "#b6bfc1",
+    [
+      0.0,
+      0.0,
+      86.0
+    ],
+    "Gearshift"
+  ],
+  "ShiftScrew2": [
+    "M8 x 15 gearshift flange screw 2",
+    "P274-40",
+    "#d1b388",
+    [
+      0.0,
+      0.0,
+      115.0
+    ],
+    "Gearshift"
+  ],
+  "ShiftRing2": [
+    "B8 lock washer 2",
+    "P274-44",
+    "#b6bfc1",
+    [
+      0.0,
+      0.0,
+      86.0
+    ],
+    "Gearshift"
+  ],
+  "ShiftScrew3": [
+    "M8 x 15 gearshift flange screw 3",
+    "P274-40",
+    "#d1b388",
+    [
+      0.0,
+      0.0,
+      115.0
+    ],
+    "Gearshift"
+  ],
+  "ShiftRing3": [
+    "B8 lock washer 3",
+    "P274-44",
+    "#b6bfc1",
+    [
+      0.0,
+      0.0,
+      86.0
+    ],
+    "Gearshift"
+  ],
+  "ClutchTube": [
+    "Clutch cable conduit in tunnel",
+    "P291-14",
+    "#b6bfc1",
+    [
+      -0.0,
+      -0.0,
+      -100.0
+    ],
+    "Gearshift"
+  ],
+  "ThrottleTube": [
+    "Throttle cable conduit in tunnel",
+    "P291-14",
+    "#b6bfc1",
+    [
+      -0.0,
+      -0.0,
+      -100.0
+    ],
+    "Gearshift"
+  ],
+  "TubeSupport1": [
+    "Pierced conduit stay 1",
+    "P291-14",
+    "#89a5b1",
+    [
+      -0.0,
+      -0.0,
+      -145.0
+    ],
+    "Gearshift"
+  ],
+  "TubeSupport2": [
+    "Pierced conduit stay 2",
+    "P291-14",
+    "#89a5b1",
+    [
+      -0.0,
+      -0.0,
+      -145.0
+    ],
+    "Gearshift"
+  ],
+  "TubeSupport3": [
+    "Pierced conduit stay 3",
+    "P291-14",
+    "#89a5b1",
+    [
+      -0.0,
+      -0.0,
+      -145.0
+    ],
+    "Gearshift"
+  ],
+  "SelectorRod": [
+    "Forward selector tube in tunnel",
+    "P274-52",
+    "#767b7a",
+    [
+      -0.0,
+      -0.0,
+      -124.0
+    ],
+    "Gearshift"
+  ],
+  "SelectorFork": [
+    "Offset selector clevis",
+    "P274-18",
+    "#89a5b1",
+    [
+      -0.0,
+      -66.0,
+      -0.0
+    ],
+    "Gearshift"
+  ],
+  "ShiftPivot": [
+    "Shift foot spacer sleeve",
+    "P274-17",
+    "#d1b388",
+    [
+      0.0,
+      73.0,
+      0.0
+    ],
+    "Gearshift"
+  ],
+  "C03": [
+    "Center tunnel with three-point shift mounting",
+    "P291-14",
+    "#546e78",
+    [
+      -0.0,
+      -0.0,
+      -118.0
+    ],
+    "Center structure"
+  ],
+  "ShiftDoubler": [
+    "Under-tunnel reinforcement with fastener bosses",
+    "P291-14",
+    "#89a5b1",
+    [
+      -0.0,
+      -0.0,
+      -66.0
+    ],
+    "Gearshift"
+  ],
+  "ShiftHousing": [
+    "Drawn shift tower with rolled collar",
+    "P274-02",
+    "#b6bfc1",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Gearshift"
+  ],
+  "LeverGuide": [
+    "Shift lever guide bushing",
+    "P274-15",
+    "#464649",
+    [
+      -0.0,
+      -0.0,
+      -35.0
+    ],
+    "Gearshift"
+  ],
+  "GearLever": [
+    "Side-shift lever with cross-bored foot",
+    "P274-16",
+    "#202124",
+    [
+      82.0,
+      0.0,
+      0.0
+    ],
+    "Gearshift"
+  ],
+  "ShiftGaiter": [
+    "Hollow molded gear lever bellows",
+    "P274-35",
+    "#2c2d30",
+    [
+      0.0,
+      0.0,
+      120.0
+    ],
+    "Gearshift"
+  ],
+  "ShiftKnob": [
+    "Five-speed knob with recessed dog-leg gate",
+    "P274-38",
+    "#202124",
+    [
+      0.0,
+      0.0,
+      155.0
+    ],
+    "Gearshift"
+  ],
+  "ToeBoard": [
+    "Driver pedal board with countersinks and arm slots",
+    "P339-11",
+    "#393637",
+    [
+      80.0,
+      0.0,
+      0.0
+    ],
+    "Footboards"
+  ],
+  "PedalEdge1": [
+    "Rubber pedal slot edge 1",
+    "P339-11",
+    "#202124",
+    [
+      118.0,
+      0.0,
+      0.0
+    ],
+    "Footboards"
+  ],
+  "PedalEdge2": [
+    "Rubber pedal slot edge 2",
+    "P339-11",
+    "#202124",
+    [
+      118.0,
+      0.0,
+      0.0
+    ],
+    "Footboards"
+  ],
+  "ClutchStop": [
+    "Slotted clutch pedal travel stop",
+    "P339-12",
+    "#464649",
+    [
+      116.0,
+      0.0,
+      0.0
+    ],
+    "Footboards"
+  ],
+  "FootBlock": [
+    "Passenger foot support insert",
+    "P339-43",
+    "#484647",
+    [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "Footboards"
+  ],
+  "PedalCradle": [
+    "Bent bearing bracket with two bored webs",
+    "P282-24",
+    "#89a5b1",
+    [
+      -0.0,
+      -0.0,
+      -105.0
+    ],
+    "Pedal cluster"
+  ],
+  "PedalShaft": [
+    "Clutch cross shaft",
+    "P282-54",
+    "#b6bfc1",
+    [
+      -0.0,
+      -124.0,
+      -0.0
+    ],
+    "Pedal cluster"
+  ],
+  "CradleBush1": [
+    "Outer cross-shaft bushing 1",
+    "P282-53",
+    "#d1b388",
+    [
+      -0.0,
+      -80.0,
+      -0.0
+    ],
+    "Pedal cluster"
+  ],
+  "CradleBush2": [
+    "Outer cross-shaft bushing 2",
+    "P282-53",
+    "#d1b388",
+    [
+      0.0,
+      80.0,
+      0.0
+    ],
+    "Pedal cluster"
+  ],
+  "ClutchHead": [
+    "Upper clutch pedal and adjustable shoe",
+    "P282-61",
+    "#89a5b1",
+    [
+      96.0,
+      0.0,
+      0.0
+    ],
+    "Pedal cluster"
+  ],
+  "ClutchArm": [
+    "Clutch pedal arm and pivot boss",
+    "P282-56",
+    "#415c69",
+    [
+      72.0,
+      0.0,
+      0.0
+    ],
+    "Pedal cluster"
+  ],
+  "ClutchPad": [
+    "Chevron tread sleeve for clutch",
+    "P283-02",
+    "#2c2d30",
+    [
+      135.0,
+      0.0,
+      0.0
+    ],
+    "Pedal cluster"
+  ],
+  "BrakeSleeve": [
+    "Brake pedal bushing",
+    "P283-04",
+    "#d1b388",
+    [
+      0.0,
+      88.0,
+      0.0
+    ],
+    "Pedal cluster"
+  ],
+  "BrakeArm": [
+    "Brake pedal arm and pivot boss",
+    "P283-03",
+    "#415c69",
+    [
+      72.0,
+      0.0,
+      0.0
+    ],
+    "Pedal cluster"
+  ],
+  "BrakePad": [
+    "Chevron tread sleeve for brake",
+    "P283-02",
+    "#2c2d30",
+    [
+      135.0,
+      0.0,
+      0.0
+    ],
+    "Pedal cluster"
+  ],
+  "GasPedal": [
+    "Accelerator with longitudinal tread and hinge eye",
+    "P281-05",
+    "#2c2d30",
+    [
+      114.0,
+      0.0,
+      0.0
+    ],
+    "Pedal cluster"
+  ],
+  "GasFoot": [
+    "Accelerator pivot support",
+    "P281-05",
+    "#b6bfc1",
+    [
+      -0.0,
+      -0.0,
+      -68.0
+    ],
+    "Pedal cluster"
+  ],
+  "GasPin": [
+    "Accelerator hinge spindle",
+    "P281-05",
+    "#d1b388",
+    [
+      0.0,
+      80.0,
+      0.0
+    ],
+    "Pedal cluster"
+  ],
+  "ThrottleLink": [
+    "Accelerator push rod",
+    "P281-32",
+    "#d1b388",
+    [
+      -90.0,
+      -0.0,
+      -0.0
+    ],
+    "Pedal cluster"
+  ],
+  "InnerLowerL": [
+    "Tilt frame inner runner L",
+    "P354-14",
+    "#5b6369",
+    [
+      -0.0,
+      0.0,
+      -86.0
+    ],
+    "Seat runners"
+  ],
+  "InnerSliderL": [
+    "Upper seat rail, inner runner L",
+    "P353-62",
+    "#879399",
+    [
+      0.0,
+      -0.0,
+      87.0
+    ],
+    "Seat runners"
+  ],
+  "OuterLowerL": [
+    "Tilt frame outer runner L",
+    "P354-14",
+    "#5b6369",
+    [
+      -0.0,
+      0.0,
+      -86.0
+    ],
+    "Seat runners"
+  ],
+  "OuterSliderL": [
+    "Upper seat rail, outer runner L",
+    "P353-61",
+    "#879399",
+    [
+      0.0,
+      -0.0,
+      87.0
+    ],
+    "Seat runners"
+  ],
+  "SeatTie1L": [
+    "Seat frame transverse tie 1 L",
+    "P354-14",
+    "#415c69",
+    [
+      -0.0,
+      0.0,
+      -61.0
+    ],
+    "Seat runners"
+  ],
+  "SeatTie2L": [
+    "Seat frame transverse tie 2 L",
+    "P354-14",
+    "#415c69",
+    [
+      -0.0,
+      0.0,
+      -61.0
+    ],
+    "Seat runners"
+  ],
+  "HeightSectorL": [
+    "Notched seat height sector L",
+    "P354-35",
+    "#89a5b1",
+    [
+      0.0,
+      -72.0,
+      0.0
+    ],
+    "Seat runners"
+  ],
+  "SeatLatchL": [
+    "Seat adjuster actuating shaft L",
+    "P355-46",
+    "#b6bfc1",
+    [
+      0.0,
+      -103.0,
+      0.0
+    ],
+    "Seat runners"
+  ],
+  "SeatGripL": [
+    "Seat adjuster grip L",
+    "P355-56",
+    "#202124",
+    [
+      -92.0,
+      0.0,
+      -0.0
+    ],
+    "Seat runners"
+  ],
+  "InnerLowerR": [
+    "Tilt frame inner runner R",
+    "P354-24",
+    "#5b6369",
+    [
+      -0.0,
+      -0.0,
+      -86.0
+    ],
+    "Seat runners"
+  ],
+  "InnerSliderR": [
+    "Upper seat rail, inner runner R",
+    "P353-61",
+    "#879399",
+    [
+      0.0,
+      0.0,
+      87.0
+    ],
+    "Seat runners"
+  ],
+  "OuterLowerR": [
+    "Tilt frame outer runner R",
+    "P354-24",
+    "#5b6369",
+    [
+      -0.0,
+      -0.0,
+      -86.0
+    ],
+    "Seat runners"
+  ],
+  "OuterSliderR": [
+    "Upper seat rail, outer runner R",
+    "P353-62",
+    "#879399",
+    [
+      0.0,
+      0.0,
+      87.0
+    ],
+    "Seat runners"
+  ],
+  "SeatTie1R": [
+    "Seat frame transverse tie 1 R",
+    "P354-24",
+    "#415c69",
+    [
+      -0.0,
+      -0.0,
+      -61.0
+    ],
+    "Seat runners"
+  ],
+  "SeatTie2R": [
+    "Seat frame transverse tie 2 R",
+    "P354-24",
+    "#415c69",
+    [
+      -0.0,
+      -0.0,
+      -61.0
+    ],
+    "Seat runners"
+  ],
+  "HeightSectorR": [
+    "Notched seat height sector R",
+    "P354-35",
+    "#89a5b1",
+    [
+      0.0,
+      72.0,
+      0.0
+    ],
+    "Seat runners"
+  ],
+  "SeatLatchR": [
+    "Seat adjuster actuating shaft R",
+    "P355-51",
+    "#b6bfc1",
+    [
+      0.0,
+      103.0,
+      0.0
+    ],
+    "Seat runners"
+  ],
+  "SeatGripR": [
+    "Seat adjuster grip R",
+    "P355-56",
+    "#202124",
+    [
+      -92.0,
+      -0.0,
+      -0.0
+    ],
+    "Seat runners"
+  ],
+  "ParkLever": [
+    "Late parking brake lever",
+    "P277-10",
+    "#202124",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Parking brake"
+  ],
+  "ParkGrip": [
+    "Molded handbrake grip",
+    "P277-29",
+    "#2c2d30",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Parking brake"
+  ],
+  "ParkButton": [
+    "Thumb release button",
+    "P277-28",
+    "#b6bfc1",
+    [
+      -126.0,
+      -0.0,
+      -0.0
+    ],
+    "Parking brake"
+  ],
+  "ParkRod": [
+    "Release pushrod, straight section",
+    "P277-13",
+    "#d1b388",
+    [
+      -65.0,
+      -0.0,
+      -0.0
+    ],
+    "Parking brake"
+  ],
+  "ParkBushOut": [
+    "Parking brake pivot bush Out",
+    "P277-24",
+    "#d1b388",
+    [
+      -0.0,
+      -55.0,
+      -0.0
+    ],
+    "Parking brake"
+  ],
+  "ParkBushIn": [
+    "Parking brake pivot bush In",
+    "P277-24",
+    "#d1b388",
+    [
+      0.0,
+      55.0,
+      0.0
+    ],
+    "Parking brake"
+  ],
+  "ParkSector": [
+    "Parking brake locking segment",
+    "P277-31",
+    "#89a5b1",
+    [
+      -0.0,
+      -0.0,
+      -72.0
+    ],
+    "Parking brake"
+  ],
+  "ParkPin": [
+    "Pivot on inner longitudinal",
+    "P277-07",
+    "#b6bfc1",
+    [
+      -0.0,
+      -60.0,
+      -0.0
+    ],
+    "Parking brake"
+  ],
+  "G33L": [
+    "Tapered window crank L",
+    "P329-19",
+    "#202124",
+    [
+      -0.0,
+      92.0,
+      -0.0
+    ],
+    "Glass and seals"
+  ],
+  "G34L": [
+    "Black crank rosette L",
+    "P329-23",
+    "#2c2d30",
+    [
+      -0.0,
+      42.0,
+      -0.0
+    ],
+    "Glass and seals"
+  ],
+  "WinderKnobL": [
+    "Window crank spinner and pin L",
+    "P329-19",
+    "#2c2d30",
+    [
+      -0.0,
+      135.0,
+      -0.0
+    ],
+    "Door furniture"
+  ],
+  "WinderScrewL": [
+    "Countersunk crank retaining screw L",
+    "P329-21",
+    "#b6bfc1",
+    [
+      -0.0,
+      162.0,
+      -0.0
+    ],
+    "Door furniture"
+  ],
+  "G33R": [
+    "Tapered window crank R",
+    "P329-19",
+    "#202124",
+    [
+      -0.0,
+      -92.0,
+      -0.0
+    ],
+    "Glass and seals"
+  ],
+  "G34R": [
+    "Black crank rosette R",
+    "P329-23",
+    "#2c2d30",
+    [
+      -0.0,
+      -42.0,
+      -0.0
+    ],
+    "Glass and seals"
+  ],
+  "WinderKnobR": [
+    "Window crank spinner and pin R",
+    "P329-19",
+    "#2c2d30",
+    [
+      -0.0,
+      -135.0,
+      -0.0
+    ],
+    "Door furniture"
+  ],
+  "WinderScrewR": [
+    "Countersunk crank retaining screw R",
+    "P329-21",
+    "#b6bfc1",
+    [
+      -0.0,
+      -162.0,
+      -0.0
+    ],
+    "Door furniture"
+  ]
+}

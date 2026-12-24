@@ -27,13 +27,15 @@ for k,d in [('Tach',115),('Combi',100),('Speed',100)]:
     cases[k]=dict(case_od_mm=d,center_y_mm=round(b.Center.y,3),center_z_mm=round(b.Center.z,3))
 # Conservative 360-degree check. Revolve the entire crank's bounding box
 # about the installed G27 axis. This cylinder contains every crank position,
-# even at the handle knob. Compare it with all 87 cabin components.
+# even at the handle knob. Compare it with all 89 cabin components.
 sweeps={}
 for side in 'LR':
     spindle=car['G27'+side].Shape.optimalBoundingBox(False)
     x,z=spindle.Center.x,spindle.Center.z
     assert abs(x-313)<.01 and abs(z-485)<.01
     b=car['G33'+side].Shape.optimalBoundingBox(False)
+    for part in ('WinderKnob','WinderScrew'):
+        b.add(car[part+side].Shape.optimalBoundingBox(False))
     radius=max(math.hypot(a-x,c-z) for a in (b.XMin,b.XMax) for c in (b.ZMin,b.ZMax))
     sweep=Part.makeCylinder(radius,b.YLength,V(x,b.YMin,z),Y)
     nearest=(1e6,'')

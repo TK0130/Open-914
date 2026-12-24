@@ -97,12 +97,39 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P256-26 | 411 698 471 A | [BoreSealInR Inboard piston seal R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
 | P258-06 | 914 352 401 10 | [Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification.](../cad/discs/README.md) | Study |
 | P258-07 | 900 013 037 02 | [Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope.](../cad/discs/Retainer.step) | Study |
+| P274-02 | 914 424 019 02 | [ShiftHousing. Drawn shift tower with rolled collar. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-15 | 901 424 132 00 | [LeverGuide. Shift lever guide bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-16 | 914 424 016 02 | [GearLever. Side-shift lever with cross-bored foot. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-17 | 914 424 169 01 | [ShiftPivot. Shift foot spacer sleeve. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-18 | 914 424 171 01 | [SelectorFork. Offset selector clevis. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-35 | 914 424 901 00 | [ShiftGaiter. Hollow molded gear lever bellows. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-38 | 901 424 014 00 | [ShiftKnob. Five-speed knob with recessed dog-leg gate. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-40 | 900 075 078 02 | [ShiftScrew1 / ShiftScrew2 / ShiftScrew3. M8 x 15 gearshift flange screw 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-44 | 900 027 015 02 | [ShiftRing1 / ShiftRing2 / ShiftRing3. B8 lock washer 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-52 | 914 424 065 00 | [SelectorRod. Forward selector tube in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-07 | 914 424 053 01 | [ParkPin. Pivot on inner longitudinal. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-10 | 914 424 056 02 | [ParkLever. Late parking brake lever. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-13 | 914 424 255 02 | [ParkRod. Release pushrod, straight section. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-24 | 914 424 247 00 | [ParkBushOut / ParkBushIn. Parking brake pivot bush Out. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-28 | 901 424 523 01 | [ParkButton. Thumb release button. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-29 | 901 424 521 01 | [ParkGrip. Molded handbrake grip. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-31 | 914 424 541 00 | [ParkSector. Parking brake locking segment. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P281-05 | 901 423 010 01 | [GasPedal / GasFoot / GasPin. Accelerator with longitudinal tread and hinge eye. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P281-32 | 914 423 227 01 | [ThrottleLink. Accelerator push rod. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-24 | 911 423 065 02 | [PedalCradle. Bent bearing bracket with two bored webs. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-53 | 911 423 341 01 | [CradleBush1 / CradleBush2. Outer cross-shaft bushing 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-54 | 901 423 320 01 | [PedalShaft. Clutch cross shaft. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-56 | 901 423 312 00 | [ClutchArm. Clutch pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-61 | 914 423 034 00 | [ClutchHead. Upper clutch pedal and adjustable shoe. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P283-02 | 914 423 210 00 | [ClutchPad / BrakePad. Chevron tread sleeve for clutch. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P283-03 | 901 423 053 02 | [BrakeArm. Brake pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P283-04 | 911 423 542 00 | [BrakeSleeve. Brake pedal bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P291-03 | 914 501 937 11 | [C01 Front cabin pan · PP344  /  C02 Rear cabin pan · PP345](../cad/center.step) | Study |
 | P291-04 | 914 501 938 11 | [F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location.](../cad/axle/FrontAxle.step) | Study |
 | P291-06 | 914 501 059 00 | [F10L Cross-tube seat insert L · 801-05/3, interface proxy  /  F10R Cross-tube seat insert R · 801-05/3, interface proxy](../cad/front.step) | Study |
 | P291-10 | 914 501 057 00 | [F08L A-arm front reinforcement L · RD PP337A, simplified bosses  /  F08R A-arm front reinforcement R · RD PP337A, simplified bosses](../cad/front.step) | Study |
 | P291-13 | 914 501 531 10 | [F12 Front towing lug · PP337D two apertures](../cad/front.step) | Study |
-| P291-14 | 914 501 062 13 | [C03 Center tunnel · PET 801-05 / 6](../cad/center.step) | Study |
+| P291-14 | 914 501 062 13 | [ClutchTube / ThrottleTube / TubeSupport1 / TubeSupport2 / TubeSupport3 / C03 / ShiftDoubler. Clutch cable conduit in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P291-16 | 914 501 109 10 | [C04 Seat crossmember · PP355](../cad/center.step) | Study |
 | P291-40 | 914 501 164 10 | [F09L Cross-tube mounting saddle L · PP335C form, right ID unresolved](../cad/front.step) | Study |
 | P291-43 |  | [F09R Cross-tube mounting saddle R · PP335C form, right ID unresolved](../cad/front.step) | Study |
@@ -199,8 +226,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P321-38 | 914 512 263 11 | [Human reviewed CAD per project owner. Printables model 827644. Physical fit and catalog match unconfirmed.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
 | P324-06 | 914 531 167 10 | [E03L Door skin with folded hems L · 804-00/1, skin region  /  E04L Pierced inner door pressing L · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
 | P324-08 | 914 531 168 10 | [E03R Door skin with folded hems R · 804-00/1, skin region  /  E04R Pierced inner door pressing R · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
-| P324-43 | 411 837 071 | [ReleaseCupL / ReleaseLeverL / ReleaseLockL. Recess for inside release L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
-| P324-44 | 411 837 072 | [ReleaseCupR / ReleaseLeverR / ReleaseLockR. Recess for inside release R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P324-43 | 411 837 071 | [ReleaseCupL / ReleaseLeverL / ReleaseLockL / ReleasePivotL. Recess for inside release L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P324-44 | 411 837 072 | [ReleaseCupR / ReleaseLeverR / ReleaseLockR / ReleasePivotR. Recess for inside release R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P325-61 | 914 531 813 11 | [G36L Outer door perimeter seal L · 804-00/33](../cad/glazing.step) | Study |
 | P326-02 | 914 531 814 11 | [G36R Outer door perimeter seal R · 804-00/33](../cad/glazing.step) | Study |
 | P326-04 | 914 531 821 10 | [G35L Inner door seal L · 804-00/34](../cad/glazing.step) | Study |
@@ -215,8 +242,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P329-13 | 914 531 958 10 | [G18L Outer scraper retainer L · 804-05/6](../cad/glazing.step) | Study |
 | P329-14 | 914 531 959 10 | [G18R Outer scraper retainer R · 804-05/6](../cad/glazing.step) | Study |
 | P329-15 | 914 531 939 10 | [G20L Inner belt felt L · 804-05/7  /  G20R Inner belt felt R · 804-05/7](../cad/glazing.step) | Study |
-| P329-19 | 321 837 581 | [G33L Window crank L · 804-05/10  /  G33R Window crank R · 804-05/10](../cad/regulators.step) | Study |
-| P329-23 | 111 837 595 | [G34L Crank escutcheon L · 804-05/12  /  G34R Crank escutcheon R · 804-05/12](../cad/regulators.step) | Study |
+| P329-19 | 321 837 581 | [G33L / WinderKnobL / G33R / WinderKnobR. Tapered window crank L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P329-21 | N 014 216 1 | [WinderScrewL / WinderScrewR. Countersunk crank retaining screw L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P329-23 | 111 837 595 | [G34L / G34R. Black crank rosette L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P331-46 | 914 542 013 11 | [G14L Divider guide L · 804-10/15](../cad/glazing.step) | Study |
 | P331-48 | 914 542 014 11 | [G14R Divider guide R · 804-10/15](../cad/glazing.step) | Study |
 | P331-50 | 914 542 029 12 | [G16L Rear guide L · 804-10/16](../cad/glazing.step) | Study |
@@ -241,6 +269,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P335-16 | 914 542 326 10 | [G12R Triangle setting rubber R · 805-00/17](../cad/glazing.step) | Study |
 | P335-17 | 914 542 039 12 | [G11L Raised door window L · 805-00/18, late clear pane  /  G32L Glass clamp and sash rail L · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
 | P335-25 | 914 542 040 12 | [G11R Raised door window R · 805-00/18, late clear pane  /  G32R Glass clamp and sash rail R · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
+| P339-11 | 914 551 061 10 | [ToeBoard / PedalEdge1 / PedalEdge2. Driver pedal board with countersinks and arm slots. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P339-12 | 914 551 067 00 | [ClutchStop. Slotted clutch pedal travel stop. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P339-43 | 914 551 429 10 | [FootBlock. Passenger foot support insert. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P342-15 | 914 555 283 10 | [DoorBoardL / DoorSkinL / DoorRailL. Pierced door card backing L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P342-31 | 914 555 284 10 | [DoorBoardR / DoorSkinR / DoorRailR. Pierced door card backing R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P342-51 | 914 555 021 11 | [MapBinL. Tapered storage box L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
@@ -251,8 +282,14 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P350-23 | 914 521 382 10 | [Continuous fiberglass shell, five foam pieces and five cover panels. Scan-based trim and inferred shell. Seat rails and warning contact omitted.](../cad/fitments/Bucket.step) | Study |
 | P351-34 | 914 521 381 12 | [Eleven-piece passenger seat based on the driver study. Confirm trim, dimensions and application.](../cad/fitments/Bucket.step) | Study |
 | P352-47 | 914 521 333 12 | [Removable seat cushion with separate foam and wrapped upholstery. Warning contact omitted.](../cad/fitments/Bucket.step) | Study |
-| P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
-| P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
+| P353-61 | 914 521 030 10 | [OuterSliderL / InnerSliderR. Upper seat rail, outer runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P353-62 | 914 521 029 10 | [InnerSliderL / OuterSliderR. Upper seat rail, inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P354-14 | 914 521 031 11 | [InnerLowerL / OuterLowerL / SeatTie1L / SeatTie2L. Tilt frame inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P354-24 | 914 521 074 11 | [InnerLowerR / OuterLowerR / SeatTie1R / SeatTie2R. Tilt frame inner runner R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P354-35 | 914 521 217 10 | [HeightSectorL / HeightSectorR. Notched seat height sector L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P355-46 | 914 521 287 10 | [SeatLatchL. Seat adjuster actuating shaft L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P355-51 | 914 521 206 10 | [SeatLatchR. Seat adjuster actuating shaft R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P355-56 | 914 521 249 10 | [SeatGripL / SeatGripR. Seat adjuster grip L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P358-11 | 914 552 042 11 | [DashFacing / DashBead / BeltLamp. Switch and heater fascia with column cutout. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P358-12 | 914 552 089 12 | [GloveFace. Glove compartment facing. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P358-25 | 914 552 444 10 | [RadioBlank. Removable radio delete plate. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |

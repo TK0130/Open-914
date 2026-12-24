@@ -98,6 +98,11 @@ shapes.update(axle)
 seams=load_doc(cad/'seams/Seams.FCStd')
 assert set(seams)==seam_keys <= set(shapes)
 shapes.update(seams)
+controls_info=data(cad/'controls/parts.json')
+controls=load_doc(cad/'controls/Controls.FCStd')
+shared=set(controls)&set(shapes)
+assert set(controls)==set(controls_info) and shared=={'C03','G33L','G33R','G34L','G34R'}
+shapes.update(controls)
 
 for r in data(vehicle/'check.json')['parts']:
     k=r['key'];c,d=colors[k]
@@ -108,6 +113,7 @@ for r in data(vehicle/'check.json')['parts']:
     if k in tail_info:label,row,c,d=tail_info[k]
     if k in rocker_info:label,row,c,d=rocker_info[k]
     if k in axle_info:label,row,c,d,_=axle_info[k]
+    if k in shared:label,row,c,d,_=controls_info[k]
     if k in frame:label,row,c,d=frame[k]
     if k.startswith('L15'):label='Domed amber turn signal lens '+k[-1]
     add(k,label,bodygroup(r),shapes[k],row,c,d)
@@ -150,17 +156,20 @@ for s,letter in [(-1,'L'),(1,'R')]:
             add(k+code+letter,label+' '+code+letter,'Road wheels',wheel(rim[k],front,s,40),row,col,[0,s*(535+spread),0])
     for k,(label,row,col,delta) in seat_info.items():
         if not k.startswith('SeatBase') and s>0:row='P351-34'
-        add(k+letter,label+' '+letter,'Seats',at(seat[k],563,364*s,187),row,col,delta)
+        add(k+letter,label+' '+letter,'Seats',at(seat[k],598,337.5*s,146),row,col,delta)
 assert len(items)==511
 for k,(label,row,col,offset,group) in axle_info.items():
     if k!='F01':add(k,label,group,shapes[k],row,col,offset)
 assert len(items)==656
 cabin_info=data(cad/'cabin/parts.json')
 cabin=load_doc(cad/'cabin/Cabin.FCStd')
-assert set(cabin)==set(cabin_info) and len(cabin)==87
+assert set(cabin)==set(cabin_info) and len(cabin)==89
 for k,(label,row,col,offset,group) in cabin_info.items():
     add(k,label,group,cabin[k],row,col,offset)
-assert len(items)==743
+assert len(items)==745
+for k,(label,row,col,offset,group) in controls_info.items():
+    if k not in shared:add(k,label,group,controls[k],row,col,offset)
+assert len(items)==814
 for s,letter in [(-1,'L'),(1,'R')]:
     for part in ['Seal38','Seal40']:
         for name,b in bearing_set(part):

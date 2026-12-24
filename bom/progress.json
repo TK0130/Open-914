@@ -675,14 +675,14 @@
     "note": "Removable seat cushion with separate foam and wrapped upholstery. Warning contact omitted."
   },
   "P353-61": {
-    "state": "Listed externally",
-    "path": "Stock parts/Mechanical/Interior/Seats/Driver Seat/readme.md",
-    "note": "Left rail in the seat assembly. Listing references this number. No released solid in this checkout."
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "OuterSliderL / InnerSliderR. Upper seat rail, outer runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
   },
   "P353-62": {
-    "state": "Listed externally",
-    "path": "Stock parts/Mechanical/Interior/Seats/Driver Seat/readme.md",
-    "note": "Right rail in the seat assembly. Listing references this number. No released solid in this checkout."
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "InnerSliderL / OuterSliderR. Upper seat rail, inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
   },
   "P364-63": {
     "state": "Study",
@@ -997,7 +997,7 @@
   "P324-43": {
     "state": "Study",
     "path": "cad/cabin/Cabin.step",
-    "note": "ReleaseCupL / ReleaseLeverL / ReleaseLockL. Recess for inside release L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+    "note": "ReleaseCupL / ReleaseLeverL / ReleaseLockL / ReleasePivotL. Recess for inside release L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
   },
   "P342-51": {
     "state": "Study",
@@ -1022,7 +1022,7 @@
   "P324-44": {
     "state": "Study",
     "path": "cad/cabin/Cabin.step",
-    "note": "ReleaseCupR / ReleaseLeverR / ReleaseLockR. Recess for inside release R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+    "note": "ReleaseCupR / ReleaseLeverR / ReleaseLockR / ReleasePivotR. Recess for inside release R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
   },
   "P343-20": {
     "state": "Study",
@@ -1033,5 +1033,205 @@
     "state": "Study",
     "path": "cad/cabin/Cabin.step",
     "note": "DoorPullR. Passenger pull and arm pad R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P274-02": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftHousing. Drawn shift tower with rolled collar. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-15": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "LeverGuide. Shift lever guide bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-16": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "GearLever. Side-shift lever with cross-bored foot. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-17": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftPivot. Shift foot spacer sleeve. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-18": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "SelectorFork. Offset selector clevis. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-35": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftGaiter. Hollow molded gear lever bellows. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-38": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftKnob. Five-speed knob with recessed dog-leg gate. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-40": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftScrew1 / ShiftScrew2 / ShiftScrew3. M8 x 15 gearshift flange screw 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-44": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftRing1 / ShiftRing2 / ShiftRing3. B8 lock washer 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-52": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "SelectorRod. Forward selector tube in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-07": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkPin. Pivot on inner longitudinal. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-10": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkLever. Late parking brake lever. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-13": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkRod. Release pushrod, straight section. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-24": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkBushOut / ParkBushIn. Parking brake pivot bush Out. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-28": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkButton. Thumb release button. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-29": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkGrip. Molded handbrake grip. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-31": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkSector. Parking brake locking segment. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P281-05": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "GasPedal / GasFoot / GasPin. Accelerator with longitudinal tread and hinge eye. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P281-32": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ThrottleLink. Accelerator push rod. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P282-24": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "PedalCradle. Bent bearing bracket with two bored webs. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P282-53": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "CradleBush1 / CradleBush2. Outer cross-shaft bushing 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P282-54": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "PedalShaft. Clutch cross shaft. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P282-56": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ClutchArm. Clutch pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P282-61": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ClutchHead. Upper clutch pedal and adjustable shoe. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P283-02": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ClutchPad / BrakePad. Chevron tread sleeve for clutch. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P283-03": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "BrakeArm. Brake pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P283-04": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "BrakeSleeve. Brake pedal bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P291-14": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ClutchTube / ThrottleTube / TubeSupport1 / TubeSupport2 / TubeSupport3 / C03 / ShiftDoubler. Clutch cable conduit in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P329-19": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "G33L / WinderKnobL / G33R / WinderKnobR. Tapered window crank L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P329-21": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "WinderScrewL / WinderScrewR. Countersunk crank retaining screw L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P329-23": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "G34L / G34R. Black crank rosette L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P339-11": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ToeBoard / PedalEdge1 / PedalEdge2. Driver pedal board with countersinks and arm slots. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P339-12": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ClutchStop. Slotted clutch pedal travel stop. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P339-43": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "FootBlock. Passenger foot support insert. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P354-14": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "InnerLowerL / OuterLowerL / SeatTie1L / SeatTie2L. Tilt frame inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P354-24": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "InnerLowerR / OuterLowerR / SeatTie1R / SeatTie2R. Tilt frame inner runner R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P354-35": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "HeightSectorL / HeightSectorR. Notched seat height sector L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P355-46": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "SeatLatchL. Seat adjuster actuating shaft L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P355-51": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "SeatLatchR. Seat adjuster actuating shaft R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P355-56": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "SeatGripL / SeatGripR. Seat adjuster grip L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
   }
 }

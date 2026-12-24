@@ -803,7 +803,7 @@
     "Door furniture"
   ],
   "ReleaseCupL": [
-    "Recess for inside release L",
+    "Tapered inner door release escutcheon L",
     "P324-43",
     "#202124",
     [
@@ -814,23 +814,34 @@
     "Door furniture"
   ],
   "ReleaseLeverL": [
-    "Folded interior release paddle L",
+    "Chrome inside door release L",
     "P324-43",
-    "#aeb4b4",
+    "#c8c8c5",
     [
       0.0,
-      -216.0,
+      -222.0,
       0.0
     ],
     "Door furniture"
   ],
   "ReleaseLockL": [
-    "Inside lock tab L",
+    "Fluted lower lock paddle L",
     "P324-43",
-    "#464649",
+    "#a9adab",
     [
       0.0,
-      -212.0,
+      -204.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "ReleasePivotL": [
+    "Door release pivot pin L",
+    "P324-43",
+    "#aeb4b4",
+    [
+      0.0,
+      -235.0,
       0.0
     ],
     "Door furniture"
@@ -902,7 +913,7 @@
     "Door furniture"
   ],
   "ReleaseCupR": [
-    "Recess for inside release R",
+    "Tapered inner door release escutcheon R",
     "P324-44",
     "#202124",
     [
@@ -913,23 +924,34 @@
     "Door furniture"
   ],
   "ReleaseLeverR": [
-    "Folded interior release paddle R",
+    "Chrome inside door release R",
     "P324-44",
-    "#aeb4b4",
+    "#c8c8c5",
     [
       0.0,
-      216.0,
+      222.0,
       0.0
     ],
     "Door furniture"
   ],
   "ReleaseLockR": [
-    "Inside lock tab R",
+    "Fluted lower lock paddle R",
     "P324-44",
-    "#464649",
+    "#a9adab",
     [
       0.0,
-      212.0,
+      204.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "ReleasePivotR": [
+    "Door release pivot pin R",
+    "P324-44",
+    "#aeb4b4",
+    [
+      0.0,
+      235.0,
       0.0
     ],
     "Door furniture"
@@ -946,7 +968,7 @@
     "Door furniture"
   ],
   "DoorPullR": [
-    "Passenger pull and arm pad R",
+    "Contoured passenger grab handle and arm pad R",
     "P343-24",
     "#2c2d30",
     [

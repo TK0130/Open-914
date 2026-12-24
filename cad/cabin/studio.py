@@ -36,10 +36,22 @@ import numpy as np
 parts=json.loads(Path('cad/master/parts.json').read_text())
 keys={o['key']:o for o in parts}
 cabin=json.loads(Path('cad/cabin/parts.json').read_text())
+controls=json.loads(Path('cad/controls/parts.json').read_text())
+def group(*names):
+    return [k for k in controls if controls[k][-1] in names]
 dash=[k for k in cabin if cabin[k][-1]!='Door furniture']
 def door(s):
-    return [k for k in cabin if k.endswith(s) and cabin[k][-1]=='Door furniture']+['G33'+s,'G34'+s]
+    return [k for k in cabin if k.endswith(s) and cabin[k][-1]=='Door furniture']+['G33'+s,'G34'+s,'WinderKnob'+s,'WinderScrew'+s]
 frames={
+    'Pedals':([k for k in group('Pedal cluster','Footboards') if k!='FootBlock'],(0,-315,135),(1,.30,.35),575,1000,680),
+    'Tower':([k for k in group('Gearshift') if not k.startswith(('ClutchTube','ThrottleTube','TubeSupport','SelectorRod'))],(333,-18,224),(.24,-1,.32),545,1000,805),
+    'PedalBack':(group('Pedal cluster'),(0,-315,127),(-1,.45,.35),525,1000,680),
+    'Tracks':([k for k in group('Seat runners') if k.endswith('L')]+['C%dL%s'%(i,s) for i in range(13,18) for s in 'IO'],(724,-344,57),(-.6,-.9,.75),731,1000,690),
+    'Brake':(group('Parking brake'),(672,-592,117),(-.25,1,.38),492,1000,480),
+    'Tunnel':(['C03','C11','C12']+group('Gearshift'),(558,0,94),(.39,-1,.6),1890,1960,860),
+    'Release':([k for k in door('L') if k.startswith('Release')],(323,-655,341),(.35,1,.35),151,1000,640),
+    'Grab':(['DoorPullR','PassengerBinR'],(684,625,389),(.42,-1,.32),755,1000,640),
+    'Winder':([k for k in door('L') if k.startswith(('G3','Winder'))],(272,-636,478),(.55,1,.27),202,1000,640),
     'Panel':(dash,(181,0,586),(1,.19,.235),1430,2000,686),
     'Left':(door('L'),(617,-641,416),(.18,1,.23),1100,1000,512),
     'Right':(door('R'),(617,641,416),(.18,-1,.23),1100,1000,512),
@@ -56,7 +68,7 @@ for mode in sys.argv[sys.argv.index('--')+1:]:
     scene.render.resolution_y=ry
     for key in selected:
         row=keys[key]
-        with np.load(p/('cabin' if key in cabin else 'master-mesh')/(key+'.npz')) as data:
+        with np.load(p/('cabin' if key in cabin else 'controls' if key in controls else 'master-mesh')/(key+'.npz')) as data:
             vs,faces=data['v'],data['f']
         if mode=='Bench':vs=vs+np.array(row['offset'])*1.82
         me=b.data.meshes.new(key)
@@ -70,6 +82,9 @@ for mode in sys.argv[sys.argv.index('--')+1:]:
         shader.inputs['Base Color'].default_value=tuple((int(col[i:i+2],16)/255)**2.2 for i in (1,3,5))+(1,)
         shader.inputs['Metallic'].default_value=.67 if col in ('#aeb4b4','#60676a','#939891') else .05
         shader.inputs['Roughness'].default_value=.41
+        if key.startswith(('ReleaseLever','ReleaseLock','ReleasePivot','GearLever')):
+            shader.inputs['Metallic'].default_value=.88
+            shader.inputs['Roughness'].default_value=.235
         if key.endswith('Lens'):
             shader.inputs['Transmission'].default_value=1
             shader.inputs['Roughness'].default_value=.015

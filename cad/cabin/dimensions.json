@@ -8,10 +8,10 @@
     "CrashPad G01": 15.07519,
     "GloveDoor DashCarrier": 1.0,
     "GloveBin DashShelf": 3.9,
-    "DoorSkinL G34L": 1.22409,
-    "DoorSkinR G34R": 1.22409,
-    "DoorPullR SeatShellR": 96.88595,
-    "MapLidL SeatShellL": 75.72702,
+    "DoorSkinL G34L": 0.55,
+    "DoorSkinR G34R": 0.55,
+    "DoorPullR SeatShellR": 151.30257,
+    "MapLidL SeatShellL": 130.49738,
     "DoorRailR E04R": 6.0,
     "DoorRailL E04L": 6.0
   },
@@ -34,14 +34,14 @@
   },
   "crank_envelopes": {
     "L": {
-      "radius_mm": 101.2126,
-      "minimum_mm": 7.3055,
-      "nearest": "ReleaseCupL"
+      "radius_mm": 98.8492,
+      "minimum_mm": 7.35,
+      "nearest": "DoorSkinL"
     },
     "R": {
-      "radius_mm": 101.2126,
-      "minimum_mm": 7.3055,
-      "nearest": "ReleaseCupR"
+      "radius_mm": 101.4556,
+      "minimum_mm": 7.35,
+      "nearest": "DoorSkinR"
     }
   }
 }

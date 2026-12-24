@@ -1,0 +1,446 @@
+{
+  "ShiftScrew1": {
+    "volume_mm3": 1488.4613836978206,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 9.863906083507068e-05
+  },
+  "ShiftRing1": {
+    "volume_mm3": 165.7724195519725,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0007232694615708635
+  },
+  "ShiftScrew2": {
+    "volume_mm3": 1488.4613836978215,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 9.788144945022115e-05
+  },
+  "ShiftRing2": {
+    "volume_mm3": 165.7724195519725,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0007224797016668338
+  },
+  "ShiftScrew3": {
+    "volume_mm3": 1488.461383697821,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 9.85013133112389e-05
+  },
+  "ShiftRing3": {
+    "volume_mm3": 165.77241955197263,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.000722637653647551
+  },
+  "ClutchTube": {
+    "volume_mm3": 50823.397896787676,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.00021881877716400933
+  },
+  "ThrottleTube": {
+    "volume_mm3": 34289.698415769206,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0002101885759044908
+  },
+  "TubeSupport1": {
+    "volume_mm3": 2210.7043000725726,
+    "faces": 14,
+    "closed": true,
+    "mesh_area_delta": 0.00011154559463788516
+  },
+  "TubeSupport2": {
+    "volume_mm3": 2210.7043000725726,
+    "faces": 14,
+    "closed": true,
+    "mesh_area_delta": 0.00011154559463788516
+  },
+  "TubeSupport3": {
+    "volume_mm3": 2210.7043000725726,
+    "faces": 14,
+    "closed": true,
+    "mesh_area_delta": 0.00011154559463788516
+  },
+  "SelectorRod": {
+    "volume_mm3": 99127.55264466172,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.00021284407874178068
+  },
+  "SelectorFork": {
+    "volume_mm3": 28729.04692787531,
+    "faces": 30,
+    "closed": true,
+    "mesh_area_delta": 5.985193214241846e-05
+  },
+  "ShiftPivot": {
+    "volume_mm3": 875.624704408546,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.00024028053045743736
+  },
+  "C03": {
+    "volume_mm3": 650020.5927893528,
+    "faces": 108,
+    "closed": true,
+    "mesh_area_delta": 7.257357195356029e-05
+  },
+  "ShiftDoubler": {
+    "volume_mm3": 20804.28354899015,
+    "faces": 27,
+    "closed": true,
+    "mesh_area_delta": 7.711353935402343e-06
+  },
+  "ShiftHousing": {
+    "volume_mm3": 63857.912380729525,
+    "faces": 77,
+    "closed": true,
+    "mesh_area_delta": 6.182107880414733e-05
+  },
+  "LeverGuide": {
+    "volume_mm3": 16404.217243205712,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.0003416986508351094
+  },
+  "GearLever": {
+    "volume_mm3": 69867.9938553216,
+    "faces": 9,
+    "closed": true,
+    "mesh_area_delta": 0.00028095112425907676
+  },
+  "ShiftGaiter": {
+    "volume_mm3": 23518.051591119176,
+    "faces": 36,
+    "closed": true,
+    "mesh_area_delta": 0.00024412955205244113
+  },
+  "ShiftKnob": {
+    "volume_mm3": 43965.66970934788,
+    "faces": 48,
+    "closed": true,
+    "mesh_area_delta": 0.000505224207550059
+  },
+  "ToeBoard": {
+    "volume_mm3": 815363.2451220512,
+    "faces": 50,
+    "closed": true,
+    "mesh_area_delta": 3.2956641996539915e-06
+  },
+  "PedalEdge1": {
+    "volume_mm3": 13013.136916743017,
+    "faces": 36,
+    "closed": true,
+    "mesh_area_delta": 0.00014021276679521133
+  },
+  "PedalEdge2": {
+    "volume_mm3": 13013.136916743017,
+    "faces": 36,
+    "closed": true,
+    "mesh_area_delta": 0.00014021276679521133
+  },
+  "ClutchStop": {
+    "volume_mm3": 12325.675215812762,
+    "faces": 50,
+    "closed": true,
+    "mesh_area_delta": 8.149754429909173e-05
+  },
+  "FootBlock": {
+    "volume_mm3": 2218909.954768421,
+    "faces": 62,
+    "closed": true,
+    "mesh_area_delta": 5.673485997581551e-05
+  },
+  "PedalCradle": {
+    "volume_mm3": 112335.08878207042,
+    "faces": 42,
+    "closed": true,
+    "mesh_area_delta": 1.25482459270021e-05
+  },
+  "PedalShaft": {
+    "volume_mm3": 45439.99614152278,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.00023993235025399073
+  },
+  "CradleBush1": {
+    "volume_mm3": 3521.816549400928,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.00033758515491699725
+  },
+  "CradleBush2": {
+    "volume_mm3": 3521.816549400929,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.00033758515491699725
+  },
+  "ClutchHead": {
+    "volume_mm3": 17611.9998794226,
+    "faces": 19,
+    "closed": true,
+    "mesh_area_delta": 4.731904507837559e-05
+  },
+  "ClutchArm": {
+    "volume_mm3": 41263.27924741972,
+    "faces": 25,
+    "closed": true,
+    "mesh_area_delta": 0.00014970937628855374
+  },
+  "ClutchPad": {
+    "volume_mm3": 38899.43730978718,
+    "faces": 116,
+    "closed": true,
+    "mesh_area_delta": 9.288911504412578e-05
+  },
+  "BrakeSleeve": {
+    "volume_mm3": 5454.286201458254,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.00026615466004897836
+  },
+  "BrakeArm": {
+    "volume_mm3": 51710.76696461375,
+    "faces": 34,
+    "closed": true,
+    "mesh_area_delta": 0.00011688599647330378
+  },
+  "BrakePad": {
+    "volume_mm3": 38899.43730978722,
+    "faces": 116,
+    "closed": true,
+    "mesh_area_delta": 9.301124795291216e-05
+  },
+  "GasPedal": {
+    "volume_mm3": 121425.9166780291,
+    "faces": 107,
+    "closed": true,
+    "mesh_area_delta": 2.6281138417405536e-05
+  },
+  "GasFoot": {
+    "volume_mm3": 17545.703725536263,
+    "faces": 32,
+    "closed": true,
+    "mesh_area_delta": 8.834288722225914e-06
+  },
+  "GasPin": {
+    "volume_mm3": 1837.831702350028,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.00024277721313625822
+  },
+  "ThrottleLink": {
+    "volume_mm3": 5486.351746523074,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.0002413457237924188
+  },
+  "InnerLowerL": {
+    "volume_mm3": 84067.4659239901,
+    "faces": 64,
+    "closed": true,
+    "mesh_area_delta": 3.1549195721458645e-05
+  },
+  "InnerSliderL": {
+    "volume_mm3": 67109.25637371119,
+    "faces": 74,
+    "closed": true,
+    "mesh_area_delta": 9.461679106470555e-05
+  },
+  "OuterLowerL": {
+    "volume_mm3": 82495.23485642856,
+    "faces": 134,
+    "closed": true,
+    "mesh_area_delta": 3.690369665632076e-05
+  },
+  "OuterSliderL": {
+    "volume_mm3": 67109.25637371128,
+    "faces": 74,
+    "closed": true,
+    "mesh_area_delta": 9.588876008193026e-05
+  },
+  "SeatTie1L": {
+    "volume_mm3": 13388.210757861509,
+    "faces": 30,
+    "closed": true,
+    "mesh_area_delta": 2.360318891003743e-05
+  },
+  "SeatTie2L": {
+    "volume_mm3": 13388.210757861532,
+    "faces": 30,
+    "closed": true,
+    "mesh_area_delta": 2.497999177697441e-05
+  },
+  "HeightSectorL": {
+    "volume_mm3": 11396.702506555783,
+    "faces": 39,
+    "closed": true,
+    "mesh_area_delta": 4.897592053798583e-06
+  },
+  "SeatLatchL": {
+    "volume_mm3": 11065.301405855336,
+    "faces": 26,
+    "closed": true,
+    "mesh_area_delta": 7.986086512368207e-05
+  },
+  "SeatGripL": {
+    "volume_mm3": 29718.343739082124,
+    "faces": 24,
+    "closed": true,
+    "mesh_area_delta": 0.00016789936700511987
+  },
+  "InnerLowerR": {
+    "volume_mm3": 84067.46592399006,
+    "faces": 64,
+    "closed": true,
+    "mesh_area_delta": 3.126699928068799e-05
+  },
+  "InnerSliderR": {
+    "volume_mm3": 67109.25637371132,
+    "faces": 74,
+    "closed": true,
+    "mesh_area_delta": 9.434422627574435e-05
+  },
+  "OuterLowerR": {
+    "volume_mm3": 82495.23485642856,
+    "faces": 134,
+    "closed": true,
+    "mesh_area_delta": 3.737810075532533e-05
+  },
+  "OuterSliderR": {
+    "volume_mm3": 67109.25637371125,
+    "faces": 74,
+    "closed": true,
+    "mesh_area_delta": 9.561619529285803e-05
+  },
+  "SeatTie1R": {
+    "volume_mm3": 13388.210757861501,
+    "faces": 30,
+    "closed": true,
+    "mesh_area_delta": 2.3603188910259476e-05
+  },
+  "SeatTie2R": {
+    "volume_mm3": 13388.21075786153,
+    "faces": 30,
+    "closed": true,
+    "mesh_area_delta": 2.4979991777196453e-05
+  },
+  "HeightSectorR": {
+    "volume_mm3": 11396.70250655578,
+    "faces": 39,
+    "closed": true,
+    "mesh_area_delta": 5.032052009523724e-06
+  },
+  "SeatLatchR": {
+    "volume_mm3": 11065.301405855336,
+    "faces": 26,
+    "closed": true,
+    "mesh_area_delta": 7.986086512368207e-05
+  },
+  "SeatGripR": {
+    "volume_mm3": 29718.343739082124,
+    "faces": 24,
+    "closed": true,
+    "mesh_area_delta": 0.00016789936700511987
+  },
+  "ParkLever": {
+    "volume_mm3": 75996.13329438167,
+    "faces": 74,
+    "closed": true,
+    "mesh_area_delta": 5.672285797497789e-05
+  },
+  "ParkGrip": {
+    "volume_mm3": 30297.819934935134,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.0005070548358767635
+  },
+  "ParkButton": {
+    "volume_mm3": 2537.700037507586,
+    "faces": 11,
+    "closed": true,
+    "mesh_area_delta": 0.00038267223226007285
+  },
+  "ParkRod": {
+    "volume_mm3": 2116.632342392863,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.0002288951948334894
+  },
+  "ParkBushOut": {
+    "volume_mm3": 845.0837114266708,
+    "faces": 8,
+    "closed": true,
+    "mesh_area_delta": 0.0006178526382204508
+  },
+  "ParkBushIn": {
+    "volume_mm3": 845.0837114266709,
+    "faces": 8,
+    "closed": true,
+    "mesh_area_delta": 0.0006178526382204508
+  },
+  "ParkSector": {
+    "volume_mm3": 24281.953061206517,
+    "faces": 50,
+    "closed": true,
+    "mesh_area_delta": 7.951418859508674e-05
+  },
+  "ParkPin": {
+    "volume_mm3": 2376.651284915461,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.00030598728793362895
+  },
+  "G33L": {
+    "volume_mm3": 33390.46001311368,
+    "faces": 42,
+    "closed": true,
+    "mesh_area_delta": 0.0002628480497358643
+  },
+  "G34L": {
+    "volume_mm3": 7209.767402365239,
+    "faces": 13,
+    "closed": true,
+    "mesh_area_delta": 0.0005323459615930171
+  },
+  "WinderKnobL": {
+    "volume_mm3": 10236.232737556636,
+    "faces": 15,
+    "closed": true,
+    "mesh_area_delta": 0.0004784322046685885
+  },
+  "WinderScrewL": {
+    "volume_mm3": 339.5724551767944,
+    "faces": 22,
+    "closed": true,
+    "mesh_area_delta": 0.0004841450188030061
+  },
+  "G33R": {
+    "volume_mm3": 33390.460013113654,
+    "faces": 42,
+    "closed": true,
+    "mesh_area_delta": 0.00026305894801714746
+  },
+  "G34R": {
+    "volume_mm3": 7209.767402365239,
+    "faces": 13,
+    "closed": true,
+    "mesh_area_delta": 0.0005318686171956744
+  },
+  "WinderKnobR": {
+    "volume_mm3": 10236.232737556631,
+    "faces": 15,
+    "closed": true,
+    "mesh_area_delta": 0.0004789067504166189
+  },
+  "WinderScrewR": {
+    "volume_mm3": 339.57245517679416,
+    "faces": 22,
+    "closed": true,
+    "mesh_area_delta": 0.00048454586188528825
+  }
+}

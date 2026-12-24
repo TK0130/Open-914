@@ -27,7 +27,7 @@ The [teardown guide](https://ninemotoring.com/2020/05/02/914-how-to-914-seat-rec
 
 These are residuals at the center of one scan used for fitting. They do not establish original dimensions, side profile accuracy or production tolerance. The [layer check](seat-layers.json) samples the direction of separation between the surfaces at three depths through each layer. Positive projections help detect folds. This test does not measure true wall thickness, edge wrapping or global self-intersection. [Cabin checks](seat-checks.json) report 42 candidate comparisons against the earlier body study.
 
-Both seats use the driver geometry centered at Y ±364 mm. The passenger geometry is an assumption. P350-23 and P351-34 are the respective seat references, and P352-47 identifies the removable cushion. Foam and trim use their parent assembly numbers. Seat rails and adjustment hardware are still absent.
+The standalone study uses driver geometry centered at Y ±364 mm. The master now centers the same shells at Y ±337.5 mm over the [paired rails](../controls/), 35 mm farther aft and 41 mm lower. The passenger geometry is an assumption. P350-23 and P351-34 are the respective seat references, and P352-47 identifies the removable cushion. Foam and trim use their parent assembly numbers. The master includes the estimated slide and tilt hardware. Adjustment travel remains unverified.
 
 ## Wheels and brakes
 

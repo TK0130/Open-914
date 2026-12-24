@@ -380,17 +380,17 @@
  {
   "key": "C03",
   "native": "C03",
-  "name": "Center tunnel",
+  "name": "Center tunnel with three-point shift mounting",
   "group": "Center structure",
   "row": "P291-14",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
   "number": "914 501 062 13",
-  "color": "#415c69",
+  "color": "#546e78",
   "offset": [
-   0.0,
-   0.0,
-   28.799999999999997
+   -0.0,
+   -0.0,
+   -118.0
   ],
   "base": true,
   "scan": false
@@ -3476,17 +3476,17 @@
  {
   "key": "G33R",
   "native": "G33R",
-  "name": "Window crank R",
+  "name": "Tapered window crank R",
   "group": "Glass and seals",
   "row": "P329-19",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
   "number": "321 837 581",
-  "color": "#253843",
+  "color": "#202124",
   "offset": [
-   0.0,
-   209.0,
-   0.0
+   -0.0,
+   -92.0,
+   -0.0
   ],
   "base": true,
   "scan": false
@@ -3494,17 +3494,17 @@
  {
   "key": "G34R",
   "native": "G34R",
-  "name": "Crank escutcheon R",
+  "name": "Black crank rosette R",
   "group": "Glass and seals",
   "row": "P329-23",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
   "number": "111 837 595",
-  "color": "#d1b388",
+  "color": "#2c2d30",
   "offset": [
-   0.0,
-   253.0,
-   0.0
+   -0.0,
+   -42.0,
+   -0.0
   ],
   "base": true,
   "scan": false
@@ -3728,17 +3728,17 @@
  {
   "key": "G33L",
   "native": "G33L",
-  "name": "Window crank L",
+  "name": "Tapered window crank L",
   "group": "Glass and seals",
   "row": "P329-19",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
   "number": "321 837 581",
-  "color": "#253843",
+  "color": "#202124",
   "offset": [
-   0.0,
-   -209.0,
-   0.0
+   -0.0,
+   92.0,
+   -0.0
   ],
   "base": true,
   "scan": false
@@ -3746,17 +3746,17 @@
  {
   "key": "G34L",
   "native": "G34L",
-  "name": "Crank escutcheon L",
+  "name": "Black crank rosette L",
   "group": "Glass and seals",
   "row": "P329-23",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
   "number": "111 837 595",
-  "color": "#d1b388",
+  "color": "#2c2d30",
   "offset": [
-   0.0,
-   -253.0,
-   0.0
+   -0.0,
+   42.0,
+   -0.0
   ],
   "base": true,
   "scan": false
@@ -13124,7 +13124,7 @@
  {
   "key": "ReleaseCupL",
   "native": "ReleaseCupL",
-  "name": "Recess for inside release L",
+  "name": "Tapered inner door release escutcheon L",
   "group": "Door furniture",
   "row": "P324-43",
   "category": "image reference CAD",
@@ -13142,16 +13142,16 @@
  {
   "key": "ReleaseLeverL",
   "native": "ReleaseLeverL",
-  "name": "Folded interior release paddle L",
+  "name": "Chrome inside door release L",
   "group": "Door furniture",
   "row": "P324-43",
   "category": "image reference CAD",
   "evidence": "cad/cabin/README.md",
   "number": "411 837 071",
-  "color": "#aeb4b4",
+  "color": "#c8c8c5",
   "offset": [
    0.0,
-   -216.0,
+   -222.0,
    0.0
   ],
   "base": true,
@@ -13160,16 +13160,34 @@
  {
   "key": "ReleaseLockL",
   "native": "ReleaseLockL",
-  "name": "Inside lock tab L",
+  "name": "Fluted lower lock paddle L",
   "group": "Door furniture",
   "row": "P324-43",
   "category": "image reference CAD",
   "evidence": "cad/cabin/README.md",
   "number": "411 837 071",
-  "color": "#464649",
+  "color": "#a9adab",
   "offset": [
    0.0,
-   -212.0,
+   -204.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ReleasePivotL",
+  "native": "ReleasePivotL",
+  "name": "Door release pivot pin L",
+  "group": "Door furniture",
+  "row": "P324-43",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 837 071",
+  "color": "#aeb4b4",
+  "offset": [
+   0.0,
+   -235.0,
    0.0
   ],
   "base": true,
@@ -13286,7 +13304,7 @@
  {
   "key": "ReleaseCupR",
   "native": "ReleaseCupR",
-  "name": "Recess for inside release R",
+  "name": "Tapered inner door release escutcheon R",
   "group": "Door furniture",
   "row": "P324-44",
   "category": "image reference CAD",
@@ -13304,16 +13322,16 @@
  {
   "key": "ReleaseLeverR",
   "native": "ReleaseLeverR",
-  "name": "Folded interior release paddle R",
+  "name": "Chrome inside door release R",
   "group": "Door furniture",
   "row": "P324-44",
   "category": "image reference CAD",
   "evidence": "cad/cabin/README.md",
   "number": "411 837 072",
-  "color": "#aeb4b4",
+  "color": "#c8c8c5",
   "offset": [
    0.0,
-   216.0,
+   222.0,
    0.0
   ],
   "base": true,
@@ -13322,16 +13340,34 @@
  {
   "key": "ReleaseLockR",
   "native": "ReleaseLockR",
-  "name": "Inside lock tab R",
+  "name": "Fluted lower lock paddle R",
   "group": "Door furniture",
   "row": "P324-44",
   "category": "image reference CAD",
   "evidence": "cad/cabin/README.md",
   "number": "411 837 072",
-  "color": "#464649",
+  "color": "#a9adab",
   "offset": [
    0.0,
-   212.0,
+   204.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ReleasePivotR",
+  "native": "ReleasePivotR",
+  "name": "Door release pivot pin R",
+  "group": "Door furniture",
+  "row": "P324-44",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 837 072",
+  "color": "#aeb4b4",
+  "offset": [
+   0.0,
+   235.0,
    0.0
   ],
   "base": true,
@@ -13358,7 +13394,7 @@
  {
   "key": "DoorPullR",
   "native": "DoorPullR",
-  "name": "Passenger pull and arm pad R",
+  "name": "Contoured passenger grab handle and arm pad R",
   "group": "Door furniture",
   "row": "P343-24",
   "category": "image reference CAD",
@@ -13369,6 +13405,1248 @@
    0.0,
    268.0,
    0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftScrew1",
+  "native": "ShiftScrew1",
+  "name": "M8 x 15 gearshift flange screw 1",
+  "group": "Gearshift",
+  "row": "P274-40",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "900 075 078 02",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   115.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftRing1",
+  "native": "ShiftRing1",
+  "name": "B8 lock washer 1",
+  "group": "Gearshift",
+  "row": "P274-44",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "900 027 015 02",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   86.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftScrew2",
+  "native": "ShiftScrew2",
+  "name": "M8 x 15 gearshift flange screw 2",
+  "group": "Gearshift",
+  "row": "P274-40",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "900 075 078 02",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   115.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftRing2",
+  "native": "ShiftRing2",
+  "name": "B8 lock washer 2",
+  "group": "Gearshift",
+  "row": "P274-44",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "900 027 015 02",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   86.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftScrew3",
+  "native": "ShiftScrew3",
+  "name": "M8 x 15 gearshift flange screw 3",
+  "group": "Gearshift",
+  "row": "P274-40",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "900 075 078 02",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   0.0,
+   115.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftRing3",
+  "native": "ShiftRing3",
+  "name": "B8 lock washer 3",
+  "group": "Gearshift",
+  "row": "P274-44",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "900 027 015 02",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   86.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ClutchTube",
+  "native": "ClutchTube",
+  "name": "Clutch cable conduit in tunnel",
+  "group": "Gearshift",
+  "row": "P291-14",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 501 062 13",
+  "color": "#b6bfc1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -100.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ThrottleTube",
+  "native": "ThrottleTube",
+  "name": "Throttle cable conduit in tunnel",
+  "group": "Gearshift",
+  "row": "P291-14",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 501 062 13",
+  "color": "#b6bfc1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -100.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TubeSupport1",
+  "native": "TubeSupport1",
+  "name": "Pierced conduit stay 1",
+  "group": "Gearshift",
+  "row": "P291-14",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 501 062 13",
+  "color": "#89a5b1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -145.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TubeSupport2",
+  "native": "TubeSupport2",
+  "name": "Pierced conduit stay 2",
+  "group": "Gearshift",
+  "row": "P291-14",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 501 062 13",
+  "color": "#89a5b1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -145.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TubeSupport3",
+  "native": "TubeSupport3",
+  "name": "Pierced conduit stay 3",
+  "group": "Gearshift",
+  "row": "P291-14",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 501 062 13",
+  "color": "#89a5b1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -145.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SelectorRod",
+  "native": "SelectorRod",
+  "name": "Forward selector tube in tunnel",
+  "group": "Gearshift",
+  "row": "P274-52",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 065 00",
+  "color": "#767b7a",
+  "offset": [
+   -0.0,
+   -0.0,
+   -124.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SelectorFork",
+  "native": "SelectorFork",
+  "name": "Offset selector clevis",
+  "group": "Gearshift",
+  "row": "P274-18",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 171 01",
+  "color": "#89a5b1",
+  "offset": [
+   -0.0,
+   -66.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftPivot",
+  "native": "ShiftPivot",
+  "name": "Shift foot spacer sleeve",
+  "group": "Gearshift",
+  "row": "P274-17",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 169 01",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   73.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftDoubler",
+  "native": "ShiftDoubler",
+  "name": "Under-tunnel reinforcement with fastener bosses",
+  "group": "Gearshift",
+  "row": "P291-14",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 501 062 13",
+  "color": "#89a5b1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -66.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftHousing",
+  "native": "ShiftHousing",
+  "name": "Drawn shift tower with rolled collar",
+  "group": "Gearshift",
+  "row": "P274-02",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 019 02",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   0.0,
+   60.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LeverGuide",
+  "native": "LeverGuide",
+  "name": "Shift lever guide bushing",
+  "group": "Gearshift",
+  "row": "P274-15",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "901 424 132 00",
+  "color": "#464649",
+  "offset": [
+   -0.0,
+   -0.0,
+   -35.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GearLever",
+  "native": "GearLever",
+  "name": "Side-shift lever with cross-bored foot",
+  "group": "Gearshift",
+  "row": "P274-16",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 016 02",
+  "color": "#202124",
+  "offset": [
+   82.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftGaiter",
+  "native": "ShiftGaiter",
+  "name": "Hollow molded gear lever bellows",
+  "group": "Gearshift",
+  "row": "P274-35",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 901 00",
+  "color": "#2c2d30",
+  "offset": [
+   0.0,
+   0.0,
+   120.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ShiftKnob",
+  "native": "ShiftKnob",
+  "name": "Five-speed knob with recessed dog-leg gate",
+  "group": "Gearshift",
+  "row": "P274-38",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "901 424 014 00",
+  "color": "#202124",
+  "offset": [
+   0.0,
+   0.0,
+   155.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ToeBoard",
+  "native": "ToeBoard",
+  "name": "Driver pedal board with countersinks and arm slots",
+  "group": "Footboards",
+  "row": "P339-11",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 551 061 10",
+  "color": "#393637",
+  "offset": [
+   80.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PedalEdge1",
+  "native": "PedalEdge1",
+  "name": "Rubber pedal slot edge 1",
+  "group": "Footboards",
+  "row": "P339-11",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 551 061 10",
+  "color": "#202124",
+  "offset": [
+   118.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PedalEdge2",
+  "native": "PedalEdge2",
+  "name": "Rubber pedal slot edge 2",
+  "group": "Footboards",
+  "row": "P339-11",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 551 061 10",
+  "color": "#202124",
+  "offset": [
+   118.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ClutchStop",
+  "native": "ClutchStop",
+  "name": "Slotted clutch pedal travel stop",
+  "group": "Footboards",
+  "row": "P339-12",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 551 067 00",
+  "color": "#464649",
+  "offset": [
+   116.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "FootBlock",
+  "native": "FootBlock",
+  "name": "Passenger foot support insert",
+  "group": "Footboards",
+  "row": "P339-43",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 551 429 10",
+  "color": "#484647",
+  "offset": [
+   85.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PedalCradle",
+  "native": "PedalCradle",
+  "name": "Bent bearing bracket with two bored webs",
+  "group": "Pedal cluster",
+  "row": "P282-24",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "911 423 065 02",
+  "color": "#89a5b1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -105.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PedalShaft",
+  "native": "PedalShaft",
+  "name": "Clutch cross shaft",
+  "group": "Pedal cluster",
+  "row": "P282-54",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "901 423 320 01",
+  "color": "#b6bfc1",
+  "offset": [
+   -0.0,
+   -124.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CradleBush1",
+  "native": "CradleBush1",
+  "name": "Outer cross-shaft bushing 1",
+  "group": "Pedal cluster",
+  "row": "P282-53",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "911 423 341 01",
+  "color": "#d1b388",
+  "offset": [
+   -0.0,
+   -80.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CradleBush2",
+  "native": "CradleBush2",
+  "name": "Outer cross-shaft bushing 2",
+  "group": "Pedal cluster",
+  "row": "P282-53",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "911 423 341 01",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   80.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ClutchHead",
+  "native": "ClutchHead",
+  "name": "Upper clutch pedal and adjustable shoe",
+  "group": "Pedal cluster",
+  "row": "P282-61",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 423 034 00",
+  "color": "#89a5b1",
+  "offset": [
+   96.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ClutchArm",
+  "native": "ClutchArm",
+  "name": "Clutch pedal arm and pivot boss",
+  "group": "Pedal cluster",
+  "row": "P282-56",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "901 423 312 00",
+  "color": "#415c69",
+  "offset": [
+   72.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ClutchPad",
+  "native": "ClutchPad",
+  "name": "Chevron tread sleeve for clutch",
+  "group": "Pedal cluster",
+  "row": "P283-02",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 423 210 00",
+  "color": "#2c2d30",
+  "offset": [
+   135.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BrakeSleeve",
+  "native": "BrakeSleeve",
+  "name": "Brake pedal bushing",
+  "group": "Pedal cluster",
+  "row": "P283-04",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "911 423 542 00",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   88.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BrakeArm",
+  "native": "BrakeArm",
+  "name": "Brake pedal arm and pivot boss",
+  "group": "Pedal cluster",
+  "row": "P283-03",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "901 423 053 02",
+  "color": "#415c69",
+  "offset": [
+   72.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BrakePad",
+  "native": "BrakePad",
+  "name": "Chevron tread sleeve for brake",
+  "group": "Pedal cluster",
+  "row": "P283-02",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 423 210 00",
+  "color": "#2c2d30",
+  "offset": [
+   135.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GasPedal",
+  "native": "GasPedal",
+  "name": "Accelerator with longitudinal tread and hinge eye",
+  "group": "Pedal cluster",
+  "row": "P281-05",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "901 423 010 01",
+  "color": "#2c2d30",
+  "offset": [
+   114.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GasFoot",
+  "native": "GasFoot",
+  "name": "Accelerator pivot support",
+  "group": "Pedal cluster",
+  "row": "P281-05",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "901 423 010 01",
+  "color": "#b6bfc1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -68.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GasPin",
+  "native": "GasPin",
+  "name": "Accelerator hinge spindle",
+  "group": "Pedal cluster",
+  "row": "P281-05",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "901 423 010 01",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   80.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ThrottleLink",
+  "native": "ThrottleLink",
+  "name": "Accelerator push rod",
+  "group": "Pedal cluster",
+  "row": "P281-32",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 423 227 01",
+  "color": "#d1b388",
+  "offset": [
+   -90.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerLowerL",
+  "native": "InnerLowerL",
+  "name": "Tilt frame inner runner L",
+  "group": "Seat runners",
+  "row": "P354-14",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 031 11",
+  "color": "#5b6369",
+  "offset": [
+   -0.0,
+   0.0,
+   -86.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerSliderL",
+  "native": "InnerSliderL",
+  "name": "Upper seat rail, inner runner L",
+  "group": "Seat runners",
+  "row": "P353-62",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 029 10",
+  "color": "#879399",
+  "offset": [
+   0.0,
+   -0.0,
+   87.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterLowerL",
+  "native": "OuterLowerL",
+  "name": "Tilt frame outer runner L",
+  "group": "Seat runners",
+  "row": "P354-14",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 031 11",
+  "color": "#5b6369",
+  "offset": [
+   -0.0,
+   0.0,
+   -86.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterSliderL",
+  "native": "OuterSliderL",
+  "name": "Upper seat rail, outer runner L",
+  "group": "Seat runners",
+  "row": "P353-61",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 030 10",
+  "color": "#879399",
+  "offset": [
+   0.0,
+   -0.0,
+   87.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatTie1L",
+  "native": "SeatTie1L",
+  "name": "Seat frame transverse tie 1 L",
+  "group": "Seat runners",
+  "row": "P354-14",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 031 11",
+  "color": "#415c69",
+  "offset": [
+   -0.0,
+   0.0,
+   -61.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatTie2L",
+  "native": "SeatTie2L",
+  "name": "Seat frame transverse tie 2 L",
+  "group": "Seat runners",
+  "row": "P354-14",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 031 11",
+  "color": "#415c69",
+  "offset": [
+   -0.0,
+   0.0,
+   -61.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HeightSectorL",
+  "native": "HeightSectorL",
+  "name": "Notched seat height sector L",
+  "group": "Seat runners",
+  "row": "P354-35",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 217 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   -72.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatLatchL",
+  "native": "SeatLatchL",
+  "name": "Seat adjuster actuating shaft L",
+  "group": "Seat runners",
+  "row": "P355-46",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 287 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   -103.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatGripL",
+  "native": "SeatGripL",
+  "name": "Seat adjuster grip L",
+  "group": "Seat runners",
+  "row": "P355-56",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 249 10",
+  "color": "#202124",
+  "offset": [
+   -92.0,
+   0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerLowerR",
+  "native": "InnerLowerR",
+  "name": "Tilt frame inner runner R",
+  "group": "Seat runners",
+  "row": "P354-24",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 074 11",
+  "color": "#5b6369",
+  "offset": [
+   -0.0,
+   -0.0,
+   -86.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "InnerSliderR",
+  "native": "InnerSliderR",
+  "name": "Upper seat rail, inner runner R",
+  "group": "Seat runners",
+  "row": "P353-61",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 030 10",
+  "color": "#879399",
+  "offset": [
+   0.0,
+   0.0,
+   87.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterLowerR",
+  "native": "OuterLowerR",
+  "name": "Tilt frame outer runner R",
+  "group": "Seat runners",
+  "row": "P354-24",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 074 11",
+  "color": "#5b6369",
+  "offset": [
+   -0.0,
+   -0.0,
+   -86.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OuterSliderR",
+  "native": "OuterSliderR",
+  "name": "Upper seat rail, outer runner R",
+  "group": "Seat runners",
+  "row": "P353-62",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 029 10",
+  "color": "#879399",
+  "offset": [
+   0.0,
+   0.0,
+   87.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatTie1R",
+  "native": "SeatTie1R",
+  "name": "Seat frame transverse tie 1 R",
+  "group": "Seat runners",
+  "row": "P354-24",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 074 11",
+  "color": "#415c69",
+  "offset": [
+   -0.0,
+   -0.0,
+   -61.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatTie2R",
+  "native": "SeatTie2R",
+  "name": "Seat frame transverse tie 2 R",
+  "group": "Seat runners",
+  "row": "P354-24",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 074 11",
+  "color": "#415c69",
+  "offset": [
+   -0.0,
+   -0.0,
+   -61.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HeightSectorR",
+  "native": "HeightSectorR",
+  "name": "Notched seat height sector R",
+  "group": "Seat runners",
+  "row": "P354-35",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 217 10",
+  "color": "#89a5b1",
+  "offset": [
+   0.0,
+   72.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatLatchR",
+  "native": "SeatLatchR",
+  "name": "Seat adjuster actuating shaft R",
+  "group": "Seat runners",
+  "row": "P355-51",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 206 10",
+  "color": "#b6bfc1",
+  "offset": [
+   0.0,
+   103.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SeatGripR",
+  "native": "SeatGripR",
+  "name": "Seat adjuster grip R",
+  "group": "Seat runners",
+  "row": "P355-56",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 521 249 10",
+  "color": "#202124",
+  "offset": [
+   -92.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ParkLever",
+  "native": "ParkLever",
+  "name": "Late parking brake lever",
+  "group": "Parking brake",
+  "row": "P277-10",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 056 02",
+  "color": "#202124",
+  "offset": [
+   0.0,
+   0.0,
+   75.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ParkGrip",
+  "native": "ParkGrip",
+  "name": "Molded handbrake grip",
+  "group": "Parking brake",
+  "row": "P277-29",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "901 424 521 01",
+  "color": "#2c2d30",
+  "offset": [
+   -80.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ParkButton",
+  "native": "ParkButton",
+  "name": "Thumb release button",
+  "group": "Parking brake",
+  "row": "P277-28",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "901 424 523 01",
+  "color": "#b6bfc1",
+  "offset": [
+   -126.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ParkRod",
+  "native": "ParkRod",
+  "name": "Release pushrod, straight section",
+  "group": "Parking brake",
+  "row": "P277-13",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 255 02",
+  "color": "#d1b388",
+  "offset": [
+   -65.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ParkBushOut",
+  "native": "ParkBushOut",
+  "name": "Parking brake pivot bush Out",
+  "group": "Parking brake",
+  "row": "P277-24",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 247 00",
+  "color": "#d1b388",
+  "offset": [
+   -0.0,
+   -55.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ParkBushIn",
+  "native": "ParkBushIn",
+  "name": "Parking brake pivot bush In",
+  "group": "Parking brake",
+  "row": "P277-24",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 247 00",
+  "color": "#d1b388",
+  "offset": [
+   0.0,
+   55.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ParkSector",
+  "native": "ParkSector",
+  "name": "Parking brake locking segment",
+  "group": "Parking brake",
+  "row": "P277-31",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 541 00",
+  "color": "#89a5b1",
+  "offset": [
+   -0.0,
+   -0.0,
+   -72.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ParkPin",
+  "native": "ParkPin",
+  "name": "Pivot on inner longitudinal",
+  "group": "Parking brake",
+  "row": "P277-07",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "914 424 053 01",
+  "color": "#b6bfc1",
+  "offset": [
+   -0.0,
+   -60.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WinderKnobL",
+  "native": "WinderKnobL",
+  "name": "Window crank spinner and pin L",
+  "group": "Door furniture",
+  "row": "P329-19",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "321 837 581",
+  "color": "#2c2d30",
+  "offset": [
+   -0.0,
+   135.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WinderScrewL",
+  "native": "WinderScrewL",
+  "name": "Countersunk crank retaining screw L",
+  "group": "Door furniture",
+  "row": "P329-21",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "N 014 216 1",
+  "color": "#b6bfc1",
+  "offset": [
+   -0.0,
+   162.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WinderKnobR",
+  "native": "WinderKnobR",
+  "name": "Window crank spinner and pin R",
+  "group": "Door furniture",
+  "row": "P329-19",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "321 837 581",
+  "color": "#2c2d30",
+  "offset": [
+   -0.0,
+   -135.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "WinderScrewR",
+  "native": "WinderScrewR",
+  "name": "Countersunk crank retaining screw R",
+  "group": "Door furniture",
+  "row": "P329-21",
+  "category": "image reference CAD",
+  "evidence": "cad/controls/README.md",
+  "number": "N 014 216 1",
+  "color": "#b6bfc1",
+  "offset": [
+   -0.0,
+   -162.0,
+   -0.0
   ],
   "base": true,
   "scan": false

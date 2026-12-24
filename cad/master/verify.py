@@ -76,7 +76,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 776
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 847
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -164,7 +164,7 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 743 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 814 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (here / "Open914.step").read_bytes())
@@ -174,10 +174,33 @@ assert [p.split(b"  ")[0].decode() for p in products[1:]] == active
 tail = here.parent / "tail"
 groups = read(tail / "groups.json")
 progress = read(root / "bom/progress.json")
+controls = here.parent / "controls"
+mechanisms = read(controls/"parts.json")
+meshing = read(controls/"checks.json")
+assert len(mechanisms)==74 and set(mechanisms)==set(meshing)
+assert set(mechanisms)=={r["key"] for r in parts if r["evidence"]=="cad/controls/README.md"}
+assert features(controls/"Controls.FCStd")=={k:"Part::Feature" for k in mechanisms}
+products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (controls / "Controls.step").read_bytes())
+assert products == [b"Controls"] + [(k+"  "+v[0]).encode() for k,v in mechanisms.items()]
+for k,(label,row,col,offset,group) in mechanisms.items():
+    entry = next(o for o in parts if o["key"]==k)
+    assert entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[a] for a in ("name","row","color","offset","group")]==mechanisms[k]
+    assert progress[row]["path"]=="cad/controls/Controls.step" and k in progress[row]["note"]
+    q=meshing[k]
+    assert q["closed"] and q["mesh_area_delta"]<.002 and q["volume_mm3"]>0
+mechanical_tests=read(controls/"interference.json")
+assert len(mechanical_tests)==440 and all(0<=v<.001 for v in mechanical_tests.values())
+for pair in ("C03 SeatShellL","C03 SeatShellR","ToeBoard ClutchArm","ToeBoard BrakeArm",
+             "C03 GearLever","ParkLever ParkPin","G33L WinderKnobL","G33R WinderKnobR"):
+    assert pair in mechanical_tests,pair
+fit=read(controls/"dimensions.json")
+assert len(fit)==14 and min(fit.values())>=0
+assert all(fit[k]>0 for k in ("ClutchArm ToeBoard","BrakeArm ToeBoard","ParkLever SeatShellL","GearLever C03"))
 cabin = here.parent / "cabin"
 fittings = read(cabin/"parts.json")
 meshing = read(cabin/"checks.json")
-assert len(fittings)==87 and set(fittings)==set(meshing)
+assert len(fittings)==89 and set(fittings)==set(meshing)
 assert set(fittings)=={r["key"] for r in parts if r["evidence"]=="cad/cabin/README.md"}
 assert features(cabin/"Cabin.FCStd")=={k:"Part::Feature" for k in fittings}
 products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (cabin / "Cabin.step").read_bytes())
@@ -190,7 +213,7 @@ for k,(label,row,col,offset,group) in fittings.items():
     q=meshing[k]
     assert q["closed"] and q["mesh_area_delta"]<.002 and q["volume_mm3"]>0
 cabin_tests=read(cabin/"interference.json")
-assert len(cabin_tests)>=652 and all(0<=v<.001 for v in cabin_tests.values())
+assert len(cabin_tests)==654 and all(0<=v<.001 for v in cabin_tests.values())
 for pair in ("CrashPad TachRubber","DialPlate SwitchShell","TachRim SwitchShell",
              "CrashPad G01"):
     assert pair in cabin_tests,pair
@@ -198,8 +221,8 @@ dimensions=read(cabin/"dimensions.json")
 assert [dimensions["instruments"][k]["case_od_mm"] for k in ("Combi","Tach","Speed")]==[100,115,100]
 for side in "LR":
     sweep=dimensions["crank_envelopes"][side]
-    assert sweep["nearest"]=="ReleaseCup"+side and sweep["minimum_mm"]>7.3
-    assert 101<sweep["radius_mm"]<102
+    assert sweep["nearest"]=="DoorSkin"+side and sweep["minimum_mm"]>7.3
+    assert 98<sweep["radius_mm"]<102
 gaps=dimensions["clearance_mm"]
 assert {"DoorSkinL G34L","DoorSkinR G34R","GloveBin DashShelf"} <= set(gaps)
 assert len(gaps)==14 and min(gaps.values())>0
@@ -457,7 +480,7 @@ for sign, side in ((-1,"L"),(1,"R")):
                 # U-shaped clip has unequal legs around the screw axis.
                 if prefix != "Clip":assert abs(middle(fitting,1)-sign*y) < .05
     assert by_key["L15"+side]["number"] == "914 631 934 11"
-    assert abs(middle(by_key["SeatBase"+side],1)*sign-364) < 1
+    assert abs(middle(by_key["SeatBase"+side],1)*sign-337.5) < 1
 for row, entry, chunk in zip(parts, catalog, chunks):
     assert all(entry[k] == v for k, v in row.items()), row["key"]
     data = zlib.decompress(base64.b64decode(chunk, validate=True))
@@ -472,4 +495,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

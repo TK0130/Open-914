@@ -28,15 +28,40 @@ def cards():
                     (680,648),(661,639),(658,611)],[3,3,4,2,4,24,17,18],937)
         cap=roll(roll(cap,3.5,0,163),3.5,0,1100)
         item('DoorRail','Rolled waist pad with top return',cap,pad,114)
-        # Recessed release. A drawn cup with a stepped rim, an operating
-        # paddle with a folded lip and a separate pivot-end lock tab.
-        bowl=card(657,323,341,99,71,13,8.8).fuse(card(665,323,341,83,55,9,14))
-        bowl=roll(bowl,2.6,1,657).cut(card(653,323,341,77,49,7,23))
-        item('ReleaseCup','Recess for inside release',bowl,welt,180,rel)
-        paddle=profile([V(x,y,328) for x,y in [(293,663),(295,659),(337,661),
-                 (337,666),(300,666),(300,674),(293,674)]],[2,2,2,2,2,1,1],26*Z)
-        item('ReleaseLever','Folded interior release paddle',roll(paddle,1.2,2,354),satin,216,rel)
-        item('ReleaseLock','Inside lock tab',roll(card(662,348,341,13,36,3,13),2,1,662),liner,212,rel)
+        # 411 837 071 / 072. The upper handle and lower lock share a
+        # vertical pivot at the forward end. The exposed pads are fluted.
+        bowl=card(654,323,341,100,70,14,11.8).fuse(card(665,323,341,83,55,9,14))
+        bowl=roll(bowl,4.5,1,654)
+        def pocket(y,w,h,r):
+            return outline([V(323+x*w/2,y,341+z*h/2) for x,z in
+                            [(-1,-1),(1,-1),(1,1),(-1,1)]],r)
+        well=Part.makeLoft([pocket(652,89,56,10),pocket(662,79,48,8),
+                            pocket(676,74,44,6)],True,True)
+        bowl=bowl.cut(well).cut(cyl(295,668,314.5,2.6,53))
+        item('ReleaseCup','Tapered inner door release escutcheon',bowl,welt,180,rel)
+        # Chromed return and curved finger blade. The thin witness line
+        # under the upper ribbed pad separates it from the lock paddle.
+        for top in (True,False):
+            z=342 if top else 324
+            bearing=cyl(295,668,z,5.7,16)
+            elbow=profile([V(x,y,z) for x,y in [(290,670),(290,653),(296,649),
+                          (325,649),(325,655),(300,655),(300,670)]],
+                          [2,3,4,1.4,1.3,2,2],16*Z)
+            arm=bearing.fuse(elbow)
+            if top:
+                blade=profile([V(x,y,z) for x,y in [(319,649.7),(334,646),(351,642),
+                    (365,642),(368,646),(366,650),(355,650),(328,654),(319,654)]],
+                    [1.1,8,10,5,4,3,7,8,1],16*Z)
+                blade=roll(roll(blade,1.65,2,z+16),1.65,2,z)
+                arm=arm.fuse(blade)
+            arm=arm.cut(cyl(295,668,z-1,2.45,19))
+            # Half-round ribs roll off the free face into the transition.
+            arm=arm.multiFuse([cyl(295.6,649,z+1.55+2.14*i,.86,27.5,X)
+                              for i in range(7)]).removeSplitter()
+            item('ReleaseLever' if top else 'ReleaseLock',
+                 'Chrome inside door release' if top else 'Fluted lower lock paddle',
+                 arm,'#c8c8c5' if top else '#a9adab',222 if top else 204,rel)
+        item('ReleasePivot','Door release pivot pin',cyl(295,668,315,2.3,52),satin,235,rel)
         if left:
             # Tapered pocket with an open top and continuous side and bottom walls.
             def binform(y,t,i):
@@ -55,12 +80,23 @@ def cards():
             core=xz(616,[(505,351),(928,300),(915,231),(566,231)],[5,12,20,31],46)
             q=roll(box1,9,1,612).cut(roll(core,5,1,616))
             item('PassengerBin','Sloping lower pocket',q,pad,215,'P343-20')
-            # Swept pull rises from the raked arm pad to the upper door.
-            arm=xz(604,[(489,378),(927,325),(935,294),(501,346)],[12,14,9,9],62)
-            arm=roll(arm,7,1,604)
-            pull=strip([V(455,y,z) for y,z in [(660,554),(608,526),(598,496),(615,402),(634,361)]],
-                       34*X,22,27)
-            pull=spun(pull,Y,-10,V(471,630,554))
-            mount=card(645,471,552,47,51,10,21)
+            # Rounded arm cap. The handle sweeps out from the upper
+            # mounting foot, then blends into the sloping horizontal pad.
+            arm=xz(603,[(489,378),(927,325),(935,294),(501,346)],[12,14,9,9],63)
+            arm=roll(roll(arm,11,1,603),3,1,666)
+            def section(x,y,z,w,h,angle):
+                a=math.radians(angle)
+                dx=V(cos(a),0,-sin(a))
+                tangent=V(sin(a),0,cos(a))
+                bank=math.radians(max(0,min(62,(z-480)*1.09)))
+                dy=Y*cos(bank)-tangent*sin(bank)
+                return outline([V(x,y,z)+dx*(w*u/2)+dy*(h*v/2)
+                               for u,v in [(-1,-1),(1,-1),(1,1),(-1,1)]],min(w,h)*.42)
+            rows=[(523,628,354,35,33,-24),(510,619,373,32,32,-23),
+                  (498,614,398,29,29,-17),(483,611,454,26,27,-12),
+                  (475,615,498,27,28,-8),(471,627,522,29,27,-5),
+                  (469,654,541,33,26,-3)]
+            pull=Part.makeLoft([section(*r) for r in rows],True,False,False,3)
+            mount=roll(card(644,469,545,49,58,13,22),8,1,644)
             grip=arm.fuse(pull).fuse(mount).removeSplitter()
-            item('DoorPull','Passenger pull and arm pad',grip,pad,268,'P343-24')
+            item('DoorPull','Contoured passenger grab handle and arm pad',grip,pad,268,'P343-24')

@@ -438,22 +438,28 @@
     "mesh_area_delta": 7.102250761747975e-05
   },
   "ReleaseCupL": {
-    "volume_mm3": 48575.375243013885,
-    "faces": 36,
+    "volume_mm3": 56272.50496158865,
+    "faces": 48,
     "closed": true,
-    "mesh_area_delta": 6.567989241901273e-05
+    "mesh_area_delta": 8.88010134759698e-05
   },
   "ReleaseLeverL": {
-    "volume_mm3": 8194.95694219317,
-    "faces": 30,
+    "volume_mm3": 11019.649175990859,
+    "faces": 90,
     "closed": true,
-    "mesh_area_delta": 5.369298488300256e-05
+    "mesh_area_delta": 0.0001244839996720204
   },
   "ReleaseLockL": {
-    "volume_mm3": 5906.273083999536,
-    "faces": 18,
+    "volume_mm3": 6022.660838865671,
+    "faces": 36,
     "closed": true,
-    "mesh_area_delta": 9.176060349713744e-05
+    "mesh_area_delta": 0.00012220467754020525
+  },
+  "ReleasePivotL": {
+    "volume_mm3": 864.1893071494817,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.0002449085677876939
   },
   "MapBinL": {
     "volume_mm3": 876902.3105019495,
@@ -492,22 +498,28 @@
     "mesh_area_delta": 7.102250761747975e-05
   },
   "ReleaseCupR": {
-    "volume_mm3": 48575.3752430139,
-    "faces": 36,
+    "volume_mm3": 56272.504961588675,
+    "faces": 48,
     "closed": true,
-    "mesh_area_delta": 6.592196690125007e-05
+    "mesh_area_delta": 8.768134170422659e-05
   },
   "ReleaseLeverR": {
-    "volume_mm3": 8194.956942193177,
-    "faces": 30,
+    "volume_mm3": 11019.649175990855,
+    "faces": 90,
     "closed": true,
-    "mesh_area_delta": 5.362237535444514e-05
+    "mesh_area_delta": 0.00012458497367895394
   },
   "ReleaseLockR": {
-    "volume_mm3": 5906.273083999536,
-    "faces": 18,
+    "volume_mm3": 6022.660838865671,
+    "faces": 36,
     "closed": true,
-    "mesh_area_delta": 9.164128414296258e-05
+    "mesh_area_delta": 0.00012121441036982983
+  },
+  "ReleasePivotR": {
+    "volume_mm3": 864.1893071494787,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.0002445974445003385
   },
   "PassengerBinR": {
     "volume_mm3": 381054.8975934724,
@@ -516,9 +528,9 @@
     "mesh_area_delta": 4.143135167522516e-05
   },
   "DoorPullR": {
-    "volume_mm3": 1001836.4742696765,
-    "faces": 46,
+    "volume_mm3": 974093.9358292122,
+    "faces": 52,
     "closed": true,
-    "mesh_area_delta": 5.627463525281762e-05
+    "mesh_area_delta": 9.497381518253079e-05
   }
 }

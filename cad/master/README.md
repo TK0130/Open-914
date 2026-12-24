@@ -18,6 +18,7 @@ Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surfa
 | [Front wheel and hub](https://tk0130.github.io/Open-914/#wheel) | One wheel, front disc, caliper, splash plate and bearings. See [all four corners](https://tk0130.github.io/Open-914/#running). |
 | [GA 2.0 engine](https://tk0130.github.io/Open-914/#engine) | [Crankcase](https://tk0130.github.io/Open-914/#gacase), [rotating assembly](https://tk0130.github.io/Open-914/#crank), [single piston](https://tk0130.github.io/Open-914/#piston), [right bank](https://tk0130.github.io/Open-914/#gabank), [head](https://tk0130.github.io/Open-914/#gahead), [flywheel](https://tk0130.github.io/Open-914/#flywheel) and [powertrain](https://tk0130.github.io/Open-914/#powertrain). Move **Crank** in the piston and crank views. See [design evidence](../ga/README.md) for limitations. |
 | [Oil service parts](https://tk0130.github.io/Open-914/#oil) | [Underside](https://tk0130.github.io/Open-914/#oilfit), [pump](https://tk0130.github.io/Open-914/#oilpump), [gears](https://tk0130.github.io/Open-914/#pumppair), [filter](https://tk0130.github.io/Open-914/#oilfilter), [strainer](https://tk0130.github.io/Open-914/#strainer), [temperature sender](https://tk0130.github.io/Open-914/#sender) and [pressure valves](https://tk0130.github.io/Open-914/#pressure). |
+| [Air cooling study](https://tk0130.github.io/Open-914/#cooling) · [Engine trial](https://tk0130.github.io/Open-914/#airfit) · [Body conflict](https://tk0130.github.io/Open-914/#airspace) | The [56 cooling parts](../ga/README.md#air-cooling) are separate from the installed car. Explode the body conflict view to pull the firewall and tunnel forward. These views download Cooling only. |
 | [Oil cooler](https://tk0130.github.io/Open-914/#cooler) | A separate study in local coordinates. The trial core intersects the [firewall and bulkhead](../ga/README.md#oil-cooler). The two download links in this view point to the standalone cooler. |
 | [Cam to valves](https://tk0130.github.io/Open-914/#timing) | [Camshaft](https://tk0130.github.io/Open-914/#camshaft), [gears](https://tk0130.github.io/Open-914/#camgears), [tubes](https://tk0130.github.io/Open-914/#pushrods), [one lifter and rod](https://tk0130.github.io/Open-914/#follower), [rocker shafts](https://tk0130.github.io/Open-914/#rockerarms) and [installed rockers](https://tk0130.github.io/Open-914/#rockerfit). [Static study](../ga/README.md#camshaft-to-rocker-arms) with estimated cam profiles. |
 | [Valve gear](https://tk0130.github.io/Open-914/#valves) | [Chambers](https://tk0130.github.io/Open-914/#chambers), [intake](https://tk0130.github.io/Open-914/#intake), [exhaust](https://tk0130.github.io/Open-914/#exhaust) and [keeper pair](https://tk0130.github.io/Open-914/#locks). See [section drawings and assumptions](../ga/README.md#valves-and-springs). |
@@ -55,7 +56,7 @@ Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surfa
 * The [cabin study](../cabin/) adds 89 solids. The [controls study](../controls/) updates the tunnel, two window cranks and their rosettes, then adds 69 more solids. It locates the existing seats at X 598, Y ±337.5, Z 146 over the hinge pairs. These are provisional placement coordinates for the seat model origins.
 * The [front axle study](../axle/README.md) adds 145 solids and revises the pan to clear the steering shaft. The assembly is shown straight ahead. No suspension movement or steering travel has been verified.
 * **STEP** contains all 1,389 active solids with unique labels. The [export script](compact.py) shares identical point and direction definitions without rounding coordinates. The generator reopens the compacted file for validation and checks a byte-for-byte gzip round trip. Unpack the repository download once before import. The STEP button in the browser viewer decompresses it automatically. Each occurrence represents one geometric component. Both sides and all individual bearing rollers count separately. These counts differ from the [BOM](../../bom/README.md), which includes unmodeled parts and variant rows.
-* **Browser** includes 1,446 entries, comprising the 1,422 master items and the 24 separate cooler parts, as reduced meshes with per-part position quantization. The [standalone viewer](../../viewer/index.html) works offline after downloading the viewer directory and opening index.html in a modern browser with WebGL 2 and DecompressionStream support. The smaller STL provides a single-color GitHub preview of only the active set. [Triangle ranges](preview-index.json) identify every component in the STL.
+* **Browser** includes 1,502 entries, comprising 1,422 master items, 24 oil cooler parts and 56 air cooling parts, as reduced meshes with per-part position quantization. The [standalone viewer](../../viewer/index.html) works offline after downloading the viewer directory and opening index.html in a modern browser with WebGL 2 and DecompressionStream support. The smaller STL provides a single-color GitHub preview of only the active set. [Triangle ranges](preview-index.json) identify every component in the STL.
 * **Positioning** uses millimeters. Axle stations are X −510 and 1940 with static Z 150. Wheel centers are Y ±671.5 front and ±691.5 rear. The rotor and wheel mounting faces coincide at Y ±711.5 and ±731.5 respectively. **Rear wheel clearance is unresolved.** See the [interference report](../fitments/README.md#wheels-and-brakes). The [brake notes](../discs/README.md) and [bearing notes](../front-bearings/README.md) identify the measured or published inputs and assumptions. No complete vehicle clearance or factory tolerance validation has been performed. Do not use display meshes for measurement or fabrication.
 
 [![Seat shell, foam, covers and exploded view](../fitments/seat-layers.png)](https://tk0130.github.io/Open-914/#driver)
@@ -84,6 +85,8 @@ python cad/drive/drawing.py
 & $fc cad/ga/oil_check.py
 python cad/ga/oil_plate.py
 & $fc cad/ga/cooler.py
+& $fc cad/ga/cooling.py
+python cad/fitments/exchange.py Cooling
 python cad/ga/cooler_web.py
 & $fc cad/ga/axis_check.py
 python cad/ga/pushrod_plate.py
@@ -94,6 +97,8 @@ python cad/ga/drawing.py
 & $fc cad/master/make_master.py step
 & $fc cad/ga/check.py
 & $fc cad/ga/cooler_space.py
+& $fc cad/ga/cooling_space.py
+python cad/ga/cooling_plate.py
 python cad/fitments/exchange.py GA20 ValveDrive Lubrication Open914
 & $fc cad/drive/check.py
 & $fc cad/controls/check.py

@@ -1,0 +1,54 @@
+{
+  "Cooling-GAAirOutlet": {
+    "faces": 265,
+    "edges": [
+      764,
+      764
+    ],
+    "boundary_mm": 6.02606876038746e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.14541001513134688,
+    "centroid_delta_mm": 3.084545264938273e-07,
+    "volume_mm3": 585012.3293740081,
+    "adaptive_delta_mm3": 0.0006827812176197767
+  },
+  "Cooling-GAFanPulley": {
+    "faces": 33,
+    "edges": [
+      105,
+      105
+    ],
+    "boundary_mm": 1.171311335987535e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.5039562381571159,
+    "centroid_delta_mm": 1.1430333380031613e-10,
+    "volume_mm3": 170075.94664535197,
+    "adaptive_delta_mm3": 4.0302984416484833e-07
+  },
+  "Cooling-GATinL": {
+    "faces": 166,
+    "edges": [
+      491,
+      491
+    ],
+    "boundary_mm": 7.879936703448902e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.26337161009723786,
+    "centroid_delta_mm": 1.0797714785322658e-07,
+    "volume_mm3": 83575.12341545924,
+    "adaptive_delta_mm3": 2.6627298211678863e-05
+  },
+  "Cooling-GATinR": {
+    "faces": 160,
+    "edges": [
+      472,
+      472
+    ],
+    "boundary_mm": 6.395096363951666e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.1986864796926966,
+    "centroid_delta_mm": 9.22679620277365e-08,
+    "volume_mm3": 74627.13488708583,
+    "adaptive_delta_mm3": 8.527902537025511e-06
+  }
+}

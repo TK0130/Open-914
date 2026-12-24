@@ -1,0 +1,90 @@
+{
+  "crank_xyz": [
+    1558.0,
+    0.0,
+    216.0
+  ],
+  "active_master": 1389,
+  "cooling": 56,
+  "intersections_mm3": {
+    "GAAirInlet C03": 542.04066,
+    "GAAirOutlet C03": 191.10587,
+    "GAAirInlet C12": 550.47108,
+    "GAFanWheel C05": 5889.75937,
+    "GAFanRivet1 C05": 43.9862,
+    "GAFanRivet3 C05": 48.10624,
+    "GAFanBolt1 C05": 60.31858,
+    "GAFanBolt2 C05": 60.31858,
+    "GAFanBolt3 C05": 60.31858,
+    "GAAirOutlet C05": 9198.87742,
+    "GAFanWheel R01": 1629.5932,
+    "GAFanBolt2 R01": 60.31858,
+    "GAAirOutlet R01": 5123.8255
+  },
+  "tested_pairs": 96,
+  "sections": [
+    {
+      "y": 0,
+      "z": 216.0,
+      "wall": "C05",
+      "wall_aft_x": 1341.9997,
+      "item": "GAFanCenter",
+      "forward_x": 1354.6,
+      "gap_mm": 12.6003
+    },
+    {
+      "y": 110,
+      "z": 216.0,
+      "wall": "C05",
+      "wall_aft_x": 1341.9997,
+      "item": "GAFanRivet1",
+      "forward_x": 1274.0,
+      "gap_mm": -67.9997
+    },
+    {
+      "y": -110,
+      "z": 216.0,
+      "wall": "C05",
+      "wall_aft_x": 1341.9997,
+      "item": "GAFanRivet3",
+      "forward_x": 1274.0,
+      "gap_mm": -67.9997
+    },
+    {
+      "y": 0,
+      "z": 108.0,
+      "wall": "C05",
+      "wall_aft_x": 1357.5804,
+      "item": "GAFanRivet4",
+      "forward_x": 1274.0,
+      "gap_mm": -83.5804
+    },
+    {
+      "y": 0,
+      "z": 324.0,
+      "wall": "R01",
+      "wall_aft_x": 1352.6,
+      "item": "GAFanRivet2",
+      "forward_x": 1274.0,
+      "gap_mm": -78.6
+    },
+    {
+      "y": -220,
+      "z": 333.0,
+      "wall": "R01",
+      "wall_aft_x": 1352.6,
+      "item": "GAAirInlet",
+      "forward_x": 1282.0,
+      "gap_mm": -70.6
+    },
+    {
+      "y": 210,
+      "z": 306.0,
+      "wall": "R01",
+      "wall_aft_x": 1343.9941,
+      "item": "GAAirInlet",
+      "forward_x": 1282.0,
+      "gap_mm": -61.9941
+    }
+  ]
+}

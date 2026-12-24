@@ -1883,5 +1883,155 @@
     "state": "Study",
     "path": "cad/ga/Cooler.step",
     "note": "CoolSeal1 / CoolSeal2. Uninstalled cooler study. Trial core envelope intersects C05 and R01. See cad/ga."
+  },
+  "P104-16": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanHub. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-18": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanSeal. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-19": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanCenter. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-17": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanSpacer. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-43": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanPlate. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-09": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanWheel / GAFanPulley / GAFanRivet1 / GAFanRivet2 / GAFanRivet3 / GAFanRivet4. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed."
+  },
+  "P104-26": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanBolt1 / GAFanBolt2 / GAFanBolt3. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-33": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanLock1 / GAFanLock2 / GAFanLock3. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-47": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAAirInlet / GAAirOutlet. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed."
+  },
+  "P105-05": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAAirLid. GA air cooling study. Geometry and installation unverified."
+  },
+  "P105-03": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAAirScrew1 / GAAirScrew2 / GAAirScrew3 / GAAirScrew4 / GAAirScrew5 / GAAirScrew6 / GAAirScrew7 / GAAirScrew8. GA air cooling study. Geometry and installation unverified."
+  },
+  "P105-01": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAAirLock1 / GAAirLock2 / GAAirLock3 / GAAirLock4 / GAAirLock5 / GAAirLock6 / GAAirLock7 / GAAirLock8. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-25": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapRod. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-23": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapGuide. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-22": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapBushL / GAFlapBushR. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-36": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapClipL / GAFlapClipR. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-34": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapNut. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-30": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapWasher. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-28": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapBolt. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-05": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatBody. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-02": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatSupport. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-12": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatFix. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-16": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatWasher. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-43": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatUnion. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-47": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatWheel. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-48": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatBolt. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-50": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatSeal. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-42": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatWire. GA air cooling study. Geometry and installation unverified."
+  },
+  "P107-06": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GATinR. GA air cooling study. Geometry and installation unverified."
+  },
+  "P107-28": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GATinL. Early GA through GA0 016 000. Pressing and plug centers unverified."
   }
 }

@@ -241,6 +241,40 @@ for entry,payload in zip(bench,bench_chunks):
     assert [entry[n] for n in ("name","row","color")]==cooler[k][:3]
     assert progress[entry["row"]]["path"]=="cad/ga/Cooler.step" and k in progress[entry["row"]]["note"]
     assert len(zlib.decompress(base64.b64decode(payload,validate=True)))==entry["count"]*6+entry["faces"]*(12 if entry["wide"] else 6)
+air=read(ga_folder/"cooling.json")
+assert len(air)==56 and not set(air).intersection(set(active)|set(cooler))
+assert features(ga_folder/"Cooling.FCStd")=={k:"Part::Feature" for k in air}
+air_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"Cooling.step").read_bytes())
+assert air_products==[b"Cooling"]+[(k+"  "+v[0]).encode() for k,v in air.items()]
+air_pairs=read(ga_folder/"cooling-fit.json")
+assert len(air_pairs)==137 and all(0<=v<.001 for v in air_pairs.values())
+space=read(ga_folder/"cooling-space.json")
+assert space["active_master"]==len(active) and space["cooling"]==len(air)
+assert {k.split()[1] for k in space["intersections_mm3"]}=={"C03","C05","C12","R01"}
+assert len(space["sections"])==7
+for probe in space["sections"]:
+    assert abs(probe["gap_mm"]-(probe["forward_x"]-probe["wall_aft_x"]))<.0002
+    if abs(probe["y"])==110:assert abs(probe["gap_mm"]+68)<.001
+exchange=read(ga_folder/"cooling-exchange.json")
+assert set(exchange)=={"Cooling-"+k for k in ("GATinL","GATinR","GAAirOutlet","GAFanPulley")}
+for comparison in exchange.values():
+    assert comparison["adaptive_delta_mm3"]<.1 and comparison["centroid_delta_mm"]<.001
+    assert comparison["boundary_mm"]<.001
+js=(root/"viewer/cooling.js").read_text(encoding="utf8").splitlines()
+air_rows=json.loads(js[0].removeprefix("catalog.push(...").removesuffix(");"))
+payloads=json.loads(js[1].removeprefix("chunks.push(...").removesuffix(");"))
+assert len(air_rows)==len(payloads)==len(air) and [o["key"] for o in air_rows]==list(air)
+assert len({o["row"] for o in air_rows})==30
+for entry,payload in zip(air_rows,payloads):
+    k=entry["key"]
+    assert not entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[n] for n in ("name","row","color","offset","group")]==air[k]
+    assert bool(entry["number"])==(entry["row"] not in ("P104-09","P104-47"))
+    assert progress[entry["row"]]["path"]=="cad/ga/Cooling.step" and k in progress[entry["row"]]["note"]
+    stream=zlib.decompress(base64.b64decode(payload,validate=True))
+    n=entry["count"]
+    assert len(stream)==n*6+entry["faces"]*(12 if entry["wide"] else 6)
+    assert max(memoryview(stream)[n*6:].cast("I" if entry["wide"] else "H"))<n
 ga_pairs=read(ga_folder/"interference.json")
 assert len(ga_pairs)==1340 and all(0<=v<.001 for v in ga_pairs.values())
 ga_gaps=read(ga_folder/"dimensions.json")
@@ -643,4 +677,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

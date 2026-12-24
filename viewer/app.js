@@ -51,6 +51,9 @@ const axlePart=o=>['Front suspension','Steering rack','Steering column'].include
 const frontHub=o=>o.group==='Front brakes'||o.group==='Front bearings';
 const cornerBrake=o=>o.group==='Front calipers and shields'&&o.key.endsWith('L');
 const plate=o=>/^(Splash|ShieldBolt|ShieldLock)/.test(o.key);
+const coolingGroups=['GA impeller','GA fan housing','GA thermostat','GA air flaps','GA cylinder tins'];
+const airPart=o=>coolingGroups.includes(o.group);
+const airViews=['cooling','airfit','airspace','fan','housing','flaps','thermostat','tin'];
 const gaPart=o=>o.evidence==='cad/ga/README.md'&&o.base;
 const valvePart=o=>o.group==='GA valve gear';
 const camPart=o=>o.group==='GA camshaft';
@@ -118,6 +121,14 @@ const views={
  crank:['Crank and pistons',gaMoving,'71 mm stroke, 131 mm rods and 24 mm pins. Move Crank to inspect the slider-crank motion. No continuous clearance or timing validation.'],
  piston:['Piston and barrel',o=>o.key==='GABarrelAR'||o.group==='GA piston group'&&o.key.endsWith('RF'),'94 mm cylinder and dished piston. Use Explode to see the pin, ring lands and rod shells.'],
  oil:['Oil service parts',oilPart,'Pump, filter, strainer, sender and both pressure valves. Static layout with the case hidden. Oil galleries and pickup are incomplete.'],
+ cooling:['GA air cooling · study',airPart,'Trial assembly at the crank nose. It intersects the body. Explode to separate the two castings, impeller, flaps and tins.'],
+ airfit:['Cooling on GA engine',o=>airPart(o)||gaPart(o),'Static trial on the 365-piece engine. Explode to lift off the cooling parts. Downloads contain the cooling study only.'],
+ airspace:['Firewall conflict',o=>airPart(o)||['C03','C05','C12','R01'].includes(o.key),'The fan crosses the firewall and the housing reaches the tunnel. Explode to move the body panels forward for inspection. Downloads contain the cooling study only.'],
+ fan:['Fan and pulley',byGroup('GA impeller'),'Four tie bosses and 44 blades. Explode to inspect the crank hub, drive groove and three M8 fasteners. The impeller part number needs confirmation.'],
+ housing:['Split fan housing',byGroup('GA fan housing'),'Inspect the two bank outlets, timing opening, cast ribs and eight recessed fasteners.'],
+ flaps:['Cooling flaps',o=>['GA thermostat','GA air flaps'].includes(o.group),'Cold pose. Follow the cable from the bellows around the guide roller to the lever on the cross shaft. Travel is unverified.'],
+ thermostat:['Thermostat and roller',byGroup('GA thermostat'),'35 mm bellows and a 469 mm cable path. The fixing points need measurement on a GA case.'],
+ tin:['GA cylinder tins',byGroup('GA cylinder tins'),'Inspect the raised mouths, reinforcement beads, plug openings and scalloped intake cutouts. Left cover is the early GA study.'],
  cooler:['Oil cooler · bench',o=>o.group==='GA cooler','Detached cooler. The trial position crosses the firewall. Explode for the fin sheets, shroud, plates and oil seals. Downloads here contain the cooler only.'],
  oilfit:['Crankcase underside',o=>oilPart(o)||o.group==='GA crankcase','Inspect the service openings and pressure valves. Explode to move the oil components away from the case.'],
  oilpump:['Oil pump',o=>o.group==='GA oil pump','Inner cover and four M6 fasteners face the cam. Explode to expose the drive tang and idler. Tooth form and centres are estimated.'],
@@ -387,6 +398,8 @@ function draw(at=null){
  }else if(valvePart(o)&&['engine','powertrain','gabank','service'].includes(G.value)){
   shift[0]=0;shift[1]=(o.key.endsWith('R')?1:-1)*395;shift[2]=0;
  }
+ if(G.value==='airfit'&&gaPart(o))shift.fill(0);
+ if(G.value==='airspace')shift.splice(0,3,airPart(o)?0:-430,0,0);
  if(G.value==='oilfit'&&o.group==='GA crankcase')shift.fill(0);
  if(G.value==='oilpump'||G.value==='pumppair'){
   shift[0]=(shift[0]+158)*.75;
@@ -454,6 +467,7 @@ function draw(at=null){
 
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
+ if(airPart(o))return 'cooling';
  if(o.group==='GA cooler')return 'cooler';
  if(o.base)return 'service';
  if(o.key==='Fullseat')return 'seat';if(o.key==='SeatFoam')return 'foam';
@@ -477,10 +491,10 @@ async function show(){
  clearHover();hitValid=false;
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
- const bench=G.value==='cooler',raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
- $('native').href=raw+(bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
- $('step').href=raw+(bench?'ga/Cooler.step':'master/Open914.step.gz');
- $('guide').href=base+(bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
+ const bench=G.value==='cooler',air=airViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
+ $('native').href=raw+(air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
+ $('step').href=raw+(air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
+ $('guide').href=base+(air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
  active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
  $('report').href=gh+'/issues/new?'+new URLSearchParams({
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
@@ -519,6 +533,10 @@ function change(){
  if(G.value==='dashboard')pose(1.66,.24);
  else if(G.value==='instruments')pose(1.58,.05);
  else if(G.value==='dashpanel')pose(1.55,.03);
+ else if(G.value==='airspace')pose(.18,.28);
+ else if(G.value==='tin')pose(-.56,1.04);
+ else if(G.value==='flaps'||G.value==='thermostat')pose(-.42,.39);
+ else if(airViews.includes(G.value))pose(-1.17,G.value==='airfit'?.56:.34);
  else if(G.value==='cooler')pose(1.13,.93);
  else if(G.value==='oil'||G.value==='oilfit')pose(-2.19,-.72);
  else if(G.value==='oilpump')pose(1.02,.33);

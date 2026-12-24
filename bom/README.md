@@ -115,6 +115,36 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P097-13 | 900 123 007 30 | [GATempRing. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
 | P102-03 | 021 117 021 B | [CoolTube1 / CoolFin1 / CoolTube2 / CoolFin2 / CoolTube3 / CoolFin3 / CoolTube4 / CoolFin4 / CoolTube5 / CoolFin5 / CoolTube6 / CoolFin6 / CoolTube7 / CoolFin7 / CoolTube8 / CoolFin8 / CoolTube9 / CoolFoot / CoolBack / CoolWrap / CoolFoam1 / CoolFoam2. Uninstalled cooler study. Trial core envelope intersects C05 and R01. See cad/ga.](../cad/ga/Cooler.step) | Study |
 | P102-04 | 021 117 151 A | [CoolSeal1 / CoolSeal2. Uninstalled cooler study. Trial core envelope intersects C05 and R01. See cad/ga.](../cad/ga/Cooler.step) | Study |
+| P104-09 | 021 119 031 AD | [GAFanWheel / GAFanPulley / GAFanRivet1 / GAFanRivet2 / GAFanRivet3 / GAFanRivet4. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed.](../cad/ga/Cooling.step) | Study |
+| P104-16 | 021 119 119 | [GAFanHub. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P104-17 | 021 119 121 | [GAFanSpacer. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P104-18 | 021 119 125 A | [GAFanSeal. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P104-19 | N 014 326 1 | [GAFanCenter. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P104-26 | N 010 246 4 | [GAFanBolt1 / GAFanBolt2 / GAFanBolt3. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P104-33 | N 012 241 11 | [GAFanLock1 / GAFanLock2 / GAFanLock3. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P104-43 | 021 119 131 | [GAFanPlate. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P104-47 | 021 119 199 D | [GAAirInlet / GAAirOutlet. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed.](../cad/ga/Cooling.step) | Study |
+| P105-01 | N 012 226 5 | [GAAirLock1 / GAAirLock2 / GAAirLock3 / GAAirLock4 / GAAirLock5 / GAAirLock6 / GAAirLock7 / GAAirLock8. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P105-03 | N 010 719 2 | [GAAirScrew1 / GAAirScrew2 / GAAirScrew3 / GAAirScrew4 / GAAirScrew5 / GAAirScrew6 / GAAirScrew7 / GAAirScrew8. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P105-05 | 021 119 233 A | [GAAirLid. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P107-06 | 039 119 299 A | [GATinR. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P107-28 | 039 119 300 | [GATinL. Early GA through GA0 016 000. Pressing and plug centers unverified.](../cad/ga/Cooling.step) | Study |
+| P111-02 | 022 119 155 | [GAStatSupport. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-05 | 021 119 159 A | [GAStatBody. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-12 | 900 075 078 02 | [GAStatFix. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-16 | N 011 654 2 | [GAStatWasher. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-22 | 021 119 187 | [GAFlapBushL / GAFlapBushR. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-23 | 021 119 309 | [GAFlapGuide. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-25 | 021 119 711 | [GAFlapRod. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-28 | 900 075 116 02 | [GAFlapBolt. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-30 | 900 025 002 02 | [GAFlapWasher. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-34 | 021 119 725 | [GAFlapNut. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-36 | 021 119 729 A | [GAFlapClipL / GAFlapClipR. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-42 | 021 119 751 | [GAStatWire. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-43 | 070 119 765 | [GAStatUnion. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-47 | 021 119 769 A | [GAStatWheel. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-48 | 271 821 767 | [GAStatBolt. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P111-50 | 021 119 955 | [GAStatSeal. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P139-57 | 039 101 301 C | [GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P141-62 |  | [GACamBearing1R / GACamBearing1L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |
 | P142-03 |  | [GACamBearing2R / GACamBearing2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |

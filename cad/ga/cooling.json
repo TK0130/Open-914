@@ -1,0 +1,618 @@
+{
+  "GAFanHub": [
+    "Stepped crank hub",
+    "P104-16",
+    "#666b6c",
+    [
+      -18.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanSeal": [
+    "Hub O-ring",
+    "P104-18",
+    "#25282c",
+    [
+      -8.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanCenter": [
+    "Self-locking M8 x 30 hub bolt",
+    "P104-19",
+    "#a2a9aa",
+    [
+      -115.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanSpacer": [
+    "Three-hole fan spacer",
+    "P104-17",
+    "#a2a9aa",
+    [
+      -40.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanPlate": [
+    "Hub backing washer",
+    "P104-43",
+    "#c3caca",
+    [
+      -57.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanWheel": [
+    "Radial fan wheel with ribbed back",
+    "P104-09",
+    "#494748",
+    [
+      -104.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanPulley": [
+    "Grooved generator drive pulley",
+    "P104-09",
+    "#1c2024",
+    [
+      -178.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanRivet1": [
+    "Pulley tie 1",
+    "P104-09",
+    "#666b6c",
+    [
+      -210.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanRivet2": [
+    "Pulley tie 2",
+    "P104-09",
+    "#666b6c",
+    [
+      -210.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanRivet3": [
+    "Pulley tie 3",
+    "P104-09",
+    "#666b6c",
+    [
+      -210.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanRivet4": [
+    "Pulley tie 4",
+    "P104-09",
+    "#666b6c",
+    [
+      -210.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanBolt1": [
+    "M8 x 45 fan bolt 1",
+    "P104-26",
+    "#a2a9aa",
+    [
+      -270.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanLock1": [
+    "B8 x 15 spring washer 1",
+    "P104-33",
+    "#c3caca",
+    [
+      -238.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanBolt2": [
+    "M8 x 45 fan bolt 2",
+    "P104-26",
+    "#a2a9aa",
+    [
+      -270.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanLock2": [
+    "B8 x 15 spring washer 2",
+    "P104-33",
+    "#c3caca",
+    [
+      -238.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanBolt3": [
+    "M8 x 45 fan bolt 3",
+    "P104-26",
+    "#a2a9aa",
+    [
+      -270.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAFanLock3": [
+    "B8 x 15 spring washer 3",
+    "P104-33",
+    "#c3caca",
+    [
+      -238.0,
+      -0.0,
+      -0.0
+    ],
+    "GA impeller"
+  ],
+  "GAAirInlet": [
+    "Intake half of fan housing",
+    "P104-47",
+    "#99988c",
+    [
+      -275.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirOutlet": [
+    "Discharge half of fan housing",
+    "P104-47",
+    "#99988c",
+    [
+      -44.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirLid": [
+    "Timing inspection lid",
+    "P105-05",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      80.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirScrew1": [
+    "M6 x 20 slotted screw 1",
+    "P105-03",
+    "#a2a9aa",
+    [
+      -342.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirLock1": [
+    "B6 split washer 1",
+    "P105-01",
+    "#a2a9aa",
+    [
+      -315.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirScrew2": [
+    "M6 x 20 slotted screw 2",
+    "P105-03",
+    "#a2a9aa",
+    [
+      -342.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirLock2": [
+    "B6 split washer 2",
+    "P105-01",
+    "#a2a9aa",
+    [
+      -315.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirScrew3": [
+    "M6 x 20 slotted screw 3",
+    "P105-03",
+    "#a2a9aa",
+    [
+      -342.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirLock3": [
+    "B6 split washer 3",
+    "P105-01",
+    "#a2a9aa",
+    [
+      -315.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirScrew4": [
+    "M6 x 20 slotted screw 4",
+    "P105-03",
+    "#a2a9aa",
+    [
+      -342.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirLock4": [
+    "B6 split washer 4",
+    "P105-01",
+    "#a2a9aa",
+    [
+      -315.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirScrew5": [
+    "M6 x 20 slotted screw 5",
+    "P105-03",
+    "#a2a9aa",
+    [
+      -342.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirLock5": [
+    "B6 split washer 5",
+    "P105-01",
+    "#a2a9aa",
+    [
+      -315.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirScrew6": [
+    "M6 x 20 slotted screw 6",
+    "P105-03",
+    "#a2a9aa",
+    [
+      -342.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirLock6": [
+    "B6 split washer 6",
+    "P105-01",
+    "#a2a9aa",
+    [
+      -315.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirScrew7": [
+    "M6 x 20 slotted screw 7",
+    "P105-03",
+    "#a2a9aa",
+    [
+      -342.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirLock7": [
+    "B6 split washer 7",
+    "P105-01",
+    "#a2a9aa",
+    [
+      -315.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirScrew8": [
+    "M6 x 20 slotted screw 8",
+    "P105-03",
+    "#a2a9aa",
+    [
+      -342.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAAirLock8": [
+    "B6 split washer 8",
+    "P105-01",
+    "#a2a9aa",
+    [
+      -315.0,
+      -0.0,
+      -0.0
+    ],
+    "GA fan housing"
+  ],
+  "GAFlapRod": [
+    "Cross shaft, pinch arm and driver blade",
+    "P111-25",
+    "#494748",
+    [
+      0.0,
+      0.0,
+      85.0
+    ],
+    "GA air flaps"
+  ],
+  "GAFlapGuide": [
+    "Passenger oil cooler air guide",
+    "P111-23",
+    "#666b6c",
+    [
+      25.0,
+      70.0,
+      45.0
+    ],
+    "GA air flaps"
+  ],
+  "GAFlapBushL": [
+    "Shaft bearing L",
+    "P111-22",
+    "#25282c",
+    [
+      0.0,
+      -30.0,
+      130.0
+    ],
+    "GA air flaps"
+  ],
+  "GAFlapClipL": [
+    "Retaining strap L",
+    "P111-36",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      169.0
+    ],
+    "GA air flaps"
+  ],
+  "GAFlapBushR": [
+    "Shaft bearing R",
+    "P111-22",
+    "#25282c",
+    [
+      0.0,
+      30.0,
+      130.0
+    ],
+    "GA air flaps"
+  ],
+  "GAFlapClipR": [
+    "Retaining strap R",
+    "P111-36",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      169.0
+    ],
+    "GA air flaps"
+  ],
+  "GAFlapNut": [
+    "M4 square cable clamp nut",
+    "P111-34",
+    "#c3caca",
+    [
+      0.0,
+      37.0,
+      103.0
+    ],
+    "GA air flaps"
+  ],
+  "GAFlapWasher": [
+    "A4.3 clamp washer",
+    "P111-30",
+    "#c3caca",
+    [
+      0.0,
+      -30.0,
+      103.0
+    ],
+    "GA air flaps"
+  ],
+  "GAFlapBolt": [
+    "M4 x 8 clamp screw",
+    "P111-28",
+    "#a2a9aa",
+    [
+      0.0,
+      -58.0,
+      103.0
+    ],
+    "GA air flaps"
+  ],
+  "GAStatBody": [
+    "Expansion thermostat, 35 mm cold body",
+    "P111-05",
+    "#b17a42",
+    [
+      36.0,
+      -110.0,
+      -34.0
+    ],
+    "GA thermostat"
+  ],
+  "GAStatSupport": [
+    "U-shaped thermostat support",
+    "P111-02",
+    "#494748",
+    [
+      100.0,
+      -110.0,
+      -34.0
+    ],
+    "GA thermostat"
+  ],
+  "GAStatFix": [
+    "M8 x 15 thermostat bolt",
+    "P111-12",
+    "#a2a9aa",
+    [
+      175.0,
+      -110.0,
+      -34.0
+    ],
+    "GA thermostat"
+  ],
+  "GAStatWasher": [
+    "Thermostat retaining washer",
+    "P111-16",
+    "#c3caca",
+    [
+      144.0,
+      -110.0,
+      -34.0
+    ],
+    "GA thermostat"
+  ],
+  "GAStatUnion": [
+    "M7 x 0.75 cable union",
+    "P111-43",
+    "#a2a9aa",
+    [
+      -29.0,
+      -110.0,
+      -34.0
+    ],
+    "GA thermostat"
+  ],
+  "GAStatWheel": [
+    "Grooved cable roller",
+    "P111-47",
+    "#25282c",
+    [
+      -49.0,
+      -110.0,
+      -34.0
+    ],
+    "GA thermostat"
+  ],
+  "GAStatBolt": [
+    "M6 roller fastener",
+    "P111-48",
+    "#a2a9aa",
+    [
+      -68.0,
+      -110.0,
+      -34.0
+    ],
+    "GA thermostat"
+  ],
+  "GAStatSeal": [
+    "Roller sealing washer",
+    "P111-50",
+    "#c3caca",
+    [
+      -16.0,
+      -110.0,
+      -34.0
+    ],
+    "GA thermostat"
+  ],
+  "GAStatWire": [
+    "469 mm thermostat cable",
+    "P111-42",
+    "#a2a9aa",
+    [
+      -9.0,
+      -110.0,
+      -34.0
+    ],
+    "GA thermostat"
+  ],
+  "GATinR": [
+    "Upper cylinder air cover R",
+    "P107-06",
+    "#343638",
+    [
+      0.0,
+      120.0,
+      220.0
+    ],
+    "GA cylinder tins"
+  ],
+  "GATinL": [
+    "Upper cylinder air cover L",
+    "P107-28",
+    "#343638",
+    [
+      0.0,
+      -120.0,
+      220.0
+    ],
+    "GA cylinder tins"
+  ]
+}

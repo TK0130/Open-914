@@ -101,6 +101,34 @@ This separate study follows the Porsche [114-10 drawing](../../Stock%20parts/KAT
 
 **Placement remains unresolved.** The [air flap discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/93504-pics-how-cooling-flaps-work.html) supports a passenger-side location. For a [trial placement](cooler-space.json), the seals meet the current fan face with the ports facing aft. The rectangular core envelope intersects C05 and R01. At Y 145, Z 216 the model gives 72.4 mm between C05 and the forward right cylinder fin, less than the assumed 75 mm stack. This is a conflict between provisional models. The cooler remains in local coordinates outside the installed master. Please measure the fan face relative to the bell, the port heights, three mounting stud centres and clearance to the firewall on an original car.
 
+## Air cooling
+
+[On the GA engine](https://tk0130.github.io/Open-914/#airfit) · [Cooling assembly](https://tk0130.github.io/Open-914/#cooling) · [FreeCAD](Cooling.FCStd) · [STEP](Cooling.step) · [56 occurrences](cooling.json) · [Firewall conflict](https://tk0130.github.io/Open-914/#airspace)
+
+**The fan crosses the firewall in this trial.** The cooling files share the crank datum of GA20. Load the two files at their saved origins to reproduce the engine view. The installed master excludes the cooling study. All eight cooling presets download the separate cooling files, including when the viewer shows the engine or body for context.
+
+[![GA cooling trial on the engine, split housing, radial fan, controls and cylinder covers](cooling.png)](https://tk0130.github.io/Open-914/#airfit)
+
+| Inspect | Evidence and assumptions |
+|---|---|
+| [Impeller and pulley](https://tk0130.github.io/Open-914/#fan) | The [front and rear photos of a refurbished Type 4 wheel](https://www.aircooledshop.com/category-6/category-140/category-144/VW-021119113E.html?language=en) show four tie positions. I counted eleven blades between adjacent ties and nine webs behind the dish. The three M8 × 45 bolts and B8 × 15 washers follow [Porsche USA plate 115-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=103). The 236 mm outer diameter, 48 mm bolt circle, hub register, blade section and belt profile are estimates. The modeled M8 central bolt sits in the existing 10 mm crank drilling. Thread engagement and crank keying remain open. |
+| [Fan housing](https://tk0130.github.io/Open-914/#housing) | [Front and rear photos of a 914 2.0 housing](https://www.craigslist.org/view/d/san-jose-porsche-engine-cooling-fan/sQT5yy3g4WJLed3JNJjLnS) show the asymmetric outlets, stepped intake, rib grid, case ears and split casting. The lid and eight M6 × 20 fasteners follow plate 115-00. Plenum sections, the 4 mm nominal wall and screw locations need measurements. The generator and heater connections remain open. |
+| [Shaft and flaps](https://tk0130.github.io/Open-914/#flaps) | [Plate 115-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=110) and [Type 4 engine photo](https://www.ratwell.com/dotmac/Pictures/Engine2/06-AsymmetricFlaps.jpg) show a ribbed driver blade and a separate bent cooler guide. The pivot, clips, lever, clamp stack and guide are static. The return spring, guide hinge, mounting seats and hot travel still need verification. |
+| [Thermostat](https://tk0130.github.io/Open-914/#thermostat) | [Ratwell’s Type 4 guide](https://www.ratwell.com/technical/Thermostats.html), [hardware photo](https://www.ratwell.com/dotmac/Pictures/Maintenance2/220-ThermostatHardware.jpg) and [installed routing](https://www.ratwell.com/dotmac/Pictures/AVP/82-Thermostat.jpg) support the 35 mm cold body, M8 × 15 bolt, M7 × 0.75 union and 469 mm cable. The script checks both tangents and the quarter-circle length. The roller radius, bellows folds, free tail, bracket position and cable tension need a GA sample. |
+| [Cylinder covers](https://tk0130.github.io/Open-914/#tin) | [Plate 115-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=106) identifies 039 119 299 A on the right and 039 119 300 on the left through GA0 016 000. The [914 2.0 replacement set](https://lnengineering.com/rabys-aircooled-technology-porsche-914-2-0l-carbon-fiber-engine-tin-set/) shows the raised inlets, paired beads, plug apertures and scalloped intake openings. It is a composite replacement. The original pressing profiles, 1 mm nominal gauge, holes and returns are estimates. Lower deflectors, peripheral tin and seals remain open. |
+
+The 30 study rows include P104-09 and P104-47 as diagram references. Their engine ranges name EC. The viewer withholds both numbers pending GA identification. The reference parts and subcomponents do not establish interchangeability or EC fit.
+
+### Clearance and checks
+
+[![Horizontal section of the modeled firewall, fan, housing and crankshaft](cooling.svg)](cooling.svg)
+
+The [master comparison](cooling-space.json) tested 96 candidate pairs after bounding-box rejection across 1,389 active solids. The trial has 13 positive intersections involving the lower firewall C05, upper back panel R01, tunnel C03 and access lid C12. None involves the GA engine. The separate oil cooler remains unregistered and was excluded. Negative gaps give the axial distance by which the front of the cooling part passes the rear surface of the wall at that probe. They do not specify a repair or a translation for the drivetrain.
+
+The [internal comparison](cooling-fit.json) found no shared solid volume above 0.001 mm³ in 137 candidate pairs. The export reopens all 56 solids. The [independent STEP audit](cooling-exchange.json) checks four parts that exceeded the first volume comparison, using trimmed-edge sampling and adaptive integration. These checks cover reproduction and a single static pose. They cannot validate factory tolerances, fan balance, running clearance, cooling performance or mounting fit.
+
+**Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
+
 ## Design evidence
 
 | Source | Application and limits |
@@ -116,13 +144,13 @@ The [94 installed register lines](../../BOM.html) include parent sets. The proje
 
 ## Checks and open work
 
-The model places the main axis at Y 0, Z 216. The provisional crank midpoint is X 1558 and the bell face is X 1744. At outer dead centre the pin is 166.5 mm from the axis, the crown is at 201.7 and the barrel ends at 203.1. The 40 mm bank stagger, case width, barrel base at 110 mm, cover planes and 1.4 mm deck gap are layout assumptions. Reserve judgement on firewall clearance until the fan, shroud and engine support are in place.
+The model places the main axis at Y 0, Z 216. The provisional crank midpoint is X 1558 and the bell face is X 1744. At outer dead centre the pin is 166.5 mm from the axis, the crown is at 201.7 and the barrel ends at 203.1. The 40 mm bank stagger, case width, barrel base at 110 mm, cover planes and 1.4 mm deck gap are layout assumptions. The [fan trial](#air-cooling) now shows where these assumptions conflict with the body.
 
 * [Static check](interference.json) covers all 1,340 overlapping bounding-box pairs involving the engine in the active master. No pair exceeded 0.001 mm³ common volume. [18 separations](dimensions.json) include 0.10 mm at the clutch lining, 0.08 mm at the pilot and 0.20 mm at the bell. These are intentional CAD gaps. No clamping loads or running fits are represented.
 * [Motion samples](motion.json) check five solid pairs at nine angles on the forward right throw. The rod, crank, piston, case and barrel use the same slider-crank dimensions as the viewer. The bush and pin centres must coincide. This excludes continuous sweep, other throws, tolerances, oil films, flex, balance and valve timing.
 * [Mesh audit](checks.json) and [STEP audit](exchange.json) check reproduction of the model. The exchange audit compares both sets of trimmed boundaries and independently integrates volume and centroid where the initial STEP comparison exceeds tolerance.
 * On the four intake rocker sockets, the CAD kernel reports different integrals across the seam of the same spherical cap. The [socket audit](socket_mass.py) reads the sphere and circular trim independently in each file, integrates the remaining faces with a disk over the opening and subtracts the exact cap volume and first moment. It also checks the result against the native solid's original integral. The report preserves the raw discrepancies alongside the corrected values. These are export checks only.
-* The pushrod tube retaining wires, complete oil circuit, fasteners beyond the illustrated subset, cooling system, injection, exhaust, supports, internal transmission gears and EC engine remain open. Please contribute scaled photos of the case split and head faces, cylinder-base to deck measurements, crank journal station widths and bell-to-fan dimensions through [a fit report](../../CONTRIBUTING.md).
+* The pushrod tube retaining wires, complete oil circuit, fasteners beyond the illustrated subset, remaining cooling ducts, injection, exhaust, supports, internal transmission gears and EC engine remain open. Please contribute scaled photos of the case split and head faces, cylinder-base to deck measurements, crank journal station widths and bell-to-fan dimensions through [a fit report](../../CONTRIBUTING.md).
 
 ## Rebuild
 
@@ -137,6 +165,8 @@ From the root, use the [master environment](../master/README.md#rebuild-and-chec
 & $fc cad/ga/oil_check.py
 python cad/ga/oil_plate.py
 & $fc cad/ga/cooler.py
+& $fc cad/ga/cooling.py
+python cad/fitments/exchange.py Cooling
 python cad/ga/cooler_web.py
 & $fc cad/ga/axis_check.py
 python cad/ga/pushrod_plate.py
@@ -144,8 +174,8 @@ python cad/ga/pushrod_plate.py
 python cad/ga/valve_plate.py
 & $fc cad/ga/motion.py
 python cad/ga/drawing.py
-blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface GAair GAfanSplit GAimpeller GAairFlaps GAstat GAtins
 python cad/ga/board.py
 ```
 
-After the master export, run `& $fc cad/ga/check.py` and `& $fc cad/ga/cooler_space.py`, then `python cad/fitments/exchange.py GA20 ValveDrive Lubrication Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.
+After the master export, run `& $fc cad/ga/check.py`, `& $fc cad/ga/cooler_space.py`, `& $fc cad/ga/cooling_space.py` and `python cad/ga/cooling_plate.py`, then `python cad/fitments/exchange.py GA20 ValveDrive Lubrication Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.

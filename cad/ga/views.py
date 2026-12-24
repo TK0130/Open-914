@@ -67,3 +67,17 @@ cool=json.loads(Path('cad/ga/cooler.json').read_text())
 meta.update(cool)
 shot('GAcooler',list(cool),(.55,-.29,1),1740,963,{k:[19,0,0] for k in ['CoolSeal1','CoolSeal2']})
 shot('GAcoolface',list(cool),(1,-.29,.45),1560,876)
+
+air=json.loads(Path('cad/ga/cooling.json').read_text())
+engine=list(json.loads(Path('cad/ga/parts.json').read_text()))
+meta.update(air)
+fan=select('GA impeller')
+castings=select('GA fan housing')
+shot('GAair',list(air)+engine,(-1,-.64,.69),2020,1050)
+shot('GAfanSplit',fan+castings,(-.48,-1,.42),1850,1030,
+     {k:[-400 if k=='GAAirInlet' else -485 if k.startswith(('GAAirScrew','GAAirLock')) else
+         -156 if k in fan else 0,0,64 if k=='GAAirLid' else 0] for k in fan+castings})
+shot('GAimpeller',fan,(-1,.39,.31),1120,915)
+shot('GAairFlaps',select('GA air flaps'),(.38,-.21,.31),1400,690)
+shot('GAstat',[k for k in select('GA thermostat') if k!='GAStatWire'],(.39,-1,.46),1240,670)
+shot('GAtins',select('GA cylinder tins'),(-.36,-.54,1),1310,1010)

@@ -1,0 +1,38 @@
+{
+  "fiberglass 0": {
+    "samples": 57007,
+    "min_projected_step_mm": 0.9421014341994698
+  },
+  "fiberglass 0.5": {
+    "samples": 57007,
+    "min_projected_step_mm": 0.9406460175507603
+  },
+  "fiberglass 1": {
+    "samples": 57007,
+    "min_projected_step_mm": 0.9379101606342509
+  },
+  "foam 0": {
+    "samples": 57007,
+    "min_projected_step_mm": 0.8278494605930259
+  },
+  "foam 0.5": {
+    "samples": 57007,
+    "min_projected_step_mm": 2.0654990417831955
+  },
+  "foam 1": {
+    "samples": 57007,
+    "min_projected_step_mm": 1.388109994954173
+  },
+  "cover 0": {
+    "samples": 57007,
+    "min_projected_step_mm": 0.14913566479200233
+  },
+  "cover 0.5": {
+    "samples": 57007,
+    "min_projected_step_mm": 0.14942539375552194
+  },
+  "cover 1": {
+    "samples": 57007,
+    "min_projected_step_mm": 0.14971337817472505
+  }
+}

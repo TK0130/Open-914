@@ -8,3 +8,14 @@ viewer/model.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary
+cad/rear/*.step binary
+cad/targa/*.step binary
+cad/fitments/*.step binary
+cad/windshield/*.step binary
+cad/tail/*.step binary
+cad/rockers/*.step binary
+cad/axle/*.step binary
+cad/seams/*.step binary
+cad/cabin/*.step binary
+cad/controls/*.step binary
+cad/drive/*.step binary

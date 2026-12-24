@@ -1,0 +1,36 @@
+{
+ "Hatch": [
+  "B13",
+  "B15",
+  "B16L",
+  "B16R",
+  "B18L",
+  "B18R",
+  "B19",
+  "B20L",
+  "B20R",
+  "B21L",
+  "B21R",
+  "SpringL",
+  "SpringR",
+  "LidHook",
+  "LetterP",
+  "LetterO",
+  "LetterR",
+  "LetterS",
+  "LetterC",
+  "LetterH",
+  "LetterE",
+  "B14",
+  "B17L",
+  "B17R"
+ ],
+ "Bumper": [
+  "B05",
+  "B06",
+  "B07L",
+  "B07R",
+  "B08",
+  "B10"
+ ]
+}

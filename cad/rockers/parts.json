@@ -1,0 +1,662 @@
+{
+ "C07L": [
+  "Sill closure L",
+  "P298-36",
+  "#415c69",
+  [
+   -0.0,
+   -115.19999999999999,
+   -0.0
+  ]
+ ],
+ "C10L": [
+  "Door sill L",
+  "P298-40",
+  "#b6bfc1",
+  [
+   -0.0,
+   -134.4,
+   -0.0
+  ]
+ ],
+ "B11L": [
+  "Outer rocker cover L",
+  "P302-23",
+  "#303337",
+  [
+   0,
+   -200,
+   0
+  ]
+ ],
+ "SillRivet1L": [
+  "Expansion sleeve 1 L",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   -200,
+   34
+  ]
+ ],
+ "SillDrive1L": [
+  "Drive pin 1 L",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   -200,
+   62
+  ]
+ ],
+ "SillRivet2L": [
+  "Expansion sleeve 2 L",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   -200,
+   34
+  ]
+ ],
+ "SillDrive2L": [
+  "Drive pin 2 L",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   -200,
+   62
+  ]
+ ],
+ "SillRivet3L": [
+  "Expansion sleeve 3 L",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   -200,
+   34
+  ]
+ ],
+ "SillDrive3L": [
+  "Drive pin 3 L",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   -200,
+   62
+  ]
+ ],
+ "SillRivet4L": [
+  "Expansion sleeve 4 L",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   -200,
+   34
+  ]
+ ],
+ "SillDrive4L": [
+  "Drive pin 4 L",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   -200,
+   62
+  ]
+ ],
+ "SillRivet5L": [
+  "Expansion sleeve 5 L",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   -200,
+   34
+  ]
+ ],
+ "SillDrive5L": [
+  "Drive pin 5 L",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   -200,
+   62
+  ]
+ ],
+ "SillRivet6L": [
+  "Expansion sleeve 6 L",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   -200,
+   34
+  ]
+ ],
+ "SillDrive6L": [
+  "Drive pin 6 L",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   -200,
+   62
+  ]
+ ],
+ "SillClip1L": [
+  "Speed nut front L",
+  "P302-34",
+  "#bdc4c7",
+  [
+   0,
+   -200,
+   -34
+  ]
+ ],
+ "SillSpacer1L": [
+  "End spacer front L",
+  "P302-29",
+  "#282a2b",
+  [
+   0,
+   -200,
+   36
+  ]
+ ],
+ "SillSmallFlat1L": [
+  "4.3 mm washer front L",
+  "P302-30",
+  "#b7ac8a",
+  [
+   0,
+   -200,
+   59
+  ]
+ ],
+ "SillTapping1L": [
+  "4.2 x 19 hex tapping screw front L",
+  "P302-27",
+  "#b7ac8a",
+  [
+   0,
+   -200,
+   89
+  ]
+ ],
+ "SillClip2L": [
+  "Speed nut rear L",
+  "P302-34",
+  "#bdc4c7",
+  [
+   0,
+   -200,
+   -34
+  ]
+ ],
+ "SillSpacer2L": [
+  "End spacer rear L",
+  "P302-29",
+  "#282a2b",
+  [
+   0,
+   -200,
+   36
+  ]
+ ],
+ "SillSmallFlat2L": [
+  "4.3 mm washer rear L",
+  "P302-30",
+  "#b7ac8a",
+  [
+   0,
+   -200,
+   59
+  ]
+ ],
+ "SillTapping2L": [
+  "4.2 x 19 hex tapping screw rear L",
+  "P302-27",
+  "#b7ac8a",
+  [
+   0,
+   -200,
+   89
+  ]
+ ],
+ "SillLargeFlat1L": [
+  "6.4 mm washer front L",
+  "P302-37",
+  "#bdc4c7",
+  [
+   0,
+   -200,
+   -32
+  ]
+ ],
+ "SillTooth1L": [
+  "Internal tooth lock washer front L",
+  "P302-41",
+  "#b7ac8a",
+  [
+   0,
+   -200,
+   -51
+  ]
+ ],
+ "SillLower1L": [
+  "M6 x 12 oval screw front L",
+  "P302-35",
+  "#b7ac8a",
+  [
+   0,
+   -200,
+   -82
+  ]
+ ],
+ "SillLargeFlat2L": [
+  "6.4 mm washer middle L",
+  "P302-37",
+  "#bdc4c7",
+  [
+   0,
+   -200,
+   -32
+  ]
+ ],
+ "SillTooth2L": [
+  "Internal tooth lock washer middle L",
+  "P302-41",
+  "#b7ac8a",
+  [
+   0,
+   -200,
+   -51
+  ]
+ ],
+ "SillLower2L": [
+  "M6 x 12 oval screw middle L",
+  "P302-35",
+  "#b7ac8a",
+  [
+   0,
+   -200,
+   -82
+  ]
+ ],
+ "SillLargeFlat3L": [
+  "6.4 mm washer rear L",
+  "P302-37",
+  "#bdc4c7",
+  [
+   0,
+   -200,
+   -32
+  ]
+ ],
+ "SillTooth3L": [
+  "Internal tooth lock washer rear L",
+  "P302-41",
+  "#b7ac8a",
+  [
+   0,
+   -200,
+   -51
+  ]
+ ],
+ "SillLower3L": [
+  "M6 x 12 oval screw rear L",
+  "P302-35",
+  "#b7ac8a",
+  [
+   0,
+   -200,
+   -82
+  ]
+ ],
+ "B12L": [
+  "Jack aperture cap L",
+  "P302-25",
+  "#1c2024",
+  [
+   0,
+   -308,
+   0
+  ]
+ ],
+ "C07R": [
+  "Sill closure R",
+  "P298-38",
+  "#415c69",
+  [
+   0.0,
+   115.19999999999999,
+   0.0
+  ]
+ ],
+ "C10R": [
+  "Door sill R",
+  "P298-43",
+  "#b6bfc1",
+  [
+   0.0,
+   134.4,
+   0.0
+  ]
+ ],
+ "B11R": [
+  "Outer rocker cover R",
+  "P302-24",
+  "#303337",
+  [
+   0,
+   200,
+   0
+  ]
+ ],
+ "SillRivet1R": [
+  "Expansion sleeve 1 R",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   200,
+   34
+  ]
+ ],
+ "SillDrive1R": [
+  "Drive pin 1 R",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   200,
+   62
+  ]
+ ],
+ "SillRivet2R": [
+  "Expansion sleeve 2 R",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   200,
+   34
+  ]
+ ],
+ "SillDrive2R": [
+  "Drive pin 2 R",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   200,
+   62
+  ]
+ ],
+ "SillRivet3R": [
+  "Expansion sleeve 3 R",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   200,
+   34
+  ]
+ ],
+ "SillDrive3R": [
+  "Drive pin 3 R",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   200,
+   62
+  ]
+ ],
+ "SillRivet4R": [
+  "Expansion sleeve 4 R",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   200,
+   34
+  ]
+ ],
+ "SillDrive4R": [
+  "Drive pin 4 R",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   200,
+   62
+  ]
+ ],
+ "SillRivet5R": [
+  "Expansion sleeve 5 R",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   200,
+   34
+  ]
+ ],
+ "SillDrive5R": [
+  "Drive pin 5 R",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   200,
+   62
+  ]
+ ],
+ "SillRivet6R": [
+  "Expansion sleeve 6 R",
+  "P302-26",
+  "#282a2b",
+  [
+   0,
+   200,
+   34
+  ]
+ ],
+ "SillDrive6R": [
+  "Drive pin 6 R",
+  "P302-26",
+  "#515455",
+  [
+   0,
+   200,
+   62
+  ]
+ ],
+ "SillClip1R": [
+  "Speed nut front R",
+  "P302-34",
+  "#bdc4c7",
+  [
+   0,
+   200,
+   -34
+  ]
+ ],
+ "SillSpacer1R": [
+  "End spacer front R",
+  "P302-29",
+  "#282a2b",
+  [
+   0,
+   200,
+   36
+  ]
+ ],
+ "SillSmallFlat1R": [
+  "4.3 mm washer front R",
+  "P302-30",
+  "#b7ac8a",
+  [
+   0,
+   200,
+   59
+  ]
+ ],
+ "SillTapping1R": [
+  "4.2 x 19 hex tapping screw front R",
+  "P302-27",
+  "#b7ac8a",
+  [
+   0,
+   200,
+   89
+  ]
+ ],
+ "SillClip2R": [
+  "Speed nut rear R",
+  "P302-34",
+  "#bdc4c7",
+  [
+   0,
+   200,
+   -34
+  ]
+ ],
+ "SillSpacer2R": [
+  "End spacer rear R",
+  "P302-29",
+  "#282a2b",
+  [
+   0,
+   200,
+   36
+  ]
+ ],
+ "SillSmallFlat2R": [
+  "4.3 mm washer rear R",
+  "P302-30",
+  "#b7ac8a",
+  [
+   0,
+   200,
+   59
+  ]
+ ],
+ "SillTapping2R": [
+  "4.2 x 19 hex tapping screw rear R",
+  "P302-27",
+  "#b7ac8a",
+  [
+   0,
+   200,
+   89
+  ]
+ ],
+ "SillLargeFlat1R": [
+  "6.4 mm washer front R",
+  "P302-37",
+  "#bdc4c7",
+  [
+   0,
+   200,
+   -32
+  ]
+ ],
+ "SillTooth1R": [
+  "Internal tooth lock washer front R",
+  "P302-41",
+  "#b7ac8a",
+  [
+   0,
+   200,
+   -51
+  ]
+ ],
+ "SillLower1R": [
+  "M6 x 12 oval screw front R",
+  "P302-35",
+  "#b7ac8a",
+  [
+   0,
+   200,
+   -82
+  ]
+ ],
+ "SillLargeFlat2R": [
+  "6.4 mm washer middle R",
+  "P302-37",
+  "#bdc4c7",
+  [
+   0,
+   200,
+   -32
+  ]
+ ],
+ "SillTooth2R": [
+  "Internal tooth lock washer middle R",
+  "P302-41",
+  "#b7ac8a",
+  [
+   0,
+   200,
+   -51
+  ]
+ ],
+ "SillLower2R": [
+  "M6 x 12 oval screw middle R",
+  "P302-35",
+  "#b7ac8a",
+  [
+   0,
+   200,
+   -82
+  ]
+ ],
+ "SillLargeFlat3R": [
+  "6.4 mm washer rear R",
+  "P302-37",
+  "#bdc4c7",
+  [
+   0,
+   200,
+   -32
+  ]
+ ],
+ "SillTooth3R": [
+  "Internal tooth lock washer rear R",
+  "P302-41",
+  "#b7ac8a",
+  [
+   0,
+   200,
+   -51
+  ]
+ ],
+ "SillLower3R": [
+  "M6 x 12 oval screw rear R",
+  "P302-35",
+  "#b7ac8a",
+  [
+   0,
+   200,
+   -82
+  ]
+ ],
+ "B12R": [
+  "Jack aperture cap R",
+  "P302-25",
+  "#1c2024",
+  [
+   0,
+   308,
+   0
+  ]
+ ]
+}

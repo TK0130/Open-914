@@ -1,0 +1,62 @@
+{
+  "Targa-E10": {
+    "faces": 253,
+    "samples": 21284,
+    "max_surface_distance_mm": 1.0030214981196296e-09,
+    "area_weighted_distance_mm3": 0.0006493944868952295
+  },
+  "Targa-E11": {
+    "faces": 24,
+    "samples": 1514,
+    "max_surface_distance_mm": 3.1601932949617956e-10,
+    "area_weighted_distance_mm3": 0.0003676606967372842
+  },
+  "Targa-E14L": {
+    "faces": 17,
+    "samples": 1150,
+    "max_surface_distance_mm": 2.1870463854449643e-11,
+    "area_weighted_distance_mm3": 1.3910869557974798e-07
+  },
+  "Targa-E14R": {
+    "faces": 16,
+    "samples": 1052,
+    "max_surface_distance_mm": 2.1530078041114342e-11,
+    "area_weighted_distance_mm3": 1.2831069512663677e-07
+  },
+  "Targa-G39": {
+    "faces": 63,
+    "samples": 5580,
+    "max_surface_distance_mm": 5.29408049776641e-10,
+    "area_weighted_distance_mm3": 8.30754247550408e-06
+  },
+  "Open914-E10": {
+    "faces": 253,
+    "samples": 21284,
+    "max_surface_distance_mm": 1.0030902090960763e-09,
+    "area_weighted_distance_mm3": 0.000650612179880851
+  },
+  "Open914-E11": {
+    "faces": 24,
+    "samples": 1514,
+    "max_surface_distance_mm": 3.1622079233480364e-10,
+    "area_weighted_distance_mm3": 0.00036778030024041115
+  },
+  "Open914-E14L": {
+    "faces": 17,
+    "samples": 1150,
+    "max_surface_distance_mm": 2.1885823572725966e-11,
+    "area_weighted_distance_mm3": 1.3180948510051102e-07
+  },
+  "Open914-E14R": {
+    "faces": 16,
+    "samples": 1052,
+    "max_surface_distance_mm": 2.175699956865701e-11,
+    "area_weighted_distance_mm3": 1.2836593461664972e-07
+  },
+  "Open914-G39": {
+    "faces": 63,
+    "samples": 5580,
+    "max_surface_distance_mm": 5.294057671105918e-10,
+    "area_weighted_distance_mm3": 8.31016781164832e-06
+  }
+}

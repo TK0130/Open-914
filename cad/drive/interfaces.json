@@ -1,0 +1,14 @@
+{
+  "rear_axle_X": 1940.0,
+  "rear_axle_Z": 150.0,
+  "metal_output_span": 236.0,
+  "inboard_joint_span": 237.0,
+  "shaft_across_races": 515.0,
+  "pilot_projection": 5.0,
+  "release_depth": 62.25,
+  "bell_to_output_axis": 196.0,
+  "input_above_output": 66.0,
+  "disc_diameter": 215.0,
+  "wheel_bearing_width": 37.0,
+  "wheel_bearing_od": 75.0
+}

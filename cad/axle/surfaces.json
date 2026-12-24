@@ -1,0 +1,14 @@
+{
+  "FrontAxle-CardanLowerSpider": {
+    "faces": 9,
+    "samples": 810,
+    "max_surface_distance_mm": 6.207190072295466e-11,
+    "area_weighted_distance_mm3": 4.661167024315276e-08
+  },
+  "Open914-CardanLowerSpider": {
+    "faces": 9,
+    "samples": 810,
+    "max_surface_distance_mm": 6.208246055303779e-11,
+    "area_weighted_distance_mm3": 4.661353137998829e-08
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "FrontAxle-CardanLowerIn": {
+    "edge_mm": 2.073694354113455e-11,
+    "original_volume_delta_mm3": 0.1147270636902249,
+    "original_centroid_delta_mm": 4.9503796218042904e-05,
+    "volume_mm3": 15064.227950286731,
+    "adaptive_delta_mm3": 6.43081875750795e-07,
+    "centroid_delta_mm": 2.1392665744349858e-10
+  },
+  "FrontAxle-CardanLowerOut": {
+    "edge_mm": 2.3674123857331235e-11,
+    "original_volume_delta_mm3": 0.11472706369931984,
+    "original_centroid_delta_mm": 4.950378872833889e-05,
+    "volume_mm3": 15064.227950286706,
+    "adaptive_delta_mm3": 6.430291250580922e-07,
+    "centroid_delta_mm": 2.109883374183497e-10
+  },
+  "FrontAxle-CardanLowerSpider": {
+    "edge_mm": 1.335297644341254e-10,
+    "original_volume_delta_mm3": 0.5038706050281689,
+    "original_centroid_delta_mm": 0.00012409048469299972,
+    "volume_mm3": 3212.605271052429,
+    "adaptive_delta_mm3": 0.3017615462786125,
+    "centroid_delta_mm": 0.00018205174332769993
+  },
+  "FrontAxle-CardanUpperIn": {
+    "edge_mm": 2.3739310693349267e-11,
+    "original_volume_delta_mm3": 0.11472706371569075,
+    "original_centroid_delta_mm": 4.9503789640013076e-05,
+    "volume_mm3": 15064.227950286711,
+    "adaptive_delta_mm3": 6.430273060686886e-07,
+    "centroid_delta_mm": 2.1295595173048452e-10
+  },
+  "FrontAxle-CardanUpperOut": {
+    "edge_mm": 2.407119543320013e-11,
+    "original_volume_delta_mm3": 0.11472706369568186,
+    "original_centroid_delta_mm": 4.950378997200094e-05,
+    "volume_mm3": 15064.227950286742,
+    "adaptive_delta_mm3": 6.430673238355666e-07,
+    "centroid_delta_mm": 2.1357182648353807e-10
+  },
+  "FrontAxle-CrossTube": {
+    "edge_mm": 1.3793316492237504e-10,
+    "original_volume_delta_mm3": 0.20460800465662032,
+    "original_centroid_delta_mm": 1.962789671200855e-05,
+    "volume_mm3": 647682.9592156254,
+    "adaptive_delta_mm3": 0.00030594784766435623,
+    "centroid_delta_mm": 2.2626977237083024e-08
+  },
+  "FrontAxle-Rack": {
+    "edge_mm": 6.000025117141301e-07,
+    "original_volume_delta_mm3": 0.11806728353258222,
+    "original_centroid_delta_mm": 2.1161733654984518e-05,
+    "volume_mm3": 589102.8760813533,
+    "adaptive_delta_mm3": 0.0002703615464270115,
+    "centroid_delta_mm": 1.6392244890242395e-08
+  },
+  "FrontAxle-StrutL": {
+    "edge_mm": 2.1467661247126905e-10,
+    "original_volume_delta_mm3": 0.1061765716294758,
+    "original_centroid_delta_mm": 1.1918598879746069e-05,
+    "volume_mm3": 494095.8890303927,
+    "adaptive_delta_mm3": 4.2903353460133076e-05,
+    "centroid_delta_mm": 4.233019868985639e-09
+  },
+  "FrontAxle-WishboneL": {
+    "edge_mm": 4.324312859060401e-06,
+    "original_volume_delta_mm3": 2.717458558268845,
+    "original_centroid_delta_mm": 0.00014141260145490288,
+    "volume_mm3": 643919.6101910918,
+    "adaptive_delta_mm3": 0.00528751453384757,
+    "centroid_delta_mm": 2.3712535852299655e-07
+  },
+  "FrontAxle-WishboneR": {
+    "edge_mm": 4.3243099500299936e-06,
+    "original_volume_delta_mm3": 0.5566295908065513,
+    "original_centroid_delta_mm": 0.0002314638039983516,
+    "volume_mm3": 643919.610191092,
+    "adaptive_delta_mm3": 0.005288909538649023,
+    "centroid_delta_mm": 2.3719903318959937e-07
+  },
+  "Open914-CardanLowerIn": {
+    "edge_mm": 2.073694354113455e-11,
+    "original_volume_delta_mm3": 0.11472706369750085,
+    "original_centroid_delta_mm": 4.9503796218042904e-05,
+    "volume_mm3": 15064.227950286706,
+    "adaptive_delta_mm3": 6.430564098991454e-07,
+    "centroid_delta_mm": 2.1392665744349858e-10
+  },
+  "Open914-CardanLowerOut": {
+    "edge_mm": 2.3694847784792615e-11,
+    "original_volume_delta_mm3": 0.1147270636884059,
+    "original_centroid_delta_mm": 4.950378872833889e-05,
+    "volume_mm3": 15064.227950286724,
+    "adaptive_delta_mm3": 6.430473149521276e-07,
+    "centroid_delta_mm": 2.109883374183497e-10
+  },
+  "Open914-CardanLowerSpider": {
+    "edge_mm": 1.335297644341254e-10,
+    "original_volume_delta_mm3": 0.5038706050281689,
+    "original_centroid_delta_mm": 0.0001240904846956545,
+    "volume_mm3": 3212.60527105243,
+    "adaptive_delta_mm3": 0.301761546279522,
+    "centroid_delta_mm": 0.00018205174340325
+  },
+  "Open914-CardanUpperIn": {
+    "edge_mm": 2.3745064926619732e-11,
+    "original_volume_delta_mm3": 0.11472706370841479,
+    "original_centroid_delta_mm": 4.950378964264393e-05,
+    "volume_mm3": 15064.227950286715,
+    "adaptive_delta_mm3": 6.430291250580922e-07,
+    "centroid_delta_mm": 2.1296961312930903e-10
+  },
+  "Open914-CardanUpperOut": {
+    "edge_mm": 2.405987935902425e-11,
+    "original_volume_delta_mm3": 0.11472706370841479,
+    "original_centroid_delta_mm": 4.950378997581714e-05,
+    "volume_mm3": 15064.227950286713,
+    "adaptive_delta_mm3": 6.430382200051099e-07,
+    "centroid_delta_mm": 2.1357262135687736e-10
+  },
+  "Open914-CrossTube": {
+    "edge_mm": 1.3793316492237504e-10,
+    "original_volume_delta_mm3": 0.20460800477303565,
+    "original_centroid_delta_mm": 1.962789675787869e-05,
+    "volume_mm3": 647682.9592156252,
+    "adaptive_delta_mm3": 0.0003059473820030689,
+    "centroid_delta_mm": 2.262709490770588e-08
+  },
+  "Open914-Rack": {
+    "edge_mm": 6.000025117141301e-07,
+    "original_volume_delta_mm3": 0.11806728376541287,
+    "original_centroid_delta_mm": 2.1161733641288215e-05,
+    "volume_mm3": 589102.8760813535,
+    "adaptive_delta_mm3": 0.00027036131359636784,
+    "centroid_delta_mm": 1.6392261684396516e-08
+  },
+  "Open914-StrutL": {
+    "edge_mm": 2.1467661247126905e-10,
+    "original_volume_delta_mm3": 0.10617657063994557,
+    "original_centroid_delta_mm": 1.1918599264001813e-05,
+    "volume_mm3": 494095.889030393,
+    "adaptive_delta_mm3": 4.290154902264476e-05,
+    "centroid_delta_mm": 4.232678575687659e-09
+  },
+  "Open914-WishboneL": {
+    "edge_mm": 4.324312859060401e-06,
+    "original_volume_delta_mm3": 2.7174585583852604,
+    "original_centroid_delta_mm": 0.0001414126010634567,
+    "volume_mm3": 643919.6101910915,
+    "adaptive_delta_mm3": 0.005287514301016927,
+    "centroid_delta_mm": 2.3712587030682284e-07
+  },
+  "Open914-WishboneR": {
+    "edge_mm": 4.3243099500299936e-06,
+    "original_volume_delta_mm3": 0.5566295905737206,
+    "original_centroid_delta_mm": 0.00023146380322658803,
+    "volume_mm3": 643919.610191092,
+    "adaptive_delta_mm3": 0.005288909538649023,
+    "centroid_delta_mm": 2.3719864914221961e-07
+  }
+}

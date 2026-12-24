@@ -1,0 +1,58 @@
+{
+  "Hatch-B19": {
+    "edge_mm": 1.511804810182288e-06,
+    "original_volume_delta_mm3": 0.2067967033945024,
+    "original_centroid_delta_mm": 6.109886439360124e-05,
+    "volume_mm3": 726216.6879202874,
+    "adaptive_delta_mm3": 0.00030720001086592674,
+    "centroid_delta_mm": 2.4014605341834503e-08
+  },
+  "Bumper-B06": {
+    "edge_mm": 5.071666543927726e-10,
+    "original_volume_delta_mm3": 11.383625640533864,
+    "original_centroid_delta_mm": 0.00018914806751197142,
+    "volume_mm3": 4236582.144918238,
+    "adaptive_delta_mm3": 0.11886282730847597,
+    "centroid_delta_mm": 1.3753348423257508e-06
+  },
+  "Bumper-B07L": {
+    "edge_mm": 5.002220988940692e-10,
+    "original_volume_delta_mm3": 1.0509468296077102,
+    "original_centroid_delta_mm": 9.125949188988265e-05,
+    "volume_mm3": 831942.5831444246,
+    "adaptive_delta_mm3": 2.3365131511818618,
+    "centroid_delta_mm": 7.136336756690369e-05
+  },
+  "Bumper-B07R": {
+    "edge_mm": 4.961537560375532e-10,
+    "original_volume_delta_mm3": 1.0510373753495514,
+    "original_centroid_delta_mm": 9.126338458860664e-05,
+    "volume_mm3": 831942.5831444251,
+    "adaptive_delta_mm3": 2.3365135843632743,
+    "centroid_delta_mm": 7.13633444315982e-05
+  },
+  "Open914-B07L": {
+    "edge_mm": 5.002220988940692e-10,
+    "original_volume_delta_mm3": 1.0509468296077102,
+    "original_centroid_delta_mm": 9.125949188988265e-05,
+    "volume_mm3": 831942.5831444246,
+    "adaptive_delta_mm3": 2.3365131511818618,
+    "centroid_delta_mm": 7.136336757329853e-05
+  },
+  "Open914-B07R": {
+    "edge_mm": 4.961537560375532e-10,
+    "original_volume_delta_mm3": 1.0510373753495514,
+    "original_centroid_delta_mm": 9.126338458058408e-05,
+    "volume_mm3": 831942.5831444251,
+    "adaptive_delta_mm3": 2.3365135843632743,
+    "centroid_delta_mm": 7.13633444315982e-05
+  },
+  "Open914-B19": {
+    "edge_mm": 1.511804810182288e-06,
+    "original_volume_delta_mm3": 0.2067967033945024,
+    "original_centroid_delta_mm": 6.109886439360124e-05,
+    "volume_mm3": 726216.6879202874,
+    "adaptive_delta_mm3": 0.00030720001086592674,
+    "centroid_delta_mm": 2.4014605341834503e-08
+  }
+}

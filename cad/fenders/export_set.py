@@ -5,7 +5,7 @@ from forms import index
 def check_splines(path,key,src,recon,dv,dc):
     # Thin trimmed splines need adaptive mass integration. Validate the actual
     # spline definitions and all trimming edges here, then run mass.py.
-    if key not in ('E01L','E01R'):return False
+    if key not in ('E01L','E01R','E02L','E02R','E08','E09','B06','E10','E11','E14L','E14R','G39'):return False
     from compile_panels import compare_geometry,bounds
     geom=compare_geometry(src,recon)
     geom['max_bounds_delta_mm']=float(np.max(abs(bounds(recon)-bounds(src))))
@@ -20,7 +20,7 @@ def check_splines(path,key,src,recon,dv,dc):
     (build/(tag+'.json')).write_text(json.dumps(geom))
     return True
 
-def save(name,items):
+def save(name,items,folder=folder):
     doc=App.newDocument(name)
     objs=[]
     for k,q in items.items():

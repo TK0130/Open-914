@@ -1,0 +1,536 @@
+{
+  "DemistL": {
+    "volume_mm3": 4850.588449962069,
+    "faces": 34,
+    "closed": true,
+    "mesh_area_delta": 0.00010945137069051647
+  },
+  "DemistR": {
+    "volume_mm3": 4850.588449961766,
+    "faces": 34,
+    "closed": true,
+    "mesh_area_delta": 0.00010945137068141264
+  },
+  "DashShelf": {
+    "volume_mm3": 90816.06623595608,
+    "faces": 36,
+    "closed": true,
+    "mesh_area_delta": 2.1852296268054516e-05
+  },
+  "DashCarrier": {
+    "volume_mm3": 210741.0753932847,
+    "faces": 111,
+    "closed": true,
+    "mesh_area_delta": 4.1912224466589265e-06
+  },
+  "CrashPad": {
+    "volume_mm3": 5392395.601573613,
+    "faces": 128,
+    "closed": true,
+    "mesh_area_delta": 3.261154257050425e-05
+  },
+  "KneeRoll": {
+    "volume_mm3": 4069040.326468723,
+    "faces": 94,
+    "closed": true,
+    "mesh_area_delta": 3.762465794521219e-05
+  },
+  "DashFacing": {
+    "volume_mm3": 150063.0658683053,
+    "faces": 45,
+    "closed": true,
+    "mesh_area_delta": 1.0680633417248231e-05
+  },
+  "DashBead": {
+    "volume_mm3": 17287.676811075413,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 1.2973809376815026e-06
+  },
+  "RadioBlank": {
+    "volume_mm3": 59057.93653150827,
+    "faces": 18,
+    "closed": true,
+    "mesh_area_delta": 1.2712747296195204e-05
+  },
+  "DashAsh": {
+    "volume_mm3": 86050.95292021567,
+    "faces": 36,
+    "closed": true,
+    "mesh_area_delta": 2.299666848026849e-05
+  },
+  "GloveBin": {
+    "volume_mm3": 281021.04019023245,
+    "faces": 35,
+    "closed": true,
+    "mesh_area_delta": 2.823523143768991e-05
+  },
+  "GloveDoor": {
+    "volume_mm3": 108654.44788692161,
+    "faces": 13,
+    "closed": true,
+    "mesh_area_delta": 1.4501428414082085e-05
+  },
+  "GloveFace": {
+    "volume_mm3": 61598.72524084419,
+    "faces": 13,
+    "closed": true,
+    "mesh_area_delta": 6.759601656969316e-06
+  },
+  "GlovePull": {
+    "volume_mm3": 7598.870775225743,
+    "faces": 22,
+    "closed": true,
+    "mesh_area_delta": 6.067584205515786e-05
+  },
+  "GloveBarrel": {
+    "volume_mm3": 7786.0583262271375,
+    "faces": 15,
+    "closed": true,
+    "mesh_area_delta": 0.00044354099709287276
+  },
+  "OutletL": {
+    "volume_mm3": 57660.843973520656,
+    "faces": 35,
+    "closed": true,
+    "mesh_area_delta": 2.9645758602425687e-05
+  },
+  "VanesL": {
+    "volume_mm3": 15805.602487935093,
+    "faces": 76,
+    "closed": true,
+    "mesh_area_delta": 3.1062929838121534e-05
+  },
+  "OutletR": {
+    "volume_mm3": 57660.843973520656,
+    "faces": 35,
+    "closed": true,
+    "mesh_area_delta": 2.9645758602425687e-05
+  },
+  "VanesR": {
+    "volume_mm3": 15805.602487935093,
+    "faces": 76,
+    "closed": true,
+    "mesh_area_delta": 3.1062929838121534e-05
+  },
+  "ClimateEdge": {
+    "volume_mm3": 6780.985593862246,
+    "faces": 26,
+    "closed": true,
+    "mesh_area_delta": 6.17327358819475e-05
+  },
+  "ClimateFace": {
+    "volume_mm3": 40116.24242052187,
+    "faces": 43,
+    "closed": true,
+    "mesh_area_delta": 1.600581262639622e-06
+  },
+  "Slider1": {
+    "volume_mm3": 3459.970979185612,
+    "faces": 23,
+    "closed": true,
+    "mesh_area_delta": 0.00010909498954103647
+  },
+  "Slider2": {
+    "volume_mm3": 3459.970979185612,
+    "faces": 23,
+    "closed": true,
+    "mesh_area_delta": 0.00010909498954103647
+  },
+  "Slider3": {
+    "volume_mm3": 3459.9709791856235,
+    "faces": 23,
+    "closed": true,
+    "mesh_area_delta": 0.00011166443863719344
+  },
+  "ColdBand": {
+    "volume_mm3": 85.64271564043833,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 1.213893861851112e-05
+  },
+  "HeatBand": {
+    "volume_mm3": 85.64271564043833,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 1.3583328429822572e-06
+  },
+  "BeltLamp": {
+    "volume_mm3": 6850.697679701058,
+    "faces": 18,
+    "closed": true,
+    "mesh_area_delta": 3.8691342979513266e-05
+  },
+  "LightNut": {
+    "volume_mm3": 4304.342691026712,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.0003915773495328789
+  },
+  "LightPull": {
+    "volume_mm3": 9122.780288062488,
+    "faces": 17,
+    "closed": true,
+    "mesh_area_delta": 0.0005513302285543586
+  },
+  "LightInsert": {
+    "volume_mm3": 681.039715547174,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0007840256712284832
+  },
+  "HazardNut": {
+    "volume_mm3": 4304.342691026704,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.000389783965820123
+  },
+  "HazardPull": {
+    "volume_mm3": 9122.780288062488,
+    "faces": 17,
+    "closed": true,
+    "mesh_area_delta": 0.0005512480777489781
+  },
+  "HazardInsert": {
+    "volume_mm3": 681.039715547174,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.000785045491828229
+  },
+  "FogNut": {
+    "volume_mm3": 4304.342691026704,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.000389783965820123
+  },
+  "FogPull": {
+    "volume_mm3": 9122.780288062488,
+    "faces": 17,
+    "closed": true,
+    "mesh_area_delta": 0.0005512480777489781
+  },
+  "FogInsert": {
+    "volume_mm3": 681.039715547174,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.000785045491828229
+  },
+  "AuxNut": {
+    "volume_mm3": 4304.342691026704,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.000389783965820123
+  },
+  "AuxPull": {
+    "volume_mm3": 9122.780288062488,
+    "faces": 17,
+    "closed": true,
+    "mesh_area_delta": 0.0005512480777489781
+  },
+  "AuxInsert": {
+    "volume_mm3": 681.039715547174,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.000785045491828229
+  },
+  "LighterNut": {
+    "volume_mm3": 4304.342691026704,
+    "faces": 12,
+    "closed": true,
+    "mesh_area_delta": 0.00039005987100670936
+  },
+  "LighterPull": {
+    "volume_mm3": 9122.780288062486,
+    "faces": 17,
+    "closed": true,
+    "mesh_area_delta": 0.0005527267922457169
+  },
+  "LighterInsert": {
+    "volume_mm3": 681.0397155471737,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0007852154619282237
+  },
+  "DialPlate": {
+    "volume_mm3": 38043.84629222902,
+    "faces": 43,
+    "closed": true,
+    "mesh_area_delta": 0.00021247884957986685
+  },
+  "CombiCan": {
+    "volume_mm3": 30006.638357302872,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 0.0001434387275640603
+  },
+  "CombiRubber": {
+    "volume_mm3": 11211.913761630974,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 0.00038232769942958544
+  },
+  "CombiRim": {
+    "volume_mm3": 12297.319498235061,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 0.00030930001825846265
+  },
+  "CombiLens": {
+    "volume_mm3": 15085.927922538189,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.00032623677385634764
+  },
+  "CombiDial": {
+    "volume_mm3": 7262.576816936204,
+    "faces": 5,
+    "closed": true,
+    "mesh_area_delta": 0.0003341228314550637
+  },
+  "CombiScale": {
+    "volume_mm3": 32.638770023139266,
+    "faces": 75,
+    "closed": true,
+    "mesh_area_delta": 8.485499213184422e-05
+  },
+  "CombiNeedle1": {
+    "volume_mm3": 71.87038117334811,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 3.430762153588951e-06
+  },
+  "CombiHub1": {
+    "volume_mm3": 279.8651878712874,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006634387136353892
+  },
+  "CombiNeedle2": {
+    "volume_mm3": 71.87038117334835,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 3.5070063693076747e-06
+  },
+  "CombiHub2": {
+    "volume_mm3": 279.8651878712874,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0006634387136353892
+  },
+  "TachCan": {
+    "volume_mm3": 36226.86656915862,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 0.00015382336713587463
+  },
+  "TachRubber": {
+    "volume_mm3": 12836.72210269175,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 0.00010462327658589121
+  },
+  "TachRim": {
+    "volume_mm3": 14143.202019966446,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 0.001164947501769431
+  },
+  "TachLens": {
+    "volume_mm3": 20057.49829684403,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.00028506618793922023
+  },
+  "TachDial": {
+    "volume_mm3": 9852.03456165759,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.0002929191951899224
+  },
+  "TachScale": {
+    "volume_mm3": 39.75937647422879,
+    "faces": 147,
+    "closed": true,
+    "mesh_area_delta": 0.00018927610531160877
+  },
+  "TachRedline": {
+    "volume_mm3": 13.64104837462842,
+    "faces": 6,
+    "closed": true,
+    "mesh_area_delta": 0.0002756834485885262
+  },
+  "TachNeedle": {
+    "volume_mm3": 142.61459676059476,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 8.12906957425863e-06
+  },
+  "TachHub": {
+    "volume_mm3": 921.6881158942374,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0007288635978415225
+  },
+  "SpeedCan": {
+    "volume_mm3": 29800.348817297665,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 0.0001385225152130687
+  },
+  "SpeedRubber": {
+    "volume_mm3": 11211.913761630969,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 0.0003826068229904056
+  },
+  "SpeedRim": {
+    "volume_mm3": 12297.319498235032,
+    "faces": 16,
+    "closed": true,
+    "mesh_area_delta": 0.00030996299269503425
+  },
+  "SpeedLens": {
+    "volume_mm3": 15085.927922538189,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.00032623677385634764
+  },
+  "SpeedDial": {
+    "volume_mm3": 7044.283532564254,
+    "faces": 19,
+    "closed": true,
+    "mesh_area_delta": 0.000344440569877813
+  },
+  "SpeedScale": {
+    "volume_mm3": 33.32261098948815,
+    "faces": 127,
+    "closed": true,
+    "mesh_area_delta": 0.00016123603869677705
+  },
+  "SpeedNeedle": {
+    "volume_mm3": 123.32079318859962,
+    "faces": 10,
+    "closed": true,
+    "mesh_area_delta": 7.082523607038205e-06
+  },
+  "SpeedHub": {
+    "volume_mm3": 921.6881158942373,
+    "faces": 4,
+    "closed": true,
+    "mesh_area_delta": 0.0007285076372308685
+  },
+  "DoorBoardL": {
+    "volume_mm3": 1190621.536501699,
+    "faces": 35,
+    "closed": true,
+    "mesh_area_delta": 3.0526738875158443e-05
+  },
+  "DoorSkinL": {
+    "volume_mm3": 2436680.59752354,
+    "faces": 38,
+    "closed": true,
+    "mesh_area_delta": 9.313860223181258e-06
+  },
+  "DoorRailL": {
+    "volume_mm3": 1258943.9125443106,
+    "faces": 50,
+    "closed": true,
+    "mesh_area_delta": 7.102250761747975e-05
+  },
+  "ReleaseCupL": {
+    "volume_mm3": 56272.50496158865,
+    "faces": 48,
+    "closed": true,
+    "mesh_area_delta": 8.88010134759698e-05
+  },
+  "ReleaseLeverL": {
+    "volume_mm3": 11019.649175990859,
+    "faces": 90,
+    "closed": true,
+    "mesh_area_delta": 0.0001244839996720204
+  },
+  "ReleaseLockL": {
+    "volume_mm3": 6022.660838865671,
+    "faces": 36,
+    "closed": true,
+    "mesh_area_delta": 0.00012220467754020525
+  },
+  "ReleasePivotL": {
+    "volume_mm3": 864.1893071494817,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.0002449085677876939
+  },
+  "MapBinL": {
+    "volume_mm3": 876902.3105019495,
+    "faces": 35,
+    "closed": true,
+    "mesh_area_delta": 2.077453135584939e-05
+  },
+  "MapRimL": {
+    "volume_mm3": 45632.23001646924,
+    "faces": 18,
+    "closed": true,
+    "mesh_area_delta": 9.784519586442109e-06
+  },
+  "MapLidL": {
+    "volume_mm3": 1575341.0002193893,
+    "faces": 26,
+    "closed": true,
+    "mesh_area_delta": 8.037342997480046e-05
+  },
+  "DoorBoardR": {
+    "volume_mm3": 1190621.5365017126,
+    "faces": 35,
+    "closed": true,
+    "mesh_area_delta": 3.060955641664975e-05
+  },
+  "DoorSkinR": {
+    "volume_mm3": 2436680.597523525,
+    "faces": 38,
+    "closed": true,
+    "mesh_area_delta": 9.149826025955932e-06
+  },
+  "DoorRailR": {
+    "volume_mm3": 1258943.912544311,
+    "faces": 50,
+    "closed": true,
+    "mesh_area_delta": 7.102250761747975e-05
+  },
+  "ReleaseCupR": {
+    "volume_mm3": 56272.504961588675,
+    "faces": 48,
+    "closed": true,
+    "mesh_area_delta": 8.768134170422659e-05
+  },
+  "ReleaseLeverR": {
+    "volume_mm3": 11019.649175990855,
+    "faces": 90,
+    "closed": true,
+    "mesh_area_delta": 0.00012458497367895394
+  },
+  "ReleaseLockR": {
+    "volume_mm3": 6022.660838865671,
+    "faces": 36,
+    "closed": true,
+    "mesh_area_delta": 0.00012121441036982983
+  },
+  "ReleasePivotR": {
+    "volume_mm3": 864.1893071494787,
+    "faces": 3,
+    "closed": true,
+    "mesh_area_delta": 0.0002445974445003385
+  },
+  "PassengerBinR": {
+    "volume_mm3": 381054.8975934724,
+    "faces": 31,
+    "closed": true,
+    "mesh_area_delta": 4.143135167522516e-05
+  },
+  "DoorPullR": {
+    "volume_mm3": 974093.9358292122,
+    "faces": 52,
+    "closed": true,
+    "mesh_area_delta": 9.497381518253079e-05
+  }
+}

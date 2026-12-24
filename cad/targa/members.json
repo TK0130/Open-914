@@ -1,0 +1,92 @@
+{
+ "E10": [
+  "P368-07",
+  "Late removable targa roof",
+  "#37383a",
+  [
+   0,
+   0,
+   1150
+  ]
+ ],
+ "E11": [
+  "P368-15",
+  "Recessed roof lining",
+  "#626366",
+  [
+   0,
+   0,
+   880
+  ]
+ ],
+ "E12L": [
+  "P369-15",
+  "Upper window seal channel L",
+  "#adb4b5",
+  [
+   0,
+   -85,
+   960
+  ]
+ ],
+ "E13L": [
+  "P369-25",
+  "Targa top to window seal L",
+  "#222426",
+  [
+   0,
+   -136,
+   840
+  ]
+ ],
+ "E14L": [
+  "P369-02",
+  "Rear roof seal retaining strip L",
+  "#b8bfc0",
+  [
+   92,
+   -52,
+   920
+  ]
+ ],
+ "E12R": [
+  "P369-16",
+  "Upper window seal channel R",
+  "#adb4b5",
+  [
+   0,
+   85,
+   960
+  ]
+ ],
+ "E13R": [
+  "P369-27",
+  "Targa top to window seal R",
+  "#222426",
+  [
+   0,
+   136,
+   840
+  ]
+ ],
+ "E14R": [
+  "P369-06",
+  "Rear roof seal retaining strip R",
+  "#b8bfc0",
+  [
+   92,
+   52,
+   920
+  ]
+ ],
+ "G39": [
+  "P368-57",
+  "Rear targa gasket with side returns",
+  "#292c2e",
+  [
+   115,
+   0,
+   765
+  ]
+ ]
+}

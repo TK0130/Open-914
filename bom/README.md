@@ -2,7 +2,7 @@
 
 Open [BOM.html](../BOM.html) from a local checkout to search numbers, model codes, plates and CAD status. Expand a row to see notes and its catalog page. This file is generated. See [the workflow](../docs/method.md) for edits.
 
-**3,590 working lines** cover 2,521 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
+**3,595 working lines** cover 2,525 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Outside |
 |---|---:|---:|---:|---:|---:|---:|
@@ -10,13 +10,13 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [1 · Engine](1.jsonl) | 99 | 107 | 40 | 509 | 755 | 1053 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | 367 |
-| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 16 | 170 | 186 | 116 |
+| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | 114 |
 | [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | 17 |
-| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 40 | 126 | 177 | 140 |
+| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | 137 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | 400 |
-| **Total** | **162** | **241** | **477** | **2710** | **3590** | **3117** |
+| **Total** | **162** | **241** | **482** | **2710** | **3595** | **3112** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -24,18 +24,146 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 
 | Row | Catalog number | Part or reference | State |
 |---|---|---|---|
+| P176-02 | 901 116 001 01 | [ClutchRing / ClutchCover / Diaphragm. Pressure ring. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P176-03 | PCG 116 011 05 | [ClutchDisc / Friction1 / Friction2. Rigid driven plate with 24 spline hub. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P178-02 | 901 116 087 11 | [ReleaseGuide. Release bearing guide sleeve. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P178-20 | 901 116 081 11 | [ReleaseBearing. Clutch release bearing with two ears. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P180-36 | 914 301 010 01 | [GearCase. Side shift transaxle case and clutch bell. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P181-02 | 999 113 183 40 | [DriveSealL / DriveSealR. Radial shaft seal 45 x 68 x 10 L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P181-36 | 911 301 221 00 | [GearPlate. Intermediate bearing carrier. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P182-08 | 914 301 311 01 | [DiffCover. Ribbed differential side cover. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P182-18 | 999 090 101 02 | [DiffFastener1 / DiffFastener2 / DiffFastener3 / DiffFastener4 / DiffFastener5 / DiffFastener6 / DiffFastener7 / DiffFastener8 / DiffFastener9 / DiffFastener10. Side cover stud and nut 1. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P184-07 | 914 301 032 00 | [TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P187-19 | 016 311 103 | [InputEnd. Transmission input spline and pilot end. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P194-30 | 914 303 127 01 | [ShiftConsole. Recessed side shift bearing bracket. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P194-32 | 900 112 001 50 | [ConsoleSeal. Side shift seal 15 x 24 x 7. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P194-40 | 914 303 129 00 | [ShiftBall. Exterior shift finger and ball. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P197-08 | 914 332 212 00 | [DiffCarrier. Open differential carrier with twelve ring gear holes. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P197-20 | 911 332 207 00 | [DiffCrossPin. Differential cross pin. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P198-07 | 914 332 209 01 | [DriveFlangeL / DriveFlangeR. Differential output flange L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P198-09 | 914 332 261 00 | [DriveWasherL / DriveWasherR. Output flange washer L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P198-10 | 901 332 275 12 | [DriveScrewL / DriveScrewR. Waisted differential flange fastener L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P223-04 | 914 341 013 03 | [CrossTube Tubular carrier with rack pedestals and bored pivot sleeves. Estimated mounting pads.](../cad/axle/FrontAxle.step) | Study |
+| P223-40 | 914 341 901 00 | [WishboneL Lower wishbone L. Static model. Check dimensions and application. Includes both pivot bushings by parent reference.](../cad/axle/FrontAxle.step) | Study |
+| P223-43 | 914 341 902 00 | [WishboneR Lower wishbone R. Static model. Check dimensions and application. Includes both pivot bushings by parent reference.](../cad/axle/FrontAxle.step) | Study |
+| P223-47 | 914 341 159 00 | [ArmClampR / ArmClampL Front pivot bracket. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P224-02 | 914 343 107 00 | [TorsionL 17.9 mm torsion bar L. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P224-04 | 914 343 108 00 | [TorsionR 17.9 mm torsion bar R. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P224-07 | 914 341 033 00 | [AdjustR / AdjustL Torsion bar adjuster. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-10 | 914 341 081 05 | [StrutL Left late wedge-pin strut with spindle, steering arm and 76 mm caliper ear spacing.](../cad/axle/FrontAxle.step) | Study |
+| P226-12 | 914 341 082 05 | [StrutR Right late wedge-pin strut with spindle, steering arm and 76 mm caliper ear spacing.](../cad/axle/FrontAxle.step) | Study |
+| P226-17 | 914 341 903 00 | [InsertR / InsertL Boge insert and gland. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-27 | 901 343 301 00 | [BufferR / BufferL Damper compression stop. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-29 | 914 341 086 00 | [ShieldR / ShieldL Telescoping dust shield. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-32 | 911 341 018 00 | [TopMountR / TopMountL Three-hole strut top mount. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-38 | N 011 021 3 | [TopNutR / TopNutL Strut retaining nut M14. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-49 | 911 341 049 05 | [BallR / BallL Lower ball joint and boot. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-62 | 901 341 425 01 | [BallNutR / BallNutL Slotted ball joint retainer. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P227-14 | 911 341 119 07 | [WedgeR / WedgeL Ball joint wedge pin. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P227-18 | 900 089 006 02 | [WedgeWasherR Wedge pin washer R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P227-26 | 900 910 022 09 | [WedgeNutR Wedge pin locknut R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
 | P228-06 | 311 405 625 D | [Front inner tapered bearing, 914-4. Timken L45449 / L45410 reference, 21 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Inner.step) | Study |
 | P228-10 | 311 405 645 | [Front outer tapered bearing, 914-4. Timken LM11749 / LM11710 reference, 14 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Outer.step) | Study |
 | P228-13 | 311 405 641 B | [Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection.](../cad/front-bearings/README.md) | Study |
+| P228-15 | 311 405 661 | [ThrustR / ThrustL Keyed thrust washer. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P228-17 | 131 405 669 | [HubNutL Split spindle clamp nut L. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P228-20 | 131 405 670 | [HubNutR Split spindle clamp nut R. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P228-35 | 111 405 691 B | [HubCoverR / HubCoverL Grease cap. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-03 | 914 347 010 06 | [Rack Steering gear with pinion boss and lower flange. Rack travel and internal teeth omitted.](../cad/axle/FrontAxle.step) | Study |
+| P230-18 | 914 347 057 00 | [TieBushR / TieBushL Tie rod pivot bush. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-19 | 901 347 191 02 | [BellowsR / BellowsL Rack gaiter. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-20 | 901 347 308 00 | [BandWideR / BandWideL Gaiter retaining band. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-21 | 901 347 309 00 | [BandNarrowR / BandNarrowL Gaiter retaining band. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-23 | 911 347 031 01 | [TieRodR / TieRodL Tie rod and adjusting flats. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-37 | 911 347 322 04 | [RodEndR / RodEndL Outer tie rod ball joint. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-38 | N 011 210 1 | [RodNutR / RodNutL Castellated tie rod nut. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-43 | 901 347 315 03 | [ForkR / ForkL Inner tie rod clevis. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-44 | 911 347 327 00 | [ForkBoltR / ForkBoltL Clevis pivot bolt. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-49 | 914 347 210 00 | [LowerShaft Lower steering shaft and flange. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-50 | 901 347 201 02 | [Coupling Flexible steering disc. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-57 | 911 347 029 01 | [ColumnBearing Lower shaft bearing. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P231-03 | 914 347 393 00 | [ColumnBoot Steering shaft bellows. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P231-07 | 914 347 214 02 | [Intermediate Intermediate steering shaft. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P231-18 | 930 347 025 02 | [CardanLowerIn / CardanLowerSpider / CardanLowerOut / CardanUpperIn / CardanUpperSpider / CardanUpperOut Two three-piece universal joints, shared assembly number. Yokes and spiders only. Verify supersession.](../cad/axle/FrontAxle.step) | Study |
+| P238-04 | 914 347 061 18 | [MainShaft Steering wheel shaft. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P238-05 | 111 953 535 D | [Guide Guide sleeve. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P238-09 | 914 347 804 11 | [Handwheel Four-spoke 380 mm wheel study. Grip, hub and dish need measurements.](../cad/axle/FrontAxle.step) | Study |
+| P238-18 | 900 078 007 02 | [WheelNut Steering wheel nut M18. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P238-23 |  | [HornPad Unmarked butterfly horn pad. Porsche option has no dedicated number on this row.](../cad/axle/FrontAxle.step) | Study |
+| P238-25 | 900 042 008 00 | [ColumnClip1 / ColumnClip2 Bearing circlip 1. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P238-27 | 900 052 031 00 | [ColumnRace Column ball bearing envelope. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P238-34 | 914 347 013 03 | [ColumnTube 1974 upper tube with two mounting tabs and four holes. Approximate hole pattern.](../cad/axle/FrontAxle.step) | Study |
+| P242-29 | 999 053 034 00 | [RBOuterL / RBOuterR / RBInner1L / RBInner1R / RBSeal1L / RBSeal1R / RBBall1N1L / RBBall1N1R / RBBall1N2L / RBBall1N2R / RBBall1N3L / RBBall1N3R / RBBall1N4L / RBBall1N4R / RBBall1N5L / RBBall1N5R / RBBall1N6L / RBBall1N6R / RBBall1N7L / RBBall1N7R / RBBall1N8L / RBBall1N8R / RBBall1N9L / RBBall1N9R / RBBall1N10L / RBBall1N10R / RBBall1N11L / RBBall1N11R / RBBall1N12L / RBBall1N12R / RBBall1N13L / RBBall1N13R / RBBall1N14L / RBBall1N14R / RBInner2L / RBInner2R / RBSeal2L / RBSeal2R / RBBall2N1L / RBBall2N1R / RBBall2N2L / RBBall2N2R / RBBall2N3L / RBBall2N3R / RBBall2N4L / RBBall2N4R / RBBall2N5L / RBBall2N5R / RBBall2N6L / RBBall2N6R / RBBall2N7L / RBBall2N7R / RBBall2N8L / RBBall2N8R / RBBall2N9L / RBBall2N9R / RBBall2N10L / RBBall2N10R / RBBall2N11L / RBBall2N11R / RBBall2N12L / RBBall2N12R / RBBall2N13L / RBBall2N13R / RBBall2N14L / RBBall2N14R. Double row wheel bearing outer ring L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P242-45 | 914 331 605 07 | [RearHubL / RearHubR. Four lug wheel hub with turned register L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P242-48 | 901 332 806 01 | [StubNutL / StubNutR. Slotted rear wheel nut L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P242-49 | 999 025 046 01 | [StubWasherL / StubWasherR. Hardened stub axle washer L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P242-50 | N 012 538 1 | [StubPinL / StubPinR. 4 x 40 split pin, straight legs L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P242-52 | 914 332 009 03 | [HalfShaftL / HalfShaftR / CVCapInL / CVCapInR / CVCapOutL / CVCapOutR / CVBootInL / CVBootInR / CVBootOutL / CVBootOutR / CVBandInL / CVBandInR / CVBandOutL / CVBandOutR. Drive bar with two 33 spline ends L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P242-57 | 113 517 279 | [CVClipInL / CVClipInR / CVClipOutL / CVClipOutR. Inner shaft retaining clip L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P242-60 | 113 501 327 | [CVSpringInL / CVSpringInR / CVSpringOutL / CVSpringOutR. Inner conical spring washer L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P242-63 | 914 332 029 03 | [CVRaceInL / CVRaceInR / CVRaceOutL / CVRaceOutR / CVStarInL / CVStarInR / CVStarOutL / CVStarOutR / CVCageInL / CVCageInR / CVCageOutL / CVCageOutR / CVBall1InL / CVBall1InR / CVBall1OutL / CVBall1OutR / CVBall2InL / CVBall2InR / CVBall2OutL / CVBall2OutR / CVBall3InL / CVBall3InR / CVBall3OutL / CVBall3OutR / CVBall4InL / CVBall4InR / CVBall4OutL / CVBall4OutR / CVBall5InL / CVBall5InR / CVBall5OutL / CVBall5OutR / CVBall6InL / CVBall6InR / CVBall6OutL / CVBall6OutR. Inner CV outer race with six tracks L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P243-03 | 914 332 035 00 | [CVLinerInL / CVLinerInR / CVLinerOutL / CVLinerOutR. Inner boot joint seal L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P243-10 | 999 095 019 00 | [CVDowel1InL / CVDowel1InR / CVDowel1OutL / CVDowel1OutR / CVDowel2InL / CVDowel2InR / CVDowel2OutL / CVDowel2OutR. Inner split locating pin 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P243-12 | 914 332 237 01 | [CVSealInL / CVSealInR / CVSealOutL / CVSealOutR. Inner flange paper gasket L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P243-14 | 914 332 223 01 | [RearStubL / RearStubR. Rear stub axle with 37 spline shank L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P243-18 | N 911 082 01 | [CVScrew1InL / CVScrew1InR / CVScrew1OutL / CVScrew1OutR / CVScrew2InL / CVScrew2InR / CVScrew2OutL / CVScrew2OutR / CVScrew3InL / CVScrew3InR / CVScrew3OutL / CVScrew3OutR / CVScrew4InL / CVScrew4InR / CVScrew4OutL / CVScrew4OutR. Inner M8 x 45 multiple tooth screw 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P243-24 | 901 332 191 00 | [CVBridge1InL / CVBridge1InR / CVBridge1OutL / CVBridge1OutR / CVBridge2InL / CVBridge2InR / CVBridge2OutL / CVBridge2OutR. Inner paired bolt plate 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P251-02 | 999 985 056 X0 | [165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only.](../cad/fitments/Road.step) | Study |
+| P251-12 | 183 601 139 A | [Four bolts per steel wheel. Simplified shank and head. Verify thread and seat.](../cad/fitments/Road.step) | Study |
+| P251-29 | 914 361 016 00 | [1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled.](../cad/fitments/Road.step) | Study |
+| P251-31 | 914 361 305 00 | [Wheel center cap. Retention inferred.](../cad/fitments/Road.step) | Study |
 | P254-18 | 411 407 075 B | [Late 914-4 front rotor with integral bearing hub. 281 x 11 mm, 92.2 mm overall height. Bearing seats and register require measurement.](../cad/discs/FrontDisc.step) | Study |
+| P254-24 | 914 351 801 02 | [SplashR Formed front brake splash plate R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P254-34 | N 010 235 3 | [ShieldBolt1R M8 splash plate screw 1 R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P254-40 | 900 027 015 02 | [ShieldLock1R B8 split washer 1 R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P254-54 | 914 351 425 00 | [CaliperInL Inboard caliper casting L. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P254-58 | 914 351 426 00 | [CaliperInR Inboard caliper casting R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-03 | 411 615 141 A | [BridgeBolt1R Caliper through bolt 1 R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-11 | 411 615 143 A | [BridgeBolt3R Caliper through bolt 3 R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-22 | 914 351 918 00 | [PistonInR Inboard 42 mm cup piston R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-29 | 411 615 261 A | [PadPin1R Pad retaining pin 1 R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-35 |  | [BleederBottomR Bottom bleeder screw R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-38 |  | [BleedCapBottomR Bottom bleeder dust cap R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-51 | 411 615 269 A | [PadSpringR Pad expansion spring R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-56 | 411 615 291 | [BoltLockR Paired caliper tab washer R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P255-59 | N 010 127 4 | [CaliperBoltBottomR Bottom M12 caliper bolt R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P256-16 | 914 351 905 01 | [BackingInR Inboard brake pad backing plate R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P256-26 | 411 698 471 A | [BoreSealInR Inboard piston seal R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
 | P258-06 | 914 352 401 10 | [Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification.](../cad/discs/README.md) | Study |
 | P258-07 | 900 013 037 02 | [Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope.](../cad/discs/Retainer.step) | Study |
+| P274-02 | 914 424 019 02 | [ShiftHousing. Drawn shift tower with rolled collar. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-15 | 901 424 132 00 | [LeverGuide. Shift lever guide bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-16 | 914 424 016 02 | [GearLever. Side-shift lever with cross-bored foot. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-17 | 914 424 169 01 | [ShiftPivot. Shift foot spacer sleeve. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-18 | 914 424 171 01 | [SelectorFork. Offset selector clevis. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-35 | 914 424 901 00 | [ShiftGaiter. Hollow molded gear lever bellows. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-38 | 901 424 014 00 | [ShiftKnob. Five-speed knob with recessed dog-leg gate. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-40 | 900 075 078 02 | [ShiftScrew1 / ShiftScrew2 / ShiftScrew3. M8 x 15 gearshift flange screw 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-44 | 900 027 015 02 | [ShiftRing1 / ShiftRing2 / ShiftRing3. B8 lock washer 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P274-52 | 914 424 065 00 | [SelectorRod. Forward selector tube in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-07 | 914 424 053 01 | [ParkPin. Pivot on inner longitudinal. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-10 | 914 424 056 02 | [ParkLever. Late parking brake lever. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-13 | 914 424 255 02 | [ParkRod. Release pushrod, straight section. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-24 | 914 424 247 00 | [ParkBushOut / ParkBushIn. Parking brake pivot bush Out. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-28 | 901 424 523 01 | [ParkButton. Thumb release button. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-29 | 901 424 521 01 | [ParkGrip. Molded handbrake grip. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P277-31 | 914 424 541 00 | [ParkSector. Parking brake locking segment. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P281-05 | 901 423 010 01 | [GasPedal / GasFoot / GasPin. Accelerator with longitudinal tread and hinge eye. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P281-32 | 914 423 227 01 | [ThrottleLink. Accelerator push rod. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-24 | 911 423 065 02 | [PedalCradle. Bent bearing bracket with two bored webs. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-53 | 911 423 341 01 | [CradleBush1 / CradleBush2. Outer cross-shaft bushing 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-54 | 901 423 320 01 | [PedalShaft. Clutch cross shaft. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-56 | 901 423 312 00 | [ClutchArm. Clutch pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-61 | 914 423 034 00 | [ClutchHead. Upper clutch pedal and adjustable shoe. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P283-02 | 914 423 210 00 | [ClutchPad / BrakePad. Chevron tread sleeve for clutch. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P283-03 | 901 423 053 02 | [BrakeArm. Brake pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P283-04 | 911 423 542 00 | [BrakeSleeve. Brake pedal bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P291-03 | 914 501 937 11 | [C01 Front cabin pan · PP344  /  C02 Rear cabin pan · PP345](../cad/center.step) | Study |
-| P291-04 | 914 501 938 11 | [F01 Front pan and raised rack shelf · 801-05/2 + RD PP337 repair region](../cad/front.step) | Study |
+| P291-04 | 914 501 938 11 | [F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location.](../cad/axle/FrontAxle.step) | Study |
 | P291-06 | 914 501 059 00 | [F10L Cross-tube seat insert L · 801-05/3, interface proxy  /  F10R Cross-tube seat insert R · 801-05/3, interface proxy](../cad/front.step) | Study |
 | P291-10 | 914 501 057 00 | [F08L A-arm front reinforcement L · RD PP337A, simplified bosses  /  F08R A-arm front reinforcement R · RD PP337A, simplified bosses](../cad/front.step) | Study |
 | P291-13 | 914 501 531 10 | [F12 Front towing lug · PP337D two apertures](../cad/front.step) | Study |
-| P291-14 | 914 501 062 13 | [C03 Center tunnel · PET 801-05 / 6](../cad/center.step) | Study |
+| P291-14 | 914 501 062 13 | [ClutchTube / ThrottleTube / TubeSupport1 / TubeSupport2 / TubeSupport3 / C03 / ShiftDoubler. Clutch cable conduit in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P291-16 | 914 501 109 10 | [C04 Seat crossmember · PP355](../cad/center.step) | Study |
 | P291-40 | 914 501 164 10 | [F09L Cross-tube mounting saddle L · PP335C form, right ID unresolved](../cad/front.step) | Study |
 | P291-43 |  | [F09R Cross-tube mounting saddle R · PP335C form, right ID unresolved](../cad/front.step) | Study |
@@ -49,18 +177,18 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P294-27 | 914 501 183 10 | [R09L Engine carrier seat L · 801-10/3](../cad/rear.step) | Study |
 | P294-30 | 914 501 184 10 | [R09R Engine carrier seat R · 801-10/3](../cad/rear.step) | Study |
 | P294-42 | 914 501 825 10 | [R11L Engine seal channel L · PP350  /  R11R Engine seal channel R · PP350](../cad/rear.step) | Study |
-| P294-49 | 914 507 015 10 | [R02 US rear luggage floor · 801-10/(10) US / PP335 region  /  R03 Forward trunk closing wall · Raised trunk front and seal ledge](../cad/rear.step) | Study |
+| P294-49 | 914 507 015 10 | [R02 Rear luggage floor to side walls. R03 partition remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P294-61 | 914 501 077 10 | [R12L Upper shock tower L · 801-10/15 tower and reinforcement study](../cad/rear.step) | Study |
 | P295-01 | 914 501 078 10 | [R12R Upper shock tower R · 801-10/15 tower and reinforcement study](../cad/rear.step) | Study |
 | P295-12 | 914 501 594 11 | [R05 Underslung heat shield · 801-10/17](../cad/rear.step) | Study |
-| P297-05 | 914 501 033 10 | [F05L Front wheelhouse L · 801-15/2 integrated cheek, arch and wing rail  /  F06L Upper strut seat L · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
-| P297-06 | 914 501 034 10 | [F05R Front wheelhouse R · 801-15/2 integrated cheek, arch and wing rail  /  F06R Upper strut seat R · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
+| P297-05 | 914 501 033 10 | [F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
+| P297-06 | 914 501 034 10 | [F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P297-07 | 914 502 031 12 | [F03 Front closing panel · 801-15/3, through MY74](../cad/front.step) | Study |
-| P297-16 | 914 501 051 10 | [F04 Strut bulkhead and top return · 801-15/4, through MY74](../cad/front.step) | Study |
-| P297-24 | 914 502 041 11 | [F07L Headlamp pocket L · 801-15/5, R09 drive register and adjusting slots](../cad/front.step) | Study |
-| P297-27 | 914 502 042 11 | [F07R Headlamp pocket R · 801-15/5, R09 drive register and adjusting slots](../cad/front.step) | Study |
-| P297-36 | 914 501 903 10 | [U05L Lower A-pillar and hinge face L · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
-| P297-37 | 914 501 904 10 | [U05R Lower A-pillar and hinge face R · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
+| P297-16 | 914 501 051 10 | [F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
+| P297-24 | 914 502 041 11 | [F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
+| P297-27 | 914 502 042 11 | [F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
+| P297-36 | 914 501 903 10 | [U05L Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
+| P297-37 | 914 501 904 10 | [U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P297-38 | 914 502 425 10 | [U06L Cowl corner tie L · 801-15/8, approximate corner return  /  U06R Cowl corner tie R · 801-15/8, approximate corner return](../cad/upper.step) | Study |
 | P297-45 | 914 502 011 11 | [R01 Upper cabin back panel · 801-15/10  /  U09 Rear window inner panel · 801-15/10, upper continuation  /  U10 Rear window seat and return · 801-15/10, folded aperture edge](../cad/chassis.step) | Study |
 | P297-53 | 914 501 119 14 | [C05 Lower engine firewall · PP326](../cad/center.step) | Study |
@@ -72,55 +200,68 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P298-25 | 914 502 243 10 | [U17L Upper sail corner tie L · 801-15/16, corner joint study](../cad/upper.step) | Study |
 | P298-27 | 914 502 244 10 | [U17R Upper sail corner tie R · 801-15/16, corner joint study](../cad/upper.step) | Study |
 | P298-29 | 914 501 030 10 | [R17L Rear lid hinge cup L · PP312 / PET 801-15 item 17, mapping tentative  /  R17R Rear lid hinge cup R · PP312 / PET 801-15 item 17, mapping tentative](../cad/rear.step) | Study |
-| P298-36 | 914 501 013 10 | [C07L Sill closure L · PP301L](../cad/center.step) | Study |
-| P298-38 | 914 501 014 10 | [C07R Sill closure R · PP301R](../cad/center.step) | Study |
-| P298-40 | 914 501 089 10 | [C10L Door sill L · PET 801-15 / 19](../cad/center.step) | Study |
-| P298-43 | 914 501 090 10 | [C10R Door sill R · PET 801-15 / 19](../cad/center.step) | Study |
+| P298-36 | 914 501 013 10 | [C07L Sill closure with three provisional lower clearance holes.](../cad/rockers/Rockers.step) | Study |
+| P298-38 | 914 501 014 10 | [C07R Sill closure with three provisional lower clearance holes.](../cad/rockers/Rockers.step) | Study |
+| P298-40 | 914 501 089 10 | [C10L Left threshold with six upper rivet holes. Pattern estimated.](../cad/rockers/Rockers.step) | Study |
+| P298-43 | 914 501 090 10 | [C10R Right threshold with six upper rivet holes. Pattern estimated.](../cad/rockers/Rockers.step) | Study |
 | P298-54 | 914 501 587 10 | [R16 Battery tray · PP316](../cad/rear.step) | Study |
 | P298-55 | 914 501 073 10 | [R15 Battery pedestal · PP317](../cad/rear.step) | Study |
 | P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
 | P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
-| P301-05 | 914 501 195 10 | [U02 Fresh air trough · 801-20/1, estimated underside  /  U03 Windshield header and inclined A-pillars · 801-20/1, hollow formed surround  /  U04 Recessed windshield seating flange · 801-20/1, aperture subregion  /  U18 Front bulkhead and cowl lower shelf · 801-20/1, footwell envelope and service ports](../cad/upper.step) | Study |
-| P301-08 | 914 503 057 10 | [U01 Cowl grille and hood seal channel · 801-20/2, intake and wiper pockets](../cad/upper.step) | Study |
+| P301-05 | 914 501 195 10 | [U03 formed windshield frame with hollow posts and header. U02 intake trough and U04 curved glass seat share the firewall row. U18 footwell corners meet the revised wheelhouses in cad/seams/Seams.step. Parent number only.](../cad/windshield/Windshield.step) | Study |
+| P301-08 | 914 503 057 10 | [U01 crowned cowl, front hood gutter, wiper dishes and rear return against the windshield frame. Photo study.](../cad/windshield/Windshield.step) | Study |
 | P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3, R09 rear lamp lands](../cad/rear.step) | Study |
-| P301-16 | 914 503 903 11 | [U11L Lock pillar and sail foot L · 801-20/4, jamb region only  /  U12L Outer sail panel L · 801-20/4, sail region only  /  E02L Rear quarter outer panel L · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
-| P301-20 | 914 503 904 11 | [U11R Lock pillar and sail foot R · 801-20/4, jamb region only  /  U12R Outer sail panel R · 801-20/4, sail region only  /  E02R Rear quarter outer panel R · 801-20/4, narrow body and tail lamp return](../cad/chassis.step) | Study |
+| P301-16 | 914 503 903 11 | [E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row. U11L lower pillar return in cad/seams/Seams.step shares this parent row.](../cad/rear/QuarterL.step) | Study |
+| P301-20 | 914 503 904 11 | [E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row. U11R lower pillar return in cad/seams/Seams.step shares this parent row.](../cad/rear/QuarterR.step) | Study |
 | P301-30 | 914 503 603 10 | [U07 Targa bar outer crown · 801-20/5, open roof cap](../cad/upper.step) | Study |
 | P302-16 | 914 503 307 10 | [BrowL fixed left eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P302-19 | 914 503 308 10 | [BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
-| P302-23 | 914 503 125 10 | [B11L Outer rocker cover L · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
-| P302-24 | 914 503 126 10 | [B11R Outer rocker cover R · 801-20/10, C10 clip pattern](../cad/trim.step) | Study |
-| P302-25 | 914 559 267 10 | [B12L Jack aperture cap L · 801-20/10-1, see S16  /  B12R Jack aperture cap R · 801-20/10-1, see S16](../cad/trim.step) | Study |
-| P302-47 | 914 503 044 10 | [B16R Fixed engine side cover R · 801-20/21](../cad/engine-lid.step) | Study |
-| P302-50 | 914 503 043 10 | [B16L Fixed engine side cover L · 801-20/21](../cad/engine-lid.step) | Study |
+| P302-23 | 914 503 125 10 | [B11L Left removable rocker cover. Formed steel study with stepped returns and recessed jack seat.](../cad/rockers/Rockers.step) | Study |
+| P302-24 | 914 503 126 10 | [B11R Right removable rocker cover. Formed steel study with stepped returns and recessed jack seat.](../cad/rockers/Rockers.step) | Study |
+| P302-25 | 914 559 267 10 | [B12L / B12R Jack aperture caps with socket, internal webs and shallow face detail. Check retention.](../cad/rockers/Rockers.step) | Study |
+| P302-26 | 999 591 550 40 | [SillRivet and SillDrive. Six split sleeves and six pins per side, 12 complete rivets. Shared number.](../cad/rockers/Rockers.step) | Study |
+| P302-27 | 900 187 017 02 | [SillTapping. Two 4.2 x 19 hex screws per side. Thread envelope only.](../cad/rockers/Rockers.step) | Study |
+| P302-29 | 914 559 127 10 | [SillSpacer. Two contoured end spacers per side. Verify thickness under load.](../cad/rockers/Rockers.step) | Study |
+| P302-30 | 900 025 002 02 | [SillSmallFlat. Four 4.3 mm end washers. One finish variant assumed.](../cad/rockers/Rockers.step) | Study |
+| P302-34 | 999 507 229 00 | [SillClip. Four U-shaped speed nuts. No thread engagement or spring check.](../cad/rockers/Rockers.step) | Study |
+| P302-35 | N 014 139 5 | [SillLower. Three slotted M6 x 12 screws per side. Thread and captive anchor unverified.](../cad/rockers/Rockers.step) | Study |
+| P302-37 | N 011 524 7 | [SillLargeFlat. Six lower 6.4 mm washers. One finish variant assumed.](../cad/rockers/Rockers.step) | Study |
+| P302-41 | 900 114 002 02 | [SillTooth. Six internal tooth washers. Flat tooth envelope, preload unknown.](../cad/rockers/Rockers.step) | Study |
+| P302-47 | 914 503 044 10 | [B16R Right fixed corner cover with grille return and mounting bosses.](../cad/tail/Hatch.step) | Study |
+| P302-50 | 914 503 043 10 | [B16L Left fixed corner cover with grille return and mounting bosses.](../cad/tail/Hatch.step) | Study |
 | P304-03 | 914 503 023 10 | [B02 sloped front rubber cap with moulded ridge and mounting sockets. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
-| P304-15 | 914 503 027 10 | [B06 Rear rubber top · 802-00/5](../cad/trim.step) | Study |
+| P304-15 | 914 503 027 10 | [B06 Rear upper moulding with raised centre relief and two underside pockets.](../cad/tail/Bumper.step) | Study |
 | P304-23 | 914 503 121 10 | [B09 inset standard front valance with rolled lower edge. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P305-05 | 914 505 084 10 | [B01 bowed chrome bumper shell, rolled returns and grille openings. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P305-36 | 914 505 063 10 | [B03L left US rubber over-rider and studs. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P305-38 | 914 505 064 10 | [B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
-| P305-49 | 914 503 009 10 | [B10 Rear valance, left exhaust relief · 802-00/31](../cad/trim.step) | Study |
-| P306-04 | 914 505 092 10 | [B05 Rear bumper, chrome · 802-00/38, MY74](../cad/trim.step) | Study |
-| P306-15 | PCG 722 107 10 | [B08 Tow socket plug · 802-00/43](../cad/trim.step) | Study |
-| P306-27 | 914 505 085 10 | [B07L Rear guard L · 802-00/44, US](../cad/trim.step) | Study |
-| P306-28 | 914 505 086 10 | [B07R Rear guard R · 802-00/44, US](../cad/trim.step) | Study |
+| P305-49 | 914 503 009 10 | [B10 Curved rear apron with single driver-side exhaust relief. Verify exhaust option.](../cad/tail/Bumper.step) | Study |
+| P306-04 | 914 505 092 10 | [B05 Chrome shell with drawn plate recess, wraparound corners and mounting bridges.](../cad/tail/Bumper.step) | Study |
+| P306-15 | PCG 722 107 10 | [B08 Lip plug and left-side tow access. Size estimated.](../cad/tail/Bumper.step) | Study |
+| P306-27 | 914 505 085 10 | [B07L Left hollow rubber guard with moulded bosses and paired studs.](../cad/tail/Bumper.step) | Study |
+| P306-28 | 914 505 086 10 | [B07R Right hollow rubber guard with moulded bosses and paired studs.](../cad/tail/Bumper.step) | Study |
 | P314-03 | 914 511 001 10 | [E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts  /  E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes](../cad/exterior.step) | Study |
-| P317-03 | 914 512 022 10 | [B13 Engine compartment lid · 803-05/1, five flanged openings](../cad/engine-lid.step) | Study |
-| P317-08 | 914 504 013 10 | [B14 Center engine grille · 803-05/4, coarse mesh](../cad/engine-lid.step) | Study |
-| P317-10 | 914 504 111 10 | [B15 Grille leading edge strip · 803-05/5](../cad/engine-lid.step) | Study |
-| P317-16 | 914 504 011 10 | [B17L Lateral engine grille L · 803-05/9, coarse mesh](../cad/engine-lid.step) | Study |
-| P317-18 | 914 504 012 10 | [B17R Lateral engine grille R · 803-05/9, coarse mesh](../cad/engine-lid.step) | Study |
-| P317-20 | 914 504 107 10 | [B18L Lateral grille piping L · 803-05/10](../cad/engine-lid.step) | Study |
-| P317-21 | 914 504 108 10 | [B18R Lateral grille piping R · 803-05/10](../cad/engine-lid.step) | Study |
-| P317-56 | 914 512 139 10 | [B21L Lid hinge leaf L · 803-05/28, static](../cad/engine-lid.step) | Study |
-| P317-59 | 914 512 140 10 | [B21R Lid hinge leaf R · 803-05/28, static](../cad/engine-lid.step) | Study |
-| P318-17 | 914 512 189 10 | [B19 Rain tray · 803-05/34, four-cylinder cars](../cad/engine-lid.step) | Study |
-| P318-25 | 914 559 231 10 | [B20L Rain drain funnel L · 803-05/37  /  B20R Rain drain funnel R · 803-05/37](../cad/engine-lid.step) | Study |
-| P320-03 | 914 512 001 10 | [E08 Rear trunk lid skin · 803-10/1, crowned outer sheet  /  E09 Rear lid inner pressing · 803-10/1, rolled return and lock drilling](../cad/exterior.step) | Study |
+| P317-03 | 914 512 022 10 | [B13 Folded hatch with five unequal openings, returned lips, hinge channels and 32 louvres.](../cad/tail/Hatch.step) | Study |
+| P317-08 | 914 504 013 10 | [B14 Centre screen with 1,207 diamond apertures. Flat strands and pitch estimated.](../cad/tail/Hatch.step) | Study |
+| P317-10 | 914 504 111 10 | [B15 Leading grille edge protector. Cross-section inferred.](../cad/tail/Hatch.step) | Study |
+| P317-16 | 914 504 011 10 | [B17L Left fixed grille. 80 pierced diamonds.](../cad/tail/Hatch.step) | Study |
+| P317-18 | 914 504 012 10 | [B17R Right fixed grille. 80 pierced diamonds.](../cad/tail/Hatch.step) | Study |
+| P317-20 | 914 504 107 10 | [B18L Left edge piping carried over from the chassis study.](../cad/tail/Hatch.step) | Study |
+| P317-21 | 914 504 108 10 | [B18R Right edge piping carried over from the chassis study.](../cad/tail/Hatch.step) | Study |
+| P317-45 | 914 512 155 10 | [LidHook Latch hook with curved throat. Receiver and engagement unverified.](../cad/tail/Hatch.step) | Study |
+| P317-56 | 914 512 139 10 | [B21L Left slotted hinge leaf and pivot journals. Motion and pivot fit unverified.](../cad/tail/Hatch.step) | Study |
+| P317-59 | 914 512 140 10 | [B21R Right slotted hinge leaf and pivot journals. Motion and pivot fit unverified.](../cad/tail/Hatch.step) | Study |
+| P317-62 | 914 512 321 10 | [SpringL Left torsion bar for four-cylinder lid. Static wire path only.](../cad/tail/Hatch.step) | Study |
+| P318-02 | 914 512 322 10 | [SpringR Right torsion bar for four-cylinder lid. Static wire path only.](../cad/tail/Hatch.step) | Study |
+| P318-17 | 914 512 189 10 | [B19 Rain tray with tapered walls, pressed ribs and centre fixing well.](../cad/tail/Hatch.step) | Study |
+| P318-25 | 914 559 231 10 | [B20L / B20R Paired barbed drain funnels relocated with the rain tray. Hoses omitted.](../cad/tail/Hatch.step) | Study |
+| P320-03 | 914 512 001 10 | [E08 and E09 Rear trunk lid with compound crown and matching inner pressing. Image reference CAD. Verify against original parts.](../cad/rear/Deck.step) | Study |
 | P320-07 | 914 512 191 10 | [R18L Rear lid shoulder bolt L · PET 803-10 item 3, plain shank  /  R18R Rear lid shoulder bolt R · PET 803-10 item 3, plain shank](../cad/rear.step) | Study |
-| P321-38 | 914 512 263 11 | [Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
+| P321-38 | 914 512 263 11 | [Human reviewed CAD per project owner. Printables model 827644. Physical fit and catalog match unconfirmed.](../Stock%20parts/Mechanical/Trunk%20Roller%20Bushing/Trunk%20roller%20bearing.step) | CAD on file |
 | P324-06 | 914 531 167 10 | [E03L Door skin with folded hems L · 804-00/1, skin region  /  E04L Pierced inner door pressing L · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
 | P324-08 | 914 531 168 10 | [E03R Door skin with folded hems R · 804-00/1, skin region  /  E04R Pierced inner door pressing R · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
+| P324-43 | 411 837 071 | [ReleaseCupL / ReleaseLeverL / ReleaseLockL / ReleasePivotL. Recess for inside release L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P324-44 | 411 837 072 | [ReleaseCupR / ReleaseLeverR / ReleaseLockR / ReleasePivotR. Recess for inside release R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P325-61 | 914 531 813 11 | [G36L Outer door perimeter seal L · 804-00/33](../cad/glazing.step) | Study |
 | P326-02 | 914 531 814 11 | [G36R Outer door perimeter seal R · 804-00/33](../cad/glazing.step) | Study |
 | P326-04 | 914 531 821 10 | [G35L Inner door seal L · 804-00/34](../cad/glazing.step) | Study |
@@ -135,8 +276,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P329-13 | 914 531 958 10 | [G18L Outer scraper retainer L · 804-05/6](../cad/glazing.step) | Study |
 | P329-14 | 914 531 959 10 | [G18R Outer scraper retainer R · 804-05/6](../cad/glazing.step) | Study |
 | P329-15 | 914 531 939 10 | [G20L Inner belt felt L · 804-05/7  /  G20R Inner belt felt R · 804-05/7](../cad/glazing.step) | Study |
-| P329-19 | 321 837 581 | [G33L Window crank L · 804-05/10  /  G33R Window crank R · 804-05/10](../cad/regulators.step) | Study |
-| P329-23 | 111 837 595 | [G34L Crank escutcheon L · 804-05/12  /  G34R Crank escutcheon R · 804-05/12](../cad/regulators.step) | Study |
+| P329-19 | 321 837 581 | [G33L / WinderKnobL / G33R / WinderKnobR. Tapered window crank L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P329-21 | N 014 216 1 | [WinderScrewL / WinderScrewR. Countersunk crank retaining screw L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P329-23 | 111 837 595 | [G34L / G34R. Black crank rosette L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P331-46 | 914 542 013 11 | [G14L Divider guide L · 804-10/15](../cad/glazing.step) | Study |
 | P331-48 | 914 542 014 11 | [G14R Divider guide R · 804-10/15](../cad/glazing.step) | Study |
 | P331-50 | 914 542 029 12 | [G16L Rear guide L · 804-10/16](../cad/glazing.step) | Study |
@@ -146,14 +288,14 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P334-02 | 914 542 023 10 | [G10L Fixed triangle L · 805-00/1, clear](../cad/glazing.step) | Study |
 | P334-07 | 914 542 024 10 | [G10R Fixed triangle R · 805-00/1, clear](../cad/glazing.step) | Study |
 | P334-12 | PCG 542 017 10 | [G13L Divider end cap L · 805-00/2  /  G13R Divider end cap R · 805-00/2](../cad/glazing.step) | Study |
-| P334-27 | 914 541 101 10 | [G01 Clear laminated windshield · 805-00/8, GA and EC occurrence P334-30](../cad/glazing.step) | Study |
-| P334-30 |  | [G01 Clear laminated windshield · 805-00/8, GA and EC occurrence P334-30](../cad/glazing.step) | Study |
-| P334-43 | 914 541 213 11 | [G03L Windshield upper reveal L · 805-00/9](../cad/glazing.step) | Study |
-| P334-47 | 914 541 214 11 | [G03R Windshield upper reveal R · 805-00/9](../cad/glazing.step) | Study |
-| P334-49 | 914 541 215 10 | [G04 Windshield lower reveal · 805-00/10](../cad/glazing.step) | Study |
-| P334-54 | 914 541 217 11 | [G05L Lower reveal joint L · 805-00/11  /  G05R Lower reveal joint R · 805-00/11](../cad/glazing.step) | Study |
-| P334-58 | 914 541 219 11 | [G06 Upper reveal joint · 805-00/12](../cad/glazing.step) | Study |
-| P334-59 | 477 898 011 A | [G02 Windshield bonding bead · 805-00, seal set bead only](../cad/glazing.step) | Study |
+| P334-27 | 914 541 101 10 | [G01 clear laminated windshield. Variable crown and rounded corners from photo study. Unmeasured.](../cad/windshield/Windshield.step) | Study |
+| P334-30 |  | [G01 shared windshield envelope only. Variant and optical properties unverified.](../cad/windshield/Windshield.step) | Study |
+| P334-43 | 914 541 213 11 | [G03L left upper and pillar moulding follows the revised windshield. Clip fit unknown.](../cad/windshield/Windshield.step) | Study |
+| P334-47 | 914 541 214 11 | [G03R right upper and pillar moulding follows the revised windshield. Clip fit unknown.](../cad/windshield/Windshield.step) | Study |
+| P334-49 | 914 541 215 10 | [G04 lower moulding follows the revised windshield bow. Cross-section estimated.](../cad/windshield/Windshield.step) | Study |
+| P334-54 | 914 541 217 11 | [G05L and G05R lower joint sleeves. Cross-section and retention unverified.](../cad/windshield/Windshield.step) | Study |
+| P334-58 | 914 541 219 11 | [G06 upper centre joint sleeve. Cross-section and retention unverified.](../cad/windshield/Windshield.step) | Study |
+| P334-59 | 477 898 011 A | [G02 compressed butyl envelope. 8 mm cord reference, assumed 6.2 mm installed depth. Kit incomplete.](../cad/windshield/Windshield.step) | Study |
 | P334-62 |  | [G08 Backlight bonding bead · 805-00, repair kit bead only](../cad/glazing.step) | Study |
 | P335-06 | 914 545 103 10 | [G07 Clear rear window · 805-00/14, unheated](../cad/glazing.step) | Study |
 | P335-11 | 914 541 907 10 | [G09L Rear setting block L · 805-00/15  /  G09R Rear setting block R · 805-00/15](../cad/glazing.step) | Study |
@@ -161,11 +303,42 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P335-16 | 914 542 326 10 | [G12R Triangle setting rubber R · 805-00/17](../cad/glazing.step) | Study |
 | P335-17 | 914 542 039 12 | [G11L Raised door window L · 805-00/18, late clear pane  /  G32L Glass clamp and sash rail L · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
 | P335-25 | 914 542 040 12 | [G11R Raised door window R · 805-00/18, late clear pane  /  G32R Glass clamp and sash rail R · 805-00/18, glass assembly subregion](../cad/glazing.step) | Study |
-| P353-61 | 914 521 030 10 | [Left rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
-| P353-62 | 914 521 029 10 | [Right rail in the seat assembly. Listing references this number. No released solid in this checkout.](../Stock%20parts/Mechanical/Interior/Seats/Driver%20Seat/readme.md) | Listed externally |
+| P339-11 | 914 551 061 10 | [ToeBoard / PedalEdge1 / PedalEdge2. Driver pedal board with countersinks and arm slots. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P339-12 | 914 551 067 00 | [ClutchStop. Slotted clutch pedal travel stop. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P339-43 | 914 551 429 10 | [FootBlock. Passenger foot support insert. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P342-15 | 914 555 283 10 | [DoorBoardL / DoorSkinL / DoorRailL. Pierced door card backing L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P342-31 | 914 555 284 10 | [DoorBoardR / DoorSkinR / DoorRailR. Pierced door card backing R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P342-51 | 914 555 021 11 | [MapBinL. Tapered storage box L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P342-56 | 914 555 025 10 | [MapRimL. Frame around storage box L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P342-63 | 914 555 027 10 | [MapLidL. Padded storage box lid L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P343-20 | 914 555 138 10 | [PassengerBinR. Sloping lower pocket R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P343-24 | 914 555 087 10 | [DoorPullR. Passenger pull and arm pad R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P350-23 | 914 521 382 10 | [Continuous fiberglass shell, five foam pieces and five cover panels. Scan-based trim and inferred shell. Seat rails and warning contact omitted.](../cad/fitments/Bucket.step) | Study |
+| P351-34 | 914 521 381 12 | [Eleven-piece passenger seat based on the driver study. Confirm trim, dimensions and application.](../cad/fitments/Bucket.step) | Study |
+| P352-47 | 914 521 333 12 | [Removable seat cushion with separate foam and wrapped upholstery. Warning contact omitted.](../cad/fitments/Bucket.step) | Study |
+| P353-61 | 914 521 030 10 | [OuterSliderL / InnerSliderR. Upper seat rail, outer runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P353-62 | 914 521 029 10 | [InnerSliderL / OuterSliderR. Upper seat rail, inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P354-14 | 914 521 031 11 | [InnerLowerL / OuterLowerL / SeatTie1L / SeatTie2L. Tilt frame inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P354-24 | 914 521 074 11 | [InnerLowerR / OuterLowerR / SeatTie1R / SeatTie2R. Tilt frame inner runner R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P354-35 | 914 521 217 10 | [HeightSectorL / HeightSectorR. Notched seat height sector L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P355-46 | 914 521 287 10 | [SeatLatchL. Seat adjuster actuating shaft L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P355-51 | 914 521 206 10 | [SeatLatchR. Seat adjuster actuating shaft R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P355-56 | 914 521 249 10 | [SeatGripL / SeatGripR. Seat adjuster grip L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P358-11 | 914 552 042 11 | [DashFacing / DashBead / BeltLamp. Switch and heater fascia with column cutout. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P358-12 | 914 552 089 12 | [GloveFace. Glove compartment facing. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P358-25 | 914 552 444 10 | [RadioBlank. Removable radio delete plate. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P358-34 | 914 731 039 10 | [L23L Mirror foot and pivot arm L · 809-00/7, late stem  /  L24L Pressed mirror housing L · 809-00/7, ruled shoulder sections  /  L25L Glass retaining lip L · 809-00/7, black insert  /  L26L Flat mirror glass L · 809-00/7, driver](../cad/lighting.step) | Study |
 | P358-35 | 914 731 040 10 | [L23R Mirror foot and pivot arm R · 809-00/7, late stem  /  L24R Pressed mirror housing R · 809-00/7, ruled shoulder sections  /  L25R Glass retaining lip R · 809-00/7, black insert  /  L26R Convex mirror glass R · 809-00/7, optional, radius unknown](../cad/lighting.step) | Study |
 | P358-37 | 914 731 116 10 | [L22L Mirror base pad L · 809-00/8, second pad for optional RH mirror  /  L22R Mirror base pad R · 809-00/8, second pad for optional RH mirror](../cad/lighting.step) | Study |
+| P358-48 | 914 552 022 11 | [DashShelf / DashCarrier. Upper shelf with twin defrost slots. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P358-51 | 914 552 202 10 | [DialPlate. Flanged three-instrument panel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P359-11 | 914 552 041 12 | [KneeRoll. Lower knee pad with upswept end cheeks. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P359-31 | 914 552 075 10 | [DashAsh. Hollow pull-out ashtray with padded front. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P359-35 | 914 552 031 12 | [CrashPad. Upper dash pad with arched binnacle and ashtray recess. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P361-21 | 914 552 556 10 | [GloveBarrel. Slotted glove compartment lock barrel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P361-47 | 914 552 051 11 | [GloveDoor. Glove compartment lid. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P361-51 | 914 552 086 10 | [GlovePull. Return handle with tapped-hole pilots. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P361-57 | 914 552 501 11 | [GloveBin. Glove compartment liner with rounded back. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P364-08 | 914 559 103 10 | [G44 Rear targa bright strip · 810-00/1](../cad/glazing.step) | Study |
 | P364-14 |  | [G41L Curved sail moulding L · 810-00/3, optional anodised](../cad/glazing.step) | Study |
 | P364-18 |  | [G41R Curved sail moulding R · 810-00/3, optional anodised](../cad/glazing.step) | Study |
@@ -173,17 +346,34 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P364-51 |  | [G42R Sail base moulding R · 810-00/13](../cad/glazing.step) | Study |
 | P364-63 | 914 559 257 10 | [B04L left horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
 | P365-08 | 914 559 258 10 | [B04R right horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified.](../cad/fenders/Bumper.step) | Study |
+| P365-18 | 901 559 902 00 | [LetterP / O / R / S / C / H / E Seven separate chrome-finish letters with paired rear pins. Shared kit number, spacing inferred.](../cad/tail/Hatch.step) | Study |
 | P366-13 |  | [G43 Targa bar covering · 810-00/39](../cad/glazing.step) | Study |
 | P366-16 |  | [G40L Textured sail facing L · 810-00/40](../cad/glazing.step) | Study |
 | P366-18 |  | [G40R Textured sail facing R · 810-00/40](../cad/glazing.step) | Study |
-| P368-07 | 914 563 901 11 | [E10 Removable targa panel · 811-00/1, late panel with perimeter lip](../cad/roof.step) | Study |
-| P368-15 | 914 563 321 13 | [E11 Roof inner lining · 811-00/2, late lining envelope, check GA applicability](../cad/roof.step) | Study |
-| P368-38 | 914 563 039 10 | [G38 Windshield frame top seal · 811-00/9, upper run only  /  G45L Windshield pillar seal run L · 811-00/9, same seal as G38  /  G45R Windshield pillar seal run R · 811-00/9, same seal as G38](../cad/glazing.step) | Study |
-| P368-57 |  | [G39 Rear roof seal · 811-00/14, late roll bar](../cad/glazing.step) | Study |
-| P369-02 | 914 563 203 10 | [E12L Roof lateral attachment strip L · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
-| P369-06 | 914 563 204 10 | [E12R Roof lateral attachment strip R · 811-00/15-16, late retaining channel](../cad/roof.step) | Study |
-| P369-25 | 914 531 185 10 | [E13L Roof side seal L · 811-00/20, uncompressed section](../cad/roof.step) | Study |
-| P369-27 | 914 531 186 10 | [E13R Roof side seal R · 811-00/20, uncompressed section](../cad/roof.step) | Study |
+| P368-07 | 914 563 901 11 | [E10 Late removable targa roof. Crowned shell, drip rails and latch seats. No latch hardware. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P368-15 | 914 563 321 13 | [E11 Recessed roof lining. EC listing. Recess and padding estimated. Confirm GA applicability. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P368-38 | 914 563 039 10 | [G38 header and G45L/G45R post sections of ONE 1974-on main seal. Hollow profile and corner transition estimated.](../cad/windshield/Windshield.step) | Study |
+| P368-57 |  | [G39 Rear targa gasket with side returns. The workshop supplement identifies 914 563 077 11. Contact profile and compression unmeasured. Image reference CAD.](../cad/targa/Targa.step) | Study |
+| P369-02 | 914 563 203 10 | [E14L Rear roof seal retaining strip L. Rear seal retaining strip. Split and drilling pattern estimated. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-06 | 914 563 204 10 | [E14R Rear roof seal retaining strip R. Rear seal retaining strip. Split and drilling pattern estimated. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-15 | 914 531 865 10 | [E12L Upper window seal channel L. Window seal channel with four screw seats. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-16 | 914 531 866 10 | [E12R Upper window seal channel R. Window seal channel with four screw seats. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-25 | 914 531 185 10 | [E13L Targa top to window seal L. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-27 | 914 531 186 10 | [E13R Targa top to window seal R. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-55 | 914 531 823 11 | [PostRailL left seal retaining strip. Section, length and countersunk screw pattern estimated.](../cad/windshield/Windshield.step) | Study |
+| P369-59 | 914 531 824 11 | [PostRailR right seal retaining strip. Section, length and countersunk screw pattern estimated.](../cad/windshield/Windshield.step) | Study |
+| P377-21 | 914 613 134 11 | [ClimateEdge / ClimateFace / Slider1 / Slider2 / Slider3 / ColdBand / HeatBand. Heater bezel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P379-06 | 914 572 045 11 | [DemistL. Windscreen demister outlet lip L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P379-07 | 914 572 046 11 | [DemistR. Windscreen demister outlet lip R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P379-14 | 914 572 039 11 | [OutletL / VanesL / OutletR / VanesR. End air nozzle housing L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P416-35 | 914 613 414 15 | [LightNut / LightPull / LightInsert. Headlamps switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P416-52 | 411 953 245 A | [HazardNut / HazardPull / HazardInsert. Hazard switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P417-15 | 111 953 245 E | [AuxNut / AuxPull / AuxInsert. Auxiliary switch switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P417-17 | 411 941 543 C | [FogNut / FogPull / FogInsert. Fog lamps switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P417-40 | PCG 652 104 11 | [LighterNut / LighterPull / LighterInsert. Lighter switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P428-02 | 914 613 306 17 | [SwitchShell Switch housing and lock boss. No wiring or ignition internals.](../cad/axle/FrontAxle.step) | Study |
+| P428-08 | 914 613 913 14 | [SignalLever Turn signal lever. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P428-09 | 914 613 915 14 | [WiperLever Wiper lever. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P444-16 | 914 631 011 10 | [L03L Pierced aiming bucket L · 905-00/2](../cad/headlights-closed.step) | Study |
 | P444-18 | 914 631 012 10 | [L03R Pierced aiming bucket R · 905-00/2](../cad/headlights-closed.step) | Study |
 | P444-24 | 914 750 131 10 | [E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow.](../cad/master/README.md) | Study |
@@ -201,7 +391,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P445-47 | 914 624 115 00 | [L06L Output crank L · 905-00/30  /  L06R Output crank R · 905-00/30](../cad/headlights-closed.step) | Study |
 | P445-53 | 914 624 117 00 | [L13L Manual lift knob L · 905-00/33  /  L13R Manual lift knob R · 905-00/33](../cad/headlights-closed.step) | Study |
 | P450-02 | 914 631 401 11 | [L14L and L14R front signal pans. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
-| P450-03 | 914 631 934 11 | [L15L and L15R amber lenses. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
+| P450-03 | 914 631 934 11 | [L15L and L15R domed US indicator lenses with internal prism ribs. Estimated curvature, no optical validation.](../cad/fitments/Signals.step) | Study |
 | P450-04 | 914 631 957 10 | [L16L and L16R gaskets. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P450-20 | 914 631 405 00 | [L17L left marker base. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P450-21 | 914 631 408 00 | [L17R right marker base. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
@@ -211,6 +401,11 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P450-32 | 914 631 404 14 | [L19R Rear lamp housing and dividers R · 905-05/17, four studs](../cad/lighting.step) | Study |
 | P450-33 | 914 631 939 11 | [L20L Reverse lens zone L · 905-05/18, clear inboard section  /  L21L US wraparound red lens L · 905-05/18, red outboard section](../cad/lighting.step) | Study |
 | P450-34 | 914 631 940 11 | [L20R Reverse lens zone R · 905-05/18, clear inboard section  /  L21R US wraparound red lens R · 905-05/18, red outboard section](../cad/lighting.step) | Study |
+| P454-06 | 914 641 101 50 | [CombiCan / CombiRim / CombiLens / CombiDial / CombiScale / CombiNeedle1 / CombiHub1 / CombiNeedle2 / CombiHub2. Fuel and oil temperature case. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P454-17 | 911 641 902 00 | [CombiRubber / SpeedRubber. Fuel and oil temperature grooved mounting ring. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P454-22 | 914 641 302 12 | [TachCan / TachRim / TachLens / TachDial / TachScale / TachRedline / TachNeedle / TachHub. 7000 rpm tachometer case. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P454-30 | 911 641 903 00 | [TachRubber. 7000 rpm tachometer grooved mounting ring. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P455-14 | 914 641 505 30 | [SpeedCan / SpeedRim / SpeedLens / SpeedDial / SpeedScale / SpeedNeedle / SpeedHub. 150 mph speedometer case. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 
 ## Supplemental studies
 
@@ -223,7 +418,7 @@ These entries cover repair regions, hardware kits and panels awaiting confirmati
 | S03 | [Floor hinge support brackets](../cad/center.step) | C14LI C14LO C14RI C14RO | Count per RD kit H. Check handedness and spacing. |
 | S04 | [Seat hinges](../cad/center.step) | C15LI C15LO C15RI C15RO C16LI C16LO C16RI C16RO C17LI C17LO C17RI C17RO | Count per RD kit H. Record pin axis and travel. |
 | S05 | [Seat reinforcements, kit units](../cad/center.step) | C13LI C13LO C13RI C13RO | Kit H lists two units. Two strips assumed per unit. Verify against a car. |
-| S16 | [Jack opening caps](../cad/trim.step) | B12L B12R | Same pair as P302-25. Verify latch and aperture against the accessory listing. |
+| S16 | [Jack opening caps](../cad/rockers/Rockers.step) | B12L B12R | Same pair as P302-25. Verify latch and aperture against the accessory listing. |
 | S22 | [Rear trunk repair section](../cad/rear.step) | R02 | Non-additive area of the US pan. Compare the repair boundaries and rear reinforcement. |
 | S23 | [Front trunk repair section](../cad/front.step) | F01 | Front region only. Confirm interface with the center floor and nose. See F11 and F12 for the towing lug study. |
 | S24 | [Spare wheel hold-down bridge](../cad/front.step) | F02 | Estimate from repair part photo. Verify thread and center height. |
@@ -302,7 +497,7 @@ The page links point to the first table page for each illustration in the US cat
 | 309-05 | [214](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=214) | Gears and shafts · Gear wheel sets | 0 | 50 |
 | 310-00 | [217](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=217) | Shift rods · shift forks | 0 | 56 |
 | 398-00 | [220](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) | Gasket set | 37 | 1 |
-| 401-00 | [223](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=223) | Front axle · Stabiliser | 47 | 8 |
+| 401-00 | [223](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=223) | Front axle · Stabiliser | 49 | 6 |
 | 402-00 | [226](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) | Shock absorber strut · Lubricants | 47 | 26 |
 | 403-00 | [230](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) | Steering gear · Steering linkage | 42 | 22 |
 | 403-05 | [233](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=233) | Steering shaft · Steering wheel | 0 | 36 |
@@ -313,7 +508,7 @@ The page links point to the first table page for each illustration in the US cat
 | 502-00 | [245](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) | Vibration damper · Stabiliser | 35 | 5 |
 | 601-00 | [248](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=248) | Wheels | 0 | 36 |
 | 601-05 | [251](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=251) | Wheels | 29 | 5 |
-| 602-00 | [254](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=254) | Disc brake · Front | 17 | 47 |
+| 602-00 | [254](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=254) | Disc brake · Front | 20 | 44 |
 | 603-00 | [258](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) | Disc brake · Rear | 31 | 14 |
 | 604-00 | [261](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) | Brake fluid reservoir · Brake master cylinder | 32 | 7 |
 | 604-05 | [264](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=264) | Brake lines | 44 | 26 |

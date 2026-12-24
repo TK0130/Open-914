@@ -1,4 +1,99 @@
 {
+  "P223-04": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "CrossTube Tubular carrier with rack pedestals and bored pivot sleeves. Estimated mounting pads."
+  },
+  "P223-40": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WishboneL Lower wishbone L. Static model. Check dimensions and application. Includes both pivot bushings by parent reference."
+  },
+  "P223-43": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WishboneR Lower wishbone R. Static model. Check dimensions and application. Includes both pivot bushings by parent reference."
+  },
+  "P223-47": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ArmClampR / ArmClampL Front pivot bracket. Static model. Check dimensions and application."
+  },
+  "P224-02": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TorsionL 17.9 mm torsion bar L. Static model. Check dimensions and application."
+  },
+  "P224-04": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TorsionR 17.9 mm torsion bar R. Static model. Check dimensions and application."
+  },
+  "P224-07": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "AdjustR / AdjustL Torsion bar adjuster. Static model. Check dimensions and application."
+  },
+  "P226-10": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "StrutL Left late wedge-pin strut with spindle, steering arm and 76 mm caliper ear spacing."
+  },
+  "P226-12": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "StrutR Right late wedge-pin strut with spindle, steering arm and 76 mm caliper ear spacing."
+  },
+  "P226-17": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "InsertR / InsertL Boge insert and gland. Static model. Check dimensions and application."
+  },
+  "P226-27": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BufferR / BufferL Damper compression stop. Static model. Check dimensions and application."
+  },
+  "P226-29": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ShieldR / ShieldL Telescoping dust shield. Static model. Check dimensions and application."
+  },
+  "P226-32": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TopMountR / TopMountL Three-hole strut top mount. Static model. Check dimensions and application."
+  },
+  "P226-38": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TopNutR / TopNutL Strut retaining nut M14. Static model. Check dimensions and application."
+  },
+  "P226-49": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BallR / BallL Lower ball joint and boot. Static model. Check dimensions and application."
+  },
+  "P226-62": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BallNutR / BallNutL Slotted ball joint retainer. Static model. Check dimensions and application."
+  },
+  "P227-14": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WedgeR / WedgeL Ball joint wedge pin. Static model. Check dimensions and application."
+  },
+  "P227-18": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WedgeWasherR Wedge pin washer R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P227-26": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WedgeNutR Wedge pin locknut R. Photo reconstruction. Dimensions and fit unverified."
+  },
   "P228-06": {
     "state": "Study",
     "path": "cad/front-bearings/Inner.step",
@@ -14,10 +109,250 @@
     "path": "cad/front-bearings/README.md",
     "note": "Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection."
   },
+  "P228-15": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ThrustR / ThrustL Keyed thrust washer. Static model. Check dimensions and application."
+  },
+  "P228-17": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "HubNutL Split spindle clamp nut L. Static model. Check dimensions and application."
+  },
+  "P228-20": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "HubNutR Split spindle clamp nut R. Static model. Check dimensions and application."
+  },
+  "P228-35": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "HubCoverR / HubCoverL Grease cap. Static model. Check dimensions and application."
+  },
+  "P230-03": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "Rack Steering gear with pinion boss and lower flange. Rack travel and internal teeth omitted."
+  },
+  "P230-18": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TieBushR / TieBushL Tie rod pivot bush. Static model. Check dimensions and application."
+  },
+  "P230-19": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BellowsR / BellowsL Rack gaiter. Static model. Check dimensions and application."
+  },
+  "P230-20": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BandWideR / BandWideL Gaiter retaining band. Static model. Check dimensions and application."
+  },
+  "P230-21": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BandNarrowR / BandNarrowL Gaiter retaining band. Static model. Check dimensions and application."
+  },
+  "P230-23": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "TieRodR / TieRodL Tie rod and adjusting flats. Static model. Check dimensions and application."
+  },
+  "P230-37": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "RodEndR / RodEndL Outer tie rod ball joint. Static model. Check dimensions and application."
+  },
+  "P230-38": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "RodNutR / RodNutL Castellated tie rod nut. Static model. Check dimensions and application."
+  },
+  "P230-43": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ForkR / ForkL Inner tie rod clevis. Static model. Check dimensions and application."
+  },
+  "P230-44": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ForkBoltR / ForkBoltL Clevis pivot bolt. Static model. Check dimensions and application."
+  },
+  "P230-49": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "LowerShaft Lower steering shaft and flange. Static model. Check dimensions and application."
+  },
+  "P230-50": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "Coupling Flexible steering disc. Static model. Check dimensions and application."
+  },
+  "P230-57": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ColumnBearing Lower shaft bearing. Static model. Check dimensions and application."
+  },
+  "P231-03": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ColumnBoot Steering shaft bellows. Static model. Check dimensions and application."
+  },
+  "P231-07": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "Intermediate Intermediate steering shaft. Static model. Check dimensions and application."
+  },
+  "P231-18": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "CardanLowerIn / CardanLowerSpider / CardanLowerOut / CardanUpperIn / CardanUpperSpider / CardanUpperOut Two three-piece universal joints, shared assembly number. Yokes and spiders only. Verify supersession."
+  },
+  "P238-04": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "MainShaft Steering wheel shaft. Static model. Check dimensions and application."
+  },
+  "P238-05": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "Guide Guide sleeve. Static model. Check dimensions and application."
+  },
+  "P238-09": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "Handwheel Four-spoke 380 mm wheel study. Grip, hub and dish need measurements."
+  },
+  "P238-18": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WheelNut Steering wheel nut M18. Static model. Check dimensions and application."
+  },
+  "P238-23": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "HornPad Unmarked butterfly horn pad. Porsche option has no dedicated number on this row."
+  },
+  "P238-25": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ColumnClip1 / ColumnClip2 Bearing circlip 1. Static model. Check dimensions and application."
+  },
+  "P238-27": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ColumnRace Column ball bearing envelope. Static model. Check dimensions and application."
+  },
+  "P238-34": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ColumnTube 1974 upper tube with two mounting tabs and four holes. Approximate hole pattern."
+  },
+  "P251-02": {
+    "state": "Study",
+    "path": "cad/fitments/Road.step",
+    "note": "165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only."
+  },
+  "P251-12": {
+    "state": "Study",
+    "path": "cad/fitments/Road.step",
+    "note": "Four bolts per steel wheel. Simplified shank and head. Verify thread and seat."
+  },
+  "P251-29": {
+    "state": "Study",
+    "path": "cad/fitments/Road.step",
+    "note": "1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled."
+  },
+  "P251-31": {
+    "state": "Study",
+    "path": "cad/fitments/Road.step",
+    "note": "Wheel center cap. Retention inferred."
+  },
   "P254-18": {
     "state": "Study",
     "path": "cad/discs/FrontDisc.step",
     "note": "Late 914-4 front rotor with integral bearing hub. 281 x 11 mm, 92.2 mm overall height. Bearing seats and register require measurement."
+  },
+  "P254-24": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "SplashR Formed front brake splash plate R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P254-34": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ShieldBolt1R M8 splash plate screw 1 R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P254-40": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "ShieldLock1R B8 split washer 1 R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P254-54": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "CaliperInL Inboard caliper casting L. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P254-58": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "CaliperInR Inboard caliper casting R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-03": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BridgeBolt1R Caliper through bolt 1 R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-11": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BridgeBolt3R Caliper through bolt 3 R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-22": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "PistonInR Inboard 42 mm cup piston R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-29": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "PadPin1R Pad retaining pin 1 R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-35": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BleederBottomR Bottom bleeder screw R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-38": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BleedCapBottomR Bottom bleeder dust cap R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-51": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "PadSpringR Pad expansion spring R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-56": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BoltLockR Paired caliper tab washer R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P255-59": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "CaliperBoltBottomR Bottom M12 caliper bolt R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P256-16": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BackingInR Inboard brake pad backing plate R. Photo reconstruction. Dimensions and fit unverified."
+  },
+  "P256-26": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "BoreSealInR Inboard piston seal R. Photo reconstruction. Dimensions and fit unverified."
   },
   "P258-06": {
     "state": "Study",
@@ -29,6 +364,51 @@
     "path": "cad/discs/Retainer.step",
     "note": "Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope."
   },
+  "P291-04": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location."
+  },
+  "P298-36": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "C07L Sill closure with three provisional lower clearance holes."
+  },
+  "P298-38": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "C07R Sill closure with three provisional lower clearance holes."
+  },
+  "P298-40": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "C10L Left threshold with six upper rivet holes. Pattern estimated."
+  },
+  "P298-43": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "C10R Right threshold with six upper rivet holes. Pattern estimated."
+  },
+  "P301-05": {
+    "note": "U03 formed windshield frame with hollow posts and header. U02 intake trough and U04 curved glass seat share the firewall row. U18 footwell corners meet the revised wheelhouses in cad/seams/Seams.step. Parent number only.",
+    "path": "cad/windshield/Windshield.step",
+    "state": "Study"
+  },
+  "P301-08": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "U01 crowned cowl, front hood gutter, wiper dishes and rear return against the windshield frame. Photo study."
+  },
+  "P301-16": {
+    "state": "Study",
+    "path": "cad/rear/QuarterL.step",
+    "note": "E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row. U11L lower pillar return in cad/seams/Seams.step shares this parent row."
+  },
+  "P301-20": {
+    "state": "Study",
+    "path": "cad/rear/QuarterR.step",
+    "note": "E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row. U11R lower pillar return in cad/seams/Seams.step shares this parent row."
+  },
   "P302-16": {
     "state": "Study",
     "path": "cad/fenders/FrontSet.step",
@@ -39,10 +419,80 @@
     "path": "cad/fenders/FrontSet.step",
     "note": "BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional."
   },
+  "P302-23": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "B11L Left removable rocker cover. Formed steel study with stepped returns and recessed jack seat."
+  },
+  "P302-24": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "B11R Right removable rocker cover. Formed steel study with stepped returns and recessed jack seat."
+  },
+  "P302-25": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "B12L / B12R Jack aperture caps with socket, internal webs and shallow face detail. Check retention."
+  },
+  "P302-26": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillRivet and SillDrive. Six split sleeves and six pins per side, 12 complete rivets. Shared number."
+  },
+  "P302-27": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillTapping. Two 4.2 x 19 hex screws per side. Thread envelope only."
+  },
+  "P302-29": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillSpacer. Two contoured end spacers per side. Verify thickness under load."
+  },
+  "P302-30": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillSmallFlat. Four 4.3 mm end washers. One finish variant assumed."
+  },
+  "P302-34": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillClip. Four U-shaped speed nuts. No thread engagement or spring check."
+  },
+  "P302-35": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillLower. Three slotted M6 x 12 screws per side. Thread and captive anchor unverified."
+  },
+  "P302-37": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillLargeFlat. Six lower 6.4 mm washers. One finish variant assumed."
+  },
+  "P302-41": {
+    "state": "Study",
+    "path": "cad/rockers/Rockers.step",
+    "note": "SillTooth. Six internal tooth washers. Flat tooth envelope, preload unknown."
+  },
+  "P302-47": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B16R Right fixed corner cover with grille return and mounting bosses."
+  },
+  "P302-50": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B16L Left fixed corner cover with grille return and mounting bosses."
+  },
   "P304-03": {
     "state": "Study",
     "path": "cad/fenders/Bumper.step",
     "note": "B02 sloped front rubber cap with moulded ridge and mounting sockets. Photo study, placement and dimensions unverified."
+  },
+  "P304-15": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B06 Rear upper moulding with raised centre relief and two underside pockets."
   },
   "P304-23": {
     "state": "Study",
@@ -64,20 +514,175 @@
     "path": "cad/fenders/Bumper.step",
     "note": "B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified."
   },
+  "P305-49": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B10 Curved rear apron with single driver-side exhaust relief. Verify exhaust option."
+  },
+  "P306-04": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B05 Chrome shell with drawn plate recess, wraparound corners and mounting bridges."
+  },
+  "P306-15": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B08 Lip plug and left-side tow access. Size estimated."
+  },
+  "P306-27": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B07L Left hollow rubber guard with moulded bosses and paired studs."
+  },
+  "P306-28": {
+    "state": "Study",
+    "path": "cad/tail/Bumper.step",
+    "note": "B07R Right hollow rubber guard with moulded bosses and paired studs."
+  },
+  "P317-03": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B13 Folded hatch with five unequal openings, returned lips, hinge channels and 32 louvres."
+  },
+  "P317-08": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B14 Centre screen with 1,207 diamond apertures. Flat strands and pitch estimated."
+  },
+  "P317-10": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B15 Leading grille edge protector. Cross-section inferred."
+  },
+  "P317-16": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B17L Left fixed grille. 80 pierced diamonds."
+  },
+  "P317-18": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B17R Right fixed grille. 80 pierced diamonds."
+  },
+  "P317-20": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B18L Left edge piping carried over from the chassis study."
+  },
+  "P317-21": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B18R Right edge piping carried over from the chassis study."
+  },
+  "P317-45": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "LidHook Latch hook with curved throat. Receiver and engagement unverified."
+  },
+  "P317-56": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B21L Left slotted hinge leaf and pivot journals. Motion and pivot fit unverified."
+  },
+  "P317-59": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B21R Right slotted hinge leaf and pivot journals. Motion and pivot fit unverified."
+  },
+  "P317-62": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "SpringL Left torsion bar for four-cylinder lid. Static wire path only."
+  },
+  "P318-02": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "SpringR Right torsion bar for four-cylinder lid. Static wire path only."
+  },
+  "P318-17": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B19 Rain tray with tapered walls, pressed ribs and centre fixing well."
+  },
+  "P318-25": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "B20L / B20R Paired barbed drain funnels relocated with the rain tray. Hoses omitted."
+  },
+  "P320-03": {
+    "state": "Study",
+    "path": "cad/rear/Deck.step",
+    "note": "E08 and E09 Rear trunk lid with compound crown and matching inner pressing. Image reference CAD. Verify against original parts."
+  },
   "P321-38": {
     "state": "CAD on file",
     "path": "Stock parts/Mechanical/Trunk Roller Bushing/Trunk roller bearing.step",
-    "note": "Existing rear trunk roller. Provisional PET match by location and year. Compare bore, OD and groove with the original before using."
+    "note": "Human reviewed CAD per project owner. Printables model 827644. Physical fit and catalog match unconfirmed."
+  },
+  "P334-27": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G01 clear laminated windshield. Variable crown and rounded corners from photo study. Unmeasured."
+  },
+  "P334-30": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G01 shared windshield envelope only. Variant and optical properties unverified."
+  },
+  "P334-43": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G03L left upper and pillar moulding follows the revised windshield. Clip fit unknown."
+  },
+  "P334-47": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G03R right upper and pillar moulding follows the revised windshield. Clip fit unknown."
+  },
+  "P334-49": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G04 lower moulding follows the revised windshield bow. Cross-section estimated."
+  },
+  "P334-54": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G05L and G05R lower joint sleeves. Cross-section and retention unverified."
+  },
+  "P334-58": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G06 upper centre joint sleeve. Cross-section and retention unverified."
+  },
+  "P334-59": {
+    "state": "Study",
+    "path": "cad/windshield/Windshield.step",
+    "note": "G02 compressed butyl envelope. 8 mm cord reference, assumed 6.2 mm installed depth. Kit incomplete."
+  },
+  "P350-23": {
+    "state": "Study",
+    "path": "cad/fitments/Bucket.step",
+    "note": "Continuous fiberglass shell, five foam pieces and five cover panels. Scan-based trim and inferred shell. Seat rails and warning contact omitted."
+  },
+  "P351-34": {
+    "state": "Study",
+    "path": "cad/fitments/Bucket.step",
+    "note": "Eleven-piece passenger seat based on the driver study. Confirm trim, dimensions and application."
+  },
+  "P352-47": {
+    "state": "Study",
+    "path": "cad/fitments/Bucket.step",
+    "note": "Removable seat cushion with separate foam and wrapped upholstery. Warning contact omitted."
   },
   "P353-61": {
-    "state": "Listed externally",
-    "path": "Stock parts/Mechanical/Interior/Seats/Driver Seat/readme.md",
-    "note": "Left rail in the seat assembly. Listing references this number. No released solid in this checkout."
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "OuterSliderL / InnerSliderR. Upper seat rail, outer runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
   },
   "P353-62": {
-    "state": "Listed externally",
-    "path": "Stock parts/Mechanical/Interior/Seats/Driver Seat/readme.md",
-    "note": "Right rail in the seat assembly. Listing references this number. No released solid in this checkout."
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "InnerSliderL / OuterSliderR. Upper seat rail, inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
   },
   "P364-63": {
     "state": "Study",
@@ -88,6 +693,71 @@
     "state": "Study",
     "path": "cad/fenders/Bumper.step",
     "note": "B04R right horn grille with ten openings, no auxiliary lamp. Photo study, placement and dimensions unverified."
+  },
+  "P365-18": {
+    "state": "Study",
+    "path": "cad/tail/Hatch.step",
+    "note": "LetterP / O / R / S / C / H / E Seven separate chrome-finish letters with paired rear pins. Shared kit number, spacing inferred."
+  },
+  "P368-07": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E10 Late removable targa roof. Crowned shell, drip rails and latch seats. No latch hardware. Image reference CAD. Fit unverified."
+  },
+  "P368-15": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E11 Recessed roof lining. EC listing. Recess and padding estimated. Confirm GA applicability. Image reference CAD. Fit unverified."
+  },
+  "P368-57": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "G39 Rear targa gasket with side returns. The workshop supplement identifies 914 563 077 11. Contact profile and compression unmeasured. Image reference CAD."
+  },
+  "P369-02": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E14L Rear roof seal retaining strip L. Rear seal retaining strip. Split and drilling pattern estimated. Image reference CAD. Fit unverified."
+  },
+  "P369-06": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E14R Rear roof seal retaining strip R. Rear seal retaining strip. Split and drilling pattern estimated. Image reference CAD. Fit unverified."
+  },
+  "P369-15": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E12L Upper window seal channel L. Window seal channel with four screw seats. Image reference CAD. Fit unverified."
+  },
+  "P369-16": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E12R Upper window seal channel R. Window seal channel with four screw seats. Image reference CAD. Fit unverified."
+  },
+  "P369-25": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E13L Targa top to window seal L. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified."
+  },
+  "P369-27": {
+    "state": "Study",
+    "path": "cad/targa/Targa.step",
+    "note": "E13R Targa top to window seal R. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified."
+  },
+  "P428-02": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "SwitchShell Switch housing and lock boss. No wiring or ignition internals."
+  },
+  "P428-08": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "SignalLever Turn signal lever. Static model. Check dimensions and application."
+  },
+  "P428-09": {
+    "state": "Study",
+    "path": "cad/axle/FrontAxle.step",
+    "note": "WiperLever Wiper lever. Static model. Check dimensions and application."
   },
   "P444-24": {
     "state": "Study",
@@ -106,8 +776,8 @@
   },
   "P450-03": {
     "state": "Study",
-    "path": "cad/fenders/FrontSet.step",
-    "note": "L15L and L15R amber lenses. Front fender photo study. Mounting and catalog assignment provisional."
+    "path": "cad/fitments/Signals.step",
+    "note": "L15L and L15R domed US indicator lenses with internal prism ribs. Estimated curvature, no optical validation."
   },
   "P450-04": {
     "state": "Study",
@@ -133,5 +803,605 @@
     "state": "Study",
     "path": "cad/fenders/FrontSet.step",
     "note": "L18R right marker lens. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P368-38": {
+    "note": "G38 header and G45L/G45R post sections of ONE 1974-on main seal. Hollow profile and corner transition estimated.",
+    "path": "cad/windshield/Windshield.step",
+    "state": "Study"
+  },
+  "P369-55": {
+    "note": "PostRailL left seal retaining strip. Section, length and countersunk screw pattern estimated.",
+    "path": "cad/windshield/Windshield.step",
+    "state": "Study"
+  },
+  "P369-59": {
+    "note": "PostRailR right seal retaining strip. Section, length and countersunk screw pattern estimated.",
+    "path": "cad/windshield/Windshield.step",
+    "state": "Study"
+  },
+  "P294-49": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "R02 Rear luggage floor to side walls. R03 partition remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+  },
+  "P297-05": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+  },
+  "P297-06": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+  },
+  "P297-16": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified."
+  },
+  "P297-24": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified."
+  },
+  "P297-27": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified."
+  },
+  "P297-36": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "U05L Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified."
+  },
+  "P297-37": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified."
+  },
+  "P379-06": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DemistL. Windscreen demister outlet lip L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P379-07": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DemistR. Windscreen demister outlet lip R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P358-48": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DashShelf / DashCarrier. Upper shelf with twin defrost slots. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P359-35": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "CrashPad. Upper dash pad with arched binnacle and ashtray recess. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P359-11": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "KneeRoll. Lower knee pad with upswept end cheeks. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P358-11": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DashFacing / DashBead / BeltLamp. Switch and heater fascia with column cutout. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P358-25": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "RadioBlank. Removable radio delete plate. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P359-31": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DashAsh. Hollow pull-out ashtray with padded front. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P361-57": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "GloveBin. Glove compartment liner with rounded back. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P361-47": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "GloveDoor. Glove compartment lid. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P358-12": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "GloveFace. Glove compartment facing. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P361-51": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "GlovePull. Return handle with tapped-hole pilots. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P361-21": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "GloveBarrel. Slotted glove compartment lock barrel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P379-14": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "OutletL / VanesL / OutletR / VanesR. End air nozzle housing L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P377-21": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "ClimateEdge / ClimateFace / Slider1 / Slider2 / Slider3 / ColdBand / HeatBand. Heater bezel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P416-35": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "LightNut / LightPull / LightInsert. Headlamps switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P416-52": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "HazardNut / HazardPull / HazardInsert. Hazard switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P417-17": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "FogNut / FogPull / FogInsert. Fog lamps switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P417-15": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "AuxNut / AuxPull / AuxInsert. Auxiliary switch switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P417-40": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "LighterNut / LighterPull / LighterInsert. Lighter switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P358-51": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DialPlate. Flanged three-instrument panel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P454-06": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "CombiCan / CombiRim / CombiLens / CombiDial / CombiScale / CombiNeedle1 / CombiHub1 / CombiNeedle2 / CombiHub2. Fuel and oil temperature case. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P454-17": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "CombiRubber / SpeedRubber. Fuel and oil temperature grooved mounting ring. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P454-22": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "TachCan / TachRim / TachLens / TachDial / TachScale / TachRedline / TachNeedle / TachHub. 7000 rpm tachometer case. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P454-30": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "TachRubber. 7000 rpm tachometer grooved mounting ring. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P455-14": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "SpeedCan / SpeedRim / SpeedLens / SpeedDial / SpeedScale / SpeedNeedle / SpeedHub. 150 mph speedometer case. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P342-15": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DoorBoardL / DoorSkinL / DoorRailL. Pierced door card backing L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P324-43": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "ReleaseCupL / ReleaseLeverL / ReleaseLockL / ReleasePivotL. Recess for inside release L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P342-51": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "MapBinL. Tapered storage box L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P342-56": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "MapRimL. Frame around storage box L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P342-63": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "MapLidL. Padded storage box lid L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P342-31": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DoorBoardR / DoorSkinR / DoorRailR. Pierced door card backing R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P324-44": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "ReleaseCupR / ReleaseLeverR / ReleaseLockR / ReleasePivotR. Recess for inside release R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P343-20": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "PassengerBinR. Sloping lower pocket R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P343-24": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DoorPullR. Passenger pull and arm pad R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P274-02": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftHousing. Drawn shift tower with rolled collar. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-15": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "LeverGuide. Shift lever guide bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-16": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "GearLever. Side-shift lever with cross-bored foot. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-17": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftPivot. Shift foot spacer sleeve. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-18": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "SelectorFork. Offset selector clevis. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-35": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftGaiter. Hollow molded gear lever bellows. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-38": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftKnob. Five-speed knob with recessed dog-leg gate. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-40": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftScrew1 / ShiftScrew2 / ShiftScrew3. M8 x 15 gearshift flange screw 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-44": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ShiftRing1 / ShiftRing2 / ShiftRing3. B8 lock washer 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P274-52": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "SelectorRod. Forward selector tube in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-07": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkPin. Pivot on inner longitudinal. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-10": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkLever. Late parking brake lever. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-13": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkRod. Release pushrod, straight section. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-24": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkBushOut / ParkBushIn. Parking brake pivot bush Out. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-28": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkButton. Thumb release button. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-29": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkGrip. Molded handbrake grip. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P277-31": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ParkSector. Parking brake locking segment. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P281-05": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "GasPedal / GasFoot / GasPin. Accelerator with longitudinal tread and hinge eye. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P281-32": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ThrottleLink. Accelerator push rod. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P282-24": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "PedalCradle. Bent bearing bracket with two bored webs. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P282-53": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "CradleBush1 / CradleBush2. Outer cross-shaft bushing 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P282-54": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "PedalShaft. Clutch cross shaft. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P282-56": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ClutchArm. Clutch pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P282-61": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ClutchHead. Upper clutch pedal and adjustable shoe. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P283-02": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ClutchPad / BrakePad. Chevron tread sleeve for clutch. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P283-03": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "BrakeArm. Brake pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P283-04": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "BrakeSleeve. Brake pedal bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P291-14": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ClutchTube / ThrottleTube / TubeSupport1 / TubeSupport2 / TubeSupport3 / C03 / ShiftDoubler. Clutch cable conduit in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P329-19": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "G33L / WinderKnobL / G33R / WinderKnobR. Tapered window crank L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P329-21": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "WinderScrewL / WinderScrewR. Countersunk crank retaining screw L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P329-23": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "G34L / G34R. Black crank rosette L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P339-11": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ToeBoard / PedalEdge1 / PedalEdge2. Driver pedal board with countersinks and arm slots. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P339-12": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "ClutchStop. Slotted clutch pedal travel stop. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P339-43": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "FootBlock. Passenger foot support insert. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P354-14": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "InnerLowerL / OuterLowerL / SeatTie1L / SeatTie2L. Tilt frame inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P354-24": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "InnerLowerR / OuterLowerR / SeatTie1R / SeatTie2R. Tilt frame inner runner R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P354-35": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "HeightSectorL / HeightSectorR. Notched seat height sector L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P355-46": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "SeatLatchL. Seat adjuster actuating shaft L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P355-51": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "SeatLatchR. Seat adjuster actuating shaft R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P355-56": {
+    "state": "Study",
+    "path": "cad/controls/Controls.step",
+    "note": "SeatGripL / SeatGripR. Seat adjuster grip L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+  },
+  "P180-36": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "GearCase. Side shift transaxle case and clutch bell. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P182-08": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DiffCover. Ribbed differential side cover. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P182-18": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DiffFastener1 / DiffFastener2 / DiffFastener3 / DiffFastener4 / DiffFastener5 / DiffFastener6 / DiffFastener7 / DiffFastener8 / DiffFastener9 / DiffFastener10. Side cover stud and nut 1. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P181-36": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "GearPlate. Intermediate bearing carrier. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P184-07": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P194-30": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ShiftConsole. Recessed side shift bearing bracket. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P194-40": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ShiftBall. Exterior shift finger and ball. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P194-32": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ConsoleSeal. Side shift seal 15 x 24 x 7. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P197-08": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DiffCarrier. Open differential carrier with twelve ring gear holes. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P197-20": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DiffCrossPin. Differential cross pin. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P187-19": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "InputEnd. Transmission input spline and pilot end. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P176-03": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ClutchDisc / Friction1 / Friction2. Rigid driven plate with 24 spline hub. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P176-02": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ClutchRing / ClutchCover / Diaphragm. Pressure ring. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P178-02": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ReleaseGuide. Release bearing guide sleeve. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P178-20": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "ReleaseBearing. Clutch release bearing with two ears. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P198-07": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DriveFlangeL / DriveFlangeR. Differential output flange L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P181-02": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DriveSealL / DriveSealR. Radial shaft seal 45 x 68 x 10 L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P198-09": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DriveWasherL / DriveWasherR. Output flange washer L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P198-10": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "DriveScrewL / DriveScrewR. Waisted differential flange fastener L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-14": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "RearStubL / RearStubR. Rear stub axle with 37 spline shank L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-45": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "RearHubL / RearHubR. Four lug wheel hub with turned register L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-49": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "StubWasherL / StubWasherR. Hardened stub axle washer L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-48": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "StubNutL / StubNutR. Slotted rear wheel nut L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-50": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "StubPinL / StubPinR. 4 x 40 split pin, straight legs L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-29": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "RBOuterL / RBOuterR / RBInner1L / RBInner1R / RBSeal1L / RBSeal1R / RBBall1N1L / RBBall1N1R / RBBall1N2L / RBBall1N2R / RBBall1N3L / RBBall1N3R / RBBall1N4L / RBBall1N4R / RBBall1N5L / RBBall1N5R / RBBall1N6L / RBBall1N6R / RBBall1N7L / RBBall1N7R / RBBall1N8L / RBBall1N8R / RBBall1N9L / RBBall1N9R / RBBall1N10L / RBBall1N10R / RBBall1N11L / RBBall1N11R / RBBall1N12L / RBBall1N12R / RBBall1N13L / RBBall1N13R / RBBall1N14L / RBBall1N14R / RBInner2L / RBInner2R / RBSeal2L / RBSeal2R / RBBall2N1L / RBBall2N1R / RBBall2N2L / RBBall2N2R / RBBall2N3L / RBBall2N3R / RBBall2N4L / RBBall2N4R / RBBall2N5L / RBBall2N5R / RBBall2N6L / RBBall2N6R / RBBall2N7L / RBBall2N7R / RBBall2N8L / RBBall2N8R / RBBall2N9L / RBBall2N9R / RBBall2N10L / RBBall2N10R / RBBall2N11L / RBBall2N11R / RBBall2N12L / RBBall2N12R / RBBall2N13L / RBBall2N13R / RBBall2N14L / RBBall2N14R. Double row wheel bearing outer ring L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-52": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "HalfShaftL / HalfShaftR / CVCapInL / CVCapInR / CVCapOutL / CVCapOutR / CVBootInL / CVBootInR / CVBootOutL / CVBootOutR / CVBandInL / CVBandInR / CVBandOutL / CVBandOutR. Drive bar with two 33 spline ends L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-63": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVRaceInL / CVRaceInR / CVRaceOutL / CVRaceOutR / CVStarInL / CVStarInR / CVStarOutL / CVStarOutR / CVCageInL / CVCageInR / CVCageOutL / CVCageOutR / CVBall1InL / CVBall1InR / CVBall1OutL / CVBall1OutR / CVBall2InL / CVBall2InR / CVBall2OutL / CVBall2OutR / CVBall3InL / CVBall3InR / CVBall3OutL / CVBall3OutR / CVBall4InL / CVBall4InR / CVBall4OutL / CVBall4OutR / CVBall5InL / CVBall5InR / CVBall5OutL / CVBall5OutR / CVBall6InL / CVBall6InR / CVBall6OutL / CVBall6OutR. Inner CV outer race with six tracks L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-57": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVClipInL / CVClipInR / CVClipOutL / CVClipOutR. Inner shaft retaining clip L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P242-60": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVSpringInL / CVSpringInR / CVSpringOutL / CVSpringOutR. Inner conical spring washer L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-12": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVSealInL / CVSealInR / CVSealOutL / CVSealOutR. Inner flange paper gasket L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-03": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVLinerInL / CVLinerInR / CVLinerOutL / CVLinerOutR. Inner boot joint seal L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-10": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVDowel1InL / CVDowel1InR / CVDowel1OutL / CVDowel1OutR / CVDowel2InL / CVDowel2InR / CVDowel2OutL / CVDowel2OutR. Inner split locating pin 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-24": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVBridge1InL / CVBridge1InR / CVBridge1OutL / CVBridge1OutR / CVBridge2InL / CVBridge2InR / CVBridge2OutL / CVBridge2OutR. Inner paired bolt plate 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P243-18": {
+    "state": "Study",
+    "path": "cad/drive/Drivetrain.step",
+    "note": "CVScrew1InL / CVScrew1InR / CVScrew1OutL / CVScrew1OutR / CVScrew2InL / CVScrew2InR / CVScrew2OutL / CVScrew2OutR / CVScrew3InL / CVScrew3InR / CVScrew3OutL / CVScrew3OutR / CVScrew4InL / CVScrew4InR / CVScrew4OutL / CVScrew4OutR. Inner M8 x 45 multiple tooth screw 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
   }
 }

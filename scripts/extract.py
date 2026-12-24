@@ -60,6 +60,12 @@ def classify(plate, r):
         return "outside", "year"
     if re.search(r"\((?:J|CDN|D|GB|S|F|I|CH|AUS)\)", remark) and not re.search(r"USA|CAL", remark + model):
         return "outside", "market"
+    # The two 401-00 arms explicitly say 914-4. Neither is a 914-6 arm.
+    if plate == "401-00" and model == "914-4" and r["pos"] == "(11)":
+        return "EC+GA", "model"
+    # Late four-cylinder pads and piston seal kit, after the chassis break.
+    if plate == "602-00" and model == "914-4" and r["pos"] in ("(27)", "(28)") and "47229 19033>>" in detail:
+        return "EC+GA", "model"
     engines = set()
     if re.search(r"1[,.]8(?!V)", model):
         engines.add("EC")

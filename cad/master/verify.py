@@ -76,15 +76,401 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 422
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 1057
 assert set(front) <= set(active)
-assert len(active) == 389 and sum(o["scan"] for o in parts) == 2
+
+# A category belongs to a physical occurrence and must point to its evidence.
+categories = read(here / "categories.json")
+assert set(categories) == {"Tested CAD", "Human reviewed CAD", "Reverse engineered CAD",
+                           "3D Scanned CAD", "image reference CAD", "Crude placeholder"}
+assigned = {}
+for label, records in categories.items():
+    for rec in records:
+        path = (root / rec["evidence"]).resolve()
+        assert rec["evidence"] and root in path.parents and path.exists()
+        for key in rec["keys"]:
+            assert key not in assigned
+            assigned[key] = (label, rec["evidence"])
+assert assigned.keys() <= {r["key"] for r in parts}
+for row in parts:
+    assert (row["category"], row["evidence"]) == assigned.get(row["key"], ("Crude placeholder", ""))
+
+roof = here.parent / "targa"
+members = read(roof / "members.json")
+assert set(members) == {"E10", "E11", "E12L", "E12R", "E13L", "E13R", "E14L", "E14R", "G39"} <= set(active)
+assert features(roof / "Targa.FCStd") == {key:"Part::Feature" for key in members}
+step = (roof / "Targa.step").read_bytes()
+for key, (row, label, color, offset) in members.items():
+    entry = next(o for o in parts if o["key"] == key)
+    assert [entry[k] for k in ("row", "name", "color", "offset")] == [row, label, color, offset]
+    assert entry["category"] == "image reference CAD"
+    assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+roof_fit = read(roof / "interference.json")
+assert len(roof_fit) == 33 and all(0 <= v < .01 for v in roof_fit.values())
+gaps = read(roof / "clearances.json")
+for side in "LR":
+    assert 0 < gaps[f"E13{side} G11{side}"] < .3
+    assert 0 < gaps[f"E14{side} G39"] < .1
+assert 0 < gaps["G39 G43"] < .5
+profile = read(roof / "dimensions.json")
+assert abs(profile["new"]["signed_difference_px"]) < abs(profile["old"]["signed_difference_px"])
+heights = [s["crest_z"] for s in profile["new"]["sections_mm"]]
+assert 11 < max(heights)-heights[0] < 13 and 24 < max(heights)-heights[-1] < 26
+mass = read(roof / "mass.json")
+surfaces = read(roof / "surfaces.json")
+assert set(mass) == set(surfaces) == {s+"-"+k for s in ("Targa","Open914") for k in ("E10","E11","E14L","E14R","G39")}
+for tag, row in mass.items():
+    assert row["max_knot_delta"] < 1e-8 and row["centroid_delta_mm"] < .001
+    assert max(row[k] for k in ("max_pole_delta_mm", "max_bounds_delta_mm", "max_edge_sample_delta_mm")) < .001
+    assert row["mass_check_passed"] == (row["volume_delta_mm3"] < .1)
+    if not row["mass_check_passed"]:
+        print(f"STEP mass check flagged {tag}: {row['volume_delta_mm3']:.4f} mm3. See targa/surfaces.json.")
+        assert tag.endswith("-E10") and row["volume_delta_mm3"] / row["brep_mm3"] < 1e-6
+    surf = surfaces[tag]
+    assert surf["faces"] >= 16 and surf["samples"] >= 1000
+    assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
+
+rear = here.parent / "rear"
+rear_keys = {"E02L","E02R","E08","E09","B06"}
+assert rear_keys <= set(active)
+for name, keys in [("QuarterL", {"E02L"}), ("QuarterR", {"E02R"}), ("Deck", {"E08","E09"}),
+                   ("RearPad", {"B06"}), ("RearSet", rear_keys)]:
+    assert features(rear / (name + ".FCStd")) == {k:"Part::Feature" for k in keys}
+    step = (rear / (name + ".step")).read_bytes()
+    for key in keys:
+        assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+rear_fit = read(rear / "interference.json")
+assert len(rear_fit) == 60 and max(rear_fit.values()) < .01
+profile = read(rear / "profiles.json")
+assert profile["after"]["independent"]["mean_px"] < profile["before"]["independent"]["mean_px"]
+sections = profile["after"]["sections_mm"]
+assert len(sections) == 9 and all(3.7 < r["projected_gap"] < 4.3 for r in sections)
+assert sections[-1]["lid_width"] - sections[0]["lid_width"] > 100
+assert sections[0]["crest_z"] - sections[-1]["crest_z"] > 30
+checks = read(rear / "curves.json")
+supports = read(rear / "surfaces.json")
+assert len(checks) == 15 and len(supports) == 6
+for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09","Deck"),("B06","RearPad")]:
+    for source in (label, "RearSet", "Open914"):
+        tag = source + "-" + key
+        row = checks[tag]
+        assert row["max_knot_delta"] < 1e-8 and row["centroid_delta_mm"] < .001
+        assert max(row[k] for k in ("max_pole_delta_mm", "max_bounds_delta_mm", "max_edge_sample_delta_mm")) < .001
+        assert row["mass_check_passed"] == (row["volume_delta_mm3"] < .1)
+        if not row["mass_check_passed"]:
+            print(f"STEP mass check flagged {tag}: {row['volume_delta_mm3']:.4f} mm3. See rear/surfaces.json.")
+            assert tag in supports and row["volume_delta_mm3"] / row["brep_mm3"] < 1e-6
+        if key in ("E09","B06"):
+            surf = supports[tag]
+            assert surf["faces"] >= 100 and surf["samples"] > 7000
+            assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
+assert len(active) == 1024 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
-products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_bytes())
+products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (here / "Open914.step").read_bytes())
 assert products[0] == b"Open914"
 assert [p.split(b"  ")[0].decode() for p in products[1:]] == active
 
+tail = here.parent / "tail"
+groups = read(tail / "groups.json")
+progress = read(root / "bom/progress.json")
+drive = here.parent / "drive"
+driveline = read(drive/"parts.json")
+meshing = read(drive/"checks.json")
+assert len(driveline)==210 and set(driveline)==set(meshing)
+assert set(driveline)=={r["key"] for r in parts if r["evidence"]=="cad/drive/README.md"}
+assert features(drive/"Drivetrain.FCStd")=={k:"Part::Feature" for k in driveline}
+products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (drive / "Drivetrain.step").read_bytes())
+assert products == [b"Drivetrain"] + [(k+"  "+v[0]).encode() for k,v in driveline.items()]
+for k,(label,row,col,offset,group) in driveline.items():
+    entry = next(o for o in parts if o["key"]==k)
+    assert entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[a] for a in ("name","row","color","offset","group")]==driveline[k]
+    assert progress[row]["path"]=="cad/drive/Drivetrain.step" and k in progress[row]["note"]
+    q=meshing[k]
+    assert q["closed"] and q["mesh_area_delta"]<.002 and q["volume_mm3"]>0
+interfaces=read(drive/"interfaces.json")
+assert interfaces==dict(rear_axle_X=1940,rear_axle_Z=150,metal_output_span=236,inboard_joint_span=237,
+                        shaft_across_races=515,pilot_projection=5,release_depth=62.25,bell_to_output_axis=196,
+                        input_above_output=66,disc_diameter=215,wheel_bearing_width=37,wheel_bearing_od=75)
+assert len(ElementTree.parse(drive/"section.svg").findall(".//{*}title"))>60
+drive_tests=read(drive/"interference.json")
+assert len(drive_tests)==1190 and all(0<=v<.001 for v in drive_tests.values())
+for pair in ("GearCase DiffCover","InputEnd ClutchDisc","HalfShaftR CVStarInR","CVStarInR CVCageInR",
+             "RearDiscL RearHubL","RetainerL2 RearHubL","Lug1RL RearHubL","RearStubR RBInner2R"):
+    assert pair in drive_tests,pair
+drive_gaps=read(drive/"dimensions.json")
+assert len(drive_gaps)==23 and min(drive_gaps.values())>0
+for side in "LR":
+    assert abs(drive_gaps["RearHub"+side+" RearDisc"+side]-.1)<1e-4
+    assert abs(drive_gaps["CVRaceIn"+side+" DriveFlange"+side]-.5)<1e-4
+    assert abs(drive_gaps["CVRaceOut"+side+" RearStub"+side]-.5)<1e-4
+    assert sum(k.startswith("RBBall") and k.endswith(side) for k in driveline)==28
+    for joint in ("In","Out"):
+        assert sum(k.startswith("CVBall") and k.endswith(joint+side) for k in driveline)==6
+        assert sum(k.startswith("CVScrew") and k.endswith(joint+side) for k in driveline)==4
+        assert sum(k.startswith("CVDowel") and k.endswith(joint+side) for k in driveline)==2
+mass_checks=read(drive/"exchange.json")
+assert set(mass_checks)=={name+"-"+k for name in ("Open914","Drivetrain")
+                         for k in ("GearCase","TailCase","ClutchCover","DiffCarrier")}
+for key,r in mass_checks.items():
+    assert r["boundary_mm"]<.001 and r["adaptive_delta_mm3"]<.1 and r["centroid_delta_mm"]<.001,key
+controls = here.parent / "controls"
+mechanisms = read(controls/"parts.json")
+meshing = read(controls/"checks.json")
+assert len(mechanisms)==74 and set(mechanisms)==set(meshing)
+assert set(mechanisms)=={r["key"] for r in parts if r["evidence"]=="cad/controls/README.md"}
+assert features(controls/"Controls.FCStd")=={k:"Part::Feature" for k in mechanisms}
+products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (controls / "Controls.step").read_bytes())
+assert products == [b"Controls"] + [(k+"  "+v[0]).encode() for k,v in mechanisms.items()]
+for k,(label,row,col,offset,group) in mechanisms.items():
+    entry = next(o for o in parts if o["key"]==k)
+    assert entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[a] for a in ("name","row","color","offset","group")]==mechanisms[k]
+    assert progress[row]["path"]=="cad/controls/Controls.step" and k in progress[row]["note"]
+    q=meshing[k]
+    assert q["closed"] and q["mesh_area_delta"]<.002 and q["volume_mm3"]>0
+mechanical_tests=read(controls/"interference.json")
+assert len(mechanical_tests)==440 and all(0<=v<.001 for v in mechanical_tests.values())
+for pair in ("C03 SeatShellL","C03 SeatShellR","ToeBoard ClutchArm","ToeBoard BrakeArm",
+             "C03 GearLever","ParkLever ParkPin","G33L WinderKnobL","G33R WinderKnobR"):
+    assert pair in mechanical_tests,pair
+fit=read(controls/"dimensions.json")
+assert len(fit)==14 and min(fit.values())>=0
+assert all(fit[k]>0 for k in ("ClutchArm ToeBoard","BrakeArm ToeBoard","ParkLever SeatShellL","GearLever C03"))
+cabin = here.parent / "cabin"
+fittings = read(cabin/"parts.json")
+meshing = read(cabin/"checks.json")
+assert len(fittings)==89 and set(fittings)==set(meshing)
+assert set(fittings)=={r["key"] for r in parts if r["evidence"]=="cad/cabin/README.md"}
+assert features(cabin/"Cabin.FCStd")=={k:"Part::Feature" for k in fittings}
+products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (cabin / "Cabin.step").read_bytes())
+assert products == [b"Cabin"] + [(k+"  "+v[0]).encode() for k,v in fittings.items()]
+for k,(label,row,col,offset,group) in fittings.items():
+    entry = next(o for o in parts if o["key"]==k)
+    assert entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[a] for a in ("name","row","color","offset","group")]==fittings[k]
+    assert progress[row]["path"]=="cad/cabin/Cabin.step" and k in progress[row]["note"]
+    q=meshing[k]
+    assert q["closed"] and q["mesh_area_delta"]<.002 and q["volume_mm3"]>0
+cabin_tests=read(cabin/"interference.json")
+assert len(cabin_tests)==654 and all(0<=v<.001 for v in cabin_tests.values())
+for pair in ("CrashPad TachRubber","DialPlate SwitchShell","TachRim SwitchShell",
+             "CrashPad G01"):
+    assert pair in cabin_tests,pair
+dimensions=read(cabin/"dimensions.json")
+assert [dimensions["instruments"][k]["case_od_mm"] for k in ("Combi","Tach","Speed")]==[100,115,100]
+for side in "LR":
+    sweep=dimensions["crank_envelopes"][side]
+    assert sweep["nearest"]=="DoorSkin"+side and sweep["minimum_mm"]>7.3
+    assert 98<sweep["radius_mm"]<102
+gaps=dimensions["clearance_mm"]
+assert {"DoorSkinL G34L","DoorSkinR G34R","GloveBin DashShelf"} <= set(gaps)
+assert len(gaps)==14 and min(gaps.values())>0
+assert gaps["DialPlate CrashPad"]<1.0 and gaps["TachRim SwitchShell"]>4
+tail_pairs = 0
+for name, count, pairs in [("Hatch", 24, 49), ("Bumper", 6, 25)]:
+    keys = groups[name]
+    meta = read(tail / (name+".json"))
+    assert len(set(keys)) == count and set(keys) == set(meta) <= set(active)
+    assert features(tail / (name+".FCStd")) == {k:"Part::Feature" for k in keys}
+    step = (tail / (name+".step")).read_bytes()
+    for key in keys:
+        assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+        assert assigned[key] == ("image reference CAD", "cad/tail/README.md")
+        occurrence = next(r for r in parts if r["key"] == key)
+        assert occurrence["row"] == meta[key][1]
+        link = progress[occurrence["row"]]
+        assert link["state"] == "Study" and link["path"] == f"cad/tail/{name}.step"
+    fit_pairs = read(tail / (name+"-fit.json"))
+    assert len(fit_pairs) == pairs and all(0 <= v < .01 for v in fit_pairs.values())
+    assert all(a in keys and b in active for a,b in (pair.split() for pair in fit_pairs))
+    tail_pairs += len(fit_pairs)
+audit = read(tail / "exchange.json")
+supports = read(tail / "surfaces.json")
+assert set(audit) == {"Hatch-B19","Open914-B19","Bumper-B06"} | {
+    doc+"-B07"+side for doc in ("Bumper","Open914") for side in "LR"}
+assert set(supports) == {tag for tag,row in audit.items() if row["adaptive_delta_mm3"] > .1}
+for tag,row in audit.items():
+    assert max(row["edge_mm"],row["centroid_delta_mm"]) < .001
+    if tag in supports:
+        print(f"STEP mass check flagged {tag}: {row['adaptive_delta_mm3']:.4f} mm3. See tail/surfaces.json.")
+        assert tag.endswith(("-B06","-B07L","-B07R"))
+        surf = supports[tag]
+        assert surf["samples"] >= 4000 and surf["faces"] >= 50
+        assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
+
+rockers = here.parent / "rockers"
+rocker_parts = read(rockers / "parts.json")
+assert len(rocker_parts) == 66 and set(rocker_parts) <= set(active)
+assert features(rockers / "Rockers.FCStd") == {k:"Part::Feature" for k in rocker_parts}
+step = (rockers / "Rockers.step").read_bytes()
+for key, fields in rocker_parts.items():
+    assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+    occurrence = next(r for r in parts if r["key"] == key)
+    assert [occurrence[k] for k in ("name","row","color","offset")] == fields
+    link = progress[fields[1]]
+    assert link["state"] == "Study" and link["path"] == "cad/rockers/Rockers.step"
+    if key.startswith(("B11","B12")):
+        assert assigned[key] == ("image reference CAD","cad/rockers/README.md")
+rocker_fit = read(rockers / "check.json")
+contacts = rocker_fit["common_volume_mm3"]
+assert len(contacts) == 174 and all(0 <= vol < .001 for vol in contacts.values())
+assert rocker_fit["bar_width_mm"] == 22.225
+for hand in "LR":
+    assert all(f"B11{hand} {mate}{hand}" in contacts for mate in ("C09","U05","B12","C08"))
+    for axle in "FR":
+        assert rocker_fit["tire_distance_mm"]["Rubber"+axle+hand] > 0
+    for pos, n in [(26,12),(27,2),(29,2),(30,2),(34,2),(35,3),(37,3),(41,3)]:
+        assert sum(k.endswith(hand) and r[1]==f"P302-{pos}" for k,r in rocker_parts.items()) == n
+
+axle = here.parent / "axle"
+components = read(axle / "parts.json")
+assert len(components) == 146 and set(components) <= set(active)
+assert features(axle / "FrontAxle.FCStd") == {k:"Part::Feature" for k in components}
+step = (axle / "FrontAxle.step").read_bytes()
+for key, fields in components.items():
+    assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
+    occurrence = next(r for r in parts if r["key"] == key)
+    assert [occurrence[k] for k in ("name","row","color","offset","group")] == fields
+    link = progress[fields[1]]
+    assert link["state"] == "Study" and link["path"] == "cad/axle/FrontAxle.step"
+for group, n in [("Front suspension",41),("Front calipers and shields",62),("Steering rack",19),("Steering column",23)]:
+    assert sum(r[-1] == group for r in components.values()) == n
+assert len({r[1] for r in components.values()}) == 67
+axle_fit = read(axle / "interference.json")
+assert len(axle_fit) == 818 and all(0 <= v < .01 for v in axle_fit.values())
+assert {"F01 ColumnBoot","Rack F01","Intermediate U18","Handwheel G01","LowerShaft CardanLowerIn"} <= axle_fit.keys()
+for side in "LR":
+    for a,b in [("Strut","InnerCone"),("Strut","OuterCone"),("Strut","FrontDisc"),
+                ("Strut","RubberF"),("Ball","Wishbone"),("TopMount","F06"),("Wishbone","CrossTube")]:
+        assert a+side+" "+b+("" if b=="CrossTube" else side) in axle_fit
+    assert components["Strut"+side][1] == ("P226-10" if side=="L" else "P226-12")
+    assert components["Wishbone"+side][1] == ("P223-40" if side=="L" else "P223-43")
+clearance=read(axle / "clearance.json")
+assert len(clearance)==16 and min(clearance.values())>0
+for side in "LR":
+    for label in ("In","Out"):
+        assert clearance["Lining"+label+side+" FrontDisc"+side]==.25
+        assert clearance["PadSpring"+side+" Backing"+label+side]==.05
+        assert components["Caliper"+label+side][1]==("P254-54" if side=="L" else "P254-58")
+    assert clearance["CaliperOut"+side+" SportF"+side]>5
+    for first,second in [("Strut","CaliperIn"),("Splash","FrontDisc"),("Wishbone","FrontPivotBush"),
+                         ("Wishbone","RearPivotBush"),("CaliperIn","LiningIn"),("CaliperOut","PadSpring")]:
+        a,b=first+side,second+side
+        assert a+" "+b in axle_fit or b+" "+a in axle_fit
+audit = read(axle / "exchange.json")
+surfaces = read(axle / "surfaces.json")
+assert {k.split("-",1)[0] for k in audit} == {"FrontAxle","Open914"}
+assert {k for k,r in audit.items() if r["adaptive_delta_mm3"]>.1} == set(surfaces)
+for tag,r in audit.items():
+    assert tag.split("-",1)[1] in components
+    assert max(r["edge_mm"],r["centroid_delta_mm"]) < .001
+    if tag in surfaces:
+        print(f"STEP mass check flagged {tag}: {r['adaptive_delta_mm3']:.4f} mm3. See axle/surfaces.json.")
+        assert tag.endswith("-CardanLowerSpider") and r["adaptive_delta_mm3"] < .31
+        surf = surfaces[tag]
+        assert surf["faces"] == 9 and surf["samples"] > 700
+        assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
+
+seams = here.parent / "seams"
+joint_keys = {o["key"] for o in parts if o["evidence"]=="cad/seams/README.md"}
+assert joint_keys == set("F04 F05L F05R F07L F07R R02 U05L U05R U11L U11R U18".split())
+assert features(seams/"Seams.FCStd") == {k:"Part::Feature" for k in joint_keys}
+products = (seams/"Seams.step").read_bytes()
+for k in joint_keys:
+    assert products.count(("PRODUCT('" + k + "  ").encode()) == 1
+    assert assigned[k][0] == "image reference CAD"
+seam_tests = read(seams/"interference.json")
+assert len(seam_tests)>=259 and all(0<=v<.01 for v in seam_tests.values())
+for side in "LR":
+    for a,b in [('F04','F05'+side),('F05'+side,'U18'),('F07'+side,'F03'),('R02','R12'+side)]:
+        assert any(pair in seam_tests for pair in [a+' '+b,b+' '+a]),(a,b)
+stations = read(seams/"stations.json")
+assert len(stations)==38 and all(0<=r["after_mm"]<.35<r["before_mm"] for r in stations)
+for r in stations:
+    assert any(o["xyz_mm"]==[r["xyz_mm"][0],-r["xyz_mm"][1],r["xyz_mm"][2]]
+               and o["feature"]==r["feature"] and abs(o["after_mm"]-r["after_mm"])<.001 for o in stations)
+exchange = read(seams/"checks.json")
+assert set(exchange)==joint_keys
+for k,record in exchange.items():
+    for name in ("Open914","Seams"):
+        data=record[name]
+        assert data["boundary_mm"]<.001 and data["volume_delta_mm3"]<.1 and data["centroid_delta_mm"]<.001,k
+    assert record["Open914"]["faces"]==record["Seams"]["faces"]
+    mesh = record["mesh"]
+    assert mesh["closed"] and abs(mesh["mesh_area_mm2"]/mesh["solid_area_mm2"]-1)<.002
+windshield = here.parent / "windshield"
+glass_keys = {"G01","G02","G03L","G03R","G04","G05L","G05R","G06","U01","U02","U03","U04","G38","G45L","G45R","PostRailL","PostRailR"}
+assert glass_keys <= set(active)
+assert features(windshield / "Windshield.FCStd") == {k:"Part::Feature" for k in glass_keys}
+step = (windshield / "Windshield.step").read_bytes()
+for k in glass_keys:
+    assert assigned[k] == ("image reference CAD", "cad/windshield/README.md")
+    assert step.count(("PRODUCT('" + k + "  ").encode()) == 1
+glass_fit = read(windshield / "interference.json")
+assert len(glass_fit) == 207 and all(0 <= v < .01 for v in glass_fit.values())
+assert {"G01 U03","G01 U04","G04 U01","U01 U02","U01 E05","U01 U03","G02 U04","G01 G38",
+        "G01 G02","G01 G04","G38 U03","G38 E10","PostRailL U03","PostRailR U03",
+        "G45L PostRailL","G45R PostRailR"} <= glass_fit.keys()
+for k, spec in read(windshield / "frame.json").items():
+    entry = next(o for o in parts if o["key"] == k)
+    assert [entry[t] for t in ("name","row","color","offset")] == spec
+for cut in read(windshield / "frame-check.json")["right_post_sections"]:
+    assert 0 < cut["frame_to_rail_mm"] < .2 and 0 < cut["rail_to_rubber_mm"] < .5
+glass_checks = read(windshield / "exchange.json")
+assert set(glass_checks) == {doc+"-"+k for doc in ("Windshield","Open914") for k in glass_keys}
+for name, row in glass_checks.items():
+    assert row["adaptive_delta_mm3"] < .1 and row["centroid_delta_mm"] < .001 and row["edge_mm"] < .001, name
+glass_profile = read(windshield / "profile.json")
+previous, revised = glass_profile["before"], glass_profile["after"]
+assert revised["mean_error_px"] < previous["mean_error_px"]
+assert 60 < revised["lower_sweep_to_600_mm"] < 63 and 7 < revised["longitudinal_bow_mm"] < 8
+assert revised["sections"][0]["crown_mm"] > revised["sections"][-1]["crown_mm"] > 10
+depths = glass_profile["bed_to_inner_glass_mm"]
+assert all(abs(row[-1]-6.2) < .001 for row in depths.values())
+probes = glass_profile["perimeter_u_y_depth_lower_gap_upper_gap_mm"]
+assert len(probes) == 56
+assert all(abs(h-6.2)<.001 and max(abs(lo),abs(hi))<.001 for u,y,h,lo,hi in probes)
+prior_z, new_z = glass_profile["cowl_at_x_minus131_y0_mm"]
+assert 32 < new_z-prior_z < 33 and 643 < new_z < 644
+
+fit = here.parent / "fitments"
+for name, count in (("Road", 7), ("Bucket", 11), ("Signals", 2)):
+    keys = read(fit / (name + ".json"))
+    assert len(keys) == count
+    assert features(fit / (name + ".FCStd")) == {k:"Part::Feature" for k in keys}
+    step = (fit / (name + ".step")).read_bytes()
+    for k in keys:
+        assert step.count(("PRODUCT('" + k + "  ").encode()) == 1
+for label, count in [("wheel",24),("seat",42),("lights",6)]:
+    tests_fit = read(fit / (label + "-checks.json"))
+    assert len(tests_fit) == count and all(0 <= v < .01 for v in tests_fit.values())
+for name, row in read(fit / "exchange.json").items():
+    assert row["adaptive_delta_mm3"] < .1 and row["centroid_delta_mm"] < .001 and row["edge_mm"] < .001, name
+assert len(read(fit / "exchange.json")) == 12
+assert assigned["StockRoller"][0] == "Human reviewed CAD"
+assert [r["key"] for r in parts if r["category"]=="Human reviewed CAD"] == ["StockRoller"]
+shells=read(fit / "Bucket.json")
+assert set(shells)=={"SeatShell"} | {"Seat"+k+t for k in ("WingA","WingB","Head","Base","Back") for t in ("","Foam")}
+sections=read(fit / "seat-sections.json")
+for name,n,limit in (("base",14,2.3),("back",19,4)):
+    samples=sections[name]["stations"]
+    assert len(samples)==n and max(abs(r[-1]) for r in samples)<limit
+    assert all(r[1]>=10 and abs(r[3]-r[2]-r[4])<.011 for r in samples)
+layers=read(fit / "seat-layers.json")
+assert len(layers)==9 and all(r["samples"]>50000 and r["min_projected_step_mm"]>0 for r in layers.values())
+for key in shells:
+    for hand in "LR":
+        row=next(r for r in parts if r["key"]==key+hand)
+        assert row["group"]=="Seats" and row["base"]
+        assert row["row"]==("P352-47" if key.startswith("SeatBase") else ("P350-23" if hand=="L" else "P351-34"))
+        assert row["category"]==("image reference CAD" if key.endswith(("Foam","Shell")) else "3D Scanned CAD")
+known = {"RTire R06R","RTire R08R","RTire R12R","RTire R13R","RTire R14R","RRim R06R"}
+conflicts = {k for k,v in read(fit / "vehicle-checks.json").items() if v > .01}
+assert conflicts <= known
+if conflicts:
+    print("Unresolved rear chassis overlaps in mm3. See fitments/vehicle-checks.json.", sorted(conflicts))
 index = read(here / "preview-index.json")
 ranges = index["stl_ranges_key_first_count"]
 assert [k for k, _, _ in ranges] == active
@@ -100,11 +486,62 @@ script = (root / "viewer/model.js").read_text(encoding="utf8").strip()
 metadata, payload = script.removeprefix("const catalog=").removesuffix(";").split(",chunks=")
 catalog, chunks = json.loads(metadata), json.loads(payload)
 assert len(catalog) == len(chunks) == len(parts)
+by_key = {o["key"]:o for o in catalog}
+def middle(o,i):
+    return o["lo"][i]+o["span"][i]/2
+for i, letter in enumerate("PORSCHE"):
+    badge = by_key["Letter"+letter]
+    assert badge["number"] == "901 559 902 00"
+    assert abs(middle(badge,1) - 168*(i-3)) < .05
+    assert all(abs(x-y) < .05 for x,y in zip(badge["span"], (20,48,13)))
+assert abs(middle(by_key["B08"],1) + 578) < .05
+assert abs(middle(by_key["SpringR"],2)-middle(by_key["SpringL"],2)-7) < .05
+assert abs(by_key["GearCase"]["lo"][0]-by_key["InputEnd"]["lo"][0]-5)<.01
+assert abs(by_key["ReleaseBearing"]["lo"][0]-by_key["GearCase"]["lo"][0]-62.25)<.01
+for sign, side in ((-1,"L"),(1,"R")):
+    assert abs(middle(by_key["B07"+side],1) - sign*678) < .05
+    for code,x,track,disc,face in [("F",-510,1343,"FrontDisc",74),("R",1940,1383,"RearDisc",72.5)]:
+        for part in ("Sport","Rubber"):
+            part_row = by_key[part + code + side]
+            assert part_row["number"] and part_row["base"]
+            assert abs(middle(part_row,1)*sign-track/2) < .05
+            assert abs(middle(part_row,0)-x) < .15 and abs(middle(part_row,2)-150) < .15
+        rotor = by_key[disc + side]
+        assert abs(middle(rotor,0)-x) < .1 and abs(middle(rotor,2)-150) < .1
+        inboard = middle(rotor,1)*sign - rotor["span"][1]/2
+        assert abs(inboard + face - (track/2 + 40)) < .01
+    for key,od in (("RBOuter",75),("CVRaceIn",94),("CVRaceOut",94)):
+        part=by_key[key+side]
+        assert abs(part["span"][0]-od)<.1 and abs(part["span"][2]-od)<.1
+        assert abs(middle(part,0)-1940)<.01 and abs(middle(part,2)-150)<.01
+    assert abs(by_key["RBOuter"+side]["span"][1]-37)<.01
+    assert abs(sign*(middle(by_key["CVRaceOut"+side],1)-middle(by_key["CVRaceIn"+side],1))+32-515)<.01
+    panel = by_key["B11"+side]
+    assert abs(panel["lo"][0]+155) < .05 and abs(panel["span"][0]-1725) < .05
+    assert abs(middle(by_key["B12"+side],0)-middle(by_key["C08"+side],0)) < .05
+    for role, xs, y in [(("Rivet","Drive"),(135,326,517,708,899,1090),738),
+                        (("Tapping","Clip","Spacer","SmallFlat"),(-111,1511),786),
+                        (("Lower","LargeFlat","Tooth"),(61,609,1122),720)]:
+        for i,x in enumerate(xs,1):
+            for prefix in role:
+                fitting = by_key[f"Sill{prefix}{i}{side}"]
+                assert abs(middle(fitting,0)-x) < .05
+                # U-shaped clip has unequal legs around the screw axis.
+                if prefix != "Clip":assert abs(middle(fitting,1)-sign*y) < .05
+    assert by_key["L15"+side]["number"] == "914 631 934 11"
+    assert abs(middle(by_key["SeatBase"+side],1)*sign-337.5) < 1
 for row, entry, chunk in zip(parts, catalog, chunks):
     assert all(entry[k] == v for k, v in row.items()), row["key"]
     data = zlib.decompress(base64.b64decode(chunk, validate=True))
     n, f = entry["count"], entry["faces"]
-    assert n >= 3 and f > 0 and len(data) == n * 6 + f * (12 if entry["wide"] else 6)
-    assert max(memoryview(data)[n * 6:].cast("I" if entry["wide"] else "H")) < n
+    end = n * 6 + f * (12 if entry["wide"] else 6)
+    assert bool(entry.get("smooth")) == row["key"].startswith(("U03","G38","G45"))
+    assert n >= 3 and f > 0 and len(data) == end + (n * 3 if entry.get("smooth") else 0)
+    if row["key"] in ("E02L", "E02R"):
+        # Decimating these strongly nonuniform meshes can erase the rolled lip.
+        assert f > 200000 and entry["wide"]
+        for dim in range(3):
+            assert abs(entry["span"][dim] - entry["size"][dim]) < .01
+    assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(intersections)} nose and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

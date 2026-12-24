@@ -1,0 +1,107 @@
+{
+  "hubs_px": [
+    190,
+    774
+  ],
+  "roof_ends_px": [
+    445,
+    636
+  ],
+  "wheelbase_mm": 2450,
+  "old": {
+    "length_mm": 682.0,
+    "width_mm": 1300.0,
+    "projection_px": 162.57,
+    "signed_difference_px": -28.43,
+    "sections_mm": [
+      {
+        "x": 670,
+        "crest_z": 1096.9,
+        "width": 1285.87
+      },
+      {
+        "x": 721,
+        "crest_z": 1096.9,
+        "width": 1300.0
+      },
+      {
+        "x": 850,
+        "crest_z": 1096.9,
+        "width": 1300.0
+      },
+      {
+        "x": 1010,
+        "crest_z": 1096.9,
+        "width": 1300.0
+      },
+      {
+        "x": 1150,
+        "crest_z": 1096.9,
+        "width": 1300.0
+      },
+      {
+        "x": 1294,
+        "crest_z": 1096.9,
+        "width": 1300.0
+      },
+      {
+        "x": 1340,
+        "crest_z": 1096.9,
+        "width": 1281.0
+      }
+    ]
+  },
+  "new": {
+    "length_mm": 855.98,
+    "width_mm": 1314.0,
+    "projection_px": 204.04,
+    "signed_difference_px": 13.04,
+    "sections_mm": [
+      {
+        "x": 670,
+        "crest_z": 1089.95,
+        "width": 1314.0
+      },
+      {
+        "x": 721,
+        "crest_z": 1093.13,
+        "width": 1314.0
+      },
+      {
+        "x": 850,
+        "crest_z": 1098.82,
+        "width": 1314.0
+      },
+      {
+        "x": 1010,
+        "crest_z": 1101.3,
+        "width": 1314.0
+      },
+      {
+        "x": 1150,
+        "crest_z": 1099.36,
+        "width": 1314.0
+      },
+      {
+        "x": 1294,
+        "crest_z": 1093.34,
+        "width": 1314.0
+      },
+      {
+        "x": 1340,
+        "crest_z": 1090.57,
+        "width": 1314.0
+      },
+      {
+        "x": 1450,
+        "crest_z": 1082.29,
+        "width": 1314.0
+      },
+      {
+        "x": 1510,
+        "crest_z": 1076.68,
+        "width": 1311.83
+      }
+    ]
+  }
+}

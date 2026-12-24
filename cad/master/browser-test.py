@@ -7,14 +7,83 @@ test = """<script>
 (async()=>{
  const check=(x,m)=>{if(!x)throw Error(m)};
  const wait=async()=>{while(!ready)await new Promise(r=>setTimeout(r,50))};await wait();
- check(active.length===389,'active');
+ check(active.length===1024,'active');
+ check(partReference(catalog.find(o=>o.key==='E01L')).includes('unconfirmed'),'no invented number');
+ check(partReference(catalog.find(o=>o.key==='SeatHeadL')).includes('assembly P/N'),'assembly number');
  const xy=canvas.getBoundingClientRect(),pt={clientX:xy.left+xy.width*.5,clientY:xy.top+xy.height*.5};
- const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===388,'hide');
- $('restore').click();await wait();check(active.length===389,'restore');
- for(const [key,n] of Object.entries({nose:55,bumper:7,corner:55,wings:2,body:299,front:42,rear:3,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
+ const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===1023,'hide');
+ $('restore').click();await wait();check(active.length===1024,'restore');
+ for(const [key,n] of Object.entries({drivetrain:210,transaxle:27,diff:21,clutch:9,shaft:51,cvjoint:24,cvcore:8,rearhub:38,rearfit:45,rearbearing:33,frontaxle:229,suspension:41,spindle:56,caliper:24,discfit:32,splash:7,pivots:6,steering:42,rack:19,column:23,handwheel:12,universal:3,columnfit:28,rockers:2,leftsill:36,rightsill:36,jackpoint:3,sillend:4,sillbase:3,sillpin:2,hatch:24,hatchunder:15,rain:3,rearbumper:6,bumperback:6,cowl:2,cowlfit:15,windshield:8,glassfit:19,surround:15,post:25,signal:1,wheel:80,driver:11,shell:1,padding:6,trimseat:5,running:180,interior:559,dashboard:70,instruments:28,dashpanel:42,doorleft:14,doorright:13,cockpit:109,lower:91,pedals:18,boards:19,shifter:14,tunnel:23,handbrake:8,runners:39,release:4,grab:2,winder:4,allbrakes:152,targa:9,roofunder:9,roofline:56,trunk:41,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:371,front:42,rear:3,frontpan:16,rearpan:7,footwell:8,sillshell:9,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
  G.value=key;change();await wait();check(active.length===n,key+active.length);if(key==='nose'){$('face').click();check(Math.abs(az+pi/2)<1e-6,'front view')}
  }
- $('query').value="411407075B";listing();check($('list').childElementCount===2,'search');$('list').firstChild.click();await wait();$('isolate').click();await wait();check(active.length===1,'isolate');$('back').click();await wait();check(active.length===389,'return');
+ G.value='structure';change();await wait();
+ const repaired=active.filter(o=>o.evidence==='cad/seams/README.md');
+ check(catalog.filter(o=>o.evidence==='cad/cabin/README.md').length===89,'cabin parts');
+ check(catalog.filter(drivePart).length===210,'drivetrain');
+ check(partReference(catalog.find(o=>o.key==='CVStarOutL')).includes('assembly P/N'),'joint parent');
+ check(catalog.find(o=>o.key==='DriveSealL').number==='999 113 183 40','output seal');
+ check(catalog.filter(controlsPart).length===74,'controls');
+ for(const key of ['WinderKnobL','ReleasePivotR','GasPin','ShiftDoubler'])check(partReference(catalog.find(o=>o.key===key)).includes('assembly P/N'),key+' parent');
+ check(partReference(catalog.find(o=>o.key==='TachNeedle')).includes('assembly P/N'),'gauge parent');
+ check(glass(catalog.find(o=>o.key==='TachLens')),'instrument lens');
+ check(repaired.length===11&&repaired.every(o=>o.category==='image reference CAD'),'seam evidence');
+ G.value='signal';change();await wait();
+ const rect=canvas.getBoundingClientRect(),center={clientX:rect.left+rect.width/2,clientY:rect.top+rect.height/2};
+ hover(center);check(!tip.hidden&&tip.textContent.includes('914 631 934 11')&&tip.textContent.includes('Domed'),'lens tooltip');
+ check(hitValid&&draw(center)===active[0],'cached id');canvas.onpointerleave();check(tip.hidden,'leave');
+ G.value='driver';change();await wait();
+ check(active.filter(o=>o.key.endsWith('FoamL')).length===5,'five foam pieces');
+ check(active.filter(o=>o.key==='SeatShellL').length===1,'continuous driver shell');
+ check(catalog.find(o=>o.key==='StockRoller').category==='Human reviewed CAD','roller review');
+ check(partReference(catalog.find(o=>o.key==='CaliperInL')).includes('914 351 425 00'),'left caliper');
+ G.value='universal';change();await wait();
+ check(active.every(o=>partReference(o).includes('assembly P/N')&&o.number==='930 347 025 02'),'joint reference');
+ G.value='handwheel';change();await wait();
+ check(partReference(active.find(o=>o.key==='HornPad')).includes('unconfirmed'),'pad reference');
+ G.value='spindle';change();await wait();
+ check(active.find(o=>o.key==='StrutL').number==='914 341 081 05','late spindle');
+ G.value='leftsill';change();await wait();
+ check(active.every(o=>o.key.endsWith('L'))&&active.find(o=>o.key==='B11L').number==='914 503 125 10','left cover');
+ G.value='sillpin';change();await wait();
+ check(active.every(o=>partReference(o).includes('assembly P/N')&&o.number==='999 591 550 40'),'rivet number');
+ $('range').value=70;draw();check(active.find(o=>o.key==='SillDrive1L').shift[2]>active.find(o=>o.key==='SillRivet1L').shift[2],'drive pin released');
+ G.value='hatch';change();await wait();
+ check(active.filter(o=>o.key.startsWith('Letter')&&partReference(o).includes('assembly P/N')).length===7,'grille letters');
+ $('range').value=57;draw();check(active.find(o=>o.key==='B13').shift[2]===0,'lid explode');
+ check(active.find(o=>o.key==='B14').shift[2]>0,'mesh lift');
+ G.value='rearbumper';change();await wait();
+ check(active.find(o=>o.key==='B08').lo[1]<0,'left tow plug');
+ G.value='cowl';change();await wait();
+ check(active.find(o=>o.key==='U01').number==='914 503 057 10','cowl part number');
+ check(partReference(active.find(o=>o.key==='U02')).includes('unconfirmed'),'trough reference');
+ G.value='surround';change();await wait();
+ const screenPart=k=>active.find(o=>o.key===k);
+ check(active.every(o=>o.category==='image reference CAD'),'frame evidence');
+ check(['U03','U04'].every(k=>screenPart(k).color==='#b93b2e'),'body finish');
+ check(['G03L','G04','G05R','G06'].every(k=>screenPart(k).color==='#d3d8d9'),'reveal finish');
+ check(partReference(screenPart('G45L')).includes('assembly'),'seal parent');
+ check(screenPart('PostRailL').number==='914 531 823 11'&&screenPart('PostRailR').number==='914 531 824 11','post sides');
+ G.value='windshield';change();await wait();
+ hover(center);check(!tip.hidden&&tip.textContent.includes('914 541 101 10'),'windshield tooltip');
+ check(active.every(o=>o.category==='image reference CAD'),'glass evidence');
+ G.value='service';change();await wait();check(active.filter(o=>glass(o)&&!dialLens(o)).length===6&&active.filter(dialLens).length===3,'glass');
+ check(!gl.isEnabled(gl.BLEND)&&gl.getParameter(gl.DEPTH_WRITEMASK),'render state');
+ check(category.options.length===7,'six CAD categories plus all');
+ for(const name of categories){
+  category.value=name;category.onchange();await wait();
+  const list=catalog.filter(o=>o.category===name),expected=list.filter(views[G.value][1]);
+  check(active.length===expected.length&&expected.every(o=>active.includes(o)),name+' geometry');
+  check($('list').childElementCount===list.length,name+' list');
+  check($('loading').hidden===(expected.length>0),name+' empty state');
+ }
+ $('reset').click();await wait();check(active.length===1024&&!category.value,'reset category');
+ G.value='roofunder';change();await wait();check(el<0,'underside pose');
+ category.value='image reference CAD';category.onchange();await wait();check(active.length===9&&active.every(o=>roofKeys.has(o.key)),'roof studies');
+ G.value='trunk';change();await wait();category.value='image reference CAD';category.onchange();await wait();
+ check(active.length===catalog.filter(o=>trunkKeys.has(o.key)&&o.category===category.value).length,'rear studies');$('filter').value='view';listing();check($('list').childElementCount===active.length,'rear list');
+ $('list').firstChild.click();await wait();check($('meta').textContent.includes('image reference CAD')&&$('report').href.includes(pick.key),'evidence');
+ $('filter').value='all';G.value='service';$('reset').click();await wait();
+ $('query').value="411407075B";listing();check($('list').childElementCount===2,'search');$('list').firstChild.click();await wait();$('isolate').click();await wait();check(active.length===1,'isolate');$('back').click();await wait();check(active.length===1024,'return');
  G.value='front';change();await wait();$('range').value=52;draw();check(gl.getError()===0,'gl error');
  document.querySelector('h1').textContent='PASSED · '+catalog.length
 })().catch(e=>document.querySelector('h1').textContent='FAILED '+e.message)

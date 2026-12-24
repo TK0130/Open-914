@@ -62,10 +62,14 @@ def compare_geometry(a,b):
         _,_,k=rest.pop(j)
         dp=max(dp,d);dk=max(dk,float(np.max(abs(t-k))))
     assert not rest
+    # Filter by the orientation-independent sample mean before the full comparison.
     rest=list(samples(b))
+    centers=np.array([row.mean(axis=0) for row in rest])
     for e in samples(a):
-        d,j=min((min(np.linalg.norm(e-z,axis=1).max() for z in (q,q[::-1])),j) for j,q in enumerate(rest))
-        de=max(de,d);rest.pop(j)
+        nearby=np.where(np.linalg.norm(centers-e.mean(axis=0),axis=1)<.001)[0]
+        assert len(nearby), 'unmatched trim curve'
+        d,j=min((min(np.linalg.norm(e-z,axis=1).max() for z in (rest[j],rest[j][::-1])),j) for j in nearby)
+        de=max(de,d);centers[j]=np.inf
     return dict(max_pole_delta_mm=float(dp),max_knot_delta=float(dk),max_edge_sample_delta_mm=float(de))
 def export(out,hits):
     assert not hits,hits

@@ -1,39 +1,72 @@
 # Open-914
 
-**[Explore the 1974 US 914-4 in 3D](https://tk0130.github.io/Open-914/)** | [GitHub STL preview](cad/master/Open914-preview.stl) | [Master FreeCAD](cad/master/Open914.FCStd) | [Master STEP](cad/master/Open914.step)
+A community CAD project for people maintaining and restoring the **1974 US Porsche 914-4**.
 
-[![Open 914 assembly explorer](cad/master/review.png)](https://tk0130.github.io/Open-914/)
+**Assume every part is dimensionally inaccurate until proven otherwise.** The models are reconstructions based on images, scans and available reference dimensions. Many shapes and mounting positions are estimates. Even a scan can contain distortion, missing surfaces or a scale error. A CAD file that opens cleanly and clears its neighbors can still be wrong on the car.
 
-Search 422 components and references by name, part number or BOM row. Inspect the [new front fenders and hood](https://tk0130.github.io/Open-914/#nose), [bare chassis](https://tk0130.github.io/Open-914/#structure), [curved panel study](https://tk0130.github.io/Open-914/#skins), [front hub and bearings](https://tk0130.github.io/Open-914/#front) or [rear disc and screws](https://tk0130.github.io/Open-914/#rear).
+Use these files for research and comparison. Before fabricating, drilling or fitting anything, verify the relevant geometry against an identified original part. Never rely on this model alone for lifting, alignment, structural work, braking or suspension repairs.
 
-The [master assembly](cad/master/README.md) opens with 389 solids. The four brake assemblies sit outboard for inspection. The remaining 33 entries include alternative geometry and scans. The car is still in progress and physical fit remains unverified. See the [brake disc section drawings and dimensional sources](cad/discs/README.md).
+[Explore the car in 3D](https://tk0130.github.io/Open-914/) · [Parts register](bom/README.md) · [Master FreeCAD](cad/master/Open914.FCStd) · [Master STEP](cad/master/Open914.step) · [Lightweight STL](cad/master/Open914-preview.stl)
 
-## 1974 US 914-4 · engineering register
+[![Open-914 assembly viewer with a CAD category filter](cad/master/review.png)](https://tk0130.github.io/Open-914/)
 
-Open the [parts and modeling register](bom/README.md) for all ten catalog groups. Download the checkout and open [BOM.html](BOM.html) locally for search, applicability filters, source pages and CAD status. Both EC 1.8 L and GA 2.0 L are included. Catalog alternatives still require confirmation against the car.
+## Help us check a part
 
-### Front bumper and fender revision
+Have a 914, a loose original panel or a dimensioned drawing? **One careful measurement helps.** We welcome failed fit checks, photos with a scale, original scans and corrections to the CAD. You can contribute without CAD software.
 
-[Compare the old and new front contours](cad/fenders/README.md) · [Left STEP](cad/fenders/FenderL.step) · [Right STEP](cad/fenders/FenderR.step) · [Isolate both fenders](https://tk0130.github.io/Open-914/#wings)
+1. Find the part in the [viewer](https://tk0130.github.io/Open-914/). Select it and choose **Report fit** to start a GitHub issue with the part ID and BOM row. You can also [open a report directly](https://github.com/TK0130/Open-914/issues/new).
+2. Identify the model revision, car year, market, side, stamped number and any repairs or modifications you know of.
+3. Show exactly where you measured. Include units, tool, uncertainty and the CAD value alongside the measured value. Attach a marked-up photo, drawing or scan you have permission to share.
 
-Inspect the [turn signal surround](https://tk0130.github.io/Open-914/#corner) and the [seven-piece front bumper](https://tk0130.github.io/Open-914/#bumper) in the master. The curved shell, rubber cap, guards, grilles and valance also have a [standalone STEP file](cad/fenders/Bumper.step). The existing hood is the reference for the lower shut line. All contour and fit measurements remain provisional.
+For example, a rear quarter check could show the two points used to measure the wheel opening, the height of that measurement above the sill, and the result on each side. Leave safety-critical testing to qualified professionals. [Contribution and test guide](CONTRIBUTING.md)
 
-### Front wheel bearings and grease seal · 914-4
+## How to read the CAD categories
 
-[Individual CAD files and reference drawings](cad/front-bearings/README.md) · [Cutaway and exploded viewer](cad/front-bearings/index.html) · [Inspection sheet](cad/front-bearings/review.png)
+Choose **All CAD categories** in the 3D viewer to filter the visible geometry and parts list. Counts cover the full catalog, including alternate studies and scans. The assembly view determines which matching pieces appear together. Select **Reset** to clear the filter.
 
-These standalone studies cover the two front tapered bearings and the wheel seal. The seal references disagree on contact diameter. The 38 mm and 40 mm studies are alternatives for comparison. The installed position and physical fit remain unverified.
+| Category | Evidence needed |
+| --- | --- |
+| Tested CAD | A documented physical comparison or fit test identifies the exact CAD revision, result and limits of the test. |
+| Human reviewed CAD | A person has compared the revision against identified references and recorded findings and remaining discrepancies. |
+| Reverse engineered CAD | A documented set of measurements from an identified physical part drives the geometry. |
+| 3D Scanned CAD | A scan or geometry derived from one. Check its scale, coverage and alignment. |
+| image reference CAD | Photographs or drawings guide the shape. Local dimensions and fit remain provisional. |
+| Crude placeholder | An approximate model used for layout, or a part without enough evidence for another category. Most parts start here. |
 
-### R09 · US lighting, headlamp drives and exterior mirrors
+A classification describes evidence for one revision. It never certifies an entire part or assembly. Automated STEP, mesh and interference checks do not count as physical testing or human review. The [evidence register](cad/master/categories.json) records assignments. Unlisted parts default to **Crude placeholder**.
 
-[Combined FreeCAD](cad/chassis.FCStd) · [Combined STEP · 294 solids](cad/chassis.step) · [Detail guide](cad/detail.md)
+The project owner marked the [rear trunk roller bushing](https://tk0130.github.io/Open-914/#roller) as **Human reviewed CAD**. The [original STEP and Printables link](Stock%20parts/Mechanical/Trunk%20Roller%20Bushing) are available for comparison. No physical fit test has been recorded.
 
-[R09 geometry and evidence](cad/lighting.md) · [Lighting FreeCAD](cad/lighting.FCStd) · [Lighting STEP](cad/lighting.step) · [Headlamps closed](cad/headlights-closed.step) · [Headlamps raised](cad/headlights-raised.step)
+## Explore the model
 
-[R08 guide and photo sources](cad/glazing.md) · [Glazing FreeCAD](cad/glazing.FCStd) · [Glazing STEP](cad/glazing.step) · [Regulators STEP](cad/regulators.step)
+The [master assembly](cad/master/README.md) opens with 1,024 solids. Hover over a part to see its name and catalog number. Six transparent panes reveal the seats. The wheels and brakes share their mounting planes, but the rear tires and rims still [intersect provisional chassis parts](cad/fitments/README.md#wheels-and-brakes). There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
 
-[R07 guide and photo sources](cad/trim.md) · [FreeCAD module](cad/trim.FCStd) · [Module STEP](cad/trim.step) · [Engine lid and grilles STEP](cad/engine-lid.step)
+| Area | Browser | CAD and evidence |
+| --- | --- | --- |
+| Wheels, tires and brakes | [All corners](https://tk0130.github.io/Open-914/#running) · [Front wheel](https://tk0130.github.io/Open-914/#wheel) | [Track, offset and clearance checks](cad/fitments/README.md#wheels-and-brakes) |
+| Seats | [Driver seat](https://tk0130.github.io/Open-914/#driver) · [Fiberglass shell](https://tk0130.github.io/Open-914/#shell) · [Foam](https://tk0130.github.io/Open-914/#padding) · [Covers](https://tk0130.github.io/Open-914/#trimseat) | [Scan sections and teardown](cad/fitments/README.md#seat-reconstruction) |
+| Front brakes and suspension | [Caliper](https://tk0130.github.io/Open-914/#caliper) · [Disc and shield](https://tk0130.github.io/Open-914/#discfit) · [Bushings](https://tk0130.github.io/Open-914/#pivots) | [Parts and static clearances](cad/axle/README.md#front-brakes-and-pivots) |
+| Domed US turn signals | [Lens](https://tk0130.github.io/Open-914/#signal) · [Installed](https://tk0130.github.io/Open-914/#corner) | [Lens geometry and reference photos](cad/fitments/README.md#domed-us-indicator-lenses) |
+| Cowl and air intake | [Cowl](https://tk0130.github.io/Open-914/#cowl) · [Installed close-up](https://tk0130.github.io/Open-914/#cowlfit) | [Formed ledge and estimated seal depth](cad/windshield/README.md#how-the-cowl-meets-the-glass) |
+| Windshield surround | [Frame and seal](https://tk0130.github.io/Open-914/#surround) · [Upper corner](https://tk0130.github.io/Open-914/#post) | [Section checks and references](cad/windshield/README.md#windshield-surround) |
+| Windshield | [Glass and trim](https://tk0130.github.io/Open-914/#windshield) · [Installed](https://tk0130.github.io/Open-914/#glassfit) | [Glass curvature and frame sections](cad/windshield/README.md) |
+| Removable targa top | [Top](https://tk0130.github.io/Open-914/#targa) · [Underside](https://tk0130.github.io/Open-914/#roofunder) · [Installed](https://tk0130.github.io/Open-914/#roofline) | [Roof profile, seals and reference photos](cad/targa/README.md) |
+| Front axle | [Assembly](https://tk0130.github.io/Open-914/#frontaxle) · [Left spindle](https://tk0130.github.io/Open-914/#spindle) · [Suspension](https://tk0130.github.io/Open-914/#suspension) | [Struts, torsion bars and bearing seats](cad/axle/README.md) |
+| Steering | [Wheel to rack](https://tk0130.github.io/Open-914/#steering) · [Column](https://tk0130.github.io/Open-914/#column) · [Installed](https://tk0130.github.io/Open-914/#columnfit) | [Joint details and static checks](cad/axle/README.md#validation) |
+| Rocker covers and longitudinals | [Covers](https://tk0130.github.io/Open-914/#rockers) · [Left](https://tk0130.github.io/Open-914/#leftsill) · [Right](https://tk0130.github.io/Open-914/#rightsill) | [Jack aperture, flanges and fasteners](cad/rockers/README.md) |
+| Engine access lid | [Lid and grilles](https://tk0130.github.io/Open-914/#hatch) · [Underside](https://tk0130.github.io/Open-914/#hatchunder) · [Rain tray](https://tk0130.github.io/Open-914/#rain) | [Hinge rails, springs and grille letters](cad/tail/README.md#engine-lid) |
+| Rear bumper and valance | [Exterior](https://tk0130.github.io/Open-914/#rearbumper) · [Mounts](https://tk0130.github.io/Open-914/#bumperback) | [Plate recess, guards and tow plug](cad/tail/README.md#rear-bumper) |
+| Rear fenders and trunk lid | [Trunk](https://tk0130.github.io/Open-914/#trunk) · [Quarter panels](https://tk0130.github.io/Open-914/#quarters) · [Lid underside](https://tk0130.github.io/Open-914/#deck) | [Rear contours and photo comparison](cad/rear/README.md) |
+| Front fenders, signals and bumper | [Nose](https://tk0130.github.io/Open-914/#nose) · [Signal](https://tk0130.github.io/Open-914/#corner) · [Bumper](https://tk0130.github.io/Open-914/#bumper) | [Front contours and photo comparison](cad/fenders/README.md) |
+| Drivetrain | [Installed](https://tk0130.github.io/Open-914/#drivetrain) · [Gearbox](https://tk0130.github.io/Open-914/#transaxle) · [Clutch](https://tk0130.github.io/Open-914/#clutch) · [Half-shaft](https://tk0130.github.io/Open-914/#shaft) · [CV internals](https://tk0130.github.io/Open-914/#cvcore) · [Rear hub](https://tk0130.github.io/Open-914/#rearfit) | [Evidence and checked interfaces](cad/drive/) |
+| Floor controls | [Pedals](https://tk0130.github.io/Open-914/#pedals) · [Footboards](https://tk0130.github.io/Open-914/#boards) · [Shifter](https://tk0130.github.io/Open-914/#shifter) · [Tunnel](https://tk0130.github.io/Open-914/#tunnel) · [Handbrake](https://tk0130.github.io/Open-914/#handbrake) · [Seat rails](https://tk0130.github.io/Open-914/#runners) | [Controls and seat position](cad/controls/) |
+| Door hardware | [Inside release](https://tk0130.github.io/Open-914/#release) · [Window crank](https://tk0130.github.io/Open-914/#winder) · [Passenger pull](https://tk0130.github.io/Open-914/#grab) | [Handle details](cad/controls/handles.png) |
+| Cabin | [Dashboard](https://tk0130.github.io/Open-914/#dashboard) · [Gauges](https://tk0130.github.io/Open-914/#instruments) · [Driver door](https://tk0130.github.io/Open-914/#doorleft) · [Passenger door](https://tk0130.github.io/Open-914/#doorright) | [Trim layers, reference photos and clearance checks](cad/cabin/) |
+| Unibody joints | [Front trunk](https://tk0130.github.io/Open-914/#frontpan) · [Rear trunk](https://tk0130.github.io/Open-914/#rearpan) · [Footwell](https://tk0130.github.io/Open-914/#footwell) · [Pillars](https://tk0130.github.io/Open-914/#sillshell) | [Before and after, drawings and gap checks](cad/seams/) |
+| Body and chassis | [Bare structure](https://tk0130.github.io/Open-914/#structure) · [Body](https://tk0130.github.io/Open-914/#body) | [Chassis studies](cad/review/chassis/README.md) · [Separate skin study](cad/review/outer/README.md) |
+| Brakes and bearings | [Front hub](https://tk0130.github.io/Open-914/#front) · [Rear disc](https://tk0130.github.io/Open-914/#rear) | [Discs](cad/discs/README.md) · [Bearings and seal alternatives](cad/front-bearings/README.md) |
 
+[Earlier assemblies and original project notes](docs/earlier-assemblies.md) · [Measurement record](docs/survey.md) · [Modeling method](docs/method.md)
 [Exterior guide and photo sources](cad/exterior.md) · [Exterior FreeCAD](cad/exterior.FCStd) · [Exterior STEP](cad/exterior.step) · [Roof only](cad/roof.step)
 
 [Upper body guide and sources](cad/upper.md) · [Upper FreeCAD](cad/upper.FCStd) · [Upper STEP](cad/upper.step)

@@ -16,8 +16,9 @@ def rounded(x,y,z,l,w,h,r,axis=Z):
     a=box(x,y,z,l,w,h)
     return a.makeFillet(r,[e for e in a.Edges if abs(e.tangentAt(0).dot(axis))>.999])
 
-def export_checked(path,objects,geometry_check=None):
+def export_checked(path,objects,geometry_check=None,postprocess=None):
     Import.export(objects,str(path))
+    if postprocess:postprocess(path)
     content=path.read_text()
     assert all(a.Label in content for a in objects)
     body=Part.read(str(path))

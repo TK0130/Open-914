@@ -1,0 +1,321 @@
+{
+  "F04": {
+    "Seams": {
+      "faces": 114,
+      "edges": [
+        306,
+        306
+      ],
+      "boundary_mm": 1.5291755544275793e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 3.559514880180359e-06,
+      "centroid_delta_mm": 8.158139747599146e-07
+    },
+    "Open914": {
+      "faces": 114,
+      "edges": [
+        306,
+        306
+      ],
+      "boundary_mm": 1.528610957649989e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 3.560155164450407e-06,
+      "centroid_delta_mm": 8.158134448980325e-07
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 835616.25,
+      "solid_area_mm2": 835615.5909434994
+    }
+  },
+  "F05R": {
+    "Seams": {
+      "faces": 265,
+      "edges": [
+        702,
+        701
+      ],
+      "boundary_mm": 1.2405323114719897e-10,
+      "face_probes": 12,
+      "volume_delta_mm3": 0.0030680447816848755,
+      "centroid_delta_mm": 4.3632565382047163e-07
+    },
+    "Open914": {
+      "faces": 265,
+      "edges": [
+        702,
+        701
+      ],
+      "boundary_mm": 1.2405323114719897e-10,
+      "face_probes": 12,
+      "volume_delta_mm3": 0.0030680447816848755,
+      "centroid_delta_mm": 4.3632565382047163e-07
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 1301772.875,
+      "solid_area_mm2": 1301652.3935760793
+    }
+  },
+  "F07R": {
+    "Seams": {
+      "faces": 139,
+      "edges": [
+        393,
+        393
+      ],
+      "boundary_mm": 4.954541517788284e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 0.003921548719517887,
+      "centroid_delta_mm": 2.7887176454223794e-06
+    },
+    "Open914": {
+      "faces": 139,
+      "edges": [
+        393,
+        393
+      ],
+      "boundary_mm": 4.954541517788284e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 0.003921548486687243,
+      "centroid_delta_mm": 2.7887180943278702e-06
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 328797.84375,
+      "solid_area_mm2": 328791.75753547857
+    }
+  },
+  "F05L": {
+    "Seams": {
+      "faces": 265,
+      "edges": [
+        702,
+        701
+      ],
+      "boundary_mm": 1.406747947888489e-10,
+      "face_probes": 12,
+      "volume_delta_mm3": 0.003297224175184965,
+      "centroid_delta_mm": 3.8562203971426346e-07
+    },
+    "Open914": {
+      "faces": 265,
+      "edges": [
+        702,
+        701
+      ],
+      "boundary_mm": 1.406747947888489e-10,
+      "face_probes": 12,
+      "volume_delta_mm3": 0.003297224175184965,
+      "centroid_delta_mm": 3.8562203971426346e-07
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 1301773.625,
+      "solid_area_mm2": 1301652.3935760793
+    }
+  },
+  "F07L": {
+    "Seams": {
+      "faces": 139,
+      "edges": [
+        393,
+        393
+      ],
+      "boundary_mm": 4.954541419963663e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 0.003772038617171347,
+      "centroid_delta_mm": 2.6304788877987595e-06
+    },
+    "Open914": {
+      "faces": 139,
+      "edges": [
+        393,
+        393
+      ],
+      "boundary_mm": 4.954541419963663e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 0.0037720383843407035,
+      "centroid_delta_mm": 2.630478231194704e-06
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 328797.78125,
+      "solid_area_mm2": 328791.7575354785
+    }
+  },
+  "R02": {
+    "Seams": {
+      "faces": 688,
+      "edges": [
+        1574,
+        1574
+      ],
+      "boundary_mm": 5.014005411289046e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 0.0009260994847863913,
+      "centroid_delta_mm": 4.4727624542178114e-08
+    },
+    "Open914": {
+      "faces": 688,
+      "edges": [
+        1574,
+        1574
+      ],
+      "boundary_mm": 5.014005411289046e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 0.0009260994847863913,
+      "centroid_delta_mm": 4.472762370123457e-08
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 2188092.5,
+      "solid_area_mm2": 2189998.6644614
+    }
+  },
+  "U18": {
+    "Seams": {
+      "faces": 249,
+      "edges": [
+        703,
+        701
+      ],
+      "boundary_mm": 1.8579048627464771e-10,
+      "face_probes": 24,
+      "volume_delta_mm3": 0.00010623643174767494,
+      "centroid_delta_mm": 5.995158782706714e-08
+    },
+    "Open914": {
+      "faces": 249,
+      "edges": [
+        703,
+        701
+      ],
+      "boundary_mm": 1.8579048627464771e-10,
+      "face_probes": 24,
+      "volume_delta_mm3": 0.00010623631533235312,
+      "centroid_delta_mm": 5.995163988772725e-08
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 1521956.625,
+      "solid_area_mm2": 1521979.8196405214
+    }
+  },
+  "U05R": {
+    "Seams": {
+      "faces": 105,
+      "edges": [
+        303,
+        303
+      ],
+      "boundary_mm": 1.200328573325287e-11,
+      "face_probes": 0,
+      "volume_delta_mm3": 0.001754813187289983,
+      "centroid_delta_mm": 9.96469365277899e-07
+    },
+    "Open914": {
+      "faces": 105,
+      "edges": [
+        303,
+        303
+      ],
+      "boundary_mm": 1.200328573325287e-11,
+      "face_probes": 0,
+      "volume_delta_mm3": 0.001754813187289983,
+      "centroid_delta_mm": 9.96469365277899e-07
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 575842.4375,
+      "solid_area_mm2": 575837.6239817393
+    }
+  },
+  "U11R": {
+    "Seams": {
+      "faces": 79,
+      "edges": [
+        225,
+        225
+      ],
+      "boundary_mm": 4.4900037613661835e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 3.711588215082884e-05,
+      "centroid_delta_mm": 2.4764539772741903e-08
+    },
+    "Open914": {
+      "faces": 79,
+      "edges": [
+        225,
+        225
+      ],
+      "boundary_mm": 4.4900037613661835e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 3.711588215082884e-05,
+      "centroid_delta_mm": 2.4764539772741903e-08
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 427127.375,
+      "solid_area_mm2": 427115.6419842518
+    }
+  },
+  "U05L": {
+    "Seams": {
+      "faces": 105,
+      "edges": [
+        303,
+        303
+      ],
+      "boundary_mm": 9.21068323617417e-11,
+      "face_probes": 0,
+      "volume_delta_mm3": 0.0008835863554850221,
+      "centroid_delta_mm": 8.653406993552465e-07
+    },
+    "Open914": {
+      "faces": 105,
+      "edges": [
+        303,
+        303
+      ],
+      "boundary_mm": 9.21068323617417e-11,
+      "face_probes": 0,
+      "volume_delta_mm3": 0.0008835863554850221,
+      "centroid_delta_mm": 8.653406993552465e-07
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 575842.375,
+      "solid_area_mm2": 575837.6239817393
+    }
+  },
+  "U11L": {
+    "Seams": {
+      "faces": 79,
+      "edges": [
+        225,
+        225
+      ],
+      "boundary_mm": 4.4900037613661835e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 6.351352203637362e-05,
+      "centroid_delta_mm": 3.780311125304244e-08
+    },
+    "Open914": {
+      "faces": 79,
+      "edges": [
+        225,
+        225
+      ],
+      "boundary_mm": 4.4900037613661835e-10,
+      "face_probes": 0,
+      "volume_delta_mm3": 6.351352203637362e-05,
+      "centroid_delta_mm": 3.780311125304244e-08
+    },
+    "mesh": {
+      "closed": true,
+      "mesh_area_mm2": 427127.375,
+      "solid_area_mm2": 427115.6419842518
+    }
+  }
+}

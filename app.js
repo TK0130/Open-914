@@ -23,7 +23,7 @@ $('step').onclick=async e=>{
   location.assign(gh+'/blob/'+branch+'/cad/master/Open914.step');
  }finally{link.removeAttribute('aria-busy');link.textContent=caption}
 };
-const byGroup=g=>o=>o.group===g,brakes=o=>o.base&&['Front brakes','Rear brakes','Front bearings'].includes(o.group),
+const byGroup=g=>o=>o.group===g,brakes=o=>o.base&&['Front brakes','Rear brakes','Front bearings','Front calipers and shields'].includes(o.group),
  body=o=>o.base&&!brakes(o)&&!['Road wheels','Seats','Steering column','Steering rack','Front suspension'].includes(o.group);
 const glass=o=>/^(G01|G07|G1[01][LR])$/.test(o.key);
 const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
@@ -46,12 +46,19 @@ for(const label of categories){
 }
 const matches=o=>!category.value||o.category===category.value;
 const axlePart=o=>['Front suspension','Steering rack','Steering column'].includes(o.group);
-const frontHub=o=>brakes(o)&&o.group.startsWith('Front');
+const frontHub=o=>o.group==='Front brakes'||o.group==='Front bearings';
+const cornerBrake=o=>o.group==='Front calipers and shields'&&o.key.endsWith('L');
+const plate=o=>/^(Splash|ShieldBolt|ShieldLock)/.test(o.key);
+const driver=o=>o.group==='Seats'&&o.key.endsWith('L');
 const views={
  service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
- frontaxle:['Front axle and steering',o=>axlePart(o)||frontHub(o),'Both front corners, torsion bars, steering gear and column in the straight-ahead position. Suspension travel is unverified.'],
+ caliper:['Left front caliper',o=>cornerBrake(o)&&!plate(o),'Late fixed caliper with opposed 42 mm pistons. Explode to see the pads, seals and retaining pins.'],
+ discfit:['Left front brake',o=>cornerBrake(o)||o.key==='FrontDiscL','Inspect the caliper, integral hub and disc, splash plate and fasteners. Static fit only.'],
+ splash:['Brake splash plate',o=>cornerBrake(o)&&plate(o),'The pressed shield has a caliper opening and three attachment points. The profiles and offsets are estimates.'],
+ pivots:['Left wishbone and bushings',o=>['WishboneL','ArmClampL','FrontPivotBushL','RearPivotBushL','TorsionL','AdjustL'].includes(o.key),'Separate the two rubber bushings from the pivot tube. Their reference number belongs to the complete wishbone.'],
+ frontaxle:['Front axle and steering',o=>axlePart(o)||frontHub(o)||o.group==='Front calipers and shields','Both front corners, torsion bars, steering gear and column in the straight-ahead position. Suspension travel is unverified.'],
  suspension:['Front suspension',byGroup('Front suspension'),'Inspect the crossmember, wishbones and torsion bars. Explode to pull the bars out of the pivot tubes.'],
- spindle:['Left spindle and hub',o=>o.key.endsWith('L')&&(frontHub(o)||o.group==='Front suspension'&&!/^(Wishbone|ArmClamp|Torsion|Adjust)/.test(o.key)),'The spindle belongs to the strut forging. Explode to inspect its two bearing journals and keyed thrust washer.'],
+ spindle:['Left spindle and hub',o=>o.key.endsWith('L')&&(frontHub(o)||o.group==='Front suspension'&&!/^(Wishbone|ArmClamp|Torsion|Adjust|FrontPivot|RearPivot)/.test(o.key)),'The spindle belongs to the strut forging. Explode to inspect its two bearing journals and keyed thrust washer.'],
  steering:['Wheel to tie rods',o=>o.group.startsWith('Steering '),'Follow the two universal joints from the steering wheel to the manual rack. Static study only.'],
  rack:['Rack and tie rods',byGroup('Steering rack'),'Inspect the flexible gaiters, fork pivots and outer tie rod ends. Internal gearing and adjustment are unverified.'],
  column:['Steering column',byGroup('Steering column'),'US left-hand drive. Inspect the column tube, bracket, switch stalks, intermediate shaft and flexible disc.'],
@@ -74,9 +81,12 @@ const views={
  cowlfit:['Cowl and glass fit',o=>cowlKeys.has(o.key),'Inspect the transition from the hood to the glass. Hide the windshield to see the curved ledge. The 6.2 mm seal depth is provisional.'],
  windshield:['Windshield and trim',o=>windshieldKeys.has(o.key),'Orbit to compare the wrap at the cowl and header. Select the glass to see the surface without transparency.'],
  glassfit:['Installed windshield',o=>screenFit.has(o.key),'Inspect the lower bow above the wipers and the transitions into both pillars. The bond depth and rake still need measurement.'],
- driver:['Driver seat',o=>o.group==='Seats'&&o.key.endsWith('L'),'Scan-based reconstruction. Explode to separate the bucket, bolsters, headrest and pleated inserts.'],
+ driver:['Driver seat',driver,'Explode to lift five upholstered covers and their foam pads from the one-piece fiberglass shell.'],
+ shell:['Fiberglass seat shell',o=>o.key==='SeatShellL','Continuous molded base, raised sides, back and headrest support. Hidden surfaces are estimated from photos and scan sections.'],
+ padding:['Seat shell and foam',o=>driver(o)&&(o.key==='SeatShellL'||o.key.endsWith('FoamL')),'Five foam pieces follow the same molded shell. The removable cushion has its own foam core.'],
+ trimseat:['Seat covers',o=>driver(o)&&!o.key.endsWith('FoamL')&&o.key!=='SeatShellL','Separate cover panels with wrapped edges. Thickness and seams are estimates.'],
  interior:['Open cabin',o=>o.base&&!roofKeys.has(o.key)&&!glass(o)&&!brakes(o)&&!['Road wheels','Steering rack','Front suspension'].includes(o.group),'Both seats shown with the removable roof and glass lifted out. Rails and catches are omitted.'],
- wheel:['Front wheel and hub',o=>o.group==='Road wheels'&&o.key.endsWith('FL')||brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'Explode to inspect the steel rim, tire, four bolts, rotor and bearings.'],
+ wheel:['Front wheel and hub',o=>o.group==='Road wheels'&&o.key.endsWith('FL')||brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'Explode to inspect the steel rim, tire, caliper, shield, rotor and bearings.'],
  running:['Wheels and brakes',o=>brakes(o)||o.group==='Road wheels','Four wheel assemblies at nominal track widths. Ride height and chassis clearance are unverified.'],
  signal:['US signal lens',o=>o.key==='L15L','The amber lens has a shallow crown, two screw pockets and internal flutes. Orbit to check the profile.'],
  targa:['Removable targa top',o=>roofKeys.has(o.key),'Nine pieces. Orbit to see the rolled side edges. Explode separates the panel, lining, channels and seals.'],
@@ -92,14 +102,14 @@ const views={
  body:['Body and fittings',body,'Closed pose with panels, glass, trim and lighting. Choose Front fenders and hood for a closer look.'],
  structure:['Bare structure',o=>o.group.includes('structure')||o.group==='Sills','Floor, longitudinals, wheelhouses, consoles, pillars and targa structure.'],
  skins:['Curved skins',byGroup('Curved skins'),'Separate photo-based panels in their own reference frame. Interfaces with the body remain unverified.'],
- front:['Front hub and bearings',o=>brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'One front corner. Use Explode to separate the bearings from the late four-lug disc.'],
+ front:['Front hub and bearings',o=>frontHub(o)&&o.key.endsWith('L'),'One front corner. Use Explode to separate the bearings from the late four-lug disc.'],
  rear:['Rear disc and screws',o=>o.group==='Rear brakes'&&o.key.includes('L'),'One rear corner with two countersunk screws. This disc uses the 72.5 mm Sebro height.'],
  allbrakes:['Four brake assemblies',brakes,'Rotors aligned to the wheel mounting faces. Select a corner for a close inspection.'],
  inner:['Inner bearing',o=>o.group==='Front bearings'&&o.key.startsWith('Inner')&&o.key.endsWith('L'),'L45449 / L45410 · 21 tapered rollers. Scroll to inspect the raceways.'],
  outer:['Outer bearing',o=>o.group==='Front bearings'&&o.key.startsWith('Outer')&&o.key.endsWith('L'),'LM11749 / LM11710 · 14 tapered rollers. The cage is highlighted in gold.'],
  seat:['Driver seat scan',o=>o.key==='Fullseat','Original repository scan in local coordinates. This mesh is a reference only.'],
  foam:['Seat foam scan',o=>o.key==='SeatFoam','Separate seat foam scan. Registration to the seat frame is unknown.'],
- roller:['Trunk roller',byGroup('Stock roller'),'Existing stock STEP reference in its own local coordinates.'],
+ roller:['Trunk roller',byGroup('Stock roller'),'Human reviewed CAD. Rear trunk roller bushing from Printables model 827644. Vehicle fit remains unverified.'],
  rearalt:['Rear disc · 79.5 mm',o=>o.key==='RearAltL','Alternative catalog height for comparison. Verify the actual offset before selection.']
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
@@ -316,7 +326,9 @@ function change(){
  else if(G.value==='cowl')pose(-1.25,.90);
  else if(G.value==='cowlfit')pose(-1.27,.89);
  else if(G.value==='glassfit')pose(-.25,.73);
- else if(G.value==='driver')pose(-.98,.36);
+ else if(['driver','padding','shell','trimseat'].includes(G.value))pose(-.98,.36);
+ else if(['discfit','caliper','splash'].includes(G.value))pose(-.51,.32);
+ else if(G.value==='pivots')pose(-.72,.85);
  else if(G.value==='interior')pose(-.23,.97);
  else if(G.value==='frontaxle')pose(2.25,.45);
  else if(G.value==='suspension')pose(-1.13,.45);
@@ -365,7 +377,7 @@ let drag=null,hoverRequest=0;
 const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
- const parent=o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||(o.group==='Seats'&&!o.key.startsWith('SeatBase'));
+ const parent=/^(CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

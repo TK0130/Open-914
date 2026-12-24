@@ -104,6 +104,10 @@ const views={
  bumper:['Front bumper',o=>bumperKeys.has(o.key),'Seven pieces. Use Explode to separate the chrome shell, top pad, guards, horn grilles and valance.'],
  wings:['Both front fenders',o=>['E01L','E01R'].includes(o.key),'Select a wing to inspect the rolled arch, indicator aperture, fixing holes and side marker pattern.'],
  body:['Body and fittings',body,'Closed pose with panels, glass, trim and lighting. Choose Front fenders and hood for a closer look.'],
+ frontpan:['Front trunk structure',o=>'F01 F02 F02N F03 F04 F05L F05R F06L F06R F07L F07R F08L F08R F09L F09R U18'.split(' ').includes(o.key),'Inspect the divider, lower wheelhouse ledges and headlight pockets. Hide the pan to see the returns.'],
+ rearpan:['Rear trunk structure',o=>'R02 R03 R04 R12L R12R R13L R13R'.split(' ').includes(o.key),'Inspect the upper lands and lower floor against each side wall. The outer shock pockets still need a survey.'],
+ footwell:['Left footwell and hinge pillar',o=>'F01 C01 F05L U18 C06L C07L U05L C10L'.split(' ').includes(o.key),'View from the cabin. Explode to inspect the curved corner and the folded post foot at the longitudinal.'],
+ sillshell:['Left door opening',o=>'U05L U11L C06L C07L C08L C09L C10L C01 C02'.split(' ').includes(o.key),'The feet of both posts turn onto the longitudinal. Inspect the relief at the jack reinforcement.'],
  structure:['Bare structure',o=>o.group.includes('structure')||o.group==='Sills','Floor, longitudinals, wheelhouses, consoles, pillars and targa structure.'],
  skins:['Curved skins',byGroup('Curved skins'),'Separate photo-based panels in their own reference frame. Interfaces with the body remain unverified.'],
  front:['Front hub and bearings',o=>frontHub(o)&&o.key.endsWith('L'),'One front corner. Use Explode to separate the bearings from the late four-lug disc.'],
@@ -237,11 +241,12 @@ function draw(at=null){
  lo[i]=Math.min(lo[i],center-rad);hi[i]=Math.max(hi[i],center+rad)}}
  let mid=lo.map((_,i)=>lo.reduce((sum,x,j)=>sum+(x+hi[j])*.5*rot[i*3+j],0));
  const fixed=!solo&&+$('range').value===0,detail=G.value==='corner'&&fixed,cowlFit=G.value==='cowlfit'&&fixed,post=G.value==='post'&&fixed;
+ if(G.value==='footwell'&&fixed)mid=[-77,-502,170];
  if(post)mid=[594,-610,1018];
  if(detail)mid=[-1128,-733,445];
  if(cowlFit)mid=[-5,0,680];
- const size=post?zoom*Math.min(w/245,h/173):detail?zoom*Math.min(w/655,h/445):cowlFit?zoom*Math.min(w/925,h/510):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
- gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,detail||cowlFit||post?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
+ const size=G.value==='footwell'&&fixed?zoom*Math.min(w/402,h/285):post?zoom*Math.min(w/245,h/173):detail?zoom*Math.min(w/655,h/445):cowlFit?zoom*Math.min(w/925,h/510):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
+ gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,detail||cowlFit||post||G.value==='footwell'?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
  gl.uniform1i(U('picking'),!!at);gl.uniform1i(U('installed'),G.value==='glassfit');
  const panes=[];
  function paint(o,transparent){
@@ -321,6 +326,10 @@ async function show(){
 function change(){
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
  if(G.value==='windshield')pose(-.93,.47);
+ else if(G.value==='frontpan')pose(-1.29,1.15);
+ else if(G.value==='rearpan')pose(1.39,1.14);
+ else if(G.value==='footwell')pose(2.15,.46);
+ else if(G.value==='sillshell')pose(-.08,.21);
  else if(G.value==='rockers')pose(-.31,-.57);
  else if(G.value==='leftsill')pose(-.29,.30);
  else if(G.value==='rightsill')pose(pi-.29,.30);

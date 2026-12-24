@@ -9,7 +9,7 @@ native='--stl' in sys.argv
 if native:import bpy
 else:import fast_simplification as fs
 parts=json.loads((here/'parts.json').read_text())
-assert len(parts)==len({r['key'] for r in parts})==1225
+assert len(parts)==len({r['key'] for r in parts})==1351
 paths=[build/'master-mesh'/(r['key']+'.npz') for r in parts]
 def geometry(i):
     with np.load(paths[i]) as a:return a['v'],a['f']
@@ -70,7 +70,7 @@ def stl(v,f):
     t['normal']=n/np.maximum(length[:,None],1.e-15);t['vertices']=xyz
     return t[length>1e-10]
 # Allocate by detail and extent, reserving space even for individual fasteners.
-active=sum(r['base'] for r in parts);assert active==1192
+active=sum(r['base'] for r in parts);assert active==1318
 budget=169000-48*active
 arr=[];ranges=[];total=0;web=0;blobs=[]
 for i,r in enumerate(parts):

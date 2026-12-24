@@ -1563,5 +1563,115 @@
     "state": "Study",
     "path": "cad/ga/GA20.step",
     "note": "GAGuideEAR / GAGuideEAL / GAGuideEBR / GAGuideEBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates."
+  },
+  "P092-15": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACam / GACamGear / GACamFast1 / GACamFast2 / GACamFast3 / GACamFast4 / GACamFast5. GA 2.0 static valve drive study. Parent cam assembly. Gear grade and lobe timing unverified. See cad/ga for sources and limitations."
+  },
+  "P083-08": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATimingPinion. GA 2.0 static valve drive study. Inferred 28 teeth. Flanks and mesh need measurement. See cad/ga for sources and limitations."
+  },
+  "P141-62": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACamBearing1R / GACamBearing1L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P142-03": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACamBearing2R / GACamBearing2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P142-11": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACamBearing3R. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P142-07": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACamBearing3L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P092-31": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATappetIAR / GATappetIAL / GATappetEAR / GATappetEAL / GATappetIBR / GATappetIBL / GATappetEBR / GATappetEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P092-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPushIAR / GAPushIAL / GAPushEAR / GAPushEAL / GAPushIBR / GAPushIBL / GAPushEBR / GAPushEBL. GA 2.0 static valve drive study. Hollow pushrod shown in plate 113-05. Length based on a replacement. See cad/ga for sources and limitations."
+  },
+  "P092-43": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATubeIAR / GATubeIAL / GATubeEAR / GATubeEAL / GATubeIBR / GATubeIBL / GATubeEBR / GATubeEBL. GA 2.0 static valve drive study. Tube geometry follows a 208 mm replacement. Verify revision. See cad/ga for sources and limitations."
+  },
+  "P092-53": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASealInnerIAR / GASealInnerIAL / GASealInnerEAR / GASealInnerEAL / GASealInnerIBR / GASealInnerIBL / GASealInnerEBR / GASealInnerEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-01": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASealOuterIAR / GASealOuterIAL / GASealOuterEAR / GASealOuterEAL / GASealOuterIBR / GASealOuterIBL / GASealOuterEBR / GASealOuterEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-12": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARockerShaftAR / GARockerShaftAL / GARockerShaftBR / GARockerShaftBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-13": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASpreadAR / GASpreadAL / GASpreadBR / GASpreadBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-19": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASideWasherA1R / GASideWasherA1L / GASideWasherA2R / GASideWasherA2L / GASideWasherB1R / GASideWasherB1L / GASideWasherB2R / GASideWasherB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-16": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GABearingBlockA1R / GABearingBlockA1L / GABearingBlockA2R / GABearingBlockA2L / GABearingBlockB1R / GABearingBlockB1L / GABearingBlockB2R / GABearingBlockB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P090-15": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARockerStudA1R / GARockerStudA1L / GARockerStudA2R / GARockerStudA2L / GARockerStudB1R / GARockerStudB1L / GARockerStudB2R / GARockerStudB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P090-18": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARockerRingA1R / GARockerRingA1L / GARockerRingA2R / GARockerRingA2L / GARockerRingB1R / GARockerRingB1L / GARockerRingB2R / GARockerRingB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P090-20": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARockerNutA1R / GARockerNutA1L / GARockerNutA2R / GARockerNutA2L / GARockerNutB1R / GARockerNutB1L / GARockerNutB2R / GARockerNutB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-22": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-38": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAAdjustIAR / GAAdjustIAL / GAAdjustEAR / GAAdjustEAL / GAAdjustIBR / GAAdjustIBL / GAAdjustEBR / GAAdjustEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-47": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GALocknutIAR / GALocknutIAL / GALocknutEAR / GALocknutEAL / GALocknutIBR / GALocknutIBL / GALocknutEBR / GALocknutEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-29": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
   }
 }

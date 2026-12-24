@@ -104,8 +104,24 @@ if __name__=='__main__':
     pattern='-*.ga' if ga else '-*.drive' if drive else '-*.axle' if axle else '-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
     for name in sys.argv[1:]:
         for src in sorted(build.glob(name+pattern)):
+            if ga:
+                # Each STEP is written before its comparison probes. A rebuilt
+                # part may pass the direct check and leave an older probe behind.
+                step=(build if name=='Open914' else here.parent/'ga')/(name+'.step')
+                if src.stat().st_mtime_ns<step.stat().st_mtime_ns:continue
             tag=src.stem;row=json.loads(src.read_text())
             a,x,_=volume(tag,'-source',measure);b,y,_=volume(tag,'-reopened',measure)
+            if ga and '-GALever' in tag:
+                sys.path.insert(0,str(here.parent/'ga'))
+                from socket_mass import socket_mass
+                row.update(raw_adaptive_delta_mm3=abs(a-b),raw_adaptive_centroid_mm=x.Distance(y))
+                raw,centre=a,x
+                a,x,_=volume(tag,'-source',socket_mass)
+                b,y,_=volume(tag,'-reopened',socket_mass)
+                # The closed form must agree with independent integration
+                # on the original part as well as reproduce the STEP solid.
+                assert abs(raw-a)<.0001 and centre.Distance(x)<.000001,tag
+                row.update(method='analytic spherical cap',source_crosscheck_mm3=abs(raw-a))
             row.update(volume_mm3=a,adaptive_delta_mm3=abs(a-b),centroid_delta_mm=x.Distance(y))
             if ga or drive:assert row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001,tag
             print(tag,row,flush=True);report[tag]=row

@@ -21456,6 +21456,2274 @@
   "scan": false
  },
  {
+  "key": "GACam",
+  "native": "GACam",
+  "name": "Four-lobe camshaft",
+  "group": "GA camshaft",
+  "row": "P092-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 021 M",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   0.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamGear",
+  "native": "GACamGear",
+  "name": "Cam wheel with five mounting holes",
+  "group": "GA camshaft",
+  "row": "P092-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 021 M",
+  "color": "#b0aea3",
+  "offset": [
+   -174.0,
+   0.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamFast1",
+  "native": "GACamFast1",
+  "name": "Cam wheel rivet 1",
+  "group": "GA camshaft",
+  "row": "P092-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 021 M",
+  "color": "#a2a9aa",
+  "offset": [
+   -246.0,
+   0.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamFast2",
+  "native": "GACamFast2",
+  "name": "Cam wheel rivet 2",
+  "group": "GA camshaft",
+  "row": "P092-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 021 M",
+  "color": "#a2a9aa",
+  "offset": [
+   -246.0,
+   0.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamFast3",
+  "native": "GACamFast3",
+  "name": "Cam wheel rivet 3",
+  "group": "GA camshaft",
+  "row": "P092-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 021 M",
+  "color": "#a2a9aa",
+  "offset": [
+   -246.0,
+   0.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamFast4",
+  "native": "GACamFast4",
+  "name": "Cam wheel rivet 4",
+  "group": "GA camshaft",
+  "row": "P092-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 021 M",
+  "color": "#a2a9aa",
+  "offset": [
+   -246.0,
+   0.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamFast5",
+  "native": "GACamFast5",
+  "name": "Cam wheel rivet 5",
+  "group": "GA camshaft",
+  "row": "P092-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 021 M",
+  "color": "#a2a9aa",
+  "offset": [
+   -246.0,
+   0.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATimingPinion",
+  "native": "GATimingPinion",
+  "name": "Crankshaft cam drive wheel",
+  "group": "GA camshaft",
+  "row": "P083-08",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 105 209 A",
+  "color": "#444b50",
+  "offset": [
+   -122.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamBearing1R",
+  "native": "GACamBearing1R",
+  "name": "Camshaft bearing 1 R",
+  "group": "GA camshaft",
+  "row": "P141-62",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   98.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamBearing1L",
+  "native": "GACamBearing1L",
+  "name": "Camshaft bearing 1 L",
+  "group": "GA camshaft",
+  "row": "P141-62",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   -98.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamBearing2R",
+  "native": "GACamBearing2R",
+  "name": "Camshaft bearing 2 R",
+  "group": "GA camshaft",
+  "row": "P142-03",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   98.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamBearing2L",
+  "native": "GACamBearing2L",
+  "name": "Camshaft bearing 2 L",
+  "group": "GA camshaft",
+  "row": "P142-03",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   -98.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamBearing3R",
+  "native": "GACamBearing3R",
+  "name": "Camshaft bearing 3 R",
+  "group": "GA camshaft",
+  "row": "P142-11",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   98.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GACamBearing3L",
+  "native": "GACamBearing3L",
+  "name": "Camshaft bearing 3 L",
+  "group": "GA camshaft",
+  "row": "P142-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   -98.0,
+   -138.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATappetIAR",
+  "native": "GATappetIAR",
+  "name": "Solid cam follower IA R",
+  "group": "GA pushrods",
+  "row": "P092-31",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 309 G",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   72.0,
+   -85.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATappetIAL",
+  "native": "GATappetIAL",
+  "name": "Solid cam follower IA L",
+  "group": "GA pushrods",
+  "row": "P092-31",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 309 G",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   -72.0,
+   -85.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPushIAR",
+  "native": "GAPushIAR",
+  "name": "Hollow pushrod IA R",
+  "group": "GA pushrods",
+  "row": "P092-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 301 A",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   315.0,
+   -125.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPushIAL",
+  "native": "GAPushIAL",
+  "name": "Hollow pushrod IA L",
+  "group": "GA pushrods",
+  "row": "P092-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 301 A",
+  "color": "#c3caca",
+  "offset": [
+   -0.0,
+   -315.0,
+   -125.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATubeIAR",
+  "native": "GATubeIAR",
+  "name": "Pushrod protection tube IA R",
+  "group": "GA pushrods",
+  "row": "P092-43",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#b9a16c",
+  "offset": [
+   0.0,
+   170.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATubeIAL",
+  "native": "GATubeIAL",
+  "name": "Pushrod protection tube IA L",
+  "group": "GA pushrods",
+  "row": "P092-43",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -170.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealInnerIAR",
+  "native": "GASealInnerIAR",
+  "name": "Inner pushrod tube seal IA R",
+  "group": "GA pushrods",
+  "row": "P092-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 345 A",
+  "color": "#25282a",
+  "offset": [
+   0.0,
+   110.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealInnerIAL",
+  "native": "GASealInnerIAL",
+  "name": "Inner pushrod tube seal IA L",
+  "group": "GA pushrods",
+  "row": "P092-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 345 A",
+  "color": "#25282a",
+  "offset": [
+   -0.0,
+   -110.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealOuterIAR",
+  "native": "GASealOuterIAR",
+  "name": "Outer pushrod tube seal IA R",
+  "group": "GA pushrods",
+  "row": "P093-01",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 349 B",
+  "color": "#336956",
+  "offset": [
+   0.0,
+   241.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealOuterIAL",
+  "native": "GASealOuterIAL",
+  "name": "Outer pushrod tube seal IA L",
+  "group": "GA pushrods",
+  "row": "P093-01",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 349 B",
+  "color": "#336956",
+  "offset": [
+   -0.0,
+   -241.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATappetEAR",
+  "native": "GATappetEAR",
+  "name": "Solid cam follower EA R",
+  "group": "GA pushrods",
+  "row": "P092-31",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 309 G",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   72.0,
+   -85.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATappetEAL",
+  "native": "GATappetEAL",
+  "name": "Solid cam follower EA L",
+  "group": "GA pushrods",
+  "row": "P092-31",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 309 G",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   -72.0,
+   -85.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPushEAR",
+  "native": "GAPushEAR",
+  "name": "Hollow pushrod EA R",
+  "group": "GA pushrods",
+  "row": "P092-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 301 A",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   315.0,
+   -125.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPushEAL",
+  "native": "GAPushEAL",
+  "name": "Hollow pushrod EA L",
+  "group": "GA pushrods",
+  "row": "P092-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 301 A",
+  "color": "#c3caca",
+  "offset": [
+   -0.0,
+   -315.0,
+   -125.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATubeEAR",
+  "native": "GATubeEAR",
+  "name": "Pushrod protection tube EA R",
+  "group": "GA pushrods",
+  "row": "P092-43",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#b9a16c",
+  "offset": [
+   0.0,
+   170.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATubeEAL",
+  "native": "GATubeEAL",
+  "name": "Pushrod protection tube EA L",
+  "group": "GA pushrods",
+  "row": "P092-43",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -170.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealInnerEAR",
+  "native": "GASealInnerEAR",
+  "name": "Inner pushrod tube seal EA R",
+  "group": "GA pushrods",
+  "row": "P092-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 345 A",
+  "color": "#25282a",
+  "offset": [
+   0.0,
+   110.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealInnerEAL",
+  "native": "GASealInnerEAL",
+  "name": "Inner pushrod tube seal EA L",
+  "group": "GA pushrods",
+  "row": "P092-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 345 A",
+  "color": "#25282a",
+  "offset": [
+   -0.0,
+   -110.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealOuterEAR",
+  "native": "GASealOuterEAR",
+  "name": "Outer pushrod tube seal EA R",
+  "group": "GA pushrods",
+  "row": "P093-01",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 349 B",
+  "color": "#336956",
+  "offset": [
+   0.0,
+   241.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealOuterEAL",
+  "native": "GASealOuterEAL",
+  "name": "Outer pushrod tube seal EA L",
+  "group": "GA pushrods",
+  "row": "P093-01",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 349 B",
+  "color": "#336956",
+  "offset": [
+   -0.0,
+   -241.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATappetIBR",
+  "native": "GATappetIBR",
+  "name": "Solid cam follower IB R",
+  "group": "GA pushrods",
+  "row": "P092-31",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 309 G",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   72.0,
+   -85.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATappetIBL",
+  "native": "GATappetIBL",
+  "name": "Solid cam follower IB L",
+  "group": "GA pushrods",
+  "row": "P092-31",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 309 G",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   -72.0,
+   -85.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPushIBR",
+  "native": "GAPushIBR",
+  "name": "Hollow pushrod IB R",
+  "group": "GA pushrods",
+  "row": "P092-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 301 A",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   315.0,
+   -125.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPushIBL",
+  "native": "GAPushIBL",
+  "name": "Hollow pushrod IB L",
+  "group": "GA pushrods",
+  "row": "P092-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 301 A",
+  "color": "#c3caca",
+  "offset": [
+   -0.0,
+   -315.0,
+   -125.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATubeIBR",
+  "native": "GATubeIBR",
+  "name": "Pushrod protection tube IB R",
+  "group": "GA pushrods",
+  "row": "P092-43",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#b9a16c",
+  "offset": [
+   0.0,
+   170.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATubeIBL",
+  "native": "GATubeIBL",
+  "name": "Pushrod protection tube IB L",
+  "group": "GA pushrods",
+  "row": "P092-43",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -170.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealInnerIBR",
+  "native": "GASealInnerIBR",
+  "name": "Inner pushrod tube seal IB R",
+  "group": "GA pushrods",
+  "row": "P092-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 345 A",
+  "color": "#25282a",
+  "offset": [
+   0.0,
+   110.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealInnerIBL",
+  "native": "GASealInnerIBL",
+  "name": "Inner pushrod tube seal IB L",
+  "group": "GA pushrods",
+  "row": "P092-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 345 A",
+  "color": "#25282a",
+  "offset": [
+   -0.0,
+   -110.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealOuterIBR",
+  "native": "GASealOuterIBR",
+  "name": "Outer pushrod tube seal IB R",
+  "group": "GA pushrods",
+  "row": "P093-01",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 349 B",
+  "color": "#336956",
+  "offset": [
+   0.0,
+   241.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealOuterIBL",
+  "native": "GASealOuterIBL",
+  "name": "Outer pushrod tube seal IB L",
+  "group": "GA pushrods",
+  "row": "P093-01",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 349 B",
+  "color": "#336956",
+  "offset": [
+   -0.0,
+   -241.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATappetEBR",
+  "native": "GATappetEBR",
+  "name": "Solid cam follower EB R",
+  "group": "GA pushrods",
+  "row": "P092-31",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 309 G",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   72.0,
+   -85.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATappetEBL",
+  "native": "GATappetEBL",
+  "name": "Solid cam follower EB L",
+  "group": "GA pushrods",
+  "row": "P092-31",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 309 G",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   -72.0,
+   -85.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPushEBR",
+  "native": "GAPushEBR",
+  "name": "Hollow pushrod EB R",
+  "group": "GA pushrods",
+  "row": "P092-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 301 A",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   315.0,
+   -125.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPushEBL",
+  "native": "GAPushEBL",
+  "name": "Hollow pushrod EB L",
+  "group": "GA pushrods",
+  "row": "P092-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 301 A",
+  "color": "#c3caca",
+  "offset": [
+   -0.0,
+   -315.0,
+   -125.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATubeEBR",
+  "native": "GATubeEBR",
+  "name": "Pushrod protection tube EB R",
+  "group": "GA pushrods",
+  "row": "P092-43",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#b9a16c",
+  "offset": [
+   0.0,
+   170.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATubeEBL",
+  "native": "GATubeEBL",
+  "name": "Pushrod protection tube EB L",
+  "group": "GA pushrods",
+  "row": "P092-43",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -170.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealInnerEBR",
+  "native": "GASealInnerEBR",
+  "name": "Inner pushrod tube seal EB R",
+  "group": "GA pushrods",
+  "row": "P092-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 345 A",
+  "color": "#25282a",
+  "offset": [
+   0.0,
+   110.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealInnerEBL",
+  "native": "GASealInnerEBL",
+  "name": "Inner pushrod tube seal EB L",
+  "group": "GA pushrods",
+  "row": "P092-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 345 A",
+  "color": "#25282a",
+  "offset": [
+   -0.0,
+   -110.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealOuterEBR",
+  "native": "GASealOuterEBR",
+  "name": "Outer pushrod tube seal EB R",
+  "group": "GA pushrods",
+  "row": "P093-01",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 349 B",
+  "color": "#336956",
+  "offset": [
+   0.0,
+   241.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASealOuterEBL",
+  "native": "GASealOuterEBL",
+  "name": "Outer pushrod tube seal EB L",
+  "group": "GA pushrods",
+  "row": "P093-01",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 349 B",
+  "color": "#336956",
+  "offset": [
+   -0.0,
+   -241.0,
+   -185.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerShaftAR",
+  "native": "GARockerShaftAR",
+  "name": "Drilled rocker shaft A R",
+  "group": "GA rockers",
+  "row": "P093-12",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 407 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -105.0,
+   420.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerShaftAL",
+  "native": "GARockerShaftAL",
+  "name": "Drilled rocker shaft A L",
+  "group": "GA rockers",
+  "row": "P093-12",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 407 A",
+  "color": "#a2a9aa",
+  "offset": [
+   105.0,
+   -420.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpreadAR",
+  "native": "GASpreadAR",
+  "name": "Rocker spacing spring A R",
+  "group": "GA rockers",
+  "row": "P093-13",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 415 A",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   435.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpreadAL",
+  "native": "GASpreadAL",
+  "name": "Rocker spacing spring A L",
+  "group": "GA rockers",
+  "row": "P093-13",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 415 A",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   -435.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASideWasherA1R",
+  "native": "GASideWasherA1R",
+  "name": "Rocker thrust washer A1 R",
+  "group": "GA rockers",
+  "row": "P093-19",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 435",
+  "color": "#c3caca",
+  "offset": [
+   74.0,
+   470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASideWasherA1L",
+  "native": "GASideWasherA1L",
+  "name": "Rocker thrust washer A1 L",
+  "group": "GA rockers",
+  "row": "P093-19",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 435",
+  "color": "#c3caca",
+  "offset": [
+   -74.0,
+   -470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABearingBlockA1R",
+  "native": "GABearingBlockA1R",
+  "name": "Rocker shaft mounting block A1 R",
+  "group": "GA rockers",
+  "row": "P093-16",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 427",
+  "color": "#b0aea3",
+  "offset": [
+   74.0,
+   470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABearingBlockA1L",
+  "native": "GABearingBlockA1L",
+  "name": "Rocker shaft mounting block A1 L",
+  "group": "GA rockers",
+  "row": "P093-16",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 427",
+  "color": "#b0aea3",
+  "offset": [
+   -74.0,
+   -470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerStudA1R",
+  "native": "GARockerStudA1R",
+  "name": "Rocker mounting stud A1 R",
+  "group": "GA rockers",
+  "row": "P090-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 397",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   365.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerStudA1L",
+  "native": "GARockerStudA1L",
+  "name": "Rocker mounting stud A1 L",
+  "group": "GA rockers",
+  "row": "P090-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 397",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -365.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerRingA1R",
+  "native": "GARockerRingA1R",
+  "name": "B7 split washer A1 R",
+  "group": "GA rockers",
+  "row": "P090-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 234 1",
+  "color": "#a2a9aa",
+  "offset": [
+   74.0,
+   539.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerRingA1L",
+  "native": "GARockerRingA1L",
+  "name": "B7 split washer A1 L",
+  "group": "GA rockers",
+  "row": "P090-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 234 1",
+  "color": "#a2a9aa",
+  "offset": [
+   -74.0,
+   -539.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerNutA1R",
+  "native": "GARockerNutA1R",
+  "name": "M7 mounting nut A1 R",
+  "group": "GA rockers",
+  "row": "P090-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 007 7",
+  "color": "#a2a9aa",
+  "offset": [
+   74.0,
+   573.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerNutA1L",
+  "native": "GARockerNutA1L",
+  "name": "M7 mounting nut A1 L",
+  "group": "GA rockers",
+  "row": "P090-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 007 7",
+  "color": "#a2a9aa",
+  "offset": [
+   -74.0,
+   -573.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASideWasherA2R",
+  "native": "GASideWasherA2R",
+  "name": "Rocker thrust washer A2 R",
+  "group": "GA rockers",
+  "row": "P093-19",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 435",
+  "color": "#c3caca",
+  "offset": [
+   -74.0,
+   470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASideWasherA2L",
+  "native": "GASideWasherA2L",
+  "name": "Rocker thrust washer A2 L",
+  "group": "GA rockers",
+  "row": "P093-19",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 435",
+  "color": "#c3caca",
+  "offset": [
+   74.0,
+   -470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABearingBlockA2R",
+  "native": "GABearingBlockA2R",
+  "name": "Rocker shaft mounting block A2 R",
+  "group": "GA rockers",
+  "row": "P093-16",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 427",
+  "color": "#b0aea3",
+  "offset": [
+   -74.0,
+   470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABearingBlockA2L",
+  "native": "GABearingBlockA2L",
+  "name": "Rocker shaft mounting block A2 L",
+  "group": "GA rockers",
+  "row": "P093-16",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 427",
+  "color": "#b0aea3",
+  "offset": [
+   74.0,
+   -470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerStudA2R",
+  "native": "GARockerStudA2R",
+  "name": "Rocker mounting stud A2 R",
+  "group": "GA rockers",
+  "row": "P090-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 397",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   365.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerStudA2L",
+  "native": "GARockerStudA2L",
+  "name": "Rocker mounting stud A2 L",
+  "group": "GA rockers",
+  "row": "P090-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 397",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -365.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerRingA2R",
+  "native": "GARockerRingA2R",
+  "name": "B7 split washer A2 R",
+  "group": "GA rockers",
+  "row": "P090-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 234 1",
+  "color": "#a2a9aa",
+  "offset": [
+   -74.0,
+   539.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerRingA2L",
+  "native": "GARockerRingA2L",
+  "name": "B7 split washer A2 L",
+  "group": "GA rockers",
+  "row": "P090-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 234 1",
+  "color": "#a2a9aa",
+  "offset": [
+   74.0,
+   -539.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerNutA2R",
+  "native": "GARockerNutA2R",
+  "name": "M7 mounting nut A2 R",
+  "group": "GA rockers",
+  "row": "P090-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 007 7",
+  "color": "#a2a9aa",
+  "offset": [
+   -74.0,
+   573.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerNutA2L",
+  "native": "GARockerNutA2L",
+  "name": "M7 mounting nut A2 L",
+  "group": "GA rockers",
+  "row": "P090-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 007 7",
+  "color": "#a2a9aa",
+  "offset": [
+   74.0,
+   -573.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerShaftBR",
+  "native": "GARockerShaftBR",
+  "name": "Drilled rocker shaft B R",
+  "group": "GA rockers",
+  "row": "P093-12",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 407 A",
+  "color": "#a2a9aa",
+  "offset": [
+   105.0,
+   420.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerShaftBL",
+  "native": "GARockerShaftBL",
+  "name": "Drilled rocker shaft B L",
+  "group": "GA rockers",
+  "row": "P093-12",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 407 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -105.0,
+   -420.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpreadBR",
+  "native": "GASpreadBR",
+  "name": "Rocker spacing spring B R",
+  "group": "GA rockers",
+  "row": "P093-13",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 415 A",
+  "color": "#666b6c",
+  "offset": [
+   0.0,
+   435.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpreadBL",
+  "native": "GASpreadBL",
+  "name": "Rocker spacing spring B L",
+  "group": "GA rockers",
+  "row": "P093-13",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 415 A",
+  "color": "#666b6c",
+  "offset": [
+   -0.0,
+   -435.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASideWasherB1R",
+  "native": "GASideWasherB1R",
+  "name": "Rocker thrust washer B1 R",
+  "group": "GA rockers",
+  "row": "P093-19",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 435",
+  "color": "#c3caca",
+  "offset": [
+   -74.0,
+   470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASideWasherB1L",
+  "native": "GASideWasherB1L",
+  "name": "Rocker thrust washer B1 L",
+  "group": "GA rockers",
+  "row": "P093-19",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 435",
+  "color": "#c3caca",
+  "offset": [
+   74.0,
+   -470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABearingBlockB1R",
+  "native": "GABearingBlockB1R",
+  "name": "Rocker shaft mounting block B1 R",
+  "group": "GA rockers",
+  "row": "P093-16",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 427",
+  "color": "#b0aea3",
+  "offset": [
+   -74.0,
+   470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABearingBlockB1L",
+  "native": "GABearingBlockB1L",
+  "name": "Rocker shaft mounting block B1 L",
+  "group": "GA rockers",
+  "row": "P093-16",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 427",
+  "color": "#b0aea3",
+  "offset": [
+   74.0,
+   -470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerStudB1R",
+  "native": "GARockerStudB1R",
+  "name": "Rocker mounting stud B1 R",
+  "group": "GA rockers",
+  "row": "P090-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 397",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   365.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerStudB1L",
+  "native": "GARockerStudB1L",
+  "name": "Rocker mounting stud B1 L",
+  "group": "GA rockers",
+  "row": "P090-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 397",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -365.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerRingB1R",
+  "native": "GARockerRingB1R",
+  "name": "B7 split washer B1 R",
+  "group": "GA rockers",
+  "row": "P090-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 234 1",
+  "color": "#a2a9aa",
+  "offset": [
+   -74.0,
+   539.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerRingB1L",
+  "native": "GARockerRingB1L",
+  "name": "B7 split washer B1 L",
+  "group": "GA rockers",
+  "row": "P090-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 234 1",
+  "color": "#a2a9aa",
+  "offset": [
+   74.0,
+   -539.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerNutB1R",
+  "native": "GARockerNutB1R",
+  "name": "M7 mounting nut B1 R",
+  "group": "GA rockers",
+  "row": "P090-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 007 7",
+  "color": "#a2a9aa",
+  "offset": [
+   -74.0,
+   573.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerNutB1L",
+  "native": "GARockerNutB1L",
+  "name": "M7 mounting nut B1 L",
+  "group": "GA rockers",
+  "row": "P090-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 007 7",
+  "color": "#a2a9aa",
+  "offset": [
+   74.0,
+   -573.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASideWasherB2R",
+  "native": "GASideWasherB2R",
+  "name": "Rocker thrust washer B2 R",
+  "group": "GA rockers",
+  "row": "P093-19",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 435",
+  "color": "#c3caca",
+  "offset": [
+   74.0,
+   470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASideWasherB2L",
+  "native": "GASideWasherB2L",
+  "name": "Rocker thrust washer B2 L",
+  "group": "GA rockers",
+  "row": "P093-19",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 435",
+  "color": "#c3caca",
+  "offset": [
+   -74.0,
+   -470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABearingBlockB2R",
+  "native": "GABearingBlockB2R",
+  "name": "Rocker shaft mounting block B2 R",
+  "group": "GA rockers",
+  "row": "P093-16",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 427",
+  "color": "#b0aea3",
+  "offset": [
+   74.0,
+   470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GABearingBlockB2L",
+  "native": "GABearingBlockB2L",
+  "name": "Rocker shaft mounting block B2 L",
+  "group": "GA rockers",
+  "row": "P093-16",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 427",
+  "color": "#b0aea3",
+  "offset": [
+   -74.0,
+   -470.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerStudB2R",
+  "native": "GARockerStudB2R",
+  "name": "Rocker mounting stud B2 R",
+  "group": "GA rockers",
+  "row": "P090-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 397",
+  "color": "#444b50",
+  "offset": [
+   0.0,
+   365.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerStudB2L",
+  "native": "GARockerStudB2L",
+  "name": "Rocker mounting stud B2 L",
+  "group": "GA rockers",
+  "row": "P090-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 397",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -365.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerRingB2R",
+  "native": "GARockerRingB2R",
+  "name": "B7 split washer B2 R",
+  "group": "GA rockers",
+  "row": "P090-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 234 1",
+  "color": "#a2a9aa",
+  "offset": [
+   74.0,
+   539.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerRingB2L",
+  "native": "GARockerRingB2L",
+  "name": "B7 split washer B2 L",
+  "group": "GA rockers",
+  "row": "P090-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 234 1",
+  "color": "#a2a9aa",
+  "offset": [
+   -74.0,
+   -539.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerNutB2R",
+  "native": "GARockerNutB2R",
+  "name": "M7 mounting nut B2 R",
+  "group": "GA rockers",
+  "row": "P090-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 007 7",
+  "color": "#a2a9aa",
+  "offset": [
+   74.0,
+   573.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARockerNutB2L",
+  "native": "GARockerNutB2L",
+  "name": "M7 mounting nut B2 L",
+  "group": "GA rockers",
+  "row": "P090-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 007 7",
+  "color": "#a2a9aa",
+  "offset": [
+   -74.0,
+   -573.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALeverIAR",
+  "native": "GALeverIAR",
+  "name": "Inlet rocker arm IA R",
+  "group": "GA rockers",
+  "row": "P093-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#928e83",
+  "offset": [
+   -37.0,
+   478.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALeverIAL",
+  "native": "GALeverIAL",
+  "name": "Inlet rocker arm IA L",
+  "group": "GA rockers",
+  "row": "P093-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#928e83",
+  "offset": [
+   37.0,
+   -478.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAAdjustIAR",
+  "native": "GAAdjustIAR",
+  "name": "Slotted valve adjuster IA R",
+  "group": "GA rockers",
+  "row": "P093-38",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 109 451",
+  "color": "#a2a9aa",
+  "offset": [
+   -37.0,
+   525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAAdjustIAL",
+  "native": "GAAdjustIAL",
+  "name": "Slotted valve adjuster IA L",
+  "group": "GA rockers",
+  "row": "P093-38",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 109 451",
+  "color": "#a2a9aa",
+  "offset": [
+   37.0,
+   -525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALocknutIAR",
+  "native": "GALocknutIAR",
+  "name": "M10 x 1 adjuster locknut IA R",
+  "group": "GA rockers",
+  "row": "P093-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "028 109 453",
+  "color": "#444b50",
+  "offset": [
+   -37.0,
+   566.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALocknutIAL",
+  "native": "GALocknutIAL",
+  "name": "M10 x 1 adjuster locknut IA L",
+  "group": "GA rockers",
+  "row": "P093-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "028 109 453",
+  "color": "#444b50",
+  "offset": [
+   37.0,
+   -566.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALeverEAR",
+  "native": "GALeverEAR",
+  "name": "Exhaust rocker arm EA R",
+  "group": "GA rockers",
+  "row": "P093-29",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#928e83",
+  "offset": [
+   -37.0,
+   478.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALeverEAL",
+  "native": "GALeverEAL",
+  "name": "Exhaust rocker arm EA L",
+  "group": "GA rockers",
+  "row": "P093-29",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#928e83",
+  "offset": [
+   37.0,
+   -478.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAAdjustEAR",
+  "native": "GAAdjustEAR",
+  "name": "Slotted valve adjuster EA R",
+  "group": "GA rockers",
+  "row": "P093-38",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 109 451",
+  "color": "#a2a9aa",
+  "offset": [
+   -37.0,
+   525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAAdjustEAL",
+  "native": "GAAdjustEAL",
+  "name": "Slotted valve adjuster EA L",
+  "group": "GA rockers",
+  "row": "P093-38",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 109 451",
+  "color": "#a2a9aa",
+  "offset": [
+   37.0,
+   -525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALocknutEAR",
+  "native": "GALocknutEAR",
+  "name": "M10 x 1 adjuster locknut EA R",
+  "group": "GA rockers",
+  "row": "P093-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "028 109 453",
+  "color": "#444b50",
+  "offset": [
+   -37.0,
+   566.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALocknutEAL",
+  "native": "GALocknutEAL",
+  "name": "M10 x 1 adjuster locknut EA L",
+  "group": "GA rockers",
+  "row": "P093-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "028 109 453",
+  "color": "#444b50",
+  "offset": [
+   37.0,
+   -566.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALeverIBR",
+  "native": "GALeverIBR",
+  "name": "Inlet rocker arm IB R",
+  "group": "GA rockers",
+  "row": "P093-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#928e83",
+  "offset": [
+   37.0,
+   478.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALeverIBL",
+  "native": "GALeverIBL",
+  "name": "Inlet rocker arm IB L",
+  "group": "GA rockers",
+  "row": "P093-22",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#928e83",
+  "offset": [
+   -37.0,
+   -478.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAAdjustIBR",
+  "native": "GAAdjustIBR",
+  "name": "Slotted valve adjuster IB R",
+  "group": "GA rockers",
+  "row": "P093-38",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 109 451",
+  "color": "#a2a9aa",
+  "offset": [
+   37.0,
+   525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAAdjustIBL",
+  "native": "GAAdjustIBL",
+  "name": "Slotted valve adjuster IB L",
+  "group": "GA rockers",
+  "row": "P093-38",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 109 451",
+  "color": "#a2a9aa",
+  "offset": [
+   -37.0,
+   -525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALocknutIBR",
+  "native": "GALocknutIBR",
+  "name": "M10 x 1 adjuster locknut IB R",
+  "group": "GA rockers",
+  "row": "P093-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "028 109 453",
+  "color": "#444b50",
+  "offset": [
+   37.0,
+   566.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALocknutIBL",
+  "native": "GALocknutIBL",
+  "name": "M10 x 1 adjuster locknut IB L",
+  "group": "GA rockers",
+  "row": "P093-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "028 109 453",
+  "color": "#444b50",
+  "offset": [
+   -37.0,
+   -566.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALeverEBR",
+  "native": "GALeverEBR",
+  "name": "Exhaust rocker arm EB R",
+  "group": "GA rockers",
+  "row": "P093-29",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#928e83",
+  "offset": [
+   37.0,
+   478.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALeverEBL",
+  "native": "GALeverEBL",
+  "name": "Exhaust rocker arm EB L",
+  "group": "GA rockers",
+  "row": "P093-29",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#928e83",
+  "offset": [
+   -37.0,
+   -478.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAAdjustEBR",
+  "native": "GAAdjustEBR",
+  "name": "Slotted valve adjuster EB R",
+  "group": "GA rockers",
+  "row": "P093-38",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 109 451",
+  "color": "#a2a9aa",
+  "offset": [
+   37.0,
+   525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAAdjustEBL",
+  "native": "GAAdjustEBL",
+  "name": "Slotted valve adjuster EB L",
+  "group": "GA rockers",
+  "row": "P093-38",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "022 109 451",
+  "color": "#a2a9aa",
+  "offset": [
+   -37.0,
+   -525.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALocknutEBR",
+  "native": "GALocknutEBR",
+  "name": "M10 x 1 adjuster locknut EB R",
+  "group": "GA rockers",
+  "row": "P093-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "028 109 453",
+  "color": "#444b50",
+  "offset": [
+   37.0,
+   566.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALocknutEBL",
+  "native": "GALocknutEBL",
+  "name": "M10 x 1 adjuster locknut EB L",
+  "group": "GA rockers",
+  "row": "P093-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "028 109 453",
+  "color": "#444b50",
+  "offset": [
+   -37.0,
+   -566.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
   "key": "Seal38BodyL",
   "native": "Seal38BodyL",
   "name": "Seal38 Body L",

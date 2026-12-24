@@ -1,6 +1,6 @@
 # 1974 US 914-4  |  GA 2.0 engine
 
-[Open engine in 3D](https://tk0130.github.io/Open-914/#engine) · [Crank angle](https://tk0130.github.io/Open-914/#crank) · [Installed powertrain](https://tk0130.github.io/Open-914/#powertrain) · [FreeCAD](GA20.FCStd) · [STEP](GA20.step) · [168 occurrences](parts.json)
+[Open engine in 3D](https://tk0130.github.io/Open-914/#engine) · [Crank angle](https://tk0130.github.io/Open-914/#crank) · [Installed powertrain](https://tk0130.github.io/Open-914/#powertrain) · [FreeCAD](GA20.FCStd) · [STEP](GA20.step) · [294 occurrences](parts.json)
 
 **Image reference CAD.** This is a partial Type 4 engine for visual review. Its casting shapes, deck stack, port geometry and installation coordinates need measurement on an identified GA engine. Do not take machining, compression, bearing, cooling or assembly specifications from these files.
 
@@ -45,6 +45,31 @@ The [head photos](https://aapistons.com/products/aa-2-0l-porsche-914-912e-aircoo
 
 The saved model leaves an intentional 0.113 mm separation at the 45° seat, 0.045 mm radial stem gap and 0.10 mm between keeper halves. These display gaps make the parts separable and do not specify service clearances. The **Crank** control only moves the lower assembly. Valve lift, cam timing, rocker geometry and piston clearance under lift are unverified. A useful next measurement is the valve axis relative to the head deck, with the stem tip, guide end and spring platform measured from the same datum.
 
+## Camshaft to rocker arms
+
+[Complete valve train](https://tk0130.github.io/Open-914/#timing) · [Camshaft](https://tk0130.github.io/Open-914/#camshaft) · [Gear pair](https://tk0130.github.io/Open-914/#camgears) · [Pushrods](https://tk0130.github.io/Open-914/#pushrods) · [Left rocker arms](https://tk0130.github.io/Open-914/#rockerarms) · [Installed rockers](https://tk0130.github.io/Open-914/#rockerfit) · [Valve drive STEP](ValveDrive.step)
+
+[![Valve train, cam, rocker assembly, tube and left head](timing.png)](https://tk0130.github.io/Open-914/#timing)
+
+The 126-piece STEP contains the 14 cam and gear components, 40 lifter and pushrod components and 72 rocker components. The browser adds the 56 existing valve parts for context. Choose [Single pushrod](https://tk0130.github.io/Open-914/#follower) and move **Explode** to see the two seal grooves and hollow rod.
+
+**Static inspection only.** All eight valves are shown closed. The four shared lobes are turned away from opposing followers to expose the base circles. This artificial pose has no corresponding crank angle. The viewer crank control excludes the cam and valves.
+
+![Oblique section through the right forward intake pushrod, lifter and rocker cup](pushrod.svg)
+
+The [axis check](axis_check.py) reads the spherical faces of both rod ends and both sockets from the reopened engine. It measures the tube relative to that axis and the adjuster face relative to the valve tip. [Results for all eight rods](rocker-dimensions.json) use mm. The 0.055 radial rocker gap, 0.13 ball radius difference and 0.15 cam gap are display allowances. The section follows the two ball centres and vehicle vertical, so it cuts the lifter at an angle.
+
+| Reference | How it was used |
+|---|---|
+| Porsche USA [crankshaft](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83), [head hardware and valve drive](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90), [bearing sets](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) | Plate 113-05 locates the paired arms, shaft, spring, washers, blocks, adjusters and tube seals. P092-30 is the pushrod in this plate despite the catalog wording. The cam wheel and five rivets share the cam assembly reference. Verify the actual gear grade and engine number. The six split shells use the 27.5 mm OD family. The bearing breakdown, arms and tubes retain unresolved numbers where applicable. |
+| [914 workshop manual, engine chapter](https://www.scribd.com/document/968307588/Porsche-914-Owners-Workshop-Manual) | The model uses 25.00 mm cam journals, 23.97 mm lifters and 19.96 mm shafts within the listed 24.99–25.00, 23.96–23.98 and 19.95–19.97 ranges. The adjuster positions represent 0.15 intake and 0.20 exhaust cold gaps. Thread envelopes omit the helical cut. |
+| [Hoffmann non-hydraulic rod](https://en.hoffmann-speedster.com/push-rod-type-4-except-hydraulic-tappet) and [VW Classic Parts 021 109 301 A](https://www.volkswagen-classic-parts.com/catalog/en_global/part/021109301A) | Listings differ at 270 and 271 mm. The study uses a nominal 270 mm envelope, 260 mm centre distance and estimated 5 mm ball radii. The axial drilling removes the extreme tips. Verify effective length between seat datums. |
+| [Febi 06594](https://www.simplycarparts.co.uk/products/6594), [mechanical lifter photo](https://www.coolairvw.co.uk/product/021109309g-type4-cam-follower-lifter-mechanical/) and [208 mm replacement tube](https://www.coolairvw.co.uk/product/021109335c-type4-pushrod-tube/) | 24 × 50 nominal lifter, flat foot, neck, lateral oil hole and deep cup. The stepped tube uses 21.3 and 25.1 groove root diameters based on catalog seal sizes. These replacement images do not establish GA part suffixes, seal squeeze or oil flow. |
+| [NOS inlet arm](https://www.coolairvw.co.uk/product/022109443-type4-rocker-arm-inlet/) and [Type 4 rocker set](https://germansupply.com/rocker-arm-set-type-4-engine-10mm-adjusters-early-style.html) | The relieved forging, pivot boss, offset socket and assembly order follow the photos. The 10 mm slotted adjuster and locknut follow the late pattern. Lever ratio, contact patch, pad widths, spacer preload and support locations need measurements on original parts. |
+| [Camshaft photograph](https://images.ca.khaos-cdn.net/2019%20Images/2019%20Website%20Images/021109021.jpg), [wheel photograph](https://www.aircooledlegend.com/cdn/shop/products/WC-00-273.jpg?v=1631182457&width=533) and [Schleicher replacement cams](https://www.ahnendorp.com/VW-Type-4---Porsche-914-engineparts-and-machining/Camshafts-and-Supplies/Schleicher-Camshafts-117/) | Four lobes and three journals. Counting repeating rim features in the wheel image suggests 56 teeth. The 28-tooth pinion follows the 2 to 1 speed ratio. Opposite-hand ruled flanks approximate the appearance only. The tangent lobes use a trial 7.5 mm rise informed by aftermarket examples. Tooth mesh, helix, backlash, ramp shape, lift law and phase need original drawings or measurements. |
+
+**Changes to the castings.** The study places the cam axis 98 mm below the crank and adds a gear recess. Each angled tube passage follows a separate rod from its shared lobe station to its bank's staggered rocker socket. The lower exhaust passages and pads move between the tubes. Raised shaft supports, local gasket reliefs and 16 mm deeper covers with matching bails provide room for the arms. These changes solve fit in this model. Please verify the cam centre distance, head port positions, cover depth and gasket profile on an original GA before designing mating parts.
+
 ## Design evidence
 
 | Source | Application and limits |
@@ -56,16 +81,17 @@ The saved model leaves an intentional 0.113 mm separation at the 45° seat, 0.04
 | [AA 039 101 351 E head photographs](https://aapistons.com/products/aa-2-0l-porsche-914-912e-aircooled-cylinder-head-3-stud) | Both faces inform the rounded casting, three intake stud holes, paired chambers and rocker opening. The head has paired insert recesses, guide bores and raised spring platforms. Simplified intersecting passages, fins and plug holes need sections or a scan. |
 | [914-4 flywheel comparison](https://www.ddk-online.com/phpBB2/viewtopic.php?p=101343&sid=7f14329485fe7097fa35757c170ae58b) and [clutch construction](../drive/clutch.py) | Provisional 130-tooth rim with straight facets. The pilot, friction and cover planes follow the existing gearbox and 215 mm clutch. Tooth form, balance, bolt circle and starter engagement need measurements. |
 
-The [32 register lines](../../BOM.html) include parent sets. The project uses 039 198 075 for the piston study and PCG 198 175 for the ring set. The US fitment split against 039 198 075 A remains unresolved. The rod and pin selections use the overlapping catalog range GA0 006 766 through GA0 016 000. Verify markings and serial number before applying those entries to a car.
+The [54 register lines](../../BOM.html) include parent sets. The project uses 039 198 075 for the piston study and PCG 198 175 for the ring set. The US fitment split against 039 198 075 A remains unresolved. The rod and pin selections use the overlapping catalog range GA0 006 766 through GA0 016 000. Verify markings and serial number before applying those entries to a car.
 
 ## Checks and open work
 
 The model places the main axis at Y 0, Z 216. The provisional crank midpoint is X 1558 and the bell face is X 1744. At outer dead centre the pin is 166.5 mm from the axis, the crown is at 201.7 and the barrel ends at 203.1. The 40 mm bank stagger, case width, barrel base at 110 mm, cover planes and 1.4 mm deck gap are layout assumptions. Reserve judgement on firewall clearance until the fan, shroud and engine support are in place.
 
-* [Static check](interference.json) covers all 556 overlapping bounding-box pairs involving the engine in the active master. No pair exceeded 0.001 mm³ common volume. [18 separations](dimensions.json) include 0.10 mm at the clutch lining, 0.08 mm at the pilot and 0.20 mm at the bell. These are intentional CAD gaps. No clamping loads or running fits are represented.
+* [Static check](interference.json) covers all 1,096 overlapping bounding-box pairs involving the engine in the active master. No pair exceeded 0.001 mm³ common volume. [18 separations](dimensions.json) include 0.10 mm at the clutch lining, 0.08 mm at the pilot and 0.20 mm at the bell. These are intentional CAD gaps. No clamping loads or running fits are represented.
 * [Motion samples](motion.json) check five solid pairs at nine angles on the forward right throw. The rod, crank, piston, case and barrel use the same slider-crank dimensions as the viewer. The bush and pin centres must coincide. This excludes continuous sweep, other throws, tolerances, oil films, flex, balance and valve timing.
 * [Mesh audit](checks.json) and [STEP audit](exchange.json) check reproduction of the model. The exchange audit compares both sets of trimmed boundaries and independently integrates volume and centroid where the initial STEP comparison exceeds tolerance.
-* The camshaft, followers, pushrods, rockers, complete oil circuit, fasteners beyond the illustrated subset, cooling system, injection, exhaust, supports, internal transmission gears and EC engine remain open. Please contribute scaled photos of the case split and head faces, cylinder-base to deck measurements, crank journal station widths and bell-to-fan dimensions through [a fit report](../../CONTRIBUTING.md).
+* On the four intake rocker sockets, the CAD kernel reports different integrals across the seam of the same spherical cap. The [socket audit](socket_mass.py) reads the sphere and circular trim independently in each file, integrates the remaining faces with a disk over the opening and subtracts the exact cap volume and first moment. It also checks the result against the native solid's original integral. The report preserves the raw discrepancies alongside the corrected values. These are export checks only.
+* The pushrod tube retaining wires, complete oil circuit, fasteners beyond the illustrated subset, cooling system, injection, exhaust, supports, internal transmission gears and EC engine remain open. Please contribute scaled photos of the case split and head faces, cylinder-base to deck measurements, crank journal station widths and bell-to-fan dimensions through [a fit report](../../CONTRIBUTING.md).
 
 ## Rebuild
 
@@ -75,12 +101,15 @@ From the root, use the [master environment](../master/README.md#rebuild-and-chec
 & $fc cad/ga/assembly.py
 & $fc cad/ga/section.py
 & $fc cad/ga/pair.py
+& $fc cad/ga/valve_drive.py
+& $fc cad/ga/axis_check.py
+python cad/ga/pushrod_plate.py
 & $fc cad/ga/valve_sections.py
 python cad/ga/valve_plate.py
 & $fc cad/ga/motion.py
 python cad/ga/drawing.py
-blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube
 python cad/ga/board.py
 ```
 
-After the master export, run `& $fc cad/ga/check.py` and then `python cad/fitments/exchange.py GA20 Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.
+After the master export, run `& $fc cad/ga/check.py` and then `python cad/fitments/exchange.py GA20 ValveDrive Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.

@@ -37,3 +37,12 @@ shot('GAkeepers',[k for k in train if k.endswith('IAR') and k.startswith(('GALoc
 shot('GAcomponents',[k for k in train if k.endswith('IAR')],(.85,-.25,.77),2220,669,
      {'GAValveIAR':[0,-72,0],'GAInsertIAR':[0,-21,0],'GAGuideIAR':[0,-18,0],
       'GASpringIAR':[0,18,0],'GARetainerIAR':[0,42,0],'GALock1IAR':[9,66,0],'GALock2IAR':[-9,66,0]})
+
+drive=select('GA camshaft','GA pushrods','GA rockers')
+bank=[k for k in select('GA rockers') if k.endswith('L')]
+shot('GATrain',drive+train,(-.92,-.62,.56),2048,1080)
+shot('GAbridge',['GAHeadL']+bank+[k for k in train if k.endswith('L')],(-.23,-1,.26),1880,850)
+shot('GArock',bank[:12]+[k for k in bank if k.endswith(('IAL','EAL'))],(-.38,-1,-.51),1296,824)
+shot('GAcam',select('GA camshaft'),(-.44,-1,.34),1440,874)
+shot('GAtube',[k for k in select('GA pushrods') if k.endswith('IAR')],(.92,-.23,.39),1840,650,
+     {'GATappetIAR':[0,-40,-7],'GAPushIAR':[0,5,36],'GASealInnerIAR':[0,-16,-2.6],'GASealOuterIAR':[0,23,3.7]})

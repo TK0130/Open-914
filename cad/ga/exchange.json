@@ -12,31 +12,73 @@
     "volume_mm3": 1091034.0078253336,
     "adaptive_delta_mm3": 2.0884908735752106e-07
   },
-  "GA20-GAHeadL": {
-    "faces": 520,
+  "GA20-GALeverIAL": {
+    "faces": 66,
     "edges": [
-      1540,
-      1540
+      167,
+      167
     ],
-    "boundary_mm": 1.0043074347882597e-10,
+    "boundary_mm": 8.209893859308294e-07,
     "face_probes": 0,
-    "volume_delta_mm3": 0.15781787876039743,
-    "centroid_delta_mm": 1.0290230742479666e-08,
-    "volume_mm3": 2418683.51268723,
-    "adaptive_delta_mm3": 0.0006571654230356216
+    "volume_delta_mm3": 0.10136230649004574,
+    "centroid_delta_mm": 3.295236554771305e-09,
+    "raw_adaptive_delta_mm3": 0.11354634831513977,
+    "raw_adaptive_centroid_mm": 0.0002867140689889983,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 7.311791705433279e-08,
+    "volume_mm3": 10989.567901089275,
+    "adaptive_delta_mm3": 2.6004418032243848e-06
   },
-  "GA20-GAHeadR": {
-    "faces": 520,
+  "GA20-GALeverIAR": {
+    "faces": 66,
     "edges": [
-      1540,
-      1540
+      167,
+      167
     ],
-    "boundary_mm": 1.0043074347882597e-10,
+    "boundary_mm": 8.209893859308294e-07,
     "face_probes": 0,
-    "volume_delta_mm3": 0.15781788155436516,
-    "centroid_delta_mm": 1.029030164686496e-08,
-    "volume_mm3": 2418683.5126872323,
-    "adaptive_delta_mm3": 0.0006571663543581963
+    "volume_delta_mm3": 0.10136230649368372,
+    "centroid_delta_mm": 3.308322670192407e-09,
+    "raw_adaptive_delta_mm3": 0.11354634830604482,
+    "raw_adaptive_centroid_mm": 0.0002867140691275958,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 7.75489752413705e-08,
+    "volume_mm3": 10989.567901093707,
+    "adaptive_delta_mm3": 2.5987937988247722e-06
+  },
+  "GA20-GALeverIBL": {
+    "faces": 66,
+    "edges": [
+      170,
+      169
+    ],
+    "boundary_mm": 5.71656238501145e-07,
+    "face_probes": 33,
+    "volume_delta_mm3": 0.14053731219064503,
+    "centroid_delta_mm": 5.783747663337726e-09,
+    "raw_adaptive_delta_mm3": 0.3884247435562429,
+    "raw_adaptive_centroid_mm": 0.0011663159799982462,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 4.6746208681724966e-08,
+    "volume_mm3": 11010.196708811563,
+    "adaptive_delta_mm3": 2.404833139735274e-06
+  },
+  "GA20-GALeverIBR": {
+    "faces": 66,
+    "edges": [
+      170,
+      169
+    ],
+    "boundary_mm": 5.71656238501145e-07,
+    "face_probes": 33,
+    "volume_delta_mm3": 0.140537312196102,
+    "centroid_delta_mm": 5.7968654937977814e-09,
+    "raw_adaptive_delta_mm3": 0.3884247435580619,
+    "raw_adaptive_centroid_mm": 0.0011663159799728455,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 5.104084266349673e-08,
+    "volume_mm3": 11010.196708815856,
+    "adaptive_delta_mm3": 2.403166945441626e-06
   },
   "GA20-GAMain1": {
     "faces": 17,
@@ -207,6 +249,74 @@
     "volume_mm3": 54564.592070119914,
     "adaptive_delta_mm3": 2.534085069783032e-06
   },
+  "ValveDrive-GALeverIAL": {
+    "faces": 66,
+    "edges": [
+      167,
+      167
+    ],
+    "boundary_mm": 8.209893859308294e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.10136230649004574,
+    "centroid_delta_mm": 3.295540142605577e-09,
+    "raw_adaptive_delta_mm3": 0.11354634832059673,
+    "raw_adaptive_centroid_mm": 0.00028671406899496326,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 7.31142790755257e-08,
+    "volume_mm3": 10989.567901089265,
+    "adaptive_delta_mm3": 2.6004308892879635e-06
+  },
+  "ValveDrive-GALeverIAR": {
+    "faces": 66,
+    "edges": [
+      167,
+      167
+    ],
+    "boundary_mm": 8.209893859308294e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.10136230649186473,
+    "centroid_delta_mm": 3.307989109169698e-09,
+    "raw_adaptive_delta_mm3": 0.11354634831513977,
+    "raw_adaptive_centroid_mm": 0.0002867140691227696,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 7.755261322017759e-08,
+    "volume_mm3": 10989.567901093702,
+    "adaptive_delta_mm3": 2.5987883418565616e-06
+  },
+  "ValveDrive-GALeverIBL": {
+    "faces": 66,
+    "edges": [
+      170,
+      169
+    ],
+    "boundary_mm": 5.71656238501145e-07,
+    "face_probes": 33,
+    "volume_delta_mm3": 0.14053731218336907,
+    "centroid_delta_mm": 5.783888407918101e-09,
+    "raw_adaptive_delta_mm3": 0.388424743541691,
+    "raw_adaptive_centroid_mm": 0.0011663159797953124,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 4.674438969232142e-08,
+    "volume_mm3": 11010.196708811554,
+    "adaptive_delta_mm3": 2.404816768830642e-06
+  },
+  "ValveDrive-GALeverIBR": {
+    "faces": 66,
+    "edges": [
+      170,
+      169
+    ],
+    "boundary_mm": 5.71656238501145e-07,
+    "face_probes": 33,
+    "volume_delta_mm3": 0.14053731218518806,
+    "centroid_delta_mm": 5.796467105384045e-09,
+    "raw_adaptive_delta_mm3": 0.38842474355078593,
+    "raw_adaptive_centroid_mm": 0.0011663159801252494,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 5.1031747716479003e-08,
+    "volume_mm3": 11010.196708815849,
+    "adaptive_delta_mm3": 2.4031523935263976e-06
+  },
   "Open914-GACrank": {
     "faces": 357,
     "edges": [
@@ -220,31 +330,73 @@
     "volume_mm3": 1091034.0078253336,
     "adaptive_delta_mm3": 2.086162567138672e-07
   },
-  "Open914-GAHeadL": {
-    "faces": 520,
+  "Open914-GALeverIAL": {
+    "faces": 66,
     "edges": [
-      1540,
-      1540
+      167,
+      167
     ],
-    "boundary_mm": 1.0043074347882597e-10,
+    "boundary_mm": 8.209893859308294e-07,
     "face_probes": 0,
-    "volume_delta_mm3": 0.15781787922605872,
-    "centroid_delta_mm": 1.029016934570997e-08,
-    "volume_mm3": 2418683.51268723,
-    "adaptive_delta_mm3": 0.000657165888696909
+    "volume_delta_mm3": 0.10136230649004574,
+    "centroid_delta_mm": 3.295540142605577e-09,
+    "raw_adaptive_delta_mm3": 0.11354634832059673,
+    "raw_adaptive_centroid_mm": 0.00028671406899496326,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 7.31142790755257e-08,
+    "volume_mm3": 10989.567901089265,
+    "adaptive_delta_mm3": 2.6004308892879635e-06
   },
-  "Open914-GAHeadR": {
-    "faces": 520,
+  "Open914-GALeverIAR": {
+    "faces": 66,
     "edges": [
-      1540,
-      1540
+      167,
+      167
     ],
-    "boundary_mm": 1.0043074347882597e-10,
+    "boundary_mm": 8.209893859308294e-07,
     "face_probes": 0,
-    "volume_delta_mm3": 0.15781788062304258,
-    "centroid_delta_mm": 1.0290400874911935e-08,
-    "volume_mm3": 2418683.512687233,
-    "adaptive_delta_mm3": 0.0006571668200194836
+    "volume_delta_mm3": 0.10136230649186473,
+    "centroid_delta_mm": 3.307989109169698e-09,
+    "raw_adaptive_delta_mm3": 0.11354634831513977,
+    "raw_adaptive_centroid_mm": 0.0002867140691227696,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 7.755261322017759e-08,
+    "volume_mm3": 10989.567901093702,
+    "adaptive_delta_mm3": 2.5987883418565616e-06
+  },
+  "Open914-GALeverIBL": {
+    "faces": 66,
+    "edges": [
+      170,
+      169
+    ],
+    "boundary_mm": 5.71656238501145e-07,
+    "face_probes": 33,
+    "volume_delta_mm3": 0.14053731218336907,
+    "centroid_delta_mm": 5.783888407918101e-09,
+    "raw_adaptive_delta_mm3": 0.388424743541691,
+    "raw_adaptive_centroid_mm": 0.0011663159797953124,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 4.674438969232142e-08,
+    "volume_mm3": 11010.196708811554,
+    "adaptive_delta_mm3": 2.404816768830642e-06
+  },
+  "Open914-GALeverIBR": {
+    "faces": 66,
+    "edges": [
+      170,
+      169
+    ],
+    "boundary_mm": 5.71656238501145e-07,
+    "face_probes": 33,
+    "volume_delta_mm3": 0.14053731218518806,
+    "centroid_delta_mm": 5.796467105384045e-09,
+    "raw_adaptive_delta_mm3": 0.38842474355078593,
+    "raw_adaptive_centroid_mm": 0.0011663159801252494,
+    "method": "analytic spherical cap",
+    "source_crosscheck_mm3": 5.1031747716479003e-08,
+    "volume_mm3": 11010.196708815849,
+    "adaptive_delta_mm3": 2.4031523935263976e-06
   },
   "Open914-GAMain1": {
     "faces": 17,

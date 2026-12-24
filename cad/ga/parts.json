@@ -1846,5 +1846,1391 @@
       -11.5
     ],
     "GA valve gear"
+  ],
+  "GACam": [
+    "Four-lobe camshaft",
+    "P092-15",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamGear": [
+    "Cam wheel with five mounting holes",
+    "P092-15",
+    "#b0aea3",
+    [
+      -174.0,
+      0.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamFast1": [
+    "Cam wheel rivet 1",
+    "P092-15",
+    "#a2a9aa",
+    [
+      -246.0,
+      0.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamFast2": [
+    "Cam wheel rivet 2",
+    "P092-15",
+    "#a2a9aa",
+    [
+      -246.0,
+      0.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamFast3": [
+    "Cam wheel rivet 3",
+    "P092-15",
+    "#a2a9aa",
+    [
+      -246.0,
+      0.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamFast4": [
+    "Cam wheel rivet 4",
+    "P092-15",
+    "#a2a9aa",
+    [
+      -246.0,
+      0.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamFast5": [
+    "Cam wheel rivet 5",
+    "P092-15",
+    "#a2a9aa",
+    [
+      -246.0,
+      0.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GATimingPinion": [
+    "Crankshaft cam drive wheel",
+    "P083-08",
+    "#444b50",
+    [
+      -122.0,
+      -0.0,
+      -0.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamBearing1R": [
+    "Camshaft bearing 1 R",
+    "P141-62",
+    "#c3caca",
+    [
+      0.0,
+      98.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamBearing1L": [
+    "Camshaft bearing 1 L",
+    "P141-62",
+    "#c3caca",
+    [
+      0.0,
+      -98.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamBearing2R": [
+    "Camshaft bearing 2 R",
+    "P142-03",
+    "#c3caca",
+    [
+      0.0,
+      98.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamBearing2L": [
+    "Camshaft bearing 2 L",
+    "P142-03",
+    "#c3caca",
+    [
+      0.0,
+      -98.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamBearing3R": [
+    "Camshaft bearing 3 R",
+    "P142-11",
+    "#c3caca",
+    [
+      0.0,
+      98.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GACamBearing3L": [
+    "Camshaft bearing 3 L",
+    "P142-07",
+    "#c3caca",
+    [
+      0.0,
+      -98.0,
+      -138.0
+    ],
+    "GA camshaft"
+  ],
+  "GATappetIAR": [
+    "Solid cam follower IA R",
+    "P092-31",
+    "#666b6c",
+    [
+      0.0,
+      72.0,
+      -85.0
+    ],
+    "GA pushrods"
+  ],
+  "GATappetIAL": [
+    "Solid cam follower IA L",
+    "P092-31",
+    "#666b6c",
+    [
+      -0.0,
+      -72.0,
+      -85.0
+    ],
+    "GA pushrods"
+  ],
+  "GAPushIAR": [
+    "Hollow pushrod IA R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA pushrods"
+  ],
+  "GAPushIAL": [
+    "Hollow pushrod IA L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA pushrods"
+  ],
+  "GATubeIAR": [
+    "Pushrod protection tube IA R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GATubeIAL": [
+    "Pushrod protection tube IA L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealInnerIAR": [
+    "Inner pushrod tube seal IA R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealInnerIAL": [
+    "Inner pushrod tube seal IA L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealOuterIAR": [
+    "Outer pushrod tube seal IA R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealOuterIAL": [
+    "Outer pushrod tube seal IA L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GATappetEAR": [
+    "Solid cam follower EA R",
+    "P092-31",
+    "#666b6c",
+    [
+      0.0,
+      72.0,
+      -85.0
+    ],
+    "GA pushrods"
+  ],
+  "GATappetEAL": [
+    "Solid cam follower EA L",
+    "P092-31",
+    "#666b6c",
+    [
+      -0.0,
+      -72.0,
+      -85.0
+    ],
+    "GA pushrods"
+  ],
+  "GAPushEAR": [
+    "Hollow pushrod EA R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA pushrods"
+  ],
+  "GAPushEAL": [
+    "Hollow pushrod EA L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA pushrods"
+  ],
+  "GATubeEAR": [
+    "Pushrod protection tube EA R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GATubeEAL": [
+    "Pushrod protection tube EA L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealInnerEAR": [
+    "Inner pushrod tube seal EA R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealInnerEAL": [
+    "Inner pushrod tube seal EA L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealOuterEAR": [
+    "Outer pushrod tube seal EA R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealOuterEAL": [
+    "Outer pushrod tube seal EA L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GATappetIBR": [
+    "Solid cam follower IB R",
+    "P092-31",
+    "#666b6c",
+    [
+      0.0,
+      72.0,
+      -85.0
+    ],
+    "GA pushrods"
+  ],
+  "GATappetIBL": [
+    "Solid cam follower IB L",
+    "P092-31",
+    "#666b6c",
+    [
+      -0.0,
+      -72.0,
+      -85.0
+    ],
+    "GA pushrods"
+  ],
+  "GAPushIBR": [
+    "Hollow pushrod IB R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA pushrods"
+  ],
+  "GAPushIBL": [
+    "Hollow pushrod IB L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA pushrods"
+  ],
+  "GATubeIBR": [
+    "Pushrod protection tube IB R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GATubeIBL": [
+    "Pushrod protection tube IB L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealInnerIBR": [
+    "Inner pushrod tube seal IB R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealInnerIBL": [
+    "Inner pushrod tube seal IB L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealOuterIBR": [
+    "Outer pushrod tube seal IB R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealOuterIBL": [
+    "Outer pushrod tube seal IB L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GATappetEBR": [
+    "Solid cam follower EB R",
+    "P092-31",
+    "#666b6c",
+    [
+      0.0,
+      72.0,
+      -85.0
+    ],
+    "GA pushrods"
+  ],
+  "GATappetEBL": [
+    "Solid cam follower EB L",
+    "P092-31",
+    "#666b6c",
+    [
+      -0.0,
+      -72.0,
+      -85.0
+    ],
+    "GA pushrods"
+  ],
+  "GAPushEBR": [
+    "Hollow pushrod EB R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA pushrods"
+  ],
+  "GAPushEBL": [
+    "Hollow pushrod EB L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA pushrods"
+  ],
+  "GATubeEBR": [
+    "Pushrod protection tube EB R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GATubeEBL": [
+    "Pushrod protection tube EB L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealInnerEBR": [
+    "Inner pushrod tube seal EB R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealInnerEBL": [
+    "Inner pushrod tube seal EB L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealOuterEBR": [
+    "Outer pushrod tube seal EB R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GASealOuterEBL": [
+    "Outer pushrod tube seal EB L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA pushrods"
+  ],
+  "GARockerShaftAR": [
+    "Drilled rocker shaft A R",
+    "P093-12",
+    "#a2a9aa",
+    [
+      -105.0,
+      420.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerShaftAL": [
+    "Drilled rocker shaft A L",
+    "P093-12",
+    "#a2a9aa",
+    [
+      105.0,
+      -420.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASpreadAR": [
+    "Rocker spacing spring A R",
+    "P093-13",
+    "#666b6c",
+    [
+      0.0,
+      435.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASpreadAL": [
+    "Rocker spacing spring A L",
+    "P093-13",
+    "#666b6c",
+    [
+      -0.0,
+      -435.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASideWasherA1R": [
+    "Rocker thrust washer A1 R",
+    "P093-19",
+    "#c3caca",
+    [
+      74.0,
+      470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASideWasherA1L": [
+    "Rocker thrust washer A1 L",
+    "P093-19",
+    "#c3caca",
+    [
+      -74.0,
+      -470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GABearingBlockA1R": [
+    "Rocker shaft mounting block A1 R",
+    "P093-16",
+    "#b0aea3",
+    [
+      74.0,
+      470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GABearingBlockA1L": [
+    "Rocker shaft mounting block A1 L",
+    "P093-16",
+    "#b0aea3",
+    [
+      -74.0,
+      -470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerStudA1R": [
+    "Rocker mounting stud A1 R",
+    "P090-15",
+    "#444b50",
+    [
+      0.0,
+      365.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerStudA1L": [
+    "Rocker mounting stud A1 L",
+    "P090-15",
+    "#444b50",
+    [
+      -0.0,
+      -365.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerRingA1R": [
+    "B7 split washer A1 R",
+    "P090-18",
+    "#a2a9aa",
+    [
+      74.0,
+      539.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerRingA1L": [
+    "B7 split washer A1 L",
+    "P090-18",
+    "#a2a9aa",
+    [
+      -74.0,
+      -539.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerNutA1R": [
+    "M7 mounting nut A1 R",
+    "P090-20",
+    "#a2a9aa",
+    [
+      74.0,
+      573.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerNutA1L": [
+    "M7 mounting nut A1 L",
+    "P090-20",
+    "#a2a9aa",
+    [
+      -74.0,
+      -573.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASideWasherA2R": [
+    "Rocker thrust washer A2 R",
+    "P093-19",
+    "#c3caca",
+    [
+      -74.0,
+      470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASideWasherA2L": [
+    "Rocker thrust washer A2 L",
+    "P093-19",
+    "#c3caca",
+    [
+      74.0,
+      -470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GABearingBlockA2R": [
+    "Rocker shaft mounting block A2 R",
+    "P093-16",
+    "#b0aea3",
+    [
+      -74.0,
+      470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GABearingBlockA2L": [
+    "Rocker shaft mounting block A2 L",
+    "P093-16",
+    "#b0aea3",
+    [
+      74.0,
+      -470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerStudA2R": [
+    "Rocker mounting stud A2 R",
+    "P090-15",
+    "#444b50",
+    [
+      0.0,
+      365.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerStudA2L": [
+    "Rocker mounting stud A2 L",
+    "P090-15",
+    "#444b50",
+    [
+      -0.0,
+      -365.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerRingA2R": [
+    "B7 split washer A2 R",
+    "P090-18",
+    "#a2a9aa",
+    [
+      -74.0,
+      539.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerRingA2L": [
+    "B7 split washer A2 L",
+    "P090-18",
+    "#a2a9aa",
+    [
+      74.0,
+      -539.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerNutA2R": [
+    "M7 mounting nut A2 R",
+    "P090-20",
+    "#a2a9aa",
+    [
+      -74.0,
+      573.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerNutA2L": [
+    "M7 mounting nut A2 L",
+    "P090-20",
+    "#a2a9aa",
+    [
+      74.0,
+      -573.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerShaftBR": [
+    "Drilled rocker shaft B R",
+    "P093-12",
+    "#a2a9aa",
+    [
+      105.0,
+      420.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerShaftBL": [
+    "Drilled rocker shaft B L",
+    "P093-12",
+    "#a2a9aa",
+    [
+      -105.0,
+      -420.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASpreadBR": [
+    "Rocker spacing spring B R",
+    "P093-13",
+    "#666b6c",
+    [
+      0.0,
+      435.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASpreadBL": [
+    "Rocker spacing spring B L",
+    "P093-13",
+    "#666b6c",
+    [
+      -0.0,
+      -435.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASideWasherB1R": [
+    "Rocker thrust washer B1 R",
+    "P093-19",
+    "#c3caca",
+    [
+      -74.0,
+      470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASideWasherB1L": [
+    "Rocker thrust washer B1 L",
+    "P093-19",
+    "#c3caca",
+    [
+      74.0,
+      -470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GABearingBlockB1R": [
+    "Rocker shaft mounting block B1 R",
+    "P093-16",
+    "#b0aea3",
+    [
+      -74.0,
+      470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GABearingBlockB1L": [
+    "Rocker shaft mounting block B1 L",
+    "P093-16",
+    "#b0aea3",
+    [
+      74.0,
+      -470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerStudB1R": [
+    "Rocker mounting stud B1 R",
+    "P090-15",
+    "#444b50",
+    [
+      0.0,
+      365.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerStudB1L": [
+    "Rocker mounting stud B1 L",
+    "P090-15",
+    "#444b50",
+    [
+      -0.0,
+      -365.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerRingB1R": [
+    "B7 split washer B1 R",
+    "P090-18",
+    "#a2a9aa",
+    [
+      -74.0,
+      539.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerRingB1L": [
+    "B7 split washer B1 L",
+    "P090-18",
+    "#a2a9aa",
+    [
+      74.0,
+      -539.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerNutB1R": [
+    "M7 mounting nut B1 R",
+    "P090-20",
+    "#a2a9aa",
+    [
+      -74.0,
+      573.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerNutB1L": [
+    "M7 mounting nut B1 L",
+    "P090-20",
+    "#a2a9aa",
+    [
+      74.0,
+      -573.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASideWasherB2R": [
+    "Rocker thrust washer B2 R",
+    "P093-19",
+    "#c3caca",
+    [
+      74.0,
+      470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GASideWasherB2L": [
+    "Rocker thrust washer B2 L",
+    "P093-19",
+    "#c3caca",
+    [
+      -74.0,
+      -470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GABearingBlockB2R": [
+    "Rocker shaft mounting block B2 R",
+    "P093-16",
+    "#b0aea3",
+    [
+      74.0,
+      470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GABearingBlockB2L": [
+    "Rocker shaft mounting block B2 L",
+    "P093-16",
+    "#b0aea3",
+    [
+      -74.0,
+      -470.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerStudB2R": [
+    "Rocker mounting stud B2 R",
+    "P090-15",
+    "#444b50",
+    [
+      0.0,
+      365.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerStudB2L": [
+    "Rocker mounting stud B2 L",
+    "P090-15",
+    "#444b50",
+    [
+      -0.0,
+      -365.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerRingB2R": [
+    "B7 split washer B2 R",
+    "P090-18",
+    "#a2a9aa",
+    [
+      74.0,
+      539.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerRingB2L": [
+    "B7 split washer B2 L",
+    "P090-18",
+    "#a2a9aa",
+    [
+      -74.0,
+      -539.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerNutB2R": [
+    "M7 mounting nut B2 R",
+    "P090-20",
+    "#a2a9aa",
+    [
+      74.0,
+      573.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GARockerNutB2L": [
+    "M7 mounting nut B2 L",
+    "P090-20",
+    "#a2a9aa",
+    [
+      -74.0,
+      -573.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALeverIAR": [
+    "Inlet rocker arm IA R",
+    "P093-22",
+    "#928e83",
+    [
+      -37.0,
+      478.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALeverIAL": [
+    "Inlet rocker arm IA L",
+    "P093-22",
+    "#928e83",
+    [
+      37.0,
+      -478.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GAAdjustIAR": [
+    "Slotted valve adjuster IA R",
+    "P093-38",
+    "#a2a9aa",
+    [
+      -37.0,
+      525.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GAAdjustIAL": [
+    "Slotted valve adjuster IA L",
+    "P093-38",
+    "#a2a9aa",
+    [
+      37.0,
+      -525.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALocknutIAR": [
+    "M10 x 1 adjuster locknut IA R",
+    "P093-47",
+    "#444b50",
+    [
+      -37.0,
+      566.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALocknutIAL": [
+    "M10 x 1 adjuster locknut IA L",
+    "P093-47",
+    "#444b50",
+    [
+      37.0,
+      -566.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALeverEAR": [
+    "Exhaust rocker arm EA R",
+    "P093-29",
+    "#928e83",
+    [
+      -37.0,
+      478.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALeverEAL": [
+    "Exhaust rocker arm EA L",
+    "P093-29",
+    "#928e83",
+    [
+      37.0,
+      -478.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GAAdjustEAR": [
+    "Slotted valve adjuster EA R",
+    "P093-38",
+    "#a2a9aa",
+    [
+      -37.0,
+      525.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GAAdjustEAL": [
+    "Slotted valve adjuster EA L",
+    "P093-38",
+    "#a2a9aa",
+    [
+      37.0,
+      -525.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALocknutEAR": [
+    "M10 x 1 adjuster locknut EA R",
+    "P093-47",
+    "#444b50",
+    [
+      -37.0,
+      566.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALocknutEAL": [
+    "M10 x 1 adjuster locknut EA L",
+    "P093-47",
+    "#444b50",
+    [
+      37.0,
+      -566.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALeverIBR": [
+    "Inlet rocker arm IB R",
+    "P093-22",
+    "#928e83",
+    [
+      37.0,
+      478.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALeverIBL": [
+    "Inlet rocker arm IB L",
+    "P093-22",
+    "#928e83",
+    [
+      -37.0,
+      -478.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GAAdjustIBR": [
+    "Slotted valve adjuster IB R",
+    "P093-38",
+    "#a2a9aa",
+    [
+      37.0,
+      525.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GAAdjustIBL": [
+    "Slotted valve adjuster IB L",
+    "P093-38",
+    "#a2a9aa",
+    [
+      -37.0,
+      -525.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALocknutIBR": [
+    "M10 x 1 adjuster locknut IB R",
+    "P093-47",
+    "#444b50",
+    [
+      37.0,
+      566.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALocknutIBL": [
+    "M10 x 1 adjuster locknut IB L",
+    "P093-47",
+    "#444b50",
+    [
+      -37.0,
+      -566.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALeverEBR": [
+    "Exhaust rocker arm EB R",
+    "P093-29",
+    "#928e83",
+    [
+      37.0,
+      478.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALeverEBL": [
+    "Exhaust rocker arm EB L",
+    "P093-29",
+    "#928e83",
+    [
+      -37.0,
+      -478.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GAAdjustEBR": [
+    "Slotted valve adjuster EB R",
+    "P093-38",
+    "#a2a9aa",
+    [
+      37.0,
+      525.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GAAdjustEBL": [
+    "Slotted valve adjuster EB L",
+    "P093-38",
+    "#a2a9aa",
+    [
+      -37.0,
+      -525.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALocknutEBR": [
+    "M10 x 1 adjuster locknut EB R",
+    "P093-47",
+    "#444b50",
+    [
+      37.0,
+      566.0,
+      0.0
+    ],
+    "GA rockers"
+  ],
+  "GALocknutEBL": [
+    "M10 x 1 adjuster locknut EB L",
+    "P093-47",
+    "#444b50",
+    [
+      -37.0,
+      -566.0,
+      0.0
+    ],
+    "GA rockers"
   ]
 }

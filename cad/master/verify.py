@@ -77,7 +77,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 import gzip
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 1225
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 1351
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -165,7 +165,7 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 1192 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 1318 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", gzip.decompress((here / "Open914.step.gz").read_bytes()))
@@ -178,11 +178,11 @@ progress = read(root / "bom/progress.json")
 ga_folder=here.parent/"ga"
 ga=read(ga_folder/"parts.json")
 ga_checks=read(ga_folder/"checks.json")
-assert len(ga)==168 and set(ga)==set(ga_checks)=={r["key"] for r in parts if r["evidence"]=="cad/ga/README.md"}
+assert len(ga)==294 and set(ga)==set(ga_checks)=={r["key"] for r in parts if r["evidence"]=="cad/ga/README.md"}
 assert features(ga_folder/"GA20.FCStd")=={k:"Part::Feature" for k in ga}
 products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"GA20.step").read_bytes())
 assert products==[b"GA20"]+[(k+"  "+v[0]).encode() for k,v in ga.items()]
-assert len({v[1] for v in ga.values()})==32
+assert len({v[1] for v in ga.values()})==54
 for k,record in ga.items():
     entry=next(o for o in parts if o["key"]==k)
     assert entry["base"] and entry["category"]=="image reference CAD"
@@ -202,8 +202,17 @@ for tag,v in valve_dims.items():
     assert 0<v["keeper_taper_gap"]<.08 and v["split_gap"]==.1
     for k in ("Valve","Guide","Insert","Spring","Retainer","Lock1","Lock2"):
         assert ga["GA"+k+tag][-1]=="GA valve gear"
+drive_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"ValveDrive.step").read_bytes())
+drive_members=[(k+"  "+v[0]).encode() for k,v in ga.items() if v[-1] in ("GA camshaft","GA pushrods","GA rockers")]
+assert len(drive_members)==126 and drive_products==[b"ValveDrive"]+drive_members
+rocker_dims=read(ga_folder/"rocker-dimensions.json")
+assert set(rocker_dims)=={kind+letter+side for kind in "IE" for letter in "AB" for side in "LR"}
+for tag,v in rocker_dims.items():
+    assert (v["centres"],v["tube_length"],v["shaft_od"],v["follower_od"])==(260,208,19.96,23.97)
+    assert max(v["axis_error"],v["lower_error"],v["upper_error"])<.00001
+    assert v["lash"]==(.15 if tag[0]=="I" else .2) and v["cam_gap"]==.15 and v["rocker_gap"]==.055
 ga_pairs=read(ga_folder/"interference.json")
-assert len(ga_pairs)==556 and all(0<=v<.001 for v in ga_pairs.values())
+assert len(ga_pairs)==1096 and all(0<=v<.001 for v in ga_pairs.values())
 ga_gaps=read(ga_folder/"dimensions.json")
 assert len(ga_gaps)==18 and min(ga_gaps.values())>0
 for pair,gap in [("GAFlywheel Friction1",.1),("GAPilot InputEnd",.08),("GACaseR GearCase",.2)]:
@@ -213,16 +222,21 @@ assert ga_sizes["displacement_cc"]==1970.897
 for side in "LR":
     assert ga_sizes[side]["bore_mm"]==[94,94] and ga_sizes[side]["stroke_mm"]==71
     assert ga_sizes[side]["pitch_mm"]==124 and ga_gaps["GACover"+side+" GABail"+side]==.55
-assert len(ElementTree.parse(ga_folder/"section.svg").findall(".//{*}title"))==115
+assert len(ElementTree.parse(ga_folder/"section.svg").findall(".//{*}title"))==140
 samples=read(ga_folder/"motion.json")
 assert [r["crank_deg"] for r in samples]==list(range(0,361,45))
 assert all(r["max_overlap_mm3"]<.001 for r in samples)
 assert [samples[i]["pin_travel_mm"] for i in (0,4,8)]==[0,-71,0]
 ga_audit=read(ga_folder/"exchange.json")
-assert len(ga_audit)==32
+assert len(ga_audit)==40
+assert {k for k in ga_audit if k.startswith("ValveDrive-")}=={"ValveDrive-GALeverI"+station+side for station in "AB" for side in "RL"}
+assert len(ElementTree.parse(ga_folder/"pushrod.svg").findall(".//{*}title"))==14
 for tag,row in ga_audit.items():
     doc,k=tag.split("-",1)
-    assert k in ga and doc in ("GA20","Open914")
+    assert k in ga and doc in ("GA20","Open914","ValveDrive")
+    if k.startswith("GALever"):
+        assert row["method"]=="analytic spherical cap" and row["source_crosscheck_mm3"]<.0001
+        assert row["adaptive_delta_mm3"]<.0001 and row["centroid_delta_mm"]<.000001
     assert "Open914-"+k in ga_audit and "GA20-"+k in ga_audit
     assert row["boundary_mm"]<.001 and row["adaptive_delta_mm3"]<.1 and row["centroid_delta_mm"]<.001
 drive = here.parent / "drive"

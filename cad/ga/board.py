@@ -41,3 +41,11 @@ plate('GAcomponents','02    Intake valve, seat, guide, spring, retainer and spli
 plate('GAseats','03    Chamber faces    /    42 and 36 mm',45,1570,1000,575)
 plate('GAkeepers','04    Recessed retainer and lock grooves',1080,1570,1000,575)
 im.save(here/'valves.png')
+
+sheet('GA 2.0    /    Camshaft to rocker arms',2890)
+plate('GATrain','01    Valve drive and springs    /    Static inspection pose',45,182,2040,990)
+plate('GAcam','02    Camshaft and split bearings',45,1185,1000,560)
+plate('GArock','03    Paired rockers and adjusters',1080,1185,1000,560)
+plate('GAtube','04    Mechanical lifter, hollow pushrod, tube and seals',45,1764,2040,490)
+plate('GAbridge','05    Left bank    /    Cover removed',45,2266,2040,510)
+im.save(here/'timing.png')

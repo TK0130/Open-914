@@ -24,7 +24,7 @@ $('step').onclick=async e=>{
  }finally{link.removeAttribute('aria-busy');link.textContent=caption}
 };
 const byGroup=g=>o=>o.group===g,brakes=o=>o.base&&['Front brakes','Rear brakes','Front bearings','Front calipers and shields'].includes(o.group),
- body=o=>o.base&&o.evidence!=='cad/cabin/README.md'&&!brakes(o)&&!['Road wheels','Seats','Steering column','Steering rack','Front suspension'].includes(o.group);
+ body=o=>o.base&&o.evidence!=='cad/cabin/README.md'&&(o.evidence!=='cad/controls/README.md'||/^(C03|G3[34][LR])$/.test(o.key))&&!brakes(o)&&!['Road wheels','Seats','Steering column','Steering rack','Front suspension'].includes(o.group);
 const glass=o=>dialLens(o)||/^(G01|G07|G1[01][LR])$/.test(o.key);
 const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
  'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
@@ -53,6 +53,10 @@ const cornerBrake=o=>o.group==='Front calipers and shields'&&o.key.endsWith('L')
 const plate=o=>/^(Splash|ShieldBolt|ShieldLock)/.test(o.key);
 const driver=o=>o.group==='Seats'&&o.key.endsWith('L');
 const cabinPart=o=>o.evidence==='cad/cabin/README.md';
+const controlsPart=o=>o.evidence==='cad/controls/README.md';
+const footControls=o=>['Pedal cluster','Footboards'].includes(o.group);
+const tracks=o=>o.group==='Seat runners'||o.key==='C04'||/^C1[3-7][LR][IO]$/.test(o.key);
+const tunnelSet=o=>o.group==='Gearshift'||['C03','C11','C12'].includes(o.key);
 const dashboard=o=>cabinPart(o)&&o.group!=='Door furniture';
 const doorSet=(o,side)=>o.key.endsWith(side)&&(o.group==='Door furniture'||/^G3[34]/.test(o.key));
 const driverControls=new Set('MainShaft ColumnTube ColumnRace ColumnClip1 ColumnClip2 Guide SwitchShell SignalLever WiperLever Handwheel WheelNut HornPad'.split(' '));
@@ -136,10 +140,20 @@ const views={
  dashboard:['Dashboard',dashboard,'1974 US left-hand drive. Explode the upper pad, instrument pack, glovebox and separate controls.'],
  instruments:['Instrument cluster',byGroup('Instruments'),'100 / 115 / 100 mm case diameters. The lenses, bezels and mounting rings separate from the cases. Dial graphics are illustrative.'],
  dashpanel:['Panel and controls',o=>['Dashboard','Dash controls'].includes(o.group),'Hide the top pad to see the folded carrier, ventilation outlets and service openings.'],
+ lower:['Floor and controls',o=>footControls(o)||tracks(o)||tunnelSet(o)||o.group==='Parking brake'||['C01','C02'].includes(o.key),'Floorboards, controls, runners and rear hinges. The seat shells are hidden to expose the tracks.'],
+ pedals:['Pedal cluster and board',o=>footControls(o)&&o.key!=='FootBlock','View from the driver seat. Explode to separate the pads, stop, shaft, bushes and organ pedal.'],
+ boards:['Both footboards',footControls,'Driver board with a clutch stop and a separate passenger footrest.'],
+ shifter:['Side-shift lever',o=>o.group==='Gearshift'&&!/^(ClutchTube|ThrottleTube|TubeSupport|SelectorRod)/.test(o.key),'Three fixing screws, lever guide, boot, pivot and selector fork. Explode to see the joint.'],
+ tunnel:['Tunnel and linkage',tunnelSet,'Use Hide on C03 to see the selector rod and cable tubes below the shifter.'],
+ handbrake:['Parking brake assembly',o=>o.group==='Parking brake','Fixed lever on the driver side with separate grip, push rod, pivot bushes and sector.'],
+ runners:['Seat rails and hinges',tracks,'Paired channels on each side, tilt hardware and the floor crossmember. Travel and latch engagement are unverified.'],
+ release:['Inside door release',o=>/^Release.*L$/.test(o.key),'Driver release. Explode to see the shared vertical pivot, recessed cup and two fluted paddles.'],
+ grab:['Passenger pull and pocket',o=>['DoorPullR','PassengerBinR'].includes(o.key),'Padded armrest with a rising grip and a separate storage pocket.'],
+ winder:['Manual window crank',o=>/^(G33|G34|WinderKnob|WinderScrew)L$/.test(o.key),'Crank arm, rosette, spinner and retaining screw at the driver spindle.'],
  doorleft:['Driver door trim',o=>doorSet(o,'L'),'Driver side with lidded map pocket. Explode the backing, covering and release from the existing crank.'],
  doorright:['Passenger door trim',o=>doorSet(o,'R'),'Passenger side with rising door pull, arm pad and sloped pocket.'],
  cockpit:['Cabin fittings',o=>dashboard(o)||driverControls.has(o.key)||doorSet(o,'L')||doorSet(o,'R'),'Dashboard, wheel, column and door furniture in their installed positions. See Open cabin for the seats and body.'],
- interior:['Open cabin',o=>o.base&&!roofKeys.has(o.key)&&(!glass(o)||dialLens(o))&&!brakes(o)&&!['Road wheels','Steering rack','Front suspension'].includes(o.group),'Both seats shown with the removable roof and glass lifted out. Rails and catches are omitted.'],
+ interior:['Open cabin',o=>o.base&&!roofKeys.has(o.key)&&(!glass(o)||dialLens(o))&&!brakes(o)&&!['Road wheels','Steering rack','Front suspension'].includes(o.group),'Both seats shown with the removable roof and glass lifted out. Seat positions are estimates from the hinges and rails.'],
  wheel:['Front wheel and hub',o=>o.group==='Road wheels'&&o.key.endsWith('FL')||brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'Explode to inspect the steel rim, tire, caliper, shield, rotor and bearings.'],
  running:['Wheels and brakes',o=>brakes(o)||o.group==='Road wheels','Four wheel assemblies at nominal track widths. Ride height and chassis clearance are unverified.'],
  signal:['US signal lens',o=>o.key==='L15L','The amber lens has a shallow crown, two screw pockets and internal flutes. Orbit to check the profile.'],
@@ -323,7 +337,7 @@ function draw(at=null){
  gl.uniform1i(U('glazing'),transparent);gl.uniform1i(U('amber'),o.key.startsWith('L15'));
  gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
  gl.uniform1i(U('topFinish'),o.key==='E10');
- gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')||/^G0[3456]/.test(o.key)));
+ gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')||/^G0[3456]|^Release(Lever|Lock|Pivot)|^GearLever$/.test(o.key)));
  let id=o.i+1;
  gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:o.rgb);
  gl.drawElements(gl.TRIANGLES,o.faces*3,o.wide?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}
@@ -397,6 +411,14 @@ function change(){
  if(G.value==='dashboard')pose(1.66,.24);
  else if(G.value==='instruments')pose(1.58,.05);
  else if(G.value==='dashpanel')pose(1.55,.03);
+ else if(G.value==='lower')pose(2.19,.91);
+ else if(['pedals','boards'].includes(G.value))pose(1.83,.35);
+ else if(G.value==='shifter')pose(.31,.31);
+ else if(G.value==='tunnel')pose(.48,.62);
+ else if(G.value==='handbrake')pose(pi+.24,.36);
+ else if(G.value==='runners')pose(-.66,.77);
+ else if(['release','winder'].includes(G.value))pose(pi-.41,.28);
+ else if(G.value==='grab')pose(.42,.28);
  else if(G.value==='doorleft')pose(pi-.28,.21);
  else if(G.value==='doorright')pose(.26,.21);
  else if(G.value==='cockpit')pose(1.89,.56);
@@ -472,7 +494,7 @@ let drag=null,hoverRequest=0;
 const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
- const parent=(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
+ const parent=(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

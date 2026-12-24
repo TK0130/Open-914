@@ -52,6 +52,7 @@ const frontHub=o=>o.group==='Front brakes'||o.group==='Front bearings';
 const cornerBrake=o=>o.group==='Front calipers and shields'&&o.key.endsWith('L');
 const plate=o=>/^(Splash|ShieldBolt|ShieldLock)/.test(o.key);
 const gaPart=o=>o.evidence==='cad/ga/README.md';
+const valvePart=o=>o.group==='GA valve gear';
 const gaMoving=o=>['GA crankshaft','GA piston group'].includes(o.group);
 const drivePart=o=>o.evidence==='cad/drive/README.md';
 const gearbox=o=>['Transaxle','Gearbox outputs'].includes(o.group);
@@ -107,13 +108,18 @@ function cabinPrints(){
 }
 const views={
  service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
- powertrain:['Engine to rear hubs',o=>gaPart(o)||drivePart(o),'GA 2.0 with clutch, transmission case and rear axles. Mounts, valve train, internal gearing and accessories remain open.'],
+ powertrain:['Engine to rear hubs',o=>gaPart(o)||drivePart(o),'GA 2.0 with clutch, transmission case and rear axles. Mounts, cam drive, rockers, internal gearing and accessories remain open.'],
  engine:['GA 2.0 engine',gaPart,'1974 US flat four. Explode to separate the heads, barrels and split case. Dimensions outside the documented interfaces are provisional.'],
  gacase:['Split crankcase',o=>o.group==='GA crankcase','Explode the two castings to see the bearing webs, cylinder registers and cam tunnel.'],
  crank:['Crank and pistons',gaMoving,'71 mm stroke, 131 mm rods and 24 mm pins. Move Crank to inspect the slider-crank motion. No continuous clearance or timing validation.'],
  piston:['Piston and barrel',o=>o.key==='GABarrelAR'||o.group==='GA piston group'&&o.key.endsWith('RF'),'94 mm cylinder and dished piston. Use Explode to see the pin, ring lands and rod shells.'],
+ valves:['Valves and springs',o=>o.key==='GAHeadR'||valvePart(o)&&o.key.endsWith('R'),'Right head with the cover removed. Explode the two intake and two exhaust assemblies to see the guides, coil ends and retainers.'],
+ chambers:['Combustion chambers',o=>o.key==='GAHeadR'||/^GAInsert[IE][AB]R$/.test(o.key),'Look through the seats into the intake and exhaust passages. The insert sizes and port shapes need measurement.'],
+ intake:['Intake valve',o=>valvePart(o)&&o.key.endsWith('IAR'),'42 mm head, 8 mm stem. Explode to inspect the three lock grooves, split keepers and guide.'],
+ exhaust:['Exhaust valve',o=>valvePart(o)&&o.key.endsWith('EAR'),'36 mm head, 9 mm stem. Reference profile only. Guide fit and spring preload are unverified.'],
+ locks:['Spring retainer',o=>/^GA(Retainer|Lock1|Lock2|Spring)IAR$/.test(o.key),'Two tapered keeper halves, recessed retainer and a spring with ground ends. Explode to see the keeper ribs.'],
  gahead:['Three-stud cylinder head',o=>o.key==='GAHeadR','View from the cylinder registers. Reverse to inspect the rocker gallery and pushrod openings. Port shapes are estimates.'],
- gabank:['Head and barrels',o=>['GA cylinder hardware','GA cylinders','GA heads'].includes(o.group)&&o.key.endsWith('R'),'Right bank. Explode to see the upper and lower stud lengths and the cork gasket under the pressed cover.'],
+ gabank:['Head and barrels',o=>['GA cylinder hardware','GA cylinders','GA heads','GA valve gear'].includes(o.group)&&o.key.endsWith('R'),'Right bank. Explode to see the upper and lower stud lengths and the cork gasket under the pressed cover.'],
  flywheel:['Flywheel and clutch',o=>o.group==='Clutch'||/^GA(Fly|LockPlate|Pilot)/.test(o.key),'215 mm clutch, starter rim, five flywheel bolts and pilot bearing. No end float or release travel validation.'],
  drivetrain:['Drivetrain',drivePart,'Clutch to rear hubs. Choose Engine to rear hubs for the GA engine. Internal gearing and operating linkages remain open.'],
  transaxle:['Side-shift transaxle',gearbox,'Clutch bell, ribbed case, intermediate plate and rear cover. Explode to inspect the driver-side selector and the output flanges.'],
@@ -351,6 +357,16 @@ function draw(at=null){
  if(['sillend','sillbase','sillpin'].includes(G.value)){
   shift[1]=0;shift[2]=(shift[2]+({sillend:0,sillbase:52,sillpin:-42})[G.value])*.52;
  }
+ // Keep the head fixed in the inspection views. Withdraw inserts toward
+ // the chamber, then slide the guide, spring and locks out of the gallery.
+ if(G.value==='valves'||G.value==='chambers'){
+  const travel={Head:0,Valve:-125,Insert:-48,Guide:91,Spring:141,Retainer:183,Lock:210};
+  const part=o.key.match(/^GA(Head|Valve|Insert|Guide|Spring|Retainer|Lock)/)[1];
+  shift[0]=part==='Lock'?(o.key.startsWith('GALock1')?8:-8):0;
+  shift[1]=travel[part];shift[2]=0;
+ }else if(valvePart(o)&&['engine','powertrain','gabank','service'].includes(G.value)){
+  shift[0]=0;shift[1]=(o.key.endsWith('R')?1:-1)*395;shift[2]=0;
+ }
  if(G.value==='jackpoint')shift[1]+=185;
  if(G.value==='hatch'||G.value==='hatchunder'||G.value==='rain')shift[2]-=645;
  if(G.value==='rearbumper'||G.value==='bumperback')shift[0]-=745;
@@ -461,7 +477,10 @@ function change(){
  else if(G.value==='engine')pose(-.72,.52);
  else if(G.value==='crank')pose(-.52,.91);
  else if(G.value==='piston')pose(.84,.68);
- else if(G.value==='gahead')pose(.28,.45);
+ else if(G.value==='gahead'||G.value==='chambers')pose(.21,.25);
+ else if(G.value==='valves')pose(2.79,.47);
+ else if(G.value==='intake'||G.value==='exhaust')pose(1.32,.49);
+ else if(G.value==='locks')pose(2.24,.6);
  else if(G.value==='gabank')pose(2.62,.49);
  else if(G.value==='gacase')pose(.77,.58);
  else if(G.value==='flywheel')pose(-.97,.36);
@@ -555,7 +574,7 @@ let drag=null,hoverRequest=0;
 const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
- const parent=/^GA(Piston|Ring)/.test(o.key)||(drivePart(o)&&/^(CV(Star|Cage|Ball|Race|Band|Cap|Boot)|HalfShaft|RB|Clutch|Friction|Diaphragm|InputEnd|DiffFastener)/.test(o.key))||(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
+ const parent=/^GA(Piston|Ring|Insert)/.test(o.key)||(drivePart(o)&&/^(CV(Star|Cage|Ball|Race|Band|Cap|Boot)|HalfShaft|RB|Clutch|Friction|Diaphragm|InputEnd|DiffFastener)/.test(o.key))||(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

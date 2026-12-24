@@ -1,5 +1,6 @@
 """Opposed banks, split sump, deck stacks and three-stud head studies."""
 from common import *
+from valves import seats_and_bores
 
 def barrels():
     wall=[(47,81),(49.4,81),(50,81.6),(50,base),(55,base),(55,114),(51,114)]
@@ -37,7 +38,7 @@ def heads():
     for x in push:bosses.append(bore(x,205,-63,18,85))
     for i in range(8):
         bosses.append(card(210+i*6.5,0,-1,303-i*2,154-i*2,36,2.65))
-    bosses.extend([slab(163,50,16,74,10,0,260),slab(160,44,15,37,39,0,260)])
+    bosses.extend([slab(163,53,16,74,10,0,249),slab(160,48,15,37,39,0,249)])
     tools=[]
     for s in (-1,1):
         bosses.extend([slab(78,51,18,-89,41,86*s,250),
@@ -45,13 +46,11 @@ def heads():
         # Valve bowls overlap the kidney-shaped pocket, then meet the
         # separate vertical inlet and underside exhaust drillings.
         x=62*s
-        tools.extend([bore(x,190,0,52.65,13.2),card(203,x,0,88,64,31,12),
-                      bore(40*s,210,3,21,18),bore(84*s,210,3,18,18),
-                      bore(40*s,223,3,17.5,37),bore(84*s,223,3,15,34),
-                      cyl(40*s,256,0,17.5,93),cyl(84*s,250,-98,15,104),
+        tools.extend([bore(x,190,0,52.65,13.2),card(203,x,0,88,64,31,9.4),
+                      cyl(40*s,246,0,17.5,93),cyl(84*s,247,-98,15,104),
                       cyl(84*s,250,-96,19,10),bore(x,210,-19,7,66),
                       cyl(60*s,239,-95,4.15,23),cyl(108*s,261,-95,4.15,23)])
-    tools.extend([cyl(x,y,56,4.15,36) for x,y in [(-65,249),(0,273),(65,249)]])
+    tools.extend([cyl(x,y,56,4.15,36) for x,y in [(-65,238),(0,264),(65,238)]])
     head=joined(head,bosses).cut(card(268,0,-9,258,105,27,50))
     head=joined(head,[bore(x,267,z,12,23) for x,z in studs if z<0])
     # Counterbored upper row is accessible through the fin stack.
@@ -60,6 +59,7 @@ def heads():
     tools.extend([bore(x,190,-63,13,123) for x in push])
     head=joined(head,[axle(-141,282,-9,8.5,10),axle(131,282,-9,8.5,10)])
     head=head.cut(tuple(tools+[axle(-144,282,-9,2.65,18),axle(126,282,-9,2.65,18)]))
+    head=seats_and_bores(head)
     bank('Head','2.0 three-stud cylinder head','P089-46',head,alloy,V(0,395,0),'GA heads')
     gasket=card(308.1,0,-9,272,119,32,2.9).cut(card(308,0,-9,258,105,27,4))
     bank('Cork','Rocker cover gasket','P090-53',gasket,'#ad8156',510*Y,'GA heads')

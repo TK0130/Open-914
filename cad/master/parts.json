@@ -20448,6 +20448,1014 @@
   "scan": false
  },
  {
+  "key": "GAValveIAR",
+  "native": "GAValveIAR",
+  "name": "Inlet valve A R",
+  "group": "GA valve gear",
+  "row": "P093-56",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 109 601 G",
+  "color": "#c3caca",
+  "offset": [
+   -38.4,
+   -108.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAValveIAL",
+  "native": "GAValveIAL",
+  "name": "Inlet valve A L",
+  "group": "GA valve gear",
+  "row": "P093-56",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 109 601 G",
+  "color": "#c3caca",
+  "offset": [
+   38.4,
+   108.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAInsertIAR",
+  "native": "GAInsertIAR",
+  "name": "Inlet valve seat insert A R",
+  "group": "GA valve gear",
+  "row": "P089-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 351 E",
+  "color": "#444b50",
+  "offset": [
+   -38.4,
+   74.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAInsertIAL",
+  "native": "GAInsertIAL",
+  "name": "Inlet valve seat insert A L",
+  "group": "GA valve gear",
+  "row": "P089-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 351 E",
+  "color": "#444b50",
+  "offset": [
+   38.4,
+   -74.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAGuideIAR",
+  "native": "GAGuideIAR",
+  "name": "Inlet valve guide A R",
+  "group": "GA valve gear",
+  "row": "P090-34",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 403 A",
+  "color": "#c49a5d",
+  "offset": [
+   -38.4,
+   171.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAGuideIAL",
+  "native": "GAGuideIAL",
+  "name": "Inlet valve guide A L",
+  "group": "GA valve gear",
+  "row": "P090-34",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 403 A",
+  "color": "#c49a5d",
+  "offset": [
+   38.4,
+   -171.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpringIAR",
+  "native": "GASpringIAR",
+  "name": "Inlet valve spring A R",
+  "group": "GA valve gear",
+  "row": "P094-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 623 E",
+  "color": "#555e64",
+  "offset": [
+   -38.4,
+   255.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpringIAL",
+  "native": "GASpringIAL",
+  "name": "Inlet valve spring A L",
+  "group": "GA valve gear",
+  "row": "P094-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 623 E",
+  "color": "#555e64",
+  "offset": [
+   38.4,
+   -255.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARetainerIAR",
+  "native": "GARetainerIAR",
+  "name": "Inlet spring retainer A R",
+  "group": "GA valve gear",
+  "row": "P094-06",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 641 B",
+  "color": "#666b6c",
+  "offset": [
+   -38.4,
+   322.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARetainerIAL",
+  "native": "GARetainerIAL",
+  "name": "Inlet spring retainer A L",
+  "group": "GA valve gear",
+  "row": "P094-06",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 641 B",
+  "color": "#666b6c",
+  "offset": [
+   38.4,
+   -322.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock1IAR",
+  "native": "GALock1IAR",
+  "name": "Inlet split keeper 1 A R",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -15.399999999999999,
+   353.0,
+   11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock1IAL",
+  "native": "GALock1IAL",
+  "name": "Inlet split keeper 1 A L",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   15.399999999999999,
+   -353.0,
+   11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock2IAR",
+  "native": "GALock2IAR",
+  "name": "Inlet split keeper 2 A R",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -61.4,
+   353.0,
+   -11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock2IAL",
+  "native": "GALock2IAL",
+  "name": "Inlet split keeper 2 A L",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   61.4,
+   -353.0,
+   -11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAValveIBR",
+  "native": "GAValveIBR",
+  "name": "Inlet valve B R",
+  "group": "GA valve gear",
+  "row": "P093-56",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 109 601 G",
+  "color": "#c3caca",
+  "offset": [
+   38.4,
+   -108.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAValveIBL",
+  "native": "GAValveIBL",
+  "name": "Inlet valve B L",
+  "group": "GA valve gear",
+  "row": "P093-56",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 109 601 G",
+  "color": "#c3caca",
+  "offset": [
+   -38.4,
+   108.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAInsertIBR",
+  "native": "GAInsertIBR",
+  "name": "Inlet valve seat insert B R",
+  "group": "GA valve gear",
+  "row": "P089-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 351 E",
+  "color": "#444b50",
+  "offset": [
+   38.4,
+   74.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAInsertIBL",
+  "native": "GAInsertIBL",
+  "name": "Inlet valve seat insert B L",
+  "group": "GA valve gear",
+  "row": "P089-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 351 E",
+  "color": "#444b50",
+  "offset": [
+   -38.4,
+   -74.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAGuideIBR",
+  "native": "GAGuideIBR",
+  "name": "Inlet valve guide B R",
+  "group": "GA valve gear",
+  "row": "P090-34",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 403 A",
+  "color": "#c49a5d",
+  "offset": [
+   38.4,
+   171.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAGuideIBL",
+  "native": "GAGuideIBL",
+  "name": "Inlet valve guide B L",
+  "group": "GA valve gear",
+  "row": "P090-34",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 403 A",
+  "color": "#c49a5d",
+  "offset": [
+   -38.4,
+   -171.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpringIBR",
+  "native": "GASpringIBR",
+  "name": "Inlet valve spring B R",
+  "group": "GA valve gear",
+  "row": "P094-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 623 E",
+  "color": "#555e64",
+  "offset": [
+   38.4,
+   255.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpringIBL",
+  "native": "GASpringIBL",
+  "name": "Inlet valve spring B L",
+  "group": "GA valve gear",
+  "row": "P094-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 623 E",
+  "color": "#555e64",
+  "offset": [
+   -38.4,
+   -255.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARetainerIBR",
+  "native": "GARetainerIBR",
+  "name": "Inlet spring retainer B R",
+  "group": "GA valve gear",
+  "row": "P094-06",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 641 B",
+  "color": "#666b6c",
+  "offset": [
+   38.4,
+   322.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARetainerIBL",
+  "native": "GARetainerIBL",
+  "name": "Inlet spring retainer B L",
+  "group": "GA valve gear",
+  "row": "P094-06",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 641 B",
+  "color": "#666b6c",
+  "offset": [
+   -38.4,
+   -322.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock1IBR",
+  "native": "GALock1IBR",
+  "name": "Inlet split keeper 1 B R",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   61.4,
+   353.0,
+   11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock1IBL",
+  "native": "GALock1IBL",
+  "name": "Inlet split keeper 1 B L",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -61.4,
+   -353.0,
+   11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock2IBR",
+  "native": "GALock2IBR",
+  "name": "Inlet split keeper 2 B R",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   15.399999999999999,
+   353.0,
+   -11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock2IBL",
+  "native": "GALock2IBL",
+  "name": "Inlet split keeper 2 B L",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -15.399999999999999,
+   -353.0,
+   -11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAValveEAR",
+  "native": "GAValveEAR",
+  "name": "Exhaust valve A R",
+  "group": "GA valve gear",
+  "row": "P094-03",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 109 611 L",
+  "color": "#c3caca",
+  "offset": [
+   -80.64,
+   -108.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAValveEAL",
+  "native": "GAValveEAL",
+  "name": "Exhaust valve A L",
+  "group": "GA valve gear",
+  "row": "P094-03",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 109 611 L",
+  "color": "#c3caca",
+  "offset": [
+   80.64,
+   108.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAInsertEAR",
+  "native": "GAInsertEAR",
+  "name": "Exhaust valve seat insert A R",
+  "group": "GA valve gear",
+  "row": "P089-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 351 E",
+  "color": "#444b50",
+  "offset": [
+   -80.64,
+   74.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAInsertEAL",
+  "native": "GAInsertEAL",
+  "name": "Exhaust valve seat insert A L",
+  "group": "GA valve gear",
+  "row": "P089-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 351 E",
+  "color": "#444b50",
+  "offset": [
+   80.64,
+   -74.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAGuideEAR",
+  "native": "GAGuideEAR",
+  "name": "Exhaust valve guide A R",
+  "group": "GA valve gear",
+  "row": "P090-49",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 421",
+  "color": "#c49a5d",
+  "offset": [
+   -80.64,
+   171.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAGuideEAL",
+  "native": "GAGuideEAL",
+  "name": "Exhaust valve guide A L",
+  "group": "GA valve gear",
+  "row": "P090-49",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 421",
+  "color": "#c49a5d",
+  "offset": [
+   80.64,
+   -171.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpringEAR",
+  "native": "GASpringEAR",
+  "name": "Exhaust valve spring A R",
+  "group": "GA valve gear",
+  "row": "P094-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 623 E",
+  "color": "#555e64",
+  "offset": [
+   -80.64,
+   255.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpringEAL",
+  "native": "GASpringEAL",
+  "name": "Exhaust valve spring A L",
+  "group": "GA valve gear",
+  "row": "P094-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 623 E",
+  "color": "#555e64",
+  "offset": [
+   80.64,
+   -255.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARetainerEAR",
+  "native": "GARetainerEAR",
+  "name": "Exhaust spring retainer A R",
+  "group": "GA valve gear",
+  "row": "P094-06",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 641 B",
+  "color": "#666b6c",
+  "offset": [
+   -80.64,
+   322.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARetainerEAL",
+  "native": "GARetainerEAL",
+  "name": "Exhaust spring retainer A L",
+  "group": "GA valve gear",
+  "row": "P094-06",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 641 B",
+  "color": "#666b6c",
+  "offset": [
+   80.64,
+   -322.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock1EAR",
+  "native": "GALock1EAR",
+  "name": "Exhaust split keeper 1 A R",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -57.64,
+   353.0,
+   11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock1EAL",
+  "native": "GALock1EAL",
+  "name": "Exhaust split keeper 1 A L",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   57.64,
+   -353.0,
+   11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock2EAR",
+  "native": "GALock2EAR",
+  "name": "Exhaust split keeper 2 A R",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -103.64,
+   353.0,
+   -11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock2EAL",
+  "native": "GALock2EAL",
+  "name": "Exhaust split keeper 2 A L",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   103.64,
+   -353.0,
+   -11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAValveEBR",
+  "native": "GAValveEBR",
+  "name": "Exhaust valve B R",
+  "group": "GA valve gear",
+  "row": "P094-03",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 109 611 L",
+  "color": "#c3caca",
+  "offset": [
+   80.64,
+   -108.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAValveEBL",
+  "native": "GAValveEBL",
+  "name": "Exhaust valve B L",
+  "group": "GA valve gear",
+  "row": "P094-03",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 109 611 L",
+  "color": "#c3caca",
+  "offset": [
+   -80.64,
+   108.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAInsertEBR",
+  "native": "GAInsertEBR",
+  "name": "Exhaust valve seat insert B R",
+  "group": "GA valve gear",
+  "row": "P089-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 351 E",
+  "color": "#444b50",
+  "offset": [
+   80.64,
+   74.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAInsertEBL",
+  "native": "GAInsertEBL",
+  "name": "Exhaust valve seat insert B L",
+  "group": "GA valve gear",
+  "row": "P089-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 351 E",
+  "color": "#444b50",
+  "offset": [
+   -80.64,
+   -74.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAGuideEBR",
+  "native": "GAGuideEBR",
+  "name": "Exhaust valve guide B R",
+  "group": "GA valve gear",
+  "row": "P090-49",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 421",
+  "color": "#c49a5d",
+  "offset": [
+   80.64,
+   171.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAGuideEBL",
+  "native": "GAGuideEBL",
+  "name": "Exhaust valve guide B L",
+  "group": "GA valve gear",
+  "row": "P090-49",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 421",
+  "color": "#c49a5d",
+  "offset": [
+   -80.64,
+   -171.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpringEBR",
+  "native": "GASpringEBR",
+  "name": "Exhaust valve spring B R",
+  "group": "GA valve gear",
+  "row": "P094-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 623 E",
+  "color": "#555e64",
+  "offset": [
+   80.64,
+   255.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASpringEBL",
+  "native": "GASpringEBL",
+  "name": "Exhaust valve spring B L",
+  "group": "GA valve gear",
+  "row": "P094-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 623 E",
+  "color": "#555e64",
+  "offset": [
+   -80.64,
+   -255.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARetainerEBR",
+  "native": "GARetainerEBR",
+  "name": "Exhaust spring retainer B R",
+  "group": "GA valve gear",
+  "row": "P094-06",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 641 B",
+  "color": "#666b6c",
+  "offset": [
+   80.64,
+   322.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GARetainerEBL",
+  "native": "GARetainerEBL",
+  "name": "Exhaust spring retainer B L",
+  "group": "GA valve gear",
+  "row": "P094-06",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 109 641 B",
+  "color": "#666b6c",
+  "offset": [
+   -80.64,
+   -322.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock1EBR",
+  "native": "GALock1EBR",
+  "name": "Exhaust split keeper 1 B R",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   103.64,
+   353.0,
+   11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock1EBL",
+  "native": "GALock1EBL",
+  "name": "Exhaust split keeper 1 B L",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -103.64,
+   -353.0,
+   11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock2EBR",
+  "native": "GALock2EBR",
+  "name": "Exhaust split keeper 2 B R",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   57.64,
+   353.0,
+   -11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GALock2EBL",
+  "native": "GALock2EBL",
+  "name": "Exhaust split keeper 2 B L",
+  "group": "GA valve gear",
+  "row": "P094-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 109 651 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -57.64,
+   -353.0,
+   -11.5
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
   "key": "Seal38BodyL",
   "native": "Seal38BodyL",
   "name": "Seal38 Body L",

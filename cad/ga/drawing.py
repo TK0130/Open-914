@@ -48,6 +48,6 @@ for i,(col,t) in enumerate([('#416c87','71 mm crank'),('#62ada7','131 mm rods'),
     add(f'<rect x="{x}" y="1222" width="36" height="30" fill="{col}"/>')
     text(x+55,1247,t,29,navy,weight=600)
 text(82,1321,'Model displacement  '+str(measure['displacement_cc'])+' cm³     /     Bore pitch  124 mm (provisional)     /     Crown to barrel deck  1.4 mm (estimated)',26,teal,weight=600)
-text(82,1382,'Sectioned from 59 solids in the saved model. Image reference CAD. Confirm all dimensions on an original engine before use.',25,navy)
+text(82,1382,f'Sectioned from {len(curves)} solids in the saved model. Image reference CAD. Confirm all dimensions on an original engine before use.',25,navy)
 add('</svg>')
 (here/'section.svg').write_text('\n'.join(out)+'\n',encoding='utf8')

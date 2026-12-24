@@ -1230,5 +1230,621 @@
       0.0
     ],
     "GA heads"
+  ],
+  "GAValveIAR": [
+    "Inlet valve A R",
+    "P093-56",
+    "#c3caca",
+    [
+      -38.4,
+      -108.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAValveIAL": [
+    "Inlet valve A L",
+    "P093-56",
+    "#c3caca",
+    [
+      38.4,
+      108.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAInsertIAR": [
+    "Inlet valve seat insert A R",
+    "P089-46",
+    "#444b50",
+    [
+      -38.4,
+      74.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAInsertIAL": [
+    "Inlet valve seat insert A L",
+    "P089-46",
+    "#444b50",
+    [
+      38.4,
+      -74.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAGuideIAR": [
+    "Inlet valve guide A R",
+    "P090-34",
+    "#c49a5d",
+    [
+      -38.4,
+      171.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAGuideIAL": [
+    "Inlet valve guide A L",
+    "P090-34",
+    "#c49a5d",
+    [
+      38.4,
+      -171.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GASpringIAR": [
+    "Inlet valve spring A R",
+    "P094-05",
+    "#555e64",
+    [
+      -38.4,
+      255.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GASpringIAL": [
+    "Inlet valve spring A L",
+    "P094-05",
+    "#555e64",
+    [
+      38.4,
+      -255.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GARetainerIAR": [
+    "Inlet spring retainer A R",
+    "P094-06",
+    "#666b6c",
+    [
+      -38.4,
+      322.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GARetainerIAL": [
+    "Inlet spring retainer A L",
+    "P094-06",
+    "#666b6c",
+    [
+      38.4,
+      -322.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GALock1IAR": [
+    "Inlet split keeper 1 A R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -15.399999999999999,
+      353.0,
+      11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock1IAL": [
+    "Inlet split keeper 1 A L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      15.399999999999999,
+      -353.0,
+      11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock2IAR": [
+    "Inlet split keeper 2 A R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -61.4,
+      353.0,
+      -11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock2IAL": [
+    "Inlet split keeper 2 A L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      61.4,
+      -353.0,
+      -11.5
+    ],
+    "GA valve gear"
+  ],
+  "GAValveIBR": [
+    "Inlet valve B R",
+    "P093-56",
+    "#c3caca",
+    [
+      38.4,
+      -108.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAValveIBL": [
+    "Inlet valve B L",
+    "P093-56",
+    "#c3caca",
+    [
+      -38.4,
+      108.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAInsertIBR": [
+    "Inlet valve seat insert B R",
+    "P089-46",
+    "#444b50",
+    [
+      38.4,
+      74.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAInsertIBL": [
+    "Inlet valve seat insert B L",
+    "P089-46",
+    "#444b50",
+    [
+      -38.4,
+      -74.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAGuideIBR": [
+    "Inlet valve guide B R",
+    "P090-34",
+    "#c49a5d",
+    [
+      38.4,
+      171.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAGuideIBL": [
+    "Inlet valve guide B L",
+    "P090-34",
+    "#c49a5d",
+    [
+      -38.4,
+      -171.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GASpringIBR": [
+    "Inlet valve spring B R",
+    "P094-05",
+    "#555e64",
+    [
+      38.4,
+      255.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GASpringIBL": [
+    "Inlet valve spring B L",
+    "P094-05",
+    "#555e64",
+    [
+      -38.4,
+      -255.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GARetainerIBR": [
+    "Inlet spring retainer B R",
+    "P094-06",
+    "#666b6c",
+    [
+      38.4,
+      322.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GARetainerIBL": [
+    "Inlet spring retainer B L",
+    "P094-06",
+    "#666b6c",
+    [
+      -38.4,
+      -322.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GALock1IBR": [
+    "Inlet split keeper 1 B R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      61.4,
+      353.0,
+      11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock1IBL": [
+    "Inlet split keeper 1 B L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -61.4,
+      -353.0,
+      11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock2IBR": [
+    "Inlet split keeper 2 B R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      15.399999999999999,
+      353.0,
+      -11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock2IBL": [
+    "Inlet split keeper 2 B L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -15.399999999999999,
+      -353.0,
+      -11.5
+    ],
+    "GA valve gear"
+  ],
+  "GAValveEAR": [
+    "Exhaust valve A R",
+    "P094-03",
+    "#c3caca",
+    [
+      -80.64,
+      -108.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAValveEAL": [
+    "Exhaust valve A L",
+    "P094-03",
+    "#c3caca",
+    [
+      80.64,
+      108.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAInsertEAR": [
+    "Exhaust valve seat insert A R",
+    "P089-46",
+    "#444b50",
+    [
+      -80.64,
+      74.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAInsertEAL": [
+    "Exhaust valve seat insert A L",
+    "P089-46",
+    "#444b50",
+    [
+      80.64,
+      -74.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAGuideEAR": [
+    "Exhaust valve guide A R",
+    "P090-49",
+    "#c49a5d",
+    [
+      -80.64,
+      171.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAGuideEAL": [
+    "Exhaust valve guide A L",
+    "P090-49",
+    "#c49a5d",
+    [
+      80.64,
+      -171.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GASpringEAR": [
+    "Exhaust valve spring A R",
+    "P094-05",
+    "#555e64",
+    [
+      -80.64,
+      255.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GASpringEAL": [
+    "Exhaust valve spring A L",
+    "P094-05",
+    "#555e64",
+    [
+      80.64,
+      -255.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GARetainerEAR": [
+    "Exhaust spring retainer A R",
+    "P094-06",
+    "#666b6c",
+    [
+      -80.64,
+      322.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GARetainerEAL": [
+    "Exhaust spring retainer A L",
+    "P094-06",
+    "#666b6c",
+    [
+      80.64,
+      -322.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GALock1EAR": [
+    "Exhaust split keeper 1 A R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -57.64,
+      353.0,
+      11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock1EAL": [
+    "Exhaust split keeper 1 A L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      57.64,
+      -353.0,
+      11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock2EAR": [
+    "Exhaust split keeper 2 A R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -103.64,
+      353.0,
+      -11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock2EAL": [
+    "Exhaust split keeper 2 A L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      103.64,
+      -353.0,
+      -11.5
+    ],
+    "GA valve gear"
+  ],
+  "GAValveEBR": [
+    "Exhaust valve B R",
+    "P094-03",
+    "#c3caca",
+    [
+      80.64,
+      -108.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAValveEBL": [
+    "Exhaust valve B L",
+    "P094-03",
+    "#c3caca",
+    [
+      -80.64,
+      108.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAInsertEBR": [
+    "Exhaust valve seat insert B R",
+    "P089-46",
+    "#444b50",
+    [
+      80.64,
+      74.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAInsertEBL": [
+    "Exhaust valve seat insert B L",
+    "P089-46",
+    "#444b50",
+    [
+      -80.64,
+      -74.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAGuideEBR": [
+    "Exhaust valve guide B R",
+    "P090-49",
+    "#c49a5d",
+    [
+      80.64,
+      171.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GAGuideEBL": [
+    "Exhaust valve guide B L",
+    "P090-49",
+    "#c49a5d",
+    [
+      -80.64,
+      -171.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GASpringEBR": [
+    "Exhaust valve spring B R",
+    "P094-05",
+    "#555e64",
+    [
+      80.64,
+      255.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GASpringEBL": [
+    "Exhaust valve spring B L",
+    "P094-05",
+    "#555e64",
+    [
+      -80.64,
+      -255.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GARetainerEBR": [
+    "Exhaust spring retainer B R",
+    "P094-06",
+    "#666b6c",
+    [
+      80.64,
+      322.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GARetainerEBL": [
+    "Exhaust spring retainer B L",
+    "P094-06",
+    "#666b6c",
+    [
+      -80.64,
+      -322.0,
+      0.0
+    ],
+    "GA valve gear"
+  ],
+  "GALock1EBR": [
+    "Exhaust split keeper 1 B R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      103.64,
+      353.0,
+      11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock1EBL": [
+    "Exhaust split keeper 1 B L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -103.64,
+      -353.0,
+      11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock2EBR": [
+    "Exhaust split keeper 2 B R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      57.64,
+      353.0,
+      -11.5
+    ],
+    "GA valve gear"
+  ],
+  "GALock2EBL": [
+    "Exhaust split keeper 2 B L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -57.64,
+      -353.0,
+      -11.5
+    ],
+    "GA valve gear"
   ]
 }

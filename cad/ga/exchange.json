@@ -13,30 +13,30 @@
     "adaptive_delta_mm3": 2.0884908735752106e-07
   },
   "GA20-GAHeadL": {
-    "faces": 501,
+    "faces": 520,
     "edges": [
-      1493,
-      1493
+      1540,
+      1540
     ],
     "boundary_mm": 1.0043074347882597e-10,
     "face_probes": 0,
-    "volume_delta_mm3": 0.12252792483195662,
-    "centroid_delta_mm": 9.25472442209731e-09,
-    "volume_mm3": 2372766.4551557736,
-    "adaptive_delta_mm3": 0.0002760607749223709
+    "volume_delta_mm3": 0.15781787876039743,
+    "centroid_delta_mm": 1.0290230742479666e-08,
+    "volume_mm3": 2418683.51268723,
+    "adaptive_delta_mm3": 0.0006571654230356216
   },
   "GA20-GAHeadR": {
-    "faces": 501,
+    "faces": 520,
     "edges": [
-      1493,
-      1493
+      1540,
+      1540
     ],
     "boundary_mm": 1.0043074347882597e-10,
     "face_probes": 0,
-    "volume_delta_mm3": 0.1225279257632792,
-    "centroid_delta_mm": 9.254759748492335e-09,
-    "volume_mm3": 2372766.455155774,
-    "adaptive_delta_mm3": 0.0002760603092610836
+    "volume_delta_mm3": 0.15781788155436516,
+    "centroid_delta_mm": 1.029030164686496e-08,
+    "volume_mm3": 2418683.5126872323,
+    "adaptive_delta_mm3": 0.0006571663543581963
   },
   "GA20-GAMain1": {
     "faces": 17,
@@ -221,30 +221,30 @@
     "adaptive_delta_mm3": 2.086162567138672e-07
   },
   "Open914-GAHeadL": {
-    "faces": 501,
+    "faces": 520,
     "edges": [
-      1493,
-      1493
+      1540,
+      1540
     ],
     "boundary_mm": 1.0043074347882597e-10,
     "face_probes": 0,
-    "volume_delta_mm3": 0.12252792390063405,
-    "centroid_delta_mm": 9.254636107047285e-09,
-    "volume_mm3": 2372766.4551557726,
-    "adaptive_delta_mm3": 0.0002760598435997963
+    "volume_delta_mm3": 0.15781787922605872,
+    "centroid_delta_mm": 1.029016934570997e-08,
+    "volume_mm3": 2418683.51268723,
+    "adaptive_delta_mm3": 0.000657165888696909
   },
   "Open914-GAHeadR": {
-    "faces": 501,
+    "faces": 520,
     "edges": [
-      1493,
-      1493
+      1540,
+      1540
     ],
     "boundary_mm": 1.0043074347882597e-10,
     "face_probes": 0,
-    "volume_delta_mm3": 0.12252792483195662,
-    "centroid_delta_mm": 9.254618444198004e-09,
-    "volume_mm3": 2372766.4551557726,
-    "adaptive_delta_mm3": 0.0002760589122772217
+    "volume_delta_mm3": 0.15781788062304258,
+    "centroid_delta_mm": 1.0290400874911935e-08,
+    "volume_mm3": 2418683.512687233,
+    "adaptive_delta_mm3": 0.0006571668200194836
   },
   "Open914-GAMain1": {
     "faces": 17,

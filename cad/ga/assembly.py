@@ -5,6 +5,7 @@ from exchange import check_fit
 from rotating import crankshaft,pistons
 from castings import barrels,heads
 from case import crankcase
+from valves import valve_gear
 folder=dest
 work=stage
 import numpy as np
@@ -12,7 +13,7 @@ import numpy as np
 def write(name,data):
     (folder/name).write_text(json.dumps(data,indent=2)+'\n')
 if __name__=='__main__':
-    for fn in (crankcase,crankshaft,pistons,barrels,heads):fn()
+    for fn in (crankcase,crankshaft,pistons,barrels,heads,valve_gear):fn()
     doc=App.newDocument('GA20')
     summary={}
     meta={k:r for k,(q,r) in parts.items()}

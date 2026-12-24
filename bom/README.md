@@ -2,12 +2,12 @@
 
 Open [BOM.html](../BOM.html) from a local checkout to search numbers, model codes, plates and CAD status. Expand a row to see notes and its catalog page. This file is generated. See [the workflow](../docs/method.md) for edits.
 
-**3,595 working lines** cover 2,525 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
+**3,596 working lines** cover 2,526 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Outside |
 |---|---:|---:|---:|---:|---:|---:|
 | [0 · Tools & labels](0.jsonl) | 0 | 2 | 9 | 12 | 23 | 125 |
-| [1 · Engine](1.jsonl) | 99 | 107 | 40 | 509 | 755 | 1053 |
+| [1 · Engine](1.jsonl) | 99 | 108 | 40 | 509 | 756 | 1052 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | 114 |
@@ -16,7 +16,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | 400 |
-| **Total** | **162** | **241** | **482** | **2710** | **3595** | **3112** |
+| **Total** | **162** | **242** | **482** | **2710** | **3596** | **3111** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -42,12 +42,19 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P087-07 | 039 198 075 | [GAPistonRF / GAPistonLF / GAPistonRA / GAPistonLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P087-21 | PCG 198 175 | [GARing1RF / GARing2RF / GARing3RF / GARing1LF / GARing2LF / GARing3LF / GARing1RA / GARing2RA / GARing3RA / GARing1LA / GARing2LA / GARing3LA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P087-28 | 022 107 411 A | [GAPinRF / GAPinLF / GAPinRA / GAPinLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
-| P089-46 | 039 101 351 E | [GAHeadR / GAHeadL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
+| P089-46 | 039 101 351 E | [GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
 | P090-22 | 900 025 008 02 | [GAWasher1R / GAWasher1L / GAWasher2R / GAWasher2L / GAWasher3R / GAWasher3L / GAWasher4R / GAWasher4L / GAWasher5R / GAWasher5L / GAWasher6R / GAWasher6L / GAWasher7R / GAWasher7L / GAWasher8R / GAWasher8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P090-30 | 021 101 457 | [GANut1R / GANut1L / GANut2R / GANut2L / GANut3R / GANut3L / GANut4R / GANut4L / GANut5R / GANut5L / GANut6R / GANut6L / GANut7R / GANut7L / GANut8R / GANut8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
+| P090-34 | 021 101 403 A | [GAGuideIAR / GAGuideIAL / GAGuideIBR / GAGuideIBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
+| P090-49 | 039 101 421 | [GAGuideEAR / GAGuideEAL / GAGuideEBR / GAGuideEBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
 | P090-52 | 021 101 471 | [GACoverR / GACoverL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P090-53 | 021 101 481 | [GACorkR / GACorkL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P090-54 | 021 101 487 | [GABailR / GABailL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
+| P093-56 | 039 109 601 G | [GAValveIAR / GAValveIAL / GAValveIBR / GAValveIBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
+| P094-03 | 039 109 611 L | [GAValveEAR / GAValveEAL / GAValveEBR / GAValveEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
+| P094-05 | 021 109 623 E | [GASpringIAR / GASpringIAL / GASpringIBR / GASpringIBL / GASpringEAR / GASpringEAL / GASpringEBR / GASpringEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
+| P094-06 | 021 109 641 B | [GARetainerIAR / GARetainerIAL / GARetainerIBR / GARetainerIBL / GARetainerEAR / GARetainerEAL / GARetainerEBR / GARetainerEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
+| P094-07 | 113 109 651 A | [GALock1IAR / GALock1IAL / GALock2IAR / GALock2IAL / GALock1IBR / GALock1IBL / GALock2IBR / GALock2IBL / GALock1EAR / GALock1EAL / GALock2EAR / GALock2EAL / GALock1EBR / GALock1EBL / GALock2EBR / GALock2EBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
 | P139-57 | 039 101 301 C | [GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P176-02 | 901 116 001 01 | [ClutchRing / ClutchCover / Diaphragm. Pressure ring. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P176-03 | PCG 116 011 05 | [ClutchDisc / Friction1 / Friction2. Rigid driven plate with 24 spline hub. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
@@ -480,7 +487,7 @@ The page links point to the first table page for each illustration in the US cat
 | 112-00 | [83](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) | Crankshaft | 62 | 1 |
 | 112-05 | [87](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87) | Cylinder with piston | 7 | 6 |
 | 113-00 | [89](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) | Cylinder head | 33 | 8 |
-| 113-05 | [92](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=92) | Camshaft · Valves | 30 | 9 |
+| 113-05 | [92](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=92) | Camshaft · Valves | 31 | 8 |
 | 114-00 | [96](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=96) | Engine lubrication · Oil pump | 32 | 1 |
 | 114-05 | [99](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=99) | Engine lubrication · Filler neck | 26 | 6 |
 | 114-10 | [102](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=102) | Engine lubrication · Oil cooler | 17 | 0 |

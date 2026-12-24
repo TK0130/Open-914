@@ -1512,7 +1512,7 @@
   "P089-46": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAHeadR / GAHeadL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates."
   },
   "P090-53": {
     "state": "Study",
@@ -1528,5 +1528,40 @@
     "state": "Study",
     "path": "cad/ga/GA20.step",
     "note": "GABailR / GABailL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P093-56": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAValveIAR / GAValveIAL / GAValveIBR / GAValveIBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+  },
+  "P090-34": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAGuideIAR / GAGuideIAL / GAGuideIBR / GAGuideIBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates."
+  },
+  "P094-05": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASpringIAR / GASpringIAL / GASpringIBR / GASpringIBL / GASpringEAR / GASpringEAL / GASpringEBR / GASpringEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+  },
+  "P094-06": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARetainerIAR / GARetainerIAL / GARetainerIBR / GARetainerIBL / GARetainerEAR / GARetainerEAL / GARetainerEBR / GARetainerEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+  },
+  "P094-07": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GALock1IAR / GALock1IAL / GALock2IAR / GALock2IAL / GALock1IBR / GALock1IBL / GALock2IBR / GALock2IBL / GALock1EAR / GALock1EAL / GALock2EAR / GALock2EAL / GALock1EBR / GALock1EBL / GALock2EBR / GALock2EBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+  },
+  "P094-03": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAValveEAR / GAValveEAL / GAValveEBR / GAValveEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+  },
+  "P090-49": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAGuideEAR / GAGuideEAL / GAGuideEBR / GAGuideEBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates."
   }
 }

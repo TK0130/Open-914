@@ -7,15 +7,19 @@ test = """<script>
 (async()=>{
  const check=(x,m)=>{if(!x)throw Error(m)};
  const wait=async()=>{while(!ready)await new Promise(r=>setTimeout(r,50))};await wait();
- check(active.length===1136,'active');
+ check(active.length===1192,'active');
  check(partReference(catalog.find(o=>o.key==='E01L')).includes('unconfirmed'),'no invented number');
  check(partReference(catalog.find(o=>o.key==='SeatHeadL')).includes('assembly P/N'),'assembly number');
  const xy=canvas.getBoundingClientRect(),pt={clientX:xy.left+xy.width*.5,clientY:xy.top+xy.height*.5};
- const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===1135,'hide');
- $('restore').click();await wait();check(active.length===1136,'restore');
- for(const [key,n] of Object.entries({engine:112,powertrain:322,crank:50,gacase:2,gahead:1,gabank:30,piston:10,flywheel:17,drivetrain:210,transaxle:27,diff:21,clutch:9,shaft:51,cvjoint:24,cvcore:8,rearhub:38,rearfit:45,rearbearing:33,frontaxle:229,suspension:41,spindle:56,caliper:24,discfit:32,splash:7,pivots:6,steering:42,rack:19,column:23,handwheel:12,universal:3,columnfit:28,rockers:2,leftsill:36,rightsill:36,jackpoint:3,sillend:4,sillbase:3,sillpin:2,hatch:24,hatchunder:15,rain:3,rearbumper:6,bumperback:6,cowl:2,cowlfit:15,windshield:8,glassfit:19,surround:15,post:25,signal:1,wheel:80,driver:11,shell:1,padding:6,trimseat:5,running:180,interior:559,dashboard:70,instruments:28,dashpanel:42,doorleft:14,doorright:13,cockpit:109,lower:91,pedals:18,boards:19,shifter:14,tunnel:23,handbrake:8,runners:39,release:4,grab:2,winder:4,allbrakes:152,targa:9,roofunder:9,roofline:56,trunk:41,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:371,front:42,rear:3,frontpan:16,rearpan:7,footwell:8,sillshell:9,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
+ const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===1191,'hide');
+ $('restore').click();await wait();check(active.length===1192,'restore');
+ for(const [key,n] of Object.entries({engine:168,powertrain:378,valves:29,intake:7,exhaust:7,locks:4,chambers:5,crank:50,gacase:2,gahead:1,gabank:58,piston:10,flywheel:17,drivetrain:210,transaxle:27,diff:21,clutch:9,shaft:51,cvjoint:24,cvcore:8,rearhub:38,rearfit:45,rearbearing:33,frontaxle:229,suspension:41,spindle:56,caliper:24,discfit:32,splash:7,pivots:6,steering:42,rack:19,column:23,handwheel:12,universal:3,columnfit:28,rockers:2,leftsill:36,rightsill:36,jackpoint:3,sillend:4,sillbase:3,sillpin:2,hatch:24,hatchunder:15,rain:3,rearbumper:6,bumperback:6,cowl:2,cowlfit:15,windshield:8,glassfit:19,surround:15,post:25,signal:1,wheel:80,driver:11,shell:1,padding:6,trimseat:5,running:180,interior:559,dashboard:70,instruments:28,dashpanel:42,doorleft:14,doorright:13,cockpit:109,lower:91,pedals:18,boards:19,shifter:14,tunnel:23,handbrake:8,runners:39,release:4,grab:2,winder:4,allbrakes:152,targa:9,roofunder:9,roofline:56,trunk:41,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:371,front:42,rear:3,frontpan:16,rearpan:7,footwell:8,sillshell:9,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
  G.value=key;change();await wait();check(active.length===n,key+active.length);if(key==='nose'){$('face').click();check(Math.abs(az+pi/2)<1e-6,'front view')}
  }
+ G.value='valves';change();await wait();
+ $('range').value=100;draw();
+ const travel=k=>active.find(o=>o.key===k).shift[1];
+ check(travel('GAHeadR')===0&&travel('GAInsertIAR')<0&&travel('GAGuideIAR')>0,'valve withdrawal');
  G.value='crank';change();await wait();
  const pin=k=>active.find(o=>o.key===k).joint;
  for(const [deg,y] of [[90,-40.401],[180,-71],[360,0]]){
@@ -30,6 +34,9 @@ test = """<script>
  check(catalog.filter(o=>o.evidence==='cad/cabin/README.md').length===89,'cabin parts');
  check(partReference(catalog.find(o=>o.key==='GAPistonRF')).includes('assembly P/N'),'piston kit');
  check(partReference(catalog.find(o=>o.key==='GACaseL')).includes('unconfirmed'),'case number');
+ check(catalog.find(o=>o.key==='GAValveIAR').number==='039 109 601 G','inlet valve');
+ check(catalog.find(o=>o.key==='GAValveEAR').number==='039 109 611 L','exhaust valve');
+ check(partReference(catalog.find(o=>o.key==='GAInsertIAR')).includes('assembly P/N'),'seat reference');
  check(catalog.find(o=>o.key==='GACrank').number==='039 105 101 A','GA crank');
  check(catalog.filter(drivePart).length===210,'drivetrain');
  check(partReference(catalog.find(o=>o.key==='CVStarOutL')).includes('assembly P/N'),'joint parent');
@@ -88,14 +95,14 @@ test = """<script>
   check($('list').childElementCount===list.length,name+' list');
   check($('loading').hidden===(expected.length>0),name+' empty state');
  }
- $('reset').click();await wait();check(active.length===1136&&!category.value,'reset category');
+ $('reset').click();await wait();check(active.length===1192&&!category.value,'reset category');
  G.value='roofunder';change();await wait();check(el<0,'underside pose');
  category.value='image reference CAD';category.onchange();await wait();check(active.length===9&&active.every(o=>roofKeys.has(o.key)),'roof studies');
  G.value='trunk';change();await wait();category.value='image reference CAD';category.onchange();await wait();
  check(active.length===catalog.filter(o=>trunkKeys.has(o.key)&&o.category===category.value).length,'rear studies');$('filter').value='view';listing();check($('list').childElementCount===active.length,'rear list');
  $('list').firstChild.click();await wait();check($('meta').textContent.includes('image reference CAD')&&$('report').href.includes(pick.key),'evidence');
  $('filter').value='all';G.value='service';$('reset').click();await wait();
- $('query').value="411407075B";listing();check($('list').childElementCount===2,'search');$('list').firstChild.click();await wait();$('isolate').click();await wait();check(active.length===1,'isolate');$('back').click();await wait();check(active.length===1136,'return');
+ $('query').value="411407075B";listing();check($('list').childElementCount===2,'search');$('list').firstChild.click();await wait();$('isolate').click();await wait();check(active.length===1,'isolate');$('back').click();await wait();check(active.length===1192,'return');
  G.value='front';change();await wait();$('range').value=52;draw();check(gl.getError()===0,'gl error');
  document.querySelector('h1').textContent='PASSED · '+catalog.length
 })().catch(e=>document.querySelector('h1').textContent='FAILED '+e.message)

@@ -1,6 +1,6 @@
 # 1974 US 914-4  |  GA 2.0 engine
 
-[Open engine in 3D](https://tk0130.github.io/Open-914/#engine) · [Crank angle](https://tk0130.github.io/Open-914/#crank) · [Installed powertrain](https://tk0130.github.io/Open-914/#powertrain) · [FreeCAD](GA20.FCStd) · [STEP](GA20.step) · [112 occurrences](parts.json)
+[Open engine in 3D](https://tk0130.github.io/Open-914/#engine) · [Crank angle](https://tk0130.github.io/Open-914/#crank) · [Installed powertrain](https://tk0130.github.io/Open-914/#powertrain) · [FreeCAD](GA20.FCStd) · [STEP](GA20.step) · [168 occurrences](parts.json)
 
 **Image reference CAD.** This is a partial Type 4 engine for visual review. Its casting shapes, deck stack, port geometry and installation coordinates need measurement on an identified GA engine. Do not take machining, compression, bearing, cooling or assembly specifications from these files.
 
@@ -22,6 +22,29 @@ The [section](section.svg) comes from the closed wires cut at vehicle Z 216 mm t
 
 [![Right forward piston and barrel separated for inspection](piston.png)](https://tk0130.github.io/Open-914/#piston)
 
+## Valves and springs
+
+[Assembled right head](https://tk0130.github.io/Open-914/#valves) · [Cylinder side](https://tk0130.github.io/Open-914/#chambers) · [Intake](https://tk0130.github.io/Open-914/#intake) · [Exhaust](https://tk0130.github.io/Open-914/#exhaust) · [Keepers](https://tk0130.github.io/Open-914/#locks) · [14-piece STEP](ValvePair.step)
+
+[![Valve assembly and exploded parts](valves.png)](https://tk0130.github.io/Open-914/#valves)
+
+The engine contains four intake and four exhaust assemblies. Each has seven solids. Use **Explode** on a single valve to see its seat insert, guide, coil spring, retainer and two tapered keepers. The small STEP contains the two right forward assemblies in vehicle coordinates. The two sections below cut the right aft pair through the stem axes. [Measured model dimensions](valve-dimensions.json) are in mm.
+
+![Intake and exhaust valve sections through the actual solid models](valves.svg)
+
+| Feature | Evidence and application |
+|---|---|
+| Parts and applicability | Porsche USA [113-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) and [113-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=91) give the guide references, order of parts, four valves of each type, eight springs, eight concave retainers and sixteen keepers. Position 16 groups successive GA serial ranges. The 006 050 through 016 000 interval includes the 1974 study. |
+| 039 109 601 G intake | [Hoffmann Speedster](https://en.hoffmann-speedster.com/intake-valve-42mm-914-912e-2.0) lists 42 × 8 × 117. [AE V94551](https://www.kmotorshop.com/en/article-detail/view/62733/intake-valve-v94551-ae-039109601g-1424-032-3996) lists 41.9 × 8 × 116.8 with a 45° seat. The model uses the nominal dimensions. The [AA replacement photograph](https://aapistons.com/products/42mm-intake-valve-2-0l-porsche-914-912e) informs the margin, curved tulip and groove layout. |
+| 039 109 611 L exhaust | [Design911](https://www.design911.co.uk/p/exhaust-valve-porsche-914-20l_2/) gives 36 × 9 × 117 and 45°. The [SI replacement catalog](https://sivalves.com/wp-content/uploads/2024/04/SI-2024-Catalog-V1.pdf#page=49) documents a multi-groove 9 mm stem. The model represents the exterior only. |
+| Guides | [021 101 403 A replacement](https://www.coolairvw.co.uk/product/021101403a-8mm-inlet-valve-guide/) gives 12 OD and 58 length. [FVD 039 101 421](https://www.fvd.net/en/shop/valve-guide-outlet-039101421eq-039101421~p270395) lists a 55 mm envelope length. Exhaust body OD 13 is an estimate. The [later 039 101 403 image](https://sierramadrecollection.com/products/porsche-engine-valve-guide-914-912e-75-76-039-101-403) informs the lead and shoulder only. PET calls both selected rows first oversize. Confirm repair size, projection and guide fit separately. |
+| 021 109 623 E spring | [CSP replacement data](https://www.csp-shop.com/en/engine/valve-spring-109-623-021e-31828a.html) gives about 34.06 OD, 24.28 ID and a load reference at 39.6 height. The model uses that height for display. The wire section follows the diameter difference. The 5½ turns, end pitch and grind follow the approximate form in PET. No rate, fatigue, preload or coil-bind calculation. |
+| 021 109 641 B and 113 109 651 A | [CSP](https://www.csp-shop.com/en/engine/valve-spring-retainer-109-641-021b-24486a.html) gives a 24.1 mm pilot. The [JBugs keeper photo](https://www.jbugs.com/product/113109651A.html) shows the split and three ribs. Cone angle, rib radii and groove spacing are reconstructed. Keeper bores follow the two nominal stems. Verify the exhaust locks on an original 9 mm stem. |
+
+The [head photos](https://aapistons.com/products/aa-2-0l-porsche-914-912e-aircooled-cylinder-head-3-stud) guide the locations of the inboard intakes and outboard exhausts. Both heads now have stepped pockets, separate insert rings, guide drillings and four spring pads. The intake flange and passage centres moved toward the cylinder to retain a wall behind the spring seats. Valve axes remain parallel to the cylinder axes as a provisional simplification. The 45 and 39 mm insert ODs are estimates. Their catalog link identifies the parent head.
+
+The saved model leaves an intentional 0.113 mm separation at the 45° seat, 0.045 mm radial stem gap and 0.10 mm between keeper halves. These display gaps make the parts separable and do not specify service clearances. The **Crank** control only moves the lower assembly. Valve lift, cam timing, rocker geometry and piston clearance under lift are unverified. A useful next measurement is the valve axis relative to the head deck, with the stem tip, guide end and spring platform measured from the same datum.
+
 ## Design evidence
 
 | Source | Application and limits |
@@ -30,19 +53,19 @@ The [section](section.svg) comes from the closed wires cut at vehicle Z 216 mm t
 | Porsche US catalog [111-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=76), [112-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=82), [112-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=86), [113-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=88) and [198-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139) | Exploded views and [catalog lines](../../bom/1.jsonl) establish the split, bearing sequence, shell counts, 70/50 mm saddle families, five M12 × 1.5 × 25 bolts and upper/lower M10/M12 studs at 172.5/221.5 mm. Threads use clearance envelopes. P077-08 gives no verified case number. |
 | [Type 4 main and rod journals](https://rodpenroseracing.com.au/blog/technical-articles/case-crank-and-conrod-bearings-sizing-information), [914 workshop reference](https://www.scribd.com/document/968307588/Porsche-914-Owners-Workshop-Manual), [SCAT catalog](https://scatvw.com/wp-content/uploads/2016/06/10313-16scatvw_cat_vol48_ed3-80pg%2BCover.compressed.pdf#page=22) and [rod discussion](https://shoptalkforums.com/viewtopic.php?t=103841) | Nominal 60 mm mains, 40 mm nose, 50 mm crankpins, 131 mm centres and 24 mm pins. The crank webs, rod sections, bearing widths and axial stations are reconstructed. Rod and cap are a single solid. |
 | [BBT cylinder kit](https://shop.bbt4vw.com/catalogue/5-motor/2-motorblok/zuiger-en-cilindersets/zuiger-en-cilinderset-t4-914-2000cc-94-mm/), [AA replacement kit](https://aapistons.com/collections/aa-performance-products/products/vw-porsche-2-0-94mm-piston-cylinder-kit-914-type-4), [Type 4 case measurement](https://www.thesamba.com/vw/forum/viewtopic.php?p=9081119) | 100 mm case and 105 mm head barrel ODs. The 35.2 mm pin-to-crown height comes from a replacement flat-top kit. Dish, ring pack, fins and skirt are estimates. The provisional 124 mm pitch is from another Type 4 case. Verify on a GA. |
-| [AA 039 101 351 E head photographs](https://aapistons.com/products/aa-2-0l-porsche-914-912e-aircooled-cylinder-head-3-stud) | Both faces inform the rounded casting, three intake stud holes, paired chambers and rocker opening. The 42/36 mm valve sizes inform the projected pocket diameters only. Simplified intersecting passages, fins and plug holes need sections or a scan. |
+| [AA 039 101 351 E head photographs](https://aapistons.com/products/aa-2-0l-porsche-914-912e-aircooled-cylinder-head-3-stud) | Both faces inform the rounded casting, three intake stud holes, paired chambers and rocker opening. The head has paired insert recesses, guide bores and raised spring platforms. Simplified intersecting passages, fins and plug holes need sections or a scan. |
 | [914-4 flywheel comparison](https://www.ddk-online.com/phpBB2/viewtopic.php?p=101343&sid=7f14329485fe7097fa35757c170ae58b) and [clutch construction](../drive/clutch.py) | Provisional 130-tooth rim with straight facets. The pilot, friction and cover planes follow the existing gearbox and 215 mm clutch. Tooth form, balance, bolt circle and starter engagement need measurements. |
 
-The [25 register lines](../../BOM.html) include parent sets. The project uses 039 198 075 for the piston study and PCG 198 175 for the ring set. The US fitment split against 039 198 075 A remains unresolved. The rod and pin selections use the overlapping catalog range GA0 006 766 through GA0 016 000. Verify markings and serial number before applying those entries to a car.
+The [32 register lines](../../BOM.html) include parent sets. The project uses 039 198 075 for the piston study and PCG 198 175 for the ring set. The US fitment split against 039 198 075 A remains unresolved. The rod and pin selections use the overlapping catalog range GA0 006 766 through GA0 016 000. Verify markings and serial number before applying those entries to a car.
 
 ## Checks and open work
 
 The model places the main axis at Y 0, Z 216. The provisional crank midpoint is X 1558 and the bell face is X 1744. At outer dead centre the pin is 166.5 mm from the axis, the crown is at 201.7 and the barrel ends at 203.1. The 40 mm bank stagger, case width, barrel base at 110 mm, cover planes and 1.4 mm deck gap are layout assumptions. Reserve judgement on firewall clearance until the fan, shroud and engine support are in place.
 
-* [Static check](interference.json) covers all 364 overlapping bounding-box pairs involving the engine in the active master. No pair exceeded 0.001 mm³ common volume. [18 separations](dimensions.json) include 0.10 mm at the clutch lining, 0.08 mm at the pilot and 0.20 mm at the bell. These are intentional CAD gaps. No clamping loads or running fits are represented.
+* [Static check](interference.json) covers all 556 overlapping bounding-box pairs involving the engine in the active master. No pair exceeded 0.001 mm³ common volume. [18 separations](dimensions.json) include 0.10 mm at the clutch lining, 0.08 mm at the pilot and 0.20 mm at the bell. These are intentional CAD gaps. No clamping loads or running fits are represented.
 * [Motion samples](motion.json) check five solid pairs at nine angles on the forward right throw. The rod, crank, piston, case and barrel use the same slider-crank dimensions as the viewer. The bush and pin centres must coincide. This excludes continuous sweep, other throws, tolerances, oil films, flex, balance and valve timing.
 * [Mesh audit](checks.json) and [STEP audit](exchange.json) check reproduction of the model. The exchange audit compares both sets of trimmed boundaries and independently integrates volume and centroid where the initial STEP comparison exceeds tolerance.
-* The camshaft, valve gear, complete oil circuit, fasteners beyond the illustrated subset, cooling system, injection, exhaust, supports, internal transmission gears and EC engine remain open. Please contribute scaled photos of the case split and head faces, cylinder-base to deck measurements, crank journal station widths and bell-to-fan dimensions through [a fit report](../../CONTRIBUTING.md).
+* The camshaft, followers, pushrods, rockers, complete oil circuit, fasteners beyond the illustrated subset, cooling system, injection, exhaust, supports, internal transmission gears and EC engine remain open. Please contribute scaled photos of the case split and head faces, cylinder-base to deck measurements, crank journal station widths and bell-to-fan dimensions through [a fit report](../../CONTRIBUTING.md).
 
 ## Rebuild
 
@@ -51,9 +74,12 @@ From the root, use the [master environment](../master/README.md#rebuild-and-chec
 ```powershell
 & $fc cad/ga/assembly.py
 & $fc cad/ga/section.py
+& $fc cad/ga/pair.py
+& $fc cad/ga/valve_sections.py
+python cad/ga/valve_plate.py
 & $fc cad/ga/motion.py
 python cad/ga/drawing.py
-blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents
 python cad/ga/board.py
 ```
 

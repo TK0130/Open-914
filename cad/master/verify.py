@@ -77,7 +77,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 import gzip
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 1169
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 1225
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -165,7 +165,7 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 1136 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 1192 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", gzip.decompress((here / "Open914.step.gz").read_bytes()))
@@ -178,11 +178,11 @@ progress = read(root / "bom/progress.json")
 ga_folder=here.parent/"ga"
 ga=read(ga_folder/"parts.json")
 ga_checks=read(ga_folder/"checks.json")
-assert len(ga)==112 and set(ga)==set(ga_checks)=={r["key"] for r in parts if r["evidence"]=="cad/ga/README.md"}
+assert len(ga)==168 and set(ga)==set(ga_checks)=={r["key"] for r in parts if r["evidence"]=="cad/ga/README.md"}
 assert features(ga_folder/"GA20.FCStd")=={k:"Part::Feature" for k in ga}
 products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"GA20.step").read_bytes())
 assert products==[b"GA20"]+[(k+"  "+v[0]).encode() for k,v in ga.items()]
-assert len({v[1] for v in ga.values()})==25
+assert len({v[1] for v in ga.values()})==32
 for k,record in ga.items():
     entry=next(o for o in parts if o["key"]==k)
     assert entry["base"] and entry["category"]=="image reference CAD"
@@ -190,8 +190,20 @@ for k,record in ga.items():
     assert progress[record[1]]["path"]=="cad/ga/GA20.step" and k in progress[record[1]]["note"]
     q=ga_checks[k]
     assert q["closed"] and q["mesh_area_delta"]<.002 and q["volume_mm3"]>0
+pair_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"ValvePair.step").read_bytes())
+pair_members=[(k+"  "+v[0]).encode() for k,v in ga.items() if k.endswith("AR") and v[-1]=="GA valve gear"]
+assert len(pair_members)==14 and pair_products==[b"ValvePair"]+pair_members
+valve_dims=read(ga_folder/"valve-dimensions.json")
+assert len(valve_dims)==8 and len(ElementTree.parse(ga_folder/"valves.svg").findall(".//{*}title"))==30
+for tag,v in valve_dims.items():
+    assert (v["head"],v["stem"],v["guide_length"])==((42,8,58) if tag.startswith("I") else (36,9,55))
+    assert v["length"]==117 and abs(v["spring_od"]-34.06)<.01 and abs(v["spring_height"]-39.6)<.01
+    assert 0<v["guide_gap"]<.05 and 0<v["cone_gap"]<.12 and 0<v["groove_gap"]<.07
+    assert 0<v["keeper_taper_gap"]<.08 and v["split_gap"]==.1
+    for k in ("Valve","Guide","Insert","Spring","Retainer","Lock1","Lock2"):
+        assert ga["GA"+k+tag][-1]=="GA valve gear"
 ga_pairs=read(ga_folder/"interference.json")
-assert len(ga_pairs)==364 and all(0<=v<.001 for v in ga_pairs.values())
+assert len(ga_pairs)==556 and all(0<=v<.001 for v in ga_pairs.values())
 ga_gaps=read(ga_folder/"dimensions.json")
 assert len(ga_gaps)==18 and min(ga_gaps.values())>0
 for pair,gap in [("GAFlywheel Friction1",.1),("GAPilot InputEnd",.08),("GACaseR GearCase",.2)]:
@@ -201,7 +213,7 @@ assert ga_sizes["displacement_cc"]==1970.897
 for side in "LR":
     assert ga_sizes[side]["bore_mm"]==[94,94] and ga_sizes[side]["stroke_mm"]==71
     assert ga_sizes[side]["pitch_mm"]==124 and ga_gaps["GACover"+side+" GABail"+side]==.55
-assert len(ElementTree.parse(ga_folder/"section.svg").findall(".//{*}title"))==59
+assert len(ElementTree.parse(ga_folder/"section.svg").findall(".//{*}title"))==115
 samples=read(ga_folder/"motion.json")
 assert [r["crank_deg"] for r in samples]==list(range(0,361,45))
 assert all(r["max_overlap_mm3"]<.001 for r in samples)

@@ -62,6 +62,9 @@ const armPart=o=>o.group==='GA rockers';
 const oilPart=o=>['GA oil pump','GA oil filter','GA oil pressure','GA strainer','GA temperature sender'].includes(o.group);
 const gaMoving=o=>['GA crankshaft','GA piston group'].includes(o.group);
 const drivePart=o=>o.evidence==='cad/drive/README.md';
+const support=o=>o.key.startsWith('Mount')&&o.evidence==='cad/ga/README.md';
+const carrierViews=['carrier','isolators','bar','outermount','lowerwall','mountfit','wallfit'];
+const trialView=()=>['mountfit','wallfit'].includes(G.value);
 const gearbox=o=>['Transaxle','Gearbox outputs'].includes(o.group);
 const rearHub=o=>['Rear hubs','Rear wheel bearings'].includes(o.group);
 const driver=o=>o.group==='Seats'&&o.key.endsWith('L');
@@ -113,6 +116,7 @@ function cabinPrints(){
  print('BeltLamp',59,13,(ctx,label)=>label('FASTEN SEAT BELT',0,0,5.2));
  print('HazardInsert',19.6,19.6,(ctx,label)=>label('△',0,0,13));
 }
+const movingUnit=o=>gaPart(o)||airPart(o)||gearbox(o)||o.group==='Clutch';
 const views={
  service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
  powertrain:['Engine to rear hubs',o=>gaPart(o)||drivePart(o),'GA 2.0 with clutch, transmission case and rear axles. Mounts, internal transmission gearing and accessories remain open.'],
@@ -121,6 +125,13 @@ const views={
  crank:['Crank and pistons',gaMoving,'71 mm stroke, 131 mm rods and 24 mm pins. Move Crank to inspect the slider-crank motion. No continuous clearance or timing validation.'],
  piston:['Piston and barrel',o=>o.key==='GABarrelAR'||o.group==='GA piston group'&&o.key.endsWith('RF'),'94 mm cylinder and dished piston. Use Explode to see the pin, ring lands and rod shells.'],
  oil:['Oil service parts',oilPart,'Pump, filter, strainer, sender and both pressure valves. Static layout with the case hidden. Oil galleries and pickup are incomplete.'],
+ carrier:['Side-shift engine support',o=>support(o)&&o.key!=='MountWall','1973-on bar, rubber isolators, solid outer bases and trial pockets. Explode to inspect the mounting stacks.'],
+ bar:['Engine carrier bar',o=>o.key==='MountBar','The larger opening on the driver side provides a path for the shift linkage. Span and section sizes require measurement.'],
+ isolators:['Engine support plates',byGroup('Engine isolators'),'Separate the handed brackets, two bonded mounts, clamp nuts and four M8 case bolts.'],
+ outermount:['Right carrier pocket',o=>o.group==='Carrier ends'&&o.key.endsWith('R'),'The comparison pocket has 8.7 mm holes for the M8 screws. Original master bores are 7 mm.'],
+ lowerwall:['Lower firewall · trial',o=>o.key==='MountWall','Second tunnel step and pressed port seats from a repair panel. The panel remains on the original floor datum.'],
+ wallfit:['Fan clearance trial',o=>support(o)||airPart(o)||['GACaseL','GACaseR','C12','R01'].includes(o.key),'Slide the crankcase and fan aft to compare mount positions. Gap is axial at Y +110, Z 216 mm. Negative means penetration.'],
+ mountfit:['Drivetrain position trial',o=>support(o)||movingUnit(o)||o.group==='Half-shafts'||['C12','R01','R05','R02'].includes(o.key),'Slide the engine and transaxle aft. The support plates meet at full travel, but the CV joints lose alignment. Downloads include only the carrier study.'],
  cooling:['GA air cooling · study',airPart,'Trial assembly at the crank nose. It intersects the body. Explode to separate the two castings, impeller, flaps and tins.'],
  airfit:['Cooling on GA engine',o=>airPart(o)||gaPart(o),'Static trial on the 365-piece engine. Explode to lift off the cooling parts. Downloads contain the cooling study only.'],
  airspace:['Firewall conflict',o=>airPart(o)||['C03','C05','C12','R01'].includes(o.key),'The fan crosses the firewall and the housing reaches the tunnel. Explode to move the body panels forward for inspection. Downloads contain the cooling study only.'],
@@ -246,7 +257,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Curved skins','Stock roller','Seat scans','GA cooler'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -377,6 +388,10 @@ function draw(at=null){
  if(!ready||!active.length)return;
  let d=Math.min(2,window.devicePixelRatio||1),w=Math.floor(canvas.clientWidth*d),h=Math.floor(canvas.clientHeight*d);
  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+ if(trialView()&&!at){
+  const mm=+$('range').value,gap=(mm+carrierTravel.gap).toFixed(1);
+  $('trialReadout').textContent=mm+' mm · '+(G.value==='wallfit'?'Rim gap '+gap+' mm':'CV offset '+mm+' mm');
+ }
  if(at){beginPicking(w,h);if(hitValid)return readHit(at,w,h)}
  else{hitValid=false;clearHover()}
  gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
@@ -420,7 +435,10 @@ function draw(at=null){
  if(G.value==='jackpoint')shift[1]+=185;
  if(G.value==='hatch'||G.value==='hatchunder'||G.value==='rain')shift[2]-=645;
  if(G.value==='rearbumper'||G.value==='bumperback')shift[0]-=745;
- o.shift=shift.map(x=>x*(active.length>1?+$('range').value/100:0));
+ if(trialView()){
+  const mm=active.length>1?+$('range').value:0;
+  o.shift=[movingUnit(o)?mm:0,0,0];
+ }else o.shift=shift.map(x=>x*(active.length>1?+$('range').value/100:0));
  const [co,si,dy,dz]=o.joint;
  for(let i=0;i<3;i++){
  const u=rot[i],v=rot[i+3],w=rot[i+6],y=v*co+w*si,z=w*co-v*si;
@@ -467,6 +485,7 @@ function draw(at=null){
 
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
+ if(support(o))return o.key==='MountWall'?'lowerwall':'carrier';
  if(airPart(o))return 'cooling';
  if(o.group==='GA cooler')return 'cooler';
  if(o.base)return 'service';
@@ -491,10 +510,10 @@ async function show(){
  clearHover();hitValid=false;
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
- const bench=G.value==='cooler',air=airViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
- $('native').href=raw+(air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
- $('step').href=raw+(air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
- $('guide').href=base+(air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
+ const bench=G.value==='cooler',air=airViews.includes(G.value)||coolingGroups.includes(G.value),mount=carrierViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
+ $('native').href=raw+(mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
+ $('step').href=raw+(mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
+ $('guide').href=base+(mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
  active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
  $('report').href=gh+'/issues/new?'+new URLSearchParams({
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
@@ -506,6 +525,9 @@ async function show(){
  $('label').textContent=pick?pick.key+' · '+pick.name:'Select a component';
  $('meta').textContent=pick?[pick.category,pick.row,pick.number,pick.group,pick.size.join(' × ')+' mm'].filter(Boolean).join('   /   '):'Click the model or search the parts list.';
  $('isolate').disabled=!pick||solo;$('hide').disabled=!pick||solo||active.length<2;$('back').disabled=!solo;
+ $('sliderTitle').textContent=trialView()?'Move aft':'Explode';
+ $('trialReadout').hidden=!trialView()||solo;
+ $('range').max=trialView()?carrierTravel.dx:100;
  $('range').disabled=active.length<2;$('restore').disabled=!hidden.size;
  listing();
  try{
@@ -533,6 +555,11 @@ function change(){
  if(G.value==='dashboard')pose(1.66,.24);
  else if(G.value==='instruments')pose(1.58,.05);
  else if(G.value==='dashpanel')pose(1.55,.03);
+ else if(G.value==='mountfit')pose(-.46,-1.14);
+ else if(G.value==='wallfit')pose(.23,-.58);
+ else if(G.value==='lowerwall')pose(1.24,.37);
+ else if(G.value==='outermount')pose(-.78,.81);
+ else if(carrierViews.includes(G.value))pose(-1.31,.34);
  else if(G.value==='airspace')pose(.18,.28);
  else if(G.value==='tin')pose(-.56,1.04);
  else if(G.value==='flaps'||G.value==='thermostat')pose(-.42,.39);

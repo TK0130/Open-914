@@ -29,6 +29,8 @@ Coordinates are mm in the master frame. X increases aft, Y points toward the pas
 
 ## Gearbox and clutch
 
+The separate [rear mounting study](../ga/README.md#rear-transmission-mounts) revises the fork direction and spacing. Use [the trial cover](https://tk0130.github.io/Open-914/#fork) for review of the mounting slots. The installed TailCase still has the earlier outboard-facing slots.
+
 [Case](https://tk0130.github.io/Open-914/#transaxle) · [Output flanges and carrier](https://tk0130.github.io/Open-914/#diff) · [Clutch stack](https://tk0130.github.io/Open-914/#clutch)
 
 ![Bell housing, rear cover and exploded castings](case.png)

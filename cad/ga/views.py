@@ -96,3 +96,14 @@ shot('GAplatePair',mounts,(-.69,-.35,.49),1200,806)
 shot('GAmount',left,(-.55,-.92,.46),1000,968,
      {k:np.asarray(meta[k][3])*.58 for k in left})
 shot('GAwall',['MountWall'],(1,-.3,.47),2040,770)
+
+rear=json.loads(Path('cad/ga/transmission.json').read_text())
+meta.update(rear)
+right=[k for k in rear if k.endswith('R')]
+bond=[k for k in right if k.startswith(('HangShell','HangTube','HangRubber'))]
+shot('GAtransmount',list(rear),(1,-.34,-.44),2080,895)
+shot('GAtransfork',['ForkCover'],(-.79,-.48,.74),1290,975)
+shot('GAtranscore',bond,(.36,-1,-1.55),1170,860)
+shot('GAtransend',right,(-.47,-1,.45),1170,900)
+shot('GAtranssplit',right,(-.48,-1,.37),1880,1880,
+     {k:np.array(rear[k][3])*.72 for k in right})

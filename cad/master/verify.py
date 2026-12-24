@@ -313,6 +313,48 @@ for entry,payload in zip(rows,payloads):
     n=entry["count"]
     assert len(stream)==n*6+entry["faces"]*(12 if entry["wide"] else 6)
     assert max(memoryview(stream)[n*6:].cast("I" if entry["wide"] else "H"))<n
+rear_set=read(ga_folder/'transmission.json')
+assert len(rear_set)==32 and not set(rear_set).intersection(set(active)|set(cooler)|set(air)|set(carrier))
+assert features(ga_folder/'Transmission.FCStd')=={k:'Part::Feature' for k in rear_set}
+products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Transmission.step').read_bytes())
+assert products==[b'Transmission']+[(k+'  '+v[0]).encode() for k,v in rear_set.items()]
+pairs=read(ga_folder/'transmission-fit.json')
+assert len(pairs)==94 and all(0<=v<.001 for v in pairs.values())
+audit=read(ga_folder/'transmission-exchange.json')['Transmission-ForkCover']
+assert audit['boundary_mm']<.001 and audit['adaptive_delta_mm3']<.1 and audit['centroid_delta_mm']<.001
+space=read(ga_folder/'transmission-space.json')
+assert space['retained']==len(active)-1 and space['replaced']=='TailCase'
+assert space['shift_x']==travel['dx']
+for side,y in [('L',-197),('R',197)]:
+    a=space['axes'][side]
+    assert a['through']==[2264,y] and a['flange']==[[2221,y],[2307,y]]
+    assert a['output_x']==a['cv_x']==1940 and a['shifted_x']==1940+travel['dx']
+for name in ('body','gearbox','current_fork','current_mounts','aft_mounts'):
+    assert not space[name]['overlap_mm3']
+assert space['aft_fork']['overlap_mm3']['ForkCover R05']>3000
+assert space['current_floor_mm3']==0 and space['aft_floor_mm3']>2800
+assert space['current_land_mm2']>space['aft_land_mm2']>0
+contact=read(ga_folder/'transmission-contact.json')
+assert len(contact)==travel['dx']+1 and contact.index(0)==37
+assert all(a>=b>=0 for a,b in zip(contact,contact[1:]))
+assert all(contact[int(p['shift'])]==p['contact_mm2'] for p in space['right_washer'])
+assert len(ElementTree.parse(ga_folder/'transmission.svg').findall('.//{*}title'))==16
+js=(root/'viewer/transmission.js').read_text(encoding='utf8').splitlines()
+rows=json.loads(js[0].removeprefix('catalog.push(...').removesuffix(');'))
+payloads=json.loads(js[1].removeprefix('chunks.push(...').removesuffix(');'))
+assert json.loads(js[2].removeprefix('const forkContact=').removesuffix(';'))==contact
+assert len(rows)==len(payloads)==len(rear_set) and [o['key'] for o in rows]==list(rear_set)
+assert len({o['row'] for o in rows})==11
+for entry,payload in zip(rows,payloads):
+    k=entry['key']
+    assert not entry['base'] and entry['category']=='image reference CAD'
+    assert [entry[n] for n in ('name','row','color','offset','group')]==rear_set[k]
+    record=progress[entry['row']]
+    assert k in record['note'] and 'cad/ga/Transmission.step' in (record['path']+record['note'])
+    stream=zlib.decompress(base64.b64decode(payload,validate=True))
+    n=entry['count']
+    assert len(stream)==n*6+entry['faces']*(12 if entry['wide'] else 6)
+    assert max(memoryview(stream)[n*6:].cast('I' if entry['wide'] else 'H'))<n
 ga_pairs=read(ga_folder/"interference.json")
 assert len(ga_pairs)==1340 and all(0<=v<.001 for v in ga_pairs.values())
 ga_gaps=read(ga_folder/"dimensions.json")
@@ -715,4 +757,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

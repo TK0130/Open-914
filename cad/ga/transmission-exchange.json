@@ -1,0 +1,15 @@
+{
+  "Transmission-ForkCover": {
+    "faces": 233,
+    "edges": [
+      727,
+      723
+    ],
+    "boundary_mm": 7.720945375587509e-07,
+    "face_probes": 48,
+    "volume_delta_mm3": 27.601730251684785,
+    "centroid_delta_mm": 5.086478753352695e-08,
+    "volume_mm3": 1441689.5629296817,
+    "adaptive_delta_mm3": 0.00039418088272213936
+  }
+}

@@ -6,7 +6,7 @@ here=Path(__file__).resolve().parent
 root=here.parents[1]
 sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
-catalog={r['id']:r['number'] for f in ("1","8") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
+catalog={r['id']:r['number'] for f in ("1","3","8") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
 def publish(title):
     data=json.loads((here/(title+'.json')).read_text())
     rows=[];chunks=[]
@@ -30,6 +30,9 @@ def publish(title):
                          size=span.round(1).tolist(),lo=low.tolist(),span=span.tolist(),faces=len(f),count=len(v),wide=wide))
     def compact(v):return json.dumps(v,separators=(',',':'))
     script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
+    if title=='transmission':
+        contact=json.loads((here/'transmission-contact.json').read_text())
+        script+='const forkContact='+compact(contact)+';\n'
     if title=='carrier':
         trial=json.loads((here/'carrier-space.json').read_text())
         rim=next(p for p in trial['probes'] if p['y']==110)
@@ -40,3 +43,4 @@ if __name__=='__main__':
     publish('cooler')
     publish('cooling')
     publish('carrier')
+    publish('transmission')

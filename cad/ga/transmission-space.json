@@ -1,0 +1,132 @@
+{
+  "shift_x": 123.0,
+  "right_washer": [
+    {
+      "shift": 0,
+      "contact_mm2": 437.445,
+      "gap_mm": 0.0
+    },
+    {
+      "shift": 5,
+      "contact_mm2": 369.445,
+      "gap_mm": 0.0
+    },
+    {
+      "shift": 10,
+      "contact_mm2": 315.781,
+      "gap_mm": 0.0
+    },
+    {
+      "shift": 15,
+      "contact_mm2": 281.655,
+      "gap_mm": 0.0
+    },
+    {
+      "shift": 20,
+      "contact_mm2": 213.089,
+      "gap_mm": 0.0
+    },
+    {
+      "shift": 25,
+      "contact_mm2": 132.125,
+      "gap_mm": 0.0
+    },
+    {
+      "shift": 30,
+      "contact_mm2": 56.337,
+      "gap_mm": 0.0
+    },
+    {
+      "shift": 35,
+      "contact_mm2": 5.729,
+      "gap_mm": 0.0
+    },
+    {
+      "shift": 40,
+      "contact_mm2": 0,
+      "gap_mm": 2.846
+    },
+    {
+      "shift": 45,
+      "contact_mm2": 0,
+      "gap_mm": 7.55
+    },
+    {
+      "shift": 123.0,
+      "contact_mm2": 0,
+      "gap_mm": 84.732
+    }
+  ],
+  "axes": {
+    "L": {
+      "through": [
+        2264.0,
+        -197.0
+      ],
+      "flange": [
+        [
+          2221.0,
+          -197.0
+        ],
+        [
+          2307.0,
+          -197.0
+        ]
+      ],
+      "output_x": 1940.0,
+      "cv_x": 1940.0,
+      "shifted_x": 2063.0
+    },
+    "R": {
+      "through": [
+        2264.0,
+        197.0
+      ],
+      "flange": [
+        [
+          2221.0,
+          197.0
+        ],
+        [
+          2307.0,
+          197.0
+        ]
+      ],
+      "output_x": 1940.0,
+      "cv_x": 1940.0,
+      "shifted_x": 2063.0
+    }
+  },
+  "replaced": "TailCase",
+  "retained": 1388,
+  "body": {
+    "candidates": 11,
+    "overlap_mm3": {}
+  },
+  "gearbox": {
+    "candidates": 0,
+    "overlap_mm3": {}
+  },
+  "current_fork": {
+    "candidates": 0,
+    "overlap_mm3": {}
+  },
+  "current_mounts": {
+    "candidates": 27,
+    "overlap_mm3": {}
+  },
+  "current_land_mm2": 11572.386,
+  "current_floor_mm3": 0,
+  "aft_fork": {
+    "candidates": 1,
+    "overlap_mm3": {
+      "ForkCover R05": 3081.33819
+    }
+  },
+  "aft_mounts": {
+    "candidates": 8,
+    "overlap_mm3": {}
+  },
+  "aft_land_mm2": 9647.458,
+  "aft_floor_mm3": 2867.09338
+}

@@ -5,6 +5,16 @@ def section(x,w,h,r,z):
     return moved(spun(rect(w,h,r,0),V(1,1,1),120),V(x,0,z))
 def body(rows):
     return Part.makeLoft([section(*row) for row in rows],True,True)
+tailfix=[(-49,130),(49,130),(82,71),(82,-27),(43,-90),(-43,-90),(-82,-27),(-82,71)]
+def rear_cover(additions):
+    thru=[axle(230,u,v,4.4,170) for u,v in tailfix]
+    tail=body([(275.75,185,263,69,21),(284,185,263,69,21),(289,162,234,62,19),
+               (335,155,212,60,13),(370,128,167,55,10),(384,98,129,44,5)])
+    for u,v in tailfix:additions.append(axle(276,u,v,10.5,26))
+    tail=joined(tail,additions+[axle(356,0,16,34,38),axle(333,32,-48,18,47)])
+    tail=trim(tail,thru+[body([(270,148,212,58,18),(327,139,194,53,13),
+                    (361,112,143,49,8),(374,74,96,35,6)])])
+    return tail
 def gearbox():
     def put(k,n,row,q,c,d):drivetrain(k,n,row,q,c,d)
     # Radiused bell with an open pilot recess, cast mouth, starter boss and webs.
@@ -35,7 +45,6 @@ def gearbox():
         u,v=97*cos(a),97*sin(a)
         fix.append((u,v))
         ribs.append(cyl(u,-84,v,11,42,Y))
-    tailfix=[(-49,130),(49,130),(82,71),(82,-27),(43,-90),(-43,-90),(-82,-27),(-82,71)]
     for u,v in tailfix:ribs.append(axle(205,u,v,10.4,33))
     # Drill the casting after intersecting webs are united.
     case=joined(case,ribs)
@@ -65,8 +74,6 @@ def gearbox():
     rim=trim(rim,thru+shaft_bores+[axle(230,0,66,30,18),axle(230,0,0,40,17)]+
              [axle(230,u,z,8,61) for u,z in [(-49,-22),(-55,5),(-52,32)]])
     put('GearPlate','Intermediate bearing carrier','P181-36',rim,turned,105*X)
-    tail=body([(275.75,185,263,69,21),(284,185,263,69,21),(289,162,234,62,19),
-               (335,155,212,60,13),(370,128,167,55,10),(384,98,129,44,5)])
     additions=[]
     for s in [-1,1]:
         # Hollow forked mounting ears, with an open-ended bolt slot on each pad.
@@ -75,10 +82,7 @@ def gearbox():
         arm=arm.cut(yz(318,[(s*85,65),(s*123,70),(s*170,82),(s*167,68),(s*85,15)],5,54))
         arm=arm.cut(cyl(338,s*191,51,9,73)).cut(box(329,191 if s>0 else -226,51,18,35,73))
         additions.append(arm)
-    for u,v in tailfix:additions.append(axle(276,u,v,10.5,26))
-    tail=joined(tail,additions+[axle(356,0,16,34,38),axle(333,32,-48,18,47)])
-    tail=trim(tail,thru+[body([(270,148,212,58,18),(327,139,194,53,13),
-                    (361,112,143,49,8),(374,74,96,35,6)])])
+    tail=rear_cover(additions)
     put('TailCase','Rear cover with forked transmission supports','P184-07',tail,cast,217*X)
     # External side-shift console on the left, with projecting selector ball.
     cup=card(-151,167,-45,109,116,44,52).cut(card(-153,167,-45,98,105,39,45))

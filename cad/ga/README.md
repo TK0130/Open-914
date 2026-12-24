@@ -162,6 +162,41 @@ The [solid comparisons and seven probes](carrier-space.json) use 457 moving part
 
 **Most useful measurements** — On a level, identified side-shift car, record the carrier through-bolt centers relative to the rear axle, the bar-to-case offset and the bell face to differential axis. Include the engine and gearbox codes, the loaded mount height, and a ruler across the two steps in the firewall. [Submit a fit report](../../CONTRIBUTING.md) before using these studies for fabrication or repair.
 
+## Rear transmission mounts
+
+[Assembly](https://tk0130.github.io/Open-914/#transmount) · [Right hanger](https://tk0130.github.io/Open-914/#transend) · [Bonded mount](https://tk0130.github.io/Open-914/#transcore) · [Fork casting](https://tk0130.github.io/Open-914/#fork) · [Contact trial](https://tk0130.github.io/Open-914/#tailfit) · [Trunk clearance](https://tk0130.github.io/Open-914/#tailfloor)
+
+[FreeCAD](Transmission.FCStd) · [STEP](Transmission.step) · [32 occurrences](transmission.json) · [Contact by millimeter](transmission-contact.json) · [Vehicle check](transmission-space.json)
+
+**Image reference CAD.** This study replaces the existing TailCase only in the rear support views. The installed master and the earlier engine support trial keep the old cover. The fork position sets the hanger position in this study. A clean fit here cannot independently locate the powertrain on an original body.
+
+![Rear cover, trunk reinforcement, bonded insert and mounting hardware](transmission.png)
+
+### What sets the geometry
+
+* [US PET 302-05, pages 183–185](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=183) shows the paired mounts, upper base, dished lower washer and bolt head washer. Each side uses one M12 × 1.5 × 125 bolt from below and two M8 × 20 screws from above. The model follows the four-cylinder mount 914 375 025 00. It uses the first catalog choice at positions 38 and 42. Check the actual markings before ordering. Threads, lock inserts and rubber compression are omitted.
+* The [factory manual gearbox section, page 75](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=75) and [late side-shift photos, page 6](https://356-5speed.com/wp-content/uploads/2018/07/wevo-356-5-speed-manual_180426.pdf#page=6) show slots opening toward the engine. The original CAD opens them outboard. In the [same 1130 × 835 crop used for the differential](../drive/README.md#datums-and-evidence), the output axis is near (434, 410) and the fork marks are near (978, 108) and (979, 707). A 94 mm reference across 158 pixels gives about 324 mm aft. Correcting for the horizontal and vertical crop scales (0.764 and 0.844 source pixels per crop pixel) gives about 394 mm between mounts. This is an early gearbox drawing and the 94 mm reference is an assumption. The trial uses X 2264 and Y ±197, compared with X 2278 and Y ±191 on the previous model. The 13.6 slot width, 48 pad height, webs and radii remain provisional.
+* [AASE](https://www.aasesales.com/products/noloc-s54-u64-691250) and [CIP1](https://www2.cip1.com/p-914-375-025-00/) show the flattened ends, rolled rim, sleeve and four rubber reliefs. In the AASE view the two holes span roughly 400 pixels against a projected center bore of about 60 pixels. An assumed 12.6 mm bore gives a pitch in the mid-80s. The model uses 86 mm, a 42 mm sleeve and an estimated internal bond. The three colored details on each side belong to one catalog mount. [WEVO](https://www.wevo.com/Products/ChassisProducts/WevoChassisProducts-914SSTransMounts.htm) distinguishes the hanging 914 design from the 911 substitute.
+* [PET 801-10, item 10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=293) and [rear mounting photographs on the stripped shell](https://ollies914.blogspot.com/2014/01/and-onto-rotisserie-finally.html) show the transverse reinforcement and paired projections below the pressed floor. The steel rotisserie in the foreground is excluded. The channel and pockets are trial details tracked under R02, 914 507 015 10. No independent Porsche number is established for them. The 952 mm span, 2 and 3 mm sheet, access holes, fold radii, open ends and weld lands need confirmation. The rear lip ends at X 2336 to clear the bend on the modeled floor. The first trial at X 2346 overlapped R02 by about 3,014 mm³.
+
+### What the fit check establishes
+
+![Right hanger section and contact area over the first 45 millimeters](transmission.svg)
+
+The [solid check](transmission-fit.json) found no overlap over 0.001 mm³ among 94 candidate pairs. The [exchange audit](transmission-exchange.json) checks the cover separately because standard volume integration differed by 27.60 mm³ after STEP export. Adaptive integration reduced that difference to 0.0004 mm³. The [vehicle test](transmission_check.py) removes the previous cover, retains the other 1,388 installed shapes and checks the new parts at both endpoints. It does not qualify the rest of the car.
+
+| Modeled check | Aligned with axle | Moved aft to engine carrier |
+|---|---:|---:|
+| Output X relative to CV center | 0 mm | +123 mm |
+| Right fork contact on bolt head washer | 437.4 mm² | 0 mm² |
+| Minimum gap between that washer and the cover | 0 mm | 84.7 mm |
+| Revised cover overlap with heat shield R05 | 0 mm³ | 3,081 mm³ |
+| Channel overlap with R02 if the channel also moves | 0 mm³ | 2,867 mm³ |
+
+The viewer keeps the hangers fixed. Its first zero contact sample is at +37 mm. The last row is a separate check of moving the entire reinforcement with the gearbox. Neither test supports translating the entire drivetrain by 123 mm. Contact area measures the CAD faces at each whole millimeter, without deformation or load. It cannot establish safe travel.
+
+**Measurements needed.** With the car supported safely, record both rear M8 hole pairs relative to the rear wheel centerline and to the forward engine bar bolts, including the vertical step. Measure each slot center from the output axis and record both mounting pad heights and the compressed stack. Include an overhead photo with a scale, model year, transmission stamping and measurement uncertainty. These dimensions can distinguish body location error from gearbox or engine length error.
+
 ## Design evidence
 
 | Source | Application and limits |
@@ -201,6 +236,8 @@ python cad/ga/oil_plate.py
 & $fc cad/ga/cooling.py
 python cad/fitments/exchange.py Cooling
 & $fc cad/ga/carrier.py
+& $fc cad/ga/transmission.py
+python cad/fitments/exchange.py Transmission
 & $fc cad/ga/carrier_sections.py
 & $fc cad/ga/axis_check.py
 python cad/ga/pushrod_plate.py
@@ -208,7 +245,7 @@ python cad/ga/pushrod_plate.py
 python cad/ga/valve_plate.py
 & $fc cad/ga/motion.py
 python cad/ga/drawing.py
-blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface GAair GAfanSplit GAimpeller GAairFlaps GAstat GAtins GAcarrier GAend GAendOpen GAplatePair GAmount GAwall
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface GAair GAfanSplit GAimpeller GAairFlaps GAstat GAtins GAcarrier GAend GAendOpen GAplatePair GAmount GAwall GAtransmount GAtransfork GAtranscore GAtransend GAtranssplit
 python cad/ga/board.py
 ```
 
@@ -217,6 +254,9 @@ After the master export, rebuild the two pose checks, carrier sections and detac
 ```powershell
 & $fc cad/ga/carrier_check.py
 python cad/ga/carrier_plate.py
+& $fc cad/ga/transmission_check.py
+& $fc cad/ga/transmission_sections.py
+python cad/ga/transmission_plate.py
 python cad/ga/cooler_web.py
 ```
 

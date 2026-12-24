@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1740 1300" width="1740" height="1300">
+<rect width="1740" height="1300" fill="#f6f8f7"/>
+<rect width="1740" height="135" fill="#112d38"/>
+<text font-family="Segoe UI,Arial,sans-serif" x="49" y="43" fill="#9de1d7" font-size="22" font-weight="600" text-anchor="start">OPEN 914     /     1974 US     /     GEARBOX SUPPORT     /     RIGHT SIDE</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="47" y="103" fill="white" font-size="46" font-weight="700" text-anchor="start">Rear hanger and fork contact</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="55" y="204" fill="#166e75" font-size="31" font-weight="700" text-anchor="start">Section through the bolt axes</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="55" y="247" fill="#15303d" font-size="23" font-weight="500" text-anchor="start">Y +197 mm     /     Front to the left</text>
+<path d="M506.9,733.2L592.44,733.2L592.44,780.72L552.84,780.72L552.84,838.8L592.44,838.8L592.44,881.04L552.84,881.04L552.84,939.12L592.44,939.12L592.44,986.64L506.9,986.64L506.9,733.2Z" stroke="#15303d" stroke-width="1.65" fill="#c37a52" fill-rule="evenodd"><title>ForkCover</title></path>
+<path d="M220.46,588.0L191.16,588.0L191.16,574.8L220.46,574.8L220.46,588.0ZM291.85,588.0L267.46,588.0L267.46,574.8L325.8,574.8L326.68,574.95L327.46,575.39L328.05,576.07L328.38,576.9L328.44,577.44L328.44,653.14L328.29,654.15L328.04,654.76L326.45,657.73L325.59,659.02L324.49,660.12L323.19,660.99L321.75,661.58L320.22,661.88L319.5,661.92L319.46,661.92L311.63,661.92L310.08,661.77L308.59,661.31L307.21,660.58L306.01,659.59L305.03,658.38L304.3,657.01L304.27,656.94L301.94,651.11L301.55,649.71L301.45,648.27L301.67,646.83L301.83,646.29L304.38,639.01L304.66,637.77L304.68,637.26L304.68,600.4L304.53,598.85L304.07,597.36L303.34,595.99L302.35,594.79L300.83,593.61L292.51,588.62L291.85,588.0ZM674.54,588.0L650.15,588.0L649.49,588.62L641.17,593.61L639.92,594.54L638.87,595.7L638.07,597.03L637.55,598.5L637.32,600.4L637.32,637.26L637.47,638.52L637.62,639.01L640.17,646.29L640.5,647.7L640.53,649.15L640.25,650.57L640.06,651.11L637.73,656.94L637.01,658.32L636.04,659.54L634.84,660.54L633.48,661.29L631.99,661.75L630.45,661.92L630.37,661.92L622.54,661.92L620.99,661.77L619.5,661.31L618.12,660.58L616.92,659.59L615.94,658.38L615.56,657.76L615.55,657.73L613.96,654.76L613.62,653.79L613.56,653.14L613.56,577.44L613.71,576.56L614.15,575.78L614.83,575.19L615.66,574.86L616.2,574.8L674.54,574.8L674.54,588.0ZM750.84,588.0L721.54,588.0L721.54,574.8L750.84,574.8L750.84,588.0Z" stroke="#15303d" stroke-width="1.65" fill="#43484b" fill-rule="evenodd"><title>HangShellR</title></path>
+<path d="M436.05,453.36L436.75,453.51L437.32,453.94L437.66,454.56L437.74,455.05L437.74,517.22L437.74,673.43L437.58,674.13L437.16,674.7L436.53,675.05L436.05,675.12L406.69,675.12L405.99,674.97L405.42,674.54L405.07,673.92L405.0,673.43L405.0,455.05L405.15,454.35L405.58,453.78L406.2,453.43L406.69,453.36L436.05,453.36ZM504.26,673.43L504.26,455.05L504.42,454.35L504.84,453.78L505.47,453.43L505.95,453.36L535.31,453.36L536.01,453.51L536.58,453.94L536.93,454.56L537.0,455.05L537.0,673.43L536.85,674.13L536.42,674.7L535.8,675.05L535.31,675.12L505.95,675.12L505.25,674.97L504.68,674.54L504.34,673.92L504.26,673.43Z" stroke="#15303d" stroke-width="1.65" fill="#c3caca" fill-rule="evenodd"><title>HangTubeR</title></path>
+<path d="M597.93,554.03L613.56,580.08L613.56,648.72L606.11,637.55L605.2,636.46L604.08,635.59L602.8,634.98L601.41,634.66L599.99,634.64L598.6,634.93L597.89,635.2L545.6,658.97L544.61,659.25L544.18,659.28L537.0,659.28L537.0,474.48L541.93,474.48L542.9,474.63L543.77,475.08L544.26,475.51L544.28,475.53L575.17,509.85L576.52,511.58L577.56,513.36L597.54,553.32L597.93,554.03ZM400.07,474.48L405.0,474.48L405.0,659.28L397.82,659.28L396.81,659.13L396.4,658.97L344.11,635.2L342.76,634.76L341.35,634.61L339.93,634.77L338.59,635.23L337.37,635.97L336.34,636.94L335.89,637.55L328.44,648.72L328.44,580.08L344.07,554.03L344.46,553.32L364.44,513.36L365.56,511.46L366.83,509.85L397.72,475.53L398.48,474.91L399.4,474.55L399.73,474.5L400.07,474.48Z" stroke="#15303d" stroke-width="1.65" fill="#404b58" fill-rule="evenodd"><title>HangRubberR</title></path>
+<path d="M435.1,675.12L435.77,675.27L436.32,675.7L436.63,676.31L436.68,676.7L436.68,732.14L436.53,732.69L436.12,733.07L435.65,733.2L435.62,733.2L315.5,733.2L314.58,733.05L313.75,732.61L313.1,731.92L312.71,731.07L312.6,730.3L312.6,720.16L312.75,719.19L313.2,718.31L313.88,717.61L314.76,717.15L315.38,717.01L350.48,712.63L352.19,712.26L353.81,711.6L355.3,710.66L356.6,709.48L357.4,708.5L379.66,677.33L380.52,676.39L381.57,675.69L382.77,675.26L383.96,675.12L435.1,675.12ZM505.32,732.14L505.32,676.7L505.47,676.03L505.9,675.48L506.51,675.17L506.9,675.12L558.04,675.12L559.3,675.27L560.49,675.72L561.54,676.44L562.34,677.33L584.6,708.5L585.74,709.83L587.1,710.95L588.63,711.81L590.28,712.39L591.52,712.63L626.62,717.01L627.57,717.28L628.38,717.83L628.99,718.6L629.34,719.52L629.4,720.16L629.4,730.3L629.25,731.22L628.81,732.05L628.12,732.7L627.27,733.09L626.5,733.2L506.38,733.2L505.83,733.05L505.45,732.64L505.35,732.4L505.32,732.14Z" stroke="#15303d" stroke-width="1.65" fill="#b9a16c" fill-rule="evenodd"><title>HangCupR</title></path>
+<path d="M435.36,437.52L435.97,437.67L436.45,438.09L436.67,438.68L436.68,438.84L436.68,452.3L436.53,452.85L436.12,453.23L435.65,453.36L435.62,453.36L393.56,453.36L392.17,453.21L390.3,452.46L383.88,448.61L383.88,430.48L393.11,436.63L394.24,437.21L396.04,437.52L435.36,437.52ZM505.32,452.3L505.32,438.84L505.47,438.23L505.89,437.75L506.48,437.53L506.64,437.52L545.96,437.52L547.22,437.37L548.89,436.63L569.46,422.92L570.79,422.22L572.23,421.8L573.5,421.68L573.56,421.68L621.74,421.68L622.58,421.83L623.31,422.27L623.84,422.93L624.1,423.74L624.12,424.06L624.12,434.88L623.97,435.76L623.53,436.54L622.85,437.13L622.02,437.46L621.48,437.52L578.06,437.52L576.8,437.67L575.35,438.27L551.7,452.46L550.44,453.04L548.44,453.36L506.38,453.36L505.83,453.21L505.45,452.8L505.35,452.56L505.32,452.3Z" stroke="#15303d" stroke-width="1.65" fill="#b9a16c" fill-rule="evenodd"><title>HangBaseR</title></path>
+<path d="M528.92,367.45L528.92,433.67L518.15,437.52L503.21,437.52L503.21,363.6L518.15,363.6L528.92,367.45ZM423.85,437.52L413.08,433.67L413.08,367.45L423.85,363.6L438.79,363.6L438.79,437.52L423.85,437.52Z" stroke="#15303d" stroke-width="1.65" fill="#666b6c" fill-rule="evenodd"><title>HangNutR</title></path>
+<path d="M550.2,986.64L550.2,1002.48L505.06,1002.48L505.06,986.64L550.2,986.64ZM436.94,1002.48L391.8,1002.48L391.8,986.64L436.94,986.64L436.94,1002.48Z" stroke="#15303d" stroke-width="1.65" fill="#3a9b9d" fill-rule="evenodd"><title>HangWasherR</title></path>
+<path d="M528.92,1002.48L528.92,1037.12L517.15,1042.08L424.85,1042.08L413.08,1037.12L413.08,1002.48L439.32,1002.48L439.32,346.44L443.28,342.48L498.72,342.48L502.68,346.44L502.68,1002.48L528.92,1002.48Z" stroke="#15303d" stroke-width="1.65" fill="#b9a16c" fill-rule="evenodd"><title>HangBoltR</title></path>
+<path d="M275.53,530.98L283.59,535.93L283.59,558.96L265.08,558.96L265.08,660.6L261.12,664.56L226.8,664.56L222.84,660.6L222.84,558.96L204.33,558.96L204.33,535.93L212.39,530.98L275.53,530.98Z" stroke="#15303d" stroke-width="1.65" fill="#b9a16c" fill-rule="evenodd"><title>HangFrontScrewR</title></path>
+<path d="M286.2,588.0L286.2,596.45L266.14,596.45L266.14,588.0L286.2,588.0ZM221.78,596.45L201.72,596.45L201.72,590.11L201.72,588.0L221.78,588.0L221.78,596.45Z" stroke="#15303d" stroke-width="1.65" fill="#a2a9aa" fill-rule="evenodd"><title>HangFrontRingR</title></path>
+<path d="M283.59,600.29L283.59,634.84L276.22,638.69L265.61,638.69L265.61,596.45L276.22,596.45L283.59,600.29ZM211.7,638.69L204.33,634.84L204.33,600.29L211.7,596.45L222.31,596.45L222.31,638.69L211.7,638.69Z" stroke="#15303d" stroke-width="1.65" fill="#b9a16c" fill-rule="evenodd"><title>HangFrontLockR</title></path>
+<path d="M729.61,530.98L737.67,535.93L737.67,558.96L719.16,558.96L719.16,660.6L715.2,664.56L680.88,664.56L676.92,660.6L676.92,558.96L658.41,558.96L658.41,535.93L666.47,530.98L729.61,530.98Z" stroke="#15303d" stroke-width="1.65" fill="#b9a16c" fill-rule="evenodd"><title>HangBackScrewR</title></path>
+<path d="M740.28,588.0L740.28,596.45L720.22,596.45L720.22,588.0L740.28,588.0ZM675.86,596.45L655.8,596.45L655.8,590.11L655.8,588.0L675.86,588.0L675.86,596.45Z" stroke="#15303d" stroke-width="1.65" fill="#a2a9aa" fill-rule="evenodd"><title>HangBackRingR</title></path>
+<path d="M737.67,600.29L737.67,634.84L730.3,638.69L719.69,638.69L719.69,596.45L730.3,596.45L737.67,600.29ZM665.78,638.69L658.41,634.84L658.41,600.29L665.78,596.45L676.39,596.45L676.39,638.69L665.78,638.69Z" stroke="#15303d" stroke-width="1.65" fill="#b9a16c" fill-rule="evenodd"><title>HangBackLockR</title></path>
+<path d="M180.6,574.8L180.6,558.96L220.2,558.96L220.2,574.8L180.6,574.8ZM761.4,574.8L721.8,574.8L721.8,558.96L761.4,558.96L761.4,574.8ZM307.32,574.8L267.72,574.8L267.72,558.96L307.32,558.96L307.32,574.8ZM674.28,574.8L634.68,574.8L634.68,558.96L674.28,558.96L674.28,574.8Z" stroke="#15303d" stroke-width="1.65" fill="#69979d" fill-rule="evenodd"><title>HangSaddleR</title></path>
+<path d="M471.0,322 L471.0,1071" stroke="#166e75" stroke-width="2" stroke-dasharray="17 6 3 6"/>
+<path d="M243.96,685.68 L243.96,294.96" stroke="#166e75" stroke-width="2" stroke-dasharray="17 6 3 6"/>
+<path d="M243.96,294.96 L243.96,331.92" stroke="#a4462e" stroke-width="2" />
+<path d="M243.96,305.52 L318.96000000000004,305.52" stroke="#a4462e" stroke-width="2" />
+<path d="M237.96,311.52 L249.96,299.52" stroke="#a4462e" stroke-width="2" />
+<path d="M698.04,685.68 L698.04,294.96" stroke="#166e75" stroke-width="2" stroke-dasharray="17 6 3 6"/>
+<path d="M698.04,294.96 L698.04,331.92" stroke="#a4462e" stroke-width="2" />
+<path d="M698.04,305.52 L623.04,305.52" stroke="#a4462e" stroke-width="2" />
+<path d="M692.04,311.52 L704.04,299.52" stroke="#a4462e" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="471.0" y="312.52" fill="#a4462e" font-size="24" font-weight="650" text-anchor="middle">86 mm pitch</text>
+<path d="M130,1002.48 L412.92,1002.48" stroke="#a4462e" stroke-width="2" />
+<path d="M123,1009.48 L137,995.48" stroke="#a4462e" stroke-width="2" />
+<path d="M130,342.48 L412.92,342.48" stroke="#a4462e" stroke-width="2" />
+<path d="M123,349.48 L137,335.48" stroke="#a4462e" stroke-width="2" />
+<path d="M130,1002.48 L130,342.48" stroke="#a4462e" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="117" y="683.12" fill="#a4462e" font-size="25" font-weight="650" text-anchor="end">125</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="631" y="865.2" fill="#a4462e" font-size="23" font-weight="650" text-anchor="start">Fork</text>
+<path d="M592.44,870.48 L619,870.48" stroke="#a4462e" stroke-width="2" />
+<path d="M550.2,994.56 L619,994.56" stroke="#166e75" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="631" y="1002.56" fill="#166e75" font-size="23" font-weight="650" text-anchor="start">Washer</text>
+<path d="M860,178 L860,1085" stroke="#b1c6ca" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="922" y="204" fill="#166e75" font-size="31" font-weight="700" text-anchor="start">Right washer contact area</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="922" y="247" fill="#15303d" font-size="23" font-weight="500" text-anchor="start">Fixed bolt     /     Gearbox moving aft</text>
+<path d="M1010,765 L1595,765" stroke="#cadae0" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="987" y="772" fill="#15303d" font-size="23" font-weight="500" text-anchor="end">0</text>
+<path d="M1010,665 L1595,665" stroke="#cadae0" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="987" y="672" fill="#15303d" font-size="23" font-weight="500" text-anchor="end">100</text>
+<path d="M1010,565 L1595,565" stroke="#cadae0" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="987" y="572" fill="#15303d" font-size="23" font-weight="500" text-anchor="end">200</text>
+<path d="M1010,465 L1595,465" stroke="#cadae0" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="987" y="472" fill="#15303d" font-size="23" font-weight="500" text-anchor="end">300</text>
+<path d="M1010,365 L1595,365" stroke="#cadae0" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="987" y="372" fill="#15303d" font-size="23" font-weight="500" text-anchor="end">400</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="964" y="316" fill="#166e75" font-size="23" font-weight="600" text-anchor="start">mm²</text>
+<path d="M1010,765 L1010,775" stroke="#15303d" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="1010" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="middle">0</text>
+<path d="M1075,765 L1075,775" stroke="#15303d" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="1075" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="middle">5</text>
+<path d="M1140,765 L1140,775" stroke="#15303d" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="1140" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="middle">10</text>
+<path d="M1205,765 L1205,775" stroke="#15303d" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="1205" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="middle">15</text>
+<path d="M1270,765 L1270,775" stroke="#15303d" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="1270" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="middle">20</text>
+<path d="M1335,765 L1335,775" stroke="#15303d" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="1335" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="middle">25</text>
+<path d="M1400,765 L1400,775" stroke="#15303d" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="1400" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="middle">30</text>
+<path d="M1465,765 L1465,775" stroke="#15303d" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="1465" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="middle">35</text>
+<path d="M1530,765 L1530,775" stroke="#15303d" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="1530" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="middle">40</text>
+<path d="M1595,765 L1595,775" stroke="#15303d" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="1595" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="middle">45</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="1626" y="808" fill="#15303d" font-size="22" font-weight="500" text-anchor="start">mm</text>
+<polygon points="1010,765 1010,327.555 1023,341.155 1036,354.755 1049,368.355 1062,381.955 1075,395.555 1088,409.155 1101,422.755 1114,436.355 1127,445.438 1140,449.219 1153,452.28 1166,457.292 1179,464.206 1192,472.956 1205,483.345 1218,495.113 1231,508.038 1244,521.926 1257,536.604 1270,551.911 1283,567.699 1296,583.826 1309,600.153 1322,616.548 1335,632.875 1348,649.002 1361,664.79 1374,680.097 1387,694.775 1400,708.663 1413,721.588 1426,733.356 1439,743.745 1452,752.492 1465,759.271 1478,763.645 1491,765 1504,765 1517,765 1530,765 1543,765 1556,765 1569,765 1582,765 1595,765 1595,765" fill="#d6ece7"/>
+<polyline points="1010,327.555 1023,341.155 1036,354.755 1049,368.355 1062,381.955 1075,395.555 1088,409.155 1101,422.755 1114,436.355 1127,445.438 1140,449.219 1153,452.28 1166,457.292 1179,464.206 1192,472.956 1205,483.345 1218,495.113 1231,508.038 1244,521.926 1257,536.604 1270,551.911 1283,567.699 1296,583.826 1309,600.153 1322,616.548 1335,632.875 1348,649.002 1361,664.79 1374,680.097 1387,694.775 1400,708.663 1413,721.588 1426,733.356 1439,743.745 1452,752.492 1465,759.271 1478,763.645 1491,765 1504,765 1517,765 1530,765 1543,765 1556,765 1569,765 1582,765 1595,765" fill="none" stroke="#166e75" stroke-width="5"/>
+<path d="M1491,524 L1491,765" stroke="#a4462e" stroke-width="2" stroke-dasharray="8 5"/>
+<text font-family="Segoe UI,Arial,sans-serif" x="1478" y="502" fill="#a4462e" font-size="25" font-weight="700" text-anchor="end">37 mm</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="1478" y="539" fill="#a4462e" font-size="23" font-weight="500" text-anchor="end">First zero sample</text>
+<circle cx="1010" cy="327.555" r="7" fill="#a4462e"/>
+<circle cx="1270" cy="551.911" r="7" fill="#a4462e"/>
+<circle cx="1491" cy="765" r="7" fill="#a4462e"/>
+<text font-family="Segoe UI,Arial,sans-serif" x="923" y="891" fill="#166e75" font-size="27" font-weight="700" text-anchor="start">At rest     /     437.4 mm²</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="923" y="950" fill="#a4462e" font-size="27" font-weight="700" text-anchor="start">At +123 mm     /     84.7 mm clear of washer</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="923" y="1014" fill="#15303d" font-size="23" font-weight="500" text-anchor="start">Area comes from the two contacting CAD faces.</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="923" y="1052" fill="#15303d" font-size="23" font-weight="500" text-anchor="start">It does not establish load capacity or safe travel.</text>
+<path d="M50,1114 L1690,1114" stroke="#b1c6ca" stroke-width="2" />
+<text font-family="Segoe UI,Arial,sans-serif" x="50" y="1174" fill="#166e75" font-size="27" font-weight="650" text-anchor="start">PET 302-05     /     M12 × 1.5 × 125 through bolt     /     Two M8 × 20 flange screws per mount</text>
+<text font-family="Segoe UI,Arial,sans-serif" x="50" y="1238" fill="#15303d" font-size="24" font-weight="500" text-anchor="start">Image reference CAD     /     Verify mount spacing, stack height and gearbox position on a 1974 car.</text>
+</svg>

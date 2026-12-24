@@ -822,7 +822,7 @@
   "P294-49": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "R02 Rear luggage floor to side walls. R03 partition remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+    "note": "R02 Rear luggage floor to side walls. R03 partition remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. HangSaddleL / HangSaddleR / HangChannel. See cad/ga/Transmission.step for the trial floor reinforcement, tracked under the floor assembly."
   },
   "P297-05": {
     "state": "Study",
@@ -1257,7 +1257,7 @@
   "P184-07": {
     "state": "Study",
     "path": "cad/drive/Drivetrain.step",
-    "note": "TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+    "note": "TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits. ForkCover. See cad/ga/Transmission.step for the alternate forward-opening fork."
   },
   "P194-30": {
     "state": "Study",
@@ -2123,5 +2123,50 @@
     "state": "Study",
     "path": "cad/rear.step",
     "note": "MountSeatR. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores."
+  },
+  "P185-08": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangBaseL / HangBaseR. Upper stop plate with edge relief. Image reference study. Verify original dimensions and installation."
+  },
+  "P185-11": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangShellL / HangTubeL / HangRubberL / HangShellR / HangTubeR / HangRubberR. Rolled rim and mounting flange. Image reference study. Three components per bonded assembly."
+  },
+  "P185-12": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangCupL / HangCupR. Dished lower seat. Image reference study. Verify original dimensions and installation."
+  },
+  "P185-14": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangBoltL / HangBoltR. M12 x 1.5 x 125 through bolt. Image reference study. Item 38, alternate P185-16 not counted twice."
+  },
+  "P185-18": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangWasherL / HangWasherR. Washer under through bolt head. Image reference study. Verify original dimensions and installation."
+  },
+  "P185-19": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangNutL / HangNutR. M12 x 1.5 lock nut. Image reference study. Verify original dimensions and installation."
+  },
+  "P185-21": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangFrontScrewL / HangBackScrewL / HangFrontScrewR / HangBackScrewR. Front M8 x 20 flange screw. Image reference study. Verify original dimensions and installation."
+  },
+  "P185-23": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangFrontRingL / HangBackRingL / HangFrontRingR / HangBackRingR. Front 8.4 flange washer. Image reference study. Item 42, alternate P185-25 not counted twice."
+  },
+  "P185-27": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangFrontLockL / HangBackLockL / HangFrontLockR / HangBackLockR. Front Flange lock nut. Image reference study. Verify original dimensions and installation."
   }
 }

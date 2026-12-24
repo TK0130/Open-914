@@ -1,6 +1,6 @@
 # 1974 US 914-4  |  GA 2.0 engine
 
-[Open engine in 3D](https://tk0130.github.io/Open-914/#engine) · [Crank angle](https://tk0130.github.io/Open-914/#crank) · [Installed powertrain](https://tk0130.github.io/Open-914/#powertrain) · [FreeCAD](GA20.FCStd) · [STEP](GA20.step) · [294 occurrences](parts.json)
+[Open engine in 3D](https://tk0130.github.io/Open-914/#engine) · [Crank angle](https://tk0130.github.io/Open-914/#crank) · [Installed powertrain](https://tk0130.github.io/Open-914/#powertrain) · [FreeCAD](GA20.FCStd) · [STEP](GA20.step) · [365 occurrences](parts.json)
 
 **Image reference CAD.** This is a partial Type 4 engine for visual review. Its casting shapes, deck stack, port geometry and installation coordinates need measurement on an identified GA engine. Do not take machining, compression, bearing, cooling or assembly specifications from these files.
 
@@ -70,6 +70,37 @@ The [axis check](axis_check.py) reads the spherical faces of both rod ends and b
 
 **Changes to the castings.** The study places the cam axis 98 mm below the crank and adds a gear recess. Each angled tube passage follows a separate rod from its shared lobe station to its bank's staggered rocker socket. The lower exhaust passages and pads move between the tubes. Raised shaft supports, local gasket reliefs and 16 mm deeper covers with matching bails provide room for the arms. These changes solve fit in this model. Please verify the cam centre distance, head port positions, cover depth and gasket profile on an original GA before designing mating parts.
 
+## Oil service components
+
+[Case underside](https://tk0130.github.io/Open-914/#oilfit) · [Oil service set](https://tk0130.github.io/Open-914/#oil) · [Pump](https://tk0130.github.io/Open-914/#oilpump) · [Gears](https://tk0130.github.io/Open-914/#pumppair) · [Filter](https://tk0130.github.io/Open-914/#oilfilter) · [Strainer](https://tk0130.github.io/Open-914/#strainer) · [Sender](https://tk0130.github.io/Open-914/#sender) · [Pressure valves](https://tk0130.github.io/Open-914/#pressure) · [71-piece STEP](Lubrication.step)
+
+[![Oil pump, filter, sump and pressure control components](oil.png)](https://tk0130.github.io/Open-914/#oilfit)
+
+The oil service set adds 71 installed solids across 40 catalog rows. Positions, fastener seats, threads, cover depths, sump pads and bores are reconstructed. Several pieces share a parent number. The model omits the pickup tube and its retaining hardware, internal galleries, filter media and bypass valve. The sender wire, cable clips and oil pressure switch remain open. **The model does not establish a functioning oil circuit, service clearances or sealing pressure.**
+
+| Reference | Application and uncertainty |
+|---|---|
+| Porsche US catalog [111-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=76) and [114-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=95) | Pump, filter, valve and strainer order. Four M8 × 32 mounting studs, four internal M6 nuts, two M8 × 35 filter studs and two M6 × 10 cover screws. The 1.8/2.0 M8 strainer cap entry P096-25 has no confirmed number. The catalog's numbered 1.7 cap does not establish the GA number. |
+| [Original Type 4 pump teardown](https://www.thesamba.com/vw/forum/viewtopic.php?t=699156), [casting](https://www.thesamba.com/vw/gallery/pix/1774369.jpg), [inside face](https://www.thesamba.com/vw/gallery/pix/1774366.jpg) and [idler](https://www.thesamba.com/vw/gallery/pix/1774378.jpg) | Two lobes on the outer casting, idler pin, four nuts, cover recesses, drive tang and nine teeth. The 24 mm gear width and the example's 0.550 inch pin and 0.552 inch bore anchor the model. The 25 mm centres and rounded flanks are estimates. The 0.0254 mm radial difference reflects that example alone. |
+| [Mahle OC 28](https://www.ws-autoteile.com/en/i72832/mahle-oelfilter-oc28) | Replacement reference for 021 115 351 A. The model uses 93.2 mm maximum OD, 96 mm overall height, 62 mm seal ID and a nominal 3/4 inch interface without the 16 TPI thread. The photograph informs the rolled edge, grip band, eight inlet ports and black shell. The console shape and oil passages are provisional. |
+| [Type 4 strainer](https://www.coolairvw.co.uk/product/021115175-oil-strainer/) | The 28.2 mm pickup bore, raised collar, tapered gauze and slotted rim follow the part listing. The gauze is a thin continuous shell. Lid ribs, diameter and depth are inferred. Both paper gaskets and the separate C12 × 18 seals are modeled. |
+| [Original sender and cover photos](https://www.ratwell.com/technical/VDOGauges.html) | The dashboard includes a temperature gauge, so this build uses the 039 101 267 plate with angled boss, M14 sender, gasket and 039 101 275 wind cover. Pocket shape, sender projection, terminal and cable opening need measurements. Confirm which gauge and cover the car has. |
+| [Main piston dimensions](https://volkswagen.steingruppe.de/detail/index/sArticle/128841), [control spring](https://www.coolairvw.co.uk/product/021115421b-type4-oil-pressure-relief-spring/) and [secondary plug location](https://www.thesamba.com/vw/forum/viewtopic.php?start=0&t=610140) | Primary 16 × 24 mm piston and 15 mm spring envelope. The B spring is a study choice. The catalog lists another revision. The M22 and M16 plugs, copper rings and secondary spring follow plate 114-00 for the selected early GA range. The smaller piston, installed lengths and both spring rates require verification. |
+
+![Pump cross section and sampled separation](pump.svg)
+
+The [saved-solid check](oil_check.py) measures the filter, pin, bore, strainer neck, piston, terminal clearance and cam tang. It also rotates the two gears in opposite directions in 2° increments over a 40° tooth pitch. [All 21 samples](oil-dimensions.json) have a positive gap. The gears cannot drive each other at the illustrated phase. Establish the real tooth form and centres before studying operation.
+
+## Oil cooler
+
+[Open cooler in 3D](https://tk0130.github.io/Open-914/#cooler) · [FreeCAD](Cooler.FCStd) · [STEP](Cooler.step) · [24 pieces](cooler.json) · [Internal checks](cooler-fit.json)
+
+![Standalone oil cooler and stepped seals](cooler.png)
+
+This separate study follows the Porsche [114-10 drawing](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=101), the [Cool Air replacement images](https://www.coolairvw.co.uk/product/021117021b-type4-oil-cooler/), the [AKS DASIS 046013N listing](https://www.autodoc.parts/car-parts/oem/021117021b) and [10 mm seal reference](https://www.bughaus.com/Oil_Cooler_Seals_-_021117151A.htm). It uses a 130 × 75 × 85 mm core, nine flattened passages, eight folded fin sheets, two header plates, a formed shroud, two sealing strips and two oil seals. The core dimensions come from a replacement listing. Fin spacing, header shape and mounting pattern are estimates. The flattened passages are solid envelopes. Only the two catalog rows for the cooler and seals are counted.
+
+**Placement remains unresolved.** The [air flap discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/93504-pics-how-cooling-flaps-work.html) supports a passenger-side location. For a [trial placement](cooler-space.json), the seals meet the current fan face with the ports facing aft. The rectangular core envelope intersects C05 and R01. At Y 145, Z 216 the model gives 72.4 mm between C05 and the forward right cylinder fin, less than the assumed 75 mm stack. This is a conflict between provisional models. The cooler remains in local coordinates outside the installed master. Please measure the fan face relative to the bell, the port heights, three mounting stud centres and clearance to the firewall on an original car.
+
 ## Design evidence
 
 | Source | Application and limits |
@@ -81,13 +112,13 @@ The [axis check](axis_check.py) reads the spherical faces of both rod ends and b
 | [AA 039 101 351 E head photographs](https://aapistons.com/products/aa-2-0l-porsche-914-912e-aircooled-cylinder-head-3-stud) | Both faces inform the rounded casting, three intake stud holes, paired chambers and rocker opening. The head has paired insert recesses, guide bores and raised spring platforms. Simplified intersecting passages, fins and plug holes need sections or a scan. |
 | [914-4 flywheel comparison](https://www.ddk-online.com/phpBB2/viewtopic.php?p=101343&sid=7f14329485fe7097fa35757c170ae58b) and [clutch construction](../drive/clutch.py) | Provisional 130-tooth rim with straight facets. The pilot, friction and cover planes follow the existing gearbox and 215 mm clutch. Tooth form, balance, bolt circle and starter engagement need measurements. |
 
-The [54 register lines](../../BOM.html) include parent sets. The project uses 039 198 075 for the piston study and PCG 198 175 for the ring set. The US fitment split against 039 198 075 A remains unresolved. The rod and pin selections use the overlapping catalog range GA0 006 766 through GA0 016 000. Verify markings and serial number before applying those entries to a car.
+The [94 installed register lines](../../BOM.html) include parent sets. The project uses 039 198 075 for the piston study and PCG 198 175 for the ring set. The US fitment split against 039 198 075 A remains unresolved. The rod and pin selections use the overlapping catalog range GA0 006 766 through GA0 016 000. Verify markings and serial number before applying those entries to a car.
 
 ## Checks and open work
 
 The model places the main axis at Y 0, Z 216. The provisional crank midpoint is X 1558 and the bell face is X 1744. At outer dead centre the pin is 166.5 mm from the axis, the crown is at 201.7 and the barrel ends at 203.1. The 40 mm bank stagger, case width, barrel base at 110 mm, cover planes and 1.4 mm deck gap are layout assumptions. Reserve judgement on firewall clearance until the fan, shroud and engine support are in place.
 
-* [Static check](interference.json) covers all 1,096 overlapping bounding-box pairs involving the engine in the active master. No pair exceeded 0.001 mm³ common volume. [18 separations](dimensions.json) include 0.10 mm at the clutch lining, 0.08 mm at the pilot and 0.20 mm at the bell. These are intentional CAD gaps. No clamping loads or running fits are represented.
+* [Static check](interference.json) covers all 1,340 overlapping bounding-box pairs involving the engine in the active master. No pair exceeded 0.001 mm³ common volume. [18 separations](dimensions.json) include 0.10 mm at the clutch lining, 0.08 mm at the pilot and 0.20 mm at the bell. These are intentional CAD gaps. No clamping loads or running fits are represented.
 * [Motion samples](motion.json) check five solid pairs at nine angles on the forward right throw. The rod, crank, piston, case and barrel use the same slider-crank dimensions as the viewer. The bush and pin centres must coincide. This excludes continuous sweep, other throws, tolerances, oil films, flex, balance and valve timing.
 * [Mesh audit](checks.json) and [STEP audit](exchange.json) check reproduction of the model. The exchange audit compares both sets of trimmed boundaries and independently integrates volume and centroid where the initial STEP comparison exceeds tolerance.
 * On the four intake rocker sockets, the CAD kernel reports different integrals across the seam of the same spherical cap. The [socket audit](socket_mass.py) reads the sphere and circular trim independently in each file, integrates the remaining faces with a disk over the opening and subtracts the exact cap volume and first moment. It also checks the result against the native solid's original integral. The report preserves the raw discrepancies alongside the corrected values. These are export checks only.
@@ -102,14 +133,19 @@ From the root, use the [master environment](../master/README.md#rebuild-and-chec
 & $fc cad/ga/section.py
 & $fc cad/ga/pair.py
 & $fc cad/ga/valve_drive.py
+& $fc cad/ga/oil_export.py
+& $fc cad/ga/oil_check.py
+python cad/ga/oil_plate.py
+& $fc cad/ga/cooler.py
+python cad/ga/cooler_web.py
 & $fc cad/ga/axis_check.py
 python cad/ga/pushrod_plate.py
 & $fc cad/ga/valve_sections.py
 python cad/ga/valve_plate.py
 & $fc cad/ga/motion.py
 python cad/ga/drawing.py
-blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface
 python cad/ga/board.py
 ```
 
-After the master export, run `& $fc cad/ga/check.py` and then `python cad/fitments/exchange.py GA20 ValveDrive Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.
+After the master export, run `& $fc cad/ga/check.py` and `& $fc cad/ga/cooler_space.py`, then `python cad/fitments/exchange.py GA20 ValveDrive Lubrication Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.

@@ -1,6 +1,10 @@
 """Split engine case. Model the mains from the same stations as the crank."""
 from common import *
 from timing import axes,tunnel,cam_z
+from pump import pump_pad
+from pressure import pressure_pad
+from filtration import filter_pad
+from sump import sump_pad
 
 def crankcase():
     # Front fan end, deep sump, cast centre seam and flywheel end shield.
@@ -43,6 +47,10 @@ def crankcase():
         drills.append(axle(146,154*cos(a*pi/180),154*sin(a*pi/180),5.6,46))
     for x in [-135,-85,-40,98,135]:
         drills.append(bore(x,-20,97,3.55,40))
+    for pattern in (pump_pad,sump_pad,pressure_pad,filter_pad):
+        pads,holes=pattern()
+        q=q.fuse(tuple(pads))
+        drills.extend(holes)
     q=q.cut(tuple(drills))
     for side,s in [('R',1),('L',-1)]:
         part=q.common(box(-210,0 if s==1 else -190,-185,430,190,370))

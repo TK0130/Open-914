@@ -6,7 +6,7 @@ $('repo').href=base;$('bom').href=base+'/bom/README.md';$('guide').href=base+'/c
 for(const [id,ext] of [['native','FCStd'],['step','step.gz']])$(id).href='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/master/Open914.'+ext;
 // The repository stores the lossless gzip. Hand normal clicks a plain STEP.
 $('step').onclick=async e=>{
- if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ if(!e.currentTarget.href.endsWith('.gz')||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
  e.preventDefault();
  const link=e.currentTarget,caption=link.textContent;
  if(link.getAttribute('aria-busy')==='true')return;
@@ -51,11 +51,12 @@ const axlePart=o=>['Front suspension','Steering rack','Steering column'].include
 const frontHub=o=>o.group==='Front brakes'||o.group==='Front bearings';
 const cornerBrake=o=>o.group==='Front calipers and shields'&&o.key.endsWith('L');
 const plate=o=>/^(Splash|ShieldBolt|ShieldLock)/.test(o.key);
-const gaPart=o=>o.evidence==='cad/ga/README.md';
+const gaPart=o=>o.evidence==='cad/ga/README.md'&&o.base;
 const valvePart=o=>o.group==='GA valve gear';
 const camPart=o=>o.group==='GA camshaft';
 const pushPart=o=>o.group==='GA pushrods';
 const armPart=o=>o.group==='GA rockers';
+const oilPart=o=>['GA oil pump','GA oil filter','GA oil pressure','GA strainer','GA temperature sender'].includes(o.group);
 const gaMoving=o=>['GA crankshaft','GA piston group'].includes(o.group);
 const drivePart=o=>o.evidence==='cad/drive/README.md';
 const gearbox=o=>['Transaxle','Gearbox outputs'].includes(o.group);
@@ -116,6 +117,15 @@ const views={
  gacase:['Split crankcase',o=>o.group==='GA crankcase','Explode the two castings to see the bearing webs, cylinder registers and cam tunnel.'],
  crank:['Crank and pistons',gaMoving,'71 mm stroke, 131 mm rods and 24 mm pins. Move Crank to inspect the slider-crank motion. No continuous clearance or timing validation.'],
  piston:['Piston and barrel',o=>o.key==='GABarrelAR'||o.group==='GA piston group'&&o.key.endsWith('RF'),'94 mm cylinder and dished piston. Use Explode to see the pin, ring lands and rod shells.'],
+ oil:['Oil service parts',oilPart,'Pump, filter, strainer, sender and both pressure valves. Static layout with the case hidden. Oil galleries and pickup are incomplete.'],
+ cooler:['Oil cooler · bench',o=>o.group==='GA cooler','Detached cooler. The trial position crosses the firewall. Explode for the fin sheets, shroud, plates and oil seals. Downloads here contain the cooler only.'],
+ oilfit:['Crankcase underside',o=>oilPart(o)||o.group==='GA crankcase','Inspect the service openings and pressure valves. Explode to move the oil components away from the case.'],
+ oilpump:['Oil pump',o=>o.group==='GA oil pump','Inner cover and four M6 fasteners face the cam. Explode to expose the drive tang and idler. Tooth form and centres are estimated.'],
+ pumppair:['Oil pump gears',o=>/^GAPump(Drive|Pin|Idler)$/.test(o.key),'Nine teeth per gear and 24 mm faces. Static study. No running mesh, wear or pressure calculation.'],
+ oilfilter:['Oil filter and console',o=>o.group==='GA oil filter','OC 28 replacement envelope. Explode to inspect the baseplate, seal and two-stud flange. Filter media omitted.'],
+ strainer:['Strainer and drain',o=>o.group==='GA strainer','Explode to see both gaskets, the pickup collar, the formed lid and the separate drain plug. Gauze shown as a thin skin.'],
+ sender:['Temperature sender',o=>o.group==='GA temperature sender','Two-bolt sender plate, angled probe, spade contact and wind cover. The cable and its support clips are omitted.'],
+ pressure:['Oil pressure valves',o=>o.group==='GA oil pressure','Slotted primary plug and twelve-point secondary plug. Spring geometry shows a trial installed length only.'],
  timing:['Cam to valves',o=>camPart(o)||pushPart(o)||armPart(o)||valvePart(o),'Static inspection pose with the castings removed. The lobe shapes and angles are provisional. No valve timing is implied.'],
  camshaft:['Camshaft and bearings',camPart,'Four lobes, six split bearing halves, riveted wheel and crank pinion. Explode to inspect the oil grooves.'],
  camgears:['Cam drive gears',o=>/^GA(CamGear|CamFast|TimingPinion)/.test(o.key),'Approximate 56 and 28 tooth pair. Tooth form, backlash, grade and indexing need measurement.'],
@@ -225,7 +235,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Curved skins','Stock roller','Seat scans'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Curved skins','Stock roller','Seat scans','GA cooler'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -377,6 +387,14 @@ function draw(at=null){
  }else if(valvePart(o)&&['engine','powertrain','gabank','service'].includes(G.value)){
   shift[0]=0;shift[1]=(o.key.endsWith('R')?1:-1)*395;shift[2]=0;
  }
+ if(G.value==='oilfit'&&o.group==='GA crankcase')shift.fill(0);
+ if(G.value==='oilpump'||G.value==='pumppair'){
+  shift[0]=(shift[0]+158)*.75;
+  if(o.key==='GAPumpIdler')shift[2]=-22;
+ }
+ if(G.value==='oilfilter')shift[1]-=100;
+ if(G.value==='sender'||G.value==='strainer')shift[2]+=60;
+ if(G.value==='pressure'&&o.key.startsWith('GAOilRelief'))shift[1]+=64;
  if(G.value==='rockerfit'){
   shift[0]=shift[2]=0;
   shift[1]=armPart(o)?-118:0;
@@ -436,6 +454,7 @@ function draw(at=null){
 
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
+ if(o.group==='GA cooler')return 'cooler';
  if(o.base)return 'service';
  if(o.key==='Fullseat')return 'seat';if(o.key==='SeatFoam')return 'foam';
  if(o.group==='Curved skins')return 'skins';if(o.key==='StockRoller')return 'roller';
@@ -458,6 +477,10 @@ async function show(){
  clearHover();hitValid=false;
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
+ const bench=G.value==='cooler',raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
+ $('native').href=raw+(bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
+ $('step').href=raw+(bench?'ga/Cooler.step':'master/Open914.step.gz');
+ $('guide').href=base+(bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
  active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
  $('report').href=gh+'/issues/new?'+new URLSearchParams({
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
@@ -496,6 +519,14 @@ function change(){
  if(G.value==='dashboard')pose(1.66,.24);
  else if(G.value==='instruments')pose(1.58,.05);
  else if(G.value==='dashpanel')pose(1.55,.03);
+ else if(G.value==='cooler')pose(1.13,.93);
+ else if(G.value==='oil'||G.value==='oilfit')pose(-2.19,-.72);
+ else if(G.value==='oilpump')pose(1.02,.33);
+ else if(G.value==='pumppair')pose(1.05,.36);
+ else if(G.value==='oilfilter')pose(-1.86,.58);
+ else if(G.value==='strainer')pose(-.32,.45);
+ else if(G.value==='sender')pose(-.49,-.87);
+ else if(G.value==='pressure')pose(-.79,-.57);
  else if(G.value==='timing')pose(-.98,.48);
  else if(G.value==='camshaft')pose(-.45,.36);
  else if(G.value==='camgears')pose(-1.24,.12);
@@ -603,7 +634,7 @@ let drag=null,hoverRequest=0;
 const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
- const parent=/^GA(Piston|Ring|Insert|CamGear|CamFast)/.test(o.key)||(drivePart(o)&&/^(CV(Star|Cage|Ball|Race|Band|Cap|Boot)|HalfShaft|RB|Clutch|Friction|Diaphragm|InputEnd|DiffFastener)/.test(o.key))||(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
+ const parent=o.row==='P102-03'||/^GA(Piston|Ring|Insert|CamGear|CamFast|PumpTie|PumpPin|FilterBase|FilterSeal|SumpRim|SumpScreen|SumpNeck|TempTerminal)/.test(o.key)||(drivePart(o)&&/^(CV(Star|Cage|Ball|Race|Band|Cap|Boot)|HalfShaft|RB|Clutch|Friction|Diaphragm|InputEnd|DiffFastener)/.test(o.key))||(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

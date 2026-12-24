@@ -12,6 +12,19 @@
     "volume_mm3": 1091034.0078253336,
     "adaptive_delta_mm3": 2.0884908735752106e-07
   },
+  "GA20-GAFilterCan": {
+    "faces": 165,
+    "edges": [
+      420,
+      420
+    ],
+    "boundary_mm": 1.292654371614876e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.1865923844416102,
+    "centroid_delta_mm": 3.6272497943690414e-09,
+    "volume_mm3": 28959.050842060577,
+    "adaptive_delta_mm3": 8.875169442035258e-06
+  },
   "GA20-GALeverIAL": {
     "faces": 66,
     "edges": [
@@ -317,6 +330,19 @@
     "volume_mm3": 11010.196708815849,
     "adaptive_delta_mm3": 2.4031523935263976e-06
   },
+  "Lubrication-GAFilterCan": {
+    "faces": 165,
+    "edges": [
+      420,
+      420
+    ],
+    "boundary_mm": 1.292654371614876e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.18659238455802551,
+    "centroid_delta_mm": 3.627694596195438e-09,
+    "volume_mm3": 28959.050842060537,
+    "adaptive_delta_mm3": 8.875093044480309e-06
+  },
   "Open914-GACrank": {
     "faces": 357,
     "edges": [
@@ -329,6 +355,19 @@
     "centroid_delta_mm": 1.1016288791816861e-08,
     "volume_mm3": 1091034.0078253336,
     "adaptive_delta_mm3": 2.086162567138672e-07
+  },
+  "Open914-GAFilterCan": {
+    "faces": 165,
+    "edges": [
+      420,
+      420
+    ],
+    "boundary_mm": 1.292654371614876e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.18659238455802551,
+    "centroid_delta_mm": 3.627694596195438e-09,
+    "volume_mm3": 28959.050842060537,
+    "adaptive_delta_mm3": 8.875093044480309e-06
   },
   "Open914-GALeverIAL": {
     "faces": 66,

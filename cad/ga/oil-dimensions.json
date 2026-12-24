@@ -1,0 +1,124 @@
+{
+  "dimensions": {
+    "filter_od": 93.2,
+    "filter_height": 96.0,
+    "filter_seal_id": 62.0,
+    "gear_face": 24.0,
+    "center_distance": 25.0,
+    "idler_bore": 14.0208,
+    "idler_pin": 13.97,
+    "idler_radial_gap": 0.0254,
+    "piston_od": 16.0,
+    "piston_height": 24.0,
+    "screen_bore": 28.2,
+    "terminal_to_guard": 0.415056,
+    "drive_to_cam": 0.13
+  },
+  "gear_samples": [
+    {
+      "deg": 0,
+      "overlap_mm3": 0,
+      "separation": 0.306175
+    },
+    {
+      "deg": 2,
+      "overlap_mm3": 0,
+      "separation": 0.247148
+    },
+    {
+      "deg": 4,
+      "overlap_mm3": 0,
+      "separation": 0.179761
+    },
+    {
+      "deg": 6,
+      "overlap_mm3": 0,
+      "separation": 0.129929
+    },
+    {
+      "deg": 8,
+      "overlap_mm3": 0,
+      "separation": 0.115434
+    },
+    {
+      "deg": 10,
+      "overlap_mm3": 0,
+      "separation": 0.141243
+    },
+    {
+      "deg": 12,
+      "overlap_mm3": 0,
+      "separation": 0.115434
+    },
+    {
+      "deg": 14,
+      "overlap_mm3": 0,
+      "separation": 0.129929
+    },
+    {
+      "deg": 16,
+      "overlap_mm3": 0,
+      "separation": 0.179761
+    },
+    {
+      "deg": 18,
+      "overlap_mm3": 0,
+      "separation": 0.247148
+    },
+    {
+      "deg": 20,
+      "overlap_mm3": 0,
+      "separation": 0.306175
+    },
+    {
+      "deg": 22,
+      "overlap_mm3": 0,
+      "separation": 0.247148
+    },
+    {
+      "deg": 24,
+      "overlap_mm3": 0,
+      "separation": 0.179761
+    },
+    {
+      "deg": 26,
+      "overlap_mm3": 0,
+      "separation": 0.129929
+    },
+    {
+      "deg": 28,
+      "overlap_mm3": 0,
+      "separation": 0.115434
+    },
+    {
+      "deg": 30,
+      "overlap_mm3": 0,
+      "separation": 0.141243
+    },
+    {
+      "deg": 32,
+      "overlap_mm3": 0,
+      "separation": 0.115434
+    },
+    {
+      "deg": 34,
+      "overlap_mm3": 0,
+      "separation": 0.129929
+    },
+    {
+      "deg": 36,
+      "overlap_mm3": 0,
+      "separation": 0.179761
+    },
+    {
+      "deg": 38,
+      "overlap_mm3": 0,
+      "separation": 0.247148
+    },
+    {
+      "deg": 40,
+      "overlap_mm3": 0,
+      "separation": 0.306175
+    }
+  ]
+}

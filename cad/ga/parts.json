@@ -3232,5 +3232,786 @@
       0.0
     ],
     "GA rockers"
+  ],
+  "GAPumpBody": [
+    "Oil pump casting with twin gear pockets",
+    "P096-05",
+    "#928e83",
+    [
+      -251.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpFlangeSeal": [
+    "Oil pump flange gasket",
+    "P096-07",
+    "#a56947",
+    [
+      -213.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpDrive": [
+    "Oil pump drive gear and cam tang",
+    "P096-08",
+    "#a2a9aa",
+    [
+      -155.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpIdler": [
+    "Oil pump idler gear",
+    "P096-09",
+    "#a2a9aa",
+    [
+      -155.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpPin": [
+    "Oil pump idler pin",
+    "P096-11",
+    "#444b50",
+    [
+      -120.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpLid": [
+    "Oil pump inner cover",
+    "P096-11",
+    "#99988c",
+    [
+      -84.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpSleeve": [
+    "Locating sleeve",
+    "P096-17",
+    "#444b50",
+    [
+      -102.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpRing": [
+    "Pump cover sealing ring",
+    "P096-10",
+    "#25282c",
+    [
+      -98.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpTie1": [
+    "Inner cover stud 1",
+    "P096-05",
+    "#444b50",
+    [
+      -204.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpLock1": [
+    "B6 spring washer 1",
+    "P096-12",
+    "#a2a9aa",
+    [
+      -62.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpNut1": [
+    "M6 self-locking nut 1",
+    "P096-14",
+    "#a2a9aa",
+    [
+      -43.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpTie2": [
+    "Inner cover stud 2",
+    "P096-05",
+    "#444b50",
+    [
+      -204.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpLock2": [
+    "B6 spring washer 2",
+    "P096-12",
+    "#a2a9aa",
+    [
+      -62.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpNut2": [
+    "M6 self-locking nut 2",
+    "P096-14",
+    "#a2a9aa",
+    [
+      -43.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpTie3": [
+    "Inner cover stud 3",
+    "P096-05",
+    "#444b50",
+    [
+      -204.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpLock3": [
+    "B6 spring washer 3",
+    "P096-12",
+    "#a2a9aa",
+    [
+      -62.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpNut3": [
+    "M6 self-locking nut 3",
+    "P096-14",
+    "#a2a9aa",
+    [
+      -43.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpTie4": [
+    "Inner cover stud 4",
+    "P096-05",
+    "#444b50",
+    [
+      -204.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpLock4": [
+    "B6 spring washer 4",
+    "P096-12",
+    "#a2a9aa",
+    [
+      -62.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpNut4": [
+    "M6 self-locking nut 4",
+    "P096-14",
+    "#a2a9aa",
+    [
+      -43.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpStud1": [
+    "M8 x 32 mounting stud 1",
+    "P077-57",
+    "#444b50",
+    [
+      -190.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpWasher1": [
+    "B8 mounting washer 1",
+    "P078-03",
+    "#a2a9aa",
+    [
+      -283.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpMount1": [
+    "M8 flange nut 1",
+    "P078-05",
+    "#a2a9aa",
+    [
+      -313.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpStud2": [
+    "M8 x 32 mounting stud 2",
+    "P077-57",
+    "#444b50",
+    [
+      -190.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpWasher2": [
+    "B8 mounting washer 2",
+    "P078-03",
+    "#a2a9aa",
+    [
+      -283.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpMount2": [
+    "M8 flange nut 2",
+    "P078-05",
+    "#a2a9aa",
+    [
+      -313.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpStud3": [
+    "M8 x 32 mounting stud 3",
+    "P077-57",
+    "#444b50",
+    [
+      -190.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpWasher3": [
+    "B8 mounting washer 3",
+    "P078-03",
+    "#a2a9aa",
+    [
+      -283.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpMount3": [
+    "M8 flange nut 3",
+    "P078-05",
+    "#a2a9aa",
+    [
+      -313.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpStud4": [
+    "M8 x 32 mounting stud 4",
+    "P077-57",
+    "#444b50",
+    [
+      -190.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpWasher4": [
+    "B8 mounting washer 4",
+    "P078-03",
+    "#a2a9aa",
+    [
+      -283.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GAPumpMount4": [
+    "M8 flange nut 4",
+    "P078-05",
+    "#a2a9aa",
+    [
+      -313.0,
+      0.0,
+      0.0
+    ],
+    "GA oil pump"
+  ],
+  "GASumpRim": [
+    "Slotted strainer foot",
+    "P096-18",
+    "#c3caca",
+    [
+      -0.0,
+      -0.0,
+      -43.0
+    ],
+    "GA strainer"
+  ],
+  "GASumpScreen": [
+    "Oil strainer gauze envelope",
+    "P096-18",
+    "#717c74",
+    [
+      -0.0,
+      -0.0,
+      -43.0
+    ],
+    "GA strainer"
+  ],
+  "GASumpNeck": [
+    "Strainer pickup collar",
+    "P096-18",
+    "#c3caca",
+    [
+      -0.0,
+      -0.0,
+      -43.0
+    ],
+    "GA strainer"
+  ],
+  "GASumpUpper": [
+    "Upper strainer gasket",
+    "P096-20",
+    "#a56947",
+    [
+      -0.0,
+      -0.0,
+      -26.0
+    ],
+    "GA strainer"
+  ],
+  "GASumpLower": [
+    "Lower strainer gasket",
+    "P096-20",
+    "#a56947",
+    [
+      -0.0,
+      -0.0,
+      -65.0
+    ],
+    "GA strainer"
+  ],
+  "GASumpLid": [
+    "Pressed oil strainer lid",
+    "P096-19",
+    "#99988c",
+    [
+      -0.0,
+      -0.0,
+      -89.0
+    ],
+    "GA strainer"
+  ],
+  "GASumpSeal": [
+    "C12 x 18 cap seal",
+    "P096-21",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -111.0
+    ],
+    "GA strainer"
+  ],
+  "GASumpCap": [
+    "M8 strainer cap nut",
+    "P096-25",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -133.0
+    ],
+    "GA strainer"
+  ],
+  "GASumpDrain": [
+    "Sump drain plug",
+    "P080-15",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -85.0
+    ],
+    "GA strainer"
+  ],
+  "GASumpCrush": [
+    "C12 x 18 drain seal",
+    "P080-16",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -51.0
+    ],
+    "GA strainer"
+  ],
+  "GATempPlate": [
+    "Oil temperature sender plate",
+    "P080-20",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -40.0
+    ],
+    "GA temperature sender"
+  ],
+  "GATempGasket": [
+    "Sender plate gasket",
+    "P080-30",
+    "#a56947",
+    [
+      -0.0,
+      -0.0,
+      -21.0
+    ],
+    "GA temperature sender"
+  ],
+  "GATempRing": [
+    "A14 x 18 x 1.5 sender seal",
+    "P097-13",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -62.0
+    ],
+    "GA temperature sender"
+  ],
+  "GATempProbe": [
+    "M14 oil temperature sender",
+    "P097-07",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -84.0
+    ],
+    "GA temperature sender"
+  ],
+  "GATempTerminal": [
+    "Sender spade contact",
+    "P097-07",
+    "#c3caca",
+    [
+      -0.0,
+      -0.0,
+      -93.0
+    ],
+    "GA temperature sender"
+  ],
+  "GATempGuard": [
+    "Temperature sender wind cover",
+    "P080-37",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -122.0
+    ],
+    "GA temperature sender"
+  ],
+  "GATempWasher1": [
+    "C6 x 10 seal 1",
+    "P080-33",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -135.0
+    ],
+    "GA temperature sender"
+  ],
+  "GATempBolt1": [
+    "M6 x 10 plate screw 1",
+    "P080-35",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -153.0
+    ],
+    "GA temperature sender"
+  ],
+  "GATempWasher2": [
+    "C6 x 10 seal 2",
+    "P080-33",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -135.0
+    ],
+    "GA temperature sender"
+  ],
+  "GATempBolt2": [
+    "M6 x 10 plate screw 2",
+    "P080-35",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -153.0
+    ],
+    "GA temperature sender"
+  ],
+  "GAOilControlPlug": [
+    "Control valve M22 x 1.5 slotted plug",
+    "P096-61",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -134.0
+    ],
+    "GA oil pressure"
+  ],
+  "GAOilControlSeal": [
+    "Control valve C22 x 29 seal",
+    "P096-53",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -110.0
+    ],
+    "GA oil pressure"
+  ],
+  "GAOilControlSpring": [
+    "Control valve spring",
+    "P096-40",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -78.0
+    ],
+    "GA oil pressure"
+  ],
+  "GAOilControlPiston": [
+    "Control valve 16 x 24 piston",
+    "P096-30",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -35.0
+    ],
+    "GA oil pressure"
+  ],
+  "GAOilReliefPlug": [
+    "Relief valve M16 x 1.5 twelve-point plug",
+    "P096-63",
+    "#a2a9aa",
+    [
+      -0.0,
+      -136.0,
+      -0.0
+    ],
+    "GA oil pressure"
+  ],
+  "GAOilReliefSeal": [
+    "Relief valve C16 x 22 seal",
+    "P096-55",
+    "#b9a16c",
+    [
+      -0.0,
+      -110.0,
+      -0.0
+    ],
+    "GA oil pressure"
+  ],
+  "GAOilReliefSpring": [
+    "Relief valve spring",
+    "P096-46",
+    "#444b50",
+    [
+      -0.0,
+      -82.0,
+      -0.0
+    ],
+    "GA oil pressure"
+  ],
+  "GAOilReliefPiston": [
+    "Relief valve piston",
+    "P096-33",
+    "#a2a9aa",
+    [
+      -0.0,
+      -43.0,
+      -0.0
+    ],
+    "GA oil pressure"
+  ],
+  "GAFilterGasket": [
+    "Filter console gasket",
+    "P096-29",
+    "#a56947",
+    [
+      0.0,
+      37.0,
+      0.0
+    ],
+    "GA oil filter"
+  ],
+  "GAFilterHead": [
+    "Oil filter intermediate flange",
+    "P096-28",
+    "#99988c",
+    [
+      0.0,
+      102.0,
+      0.0
+    ],
+    "GA oil filter"
+  ],
+  "GAFilterStud1": [
+    "M8 x 35 console stud 1",
+    "P078-47",
+    "#a2a9aa",
+    [
+      0.0,
+      61.0,
+      0.0
+    ],
+    "GA oil filter"
+  ],
+  "GAFilterLock1": [
+    "B8 console washer 1",
+    "P078-58",
+    "#a2a9aa",
+    [
+      0.0,
+      133.0,
+      0.0
+    ],
+    "GA oil filter"
+  ],
+  "GAFilterNut1": [
+    "M8 console nut 1",
+    "P078-60",
+    "#a2a9aa",
+    [
+      0.0,
+      156.0,
+      0.0
+    ],
+    "GA oil filter"
+  ],
+  "GAFilterStud2": [
+    "M8 x 35 console stud 2",
+    "P078-47",
+    "#a2a9aa",
+    [
+      0.0,
+      61.0,
+      0.0
+    ],
+    "GA oil filter"
+  ],
+  "GAFilterLock2": [
+    "B8 console washer 2",
+    "P078-58",
+    "#a2a9aa",
+    [
+      0.0,
+      133.0,
+      0.0
+    ],
+    "GA oil filter"
+  ],
+  "GAFilterNut2": [
+    "M8 console nut 2",
+    "P078-60",
+    "#a2a9aa",
+    [
+      0.0,
+      156.0,
+      0.0
+    ],
+    "GA oil filter"
+  ],
+  "GAFilterCan": [
+    "Spin-on oil filter canister",
+    "P096-27",
+    "#23282d",
+    [
+      0.0,
+      102.0,
+      -161.0
+    ],
+    "GA oil filter"
+  ],
+  "GAFilterBase": [
+    "Eight-port filter baseplate",
+    "P096-27",
+    "#c3caca",
+    [
+      0.0,
+      102.0,
+      -82.0
+    ],
+    "GA oil filter"
+  ],
+  "GAFilterSeal": [
+    "Filter sealing ring",
+    "P096-27",
+    "#25282c",
+    [
+      0.0,
+      102.0,
+      -47.0
+    ],
+    "GA oil filter"
   ]
 }

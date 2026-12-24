@@ -77,7 +77,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 import gzip
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 1351
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 1422
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -165,7 +165,7 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 1318 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 1389 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", gzip.decompress((here / "Open914.step.gz").read_bytes()))
@@ -178,11 +178,11 @@ progress = read(root / "bom/progress.json")
 ga_folder=here.parent/"ga"
 ga=read(ga_folder/"parts.json")
 ga_checks=read(ga_folder/"checks.json")
-assert len(ga)==294 and set(ga)==set(ga_checks)=={r["key"] for r in parts if r["evidence"]=="cad/ga/README.md"}
+assert len(ga)==365 and set(ga)==set(ga_checks)=={r["key"] for r in parts if r["evidence"]=="cad/ga/README.md"}
 assert features(ga_folder/"GA20.FCStd")=={k:"Part::Feature" for k in ga}
 products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"GA20.step").read_bytes())
 assert products==[b"GA20"]+[(k+"  "+v[0]).encode() for k,v in ga.items()]
-assert len({v[1] for v in ga.values()})==54
+assert len({v[1] for v in ga.values()})==94
 for k,record in ga.items():
     entry=next(o for o in parts if o["key"]==k)
     assert entry["base"] and entry["category"]=="image reference CAD"
@@ -211,8 +211,38 @@ for tag,v in rocker_dims.items():
     assert (v["centres"],v["tube_length"],v["shaft_od"],v["follower_od"])==(260,208,19.96,23.97)
     assert max(v["axis_error"],v["lower_error"],v["upper_error"])<.00001
     assert v["lash"]==(.15 if tag[0]=="I" else .2) and v["cam_gap"]==.15 and v["rocker_gap"]==.055
+oil_groups=['GA oil pump','GA oil filter','GA oil pressure','GA strainer','GA temperature sender']
+oil_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"Lubrication.step").read_bytes())
+oil_members=[(k+"  "+v[0]).encode() for k,v in ga.items() if v[-1] in oil_groups]
+assert len(oil_members)==71 and oil_products==[b"Lubrication"]+oil_members
+oil=read(ga_folder/"oil-dimensions.json")
+od=oil["dimensions"]
+assert [od[k] for k in ("filter_od","filter_height","filter_seal_id","screen_bore","gear_face","center_distance")]==[93.2,96,62,28.2,24,25]
+assert [od[k] for k in ("idler_pin","idler_bore","idler_radial_gap","piston_od","piston_height")]==[13.97,14.0208,.0254,16,24]
+assert od["terminal_to_guard"]>0 and od["drive_to_cam"]>0
+assert [r["deg"] for r in oil["gear_samples"]]==list(range(0,41,2))
+assert all(r["overlap_mm3"]==0 and r["separation"]>0 for r in oil["gear_samples"])
+assert len(ElementTree.parse(ga_folder/"pump.svg").findall(".//{*}title"))==9
+cooler=read(ga_folder/"cooler.json")
+assert len(cooler)==24 and not set(cooler).intersection(active)
+assert features(ga_folder/"Cooler.FCStd")=={k:"Part::Feature" for k in cooler}
+cooler_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"Cooler.step").read_bytes())
+assert cooler_products==[b"Cooler"]+[(k+"  "+v[0]).encode() for k,v in cooler.items()]
+assert max(read(ga_folder/"cooler-fit.json").values())<.001
+trial=read(ga_folder/"cooler-space.json")
+assert set(trial["core_intersections_mm3"])=={"C05","R01"} and min(r["gap"] for r in trial["sections"])<trial["envelope"][0]
+bench_script=(root/"viewer/cooler.js").read_text(encoding="utf8").splitlines()
+bench=json.loads(bench_script[0].removeprefix("catalog.push(...").removesuffix(");"))
+bench_chunks=json.loads(bench_script[1].removeprefix("chunks.push(...").removesuffix(");"))
+assert len(bench)==len(bench_chunks)==len(cooler) and [o["key"] for o in bench]==list(cooler)
+for entry,payload in zip(bench,bench_chunks):
+    k=entry["key"]
+    assert not entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[n] for n in ("name","row","color")]==cooler[k][:3]
+    assert progress[entry["row"]]["path"]=="cad/ga/Cooler.step" and k in progress[entry["row"]]["note"]
+    assert len(zlib.decompress(base64.b64decode(payload,validate=True)))==entry["count"]*6+entry["faces"]*(12 if entry["wide"] else 6)
 ga_pairs=read(ga_folder/"interference.json")
-assert len(ga_pairs)==1096 and all(0<=v<.001 for v in ga_pairs.values())
+assert len(ga_pairs)==1340 and all(0<=v<.001 for v in ga_pairs.values())
 ga_gaps=read(ga_folder/"dimensions.json")
 assert len(ga_gaps)==18 and min(ga_gaps.values())>0
 for pair,gap in [("GAFlywheel Friction1",.1),("GAPilot InputEnd",.08),("GACaseR GearCase",.2)]:
@@ -228,12 +258,12 @@ assert [r["crank_deg"] for r in samples]==list(range(0,361,45))
 assert all(r["max_overlap_mm3"]<.001 for r in samples)
 assert [samples[i]["pin_travel_mm"] for i in (0,4,8)]==[0,-71,0]
 ga_audit=read(ga_folder/"exchange.json")
-assert len(ga_audit)==40
+assert len(ga_audit)==43
 assert {k for k in ga_audit if k.startswith("ValveDrive-")}=={"ValveDrive-GALeverI"+station+side for station in "AB" for side in "RL"}
 assert len(ElementTree.parse(ga_folder/"pushrod.svg").findall(".//{*}title"))==14
 for tag,row in ga_audit.items():
     doc,k=tag.split("-",1)
-    assert k in ga and doc in ("GA20","Open914","ValveDrive")
+    assert k in ga and doc in ("GA20","Open914","ValveDrive","Lubrication")
     if k.startswith("GALever"):
         assert row["method"]=="analytic spherical cap" and row["source_crosscheck_mm3"]<.0001
         assert row["adaptive_delta_mm3"]<.0001 and row["centroid_delta_mm"]<.000001
@@ -613,4 +643,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

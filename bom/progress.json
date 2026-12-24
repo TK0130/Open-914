@@ -1673,5 +1673,215 @@
     "state": "Study",
     "path": "cad/ga/GA20.step",
     "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P096-05": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpBody / GAPumpTie1 / GAPumpTie2 / GAPumpTie3 / GAPumpTie4. GA 2.0 oil service study. Housing includes the four cover studs. See cad/ga for sources and assumptions."
+  },
+  "P096-07": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpFlangeSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-08": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpDrive. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-09": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpIdler. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-11": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpPin / GAPumpLid. GA 2.0 oil service study. Lid includes the idler pin. See cad/ga for sources and assumptions."
+  },
+  "P096-17": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpSleeve. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-10": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpRing. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-12": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpLock1 / GAPumpLock2 / GAPumpLock3 / GAPumpLock4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-14": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpNut1 / GAPumpNut2 / GAPumpNut3 / GAPumpNut4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P077-57": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpStud1 / GAPumpStud2 / GAPumpStud3 / GAPumpStud4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P078-03": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpWasher1 / GAPumpWasher2 / GAPumpWasher3 / GAPumpWasher4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P078-05": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpMount1 / GAPumpMount2 / GAPumpMount3 / GAPumpMount4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-18": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpRim / GASumpScreen / GASumpNeck. GA 2.0 oil service study. Three-piece study. Gauze is a continuous envelope. See cad/ga for sources and assumptions."
+  },
+  "P096-20": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpUpper / GASumpLower. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-19": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpLid. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-21": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-25": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpCap. GA 2.0 oil service study. M8 cap nut. No confirmed number for GA. See cad/ga for sources and assumptions."
+  },
+  "P080-15": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpDrain. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-16": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpCrush. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-20": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempPlate. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempGasket. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P097-13": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempRing. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P097-07": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempProbe / GATempTerminal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-37": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempGuard. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-33": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempWasher1 / GATempWasher2. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-35": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempBolt1 / GATempBolt2. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-61": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilControlPlug. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-53": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilControlSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-40": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilControlSpring. GA 2.0 oil service study. B spring is provisional. Verify revision and rate. See cad/ga for sources and assumptions."
+  },
+  "P096-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilControlPiston. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-63": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilReliefPlug. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-55": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilReliefSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-46": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilReliefSpring. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-33": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilReliefPiston. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-29": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterGasket. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-28": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterHead. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P078-47": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterStud1 / GAFilterStud2. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P078-58": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterLock1 / GAFilterLock2. GA 2.0 oil service study. Only two washers of the shared catalog quantity. See cad/ga for sources and assumptions."
+  },
+  "P078-60": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterNut1 / GAFilterNut2. GA 2.0 oil service study. Only two nuts of the shared catalog quantity. See cad/ga for sources and assumptions."
+  },
+  "P096-27": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterCan / GAFilterBase / GAFilterSeal. GA 2.0 oil service study. OC 28 replacement envelope. No media or bypass internals. See cad/ga for sources and assumptions."
+  },
+  "P102-03": {
+    "state": "Study",
+    "path": "cad/ga/Cooler.step",
+    "note": "CoolTube1 / CoolFin1 / CoolTube2 / CoolFin2 / CoolTube3 / CoolFin3 / CoolTube4 / CoolFin4 / CoolTube5 / CoolFin5 / CoolTube6 / CoolFin6 / CoolTube7 / CoolFin7 / CoolTube8 / CoolFin8 / CoolTube9 / CoolFoot / CoolBack / CoolWrap / CoolFoam1 / CoolFoam2. Uninstalled cooler study. Trial core envelope intersects C05 and R01. See cad/ga."
+  },
+  "P102-04": {
+    "state": "Study",
+    "path": "cad/ga/Cooler.step",
+    "note": "CoolSeal1 / CoolSeal2. Uninstalled cooler study. Trial core envelope intersects C05 and R01. See cad/ga."
   }
 }

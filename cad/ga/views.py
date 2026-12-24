@@ -46,3 +46,24 @@ shot('GArock',bank[:12]+[k for k in bank if k.endswith(('IAL','EAL'))],(-.38,-1,
 shot('GAcam',select('GA camshaft'),(-.44,-1,.34),1440,874)
 shot('GAtube',[k for k in select('GA pushrods') if k.endswith('IAR')],(.92,-.23,.39),1840,650,
      {'GATappetIAR':[0,-40,-7],'GAPushIAR':[0,5,36],'GASealInnerIAR':[0,-16,-2.6],'GASealOuterIAR':[0,23,3.7]})
+
+oils=select(*['GA oil pump','GA oil filter','GA oil pressure','GA strainer','GA temperature sender'])
+pump=select('GA oil pump')
+shot('GAoil',oils+select('GA crankcase'),(-.72,1,-.91),1940,1090)
+shot('GApump',pump,(1,-.42,.43),1210,940)
+shot('GArotors',['GAPumpDrive','GAPumpIdler','GAPumpPin'],(1,-.75,.31),1000,840)
+shot('GApumpopen',pump,(.43,-1,.59),2020,900,
+     {k:[(meta[k][3][0]+158)*.62,0,-18 if k=='GAPumpIdler' else 0] for k in pump})
+shot('GAcup',select('GA strainer'),(-.55,.9,.54),1050,1010,
+     {k:np.array(meta[k][3])*.68 for k in select('GA strainer')})
+shot('GAfilter',select('GA oil filter'),(-.68,.39,.6),1070,1050,
+     {k:[0,0,z] for k,z in [('GAFilterCan',-71),('GAFilterBase',-42),('GAFilterSeal',-24)]})
+shot('GAplate',select('GA temperature sender'),(-.39,-1,-.56),1050,950,
+     {k:np.array(meta[k][3])*.47 for k in select('GA temperature sender')})
+shot('GAcontrol',[k for k in select('GA oil pressure') if 'Control' in k],(-.62,1,-.4),910,970,
+     {k:np.array(meta[k][3])*.52 for k in select('GA oil pressure')})
+
+cool=json.loads(Path('cad/ga/cooler.json').read_text())
+meta.update(cool)
+shot('GAcooler',list(cool),(.55,-.29,1),1740,963,{k:[19,0,0] for k in ['CoolSeal1','CoolSeal2']})
+shot('GAcoolface',list(cool),(1,-.29,.45),1560,876)

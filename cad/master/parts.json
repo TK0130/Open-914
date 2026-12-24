@@ -23724,6 +23724,1284 @@
   "scan": false
  },
  {
+  "key": "GAPumpBody",
+  "native": "GAPumpBody",
+  "name": "Oil pump casting with twin gear pockets",
+  "group": "GA oil pump",
+  "row": "P096-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 107 A",
+  "color": "#928e83",
+  "offset": [
+   -251.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpFlangeSeal",
+  "native": "GAPumpFlangeSeal",
+  "name": "Oil pump flange gasket",
+  "group": "GA oil pump",
+  "row": "P096-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "025 115 111 A",
+  "color": "#a56947",
+  "offset": [
+   -213.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpDrive",
+  "native": "GAPumpDrive",
+  "name": "Oil pump drive gear and cam tang",
+  "group": "GA oil pump",
+  "row": "P096-08",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 115 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -155.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpIdler",
+  "native": "GAPumpIdler",
+  "name": "Oil pump idler gear",
+  "group": "GA oil pump",
+  "row": "P096-09",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 123",
+  "color": "#a2a9aa",
+  "offset": [
+   -155.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpPin",
+  "native": "GAPumpPin",
+  "name": "Oil pump idler pin",
+  "group": "GA oil pump",
+  "row": "P096-11",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 139 A",
+  "color": "#444b50",
+  "offset": [
+   -120.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpLid",
+  "native": "GAPumpLid",
+  "name": "Oil pump inner cover",
+  "group": "GA oil pump",
+  "row": "P096-11",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 139 A",
+  "color": "#99988c",
+  "offset": [
+   -84.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpSleeve",
+  "native": "GAPumpSleeve",
+  "name": "Locating sleeve",
+  "group": "GA oil pump",
+  "row": "P096-17",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 167",
+  "color": "#444b50",
+  "offset": [
+   -102.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpRing",
+  "native": "GAPumpRing",
+  "name": "Pump cover sealing ring",
+  "group": "GA oil pump",
+  "row": "P096-10",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 133",
+  "color": "#25282c",
+  "offset": [
+   -98.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpTie1",
+  "native": "GAPumpTie1",
+  "name": "Inner cover stud 1",
+  "group": "GA oil pump",
+  "row": "P096-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 107 A",
+  "color": "#444b50",
+  "offset": [
+   -204.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpLock1",
+  "native": "GAPumpLock1",
+  "name": "B6 spring washer 1",
+  "group": "GA oil pump",
+  "row": "P096-12",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 226 5",
+  "color": "#a2a9aa",
+  "offset": [
+   -62.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpNut1",
+  "native": "GAPumpNut1",
+  "name": "M6 self-locking nut 1",
+  "group": "GA oil pump",
+  "row": "P096-14",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 101 175",
+  "color": "#a2a9aa",
+  "offset": [
+   -43.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpTie2",
+  "native": "GAPumpTie2",
+  "name": "Inner cover stud 2",
+  "group": "GA oil pump",
+  "row": "P096-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 107 A",
+  "color": "#444b50",
+  "offset": [
+   -204.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpLock2",
+  "native": "GAPumpLock2",
+  "name": "B6 spring washer 2",
+  "group": "GA oil pump",
+  "row": "P096-12",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 226 5",
+  "color": "#a2a9aa",
+  "offset": [
+   -62.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpNut2",
+  "native": "GAPumpNut2",
+  "name": "M6 self-locking nut 2",
+  "group": "GA oil pump",
+  "row": "P096-14",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 101 175",
+  "color": "#a2a9aa",
+  "offset": [
+   -43.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpTie3",
+  "native": "GAPumpTie3",
+  "name": "Inner cover stud 3",
+  "group": "GA oil pump",
+  "row": "P096-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 107 A",
+  "color": "#444b50",
+  "offset": [
+   -204.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpLock3",
+  "native": "GAPumpLock3",
+  "name": "B6 spring washer 3",
+  "group": "GA oil pump",
+  "row": "P096-12",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 226 5",
+  "color": "#a2a9aa",
+  "offset": [
+   -62.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpNut3",
+  "native": "GAPumpNut3",
+  "name": "M6 self-locking nut 3",
+  "group": "GA oil pump",
+  "row": "P096-14",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 101 175",
+  "color": "#a2a9aa",
+  "offset": [
+   -43.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpTie4",
+  "native": "GAPumpTie4",
+  "name": "Inner cover stud 4",
+  "group": "GA oil pump",
+  "row": "P096-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 107 A",
+  "color": "#444b50",
+  "offset": [
+   -204.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpLock4",
+  "native": "GAPumpLock4",
+  "name": "B6 spring washer 4",
+  "group": "GA oil pump",
+  "row": "P096-12",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 226 5",
+  "color": "#a2a9aa",
+  "offset": [
+   -62.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpNut4",
+  "native": "GAPumpNut4",
+  "name": "M6 self-locking nut 4",
+  "group": "GA oil pump",
+  "row": "P096-14",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "113 101 175",
+  "color": "#a2a9aa",
+  "offset": [
+   -43.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpStud1",
+  "native": "GAPumpStud1",
+  "name": "M8 x 32 mounting stud 1",
+  "group": "GA oil pump",
+  "row": "P077-57",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 532 3",
+  "color": "#444b50",
+  "offset": [
+   -190.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpWasher1",
+  "native": "GAPumpWasher1",
+  "name": "B8 mounting washer 1",
+  "group": "GA oil pump",
+  "row": "P078-03",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 241 11",
+  "color": "#a2a9aa",
+  "offset": [
+   -283.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpMount1",
+  "native": "GAPumpMount1",
+  "name": "M8 flange nut 1",
+  "group": "GA oil pump",
+  "row": "P078-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 008 8",
+  "color": "#a2a9aa",
+  "offset": [
+   -313.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpStud2",
+  "native": "GAPumpStud2",
+  "name": "M8 x 32 mounting stud 2",
+  "group": "GA oil pump",
+  "row": "P077-57",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 532 3",
+  "color": "#444b50",
+  "offset": [
+   -190.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpWasher2",
+  "native": "GAPumpWasher2",
+  "name": "B8 mounting washer 2",
+  "group": "GA oil pump",
+  "row": "P078-03",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 241 11",
+  "color": "#a2a9aa",
+  "offset": [
+   -283.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpMount2",
+  "native": "GAPumpMount2",
+  "name": "M8 flange nut 2",
+  "group": "GA oil pump",
+  "row": "P078-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 008 8",
+  "color": "#a2a9aa",
+  "offset": [
+   -313.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpStud3",
+  "native": "GAPumpStud3",
+  "name": "M8 x 32 mounting stud 3",
+  "group": "GA oil pump",
+  "row": "P077-57",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 532 3",
+  "color": "#444b50",
+  "offset": [
+   -190.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpWasher3",
+  "native": "GAPumpWasher3",
+  "name": "B8 mounting washer 3",
+  "group": "GA oil pump",
+  "row": "P078-03",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 241 11",
+  "color": "#a2a9aa",
+  "offset": [
+   -283.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpMount3",
+  "native": "GAPumpMount3",
+  "name": "M8 flange nut 3",
+  "group": "GA oil pump",
+  "row": "P078-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 008 8",
+  "color": "#a2a9aa",
+  "offset": [
+   -313.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpStud4",
+  "native": "GAPumpStud4",
+  "name": "M8 x 32 mounting stud 4",
+  "group": "GA oil pump",
+  "row": "P077-57",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 532 3",
+  "color": "#444b50",
+  "offset": [
+   -190.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpWasher4",
+  "native": "GAPumpWasher4",
+  "name": "B8 mounting washer 4",
+  "group": "GA oil pump",
+  "row": "P078-03",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 241 11",
+  "color": "#a2a9aa",
+  "offset": [
+   -283.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAPumpMount4",
+  "native": "GAPumpMount4",
+  "name": "M8 flange nut 4",
+  "group": "GA oil pump",
+  "row": "P078-05",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 008 8",
+  "color": "#a2a9aa",
+  "offset": [
+   -313.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASumpRim",
+  "native": "GASumpRim",
+  "name": "Slotted strainer foot",
+  "group": "GA strainer",
+  "row": "P096-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 175",
+  "color": "#c3caca",
+  "offset": [
+   -0.0,
+   -0.0,
+   -43.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASumpScreen",
+  "native": "GASumpScreen",
+  "name": "Oil strainer gauze envelope",
+  "group": "GA strainer",
+  "row": "P096-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 175",
+  "color": "#717c74",
+  "offset": [
+   -0.0,
+   -0.0,
+   -43.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASumpNeck",
+  "native": "GASumpNeck",
+  "name": "Strainer pickup collar",
+  "group": "GA strainer",
+  "row": "P096-18",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 175",
+  "color": "#c3caca",
+  "offset": [
+   -0.0,
+   -0.0,
+   -43.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASumpUpper",
+  "native": "GASumpUpper",
+  "name": "Upper strainer gasket",
+  "group": "GA strainer",
+  "row": "P096-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 198 031 B",
+  "color": "#a56947",
+  "offset": [
+   -0.0,
+   -0.0,
+   -26.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASumpLower",
+  "native": "GASumpLower",
+  "name": "Lower strainer gasket",
+  "group": "GA strainer",
+  "row": "P096-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 198 031 B",
+  "color": "#a56947",
+  "offset": [
+   -0.0,
+   -0.0,
+   -65.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASumpLid",
+  "native": "GASumpLid",
+  "name": "Pressed oil strainer lid",
+  "group": "GA strainer",
+  "row": "P096-19",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 181",
+  "color": "#99988c",
+  "offset": [
+   -0.0,
+   -0.0,
+   -89.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASumpSeal",
+  "native": "GASumpSeal",
+  "name": "C12 x 18 cap seal",
+  "group": "GA strainer",
+  "row": "P096-21",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 013 805 1",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -0.0,
+   -111.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASumpCap",
+  "native": "GASumpCap",
+  "name": "M8 strainer cap nut",
+  "group": "GA strainer",
+  "row": "P096-25",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -0.0,
+   -133.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASumpDrain",
+  "native": "GASumpDrain",
+  "name": "Sump drain plug",
+  "group": "GA strainer",
+  "row": "P080-15",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 101 195",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -0.0,
+   -85.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GASumpCrush",
+  "native": "GASumpCrush",
+  "name": "C12 x 18 drain seal",
+  "group": "GA strainer",
+  "row": "P080-16",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 013 805 1",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -0.0,
+   -51.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATempPlate",
+  "native": "GATempPlate",
+  "name": "Oil temperature sender plate",
+  "group": "GA temperature sender",
+  "row": "P080-20",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 267",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -0.0,
+   -40.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATempGasket",
+  "native": "GATempGasket",
+  "name": "Sender plate gasket",
+  "group": "GA temperature sender",
+  "row": "P080-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 287",
+  "color": "#a56947",
+  "offset": [
+   -0.0,
+   -0.0,
+   -21.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATempRing",
+  "native": "GATempRing",
+  "name": "A14 x 18 x 1.5 sender seal",
+  "group": "GA temperature sender",
+  "row": "P097-13",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "900 123 007 30",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -0.0,
+   -62.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATempProbe",
+  "native": "GATempProbe",
+  "name": "M14 oil temperature sender",
+  "group": "GA temperature sender",
+  "row": "P097-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 919 268",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -0.0,
+   -84.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATempTerminal",
+  "native": "GATempTerminal",
+  "name": "Sender spade contact",
+  "group": "GA temperature sender",
+  "row": "P097-07",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 919 268",
+  "color": "#c3caca",
+  "offset": [
+   -0.0,
+   -0.0,
+   -93.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATempGuard",
+  "native": "GATempGuard",
+  "name": "Temperature sender wind cover",
+  "group": "GA temperature sender",
+  "row": "P080-37",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "039 101 275",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -0.0,
+   -122.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATempWasher1",
+  "native": "GATempWasher1",
+  "name": "C6 x 10 seal 1",
+  "group": "GA temperature sender",
+  "row": "P080-33",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 013 803 2",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -0.0,
+   -135.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATempBolt1",
+  "native": "GATempBolt1",
+  "name": "M6 x 10 plate screw 1",
+  "group": "GA temperature sender",
+  "row": "P080-35",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 010 210 13",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -0.0,
+   -153.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATempWasher2",
+  "native": "GATempWasher2",
+  "name": "C6 x 10 seal 2",
+  "group": "GA temperature sender",
+  "row": "P080-33",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 013 803 2",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -0.0,
+   -135.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GATempBolt2",
+  "native": "GATempBolt2",
+  "name": "M6 x 10 plate screw 2",
+  "group": "GA temperature sender",
+  "row": "P080-35",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 010 210 13",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -0.0,
+   -153.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAOilControlPlug",
+  "native": "GAOilControlPlug",
+  "name": "Control valve M22 x 1.5 slotted plug",
+  "group": "GA oil pressure",
+  "row": "P096-61",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 431",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -0.0,
+   -134.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAOilControlSeal",
+  "native": "GAOilControlSeal",
+  "name": "Control valve C22 x 29 seal",
+  "group": "GA oil pressure",
+  "row": "P096-53",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 013 829 3",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -0.0,
+   -110.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAOilControlSpring",
+  "native": "GAOilControlSpring",
+  "name": "Control valve spring",
+  "group": "GA oil pressure",
+  "row": "P096-40",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 421 B",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -0.0,
+   -78.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAOilControlPiston",
+  "native": "GAOilControlPiston",
+  "name": "Control valve 16 x 24 piston",
+  "group": "GA oil pressure",
+  "row": "P096-30",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "311 115 411",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -0.0,
+   -35.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAOilReliefPlug",
+  "native": "GAOilReliefPlug",
+  "name": "Relief valve M16 x 1.5 twelve-point plug",
+  "group": "GA oil pressure",
+  "row": "P096-63",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "PCG 115 431 A",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -136.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAOilReliefSeal",
+  "native": "GAOilReliefSeal",
+  "name": "Relief valve C16 x 22 seal",
+  "group": "GA oil pressure",
+  "row": "P096-55",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 013 845 2",
+  "color": "#b9a16c",
+  "offset": [
+   -0.0,
+   -110.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAOilReliefSpring",
+  "native": "GAOilReliefSpring",
+  "name": "Relief valve spring",
+  "group": "GA oil pressure",
+  "row": "P096-46",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 421 A",
+  "color": "#444b50",
+  "offset": [
+   -0.0,
+   -82.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAOilReliefPiston",
+  "native": "GAOilReliefPiston",
+  "name": "Relief valve piston",
+  "group": "GA oil pressure",
+  "row": "P096-33",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 411",
+  "color": "#a2a9aa",
+  "offset": [
+   -0.0,
+   -43.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterGasket",
+  "native": "GAFilterGasket",
+  "name": "Filter console gasket",
+  "group": "GA oil filter",
+  "row": "P096-29",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 359 A",
+  "color": "#a56947",
+  "offset": [
+   0.0,
+   37.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterHead",
+  "native": "GAFilterHead",
+  "name": "Oil filter intermediate flange",
+  "group": "GA oil filter",
+  "row": "P096-28",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 353 A",
+  "color": "#99988c",
+  "offset": [
+   0.0,
+   102.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterStud1",
+  "native": "GAFilterStud1",
+  "name": "M8 x 35 console stud 1",
+  "group": "GA oil filter",
+  "row": "P078-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 400 3",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   61.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterLock1",
+  "native": "GAFilterLock1",
+  "name": "B8 console washer 1",
+  "group": "GA oil filter",
+  "row": "P078-58",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 241 11",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   133.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterNut1",
+  "native": "GAFilterNut1",
+  "name": "M8 console nut 1",
+  "group": "GA oil filter",
+  "row": "P078-60",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 008 8",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   156.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterStud2",
+  "native": "GAFilterStud2",
+  "name": "M8 x 35 console stud 2",
+  "group": "GA oil filter",
+  "row": "P078-47",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 014 400 3",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   61.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterLock2",
+  "native": "GAFilterLock2",
+  "name": "B8 console washer 2",
+  "group": "GA oil filter",
+  "row": "P078-58",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 012 241 11",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   133.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterNut2",
+  "native": "GAFilterNut2",
+  "name": "M8 console nut 2",
+  "group": "GA oil filter",
+  "row": "P078-60",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "N 011 008 8",
+  "color": "#a2a9aa",
+  "offset": [
+   0.0,
+   156.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterCan",
+  "native": "GAFilterCan",
+  "name": "Spin-on oil filter canister",
+  "group": "GA oil filter",
+  "row": "P096-27",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 351 A",
+  "color": "#23282d",
+  "offset": [
+   0.0,
+   102.0,
+   -161.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterBase",
+  "native": "GAFilterBase",
+  "name": "Eight-port filter baseplate",
+  "group": "GA oil filter",
+  "row": "P096-27",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 351 A",
+  "color": "#c3caca",
+  "offset": [
+   0.0,
+   102.0,
+   -82.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GAFilterSeal",
+  "native": "GAFilterSeal",
+  "name": "Filter sealing ring",
+  "group": "GA oil filter",
+  "row": "P096-27",
+  "category": "image reference CAD",
+  "evidence": "cad/ga/README.md",
+  "number": "021 115 351 A",
+  "color": "#25282c",
+  "offset": [
+   0.0,
+   102.0,
+   -47.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
   "key": "Seal38BodyL",
   "native": "Seal38BodyL",
   "name": "Seal38 Body L",

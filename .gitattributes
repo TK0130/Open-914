@@ -6,6 +6,7 @@ cad/*.step binary
 *.stl binary
 viewer/model.js binary
 viewer/engine.js binary
+viewer/cooler.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary

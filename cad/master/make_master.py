@@ -178,10 +178,10 @@ for k,(label,row,col,offset,group) in drive_info.items():
 assert len(items)==1024
 ga_info=data(cad/'ga/parts.json')
 ga=load_doc(cad/'ga/GA20.FCStd')
-assert set(ga)==set(ga_info) and len(ga)==294
+assert set(ga)==set(ga_info) and len(ga)==365
 for k,(label,row,col,offset,group) in ga_info.items():
     add(k,label,group,ga[k],row,col,offset)
-assert len(items)==1318
+assert len(items)==1389
 for s,letter in [(-1,'L'),(1,'R')]:
     for part in ['Seal38','Seal40']:
         for name,b in bearing_set(part):

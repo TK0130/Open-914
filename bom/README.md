@@ -25,8 +25,21 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | Row | Catalog number | Part or reference | State |
 |---|---|---|---|
 | P077-08 |  | [GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
+| P077-57 | N 014 532 3 | [GAPumpStud1 / GAPumpStud2 / GAPumpStud3 / GAPumpStud4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P078-03 | N 012 241 11 | [GAPumpWasher1 / GAPumpWasher2 / GAPumpWasher3 / GAPumpWasher4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P078-05 | N 011 008 8 | [GAPumpMount1 / GAPumpMount2 / GAPumpMount3 / GAPumpMount4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P078-47 | N 014 400 3 | [GAFilterStud1 / GAFilterStud2. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P078-58 | N 012 241 11 | [GAFilterLock1 / GAFilterLock2. GA 2.0 oil service study. Only two washers of the shared catalog quantity. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P078-60 | N 011 008 8 | [GAFilterNut1 / GAFilterNut2. GA 2.0 oil service study. Only two nuts of the shared catalog quantity. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
 | P079-36 | 025 101 147 A | [GAStud2R / GAStud2L / GAStud4R / GAStud4L / GAStud6R / GAStud6L / GAStud8R / GAStud8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P079-47 | 021 101 147 A | [GAStud1R / GAStud1L / GAStud3R / GAStud3L / GAStud5R / GAStud5L / GAStud7R / GAStud7L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
+| P080-15 | 021 101 195 | [GASumpDrain. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P080-16 | N 013 805 1 | [GASumpCrush. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P080-20 | 039 101 267 | [GATempPlate. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P080-30 | 039 101 287 | [GATempGasket. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P080-33 | N 013 803 2 | [GATempWasher1 / GATempWasher2. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P080-35 | N 010 210 13 | [GATempBolt1 / GATempBolt2. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P080-37 | 039 101 275 | [GATempGuard. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
 | P083-04 | 039 105 101 A | [GACrank. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P083-08 | 021 105 209 A | [GATimingPinion. GA 2.0 static valve drive study. Inferred 28 teeth. Flanks and mesh need measurement. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |
 | P083-30 | 022 105 273 A | [GAFlywheel. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
@@ -73,6 +86,35 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P094-05 | 021 109 623 E | [GASpringIAR / GASpringIAL / GASpringIBR / GASpringIBL / GASpringEAR / GASpringEAL / GASpringEBR / GASpringEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
 | P094-06 | 021 109 641 B | [GARetainerIAR / GARetainerIAL / GARetainerIBR / GARetainerIBL / GARetainerEAR / GARetainerEAL / GARetainerEBR / GARetainerEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
 | P094-07 | 113 109 651 A | [GALock1IAR / GALock1IAL / GALock2IAR / GALock2IAL / GALock1IBR / GALock1IBL / GALock2IBR / GALock2IBL / GALock1EAR / GALock1EAL / GALock2EAR / GALock2EAL / GALock1EBR / GALock1EBL / GALock2EBR / GALock2EBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates.](../cad/ga/GA20.step) | Study |
+| P096-05 | 021 115 107 A | [GAPumpBody / GAPumpTie1 / GAPumpTie2 / GAPumpTie3 / GAPumpTie4. GA 2.0 oil service study. Housing includes the four cover studs. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-07 | 025 115 111 A | [GAPumpFlangeSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-08 | 021 115 115 A | [GAPumpDrive. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-09 | 021 115 123 | [GAPumpIdler. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-10 | 021 115 133 | [GAPumpRing. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-11 | 021 115 139 A | [GAPumpPin / GAPumpLid. GA 2.0 oil service study. Lid includes the idler pin. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-12 | N 012 226 5 | [GAPumpLock1 / GAPumpLock2 / GAPumpLock3 / GAPumpLock4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-14 | 113 101 175 | [GAPumpNut1 / GAPumpNut2 / GAPumpNut3 / GAPumpNut4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-17 | 021 115 167 | [GAPumpSleeve. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-18 | 021 115 175 | [GASumpRim / GASumpScreen / GASumpNeck. GA 2.0 oil service study. Three-piece study. Gauze is a continuous envelope. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-19 | 021 115 181 | [GASumpLid. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-20 | 021 198 031 B | [GASumpUpper / GASumpLower. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-21 | N 013 805 1 | [GASumpSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-25 |  | [GASumpCap. GA 2.0 oil service study. M8 cap nut. No confirmed number for GA. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-27 | 021 115 351 A | [GAFilterCan / GAFilterBase / GAFilterSeal. GA 2.0 oil service study. OC 28 replacement envelope. No media or bypass internals. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-28 | 021 115 353 A | [GAFilterHead. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-29 | 021 115 359 A | [GAFilterGasket. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-30 | 311 115 411 | [GAOilControlPiston. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-33 | 021 115 411 | [GAOilReliefPiston. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-40 | 021 115 421 B | [GAOilControlSpring. GA 2.0 oil service study. B spring is provisional. Verify revision and rate. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-46 | 021 115 421 A | [GAOilReliefSpring. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-53 | N 013 829 3 | [GAOilControlSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-55 | N 013 845 2 | [GAOilReliefSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-61 | 021 115 431 | [GAOilControlPlug. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P096-63 | PCG 115 431 A | [GAOilReliefPlug. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P097-07 | 039 919 268 | [GATempProbe / GATempTerminal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P097-13 | 900 123 007 30 | [GATempRing. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
+| P102-03 | 021 117 021 B | [CoolTube1 / CoolFin1 / CoolTube2 / CoolFin2 / CoolTube3 / CoolFin3 / CoolTube4 / CoolFin4 / CoolTube5 / CoolFin5 / CoolTube6 / CoolFin6 / CoolTube7 / CoolFin7 / CoolTube8 / CoolFin8 / CoolTube9 / CoolFoot / CoolBack / CoolWrap / CoolFoam1 / CoolFoam2. Uninstalled cooler study. Trial core envelope intersects C05 and R01. See cad/ga.](../cad/ga/Cooler.step) | Study |
+| P102-04 | 021 117 151 A | [CoolSeal1 / CoolSeal2. Uninstalled cooler study. Trial core envelope intersects C05 and R01. See cad/ga.](../cad/ga/Cooler.step) | Study |
 | P139-57 | 039 101 301 C | [GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P141-62 |  | [GACamBearing1R / GACamBearing1L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |
 | P142-03 |  | [GACamBearing2R / GACamBearing2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |

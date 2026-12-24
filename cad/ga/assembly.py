@@ -8,6 +8,10 @@ from case import crankcase
 from timing import camshaft,follower_train
 from rockers import rockers
 from valves import valve_gear
+from pump import pump
+from sump import sump,temperature
+from pressure import pressure
+from filtration import filtration
 folder=dest
 work=stage
 import numpy as np
@@ -15,7 +19,7 @@ import numpy as np
 def write(name,data):
     (folder/name).write_text(json.dumps(data,indent=2)+'\n')
 if __name__=='__main__':
-    for fn in (crankcase,crankshaft,pistons,barrels,heads,valve_gear,camshaft,follower_train,rockers):fn()
+    for fn in (crankcase,crankshaft,pistons,barrels,heads,valve_gear,camshaft,follower_train,rockers,pump,sump,temperature,pressure,filtration):fn()
     doc=App.newDocument('GA20')
     summary={}
     meta={k:r for k,(q,r) in parts.items()}
@@ -28,7 +32,7 @@ if __name__=='__main__':
                               EvidencePath='cad/ga/README.md').items():
             ob.addProperty('App::PropertyString',key,'Open914')
             setattr(ob,key,value)
-        m=MeshPart.meshFromShape(Shape=q,LinearDeflection=.025,AngularDeflection=.115 if 'Ball' in k else .145,Relative=False)
+        m=MeshPart.meshFromShape(Shape=q,LinearDeflection=.025,AngularDeflection=.045 if k=='GAFilterSeal' else .115 if 'Ball' in k else .145,Relative=False)
         summary[k]=dict(volume_mm3=q.Volume,faces=len(q.Faces),closed=m.isSolid(),
                         mesh_area_delta=abs(m.Area/q.Area-1))
         if not m.isSolid() or summary[k]['mesh_area_delta']>.002:print('MESH',k,summary[k],flush=True)

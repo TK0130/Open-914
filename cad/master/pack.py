@@ -9,32 +9,12 @@ native='--stl' in sys.argv
 if native:import bpy
 else:import fast_simplification as fs
 parts=json.loads((here/'parts.json').read_text())
-assert len(parts)==len({r['key'] for r in parts})==1351
+assert len(parts)==len({r['key'] for r in parts})==1422
 paths=[build/'master-mesh'/(r['key']+'.npz') for r in parts]
 def geometry(i):
     with np.load(paths[i]) as a:return a['v'],a['f']
-def split_creases(v,f):
-    # Keep the browser's interpolated normals from crossing sharp folded edges.
-    # Copy only indices/vertices for shading. All triangle positions stay fixed.
-    tri=v[f].astype(float)
-    n=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0])
-    n/=np.maximum(np.linalg.norm(n,axis=1)[:,None],1e-15)
-    faces=np.empty(f.shape,dtype=np.int64)
-    vertices=[]
-    groups=[[] for _ in v]
-    for i,face in enumerate(f):
-        direction=n[i]
-        for j,k in enumerate(face):
-            for normal,idx in groups[k]:
-                if direction @ normal > .90:break
-            else:
-                idx=len(vertices)
-                vertices.append(v[k])
-                groups[k].append((direction,idx))
-            faces[i,j]=idx
-    out=np.asarray(vertices)
-    assert np.array_equal(out[faces],v[f])
-    return out,faces
+sys.path.insert(0,str(here))
+from webmesh import split_creases
 
 def reduced(v,f,target):
     if len(f)<=target:return v,f
@@ -70,7 +50,7 @@ def stl(v,f):
     t['normal']=n/np.maximum(length[:,None],1.e-15);t['vertices']=xyz
     return t[length>1e-10]
 # Allocate by detail and extent, reserving space even for individual fasteners.
-active=sum(r['base'] for r in parts);assert active==1318
+active=sum(r['base'] for r in parts);assert active==1389
 budget=169000-48*active
 arr=[];ranges=[];total=0;web=0;blobs=[]
 for i,r in enumerate(parts):

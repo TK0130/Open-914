@@ -31,9 +31,11 @@ const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR',
 const bumperKeys=new Set(['B01','B02','B03L','B03R','B04L','B04R','B09']);
 const windshieldKeys=new Set('G01 G02 G03L G03R G04 G05L G05R G06'.split(' '));
 const cowlKeys=new Set([...windshieldKeys,...'U01 U02 U03 U04 E05 E01L E01R'.split(' ')]);
-const screenFit=new Set([...windshieldKeys,...'U01 U02 U03 U04 G38 G45L G45R E10 E11'.split(' ')]);
+const surroundKeys=new Set([...windshieldKeys,...'U03 U04 G38 G45L G45R PostRailL PostRailR'.split(' ')]);
+const screenFit=new Set([...surroundKeys,...'U01 U02 E10 E11'.split(' ')]);
+const cornerFit=new Set([...screenFit,...'G10L G11L G12L G13L E12L E13L'.split(' ')]);
 const roofKeys=new Set('E10 E11 E12L E12R E13L E13R E14L E14R G39'.split(' '));
-const fittedRoof=new Set([...roofKeys,...'U03 U04 U07 U08 U09 U10 U12L U12R U13L U13R U17L U17R G01 G02 G03L G03R G04 G05L G05R G06 G07 G08 G10L G10R G11L G11R G12L G12R G13L G13R G14L G14R G37L G37R G38 G40L G40R G41L G41R G42L G42R G43 G44 G45L G45R'.split(' ')]);
+const fittedRoof=new Set([...roofKeys,...'U03 U04 U07 U08 U09 U10 U12L U12R U13L U13R U17L U17R G01 G02 G03L G03R G04 G05L G05R G06 G07 G08 G10L G10R G11L G11R G12L G12R G13L G13R G14L G14R G37L G37R G38 G40L G40R G41L G41R G42L G42R G43 G44 G45L G45R PostRailL PostRailR'.split(' ')]);
 const sill=o=>/^(C0[6-9]|C10|B11|B12)[LR]$/.test(o.key)||o.group==='Rocker hardware';
 const hatchKeys=new Set('B13 B15 B16L B16R B18L B18R B19 B20L B20R B21L B21R SpringL SpringR LidHook LetterP LetterO LetterR LetterS LetterC LetterH LetterE B14 B17L B17R'.split(' '));
 const rearBumper=new Set('B05 B06 B07L B07R B08 B10'.split(' '));
@@ -80,6 +82,8 @@ const views={
  cowl:['Cowl and air intake',o=>o.key==='U01'||o.key==='U02','Orbit underneath to inspect the hood gutter, folded rear wall, intake trough and twin drains.'],
  cowlfit:['Cowl and glass fit',o=>cowlKeys.has(o.key),'Inspect the transition from the hood to the glass. Hide the windshield to see the curved ledge. The 6.2 mm seal depth is provisional.'],
  windshield:['Windshield and trim',o=>windshieldKeys.has(o.key),'Orbit to compare the wrap at the cowl and header. Select the glass to see the surface without transparency.'],
+ surround:['Windshield surround',o=>surroundKeys.has(o.key),'Body-color frame, bright reveal and main seal. Explode to separate the glass, ledge, rubber and two retaining rails.'],
+ post:['Left windshield corner',o=>cornerFit.has(o.key),'Inspect the turn from the A-post to the header. Hide the roof or main seal to inspect the return. Section sizes are provisional.'],
  glassfit:['Installed windshield',o=>screenFit.has(o.key),'Inspect the lower bow above the wipers and the transitions into both pillars. The bond depth and rake still need measurement.'],
  driver:['Driver seat',driver,'Explode to lift five upholstered covers and their foam pads from the one-piece fiberglass shell.'],
  shell:['Fiberglass seat shell',o=>o.key==='SeatShellL','Continuous molded base, raised sides, back and headrest support. Hidden surfaces are estimated from photos and scan sections.'],
@@ -173,9 +177,13 @@ async function unpack(o){
  const stream=new Blob([compressed]).stream().pipeThrough(new DecompressionStream('deflate'));
  const data=await new Response(stream).arrayBuffer(),nv=o.count*3;
  const raw=new Uint16Array(data,0,nv),p=new Float32Array(nv),n=new Float32Array(nv);
- const f=o.wide?new Uint32Array(data.slice(nv*2)):new Uint16Array(data,nv*2);
+ const end=nv*2+o.faces*(o.wide?12:6);
+ const f=o.wide?new Uint32Array(data.slice(nv*2,end)):new Uint16Array(data,nv*2,3*o.faces);
  for(let i=0;i<nv;i++)p[i]=o.lo[i%3]+raw[i]*o.span[i%3]/65535;
- for(let i=0;i<f.length;i+=3){
+ if(o.smooth){
+ const normals=new Int8Array(data,end);
+ for(let i=0;i<nv;i++)n[i]=normals[i]/127;
+ }else for(let i=0;i<f.length;i+=3){
  const a=3*f[i],b=3*f[i+1],c=3*f[i+2];
  const x=p[b]-p[a],y=p[b+1]-p[a+1],z=p[b+2]-p[a+2],u=p[c]-p[a],v=p[c+1]-p[a+1],w=p[c+2]-p[a+2];
  let nx=y*w-z*v,ny=z*u-x*w,nz=x*v-y*u,d=Math.hypot(nx,ny,nz)||1;
@@ -228,11 +236,12 @@ function draw(at=null){
  for(let j=0;j<3;j++){const k=rot[i+3*j];center+=k*(o.lo[j]+o.span[j]/2+o.shift[j]);rad+=Math.abs(k)*o.span[j]/2}
  lo[i]=Math.min(lo[i],center-rad);hi[i]=Math.max(hi[i],center+rad)}}
  let mid=lo.map((_,i)=>lo.reduce((sum,x,j)=>sum+(x+hi[j])*.5*rot[i*3+j],0));
- const fixed=!solo&&+$('range').value===0,detail=G.value==='corner'&&fixed,cowlFit=G.value==='cowlfit'&&fixed;
+ const fixed=!solo&&+$('range').value===0,detail=G.value==='corner'&&fixed,cowlFit=G.value==='cowlfit'&&fixed,post=G.value==='post'&&fixed;
+ if(post)mid=[594,-610,1018];
  if(detail)mid=[-1128,-733,445];
  if(cowlFit)mid=[-5,0,680];
- const size=detail?zoom*Math.min(w/655,h/445):cowlFit?zoom*Math.min(w/925,h/510):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
- gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,detail||cowlFit?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
+ const size=post?zoom*Math.min(w/245,h/173):detail?zoom*Math.min(w/655,h/445):cowlFit?zoom*Math.min(w/925,h/510):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
+ gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,detail||cowlFit||post?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
  gl.uniform1i(U('picking'),!!at);gl.uniform1i(U('installed'),G.value==='glassfit');
  const panes=[];
  function paint(o,transparent){
@@ -240,7 +249,7 @@ function draw(at=null){
  gl.uniform1i(U('glazing'),transparent);gl.uniform1i(U('amber'),o.key.startsWith('L15'));
  gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
  gl.uniform1i(U('topFinish'),o.key==='E10');
- gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')));
+ gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')||/^G0[3456]/.test(o.key)));
  let id=o.i+1;
  gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:o.rgb);
  gl.drawElements(gl.TRIANGLES,o.faces*3,o.wide?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}
@@ -325,6 +334,8 @@ function change(){
  else if(G.value==='bumperback')pose(-1.36,.42);
  else if(G.value==='cowl')pose(-1.25,.90);
  else if(G.value==='cowlfit')pose(-1.27,.89);
+ else if(G.value==='post')pose(-.73,.5);
+ else if(G.value==='surround')pose(-1.15,.77);
  else if(G.value==='glassfit')pose(-.25,.73);
  else if(['driver','padding','shell','trimseat'].includes(G.value))pose(-.98,.36);
  else if(['discfit','caliper','splash'].includes(G.value))pose(-.51,.32);
@@ -377,7 +388,7 @@ let drag=null,hoverRequest=0;
 const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
- const parent=/^(CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
+ const parent=/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

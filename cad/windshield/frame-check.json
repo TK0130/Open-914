@@ -1,0 +1,51 @@
+{
+  "projected_wall": [
+    {
+      "samples": 108181,
+      "min_mm": 0.722,
+      "max_mm": 1.4448
+    },
+    {
+      "samples": 108181,
+      "min_mm": 0.7181,
+      "max_mm": 1.4367
+    }
+  ],
+  "right_post_sections": [
+    {
+      "u_mm": 210,
+      "prior_frame_to_rubber_mm": 24.5508,
+      "frame_to_rail_mm": 0.08,
+      "rail_to_rubber_mm": 0.22,
+      "frame_to_ledge_mm": 0.0648
+    },
+    {
+      "u_mm": 260,
+      "prior_frame_to_rubber_mm": 22.1741,
+      "frame_to_rail_mm": 0.08,
+      "rail_to_rubber_mm": 0.22,
+      "frame_to_ledge_mm": 0.0648
+    },
+    {
+      "u_mm": 390,
+      "prior_frame_to_rubber_mm": 16.0425,
+      "frame_to_rail_mm": 0.08,
+      "rail_to_rubber_mm": 0.22,
+      "frame_to_ledge_mm": 0.0648
+    },
+    {
+      "u_mm": 520,
+      "prior_frame_to_rubber_mm": 10.0694,
+      "frame_to_rail_mm": 0.08,
+      "rail_to_rubber_mm": 0.22,
+      "frame_to_ledge_mm": 0.0648
+    },
+    {
+      "u_mm": 590,
+      "prior_frame_to_rubber_mm": 7.0369,
+      "frame_to_rail_mm": 0.08,
+      "rail_to_rubber_mm": 0.22,
+      "frame_to_ledge_mm": 0.0648
+    }
+  ]
+}

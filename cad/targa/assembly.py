@@ -18,6 +18,13 @@ def collect():
 def preview(parts,name):
     data=[mesh(k,q,color=members[k][2]) for k,q in parts.items()]
     (build/('targa-'+name+'.json')).write_text(json.dumps(data))
+def installed():
+    src=original()
+    doc=App.openDocument(str(here.parent/'windshield/Windshield.FCStd'))
+    src.update({o.Name:o.Shape.copy() for o in doc.Objects if o.TypeId=='Part::Feature'})
+    App.closeDocument(doc.Name)
+    return src
+
 def audit(src,new):
     body={**src,**new}
     tests={};hits=[]
@@ -26,7 +33,7 @@ def audit(src,new):
         for key,b in bounds.items():
             if key==k or key+' '+k in tests or not bounds[k].intersect(b):continue
             common=q.common(body[key])
-            volume=abs(common.Volume)
+            volume=sum(abs(piece.Volume) for piece in common.Solids)
             tests[k+' '+key]=round(volume,8)
             if volume>.01:
                 hits.append((k,key,volume))
@@ -40,6 +47,6 @@ if __name__=='__main__':
         save('Targa',parts,here)
     if 'preview' in sys.argv:preview(parts,'new')
     if 'audit' in sys.argv or 'before' in sys.argv:
-        src=original()
+        src=installed() if 'audit' in sys.argv else original()
         if 'before' in sys.argv:preview({k:src[k] for k in parts if k in src},'old')
         if 'audit' in sys.argv:audit(src,parts)

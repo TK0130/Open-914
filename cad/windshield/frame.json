@@ -1,0 +1,17 @@
+{
+  "U01": ["Cowl grille and hood seal channel", "P301-08", "#b93b2e", [0.0, 0.0, 216.0]],
+  "U03": ["Windshield frame with hollow posts and header", "P301-05", "#b93b2e", [0.0, 0.0, 177.6]],
+  "U04": ["Recessed windshield seating flange", "P301-05", "#b93b2e", [-35.52, 0.0, 234.24]],
+  "G02": ["Windshield bonding bead", "P334-59", "#222426", [0.0, 0.0, 585.0]],
+  "G04": ["Windshield lower reveal", "P334-49", "#d3d8d9", [-42.56, 0.0, 648.08]],
+  "G06": ["Upper reveal joint", "P334-58", "#d3d8d9", [-68.88, 0.0, 687.09]],
+  "G03L": ["Windshield upper reveal L", "P334-43", "#d3d8d9", [-42.56, 0.0, 648.08]],
+  "G05L": ["Lower reveal joint L", "P334-54", "#d3d8d9", [-68.88, 0.0, 687.09]],
+  "G03R": ["Windshield upper reveal R", "P334-47", "#d3d8d9", [-42.56, 0.0, 648.08]],
+  "G05R": ["Lower reveal joint R", "P334-54", "#d3d8d9", [-68.88, 0.0, 687.09]],
+  "G38": ["Main seal - header and molded corners", "P368-38", "#222426", [0.0, 0.0, 610.0]],
+  "G45R": ["Main seal - A-post R", "P368-38", "#222426", [-73.0, 320.0, 0.0]],
+  "G45L": ["Main seal - A-post L", "P368-38", "#222426", [-73.0, -320.0, 0.0]],
+  "PostRailL": ["A-post seal retaining rail L", "P369-55", "#adb6ba", [-15, -162, -20]],
+  "PostRailR": ["A-post seal retaining rail R", "P369-59", "#adb6ba", [-15, 162, -20]]
+}

@@ -46,7 +46,7 @@ def panel(x,prior):
             ImageDraw.Draw(loop).polygon([xy(q) for q in pts],fill=1)
             mask=ImageChops.logical_xor(mask,loop)
         img.paste(c,(0,0,*img.size),mask)
-    draw_part('U03',steel)
+    draw_part('oldU03' if prior else 'U03',steel if prior else red)
     draw_part('oldU01' if prior else 'U01',red)
     draw_part('oldU04' if prior else 'U04',teal)
     draw_part('G04',ink)

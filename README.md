@@ -39,7 +39,7 @@ The project owner marked the [rear trunk roller bushing](https://tk0130.github.i
 
 ## Explore the model
 
-The [master assembly](cad/master/README.md) opens with 654 solids. Hover over a part to see its name and catalog number. Six transparent panes reveal the seats. The wheels and brakes share their mounting planes, but the rear tires and rims still [intersect provisional chassis parts](cad/fitments/README.md#wheels-and-brakes). There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
+The [master assembly](cad/master/README.md) opens with 656 solids. Hover over a part to see its name and catalog number. Six transparent panes reveal the seats. The wheels and brakes share their mounting planes, but the rear tires and rims still [intersect provisional chassis parts](cad/fitments/README.md#wheels-and-brakes). There are 33 additional references and alternatives in separate views. The [BOM](bom/README.md) tracks modeling progress separately from accuracy. Download the repository and open [BOM.html](BOM.html) locally for search and applicability filters.
 
 | Area | Browser | CAD and evidence |
 | --- | --- | --- |
@@ -48,6 +48,7 @@ The [master assembly](cad/master/README.md) opens with 654 solids. Hover over a 
 | Front brakes and suspension | [Caliper](https://tk0130.github.io/Open-914/#caliper) · [Disc and shield](https://tk0130.github.io/Open-914/#discfit) · [Bushings](https://tk0130.github.io/Open-914/#pivots) | [Parts and static clearances](cad/axle/README.md#front-brakes-and-pivots) |
 | Domed US turn signals | [Lens](https://tk0130.github.io/Open-914/#signal) · [Installed](https://tk0130.github.io/Open-914/#corner) | [Lens geometry and reference photos](cad/fitments/README.md#domed-us-indicator-lenses) |
 | Cowl and air intake | [Cowl](https://tk0130.github.io/Open-914/#cowl) · [Installed close-up](https://tk0130.github.io/Open-914/#cowlfit) | [Formed ledge and estimated seal depth](cad/windshield/README.md#how-the-cowl-meets-the-glass) |
+| Windshield surround | [Frame and seal](https://tk0130.github.io/Open-914/#surround) · [Upper corner](https://tk0130.github.io/Open-914/#post) | [Section checks and references](cad/windshield/README.md#windshield-surround) |
 | Windshield | [Glass and trim](https://tk0130.github.io/Open-914/#windshield) · [Installed](https://tk0130.github.io/Open-914/#glassfit) | [Glass curvature and frame sections](cad/windshield/README.md) |
 | Removable targa top | [Top](https://tk0130.github.io/Open-914/#targa) · [Underside](https://tk0130.github.io/Open-914/#roofunder) · [Installed](https://tk0130.github.io/Open-914/#roofline) | [Roof profile, seals and reference photos](cad/targa/README.md) |
 | Front axle | [Assembly](https://tk0130.github.io/Open-914/#frontaxle) · [Left spindle](https://tk0130.github.io/Open-914/#spindle) · [Suspension](https://tk0130.github.io/Open-914/#suspension) | [Struts, torsion bars and bearing seats](cad/axle/README.md) |

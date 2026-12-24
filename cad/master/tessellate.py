@@ -12,7 +12,7 @@ for i,row in enumerate(parts):
     obj=doc.getObject(row['native'])
     if row['scan']:m=obj.Mesh
     else:
-        fine=row['key'].startswith(('Sill','C07','C10','B11','B12','G01','G02','G03','G04','G05','G06','Letter','Spring','LidHook','B05','B07','B08','B10','B13','B14','B15','B16','B17','B18','B19','B20','B21','U01','U02','U04')) or row['group'] in ('Front suspension','Steering rack','Steering column','Front calipers and shields','Front brakes','Rear brakes','Front bearings','Seal38 option','Seal40 option','Rear height option','Stock roller')
+        fine=row['key'].startswith(('PostRail','Sill','C07','C10','B11','B12','G01','G02','G03','G04','G05','G06','Letter','Spring','LidHook','B05','B07','B08','B10','B13','B14','B15','B16','B17','B18','B19','B20','B21','U01','U02','U04')) or row['group'] in ('Front suspension','Steering rack','Steering column','Front calipers and shields','Front brakes','Rear brakes','Front bearings','Seal38 option','Seal40 option','Rear height option','Stock roller')
         m=MeshPart.meshFromShape(Shape=obj.Shape,LinearDeflection=.025 if fine else .20,AngularDeflection=.145 if fine or row['key'].startswith(('E01','E10','E11','E12','E13','E14','G39','E02','E08','E09','B06','B01','B02','B03','B04','B09','SeatShell','SeatBase','SeatHead','SeatWing','SeatBack','Sport','Rubber','L15')) else .235,Relative=False)
     vertices,faces=m.Topology
     v=np.asarray(vertices,dtype='float64');f=np.array(faces,dtype=np.int32)

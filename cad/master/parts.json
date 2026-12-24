@@ -1694,13 +1694,13 @@
  {
   "key": "U03",
   "native": "U03",
-  "name": "Windshield header and inclined A-pillars",
+  "name": "Windshield frame with hollow posts and header",
   "group": "Upper structure",
   "row": "P301-05",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/windshield/README.md",
   "number": "914 501 195 10",
-  "color": "#89a5b1",
+  "color": "#b93b2e",
   "offset": [
    0.0,
    0.0,
@@ -1718,11 +1718,11 @@
   "category": "image reference CAD",
   "evidence": "cad/windshield/README.md",
   "number": "",
-  "color": "#d1b388",
+  "color": "#b93b2e",
   "offset": [
-   -35.519999999999996,
+   -35.52,
    0.0,
-   234.23999999999998
+   234.24
   ],
   "base": true,
   "scan": false
@@ -2888,7 +2888,7 @@
   "category": "image reference CAD",
   "evidence": "cad/windshield/README.md",
   "number": "477 898 011 A",
-  "color": "#253843",
+  "color": "#222426",
   "offset": [
    0.0,
    0.0,
@@ -2906,7 +2906,7 @@
   "category": "image reference CAD",
   "evidence": "cad/windshield/README.md",
   "number": "914 541 215 10",
-  "color": "#b6bfc1",
+  "color": "#d3d8d9",
   "offset": [
    -42.56,
    0.0,
@@ -2924,9 +2924,9 @@
   "category": "image reference CAD",
   "evidence": "cad/windshield/README.md",
   "number": "914 541 219 11",
-  "color": "#d1b388",
+  "color": "#d3d8d9",
   "offset": [
-   -68.88000000000001,
+   -68.88,
    0.0,
    687.09
   ],
@@ -2942,7 +2942,7 @@
   "category": "image reference CAD",
   "evidence": "cad/windshield/README.md",
   "number": "914 541 213 11",
-  "color": "#b6bfc1",
+  "color": "#d3d8d9",
   "offset": [
    -42.56,
    0.0,
@@ -2960,9 +2960,9 @@
   "category": "image reference CAD",
   "evidence": "cad/windshield/README.md",
   "number": "914 541 217 11",
-  "color": "#d1b388",
+  "color": "#d3d8d9",
   "offset": [
-   -68.88000000000001,
+   -68.88,
    0.0,
    687.09
   ],
@@ -2978,7 +2978,7 @@
   "category": "image reference CAD",
   "evidence": "cad/windshield/README.md",
   "number": "914 541 214 11",
-  "color": "#b6bfc1",
+  "color": "#d3d8d9",
   "offset": [
    -42.56,
    0.0,
@@ -2996,9 +2996,9 @@
   "category": "image reference CAD",
   "evidence": "cad/windshield/README.md",
   "number": "914 541 217 11",
-  "color": "#d1b388",
+  "color": "#d3d8d9",
   "offset": [
-   -68.88000000000001,
+   -68.88,
    0.0,
    687.09
   ],
@@ -3134,13 +3134,13 @@
  {
   "key": "G38",
   "native": "G38",
-  "name": "Windshield frame top seal",
+  "name": "Main seal - header and molded corners",
   "group": "Glass and seals",
   "row": "P368-38",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/windshield/README.md",
   "number": "914 563 039 10",
-  "color": "#253843",
+  "color": "#222426",
   "offset": [
    0.0,
    0.0,
@@ -4322,13 +4322,13 @@
  {
   "key": "G45R",
   "native": "G45R",
-  "name": "Windshield pillar seal run R",
+  "name": "Main seal - A-post R",
   "group": "Glass and seals",
   "row": "P368-38",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/windshield/README.md",
   "number": "914 563 039 10",
-  "color": "#253843",
+  "color": "#222426",
   "offset": [
    -73.0,
    320.0,
@@ -4394,13 +4394,13 @@
  {
   "key": "G45L",
   "native": "G45L",
-  "name": "Windshield pillar seal run L",
+  "name": "Main seal - A-post L",
   "group": "Glass and seals",
   "row": "P368-38",
-  "category": "Crude placeholder",
-  "evidence": "",
+  "category": "image reference CAD",
+  "evidence": "cad/windshield/README.md",
   "number": "914 563 039 10",
-  "color": "#253843",
+  "color": "#222426",
   "offset": [
    -73.0,
    -320.0,
@@ -6637,6 +6637,42 @@
    0,
    200,
    -82
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PostRailL",
+  "native": "PostRailL",
+  "name": "A-post seal retaining rail L",
+  "group": "Glass and seals",
+  "row": "P369-55",
+  "category": "image reference CAD",
+  "evidence": "cad/windshield/README.md",
+  "number": "914 531 823 11",
+  "color": "#adb6ba",
+  "offset": [
+   -15,
+   -162,
+   -20
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PostRailR",
+  "native": "PostRailR",
+  "name": "A-post seal retaining rail R",
+  "group": "Glass and seals",
+  "row": "P369-59",
+  "category": "image reference CAD",
+  "evidence": "cad/windshield/README.md",
+  "number": "914 531 824 11",
+  "color": "#adb6ba",
+  "offset": [
+   -15,
+   162,
+   -20
   ],
   "base": true,
   "scan": false

@@ -3,7 +3,7 @@ from pathlib import Path
 import json,sys
 here=Path(__file__).resolve().parent
 build=here.parents[1]/'build'
-glass_keys={'G01','G02','G03L','G03R','G04','G05L','G05R','G06','U01','U02','U04'}
+glass_keys={'G01','G02','G03L','G03R','G04','G05L','G05R','G06','U01','U02','U03','U04','G38','G45L','G45R','PostRailL','PostRailR'}
 tail_keys={'B13','B05','B06','B07L','B07R','B08','B10','B19','B16L','B16R','B21L','B21R'}
 axle_keys=set(json.loads((here.parent/'axle/parts.json').read_text()))
 def check_fit(path,key,a,b,dv,dc):

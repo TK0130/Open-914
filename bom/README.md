@@ -147,7 +147,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P298-55 | 914 501 073 10 | [R15 Battery pedestal · PP317](../cad/rear.step) | Study |
 | P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
 | P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
-| P301-05 | 914 501 195 10 | [U02 extended intake trough and U04 curved glass seat. Shared firewall row. U03 and U18 remain in cad/upper.step. Individual part numbers unconfirmed.](../cad/windshield/Windshield.step) | Study |
+| P301-05 | 914 501 195 10 | [U03 formed windshield frame with hollow posts and header. U02 intake trough and U04 curved glass seat share the firewall row. U18 remains in cad/upper.step. Parent number only.](../cad/windshield/Windshield.step) | Study |
 | P301-08 | 914 503 057 10 | [U01 crowned cowl, front hood gutter, wiper dishes and rear return against the windshield frame. Photo study.](../cad/windshield/Windshield.step) | Study |
 | P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3, R09 rear lamp lands](../cad/rear.step) | Study |
 | P301-16 | 914 503 903 11 | [E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row.](../cad/rear/QuarterL.step) | Study |
@@ -260,7 +260,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P366-18 |  | [G40R Textured sail facing R · 810-00/40](../cad/glazing.step) | Study |
 | P368-07 | 914 563 901 11 | [E10 Late removable targa roof. Crowned shell, drip rails and latch seats. No latch hardware. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
 | P368-15 | 914 563 321 13 | [E11 Recessed roof lining. EC listing. Recess and padding estimated. Confirm GA applicability. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
-| P368-38 | 914 563 039 10 | [G38 Windshield frame top seal · 811-00/9, upper run only  /  G45L Windshield pillar seal run L · 811-00/9, same seal as G38  /  G45R Windshield pillar seal run R · 811-00/9, same seal as G38](../cad/glazing.step) | Study |
+| P368-38 | 914 563 039 10 | [G38 header and G45L/G45R post sections of ONE 1974-on main seal. Hollow profile and corner transition estimated.](../cad/windshield/Windshield.step) | Study |
 | P368-57 |  | [G39 Rear targa gasket with side returns. The workshop supplement identifies 914 563 077 11. Contact profile and compression unmeasured. Image reference CAD.](../cad/targa/Targa.step) | Study |
 | P369-02 | 914 563 203 10 | [E14L Rear roof seal retaining strip L. Rear seal retaining strip. Split and drilling pattern estimated. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
 | P369-06 | 914 563 204 10 | [E14R Rear roof seal retaining strip R. Rear seal retaining strip. Split and drilling pattern estimated. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
@@ -268,6 +268,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P369-16 | 914 531 866 10 | [E12R Upper window seal channel R. Window seal channel with four screw seats. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
 | P369-25 | 914 531 185 10 | [E13L Targa top to window seal L. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
 | P369-27 | 914 531 186 10 | [E13R Targa top to window seal R. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
+| P369-55 | 914 531 823 11 | [PostRailL left seal retaining strip. Section, length and countersunk screw pattern estimated.](../cad/windshield/Windshield.step) | Study |
+| P369-59 | 914 531 824 11 | [PostRailR right seal retaining strip. Section, length and countersunk screw pattern estimated.](../cad/windshield/Windshield.step) | Study |
 | P428-02 | 914 613 306 17 | [SwitchShell Switch housing and lock boss. No wiring or ignition internals.](../cad/axle/FrontAxle.step) | Study |
 | P428-08 | 914 613 913 14 | [SignalLever Turn signal lever. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P428-09 | 914 613 915 14 | [WiperLever Wiper lever. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |

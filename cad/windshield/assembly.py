@@ -10,13 +10,18 @@ if __name__=='__main__':
     parts=load()
     meta=json.loads((here.parent/'master/parts.json').read_text())
     doc=App.newDocument('Windshield')
-    for r in meta:
-        k=r['key']
-        if k not in parts:continue
+    overrides=json.loads((here/'frame.json').read_text())
+    meta={r['key']:r for r in meta}
+    catalog={r['id']:r['number'] for r in map(json.loads,(here.parents[1]/'bom/8.jsonl').read_text(encoding='utf-8-sig').splitlines())}
+    for k in parts:
+        r=meta.get(k,{})
+        if k in overrides:
+            r['name'],r['row'],r['color'],_=overrides[k]
+            if k.startswith('PostRail'):r['number']=catalog[r['row']]
         obj=doc.addObject('Part::Feature',k)
         obj.Label=k+'  '+r['name']
         obj.Shape=parts[k]
-        for field,value in [('Tracker',r['row']),('PorscheNumber','' if k in ('U02','U04') else r['number']),('DisplayColor','#b93b2e' if k=='U01' else r['color']),
+        for field,value in [('Tracker',r['row']),('PorscheNumber','' if k in ('U02','U04') else r['number']),('DisplayColor',r['color']),
                             ('Evidence','Photo study. Glass surface and installation unverified.')]:
             obj.addProperty('App::PropertyString',field,'Open914')
             setattr(obj,field,value)

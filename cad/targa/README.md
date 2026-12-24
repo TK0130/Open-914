@@ -33,7 +33,7 @@ In the [side photograph](https://barrettjacksoncdn.azureedge.net/staging/carlist
 
 The [cut sections](sections.svg) use the same scale on both sides. The left cut crosses the right window at the high point of the roof. The right cut is 70 mm off center, clear of the central screw. Both are taken from the solids, including the existing glass, roll bar and trim.
 
-[34 interference checks](interference.json) found no overlapping volume among the candidate pairs. [Minimum gaps](clearances.json) are local distances in the stationary model. The window lips clear the raised glass by 0.19 mm, the gasket clears its retainers by 0.05 mm and the bar covering by 0.25 mm. The front edge still sits 2.73 mm from the existing header seal. None of this establishes contact pressure, weather tightness or latch travel.
+[33 interference checks](interference.json) found no overlapping volume among the candidate pairs. [Minimum gaps](clearances.json) are local distances in the stationary model. The window lips clear the raised glass by 0.19 mm, the gasket clears its retainers by 0.05 mm and the bar covering by 0.25 mm. The front edge still sits 1.67 mm from the [revised header seal](../windshield/README.md#windshield-surround). None of this establishes contact pressure, weather tightness or latch travel.
 
 **Still missing** are the working catches, screws, inserts, front padding and locating wedge. The shell includes seats for the hardware. To help validate it, measure the centerline chord and rise above a straightedge, width at both bows, latch-hole spacing and the distance from the rear bow to the trailing edge. Include the year, a photo of the endpoints and any evidence of repairs in a [fit report](../../CONTRIBUTING.md).
 

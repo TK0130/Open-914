@@ -390,9 +390,9 @@
     "note": "C10R Right threshold with six upper rivet holes. Pattern estimated."
   },
   "P301-05": {
-    "state": "Study",
+    "note": "U03 formed windshield frame with hollow posts and header. U02 intake trough and U04 curved glass seat share the firewall row. U18 remains in cad/upper.step. Parent number only.",
     "path": "cad/windshield/Windshield.step",
-    "note": "U02 extended intake trough and U04 curved glass seat. Shared firewall row. U03 and U18 remain in cad/upper.step. Individual part numbers unconfirmed."
+    "state": "Study"
   },
   "P301-08": {
     "state": "Study",
@@ -803,5 +803,20 @@
     "state": "Study",
     "path": "cad/fenders/FrontSet.step",
     "note": "L18R right marker lens. Front fender photo study. Mounting and catalog assignment provisional."
+  },
+  "P368-38": {
+    "note": "G38 header and G45L/G45R post sections of ONE 1974-on main seal. Hollow profile and corner transition estimated.",
+    "path": "cad/windshield/Windshield.step",
+    "state": "Study"
+  },
+  "P369-55": {
+    "note": "PostRailL left seal retaining strip. Section, length and countersunk screw pattern estimated.",
+    "path": "cad/windshield/Windshield.step",
+    "state": "Study"
+  },
+  "P369-59": {
+    "note": "PostRailR right seal retaining strip. Section, length and countersunk screw pattern estimated.",
+    "path": "cad/windshield/Windshield.step",
+    "state": "Study"
   }
 }

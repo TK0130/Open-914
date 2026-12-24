@@ -143,7 +143,13 @@
         "G06",
         "U01",
         "U02",
-        "U04"
+        "U04",
+        "U03",
+        "G38",
+        "G45L",
+        "G45R",
+        "PostRailL",
+        "PostRailR"
       ],
       "evidence": "cad/windshield/README.md"
     },

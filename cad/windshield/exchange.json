@@ -63,6 +63,46 @@
     "adaptive_delta_mm3": 1.4414530369322165e-07,
     "centroid_delta_mm": 2.3466864074473037e-10
   },
+  "Windshield-G38": {
+    "edge_mm": 1.8503782304415162e-10,
+    "original_volume_delta_mm3": 6.984919309616089e-10,
+    "original_centroid_delta_mm": 1.7444817123489317e-10,
+    "volume_mm3": 116962.37655677102,
+    "adaptive_delta_mm3": 9.458744898438454e-10,
+    "centroid_delta_mm": 1.7471733090743537e-10
+  },
+  "Windshield-G45L": {
+    "edge_mm": 1.7535781055737546e-10,
+    "original_volume_delta_mm3": 16.747566007936257,
+    "original_centroid_delta_mm": 0.000485318005488289,
+    "volume_mm3": 92770.75027777787,
+    "adaptive_delta_mm3": 2.473825588822365e-10,
+    "centroid_delta_mm": 8.795313703617797e-11
+  },
+  "Windshield-G45R": {
+    "edge_mm": 1.623018873854368e-10,
+    "original_volume_delta_mm3": 7.275957614183426e-11,
+    "original_centroid_delta_mm": 8.796467184014768e-11,
+    "volume_mm3": 92770.75027777787,
+    "adaptive_delta_mm3": 2.9103830456733704e-11,
+    "centroid_delta_mm": 8.807509430219116e-11
+  },
+  "Windshield-PostRailL": {
+    "edge_mm": 1.583494007044961e-10,
+    "original_volume_delta_mm3": 5.181340384297073e-06,
+    "original_centroid_delta_mm": 4.544741428849116e-06,
+    "volume_mm3": 16085.009629771734,
+    "adaptive_delta_mm3": 1.1991520295850933e-05,
+    "centroid_delta_mm": 5.1323781937034585e-06
+  },
+  "Windshield-PostRailR": {
+    "edge_mm": 1.5533587249694413e-10,
+    "original_volume_delta_mm3": 5.182464519748464e-06,
+    "original_centroid_delta_mm": 4.5447460495535135e-06,
+    "volume_mm3": 16085.009629771734,
+    "adaptive_delta_mm3": 1.1992764484602958e-05,
+    "centroid_delta_mm": 5.132382373438246e-06
+  },
   "Windshield-U01": {
     "edge_mm": 6.304255798813051e-07,
     "original_volume_delta_mm3": 856.5797789140488,
@@ -78,6 +118,14 @@
     "volume_mm3": 207414.6565427552,
     "adaptive_delta_mm3": 4.7194771468639374e-07,
     "centroid_delta_mm": 1.2713704577883748e-09
+  },
+  "Windshield-U03": {
+    "edge_mm": 2.0902874067941834e-10,
+    "original_volume_delta_mm3": 4.693590096663684,
+    "original_centroid_delta_mm": 0.004441512773248687,
+    "volume_mm3": 571014.5275293577,
+    "adaptive_delta_mm3": 0.007744565140455961,
+    "centroid_delta_mm": 6.436718032175875e-07
   },
   "Windshield-U04": {
     "edge_mm": 1.5507745546683613e-09,
@@ -151,6 +199,46 @@
     "adaptive_delta_mm3": 1.4422897720578476e-07,
     "centroid_delta_mm": 2.347113286269235e-10
   },
+  "Open914-G38": {
+    "edge_mm": 1.8503782304415162e-10,
+    "original_volume_delta_mm3": 7.566995918750763e-10,
+    "original_centroid_delta_mm": 1.746384742216591e-10,
+    "volume_mm3": 116962.37655677102,
+    "adaptive_delta_mm3": 9.604264050722122e-10,
+    "centroid_delta_mm": 1.7458185144481818e-10
+  },
+  "Open914-G45L": {
+    "edge_mm": 1.7535781055737546e-10,
+    "original_volume_delta_mm3": 16.747566007921705,
+    "original_centroid_delta_mm": 0.0004853180051499493,
+    "volume_mm3": 92770.75027777784,
+    "adaptive_delta_mm3": 2.764863893389702e-10,
+    "centroid_delta_mm": 8.800763853059283e-11
+  },
+  "Open914-G45R": {
+    "edge_mm": 1.623018873854368e-10,
+    "original_volume_delta_mm3": 8.731149137020111e-11,
+    "original_centroid_delta_mm": 8.801035537664372e-11,
+    "volume_mm3": 92770.75027777784,
+    "adaptive_delta_mm3": 7.275957614183426e-11,
+    "centroid_delta_mm": 8.817423902013587e-11
+  },
+  "Open914-PostRailL": {
+    "edge_mm": 1.583494007044961e-10,
+    "original_volume_delta_mm3": 5.181358574191108e-06,
+    "original_centroid_delta_mm": 4.544741585251775e-06,
+    "volume_mm3": 16085.009629771732,
+    "adaptive_delta_mm3": 1.1991522114840336e-05,
+    "centroid_delta_mm": 5.132378147932014e-06
+  },
+  "Open914-PostRailR": {
+    "edge_mm": 1.5533587249694413e-10,
+    "original_volume_delta_mm3": 5.182479071663693e-06,
+    "original_centroid_delta_mm": 4.544746242882804e-06,
+    "volume_mm3": 16085.009629771732,
+    "adaptive_delta_mm3": 1.1992766303592362e-05,
+    "centroid_delta_mm": 5.132382355398969e-06
+  },
   "Open914-U01": {
     "edge_mm": 6.304255798813051e-07,
     "original_volume_delta_mm3": 856.5797789145145,
@@ -166,6 +254,14 @@
     "volume_mm3": 207414.65654275427,
     "adaptive_delta_mm3": 4.7101639211177826e-07,
     "centroid_delta_mm": 1.271352894865562e-09
+  },
+  "Open914-U03": {
+    "edge_mm": 2.0902874067941834e-10,
+    "original_volume_delta_mm3": 4.693590083159506,
+    "original_centroid_delta_mm": 0.00444151278474409,
+    "volume_mm3": 571014.5275293568,
+    "adaptive_delta_mm3": 0.007744578644633293,
+    "centroid_delta_mm": 6.436634209607814e-07
   },
   "Open914-U04": {
     "edge_mm": 1.5507745546683613e-09,

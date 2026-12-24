@@ -74,7 +74,9 @@ plane=Part.makePlane(480,400,V(-250,0,500),-Y,X)
 def section(q):
     return [[[round(v.x,4),round(v.z,4)] for v in e.discretize(Number=41)] for e in q.section(plane).Edges]
 sections={k:section(current[k]) for k in ('U01','U02','U04','G02','G04','G01')}
-sections.update(U03=section(old_frame['U03']),oldU01=section(old_cowl['U01']),oldU04=section(old_frame['U04']))
+sections['U03']=[[[round(v.x,4),round(v.z,4)] for v in e.discretize(Deflection=.01)]
+                 for w in current['U03'].slice(Y,0) for e in w.Edges if e.BoundBox.XMin<210]
+sections.update(oldU03=section(old_frame['U03']),oldU01=section(old_cowl['U01']),oldU04=section(old_frame['U04']))
 def panel_height(q):
     a=Part.makeLine(V(-131,0,570),V(-131,0,680))
     return max(v.Point.z for v in q.section(a).Vertexes)

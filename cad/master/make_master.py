@@ -12,7 +12,7 @@ sys.path.insert(0,str(cad/'fenders'))
 from export_set import check_splines
 fits=cad/'fitments'
 sys.path.insert(0,str(fits))
-from exchange import check_fit
+from exchange import check_fit,glass_keys
 def interchange(*args):return check_fit(*args) or check_splines(*args)
 def data(p):return json.loads(p.read_text(encoding='utf-8-sig'))
 def load_doc(path):
@@ -71,7 +71,8 @@ assert set(top)==set(roof_info) and set(top)-set(shapes)=={'E14L','E14R'}
 shapes.update(top)
 shapes.update(load_doc(fits/'Signals.FCStd'))
 windshield=load_doc(cad/'windshield/Windshield.FCStd')
-assert set(windshield)=={'G01','G02','G03L','G03R','G04','G05L','G05R','G06','U01','U02','U04'} <= set(shapes)
+frame=data(cad/'windshield/frame.json')
+assert set(windshield)==glass_keys and set(windshield)-set(shapes)=={'PostRailL','PostRailR'}
 shapes.update(windshield)
 tail_info={}
 tail_parts={}
@@ -104,7 +105,7 @@ for r in data(vehicle/'check.json')['parts']:
     if k in tail_info:label,row,c,d=tail_info[k]
     if k in rocker_info:label,row,c,d=rocker_info[k]
     if k in axle_info:label,row,c,d,_=axle_info[k]
-    if k=='U01':c='#b93b2e'
+    if k in frame:label,row,c,d=frame[k]
     if k.startswith('L15'):label='Domed amber turn signal lens '+k[-1]
     add(k,label,bodygroup(r),shapes[k],row,c,d)
 for k in ('E14L','E14R'):
@@ -116,7 +117,10 @@ for k,(label,row,col,offset) in tail_info.items():
     if k in added:add(k,label,'Trim and bumpers',shapes[k],row,col,offset)
 for k,(label,row,col,offset) in rocker_info.items():
     if k in hardware:add(k,label,'Rocker hardware',shapes[k],row,col,offset)
-assert len(items)==369
+for k in ('PostRailL','PostRailR'):
+    label,row,c,d=frame[k]
+    add(k,label,'Glass and seals',shapes[k],row,c,d)
+assert len(items)==371
 print('Reviewed body loaded',flush=True)
 discs={k:load_doc(cad/'discs'/(k+'.FCStd'))[k] for k in ('FrontDisc','RearDisc','RearAlt','Retainer')}
 for s,letter in [(-1,'L'),(1,'R')]:
@@ -132,7 +136,7 @@ for s,letter in [(-1,'L'),(1,'R')]:
             c='#c3a16c' if 'Cage' in name else '#dce4eb' if 'Roller' in name else '#98a8b6'
             travel=1 if part=='Outer' else -1
             add(name+letter,label,'Front bearings',wheel(b,True,s),row,c,[0,s*(380+travel*(150+(75 if 'Cone' in name else -55 if 'Cup' in name else 0))),0])
-assert len(items)==459
+assert len(items)==461
 rim=load_doc(fits/'Road.FCStd')
 seat=load_doc(fits/'Bucket.FCStd')
 road_info=data(fits/'Road.json')
@@ -144,10 +148,10 @@ for s,letter in [(-1,'L'),(1,'R')]:
     for k,(label,row,col,delta) in seat_info.items():
         if not k.startswith('SeatBase') and s>0:row='P351-34'
         add(k+letter,label+' '+letter,'Seats',at(seat[k],563,364*s,187),row,col,delta)
-assert len(items)==509
+assert len(items)==511
 for k,(label,row,col,offset,group) in axle_info.items():
     if k!='F01':add(k,label,group,shapes[k],row,col,offset)
-assert len(items)==654
+assert len(items)==656
 for s,letter in [(-1,'L'),(1,'R')]:
     for part in ['Seal38','Seal40']:
         for name,b in bearing_set(part):

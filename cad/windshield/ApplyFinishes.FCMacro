@@ -1,0 +1,17 @@
+"""Apply the stored windshield finishes in the active FreeCAD document."""
+import FreeCAD as App
+
+def apply_surround(doc):
+    if doc is None:
+        raise RuntimeError('Open Windshield.FCStd or Open914.FCStd first.')
+    keys='U01 U03 U04 G01 G02 G03L G03R G04 G05L G05R G06 G38 G45L G45R PostRailL PostRailR'
+    for key in keys.split():
+        part=doc.getObject(key)
+        if part is None or 'DisplayColor' not in part.PropertiesList:
+            continue
+        colour=part.DisplayColor
+        part.ViewObject.ShapeColor=tuple(int(colour[i:i+2],16)/255. for i in (1,3,5))
+        part.ViewObject.DisplayMode='Shaded'
+        part.ViewObject.Transparency=72 if key=='G01' else 0
+
+apply_surround(App.ActiveDocument)

@@ -76,7 +76,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 687
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 689
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -106,7 +106,7 @@ for key, (row, label, color, offset) in members.items():
     assert entry["category"] == "image reference CAD"
     assert step.count(("PRODUCT('" + key + "  ").encode()) == 1
 roof_fit = read(roof / "interference.json")
-assert len(roof_fit) == 34 and all(0 <= v < .01 for v in roof_fit.values())
+assert len(roof_fit) == 33 and all(0 <= v < .01 for v in roof_fit.values())
 gaps = read(roof / "clearances.json")
 for side in "LR":
     assert 0 < gaps[f"E13{side} G11{side}"] < .3
@@ -164,7 +164,7 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 654 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 656 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
 products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_bytes())
@@ -280,7 +280,7 @@ for tag,r in audit.items():
         assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
 
 windshield = here.parent / "windshield"
-glass_keys = {"G01","G02","G03L","G03R","G04","G05L","G05R","G06","U01","U02","U04"}
+glass_keys = {"G01","G02","G03L","G03R","G04","G05L","G05R","G06","U01","U02","U03","U04","G38","G45L","G45R","PostRailL","PostRailR"}
 assert glass_keys <= set(active)
 assert features(windshield / "Windshield.FCStd") == {k:"Part::Feature" for k in glass_keys}
 step = (windshield / "Windshield.step").read_bytes()
@@ -288,8 +288,15 @@ for k in glass_keys:
     assert assigned[k] == ("image reference CAD", "cad/windshield/README.md")
     assert step.count(("PRODUCT('" + k + "  ").encode()) == 1
 glass_fit = read(windshield / "interference.json")
-assert len(glass_fit) == 108 and all(0 <= v < .01 for v in glass_fit.values())
-assert {"G01 U03","U04 G01","U01 G04","U01 U02","U01 E05","U01 U03","U04 G02","G01 G38","G01 G02","G01 G04"} <= glass_fit.keys()
+assert len(glass_fit) == 207 and all(0 <= v < .01 for v in glass_fit.values())
+assert {"G01 U03","G01 U04","G04 U01","U01 U02","U01 E05","U01 U03","G02 U04","G01 G38",
+        "G01 G02","G01 G04","G38 U03","G38 E10","PostRailL U03","PostRailR U03",
+        "G45L PostRailL","G45R PostRailR"} <= glass_fit.keys()
+for k, spec in read(windshield / "frame.json").items():
+    entry = next(o for o in parts if o["key"] == k)
+    assert [entry[t] for t in ("name","row","color","offset")] == spec
+for cut in read(windshield / "frame-check.json")["right_post_sections"]:
+    assert 0 < cut["frame_to_rail_mm"] < .2 and 0 < cut["rail_to_rubber_mm"] < .5
 glass_checks = read(windshield / "exchange.json")
 assert set(glass_checks) == {doc+"-"+k for doc in ("Windshield","Open914") for k in glass_keys}
 for name, row in glass_checks.items():
@@ -398,12 +405,14 @@ for row, entry, chunk in zip(parts, catalog, chunks):
     assert all(entry[k] == v for k, v in row.items()), row["key"]
     data = zlib.decompress(base64.b64decode(chunk, validate=True))
     n, f = entry["count"], entry["faces"]
-    assert n >= 3 and f > 0 and len(data) == n * 6 + f * (12 if entry["wide"] else 6)
+    end = n * 6 + f * (12 if entry["wide"] else 6)
+    assert bool(entry.get("smooth")) == row["key"].startswith(("U03","G38","G45"))
+    assert n >= 3 and f > 0 and len(data) == end + (n * 3 if entry.get("smooth") else 0)
     if row["key"] in ("E02L", "E02R"):
         # Decimating these strongly nonuniform meshes can erase the rolled lip.
         assert f > 200000 and entry["wide"]
         for dim in range(3):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
-    assert max(memoryview(data)[n * 6:].cast("I" if entry["wide"] else "H")) < n
+    assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
       f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

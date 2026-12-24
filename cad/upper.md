@@ -10,6 +10,8 @@ The upper module adds 27 solids. In FreeCAD expand Scuttle, Targa or Wheelhouses
 
 ## Cowl and windshield
 
+The [master windshield and cowl study](windshield/README.md) supersedes U01–U04 below. The old parts remain available for comparison.
+
 ![Windshield, cowl and lower posts](../docs/cowl.png)
 
 | Members | Features and evidence |

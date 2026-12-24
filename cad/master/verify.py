@@ -480,6 +480,42 @@ spairs=read(ga_folder/'strut-fit.json')
 assert len(spairs)==17 and max(spairs.values())<.001
 wound=read(ga_folder/'strut-exchange.json')['Strut-StrutCoil']
 assert wound['adaptive_delta_mm3']<.1 and wound['boundary_mm']<.001 and wound['centroid_delta_mm']<.001
+# PET 501-00. Three alternative blanks plus two sets of fixing hardware.
+kit=read(ga_folder/'shimkit.json')
+assert len(kit)==21 and features(ga_folder/'ShimKit.FCStd')=={k:'Part::Feature' for k in kit}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'ShimKit.step').read_bytes())==[b'ShimKit']+[(k+'  '+v[0]).encode() for k,v in kit.items()]
+kit_fit=read(ga_folder/'shimkit-fit.json')
+assert len(kit_fit)==6 and max(kit_fit.values())==0
+kit_data=read(ga_folder/'shim-check.json')
+assert [r['thickness'] for r in kit_data['shims']]==[2,3,4]
+assert kit_data['console_triangle_mm']==[26,52,58.1378]
+assert len(kit_data['center_comparisons'])==4 and min(a['max_side_error'] for a in kit_data['center_comparisons'].values())>13
+thread=kit_data['bolt']
+assert (thread['under_head'],thread['head_height'],thread['across_flats'],thread['pitch'])==(55,6.4,17,1.5)
+assert len(thread['witness_z'])==len(thread['step_z'])>=14
+assert max(abs(a-b) for a,b in zip(thread['witness_z'],thread['step_z']))<.001
+assert all(abs(b-a-1.5)<.002 for a,b in zip(thread['step_z'][1:],thread['step_z'][2:]))
+assert len(kit_data['washer_radial_gaps'])==6 and min(kit_data['washer_radial_gaps'])>.14
+kit_lines=(root/'viewer/shimkit.js').read_text(encoding='utf8').splitlines()
+kit_rows=json.loads(kit_lines[0].removeprefix('catalog.push(...').removesuffix(');'))
+kit_blobs=json.loads(kit_lines[1].removeprefix('const kitMeshes=').removesuffix(';'))
+kit_indices=json.loads(kit_lines[2].removeprefix('chunks.push(...').removesuffix('.map(i=>kitMeshes[i]));'))
+assert len(kit_blobs)==9 and len(kit_indices)==21 and [r['key'] for r in kit_rows]==list(kit)
+kit_pet={r['id']:r for r in map(json.loads,(root/'bom/5.jsonl').read_text(encoding='utf8').splitlines())}
+for row in ('08','10','12','21','23','25'):
+    key='P242-'+row
+    records=[r for r in kit_rows if r['row']==key]
+    assert len(records)==(6 if int(row)<20 else 1)
+    assert kit_pet[key]['qty']==('6' if int(row)<20 else 'X')
+    assert all(r['number']==kit_pet[key]['number'] and r['key'] in progress[key]['note'] for r in records)
+    assert progress[key]['state']=='Study' and progress[key]['path']=='cad/ga/ShimKit.step'
+for row,i in zip(kit_rows,kit_indices):
+    assert not row['base'] and row['category']=='image reference CAD'
+    assert [row[k] for k in ('name','row','color','offset','group')]==kit[row['key']]
+    raw=zlib.decompress(base64.b64decode(kit_blobs[i],validate=True))
+    assert len(raw)==6*row['count']+row['faces']*(12 if row['wide'] else 6)
+    assert max(memoryview(raw)[6*row['count']:].cast('I' if row['wide'] else 'H'))<row['count']
+
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')
 body_check=read(ga_folder/'body-fit.json')
@@ -953,4 +989,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

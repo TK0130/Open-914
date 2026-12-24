@@ -16,6 +16,7 @@ viewer/strut.js binary
 viewer/skins.js binary
 viewer/returns.js binary
 viewer/arches.js binary
+viewer/shimkit.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary

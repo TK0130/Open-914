@@ -10,7 +10,21 @@ catalog={r['id']:r['number'] for f in ("1","3","5","8") for r in map(json.loads,
 def publish(title):
     data=json.loads((here/(title+'.json')).read_text())
     rows=[];chunks=[]
+    used={};indices=[]
     for k,(name,row,col,offset,group) in data.items():
+        if title=='shimkit':
+            # The three sets on either side are exact translations.
+            # Preserve separate labels, IDs, explosion and selection.
+            template=k if k.startswith('CamShim') else k[:-1]+'1'
+            if template in used:
+                ref,index=used[template]
+                lo=[ref['lo'][0]+118*(int(k[-1])-1),*ref['lo'][1:]]
+                with np.load(root/'build'/'ga'/(k+'.npz')) as m:
+                    assert np.max(abs(m['v'].min(0)-lo))<.02
+                    assert np.max(abs(m['v'].max(0)-lo-ref['span']))<.02
+                rows.append(dict(ref,key=k,name=name,offset=offset,lo=lo))
+                indices.append(index)
+                continue
         with np.load(root/'build'/'ga'/(k+'.npz')) as mesh:
             v,f=split_creases(mesh['v'],mesh['f'])
         low=v.min(0)
@@ -28,8 +42,14 @@ def publish(title):
         rows.append(dict(key=k,name=name,row=row,number=number,color=col,offset=offset,
                          group=group,base=False,scan=False,category='image reference CAD',evidence='cad/ga/README.md',
                          size=span.round(1).tolist(),lo=low.tolist(),span=span.tolist(),faces=len(f),count=len(v),wide=wide))
+        if title=='shimkit':
+            indices.append(len(chunks)-1)
+            used[k]=(rows[-1],indices[-1])
     def compact(v):return json.dumps(v,separators=(',',':'))
     script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
+    if title=='shimkit':
+        script='catalog.push(...'+compact(rows)+');\nconst kitMeshes='+compact(chunks)+';\n'
+        script+='chunks.push(...'+compact(indices)+'.map(i=>kitMeshes[i]));\n'
     if title=='skins':
         pose=json.loads((here/'body-pose.json').read_text())
         probes=json.loads((here/'returns-joints.json').read_text())['sections']
@@ -63,3 +83,4 @@ if __name__=='__main__':
     publish('skins')
     publish('returns')
     publish('arches')
+    publish('shimkit')

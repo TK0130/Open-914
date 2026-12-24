@@ -1,0 +1,233 @@
+{
+  "CamShim2": [
+    "2 mm rear camber shim, alternative",
+    "P242-21",
+    "#b4bec1",
+    [
+      -52.0,
+      -0.0,
+      -0.0
+    ],
+    "Camber shims"
+  ],
+  "CamShim3": [
+    "3 mm rear camber shim, alternative",
+    "P242-23",
+    "#a3b2b6",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Camber shims"
+  ],
+  "CamShim4": [
+    "4 mm rear camber shim, alternative",
+    "P242-25",
+    "#93a6ad",
+    [
+      52.0,
+      0.0,
+      0.0
+    ],
+    "Camber shims"
+  ],
+  "CamBoltR1": [
+    "M10 x 55 outer mount bolt R1",
+    "P242-08",
+    "#bea05e",
+    [
+      -0.0,
+      -8.0,
+      -0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamLockR1": [
+    "M10 split lock washer, free R1",
+    "P242-10",
+    "#726654",
+    [
+      0.0,
+      58.0,
+      0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamPlugR1": [
+    "Trailing arm stopper R1",
+    "P242-12",
+    "#e1ded0",
+    [
+      0.0,
+      22.0,
+      22.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamBoltR2": [
+    "M10 x 55 outer mount bolt R2",
+    "P242-08",
+    "#bea05e",
+    [
+      -0.0,
+      -8.0,
+      -0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamLockR2": [
+    "M10 split lock washer, free R2",
+    "P242-10",
+    "#726654",
+    [
+      0.0,
+      58.0,
+      0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamPlugR2": [
+    "Trailing arm stopper R2",
+    "P242-12",
+    "#e1ded0",
+    [
+      0.0,
+      22.0,
+      22.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamBoltR3": [
+    "M10 x 55 outer mount bolt R3",
+    "P242-08",
+    "#bea05e",
+    [
+      -0.0,
+      -8.0,
+      -0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamLockR3": [
+    "M10 split lock washer, free R3",
+    "P242-10",
+    "#726654",
+    [
+      0.0,
+      58.0,
+      0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamPlugR3": [
+    "Trailing arm stopper R3",
+    "P242-12",
+    "#e1ded0",
+    [
+      0.0,
+      22.0,
+      22.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamBoltL1": [
+    "M10 x 55 outer mount bolt L1",
+    "P242-08",
+    "#bea05e",
+    [
+      0.0,
+      8.0,
+      0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamLockL1": [
+    "M10 split lock washer, free L1",
+    "P242-10",
+    "#726654",
+    [
+      -0.0,
+      -58.0,
+      -0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamPlugL1": [
+    "Trailing arm stopper L1",
+    "P242-12",
+    "#e1ded0",
+    [
+      0.0,
+      -22.0,
+      22.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamBoltL2": [
+    "M10 x 55 outer mount bolt L2",
+    "P242-08",
+    "#bea05e",
+    [
+      0.0,
+      8.0,
+      0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamLockL2": [
+    "M10 split lock washer, free L2",
+    "P242-10",
+    "#726654",
+    [
+      -0.0,
+      -58.0,
+      -0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamPlugL2": [
+    "Trailing arm stopper L2",
+    "P242-12",
+    "#e1ded0",
+    [
+      0.0,
+      -22.0,
+      22.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamBoltL3": [
+    "M10 x 55 outer mount bolt L3",
+    "P242-08",
+    "#bea05e",
+    [
+      0.0,
+      8.0,
+      0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamLockL3": [
+    "M10 split lock washer, free L3",
+    "P242-10",
+    "#726654",
+    [
+      -0.0,
+      -58.0,
+      -0.0
+    ],
+    "Trailing arm fasteners"
+  ],
+  "CamPlugL3": [
+    "Trailing arm stopper L3",
+    "P242-12",
+    "#e1ded0",
+    [
+      0.0,
+      -22.0,
+      22.0
+    ],
+    "Trailing arm fasteners"
+  ]
+}

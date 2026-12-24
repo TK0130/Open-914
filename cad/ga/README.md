@@ -131,6 +131,29 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Rear alignment hardware
+
+[Kit in 3D](https://tk0130.github.io/Open-914/#shimkit) · [Shims](https://tk0130.github.io/Open-914/#camshims) · [Bolt and washer](https://tk0130.github.io/Open-914/#cambolt) · [Stopper](https://tk0130.github.io/Open-914/#camplug) · [FreeCAD](ShimKit.FCStd) · [STEP](ShimKit.step)
+
+**Image reference CAD.** This bench study covers six previously unmodeled lines on [US PET plate 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241). The 21 solids represent six sets of hardware plus one sample of each available shim thickness. The two rows of screws correspond to opposite sides of the car. Their display positions carry no chassis coordinates. The [factory explanation of rear alignment](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=94) places shims between the outer bearing and the chassis. The required stack varies with the vehicle.
+
+![Plate cutting profile, longitudinal bolt section and related hardware](shimkit.png)
+
+| PET item | Part number | What the model represents |
+|---|---|---|
+| 2 | 900 074 192 01 | Six M10 × 55 hex bolts. The [DIN 931 comparison part](https://eshop.wuerth.de/Hexagon-bolt-with-shank-DIN-931-steel-88-plain-SCR-HEX-DIN931-88-WS17-M10X55/005110%2055.sku/en/US/EUR/) provides 17 across flats, 6.4 head height and a nominal 26 mm threaded end. The model uses a [coarse 1.5 mm pitch](https://chipatlas.net/drawings-and-tolerances/iso-metric-threads/), 60° flanks, rounded roots and a chamfered end. The lead termination, under-head fillet, finish and original fastener class are unverified. |
+| 3 | N 015 375 1 | Six M10 lock washers. The [replacement kit](https://914rubber.com/914-trailing-arm-shim-hw-kit) shows split washers. A [DIN 127 comparison table](https://www.wasi.de/fileadmin/wasi/pdf/Kataloge/Kataloge/WASI_NORM-Katalog_2105_DE.pdf#page=47) informs the 3.5 × 2.2 section and 4.4 free height. The trial bore is 10.3. Gap angle and edge rounds are estimates. |
+| 4 | PCG 331 520 00 | Six plugs. The [parts diagram](https://www.autoatlanta.com/pages/914-70-76-parts/501-00) and kit photograph support the count and visible cap. A roughly 14.6 mm lip follows the image. The reverse cavity, taper and retention bead are illustrative. |
+| 9 | 914 331 533 03 / 04 / 05 | [PMB photos and thickness mapping](https://pmbperformance.com/products/camber-shims) agree with the 2, 3 and 4 mm PET options. The two forked ends, two unequal bores, elbow radius and long opening follow the [914Rubber kit photo](https://zmedia.zoeysite.com/zcom-media/sites/a0iE000000GY4ZFIA1/media/catalog/product/9/1/914tashwk_2.jpg). The vendor's additional 5 mm option has no matching line here. |
+
+**Pattern check.** The [measured feature table](shim-check.json) stores the picks from the uppermost plate in the 1500 × 1500 vendor photograph. The lower round hole is the origin. The lower edge slope is about 0.02, and the adjacent nominal M10 shank is about 60 pixels across. The trial scale of 6.05 pixels/mm gives a blank about 106 × 89 mm. Length along the photographed 55 mm screw suggests a different scale, about 6.3 pixels/mm. Perspective, lighting and possible differences between the replacement and original parts limit this trace. Only the stock thicknesses have catalog support.
+
+The [earlier console](https://tk0130.github.io/Open-914/#consolefit) has a three-pilot triangle with sides 26, 52 and 58.14 mm. Comparing sorted side lengths against every triple of A–D in the drawing gives a smallest worst-side difference of 13.62 mm. That comparison uses the two open slot roots and the two round centers. It excludes travel along the open slots and the long window. It cannot establish whether the parts assemble. The console and its [factory gauge](ConsoleGauge.FCStd) remain unchanged.
+
+**Useful measurements** include a flat scan with a ruler, identification of which three openings take the bolts, distances between the threaded bosses, and a side view of the stopper with dimensions. Please include the side and model year in a [measurement report](https://github.com/TK0130/Open-914/issues/new).
+
+**Rebuild and checks.** Run [shim_kit.py](shim_kit.py) and [shim_check.py](shim_check.py) in FreeCAD Python. Then run [shim_plate.py](shim_plate.py) and `cooler_web.publish('shimkit')` from this directory in the project Python environment. The [intersection report](shimkit-fit.json) covers the six bolt and washer pairs in their free state. The saved bolt and STEP reimport both show 1.50 mm pitch on a line at radius 4.52 through the threaded end. The contour and thickness checks use the native solids. There is no installed suspension or load case.
+
 ## Body registration
 
 [Inspect the revised exterior](https://tk0130.github.io/Open-914/#corrected) · [286-part FreeCAD assembly](BodyFit.FCStd) · [Pillars and doors](https://tk0130.github.io/Open-914/#doorstations) · [Measured stations](body-fit.json)

@@ -2298,5 +2298,35 @@
     "state": "Study",
     "path": "cad/exterior.step",
     "note": "E03R Door skin with folded hems R · 804-00/1, skin region | E04R Pierced inner door pressing R · 804-00/1, five service openings and R08 winder pressing See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
+  },
+  "P242-08": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamBoltR1 CamBoltR2 CamBoltR3 CamBoltL1 CamBoltL2 CamBoltL3 Six M10 x 55 bolts. The partial thread and hex head follow a DIN 931 comparator. Bench layout only."
+  },
+  "P242-10": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamLockR1 CamLockR2 CamLockR3 CamLockL1 CamLockL2 CamLockL3 Six M10 lock washers. Free split form follows the replacement kit. Bench layout only."
+  },
+  "P242-12": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamPlugR1 CamPlugR2 CamPlugR3 CamPlugL1 CamPlugL2 CamPlugL3 Six stopper plugs. Underside and retention lip inferred. Bench layout only."
+  },
+  "P242-21": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamShim2 2 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only."
+  },
+  "P242-23": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamShim3 3 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only."
+  },
+  "P242-25": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamShim4 4 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only."
   }
 }

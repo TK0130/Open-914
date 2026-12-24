@@ -1,7 +1,7 @@
 """Rear box and welded console pair. X aft, Y right, Z up."""
 from pans import *
 from fit_center import read
-def rail(forward_join=None,return_web=False):
+def rail(forward_join=None,return_web=False,wheel_web=608):
     # First section picks up the outside envelope of the revised center sill.
     join=80+math.sqrt(1760**2-1228**2)
     stations=[(join,614,731.75,1,133),(1360,614,731.75,1,133),(1382,604,721,11,146),
@@ -24,6 +24,10 @@ def rail(forward_join=None,return_web=False):
                   (1240,520,608,55,146),
                   (1308,500,608,108,271),
                   (1320,500,608,111,275)]+stations[5:]
+    if wheel_web!=608:
+        # Keep the console flange and the engine carrier seat intact.
+        stations=[(x,l,wheel_web if x>=1675 else r,b,t) for x,l,r,b,t in stations]
+        stations.insert(7,(1610,500,608,111,275))
     def skin(inset):
         wires=[]
         for x,l,r,b,t in stations:
@@ -32,7 +36,7 @@ def rail(forward_join=None,return_web=False):
         return Part.makeLoft(wires,True,True)
     shape=skin(0).cut(skin(1.6)).removeSplitter()
     # Place each tool against a wall in the flat Y region without cutting the opposite wall.
-    inside=[(1515,199,26,7.5,8,0,0),(1754,232,10,6,5,70,0),(1868,316,10,6,5,78,34),
+    inside=[(1515 if wheel_web==608 else 1440,199,26,7.5,8,0,0),(1754,232,10,6,5,70,0),(1868,316,10,6,5,78,34),
             (1921,339,9,5,4,54,-45)]
     outside=[]
     for x,y,h in [(1528,192,96),(1712,205,98),(1743,225,96),(1795,257,101),(1823,281,95),
@@ -43,15 +47,17 @@ def rail(forward_join=None,return_web=False):
         if return_web and side==-1:
             # Press the outer web toward the box cavity at wheel height.
             # Preserve the flange plane at the outer suspension console.
-            local=spun(moved(shape,-606.4*Y),X,-90)
+            if wheel_web!=608:
+                features=features[1:]
+            local=spun(moved(shape,-(wheel_web-1.6)*Y),X,-90)
             local=emboss(local,features,1.6)
-            shape=moved(spun(local,X,90),606.4*Y)
+            shape=moved(spun(local,X,90),(wheel_web-1.6)*Y)
             continue
         local=emboss(local,[(x,side*y,r,h,d,l,side*a) for x,y,r,h,d,l,a in features],1.6)
         shape=moved(spun(local,X,90*side),plane*Y)
     # Two different aperture treatments seen on the inner web and underside.
-    for x,y,z,r,d in [(1810,493,300,11,12),(1961,602,355,16,14),(2102,491,339,22,20),
-                      (2200,602,347,14,18),(2537,493,235,16,19)]:
+    for x,y,z,r,d in [(1810,493,300,11,12),(1961,wheel_web-6,355,16,14),(2102,491,339,22,20),
+                      (2200,wheel_web-6,347,14,18),(2537,493,235,16,19)]:
         shape=shape.cut(cyl(x,y,z,r,d,Y))
     for x,z in [(2038,264),(2179,264),(2501,178)]:
         # Form a short drawn collar, open through the bottom of the box.

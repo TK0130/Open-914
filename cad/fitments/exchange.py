@@ -69,7 +69,7 @@ def check_fit(path,key,a,b,dv,dc):
     if key in seam_keys:return check_seam(path,key,a,b,dv,dc)
     if key=='B06' and path.stem=='Open914':return False
     if key not in glass_keys and dv<=.1 and dc<=.001:return False
-    if key not in glass_keys|tail_keys|axle_keys and not key.startswith(('L15','Sport','Rubber','Lug','Cap','Seat','B11')):return False
+    if key not in glass_keys|tail_keys|axle_keys and not key.startswith(('FitE01','FitE02','L15','Sport','Rubber','Lug','Cap','Seat','B11')):return False
     assert len(a.Faces)==len(b.Faces) and len(a.Edges)==len(b.Edges),(key,len(a.Faces),len(b.Faces))
     import numpy as np
     def edges(q):

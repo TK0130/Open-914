@@ -1,0 +1,90 @@
+{
+  "FitU05R": [
+    "Lower A-pillar and hinge face R",
+    "P297-37",
+    "#89a5b1",
+    [
+      0.0,
+      74.39999999999999,
+      177.6
+    ],
+    "Body station trial"
+  ],
+  "FitU05L": [
+    "Lower A-pillar and hinge face L",
+    "P297-36",
+    "#89a5b1",
+    [
+      0.0,
+      -74.39999999999999,
+      177.6
+    ],
+    "Body station trial"
+  ],
+  "FitE05": [
+    "Front lid outer skin surface study",
+    "P314-03",
+    "#b93b2e",
+    [
+      0.0,
+      0.0,
+      726.0
+    ],
+    "Body station trial"
+  ],
+  "FitE08": [
+    "Rear trunk lid skin surface study",
+    "P320-03",
+    "#b93b2e",
+    [
+      0.0,
+      0.0,
+      726.0
+    ],
+    "Body station trial"
+  ],
+  "FitE01R": [
+    "US front fender R",
+    "S26",
+    "#b93b2e",
+    [
+      0.0,
+      635.0,
+      0.0
+    ],
+    "Body station trial"
+  ],
+  "FitE01L": [
+    "US front fender L",
+    "S25",
+    "#b93b2e",
+    [
+      0.0,
+      -635.0,
+      0.0
+    ],
+    "Body station trial"
+  ],
+  "FitE02R": [
+    "Rear quarter outer panel R",
+    "P301-20",
+    "#b93b2e",
+    [
+      0.0,
+      640.0,
+      0.0
+    ],
+    "Body station trial"
+  ],
+  "FitE02L": [
+    "Rear quarter outer panel L",
+    "P301-16",
+    "#b93b2e",
+    [
+      0.0,
+      -640.0,
+      0.0
+    ],
+    "Body station trial"
+  ]
+}

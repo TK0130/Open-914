@@ -24,12 +24,16 @@ def publish(title):
             dx=(low[0]+span[0]/2+37.5)*1.3
             if k.startswith('CoolSeal'):dx=125
             offset=[dx,0,40 if 'Foam' in k else 0]
-        number='' if row in ('P104-09','P104-47') else catalog[row]
+        number='' if row in ('P104-09','P104-47','S25','S26') else catalog[row]
         rows.append(dict(key=k,name=name,row=row,number=number,color=col,offset=offset,
                          group=group,base=False,scan=False,category='image reference CAD',evidence='cad/ga/README.md',
                          size=span.round(1).tolist(),lo=low.tolist(),span=span.tolist(),faces=len(f),count=len(v),wide=wide))
     def compact(v):return json.dumps(v,separators=(',',':'))
     script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
+    if title=='skins':
+        pose=json.loads((here/'body-pose.json').read_text())
+        probes=json.loads((here/'returns-joints.json').read_text())['sections']
+        script+='const bodyPose='+compact(pose)+',fitRailGaps='+compact(probes)+';\n'
     if title=='strut':
         gaps=json.loads((here/'rear-sections.json').read_text())['rail_gap_at_z400']
         script+='const rearRailGaps='+compact(gaps)+';\n'
@@ -56,3 +60,6 @@ if __name__=='__main__':
     publish('datums')
     publish('tub')
     publish('strut')
+    publish('skins')
+    publish('returns')
+    publish('arches')

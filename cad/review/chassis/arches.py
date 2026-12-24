@@ -2,7 +2,8 @@
 from pans import *
 cx,cz=1940,160
 yi,yo=722,806
-def sector(r):
+def sector(r,center_z=cz):
+    cz=center_z
     # Revolve the folded section with two rounded circumferential beads.
     p=[(yi+1.2,0),(yi+12,0),(yi+17,4.5),(yi+26,4.5),(yi+31,0),
        (yo-31,0),(yo-26,4.5),(yo-17,4.5),(yo-12,0),(yo-.6,0),(yo-.6,16),(yo-7,16)]
@@ -13,8 +14,9 @@ def sector(r):
         a=math.radians(deg)
         q=q.cut(cyl(cx+(r+8)*cos(a),yo-5,cz+(r+8)*sin(a),2.45,9,Y))
     return q
-def cheek():
-    p=[(1320,321),(1438,321),(1524,160),(2458,160),(2507,352),(2471,519),
+def cheek(center_z=cz):
+    cz=center_z
+    p=[(1320,321),(1438,321),(1524,cz),(2458,cz),(2507,352),(2471,519),
        (2252,586),(1850,586),(1700,610),(1320,610)]
     q=profile([V(x,z,-1.2) for x,z in p],[3,21,15,9,43,22,28,39,17,3],1.2*Z)
     q=q.cut(cyl(cx,cz,-4,372,11))

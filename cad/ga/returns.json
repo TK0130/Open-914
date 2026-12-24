@@ -1,0 +1,134 @@
+{
+  "FitR06R": [
+    "Rising box section R",
+    "P294-11",
+    "#89a5b1",
+    [
+      134.4,
+      0.0,
+      0.0
+    ],
+    "Rear body trial"
+  ],
+  "FitR06L": [
+    "Rising box section L",
+    "P294-03",
+    "#89a5b1",
+    [
+      134.4,
+      0.0,
+      0.0
+    ],
+    "Rear body trial"
+  ],
+  "FitR07R": [
+    "Inner trailing-arm console R",
+    "P294-19",
+    "#415c69",
+    [
+      134.4,
+      -79.2,
+      0.0
+    ],
+    "Rear body trial"
+  ],
+  "FitR07L": [
+    "Inner trailing-arm console L",
+    "P294-23",
+    "#415c69",
+    [
+      134.4,
+      79.2,
+      0.0
+    ],
+    "Rear body trial"
+  ],
+  "FitR08R": [
+    "Outer console mounting pad R",
+    "P294-19",
+    "#d1b388",
+    [
+      134.4,
+      76.8,
+      0.0
+    ],
+    "Rear body trial"
+  ],
+  "FitR08L": [
+    "Outer console mounting pad L",
+    "P294-23",
+    "#d1b388",
+    [
+      134.4,
+      -76.8,
+      0.0
+    ],
+    "Rear body trial"
+  ],
+  "FitR12R": [
+    "Upper shock tower R",
+    "P295-01",
+    "#d1b388",
+    [
+      134.4,
+      0.0,
+      136.79999999999998
+    ],
+    "Rear body trial"
+  ],
+  "FitR12L": [
+    "Upper shock tower L",
+    "P294-61",
+    "#d1b388",
+    [
+      134.4,
+      0.0,
+      136.79999999999998
+    ],
+    "Rear body trial"
+  ],
+  "FitR13R": [
+    "Luggage side wall and gutter R",
+    "P298-08",
+    "#89a5b1",
+    [
+      134.4,
+      59.519999999999996,
+      0.0
+    ],
+    "Rear body trial"
+  ],
+  "FitR13L": [
+    "Luggage side wall and gutter L",
+    "P297-60",
+    "#89a5b1",
+    [
+      134.4,
+      -59.519999999999996,
+      0.0
+    ],
+    "Rear body trial"
+  ],
+  "FitR14R": [
+    "Engine bay side closing panel R",
+    "P298-08",
+    "#b6bfc1",
+    [
+      134.4,
+      60.0,
+      0.0
+    ],
+    "Rear body trial"
+  ],
+  "FitR14L": [
+    "Engine bay side closing panel L",
+    "P297-60",
+    "#b6bfc1",
+    [
+      134.4,
+      -60.0,
+      0.0
+    ],
+    "Rear body trial"
+  ]
+}

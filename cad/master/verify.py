@@ -480,6 +480,58 @@ spairs=read(ga_folder/'strut-fit.json')
 assert len(spairs)==17 and max(spairs.values())<.001
 wound=read(ga_folder/'strut-exchange.json')['Strut-StrutCoil']
 assert wound['adaptive_delta_mm3']<.1 and wound['boundary_mm']<.001 and wound['centroid_delta_mm']<.001
+# Separate static body trial. Keep old and new positions independently inspectable.
+body_pose=read(ga_folder/'body-pose.json')
+body_check=read(ga_folder/'body-fit.json')
+body_keys=set(body_pose)
+assert abs(body_pose['BrowL']-body_pose['B03L'])<1e-6 and body_pose['E03L']==-104
+assert abs(body_pose['B07R']+197)<.001 and body_pose['SportRR']==0
+for title,count in [('Arches',4),('Returns',12),('Skins',8)]:
+    study=read(ga_folder/(title.lower()+'.json'))
+    assert len(study)==count and set(study).isdisjoint(body_keys)
+    body_keys.update(study)
+    assert features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in study}
+    assert max(read(ga_folder/(title.lower()+'-fit.json')).values())<.001
+    products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())
+    assert products==[title.encode()]+[(k+'  '+v[0]).encode() for k,v in study.items()]
+    lines=(root/('viewer/'+title.lower()+'.js')).read_text(encoding='utf8').splitlines()
+    items=json.loads(lines[0].removeprefix('catalog.push(...').removesuffix(');'))
+    blobs=json.loads(lines[1].removeprefix('chunks.push(...').removesuffix(');'))
+    assert len(blobs)==count and [o['key'] for o in items]==list(study)
+    for item,blob in zip(items,blobs):
+        assert [item[n] for n in ('name','row','color','offset','group')]==study[item['key']]
+        assert not item['base'] and item['category']=='image reference CAD'
+        payload=zlib.decompress(base64.b64decode(blob,validate=True))
+        assert len(payload)==item['count']*6+item['faces']*(12 if item['wide'] else 6)
+        assert max(memoryview(payload)[item['count']*6:].cast('I' if item['wide'] else 'H'))<item['count']
+    if title=='Skins':
+        pose_js,rail_js=lines[2].removeprefix('const bodyPose=').removesuffix(';').split(',fitRailGaps=')
+        assert json.loads(pose_js)==body_pose
+        assert json.loads(rail_js)==read(ga_folder/'returns-joints.json')['sections']
+assert len(body_keys)==body_check['parts']==286
+assert features(ga_folder/'BodyFit.FCStd')=={k:'Part::Feature' for k in body_keys}
+assert len(features(ga_folder/'ConsoleGauge.FCStd'))==8
+for hand,sign in [('R',1),('L',-1)]:
+    a=body_check[hand]
+    assert a['x']==[-1337,-510,0,1031,1940,2758] and a['length']==4095
+    assert a['overhang']==[827,818] and a['shut_lines']==[4,4]
+    assert a['hinge_y']==[751.5*sign]*2 and a['switch_striker']==[4.4,1043.4,1039]
+    assert a['pivot_xz']==[[1540,74]] and [1566,sign*680.1] in a['pilot_xy']
+    gauge=read(ga_folder/'console-gauge.json')[hand]
+    assert gauge['head_mm']==[1566,sign*680.1,-85] and gauge['projection_mm']==182
+    assert gauge['target_mm']==846 and gauge['residual_mm'] is None
+joints=read(ga_folder/'returns-joints.json')
+assert max(joints['pairs_mm3'].values())<.001 and min(joints['sections'].values())>7
+assert max(read(ga_folder/'body-contacts.json').values())<.001
+for item in read(ga_folder/'skins-exchange.json').values():
+    assert item['edge_mm']<.001 and item['centroid_delta_mm']<.001 and item['adaptive_delta_mm3']<.1
+static=read(ga_folder/'static-wheels.json')
+assert set(static)=={'0','-10','-30','-50'}
+for pairs in static.values():
+    assert len(pairs)==30 and max(pairs.values())<.001
+    for hand in 'LR':
+        assert all('RubberR'+hand+' Fit'+k+hand in pairs for k in ('R06','R12','R13','R14','U14','U15','E02'))
+
 sjs=(root/'viewer/strut.js').read_text(encoding='utf8').splitlines()
 srows=json.loads(sjs[0].removeprefix('catalog.push(...').removesuffix(');'))
 sblobs=json.loads(sjs[1].removeprefix('chunks.push(...').removesuffix(');'))
@@ -901,4 +953,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

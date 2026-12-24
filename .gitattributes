@@ -13,6 +13,9 @@ viewer/transmission.js binary
 viewer/datums.js binary
 viewer/tub.js binary
 viewer/strut.js binary
+viewer/skins.js binary
+viewer/returns.js binary
+viewer/arches.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary

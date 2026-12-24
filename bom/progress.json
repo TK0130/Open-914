@@ -402,12 +402,12 @@
   "P301-16": {
     "state": "Study",
     "path": "cad/rear/QuarterL.step",
-    "note": "E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row. U11L lower pillar return in cad/seams/Seams.step shares this parent row."
+    "note": "E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row. U11L lower pillar return in cad/seams/Seams.step shares this parent row. FitE02L in cad/ga/Skins.step belongs to the provisional BodyFit study. See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
   },
   "P301-20": {
     "state": "Study",
     "path": "cad/rear/QuarterR.step",
-    "note": "E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row. U11R lower pillar return in cad/seams/Seams.step shares this parent row."
+    "note": "E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row. U11R lower pillar return in cad/seams/Seams.step shares this parent row. FitE02R in cad/ga/Skins.step belongs to the provisional BodyFit study. See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
   },
   "P302-16": {
     "state": "Study",
@@ -512,7 +512,7 @@
   "P305-38": {
     "state": "Study",
     "path": "cad/fenders/Bumper.step",
-    "note": "B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified."
+    "note": "B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified. See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
   },
   "P305-49": {
     "state": "Study",
@@ -537,7 +537,7 @@
   "P306-28": {
     "state": "Study",
     "path": "cad/tail/Bumper.step",
-    "note": "B07R Right hollow rubber guard with moulded bosses and paired studs."
+    "note": "B07R Right hollow rubber guard with moulded bosses and paired studs. See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
   },
   "P317-03": {
     "state": "Study",
@@ -612,7 +612,7 @@
   "P320-03": {
     "state": "Study",
     "path": "cad/rear/Deck.step",
-    "note": "E08 and E09 Rear trunk lid with compound crown and matching inner pressing. Image reference CAD. Verify against original parts."
+    "note": "E08 and E09 Rear trunk lid with compound crown and matching inner pressing. Image reference CAD. Verify against original parts. FitE08 in cad/ga/Skins.step belongs to the provisional BodyFit study."
   },
   "P321-38": {
     "state": "CAD on file",
@@ -852,12 +852,12 @@
   "P297-36": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "U05L Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified."
+    "note": "U05L Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified. FitU05L in cad/ga/Skins.step belongs to the provisional BodyFit study."
   },
   "P297-37": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified."
+    "note": "U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified. FitU05R in cad/ga/Skins.step belongs to the provisional BodyFit study."
   },
   "P379-06": {
     "state": "Study",
@@ -2172,12 +2172,12 @@
   "P294-03": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "C06L Inner longitudinal L · PP352L / cabin section | R06L Rising box section L · 801-10/1 rear continuation / PP351 | R10L Engine sealing shelf L · RD PP319L shape, PET side precedence RegRailL. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06L / TubR06L in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber."
+    "note": "C06L Inner longitudinal L · PP352L / cabin section | R06L Rising box section L · 801-10/1 rear continuation / PP351 | R10L Engine sealing shelf L · RD PP319L shape, PET side precedence RegRailL. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06L / TubR06L in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06L in cad/ga/Returns.step belongs to the provisional BodyFit study."
   },
   "P294-11": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber."
+    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06R in cad/ga/Returns.step belongs to the provisional BodyFit study."
   },
   "P297-45": {
     "state": "Study",
@@ -2258,5 +2258,45 @@
     "state": "Study",
     "path": "cad/ga/Strut.step",
     "note": "StrutCap Domed rear strut dust cap. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P314-03": {
+    "state": "Study",
+    "path": "cad/exterior.step",
+    "note": "E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts | E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes FitE05 in cad/ga/Skins.step belongs to the provisional BodyFit study."
+  },
+  "P294-19": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "R07R Inner trailing-arm console R · PP318 form, mirror provisional | R08R Outer console mounting pad R · Body-side three-hole support, PET 501-00/2 interface FitR07R FitR08R in cad/ga/Returns.step belongs to the provisional BodyFit study."
+  },
+  "P294-23": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "R07L Inner trailing-arm console L · PP318 form, mirror provisional | R08L Outer console mounting pad L · Body-side three-hole support, PET 501-00/2 interface FitR07L FitR08L in cad/ga/Returns.step belongs to the provisional BodyFit study."
+  },
+  "P295-01": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "R12R Upper shock tower R · 801-10/15 tower and reinforcement study FitR12R in cad/ga/Returns.step belongs to the provisional BodyFit study."
+  },
+  "P294-61": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "R12L Upper shock tower L · 801-10/15 tower and reinforcement study FitR12L in cad/ga/Returns.step belongs to the provisional BodyFit study."
+  },
+  "P298-08": {
+    "state": "Study",
+    "path": "cad/chassis.step",
+    "note": "R13R Luggage side wall and gutter R · 801-15/13, aft return | R14R Engine bay side closing panel R · PP331 region / 801-15/13 | U14R Rear wheelhouse crown and arch lip R · 801-15/13, estimated wheel envelope | U15R Rear inner arch cheek and tie flanges R · 801-15/13, forward ports and aft return | U16R Sail base closing return R · 801-15/13, estimated wheelhouse to sail joint FitR13R FitR14R in cad/ga/Returns.step belongs to the provisional BodyFit study. FitU14R FitU15R in cad/ga/Arches.step belongs to the provisional BodyFit study."
+  },
+  "P297-60": {
+    "state": "Study",
+    "path": "cad/chassis.step",
+    "note": "R13L Luggage side wall and gutter L · 801-15/13, aft return | R14L Engine bay side closing panel L · PP331 region / 801-15/13 | U14L Rear wheelhouse crown and arch lip L · 801-15/13, estimated wheel envelope | U15L Rear inner arch cheek and tie flanges L · 801-15/13, forward ports and aft return | U16L Sail base closing return L · 801-15/13, estimated wheelhouse to sail joint FitR13L FitR14L in cad/ga/Returns.step belongs to the provisional BodyFit study. FitU14L FitU15L in cad/ga/Arches.step belongs to the provisional BodyFit study."
+  },
+  "P324-08": {
+    "state": "Study",
+    "path": "cad/exterior.step",
+    "note": "E03R Door skin with folded hems R · 804-00/1, skin region | E04R Pierced inner door pressing R · 804-00/1, five service openings and R08 winder pressing See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
   }
 }

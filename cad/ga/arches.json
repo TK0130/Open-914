@@ -1,0 +1,46 @@
+{
+  "FitU14R": [
+    "Rear wheelhouse crown and arch lip R",
+    "P298-08",
+    "#b6bfc1",
+    [
+      0.0,
+      182.4,
+      177.6
+    ],
+    "Rear wheelhouse trial"
+  ],
+  "FitU14L": [
+    "Rear wheelhouse crown and arch lip L",
+    "P297-60",
+    "#b6bfc1",
+    [
+      0.0,
+      -182.4,
+      177.6
+    ],
+    "Rear wheelhouse trial"
+  ],
+  "FitU15R": [
+    "Rear inner arch cheek and tie flanges R",
+    "P298-08",
+    "#89a5b1",
+    [
+      0.0,
+      120.0,
+      177.6
+    ],
+    "Rear wheelhouse trial"
+  ],
+  "FitU15L": [
+    "Rear inner arch cheek and tie flanges L",
+    "P297-60",
+    "#89a5b1",
+    [
+      0.0,
+      -120.0,
+      177.6
+    ],
+    "Rear wheelhouse trial"
+  ]
+}

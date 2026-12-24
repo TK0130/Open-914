@@ -131,7 +131,57 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Body registration
+
+[Inspect the revised exterior](https://tk0130.github.io/Open-914/#corrected) · [286-part FreeCAD assembly](BodyFit.FCStd) · [Pillars and doors](https://tk0130.github.io/Open-914/#doorstations) · [Measured stations](body-fit.json)
+
+**Provisional geometry.** The 1974 guard length and two pillar measurements agree with published dimensions. The front and rear split, absolute door location and suspension pivot are estimates. This separate exterior and rear structure study keeps both axle centers fixed. The complete car, drive and cabin files remain available at their earlier positions. Substituting these parts into those assemblies without reconciling the adjoining panels will create mismatches.
+
+![Side elevation projected from the revised parts with overhangs and fixed-hub clearance readings](body-fit.png)
+
+### What controls the fit
+
+| Check in mm | Reference | Reopened study |
+|---|---|---|
+| Guard to guard | [1974 owner's manual](https://p914.org/p914_dim_74.htm) and [US technical data, p. 4](https://xr793.com/wp-content/uploads/2020/07/1974-Porsche-914-V2.pdf#page=4) give 4095 overall and 2450 wheelbase | X −1337 to +2758. The original guards spanned 4395.87. |
+| Axles and tracks | [Factory technical table](https://www.thesamba.com/vw/archives/lit/1974_75_914_tech_german/1974_75%20914%20Technical%20German.pdf#page=3) gives 1343 front and 1383 rear on 5½J rims | Wheel centers retained at (−510, ±671.5, 150) and (1940, ±691.5, 150). X increases aft. |
+| Door opening h | [Group 8 body dimensions](https://documents.cdn.ifixit.com/aAOKKbQxSVbGeMVx.pdf#page=130) and [Auer, h and i](https://www.auer-automobile.de/914-service-und-information/karosseriema%C3%9Fe/) specify 1039 ±1 between the switch bulge and lock-plate recess | X 4.4 to 1043.4 on both sides, probed at absolute Y 710 and Z 386. The formed switch land follows the existing recess depth. Its diameter and draw are estimates. |
+| Hinge pillars i | 1503 transversely between corresponding bores | Both levels at Y ±751.5, measured on cylindrical surfaces. The study retains the existing hole sizes and vertical pitch. |
+
+**How the split was chosen.** The [raw projections](body-stations.json) use the manual side elevation and the [US brochure photograph](https://xr793.com/wp-content/uploads/2020/07/1974-Porsche-914-V2.pdf#page=1). Their unconstrained lengths differ from the printed value by +81 and −127 mm. Their estimates of front minus rear overhang are +39 and −21 mm. Giving those differences equal weight and imposing a sum of 1645 gives 827 front and 818 rear, rounded to whole millimetres. The guard shifts are +103.87 and −197 respectively. The projection spread rules out a tolerance claim.
+
+**Door placement.** Fit the two lower skin corners in both images with the existing 1031 mm pressing. The four leading-edge estimates are −5.17, −26.52, +8.27 and −1.90 mm. Rounding their mean to a 20 mm station gives X 0. The door and glass package moves forward 104 mm. The revised wing and quarter edges are at X −4 and 1035. The 4 mm shut lines are modelling allowances. See [hinge pillar repair photographs](https://zyyz.com/motorsport/project_914_03_04.htm).
+
+**Surfaces.** [Skins.step](Skins.step) contains the hinge posts, four flanks and both outer lid skins. The [station generator](stations_fit.py) moves the interpolation nets, retains the traced wheel lips and lamp lands, and reopens the lamp cuts. The front and rear lids are external lofts only. The grids, hems and luggage openings need separate registration. In particular, the front outer skin now spans about 867 mm in X. Group 8 dimension d measures 1074 from the cowl edge to the inner seal-bed flange. Those reference edges still need locating. The rear floor and tail flange check q (778), continuous gutter width r (1359) and diagonal s (1588) also remain open. The earlier width and height discrepancies remain. Do not use a skin bounding box as a substitute for any of these checks.
+
+### Rear structure and console gauge
+
+[Wheelhouse](https://tk0130.github.io/Open-914/#archfit) · [Console](https://tk0130.github.io/Open-914/#consolefit) · [Arches.step](Arches.step) · [Returns.step](Returns.step) · [Factory gauge reference](ConsoleGauge.FCStd)
+
+* The [PP331](https://www.restoration-design.com/store/product/PP331) and [PP351](https://www.restoration-design.com/store/product/PP351) repair sections and [shell repair photographs](https://zyyz.com/motorsport/project_914_03_02.htm) inform the rail and inner wing construction. Both 372 mm beaded crowns and their cheek openings now share wheel X 1940, Z 150. The engine and luggage panels use 344 mm lower reliefs with shortened draws. The rail keeps its console land at absolute Y 608, then tapers to 598 across the wheel. Both open aft ends follow the rear guard correction. The shock pocket narrows at the foot while retaining the Ø30 upper opening, upper seat and mount contact. The two profile radii and the amount of relief are trial choices.
+* The [outer console photo](https://www.restoration-design.com/store/product/PP318) informs the folded bracket and three raised bosses. The model retains Ø8.5 pilot holes for nominal M10 hardware and the Ø15.2 inner pivot bore. The fore/aft and lateral pilot pitches of 52 and 26 are estimates. Both consoles move together from X 1616 to 1540. The controlling inequality is X + 62 + 8 ≤ 1940 − 323, rounded down to a 10 mm station. The terms are the bracket reach, a trial margin and the radius of a [representative 165 SR15 tire](https://www.longstonetyres.co.uk/classic-car-tyres/peugeot/403/165sr15-michelin-xzx.html). This locates the bracket for static packaging only. There is no surveyed pivot axis or installed arm angle.
+* [Group 8, sheet 18.1-3/1, dimension c](https://documents.cdn.ifixit.com/aAOKKbQxSVbGeMVx.pdf#page=137) measures 846 from the form bead to the center of a test bolt head. The [gauge](console_gauge.py) selects the rear outboard pilot from the actual cylinders, finds the seat by two section cuts and projects the M10 axis 182 mm downwards. The resulting head centers are (1566, ±680.1, −85). The wires represent inspection datums. The bead coordinates and [residuals](console-gauge.json) remain blank. To compare a surveyed bead in the same frame run `console_gauge.py R X Y Z` with numeric coordinates using FreeCAD Python. Repeat on the other side with `L`. The 846 mm length alone cannot establish the console position.
+
+### Static clearance checks
+
+[Wheel and structure](https://tk0130.github.io/Open-914/#revisedwheel) · [Rail probe](https://tk0130.github.io/Open-914/#newrail) · [Earlier interference](https://tk0130.github.io/Open-914/#wheelcheck)
+
+The [Group 5 tables](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) for 1973 and 1975 agree on −30′ ±20′ rear camber. Each test rotates the wheel about its own center with zero toe. The [full solid checks](static-wheels.json) include both rear rims and tires against 16 nearby parts per side, including the cabin study luggage floor, battery support and tray as additional context. At each setting 30 of 64 possible pairs require an exact intersection after the bounding-box test. All 120 candidate pairs across four settings had zero reported common volume.
+
+| Camber | Old section gap | New section gap |
+|---|---:|---:|
+| 0 | 1.00 | 11.00 |
+| −10′ | 0.27 | 10.27 |
+| −30′ | −1.18 | 8.82 |
+| −50′ | −2.65 | 7.35 |
+
+These are lateral readings at X 1940 and Z 400 on the right side. They do not establish minimum clearance elsewhere, under suspension movement, tire deflection, toe or load. See [mount and rail measurements](returns-joints.json), [selected right-side seams and lamps](body-contacts.json) and the [rigid placement list](body-pose.json). Separate internal pair reports cover the [arches](arches-fit.json), [rear structure](returns-fit.json) and [outer panels](skins-fit.json). The 286-part assembly has no blanket interference certification. Exhaust routing and installed suspension travel remain on hold.
+
+**Rebuild.** With the master and cabin inputs in place, run `returns_fit.py`, `arches_fit.py`, `stations_fit.py`, `body_fit.py`, `console_gauge.py`, `body_contacts.py`, `returns_check.py` and `static_wheels.py` with FreeCAD Python. Run `skin_mass.py` with the same OCP environment as the [rear body](../rear/README.md). Compare [adaptive STEP integration and edge samples](skins-exchange.json) after conventional quadrature flagged the four flanks. Run `body_review.py` and `cooler_web.py` with the project Python runtime. These comparisons test file fidelity.
+
 ## Rear wheel validation
+
+The following results apply to the earlier cabin and body combination. See [Body registration](#body-registration) for the revised study.
 
 [Rear tire interference](https://tk0130.github.io/Open-914/#wheelcheck) · [Rail gap](https://tk0130.github.io/Open-914/#railcheck) · [FreeCAD interference assembly](RearWheelCheck.FCStd) · [Wheel audit](wheel-audit.json) · [Section probes](rear-sections.json) · [Body stations](body-stations.json)
 

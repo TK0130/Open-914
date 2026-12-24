@@ -30,9 +30,9 @@ def wheel_section():
     (stage/'wheel-cuts.json').write_text(json.dumps(poses))
     assert abs(y-608)<1e-4 and samples['10']>0>samples['30']
     return samples
-def inspect():
+def inspect(tower=None):
     parts=read_set(dest/'Strut.FCStd')
-    tower=shape('R12R')
+    if tower is None:tower=shape('R12R')
     skin=tower.common(line(V(register.x+20,register.y,540),V(register.x+20,register.y,612)))
     # An opening and a pair of opposing annular lands in the tower.
     seat=skin.optimalBoundingBox(False)

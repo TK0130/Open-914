@@ -1,0 +1,30 @@
+{
+  "FitE01R": {
+    "edge_mm": 5.004637284107559e-10,
+    "original_volume_delta_mm3": 3.0990966217941605,
+    "original_centroid_delta_mm": 0.0029814469912880677,
+    "adaptive_delta_mm3": 0.0008373965974897146,
+    "centroid_delta_mm": 2.7885876271227537e-06
+  },
+  "FitE01L": {
+    "edge_mm": 5.052757370225583e-10,
+    "original_volume_delta_mm3": 3.09899583744118,
+    "original_centroid_delta_mm": 0.0029813624530001573,
+    "adaptive_delta_mm3": 0.000837475061416626,
+    "centroid_delta_mm": 2.7887362074438963e-06
+  },
+  "FitE02R": {
+    "edge_mm": 4.885577939713646e-10,
+    "original_volume_delta_mm3": 12.825793239055201,
+    "original_centroid_delta_mm": 0.012342545548864199,
+    "adaptive_delta_mm3": 0.00017063342966139317,
+    "centroid_delta_mm": 1.676748711112242e-07
+  },
+  "FitE02L": {
+    "edge_mm": 4.907244909177153e-10,
+    "original_volume_delta_mm3": 10.347828525933437,
+    "original_centroid_delta_mm": 0.009729803500752057,
+    "adaptive_delta_mm3": 0.0009888247586786747,
+    "centroid_delta_mm": 6.874177959326549e-07
+  }
+}

@@ -6,6 +6,8 @@
 
 [![GA engine, crank group, case section and both faces of the cylinder head](review.png)](https://tk0130.github.io/Open-914/#engine)
 
+[Review the 705-part mounted drivetrain](#mounting-datums) for the current registration study.
+
 ## Inspect the assembly
 
 | View | What to inspect |
@@ -129,11 +131,53 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Mounting datums
+
+[705-part assembly](https://tk0130.github.io/Open-914/#mounted) · [Carrier comparison](https://tk0130.github.io/Open-914/#mountcompare) · [Right mount](https://tk0130.github.io/Open-914/#casepads) · [Support locations](https://tk0130.github.io/Open-914/#datumbody) · [Cabin conflicts](https://tk0130.github.io/Open-914/#datumwall)
+
+[Complete comparison in FreeCAD](MountedDrive.FCStd) · [43 revised occurrences in STEP](Datums.step) · [Revised parts in FreeCAD](Datums.FCStd) · [Drawing comparison](datum-chain.json) · [Vehicle check](datums-space.json)
+
+**The revised assembly closes the 123 mm plate error while preserving CV alignment. The installation remains unverified.** This is one possible registration of the existing components. The factory illustrations help check proportions, but the sources below do not dimension the carrier from the rear axle. The installed master is unchanged. Do not use these coordinates to fabricate, drill or weld mounts.
+
+[![Longitudinal sections through the revised assembly](datums.svg)](datums.svg)
+
+### Reconstructing the stations
+
+Keep the 2,450 mm wheelbase from the [1974 factory owner's manual diagram reproduced at P914](https://p914.org/p914_dim_74.htm). Use the existing front and rear wheel centers at X −510 and +1940. Positive X runs aft. Set the differential output at the rear axle for this static pose. The catalog and factory drawings do not specify zero CV angle in normal use.
+
+| Dimension in mm | Scaled drawing estimate | Native CAD | Basis |
+|---|---:|---:|---|
+| Bell face forward of differential | 199.3 | 196 | Factory section in plan |
+| Input above differential | 66.7 | 66 | Independent side section ratio applied to the plan estimate |
+| Fork bolt aft of differential | 323.6 | 324 | Factory section in plan |
+| Fork spacing across car | 393.7 | 394 | Corrected for the crop aspect ratio |
+| Approximate fan front X | 1260 | 1277 at pulley | Side illustration, different visible edges |
+| Port midpoint X | 1555 | 1538 and 1578 at the two cylinder banks | Approximate cross-check only |
+
+1. The early [factory service information, PDF page 75](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=75) gives the [plan section](#what-sets-the-geometry). Use 335 pixels to the bell face, 544 to the fork and 599 across the forks. A 158 pixel flange image is scaled using a nominal 94 mm CV, which may differ from the depicted flange. Varying this reference from 92 to 96 mm changes the bell estimate from 195.1 to 203.5 mm and the fork setback from 316.8 to 330.5 mm. These are sensitivity checks, not tolerance limits. The [output width discrepancy](../drive/README.md#datums-and-evidence) remains open.
+2. On [page 85](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=85), take the upper manual section. Render at 1415 × 2000, crop at (201, 270) to 1130 × 670 and scale uniformly to 80%. The input and output axes lie around rows 257 and 347. The differential and bell lie near columns 598 and 867. Their ratio gives a height difference of about 90/269 of the bell setback. Retain the current clutch, pilot and bearing stations. The [late gearbox photographs](https://356-5speed.com/wp-content/uploads/2018/07/wevo-356-5-speed-manual_180426.pdf#page=6) guide the forward-facing fork shape.
+3. Use the four-cylinder upper illustration on [page 108](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=108) as a separate side check. At the same render size, crop from (92, 435) to 1160 × 485. Take the wheel centers near columns 251 and 907, approximate fan edge at 725 and port midpoint at 804. The projection is −510 + (column − 251) × 2450 / 656. This is a heating diagram. A five-pixel landmark difference alone is 18.7 mm. The early car and the GA differ, and a line on this view may represent adjacent sheet metal.
+4. With the bell at X 1744, the saved front case lands lie at 1392. Retain the 22 mm bracket offset estimated in the [carrier study](#engine-support). Subtracting it puts the carrier at 1370. The **894 mm** projected span to X 2264 follows from these assumptions. Moving the original carrier, plates and pockets forward 123 mm follows the case. Moving the whole drivetrain aft instead disengages the rear hangers and separates the outputs from the CVs. The [slider](https://tk0130.github.io/Open-914/#mountcompare) moves only the revised carrier components back to the previous station.
+
+### Changes and remaining conflicts
+
+[![Drivetrain, revised bar, right plate and mount stations](datums.png)](https://tk0130.github.io/Open-914/#mounted)
+
+The crankcase now has four blind M8 clearance envelopes. The study revises the right mounting land, bracket toes and gussets to clear the fan housing and filter pad. The cast section follows the [side-shift bar photograph](https://forums.pelicanparts.com/uploads7/914%2BShift%2BLinkage1140904600.jpg) at the eyes, window and central bosses. A local 20 mm forward sweep on the filter side preserves the OC 28 envelope. That sweep is an inferred clearance solution. Neither its curvature nor the bore depth, heights or bracket offset is confirmed on a production part.
+
+The trial interprets the lower vertical line near column 671 as the bulkhead, giving X 1059 rounded to 1060. The upper wall follows the approximate rake between (671, 283) and (721, 95). The forward rail rise moves with the lower wall. The rear console, axle and trunk stations stay fixed. The [factory floor check distances](../README.md#coordinates-and-evidence) constrain the floor locally. They do not fix the floor or the rail transition relative to either axle. The existing cabin still uses its old origin.
+
+* The [local check](datums-fit.json) covers 106 candidate pairs. The [external check](datums-space.json) covers 375 candidate pairs against the retained drivetrain, cooling and rear support parts. Neither check found overlap above 0.001 mm³. Four plate samples have zero axial offset. Both seats contact the rails. The filter clears the bar by 3.57 mm and the brackets clear the scroll by 1.71 mm in CAD. No rubber displacement or torque reaction is simulated.
+* The complete-car comparison found **61 intersections** between the revised structure and retained car parts, including the seats, floor, sills and rear wheels. Another three involve the cooling assembly against C03 and C12. The distinct [cabin view](https://tk0130.github.io/Open-914/#datumwall) shows a subset. The main master remains the baseline for these parts. This trial cannot establish a production firewall shape, floor length or body fit.
+* The 705-part file combines 43 revised items, 363 retained GA parts, 209 retained drivetrain parts, 56 cooling items, the 32-piece rear support study, R02 and R05. The [STEP subset](Datums.step) contains just the 43 revised items. These alternatives reuse 22 existing BOM rows. The original case halves and TailCase are excluded from the combined file.
+
+**Next measurement.** Project the engine carrier M10 axes and rear hanger M12 axes onto a common horizontal reference, then measure the fore-aft difference on both sides. Compare with 894 mm. Record the rear hub and gearbox output centers separately, the four floor locating recesses, the firewall step and the case-to-carrier offset in the same frame. Include height, side, gearbox stamping and uncertainty in a [fit report](../../CONTRIBUTING.md). Resolve those references before laying out the exhaust or shift rod.
+
 ## Engine support
 
 [Carrier in 3D](https://tk0130.github.io/Open-914/#carrier) · [Drivetrain position](https://tk0130.github.io/Open-914/#mountfit) · [Fan clearance](https://tk0130.github.io/Open-914/#wallfit) · [FreeCAD](Carrier.FCStd) · [STEP](Carrier.step) · [38 occurrences](carrier.json)
 
-**The two mounting references disagree by 123 mm in this model.** With the carrier registered to both chassis pockets, its support plates reach X 1515. The existing engine case face lies at X 1392. The bar position, bracket depth, case length and gearbox stations are all provisional. Neither the current layout nor the translated trial establishes the position of a real drivetrain. The installed master has not moved.
+**The two original mounting references disagree by 123 mm.** The [revised mounting study](#mounting-datums) closes the plate error and documents the remaining body conflicts. With the carrier registered to both chassis pockets, its support plates reach X 1515. The existing engine case face lies at X 1392. The bar position, bracket depth, case length and gearbox stations are all provisional. Neither the current layout nor the translated trial establishes the position of a real drivetrain. The installed master has not moved.
 
 [![Side-shift carrier and pockets, support plates, isolators, hardware and firewall](carrier.png)](https://tk0130.github.io/Open-914/#carrier)
 
@@ -245,8 +289,6 @@ python cad/ga/pushrod_plate.py
 python cad/ga/valve_plate.py
 & $fc cad/ga/motion.py
 python cad/ga/drawing.py
-blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface GAair GAfanSplit GAimpeller GAairFlaps GAstat GAtins GAcarrier GAend GAendOpen GAplatePair GAmount GAwall GAtransmount GAtransfork GAtranscore GAtransend GAtranssplit
-python cad/ga/board.py
 ```
 
 After the master export, rebuild the two pose checks, carrier sections and detached browser entries in this order.
@@ -257,7 +299,15 @@ python cad/ga/carrier_plate.py
 & $fc cad/ga/transmission_check.py
 & $fc cad/ga/transmission_sections.py
 python cad/ga/transmission_plate.py
+& $fc cad/ga/datums.py
+& $fc cad/ga/mounted_drive.py
+& $fc cad/ga/datums_check.py
+& $fc cad/ga/datum_sections.py
+python cad/ga/datums_plate.py
 python cad/ga/cooler_web.py
+# After tessellating the master, render the inspection plates.
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface GAair GAfanSplit GAimpeller GAairFlaps GAstat GAtins GAcarrier GAend GAendOpen GAplatePair GAmount GAwall GAtransmount GAtransfork GAtranscore GAtransend GAtranssplit GAregister GAregisterBar GAregisterPad GAregisterBay
+python cad/ga/board.py
 ```
 
 Also run `& $fc cad/ga/check.py`, `& $fc cad/ga/cooler_space.py`, `& $fc cad/ga/cooling_space.py` and `python cad/ga/cooling_plate.py`, then `python cad/fitments/exchange.py GA20 ValveDrive Lubrication Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.

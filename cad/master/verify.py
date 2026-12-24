@@ -385,6 +385,48 @@ for tag,row in ga_audit.items():
     assert row["boundary_mm"]<.001 and row["adaptive_delta_mm3"]<.1 and row["centroid_delta_mm"]<.001
 drive = here.parent / "drive"
 driveline = read(drive/"parts.json")
+reg=read(ga_folder/'datums.json')
+assert len(reg)==43 and not set(reg).intersection(set(active)|set(cooler)|set(air)|set(carrier)|set(rear_set))
+assert features(ga_folder/'Datums.FCStd')=={k:'Part::Feature' for k in reg}
+mounted_keys=(set(reg)|set(ga)|set(driveline)|set(rear_set)|set(air)|{'R02','R05'})-{'GACaseL','GACaseR','TailCase'}
+assert len(mounted_keys)==705
+assert features(ga_folder/'MountedDrive.FCStd')=={k:'Part::Feature' for k in mounted_keys}
+reg_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Datums.step').read_bytes())
+assert reg_products==[b'Datums']+[(k+'  '+v[0]).encode() for k,v in reg.items()]
+reg_pairs=read(ga_folder/'datums-fit.json')
+assert len(reg_pairs)==106 and all(0<=v<.001 for v in reg_pairs.values())
+reg_fit=read(ga_folder/'datums-space.json')
+assert reg_fit['motor']==dict(candidates=375,overlap_mm3={}) and not reg_fit['rear_floor']['overlap_mm3']
+assert reg_fit['filter_gap']>3 and min(p['gap'] for p in reg_fit['fan'])>0
+assert len(reg_fit['chassis']['overlap_mm3'])==61 and len(reg_fit['air_to_body']['overlap_mm3'])==3
+chain=read(ga_folder/'datum-chain.json')
+stations_mm=chain['measured']
+assert chain['frame']['rear_x']-chain['frame']['front_x']==chain['frame']['wheelbase']==2450
+assert stations_mm['fork_x']-stations_mm['bar_x']==stations_mm['bar_to_fork']==894
+assert stations_mm['rise']==66 and stations_mm['bell']==196 and stations_mm['fork']==324
+assert all(abs(chain['scale_check'][1][k]-stations_mm[k])<4 for k in ('fork','rise','bell','separation'))
+for side,sign in [('L',-1),('R',1)]:
+    side_fit=reg_fit['axes'][side]
+    assert side_fit['cv']==side_fit['output']==1940
+    assert side_fit['through_pin']==stations_mm['bar_x']==1370
+    assert side_fit['bores']==[[sign*60,92],[sign*60,121]]
+    assert side_fit['bracket_to_case']==side_fit['pocket_to_rail']==0 and side_fit['plate_to_scroll']>1
+    assert all(v['residual']==0 and v['case']==v['plate']==stations_mm['case_x'] for v in side_fit['samples'])
+assert len(ElementTree.parse(ga_folder/'datums.svg').findall('.//{*}title'))==29
+reg_js=(root/'viewer/datums.js').read_text(encoding='utf8').splitlines()
+reg_rows=json.loads(reg_js[0].removeprefix('catalog.push(...').removesuffix(');'))
+reg_payloads=json.loads(reg_js[1].removeprefix('chunks.push(...').removesuffix(');'))
+assert len(reg_rows)==len(reg_payloads)==len(reg) and [o['key'] for o in reg_rows]==list(reg)
+for item,blob in zip(reg_rows,reg_payloads):
+    k=item['key']
+    assert not item['base'] and item['category']=='image reference CAD'
+    assert [item[n] for n in ('name','row','color','offset','group')]==reg[k]
+    note=progress[item['row']]['note']
+    assert k in note and 'cad/ga/Datums.step' in note
+    stream=zlib.decompress(base64.b64decode(blob,validate=True))
+    n=item['count']
+    assert len(stream)==n*6+item['faces']*(12 if item['wide'] else 6)
+    assert max(memoryview(stream)[n*6:].cast('I' if item['wide'] else 'H'))<n
 meshing = read(drive/"checks.json")
 assert len(driveline)==210 and set(driveline)==set(meshing)
 assert set(driveline)=={r["key"] for r in parts if r["evidence"]=="cad/drive/README.md"}
@@ -757,4 +799,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

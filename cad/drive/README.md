@@ -8,6 +8,8 @@
 
 ![Drivetrain with gearbox, clutch, half-shaft and wheel-end detail](review.png)
 
+The [mounted drivetrain study](../ga/README.md#mounting-datums) retains the bell face at X 1744 and output at X 1940. It revises the carrier and rail locations and uses the later fork study. [Review the assembly](https://tk0130.github.io/Open-914/#mounted) or [download the 705-piece comparison](../ga/MountedDrive.FCStd). Body fit remains open.
+
 ## Axial section
 
 ![CAD sections through the right output, joints and rear wheel bearing](section.svg)

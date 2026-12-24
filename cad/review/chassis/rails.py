@@ -1,7 +1,7 @@
 """Rear box and welded console pair. X aft, Y right, Z up."""
 from pans import *
 from fit_center import read
-def rail():
+def rail(forward_join=None):
     # First section picks up the outside envelope of the revised center sill.
     join=80+math.sqrt(1760**2-1228**2)
     stations=[(join,614,731.75,1,133),(1360,614,731.75,1,133),(1382,604,721,11,146),
@@ -9,6 +9,11 @@ def rail():
         (1720,500,608,127,291),(1900,500,608,250,414),(1920,500,608,260,424),(1940,500,608,264,428),
         (2315,500,608,264,428),(2336,500,608,258,422),(2352,500,608,244,405),
         (2432,500,608,187,304),(2456,500,608,178,297),(2660,500,608,178,297)]
+    if forward_join is not None:
+        # Alternative floor origin. Keep console, axle, trunk and tail
+        # stations unchanged. Translate only the forward rise.
+        stations=[(x+forward_join-join if i<5 else x,l,r,b,t)
+                  for i,(x,l,r,b,t) in enumerate(stations)]
     def skin(inset):
         wires=[]
         for x,l,r,b,t in stations:

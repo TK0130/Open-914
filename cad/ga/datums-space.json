@@ -1,0 +1,203 @@
+{
+  "axes": {
+    "L": {
+      "samples": [
+        {
+          "case": 1392.0,
+          "plate": 1392.0,
+          "residual": 0.0
+        },
+        {
+          "case": 1392.0,
+          "plate": 1392.0,
+          "residual": 0.0
+        }
+      ],
+      "bores": [
+        [
+          -60.0,
+          92.0
+        ],
+        [
+          -60.0,
+          121.0
+        ]
+      ],
+      "cv": 1940.0,
+      "output": 1940.0,
+      "through_pin": 1370.0,
+      "bracket_to_case": 0.0,
+      "plate_to_scroll": 1.71382,
+      "pocket_to_rail": 0.0
+    },
+    "R": {
+      "samples": [
+        {
+          "case": 1392.0,
+          "plate": 1392.0,
+          "residual": 0.0
+        },
+        {
+          "case": 1392.0,
+          "plate": 1392.0,
+          "residual": 0.0
+        }
+      ],
+      "bores": [
+        [
+          60.0,
+          92.0
+        ],
+        [
+          60.0,
+          121.0
+        ]
+      ],
+      "cv": 1940.0,
+      "output": 1940.0,
+      "through_pin": 1370.0,
+      "bracket_to_case": 0.0,
+      "plate_to_scroll": 1.71382,
+      "pocket_to_rail": 0.0
+    }
+  },
+  "filter_gap": 3.5717,
+  "motor": {
+    "candidates": 375,
+    "overlap_mm3": {}
+  },
+  "fan": [
+    {
+      "y": 0,
+      "z": 216.0,
+      "wall_x": 1060.0,
+      "gap": 294.6
+    },
+    {
+      "y": 110,
+      "z": 216.0,
+      "wall_x": 1060.0,
+      "gap": 214.0
+    },
+    {
+      "y": -110,
+      "z": 216.0,
+      "wall_x": 1060.0,
+      "gap": 214.0
+    },
+    {
+      "y": 0,
+      "z": 108.0,
+      "wall_x": 1071.0,
+      "gap": 203.0
+    },
+    {
+      "y": 0,
+      "z": 324.0,
+      "wall_x": 1096.234,
+      "gap": 177.766
+    },
+    {
+      "y": -220,
+      "z": 333.0,
+      "wall_x": 1100.752,
+      "gap": 181.248
+    },
+    {
+      "y": 210,
+      "z": 306.0,
+      "wall_x": 1085.255,
+      "gap": 196.745
+    }
+  ],
+  "replaced": [
+    "C05",
+    "R01",
+    "R06L",
+    "R06R",
+    "R09L",
+    "R09R",
+    "GACaseL",
+    "GACaseR",
+    "TailCase"
+  ],
+  "retained": 808,
+  "chassis": {
+    "candidates": 134,
+    "overlap_mm3": {
+      "RegWall C02": 1402.86892,
+      "RegWall C03": 596.74474,
+      "RegWall C13LI": 78.3351,
+      "RegWall C14LI": 82.32739,
+      "RegWall C14LO": 82.32739,
+      "RegWall C13RI": 78.3351,
+      "RegWall C14RI": 82.32739,
+      "RegWall C14RO": 82.32739,
+      "RegWall SeatShellL": 1247.71226,
+      "RegWall SeatBaseFoamL": 355.87522,
+      "RegWall SeatBaseL": 2146.36928,
+      "RegWall SeatBackFoamL": 16455.24139,
+      "RegWall SeatBackL": 7944.84282,
+      "RegWall SeatWingAFoamL": 9997.61791,
+      "RegWall SeatWingAL": 121.98941,
+      "RegWall SeatWingBFoamL": 919.14152,
+      "RegWall SeatWingBL": 89.67748,
+      "RegWall SeatShellR": 2444.77545,
+      "RegWall SeatBaseFoamR": 355.8883,
+      "RegWall SeatBaseR": 2145.67364,
+      "RegWall SeatBackFoamR": 20033.60333,
+      "RegWall SeatBackR": 4763.19817,
+      "RegWall SeatWingAFoamR": 918.64329,
+      "RegWall SeatWingAR": 89.57558,
+      "RegWall SeatWingBFoamR": 9468.07936,
+      "RegWall SeatWingBR": 122.46764,
+      "RegWall ClutchTube": 59.45228,
+      "RegWall ThrottleTube": 33.58991,
+      "RegWall SelectorRod": 162.30416,
+      "RegRailL C02": 63.58062,
+      "RegRailL C06L": 9218.50717,
+      "RegRailL C07L": 4007.35975,
+      "RegRailL C10L": 479.41872,
+      "RegRailL U11L": 660.62812,
+      "RegRailL E04L": 47.56418,
+      "RegRailL G36L": 135.97731,
+      "RegRailL SportRL": 607.18079,
+      "RegRailL RubberRL": 5635.99611,
+      "RegRailR C02": 63.58064,
+      "RegRailR C06R": 8893.77244,
+      "RegRailR C07R": 4007.35975,
+      "RegRailR C10R": 479.41895,
+      "RegRailR U11R": 660.62812,
+      "RegRailR E04R": 47.56416,
+      "RegRailR G36R": 135.97724,
+      "RegRailR SportRR": 607.18113,
+      "RegRailR RubberRR": 5636.01895,
+      "RegUpper SeatShellL": 1104.80677,
+      "RegUpper SeatBackFoamL": 108629.24094,
+      "RegUpper SeatBackL": 1374.34536,
+      "RegUpper SeatWingAFoamL": 26169.59672,
+      "RegUpper SeatWingAL": 756.60852,
+      "RegUpper SeatWingBFoamL": 25137.2875,
+      "RegUpper SeatWingBL": 695.22666,
+      "RegUpper SeatShellR": 1104.34441,
+      "RegUpper SeatBackFoamR": 126610.02214,
+      "RegUpper SeatBackR": 4392.60899,
+      "RegUpper SeatWingAFoamR": 25125.96013,
+      "RegUpper SeatWingAR": 702.4802,
+      "RegUpper SeatWingBFoamR": 26237.28979,
+      "RegUpper SeatWingBR": 748.54118
+    }
+  },
+  "air_to_body": {
+    "candidates": 9,
+    "overlap_mm3": {
+      "GAAirInlet C03": 542.04066,
+      "GAAirInlet C12": 550.47108,
+      "GAAirOutlet C03": 191.10587
+    }
+  },
+  "rear_floor": {
+    "candidates": 11,
+    "overlap_mm3": {}
+  }
+}

@@ -66,7 +66,11 @@ const support=o=>o.key.startsWith('Mount')&&o.evidence==='cad/ga/README.md';
 const carrierViews=['carrier','isolators','bar','outermount','lowerwall','mountfit','wallfit'];
 const rearMount=o=>['Transmission mounts','Gearbox fork','Rear floor support'].includes(o.group);
 const rearMountViews=['transmount','transend','transcore','fork','tailfit','tailfloor'];
-const trialView=()=>['mountfit','wallfit','tailfit','tailfloor'].includes(G.value);
+const datumViews=['mounted','datums','mountcompare','casepads','datumbody','datumwall'];
+const registered=o=>o.group.startsWith('Registered ');
+const mounted=o=>registered(o)||rearMount(o)||airPart(o)||['R02','R05'].includes(o.key)||
+ ((drivePart(o)||gaPart(o))&&!['GACaseL','GACaseR','TailCase'].includes(o.key));
+const trialView=()=>['mountcompare','mountfit','wallfit','tailfit','tailfloor'].includes(G.value);
 const gearbox=o=>['Transaxle','Gearbox outputs'].includes(o.group);
 const rearHub=o=>['Rear hubs','Rear wheel bearings'].includes(o.group);
 const driver=o=>o.group==='Seats'&&o.key.endsWith('L');
@@ -127,6 +131,12 @@ const views={
  crank:['Crank and pistons',gaMoving,'71 mm stroke, 131 mm rods and 24 mm pins. Move Crank to inspect the slider-crank motion. No continuous clearance or timing validation.'],
  piston:['Piston and barrel',o=>o.key==='GABarrelAR'||o.group==='GA piston group'&&o.key.endsWith('RF'),'94 mm cylinder and dished piston. Use Explode to see the pin, ring lands and rod shells.'],
  oil:['Oil service parts',oilPart,'Pump, filter, strainer, sender and both pressure valves. Static layout with the case hidden. Oil galleries and pickup are incomplete.'],
+ mounted:['Mounted drivetrain study',mounted,'Axle-aligned trial with revised carrier pockets and both rear hangers. The cabin still conflicts. FreeCAD includes 705 parts. STEP includes the 43 revised parts.'],
+ datums:['Revised mounting parts',registered,'The new rail rise and raked firewall are estimates. The carrier moves forward 123 mm while the engine stays on the axle datum.'],
+ mountcompare:['Carrier position comparison',o=>o.group==='Registered carrier'||o.group==='Registered crankcase'||['GAFilterCan','GAFilterHead','GAAirOutlet'].includes(o.key),'Start at the revised position. Slide the carrier back to the old station to see the plate offset. This changes location only.'],
+ casepads:['Right crankcase mount',o=>o.key==='RegCaseR'||/^Reg(Bracket|CaseBolt[12]|Upper|Lower|Spring|Rubber)R$/.test(o.key),'Explode to see the two M8 mounting bores, upright plate and gusset. Bore positions and thread engagement need measurement.'],
+ datumbody:['Carrier and hanger locations',o=>(registered(o)&&o.group!=='Registered crankcase')||rearMount(o),'The revised rail transitions keep the rear console stations fixed. The hanger locations follow the revised fork and need a chassis survey.'],
+ datumwall:['Cabin fit conflicts',o=>['RegUpper','RegWall','C03','C12','SeatShellL','SeatShellR','GAAirOutlet','GAAirInlet','GAFanPulley'].includes(o.key),'The trial firewall clears the fan but intersects the original seats and tunnel. The cabin parts shown for comparison are outside the mounting downloads.'],
  transmount:['Rear transmission mounts',rearMount,'Trial rear cover, both rubber mounts and the underfloor reinforcement. Explode to inspect the through bolts and folded pockets.'],
  transend:['Right transmission hanger',o=>rearMount(o)&&o.key.endsWith('R'),'M12 through bolt and two M8 flange fixings. Explode to see both seats, the steel sleeve and the four rubber reliefs.'],
  transcore:['Bonded transmission mount',o=>/^Hang(Shell|Tube|Rubber)R$/.test(o.key),'Three details of one catalog assembly. Rolled flange, rubber core and sleeve proportions need measurement.'],
@@ -251,7 +261,7 @@ const views={
  rearpan:['Rear trunk structure',o=>'R02 R03 R04 R12L R12R R13L R13R'.split(' ').includes(o.key),'Inspect the upper lands and lower floor against each side wall. The outer shock pockets still need a survey.'],
  footwell:['Left footwell and hinge pillar',o=>'F01 C01 F05L U18 C06L C07L U05L C10L'.split(' ').includes(o.key),'View from the cabin. Explode to inspect the curved corner and the folded post foot at the longitudinal.'],
  sillshell:['Left door opening',o=>'U05L U11L C06L C07L C08L C09L C10L C01 C02'.split(' ').includes(o.key),'The feet of both posts turn onto the longitudinal. Inspect the relief at the jack reinforcement.'],
- structure:['Bare structure',o=>o.group.includes('structure')||o.group==='Sills','Floor, longitudinals, wheelhouses, consoles, pillars and targa structure.'],
+ structure:['Bare structure',o=>!registered(o)&&(o.group.includes('structure')||o.group==='Sills'),'Floor, longitudinals, wheelhouses, consoles, pillars and targa structure.'],
  skins:['Curved skins',byGroup('Curved skins'),'Separate photo-based panels in their own reference frame. Interfaces with the body remain unverified.'],
  front:['Front hub and bearings',o=>frontHub(o)&&o.key.endsWith('L'),'One front corner. Use Explode to separate the bearings from the late four-lug disc.'],
  rear:['Rear disc and screws',o=>o.group==='Rear brakes'&&o.key.includes('L'),'One rear corner with two countersunk screws. This disc uses the 72.5 mm Sebro height.'],
@@ -265,7 +275,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -398,7 +408,7 @@ function draw(at=null){
  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
  if(trialView()&&!at){
   const mm=+$('range').value,gap=(mm+carrierTravel.gap).toFixed(1);
-  $('trialReadout').textContent=mm+' mm · '+(G.value==='wallfit'?'Rim gap '+gap+' mm':rearMountViews.includes(G.value)?'Contact '+forkContact[mm].toFixed(1)+' mm²':'CV offset '+mm+' mm');
+  $('trialReadout').textContent=mm+' mm · '+(G.value==='mountcompare'?'Plate offset '+mm+' mm':G.value==='wallfit'?'Rim gap '+gap+' mm':rearMountViews.includes(G.value)?'Contact '+forkContact[mm].toFixed(1)+' mm²':'CV offset '+mm+' mm');
  }
  if(at){beginPicking(w,h);if(hitValid)return readHit(at,w,h)}
  else{hitValid=false;clearHover()}
@@ -445,7 +455,8 @@ function draw(at=null){
  if(G.value==='rearbumper'||G.value==='bumperback')shift[0]-=745;
  if(trialView()){
   const mm=active.length>1?+$('range').value:0;
-  o.shift=[movingUnit(o)||o.key==='ForkCover'?mm:0,0,0];
+  const moving=G.value==='mountcompare'?o.group==='Registered carrier':movingUnit(o)||o.key==='ForkCover';
+  o.shift=[moving?mm:0,0,0];
  }else o.shift=shift.map(x=>x*(active.length>1?+$('range').value/100:0));
  const [co,si,dy,dz]=o.joint;
  for(let i=0;i<3;i++){
@@ -493,6 +504,7 @@ function draw(at=null){
 
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
+ if(registered(o))return 'datums';
  if(rearMount(o))return 'transmount';
  if(support(o))return o.key==='MountWall'?'lowerwall':'carrier';
  if(airPart(o))return 'cooling';
@@ -519,10 +531,10 @@ async function show(){
  clearHover();hitValid=false;
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
- const bench=G.value==='cooler',air=airViews.includes(G.value)||coolingGroups.includes(G.value),mount=carrierViews.includes(G.value),rear=rearMountViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
- $('native').href=raw+(rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
- $('step').href=raw+(rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
- $('guide').href=base+(rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
+ const bench=G.value==='cooler',air=airViews.includes(G.value)||coolingGroups.includes(G.value),mount=carrierViews.includes(G.value),rear=rearMountViews.includes(G.value),datum=datumViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
+ $('native').href=raw+(datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
+ $('step').href=raw+(datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
+ $('guide').href=base+(datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
  active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
  $('report').href=gh+'/issues/new?'+new URLSearchParams({
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
@@ -564,6 +576,11 @@ function change(){
  if(G.value==='dashboard')pose(1.66,.24);
  else if(G.value==='instruments')pose(1.58,.05);
  else if(G.value==='dashpanel')pose(1.55,.03);
+ else if(G.value==='mounted')pose(-.52,-.94);
+ else if(G.value==='datums'||G.value==='datumbody')pose(2.13,.76);
+ else if(G.value==='mountcompare')pose(-2.77,-.48);
+ else if(G.value==='casepads')pose(-2.07,-.31);
+ else if(G.value==='datumwall')pose(-.16,.07);
  else if(G.value==='transmount')pose(1.27,-.42);
  else if(G.value==='transend')pose(-.52,.34);
  else if(G.value==='transcore')pose(.37,-1.03);

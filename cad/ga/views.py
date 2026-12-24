@@ -14,7 +14,7 @@ def shot(name,keys,angle,w,h,offsets=None):
     m=np.array(rot)
     low=[];high=[]
     for k in keys:
-        with np.load('build/ga/'+k+'.npz') as data:
+        with np.load(('build/ga/' if k in meta else 'build/master-mesh/')+k+'.npz') as data:
             pts=(data['v']+np.array(offsets.get(k,[0,0,0]))) @ m
             low.append(pts.min(0));high.append(pts.max(0))
     lo=np.min(low,axis=0);hi=np.max(high,axis=0)
@@ -107,3 +107,14 @@ shot('GAtranscore',bond,(.36,-1,-1.55),1170,860)
 shot('GAtransend',right,(-.47,-1,.45),1170,900)
 shot('GAtranssplit',right,(-.48,-1,.37),1880,1880,
      {k:np.array(rear[k][3])*.72 for k in right})
+
+reg=json.loads(Path('cad/ga/datums.json').read_text())
+meta.update(reg)
+bridge=[k for k in reg if k not in ('RegUpper','RegWall','RegRailL','RegRailR')]
+isolator=[k for k in bridge if k.endswith('R') and k.startswith(('RegBracket','RegCaseBolt','RegRubber','RegUpper','RegLower','RegSpring'))]
+gear=[k for k in json.loads(Path('cad/drive/parts.json').read_text()) if k!='TailCase']
+shot('GAregister',list(reg)+list(rear)+[k for k in engine if not k.startswith('GACase')]+list(air)+gear,(-.57,-.71,-.70),2000,1320)
+shot('GAregisterBar',bridge+select('GA oil filter')+['GAAirOutlet','GAFanWheel','GAFanPulley'],(-1,.46,-.59),2010,990)
+shot('GAregisterPad',['RegCaseR']+isolator,(-1,.54,-.25),1080,950,
+     {k:[-83 if 'Bolt' in k else -37,0,0] for k in isolator})
+shot('GAregisterBay',list(reg)+list(rear),(.68,-.48,.75),1200,1080)

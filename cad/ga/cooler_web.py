@@ -44,3 +44,4 @@ if __name__=='__main__':
     publish('cooling')
     publish('carrier')
     publish('transmission')
+    publish('datums')

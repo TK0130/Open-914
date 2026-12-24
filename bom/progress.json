@@ -1407,7 +1407,7 @@
   "P077-08": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P083-04": {
     "state": "Study",
@@ -2037,92 +2037,92 @@
   "P132-19": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountBar. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountBar. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBar. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P297-53": {
     "state": "Study",
     "path": "cad/center.step",
-    "note": "MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial."
+    "note": "MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial. RegWall. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-06": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountRubberL / MountRubberR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountRubberL / MountRubberR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegRubberL / RegRubberR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-16": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountLowerL / MountLowerR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountLowerL / MountLowerR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegLowerL / RegLowerR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-02": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountBracketL. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountBracketL. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketL. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-14": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountSpringL / MountSpringR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountSpringL / MountSpringR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegSpringL / RegSpringR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-12": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountUpperL / MountUpperR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountUpperL / MountUpperR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegUpperL / RegUpperR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-09": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountCaseBolt1L / MountCaseBolt2L / MountCaseBolt1R / MountCaseBolt2R. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountCaseBolt1L / MountCaseBolt2L / MountCaseBolt1R / MountCaseBolt2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegCaseBolt1L / RegCaseBolt2L / RegCaseBolt1R / RegCaseBolt2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P294-27": {
     "state": "Study",
     "path": "cad/rear.step",
-    "note": "MountSeatL. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores."
+    "note": "MountSeatL. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores. RegSeatL. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-22": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountBaseL / MountBaseR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountBaseL / MountBaseR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBaseL / RegBaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-36": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountPinL / MountPinR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountPinL / MountPinR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegPinL / RegPinR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-40": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountRingL / MountRingR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountRingL / MountRingR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegRingL / RegRingR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-48": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountNutL / MountNutR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountNutL / MountNutR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegNutL / RegNutR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-51": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountFix1L / MountFix2L / MountFix1R / MountFix2R. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountFix1L / MountFix2L / MountFix1R / MountFix2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegFix1L / RegFix2L / RegFix1R / RegFix2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-57": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountPad1L / MountPad2L / MountPad1R / MountPad2R. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountPad1L / MountPad2L / MountPad1R / MountPad2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegPad1L / RegPad2L / RegPad1R / RegPad2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-59": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountLock1L / MountLock2L / MountLock1R / MountLock2R. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountLock1L / MountLock2L / MountLock1R / MountLock2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegLock1L / RegLock2L / RegLock1R / RegLock2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P132-04": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountBracketR. Side-shift engine support. Image reference only. Case position and fit unresolved."
+    "note": "MountBracketR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P294-30": {
     "state": "Study",
     "path": "cad/rear.step",
-    "note": "MountSeatR. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores."
+    "note": "MountSeatR. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores. RegSeatR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   },
   "P185-08": {
     "state": "Study",
@@ -2168,5 +2168,20 @@
     "state": "Study",
     "path": "cad/ga/Transmission.step",
     "note": "HangFrontLockL / HangBackLockL / HangFrontLockR / HangBackLockR. Front Flange lock nut. Image reference study. Verify original dimensions and installation."
+  },
+  "P294-03": {
+    "state": "Study",
+    "path": "cad/chassis.step",
+    "note": "C06L Inner longitudinal L · PP352L / cabin section | R06L Rising box section L · 801-10/1 rear continuation / PP351 | R10L Engine sealing shelf L · RD PP319L shape, PET side precedence RegRailL. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P294-11": {
+    "state": "Study",
+    "path": "cad/chassis.step",
+    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P297-45": {
+    "state": "Study",
+    "path": "cad/chassis.step",
+    "note": "R01 Upper cabin back panel · 801-15/10 | U09 Rear window inner panel · 801-15/10, upper continuation | U10 Rear window seat and return · 801-15/10, folded aperture edge RegUpper. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
   }
 }

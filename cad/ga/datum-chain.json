@@ -1,0 +1,55 @@
+{
+  "frame": {
+    "front_x": -510.0,
+    "wheelbase": 2450.0,
+    "rear_x": 1940.0
+  },
+  "measured": {
+    "bell": 196.0,
+    "fork": 324.0,
+    "separation": 394.0,
+    "rise": 66.0,
+    "bar_x": 1370.0,
+    "fork_x": 2264.0,
+    "bar_to_fork": 894.0,
+    "bell_x": 1744.0,
+    "case_x": 1392.0,
+    "wall_x": 1060,
+    "fan_x": 1277.0,
+    "bank_x": [
+      1578.0,
+      1538.0
+    ]
+  },
+  "scale_check": [
+    {
+      "reference": 92,
+      "bell": 195.06,
+      "fork": 316.76,
+      "separation": 385.31,
+      "rise": 65.26
+    },
+    {
+      "reference": 94,
+      "bell": 199.3,
+      "fork": 323.65,
+      "separation": 393.68,
+      "rise": 66.68
+    },
+    {
+      "reference": 96,
+      "bell": 203.54,
+      "fork": 330.53,
+      "separation": 402.06,
+      "rise": 68.1
+    }
+  ],
+  "side_trace": {
+    "front_px": 251,
+    "rear_px": 907,
+    "wall": 1058.6,
+    "fan": 1260.27,
+    "port_mid": 1555.32,
+    "five_pixel_shift": 18.67
+  }
+}

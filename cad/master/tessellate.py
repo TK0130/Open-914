@@ -12,8 +12,8 @@ for i,row in enumerate(parts):
     obj=doc.getObject(row['native'])
     if row['scan']:m=obj.Mesh
     else:
-        fine=row['evidence']=='cad/seams/README.md' or row['key'].startswith(('PostRail','Sill','C07','C10','B11','B12','G01','G02','G03','G04','G05','G06','Letter','Spring','LidHook','B05','B07','B08','B10','B13','B14','B15','B16','B17','B18','B19','B20','B21','U01','U02','U04')) or row['group'] in ('Front suspension','Steering rack','Steering column','Front calipers and shields','Front brakes','Rear brakes','Front bearings','Seal38 option','Seal40 option','Rear height option','Stock roller')
-        m=MeshPart.meshFromShape(Shape=obj.Shape,LinearDeflection=.025 if fine else .20,AngularDeflection=.145 if fine or row['key'].startswith(('E01','E10','E11','E12','E13','E14','G39','E02','E08','E09','B06','B01','B02','B03','B04','B09','SeatShell','SeatBase','SeatHead','SeatWing','SeatBack','Sport','Rubber','L15')) else .235,Relative=False)
+        fine=row['evidence'] in ('cad/seams/README.md','cad/cabin/README.md') or row['key'].startswith(('PostRail','Sill','C07','C10','B11','B12','G01','G02','G03','G04','G05','G06','Letter','Spring','LidHook','B05','B07','B08','B10','B13','B14','B15','B16','B17','B18','B19','B20','B21','U01','U02','U04')) or row['group'] in ('Front suspension','Steering rack','Steering column','Front calipers and shields','Front brakes','Rear brakes','Front bearings','Seal38 option','Seal40 option','Rear height option','Stock roller')
+        m=MeshPart.meshFromShape(Shape=obj.Shape,LinearDeflection=.003 if row["key"].endswith("Scale") else .025 if fine else .20,AngularDeflection=.065 if row["key"].endswith("Scale") else .145 if fine or row['key'].startswith(('E01','E10','E11','E12','E13','E14','G39','E02','E08','E09','B06','B01','B02','B03','B04','B09','SeatShell','SeatBase','SeatHead','SeatWing','SeatBack','Sport','Rubber','L15')) else .235,Relative=False)
     if row['evidence']=='cad/seams/README.md':
         # A valid thin solid can still lose a face during meshing.
         assert m.isSolid() and abs(m.Area/obj.Shape.Area-1)<.002,row['key']
@@ -21,6 +21,8 @@ for i,row in enumerate(parts):
         dest=out.parent/'seams'
         dest.mkdir(exist_ok=True)
         (dest/(row['key']+'-mesh.json')).write_text(json.dumps(report))
+    if row['evidence']=='cad/cabin/README.md':
+        assert m.isSolid() and abs(m.Area/obj.Shape.Area-1)<.002,row['key']
     vertices,faces=m.Topology
     v=np.asarray(vertices,dtype='float64');f=np.array(faces,dtype=np.int32)
     assert len(f) and np.isfinite(v).all(),row

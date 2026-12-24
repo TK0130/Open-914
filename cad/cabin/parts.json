@@ -1,0 +1,959 @@
+{
+  "DemistL": [
+    "Windscreen demister outlet lip L",
+    "P379-06",
+    "#202124",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Dashboard"
+  ],
+  "DemistR": [
+    "Windscreen demister outlet lip R",
+    "P379-07",
+    "#202124",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Dashboard"
+  ],
+  "DashShelf": [
+    "Upper shelf with twin defrost slots",
+    "P358-48",
+    "#393c40",
+    [
+      0.0,
+      0.0,
+      40.0
+    ],
+    "Dashboard"
+  ],
+  "DashCarrier": [
+    "Folded dashboard carrier with service apertures",
+    "P358-48",
+    "#60676a",
+    [
+      -65.0,
+      -0.0,
+      -0.0
+    ],
+    "Dashboard"
+  ],
+  "CrashPad": [
+    "Upper dash pad with arched binnacle and ashtray recess",
+    "P359-35",
+    "#2c2d30",
+    [
+      0.0,
+      0.0,
+      120.0
+    ],
+    "Dashboard"
+  ],
+  "KneeRoll": [
+    "Lower knee pad with upswept end cheeks",
+    "P359-11",
+    "#202124",
+    [
+      -0.0,
+      -0.0,
+      -95.0
+    ],
+    "Dashboard"
+  ],
+  "DashFacing": [
+    "Switch and heater fascia with column cutout",
+    "P358-11",
+    "#343638",
+    [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "DashBead": [
+    "Lower reveal of dash fascia",
+    "P358-11",
+    "#aeb4b4",
+    [
+      108.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "RadioBlank": [
+    "Removable radio delete plate",
+    "P358-25",
+    "#464649",
+    [
+      135.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "DashAsh": [
+    "Hollow pull-out ashtray with padded front",
+    "P359-31",
+    "#343638",
+    [
+      185.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "GloveBin": [
+    "Glove compartment liner with rounded back",
+    "P361-57",
+    "#464342",
+    [
+      -108.0,
+      -0.0,
+      -0.0
+    ],
+    "Dashboard"
+  ],
+  "GloveDoor": [
+    "Glove compartment lid",
+    "P361-47",
+    "#202124",
+    [
+      93.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "GloveFace": [
+    "Glove compartment facing",
+    "P358-12",
+    "#343638",
+    [
+      119.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "GlovePull": [
+    "Return handle with tapped-hole pilots",
+    "P361-51",
+    "#202124",
+    [
+      182.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "GloveBarrel": [
+    "Slotted glove compartment lock barrel",
+    "P361-21",
+    "#aeb4b4",
+    [
+      193.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "OutletL": [
+    "End air nozzle housing L",
+    "P379-14",
+    "#202124",
+    [
+      134.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "VanesL": [
+    "Vertical outlet vanes and pivot bar L",
+    "P379-14",
+    "#464649",
+    [
+      181.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "OutletR": [
+    "End air nozzle housing R",
+    "P379-14",
+    "#202124",
+    [
+      134.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "VanesR": [
+    "Vertical outlet vanes and pivot bar R",
+    "P379-14",
+    "#464649",
+    [
+      181.0,
+      0.0,
+      0.0
+    ],
+    "Dashboard"
+  ],
+  "ClimateEdge": [
+    "Heater bezel",
+    "P377-21",
+    "#aeb4b4",
+    [
+      102.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "ClimateFace": [
+    "Slotted heater and fresh air control panel",
+    "P377-21",
+    "#1c2024",
+    [
+      80.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "Slider1": [
+    "Fresh air and fan lever",
+    "P377-21",
+    "#202124",
+    [
+      151.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "Slider2": [
+    "Distribution lever",
+    "P377-21",
+    "#2c2d30",
+    [
+      177.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "Slider3": [
+    "Heater lever",
+    "P377-21",
+    "#bd332d",
+    [
+      203.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "ColdBand": [
+    "Fresh air scale",
+    "P377-21",
+    "#598bab",
+    [
+      112.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "HeatBand": [
+    "Heater scale",
+    "P377-21",
+    "#bd5033",
+    [
+      112.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "BeltLamp": [
+    "Belt warning lens in fascia",
+    "P358-11",
+    "#bd332d",
+    [
+      118.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "LightNut": [
+    "Headlamps switch ferrule",
+    "P416-35",
+    "#aeb4b4",
+    [
+      111.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "LightPull": [
+    "Headlamps pull knob",
+    "P416-35",
+    "#202124",
+    [
+      155.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "LightInsert": [
+    "Headlamps inset",
+    "P416-35",
+    "#464649",
+    [
+      181.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "HazardNut": [
+    "Hazard switch ferrule",
+    "P416-52",
+    "#aeb4b4",
+    [
+      111.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "HazardPull": [
+    "Hazard pull knob",
+    "P416-52",
+    "#202124",
+    [
+      155.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "HazardInsert": [
+    "Hazard inset",
+    "P416-52",
+    "#bd332d",
+    [
+      181.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "FogNut": [
+    "Fog lamps switch ferrule",
+    "P417-17",
+    "#aeb4b4",
+    [
+      111.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "FogPull": [
+    "Fog lamps pull knob",
+    "P417-17",
+    "#202124",
+    [
+      155.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "FogInsert": [
+    "Fog lamps inset",
+    "P417-17",
+    "#d59937",
+    [
+      181.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "AuxNut": [
+    "Auxiliary switch switch ferrule",
+    "P417-15",
+    "#aeb4b4",
+    [
+      111.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "AuxPull": [
+    "Auxiliary switch pull knob",
+    "P417-15",
+    "#202124",
+    [
+      155.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "AuxInsert": [
+    "Auxiliary switch inset",
+    "P417-15",
+    "#464649",
+    [
+      181.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "LighterNut": [
+    "Lighter switch ferrule",
+    "P417-40",
+    "#aeb4b4",
+    [
+      111.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "LighterPull": [
+    "Lighter pull knob",
+    "P417-40",
+    "#202124",
+    [
+      155.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "LighterInsert": [
+    "Lighter inset",
+    "P417-40",
+    "#202124",
+    [
+      181.0,
+      0.0,
+      0.0
+    ],
+    "Dash controls"
+  ],
+  "DialPlate": [
+    "Flanged three-instrument panel",
+    "P358-51",
+    "#202124",
+    [
+      60.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "CombiCan": [
+    "Fuel and oil temperature case",
+    "P454-06",
+    "#939891",
+    [
+      -55.0,
+      -0.0,
+      -0.0
+    ],
+    "Instruments"
+  ],
+  "CombiRubber": [
+    "Fuel and oil temperature grooved mounting ring",
+    "P454-17",
+    "#202124",
+    [
+      94.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "CombiRim": [
+    "Fuel and oil temperature rolled bezel",
+    "P454-06",
+    "#29292b",
+    [
+      241.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "CombiLens": [
+    "Fuel and oil temperature clear lens",
+    "P454-06",
+    "#b4d9e1",
+    [
+      209.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "CombiDial": [
+    "Fuel and oil temperature dial",
+    "P454-06",
+    "#1c2024",
+    [
+      111.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "CombiScale": [
+    "Fuel and oil temperature scale graduations",
+    "P454-06",
+    "#e2e0d6",
+    [
+      133.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "CombiNeedle1": [
+    "Fuel and oil temperature pointer 1",
+    "P454-06",
+    "#eb633c",
+    [
+      158.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "CombiHub1": [
+    "Fuel and oil temperature black hub 1",
+    "P454-06",
+    "#202124",
+    [
+      184.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "CombiNeedle2": [
+    "Fuel and oil temperature pointer 2",
+    "P454-06",
+    "#eb633c",
+    [
+      158.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "CombiHub2": [
+    "Fuel and oil temperature black hub 2",
+    "P454-06",
+    "#202124",
+    [
+      184.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "TachCan": [
+    "7000 rpm tachometer case",
+    "P454-22",
+    "#939891",
+    [
+      -55.0,
+      -0.0,
+      -0.0
+    ],
+    "Instruments"
+  ],
+  "TachRubber": [
+    "7000 rpm tachometer grooved mounting ring",
+    "P454-30",
+    "#202124",
+    [
+      94.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "TachRim": [
+    "7000 rpm tachometer rolled bezel",
+    "P454-22",
+    "#29292b",
+    [
+      241.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "TachLens": [
+    "7000 rpm tachometer clear lens",
+    "P454-22",
+    "#b4d9e1",
+    [
+      209.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "TachDial": [
+    "7000 rpm tachometer dial",
+    "P454-22",
+    "#1c2024",
+    [
+      111.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "TachScale": [
+    "7000 rpm tachometer scale graduations",
+    "P454-22",
+    "#e2e0d6",
+    [
+      133.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "TachRedline": [
+    "7000 rpm tachometer 5600 to 5800 rpm band",
+    "P454-22",
+    "#eb633c",
+    [
+      140.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "TachNeedle": [
+    "7000 rpm tachometer pointer",
+    "P454-22",
+    "#eb633c",
+    [
+      158.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "TachHub": [
+    "7000 rpm tachometer black hub",
+    "P454-22",
+    "#202124",
+    [
+      184.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "SpeedCan": [
+    "150 mph speedometer case",
+    "P455-14",
+    "#939891",
+    [
+      -55.0,
+      -0.0,
+      -0.0
+    ],
+    "Instruments"
+  ],
+  "SpeedRubber": [
+    "150 mph speedometer grooved mounting ring",
+    "P454-17",
+    "#202124",
+    [
+      94.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "SpeedRim": [
+    "150 mph speedometer rolled bezel",
+    "P455-14",
+    "#29292b",
+    [
+      241.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "SpeedLens": [
+    "150 mph speedometer clear lens",
+    "P455-14",
+    "#b4d9e1",
+    [
+      209.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "SpeedDial": [
+    "150 mph speedometer dial",
+    "P455-14",
+    "#1c2024",
+    [
+      111.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "SpeedScale": [
+    "150 mph speedometer scale graduations",
+    "P455-14",
+    "#e2e0d6",
+    [
+      133.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "SpeedNeedle": [
+    "150 mph speedometer pointer",
+    "P455-14",
+    "#eb633c",
+    [
+      158.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "SpeedHub": [
+    "150 mph speedometer black hub",
+    "P455-14",
+    "#202124",
+    [
+      184.0,
+      0.0,
+      0.0
+    ],
+    "Instruments"
+  ],
+  "DoorBoardL": [
+    "Pierced door card backing L",
+    "P342-15",
+    "#927352",
+    [
+      0.0,
+      -82.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "DoorSkinL": [
+    "Padded vinyl field L",
+    "P342-15",
+    "#343638",
+    [
+      0.0,
+      -145.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "DoorRailL": [
+    "Rolled waist pad with top return L",
+    "P342-15",
+    "#2c2d30",
+    [
+      0.0,
+      -114.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "ReleaseCupL": [
+    "Recess for inside release L",
+    "P324-43",
+    "#202124",
+    [
+      0.0,
+      -180.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "ReleaseLeverL": [
+    "Folded interior release paddle L",
+    "P324-43",
+    "#aeb4b4",
+    [
+      0.0,
+      -216.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "ReleaseLockL": [
+    "Inside lock tab L",
+    "P324-43",
+    "#464649",
+    [
+      0.0,
+      -212.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "MapBinL": [
+    "Tapered storage box L",
+    "P342-51",
+    "#383638",
+    [
+      0.0,
+      -227.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "MapRimL": [
+    "Frame around storage box L",
+    "P342-56",
+    "#202124",
+    [
+      0.0,
+      -247.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "MapLidL": [
+    "Padded storage box lid L",
+    "P342-63",
+    "#2c2d30",
+    [
+      0.0,
+      -275.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "DoorBoardR": [
+    "Pierced door card backing R",
+    "P342-31",
+    "#927352",
+    [
+      0.0,
+      82.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "DoorSkinR": [
+    "Padded vinyl field R",
+    "P342-31",
+    "#343638",
+    [
+      0.0,
+      145.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "DoorRailR": [
+    "Rolled waist pad with top return R",
+    "P342-31",
+    "#2c2d30",
+    [
+      0.0,
+      114.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "ReleaseCupR": [
+    "Recess for inside release R",
+    "P324-44",
+    "#202124",
+    [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "ReleaseLeverR": [
+    "Folded interior release paddle R",
+    "P324-44",
+    "#aeb4b4",
+    [
+      0.0,
+      216.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "ReleaseLockR": [
+    "Inside lock tab R",
+    "P324-44",
+    "#464649",
+    [
+      0.0,
+      212.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "PassengerBinR": [
+    "Sloping lower pocket R",
+    "P343-20",
+    "#2c2d30",
+    [
+      0.0,
+      215.0,
+      0.0
+    ],
+    "Door furniture"
+  ],
+  "DoorPullR": [
+    "Passenger pull and arm pad R",
+    "P343-24",
+    "#2c2d30",
+    [
+      0.0,
+      268.0,
+      0.0
+    ],
+    "Door furniture"
+  ]
+}

@@ -858,5 +858,180 @@
     "state": "Study",
     "path": "cad/seams/Seams.step",
     "note": "U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified."
+  },
+  "P379-06": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DemistL. Windscreen demister outlet lip L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P379-07": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DemistR. Windscreen demister outlet lip R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P358-48": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DashShelf / DashCarrier. Upper shelf with twin defrost slots. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P359-35": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "CrashPad. Upper dash pad with arched binnacle and ashtray recess. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P359-11": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "KneeRoll. Lower knee pad with upswept end cheeks. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P358-11": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DashFacing / DashBead / BeltLamp. Switch and heater fascia with column cutout. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P358-25": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "RadioBlank. Removable radio delete plate. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P359-31": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DashAsh. Hollow pull-out ashtray with padded front. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P361-57": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "GloveBin. Glove compartment liner with rounded back. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P361-47": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "GloveDoor. Glove compartment lid. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P358-12": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "GloveFace. Glove compartment facing. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P361-51": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "GlovePull. Return handle with tapped-hole pilots. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P361-21": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "GloveBarrel. Slotted glove compartment lock barrel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P379-14": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "OutletL / VanesL / OutletR / VanesR. End air nozzle housing L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P377-21": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "ClimateEdge / ClimateFace / Slider1 / Slider2 / Slider3 / ColdBand / HeatBand. Heater bezel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P416-35": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "LightNut / LightPull / LightInsert. Headlamps switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P416-52": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "HazardNut / HazardPull / HazardInsert. Hazard switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P417-17": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "FogNut / FogPull / FogInsert. Fog lamps switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P417-15": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "AuxNut / AuxPull / AuxInsert. Auxiliary switch switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P417-40": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "LighterNut / LighterPull / LighterInsert. Lighter switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P358-51": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DialPlate. Flanged three-instrument panel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P454-06": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "CombiCan / CombiRim / CombiLens / CombiDial / CombiScale / CombiNeedle1 / CombiHub1 / CombiNeedle2 / CombiHub2. Fuel and oil temperature case. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P454-17": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "CombiRubber / SpeedRubber. Fuel and oil temperature grooved mounting ring. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P454-22": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "TachCan / TachRim / TachLens / TachDial / TachScale / TachRedline / TachNeedle / TachHub. 7000 rpm tachometer case. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P454-30": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "TachRubber. 7000 rpm tachometer grooved mounting ring. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P455-14": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "SpeedCan / SpeedRim / SpeedLens / SpeedDial / SpeedScale / SpeedNeedle / SpeedHub. 150 mph speedometer case. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P342-15": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DoorBoardL / DoorSkinL / DoorRailL. Pierced door card backing L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P324-43": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "ReleaseCupL / ReleaseLeverL / ReleaseLockL. Recess for inside release L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P342-51": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "MapBinL. Tapered storage box L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P342-56": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "MapRimL. Frame around storage box L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P342-63": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "MapLidL. Padded storage box lid L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P342-31": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DoorBoardR / DoorSkinR / DoorRailR. Pierced door card backing R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P324-44": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "ReleaseCupR / ReleaseLeverR / ReleaseLockR. Recess for inside release R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P343-20": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "PassengerBinR. Sloping lower pocket R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+  },
+  "P343-24": {
+    "state": "Study",
+    "path": "cad/cabin/Cabin.step",
+    "note": "DoorPullR. Passenger pull and arm pad R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
   }
 }

@@ -11808,6 +11808,1572 @@
   "scan": false
  },
  {
+  "key": "DemistL",
+  "native": "DemistL",
+  "name": "Windscreen demister outlet lip L",
+  "group": "Dashboard",
+  "row": "P379-06",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 572 045 11",
+  "color": "#202124",
+  "offset": [
+   0.0,
+   0.0,
+   60.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DemistR",
+  "native": "DemistR",
+  "name": "Windscreen demister outlet lip R",
+  "group": "Dashboard",
+  "row": "P379-07",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 572 046 11",
+  "color": "#202124",
+  "offset": [
+   0.0,
+   0.0,
+   60.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DashShelf",
+  "native": "DashShelf",
+  "name": "Upper shelf with twin defrost slots",
+  "group": "Dashboard",
+  "row": "P358-48",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 022 11",
+  "color": "#393c40",
+  "offset": [
+   0.0,
+   0.0,
+   40.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DashCarrier",
+  "native": "DashCarrier",
+  "name": "Folded dashboard carrier with service apertures",
+  "group": "Dashboard",
+  "row": "P358-48",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 022 11",
+  "color": "#60676a",
+  "offset": [
+   -65.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CrashPad",
+  "native": "CrashPad",
+  "name": "Upper dash pad with arched binnacle and ashtray recess",
+  "group": "Dashboard",
+  "row": "P359-35",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 031 12",
+  "color": "#2c2d30",
+  "offset": [
+   0.0,
+   0.0,
+   120.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "KneeRoll",
+  "native": "KneeRoll",
+  "name": "Lower knee pad with upswept end cheeks",
+  "group": "Dashboard",
+  "row": "P359-11",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 041 12",
+  "color": "#202124",
+  "offset": [
+   -0.0,
+   -0.0,
+   -95.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DashFacing",
+  "native": "DashFacing",
+  "name": "Switch and heater fascia with column cutout",
+  "group": "Dashboard",
+  "row": "P358-11",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 042 11",
+  "color": "#343638",
+  "offset": [
+   85.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DashBead",
+  "native": "DashBead",
+  "name": "Lower reveal of dash fascia",
+  "group": "Dashboard",
+  "row": "P358-11",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 042 11",
+  "color": "#aeb4b4",
+  "offset": [
+   108.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "RadioBlank",
+  "native": "RadioBlank",
+  "name": "Removable radio delete plate",
+  "group": "Dashboard",
+  "row": "P358-25",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 444 10",
+  "color": "#464649",
+  "offset": [
+   135.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DashAsh",
+  "native": "DashAsh",
+  "name": "Hollow pull-out ashtray with padded front",
+  "group": "Dashboard",
+  "row": "P359-31",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 075 10",
+  "color": "#343638",
+  "offset": [
+   185.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GloveBin",
+  "native": "GloveBin",
+  "name": "Glove compartment liner with rounded back",
+  "group": "Dashboard",
+  "row": "P361-57",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 501 11",
+  "color": "#464342",
+  "offset": [
+   -108.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GloveDoor",
+  "native": "GloveDoor",
+  "name": "Glove compartment lid",
+  "group": "Dashboard",
+  "row": "P361-47",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 051 11",
+  "color": "#202124",
+  "offset": [
+   93.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GloveFace",
+  "native": "GloveFace",
+  "name": "Glove compartment facing",
+  "group": "Dashboard",
+  "row": "P358-12",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 089 12",
+  "color": "#343638",
+  "offset": [
+   119.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GlovePull",
+  "native": "GlovePull",
+  "name": "Return handle with tapped-hole pilots",
+  "group": "Dashboard",
+  "row": "P361-51",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 086 10",
+  "color": "#202124",
+  "offset": [
+   182.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "GloveBarrel",
+  "native": "GloveBarrel",
+  "name": "Slotted glove compartment lock barrel",
+  "group": "Dashboard",
+  "row": "P361-21",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 556 10",
+  "color": "#aeb4b4",
+  "offset": [
+   193.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OutletL",
+  "native": "OutletL",
+  "name": "End air nozzle housing L",
+  "group": "Dashboard",
+  "row": "P379-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 572 039 11",
+  "color": "#202124",
+  "offset": [
+   134.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "VanesL",
+  "native": "VanesL",
+  "name": "Vertical outlet vanes and pivot bar L",
+  "group": "Dashboard",
+  "row": "P379-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 572 039 11",
+  "color": "#464649",
+  "offset": [
+   181.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "OutletR",
+  "native": "OutletR",
+  "name": "End air nozzle housing R",
+  "group": "Dashboard",
+  "row": "P379-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 572 039 11",
+  "color": "#202124",
+  "offset": [
+   134.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "VanesR",
+  "native": "VanesR",
+  "name": "Vertical outlet vanes and pivot bar R",
+  "group": "Dashboard",
+  "row": "P379-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 572 039 11",
+  "color": "#464649",
+  "offset": [
+   181.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ClimateEdge",
+  "native": "ClimateEdge",
+  "name": "Heater bezel",
+  "group": "Dash controls",
+  "row": "P377-21",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 613 134 11",
+  "color": "#aeb4b4",
+  "offset": [
+   102.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ClimateFace",
+  "native": "ClimateFace",
+  "name": "Slotted heater and fresh air control panel",
+  "group": "Dash controls",
+  "row": "P377-21",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 613 134 11",
+  "color": "#1c2024",
+  "offset": [
+   80.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Slider1",
+  "native": "Slider1",
+  "name": "Fresh air and fan lever",
+  "group": "Dash controls",
+  "row": "P377-21",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 613 134 11",
+  "color": "#202124",
+  "offset": [
+   151.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Slider2",
+  "native": "Slider2",
+  "name": "Distribution lever",
+  "group": "Dash controls",
+  "row": "P377-21",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 613 134 11",
+  "color": "#2c2d30",
+  "offset": [
+   177.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "Slider3",
+  "native": "Slider3",
+  "name": "Heater lever",
+  "group": "Dash controls",
+  "row": "P377-21",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 613 134 11",
+  "color": "#bd332d",
+  "offset": [
+   203.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ColdBand",
+  "native": "ColdBand",
+  "name": "Fresh air scale",
+  "group": "Dash controls",
+  "row": "P377-21",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 613 134 11",
+  "color": "#598bab",
+  "offset": [
+   112.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HeatBand",
+  "native": "HeatBand",
+  "name": "Heater scale",
+  "group": "Dash controls",
+  "row": "P377-21",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 613 134 11",
+  "color": "#bd5033",
+  "offset": [
+   112.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "BeltLamp",
+  "native": "BeltLamp",
+  "name": "Belt warning lens in fascia",
+  "group": "Dash controls",
+  "row": "P358-11",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 042 11",
+  "color": "#bd332d",
+  "offset": [
+   118.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LightNut",
+  "native": "LightNut",
+  "name": "Headlamps switch ferrule",
+  "group": "Dash controls",
+  "row": "P416-35",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 613 414 15",
+  "color": "#aeb4b4",
+  "offset": [
+   111.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LightPull",
+  "native": "LightPull",
+  "name": "Headlamps pull knob",
+  "group": "Dash controls",
+  "row": "P416-35",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 613 414 15",
+  "color": "#202124",
+  "offset": [
+   155.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LightInsert",
+  "native": "LightInsert",
+  "name": "Headlamps inset",
+  "group": "Dash controls",
+  "row": "P416-35",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 613 414 15",
+  "color": "#464649",
+  "offset": [
+   181.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HazardNut",
+  "native": "HazardNut",
+  "name": "Hazard switch ferrule",
+  "group": "Dash controls",
+  "row": "P416-52",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 953 245 A",
+  "color": "#aeb4b4",
+  "offset": [
+   111.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HazardPull",
+  "native": "HazardPull",
+  "name": "Hazard pull knob",
+  "group": "Dash controls",
+  "row": "P416-52",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 953 245 A",
+  "color": "#202124",
+  "offset": [
+   155.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "HazardInsert",
+  "native": "HazardInsert",
+  "name": "Hazard inset",
+  "group": "Dash controls",
+  "row": "P416-52",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 953 245 A",
+  "color": "#bd332d",
+  "offset": [
+   181.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "FogNut",
+  "native": "FogNut",
+  "name": "Fog lamps switch ferrule",
+  "group": "Dash controls",
+  "row": "P417-17",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 941 543 C",
+  "color": "#aeb4b4",
+  "offset": [
+   111.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "FogPull",
+  "native": "FogPull",
+  "name": "Fog lamps pull knob",
+  "group": "Dash controls",
+  "row": "P417-17",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 941 543 C",
+  "color": "#202124",
+  "offset": [
+   155.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "FogInsert",
+  "native": "FogInsert",
+  "name": "Fog lamps inset",
+  "group": "Dash controls",
+  "row": "P417-17",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 941 543 C",
+  "color": "#d59937",
+  "offset": [
+   181.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "AuxNut",
+  "native": "AuxNut",
+  "name": "Auxiliary switch switch ferrule",
+  "group": "Dash controls",
+  "row": "P417-15",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "111 953 245 E",
+  "color": "#aeb4b4",
+  "offset": [
+   111.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "AuxPull",
+  "native": "AuxPull",
+  "name": "Auxiliary switch pull knob",
+  "group": "Dash controls",
+  "row": "P417-15",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "111 953 245 E",
+  "color": "#202124",
+  "offset": [
+   155.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "AuxInsert",
+  "native": "AuxInsert",
+  "name": "Auxiliary switch inset",
+  "group": "Dash controls",
+  "row": "P417-15",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "111 953 245 E",
+  "color": "#464649",
+  "offset": [
+   181.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LighterNut",
+  "native": "LighterNut",
+  "name": "Lighter switch ferrule",
+  "group": "Dash controls",
+  "row": "P417-40",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "PCG 652 104 11",
+  "color": "#aeb4b4",
+  "offset": [
+   111.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LighterPull",
+  "native": "LighterPull",
+  "name": "Lighter pull knob",
+  "group": "Dash controls",
+  "row": "P417-40",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "PCG 652 104 11",
+  "color": "#202124",
+  "offset": [
+   155.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "LighterInsert",
+  "native": "LighterInsert",
+  "name": "Lighter inset",
+  "group": "Dash controls",
+  "row": "P417-40",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "PCG 652 104 11",
+  "color": "#202124",
+  "offset": [
+   181.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DialPlate",
+  "native": "DialPlate",
+  "name": "Flanged three-instrument panel",
+  "group": "Instruments",
+  "row": "P358-51",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 552 202 10",
+  "color": "#202124",
+  "offset": [
+   60.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CombiCan",
+  "native": "CombiCan",
+  "name": "Fuel and oil temperature case",
+  "group": "Instruments",
+  "row": "P454-06",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 101 50",
+  "color": "#939891",
+  "offset": [
+   -55.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CombiRubber",
+  "native": "CombiRubber",
+  "name": "Fuel and oil temperature grooved mounting ring",
+  "group": "Instruments",
+  "row": "P454-17",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "911 641 902 00",
+  "color": "#202124",
+  "offset": [
+   94.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CombiRim",
+  "native": "CombiRim",
+  "name": "Fuel and oil temperature rolled bezel",
+  "group": "Instruments",
+  "row": "P454-06",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 101 50",
+  "color": "#29292b",
+  "offset": [
+   241.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CombiLens",
+  "native": "CombiLens",
+  "name": "Fuel and oil temperature clear lens",
+  "group": "Instruments",
+  "row": "P454-06",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 101 50",
+  "color": "#b4d9e1",
+  "offset": [
+   209.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CombiDial",
+  "native": "CombiDial",
+  "name": "Fuel and oil temperature dial",
+  "group": "Instruments",
+  "row": "P454-06",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 101 50",
+  "color": "#1c2024",
+  "offset": [
+   111.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CombiScale",
+  "native": "CombiScale",
+  "name": "Fuel and oil temperature scale graduations",
+  "group": "Instruments",
+  "row": "P454-06",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 101 50",
+  "color": "#e2e0d6",
+  "offset": [
+   133.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CombiNeedle1",
+  "native": "CombiNeedle1",
+  "name": "Fuel and oil temperature pointer 1",
+  "group": "Instruments",
+  "row": "P454-06",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 101 50",
+  "color": "#eb633c",
+  "offset": [
+   158.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CombiHub1",
+  "native": "CombiHub1",
+  "name": "Fuel and oil temperature black hub 1",
+  "group": "Instruments",
+  "row": "P454-06",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 101 50",
+  "color": "#202124",
+  "offset": [
+   184.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CombiNeedle2",
+  "native": "CombiNeedle2",
+  "name": "Fuel and oil temperature pointer 2",
+  "group": "Instruments",
+  "row": "P454-06",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 101 50",
+  "color": "#eb633c",
+  "offset": [
+   158.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "CombiHub2",
+  "native": "CombiHub2",
+  "name": "Fuel and oil temperature black hub 2",
+  "group": "Instruments",
+  "row": "P454-06",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 101 50",
+  "color": "#202124",
+  "offset": [
+   184.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TachCan",
+  "native": "TachCan",
+  "name": "7000 rpm tachometer case",
+  "group": "Instruments",
+  "row": "P454-22",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 302 12",
+  "color": "#939891",
+  "offset": [
+   -55.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TachRubber",
+  "native": "TachRubber",
+  "name": "7000 rpm tachometer grooved mounting ring",
+  "group": "Instruments",
+  "row": "P454-30",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "911 641 903 00",
+  "color": "#202124",
+  "offset": [
+   94.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TachRim",
+  "native": "TachRim",
+  "name": "7000 rpm tachometer rolled bezel",
+  "group": "Instruments",
+  "row": "P454-22",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 302 12",
+  "color": "#29292b",
+  "offset": [
+   241.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TachLens",
+  "native": "TachLens",
+  "name": "7000 rpm tachometer clear lens",
+  "group": "Instruments",
+  "row": "P454-22",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 302 12",
+  "color": "#b4d9e1",
+  "offset": [
+   209.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TachDial",
+  "native": "TachDial",
+  "name": "7000 rpm tachometer dial",
+  "group": "Instruments",
+  "row": "P454-22",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 302 12",
+  "color": "#1c2024",
+  "offset": [
+   111.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TachScale",
+  "native": "TachScale",
+  "name": "7000 rpm tachometer scale graduations",
+  "group": "Instruments",
+  "row": "P454-22",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 302 12",
+  "color": "#e2e0d6",
+  "offset": [
+   133.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TachRedline",
+  "native": "TachRedline",
+  "name": "7000 rpm tachometer 5600 to 5800 rpm band",
+  "group": "Instruments",
+  "row": "P454-22",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 302 12",
+  "color": "#eb633c",
+  "offset": [
+   140.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TachNeedle",
+  "native": "TachNeedle",
+  "name": "7000 rpm tachometer pointer",
+  "group": "Instruments",
+  "row": "P454-22",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 302 12",
+  "color": "#eb633c",
+  "offset": [
+   158.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "TachHub",
+  "native": "TachHub",
+  "name": "7000 rpm tachometer black hub",
+  "group": "Instruments",
+  "row": "P454-22",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 302 12",
+  "color": "#202124",
+  "offset": [
+   184.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SpeedCan",
+  "native": "SpeedCan",
+  "name": "150 mph speedometer case",
+  "group": "Instruments",
+  "row": "P455-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 505 30",
+  "color": "#939891",
+  "offset": [
+   -55.0,
+   -0.0,
+   -0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SpeedRubber",
+  "native": "SpeedRubber",
+  "name": "150 mph speedometer grooved mounting ring",
+  "group": "Instruments",
+  "row": "P454-17",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "911 641 902 00",
+  "color": "#202124",
+  "offset": [
+   94.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SpeedRim",
+  "native": "SpeedRim",
+  "name": "150 mph speedometer rolled bezel",
+  "group": "Instruments",
+  "row": "P455-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 505 30",
+  "color": "#29292b",
+  "offset": [
+   241.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SpeedLens",
+  "native": "SpeedLens",
+  "name": "150 mph speedometer clear lens",
+  "group": "Instruments",
+  "row": "P455-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 505 30",
+  "color": "#b4d9e1",
+  "offset": [
+   209.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SpeedDial",
+  "native": "SpeedDial",
+  "name": "150 mph speedometer dial",
+  "group": "Instruments",
+  "row": "P455-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 505 30",
+  "color": "#1c2024",
+  "offset": [
+   111.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SpeedScale",
+  "native": "SpeedScale",
+  "name": "150 mph speedometer scale graduations",
+  "group": "Instruments",
+  "row": "P455-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 505 30",
+  "color": "#e2e0d6",
+  "offset": [
+   133.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SpeedNeedle",
+  "native": "SpeedNeedle",
+  "name": "150 mph speedometer pointer",
+  "group": "Instruments",
+  "row": "P455-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 505 30",
+  "color": "#eb633c",
+  "offset": [
+   158.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "SpeedHub",
+  "native": "SpeedHub",
+  "name": "150 mph speedometer black hub",
+  "group": "Instruments",
+  "row": "P455-14",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 641 505 30",
+  "color": "#202124",
+  "offset": [
+   184.0,
+   0.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DoorBoardL",
+  "native": "DoorBoardL",
+  "name": "Pierced door card backing L",
+  "group": "Door furniture",
+  "row": "P342-15",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 283 10",
+  "color": "#927352",
+  "offset": [
+   0.0,
+   -82.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DoorSkinL",
+  "native": "DoorSkinL",
+  "name": "Padded vinyl field L",
+  "group": "Door furniture",
+  "row": "P342-15",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 283 10",
+  "color": "#343638",
+  "offset": [
+   0.0,
+   -145.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DoorRailL",
+  "native": "DoorRailL",
+  "name": "Rolled waist pad with top return L",
+  "group": "Door furniture",
+  "row": "P342-15",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 283 10",
+  "color": "#2c2d30",
+  "offset": [
+   0.0,
+   -114.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ReleaseCupL",
+  "native": "ReleaseCupL",
+  "name": "Recess for inside release L",
+  "group": "Door furniture",
+  "row": "P324-43",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 837 071",
+  "color": "#202124",
+  "offset": [
+   0.0,
+   -180.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ReleaseLeverL",
+  "native": "ReleaseLeverL",
+  "name": "Folded interior release paddle L",
+  "group": "Door furniture",
+  "row": "P324-43",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 837 071",
+  "color": "#aeb4b4",
+  "offset": [
+   0.0,
+   -216.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ReleaseLockL",
+  "native": "ReleaseLockL",
+  "name": "Inside lock tab L",
+  "group": "Door furniture",
+  "row": "P324-43",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 837 071",
+  "color": "#464649",
+  "offset": [
+   0.0,
+   -212.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "MapBinL",
+  "native": "MapBinL",
+  "name": "Tapered storage box L",
+  "group": "Door furniture",
+  "row": "P342-51",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 021 11",
+  "color": "#383638",
+  "offset": [
+   0.0,
+   -227.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "MapRimL",
+  "native": "MapRimL",
+  "name": "Frame around storage box L",
+  "group": "Door furniture",
+  "row": "P342-56",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 025 10",
+  "color": "#202124",
+  "offset": [
+   0.0,
+   -247.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "MapLidL",
+  "native": "MapLidL",
+  "name": "Padded storage box lid L",
+  "group": "Door furniture",
+  "row": "P342-63",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 027 10",
+  "color": "#2c2d30",
+  "offset": [
+   0.0,
+   -275.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DoorBoardR",
+  "native": "DoorBoardR",
+  "name": "Pierced door card backing R",
+  "group": "Door furniture",
+  "row": "P342-31",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 284 10",
+  "color": "#927352",
+  "offset": [
+   0.0,
+   82.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DoorSkinR",
+  "native": "DoorSkinR",
+  "name": "Padded vinyl field R",
+  "group": "Door furniture",
+  "row": "P342-31",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 284 10",
+  "color": "#343638",
+  "offset": [
+   0.0,
+   145.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DoorRailR",
+  "native": "DoorRailR",
+  "name": "Rolled waist pad with top return R",
+  "group": "Door furniture",
+  "row": "P342-31",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 284 10",
+  "color": "#2c2d30",
+  "offset": [
+   0.0,
+   114.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ReleaseCupR",
+  "native": "ReleaseCupR",
+  "name": "Recess for inside release R",
+  "group": "Door furniture",
+  "row": "P324-44",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 837 072",
+  "color": "#202124",
+  "offset": [
+   0.0,
+   180.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ReleaseLeverR",
+  "native": "ReleaseLeverR",
+  "name": "Folded interior release paddle R",
+  "group": "Door furniture",
+  "row": "P324-44",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 837 072",
+  "color": "#aeb4b4",
+  "offset": [
+   0.0,
+   216.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "ReleaseLockR",
+  "native": "ReleaseLockR",
+  "name": "Inside lock tab R",
+  "group": "Door furniture",
+  "row": "P324-44",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "411 837 072",
+  "color": "#464649",
+  "offset": [
+   0.0,
+   212.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "PassengerBinR",
+  "native": "PassengerBinR",
+  "name": "Sloping lower pocket R",
+  "group": "Door furniture",
+  "row": "P343-20",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 138 10",
+  "color": "#2c2d30",
+  "offset": [
+   0.0,
+   215.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
+  "key": "DoorPullR",
+  "native": "DoorPullR",
+  "name": "Passenger pull and arm pad R",
+  "group": "Door furniture",
+  "row": "P343-24",
+  "category": "image reference CAD",
+  "evidence": "cad/cabin/README.md",
+  "number": "914 555 087 10",
+  "color": "#2c2d30",
+  "offset": [
+   0.0,
+   268.0,
+   0.0
+  ],
+  "base": true,
+  "scan": false
+ },
+ {
   "key": "Seal38BodyL",
   "native": "Seal38BodyL",
   "name": "Seal38 Body L",

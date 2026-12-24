@@ -1,0 +1,47 @@
+{
+  "clearance_mm": {
+    "DialPlate CrashPad": 0.91382,
+    "DialPlate SwitchShell": 4.09703,
+    "TachRim SwitchShell": 4.08648,
+    "TachRubber SwitchShell": 6.78785,
+    "TachLens SwitchShell": 7.26075,
+    "CrashPad G01": 15.07519,
+    "GloveDoor DashCarrier": 1.0,
+    "GloveBin DashShelf": 3.9,
+    "DoorSkinL G34L": 1.22409,
+    "DoorSkinR G34R": 1.22409,
+    "DoorPullR SeatShellR": 96.88595,
+    "MapLidL SeatShellL": 75.72702,
+    "DoorRailR E04R": 6.0,
+    "DoorRailL E04L": 6.0
+  },
+  "instruments": {
+    "Tach": {
+      "case_od_mm": 115,
+      "center_y_mm": -378.0,
+      "center_z_mm": 660.0
+    },
+    "Combi": {
+      "case_od_mm": 100,
+      "center_y_mm": -498.0,
+      "center_z_mm": 640.0
+    },
+    "Speed": {
+      "case_od_mm": 100,
+      "center_y_mm": -258.0,
+      "center_z_mm": 640.0
+    }
+  },
+  "crank_envelopes": {
+    "L": {
+      "radius_mm": 101.2126,
+      "minimum_mm": 7.3055,
+      "nearest": "ReleaseCupL"
+    },
+    "R": {
+      "radius_mm": 101.2126,
+      "minimum_mm": 7.3055,
+      "nearest": "ReleaseCupR"
+    }
+  }
+}

@@ -76,7 +76,7 @@ assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 689
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 776
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -164,16 +164,46 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 656 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 743 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
-products = re.findall(rb" = PRODUCT\('([^']*)'", (here / "Open914.step").read_bytes())
+products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (here / "Open914.step").read_bytes())
 assert products[0] == b"Open914"
 assert [p.split(b"  ")[0].decode() for p in products[1:]] == active
 
 tail = here.parent / "tail"
 groups = read(tail / "groups.json")
 progress = read(root / "bom/progress.json")
+cabin = here.parent / "cabin"
+fittings = read(cabin/"parts.json")
+meshing = read(cabin/"checks.json")
+assert len(fittings)==87 and set(fittings)==set(meshing)
+assert set(fittings)=={r["key"] for r in parts if r["evidence"]=="cad/cabin/README.md"}
+assert features(cabin/"Cabin.FCStd")=={k:"Part::Feature" for k in fittings}
+products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (cabin / "Cabin.step").read_bytes())
+assert products == [b"Cabin"] + [(k+"  "+v[0]).encode() for k,v in fittings.items()]
+for k,(label,row,col,offset,group) in fittings.items():
+    entry = next(o for o in parts if o["key"]==k)
+    assert entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[a] for a in ("name","row","color","offset","group")]==fittings[k]
+    assert progress[row]["path"]=="cad/cabin/Cabin.step" and k in progress[row]["note"]
+    q=meshing[k]
+    assert q["closed"] and q["mesh_area_delta"]<.002 and q["volume_mm3"]>0
+cabin_tests=read(cabin/"interference.json")
+assert len(cabin_tests)>=652 and all(0<=v<.001 for v in cabin_tests.values())
+for pair in ("CrashPad TachRubber","DialPlate SwitchShell","TachRim SwitchShell",
+             "CrashPad G01"):
+    assert pair in cabin_tests,pair
+dimensions=read(cabin/"dimensions.json")
+assert [dimensions["instruments"][k]["case_od_mm"] for k in ("Combi","Tach","Speed")]==[100,115,100]
+for side in "LR":
+    sweep=dimensions["crank_envelopes"][side]
+    assert sweep["nearest"]=="ReleaseCup"+side and sweep["minimum_mm"]>7.3
+    assert 101<sweep["radius_mm"]<102
+gaps=dimensions["clearance_mm"]
+assert {"DoorSkinL G34L","DoorSkinR G34R","GloveBin DashShelf"} <= set(gaps)
+assert len(gaps)==14 and min(gaps.values())>0
+assert gaps["DialPlate CrashPad"]<1.0 and gaps["TachRim SwitchShell"]>4
 tail_pairs = 0
 for name, count, pairs in [("Hatch", 24, 49), ("Bumper", 6, 25)]:
     keys = groups[name]
@@ -442,4 +472,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

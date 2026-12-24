@@ -155,6 +155,12 @@ assert len(items)==511
 for k,(label,row,col,offset,group) in axle_info.items():
     if k!='F01':add(k,label,group,shapes[k],row,col,offset)
 assert len(items)==656
+cabin_info=data(cad/'cabin/parts.json')
+cabin=load_doc(cad/'cabin/Cabin.FCStd')
+assert set(cabin)==set(cabin_info) and len(cabin)==87
+for k,(label,row,col,offset,group) in cabin_info.items():
+    add(k,label,group,cabin[k],row,col,offset)
+assert len(items)==743
 for s,letter in [(-1,'L'),(1,'R')]:
     for part in ['Seal38','Seal40']:
         for name,b in bearing_set(part):

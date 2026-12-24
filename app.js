@@ -24,8 +24,8 @@ $('step').onclick=async e=>{
  }finally{link.removeAttribute('aria-busy');link.textContent=caption}
 };
 const byGroup=g=>o=>o.group===g,brakes=o=>o.base&&['Front brakes','Rear brakes','Front bearings','Front calipers and shields'].includes(o.group),
- body=o=>o.base&&!brakes(o)&&!['Road wheels','Seats','Steering column','Steering rack','Front suspension'].includes(o.group);
-const glass=o=>/^(G01|G07|G1[01][LR])$/.test(o.key);
+ body=o=>o.base&&o.evidence!=='cad/cabin/README.md'&&!brakes(o)&&!['Road wheels','Seats','Steering column','Steering rack','Front suspension'].includes(o.group);
+const glass=o=>dialLens(o)||/^(G01|G07|G1[01][LR])$/.test(o.key);
 const noseKeys=new Set(['E01L','E01R','E05','E06','E07L','E07R','BrowL','BrowR','U01',
  'F03','F07L','F07R','B01','B02','B03R','B03L','B04R','B04L','B09',...Array.from({length:18},(_,i)=>String(i+1).padStart(2,"0")).flatMap(i=>['L'+i+'L','L'+i+'R'])]);
 const bumperKeys=new Set(['B01','B02','B03L','B03R','B04L','B04R','B09']);
@@ -52,6 +52,50 @@ const frontHub=o=>o.group==='Front brakes'||o.group==='Front bearings';
 const cornerBrake=o=>o.group==='Front calipers and shields'&&o.key.endsWith('L');
 const plate=o=>/^(Splash|ShieldBolt|ShieldLock)/.test(o.key);
 const driver=o=>o.group==='Seats'&&o.key.endsWith('L');
+const cabinPart=o=>o.evidence==='cad/cabin/README.md';
+const dashboard=o=>cabinPart(o)&&o.group!=='Door furniture';
+const doorSet=(o,side)=>o.key.endsWith(side)&&(o.group==='Door furniture'||/^G3[34]/.test(o.key));
+const driverControls=new Set('MainShaft ColumnTube ColumnRace ColumnClip1 ColumnClip2 Guide SwitchShell SignalLever WiperLever Handwheel WheelNut HornPad'.split(' '));
+const dialLens=o=>/^(Speed|Tach|Combi)Lens$/.test(o.key);
+// Printed legends are display finishes. Their positions use millimetres on the
+// dial or fascia so they stay registered when the assembly is exploded.
+const prints=new Map();
+function cabinPrints(){
+ function print(key,width,height,paint){
+   const canvas=document.createElement('canvas');canvas.width=1024;canvas.height=512;
+   const ctx=canvas.getContext('2d');ctx.scale(canvas.width/width,canvas.height/height);
+   ctx.translate(width/2,height/2);ctx.fillStyle='#f0eee3';ctx.textAlign='center';ctx.textBaseline='middle';
+   function label(text,x,z,size){ctx.font='bold '+size+'px Arial';ctx.fillText(text,x,-z)}
+   paint(ctx,label);
+   const tx=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tx);
+   gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,canvas);
+   gl.generateMipmap(gl.TEXTURE_2D);
+   prints.set(key,tx);
+ }
+ function dial(label,n,step,start,sweep,rad,size){
+   for(let i=1;i<=n;i++){
+     const a=(start-sweep*i/n)*Math.PI/180;
+     label(String(i*step),rad*Math.cos(a),rad*Math.sin(a),size)
+   }
+ }
+ print('TachDial',112,112,(ctx,label)=>{
+   dial(label,7,1,218,258,38,7.1);label('UPM/RPM',0,-22,3.5);label('x 1000',0,-26.5,3);
+   label('VDO',0,-44,2.8);
+ });
+ print('SpeedDial',97,97,(ctx,label)=>{
+   dial(label,5,30,204,234,31,6);label('MPH',0,-13,3.7);label('VDO',0,-36,2.5)
+ });
+ print('CombiDial',97,97,(ctx,label)=>{
+   label('TEMP',0,33,3.4);label('TANK',0,-31,3.6);
+   label('R     ½     1',0,-35,3.1);label('OIL',29,7,3.2);label('G',-30,7,3.3);
+ });
+ print('ClimateFace',181,48,(ctx,label)=>{
+   label('FAN',-79,14,4.6);label('DEF',-79,-14,4.2);
+   label('LIFT BOTH UPPER LEVERS LEFT · LOWER LEVER RIGHT',0,-1.5-5,3.1);
+ });
+ print('BeltLamp',59,13,(ctx,label)=>label('FASTEN SEAT BELT',0,0,5.2));
+ print('HazardInsert',19.6,19.6,(ctx,label)=>label('△',0,0,13));
+}
 const views={
  service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
  caliper:['Left front caliper',o=>cornerBrake(o)&&!plate(o),'Late fixed caliper with opposed 42 mm pistons. Explode to see the pads, seals and retaining pins.'],
@@ -89,7 +133,13 @@ const views={
  shell:['Fiberglass seat shell',o=>o.key==='SeatShellL','Continuous molded base, raised sides, back and headrest support. Hidden surfaces are estimated from photos and scan sections.'],
  padding:['Seat shell and foam',o=>driver(o)&&(o.key==='SeatShellL'||o.key.endsWith('FoamL')),'Five foam pieces follow the same molded shell. The removable cushion has its own foam core.'],
  trimseat:['Seat covers',o=>driver(o)&&!o.key.endsWith('FoamL')&&o.key!=='SeatShellL','Separate cover panels with wrapped edges. Thickness and seams are estimates.'],
- interior:['Open cabin',o=>o.base&&!roofKeys.has(o.key)&&!glass(o)&&!brakes(o)&&!['Road wheels','Steering rack','Front suspension'].includes(o.group),'Both seats shown with the removable roof and glass lifted out. Rails and catches are omitted.'],
+ dashboard:['Dashboard',dashboard,'1974 US left-hand drive. Explode the upper pad, instrument pack, glovebox and separate controls.'],
+ instruments:['Instrument cluster',byGroup('Instruments'),'100 / 115 / 100 mm case diameters. The lenses, bezels and mounting rings separate from the cases. Dial graphics are illustrative.'],
+ dashpanel:['Panel and controls',o=>['Dashboard','Dash controls'].includes(o.group),'Hide the top pad to see the folded carrier, ventilation outlets and service openings.'],
+ doorleft:['Driver door trim',o=>doorSet(o,'L'),'Driver side with lidded map pocket. Explode the backing, covering and release from the existing crank.'],
+ doorright:['Passenger door trim',o=>doorSet(o,'R'),'Passenger side with rising door pull, arm pad and sloped pocket.'],
+ cockpit:['Cabin fittings',o=>dashboard(o)||driverControls.has(o.key)||doorSet(o,'L')||doorSet(o,'R'),'Dashboard, wheel, column and door furniture in their installed positions. See Open cabin for the seats and body.'],
+ interior:['Open cabin',o=>o.base&&!roofKeys.has(o.key)&&(!glass(o)||dialLens(o))&&!brakes(o)&&!['Road wheels','Steering rack','Front suspension'].includes(o.group),'Both seats shown with the removable roof and glass lifted out. Rails and catches are omitted.'],
  wheel:['Front wheel and hub',o=>o.group==='Road wheels'&&o.key.endsWith('FL')||brakes(o)&&o.group.startsWith('Front')&&o.key.endsWith('L'),'Explode to inspect the steel rim, tire, caliper, shield, rotor and bearings.'],
  running:['Wheels and brakes',o=>brakes(o)||o.group==='Road wheels','Four wheel assemblies at nominal track widths. Ride height and chassis clearance are unverified.'],
  signal:['US signal lens',o=>o.key==='L15L','The amber lens has a shallow crown, two screw pockets and internal flutes. Orbit to check the profile.'],
@@ -132,10 +182,10 @@ function init(){
  program=gl.createProgram();
  for(const [type,code] of [[gl.VERTEX_SHADER,`#version 300 es
  layout(location=0) in vec3 p;layout(location=1) in vec3 normal;
- uniform mat3 rot;uniform vec3 off,sc;uniform vec2 pan;out vec3 world,n;
- void main(){world=rot*(p+off);n=rot*normal;gl_Position=vec4(world*sc+vec3(pan,0.),1.);}`],
+ uniform mat3 rot;uniform vec3 off,sc;uniform vec2 pan;out vec3 world,n,local;
+ void main(){local=p;world=rot*(p+off);n=rot*normal;gl_Position=vec4(world*sc+vec3(pan,0.),1.);}`],
  [gl.FRAGMENT_SHADER,`#version 300 es
- precision highp float;in vec3 n,world;out vec4 frag;uniform vec3 color;uniform bool picking,chrome,topFinish,glazing,amber,screenStudy,installed;
+ precision highp float;in vec3 n,world,local;uniform bool printed,lens;uniform int weave;uniform vec4 paper;uniform sampler2D ink;out vec4 frag;uniform vec3 color;uniform bool picking,chrome,topFinish,glazing,amber,screenStudy,installed;
  void main(){if(picking){frag=vec4(color,1.);return;}
  vec3 face=normalize(cross(dFdx(world),dFdy(world)));vec3 v=normalize(n);
  if(dot(face,v)<0.)v=-v;float cosine=dot(face,v);v=normalize(mix(face,v,smoothstep(.94,.999,cosine)));if(v.z<0.)v=-v;
@@ -150,10 +200,25 @@ function init(){
    frag=vec4(sky+.32*strip+.35*high,glazing?.56:1.);
    return;
  }
+ if(glazing&&lens){frag=vec4(vec3(.63,.75,.85)+high,.038+.16*pow(1.-abs(v.z),3.));return;}
  if(glazing){
    float edge=pow(1.-abs(v.z),3.);
    frag=vec4(mix(color,vec3(.83,.93,.97),.22)+vec3(high*.7),.155+.21*edge);
    return;
+ }
+ // The pressed vinyl pattern fades smoothly below screen resolution.
+ if(weave>0){
+   vec2 uv=vec2(weave==1?local.y:local.x,local.z);
+   vec2 st=vec2(uv.x+uv.y,uv.x-uv.y)*1.03;
+   float visibility=1.-smoothstep(1.4,5.,length(fwidth(st)));
+   float textureGain=cos(st.x)*cos(st.y)+.26*cos(2.*st.x);
+   diffuse+=visibility*.29*textureGain;
+   high*=.62+.45*visibility*textureGain;
+ }
+ if(printed){
+   vec2 uv=(local.yz-paper.xy)/paper.zw;
+   vec4 mark=texture(ink,vec2(uv.x,1.-uv.y));
+   frag=vec4(mix(color*diffuse+vec3(.26*high),mark.rgb,mark.a),1.);return;
  }
  if(amber)high+=.43*exp(-pow(abs(10.*(r.x-.23*r.y-.27)),2.));
  if(topFinish){
@@ -173,7 +238,7 @@ function init(){
  const s=gl.createShader(type);gl.shaderSource(s,code);gl.compileShader(s);
  if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));gl.attachShader(program,s)}
  gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
- gl.useProgram(program);gl.enable(gl.DEPTH_TEST);gl.disable(gl.DITHER);
+ gl.useProgram(program);cabinPrints();gl.enable(gl.DEPTH_TEST);gl.disable(gl.DITHER);
 }
 const U=k=>gl.getUniformLocation(program,k);
 async function unpack(o){
@@ -251,6 +316,10 @@ function draw(at=null){
  const panes=[];
  function paint(o,transparent){
  gl.uniform1i(U('screenStudy'),o.key==='G01'&&(G.value==='windshield'||G.value==='glassfit'));
+ gl.uniform1i(U('lens'),dialLens(o));
+ gl.uniform1i(U('weave'),o.key.startsWith('DoorSkin')?2:['DashFacing','GloveFace','RadioBlank'].includes(o.key)?1:0);
+ const tx=prints.get(o.key);gl.uniform1i(U('printed'),!!tx);
+ if(tx){gl.bindTexture(gl.TEXTURE_2D,tx);gl.uniform4f(U('paper'),o.lo[1],o.lo[2],o.span[1],o.span[2])}
  gl.uniform1i(U('glazing'),transparent);gl.uniform1i(U('amber'),o.key.startsWith('L15'));
  gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
  gl.uniform1i(U('topFinish'),o.key==='E10');
@@ -325,7 +394,13 @@ async function show(){
 }
 function change(){
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
- if(G.value==='windshield')pose(-.93,.47);
+ if(G.value==='dashboard')pose(1.66,.24);
+ else if(G.value==='instruments')pose(1.58,.05);
+ else if(G.value==='dashpanel')pose(1.55,.03);
+ else if(G.value==='doorleft')pose(pi-.28,.21);
+ else if(G.value==='doorright')pose(.26,.21);
+ else if(G.value==='cockpit')pose(1.89,.56);
+ else if(G.value==='windshield')pose(-.93,.47);
  else if(G.value==='frontpan')pose(-1.29,1.15);
  else if(G.value==='rearpan')pose(1.39,1.14);
  else if(G.value==='footwell')pose(2.15,.46);
@@ -397,7 +472,7 @@ let drag=null,hoverRequest=0;
 const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
- const parent=/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
+ const parent=(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

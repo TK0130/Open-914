@@ -12,7 +12,7 @@ sys.path.insert(0,str(cad/'fenders'))
 from export_set import check_splines
 fits=cad/'fitments'
 sys.path.insert(0,str(fits))
-from exchange import check_fit,glass_keys
+from exchange import check_fit,glass_keys,seam_keys
 def interchange(*args):return check_fit(*args) or check_splines(*args)
 def data(p):return json.loads(p.read_text(encoding='utf-8-sig'))
 def load_doc(path):
@@ -95,6 +95,9 @@ axle_info=data(cad/'axle/parts.json')
 axle=load_doc(cad/'axle/FrontAxle.FCStd')
 assert set(axle_info)==set(axle) and set(axle)&set(shapes)=={'F01'}
 shapes.update(axle)
+seams=load_doc(cad/'seams/Seams.FCStd')
+assert set(seams)==seam_keys <= set(shapes)
+shapes.update(seams)
 
 for r in data(vehicle/'check.json')['parts']:
     k=r['key'];c,d=colors[k]

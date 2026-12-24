@@ -15,3 +15,4 @@ cad/windshield/*.step binary
 cad/tail/*.step binary
 cad/rockers/*.step binary
 cad/axle/*.step binary
+cad/seams/*.step binary

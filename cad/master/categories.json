@@ -36,6 +36,22 @@
   "image reference CAD": [
     {
       "keys": [
+        "F04",
+        "F05L",
+        "F05R",
+        "F07L",
+        "F07R",
+        "R02",
+        "U05L",
+        "U05R",
+        "U11L",
+        "U11R",
+        "U18"
+      ],
+      "evidence": "cad/seams/README.md"
+    },
+    {
+      "keys": [
         "SkinE05",
         "SkinE08",
         "SkinB13",

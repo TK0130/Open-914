@@ -13,9 +13,12 @@ test = """<script>
  const xy=canvas.getBoundingClientRect(),pt={clientX:xy.left+xy.width*.5,clientY:xy.top+xy.height*.5};
  const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===655,'hide');
  $('restore').click();await wait();check(active.length===656,'restore');
- for(const [key,n] of Object.entries({frontaxle:229,suspension:41,spindle:56,caliper:24,discfit:32,splash:7,pivots:6,steering:42,rack:19,column:23,handwheel:12,universal:3,columnfit:28,rockers:2,leftsill:36,rightsill:36,jackpoint:3,sillend:4,sillbase:3,sillpin:2,hatch:24,hatchunder:15,rain:3,rearbumper:6,bumperback:6,cowl:2,cowlfit:15,windshield:8,glassfit:19,surround:15,post:25,signal:1,wheel:80,driver:11,shell:1,padding:6,trimseat:5,running:180,interior:401,allbrakes:152,targa:9,roofunder:9,roofline:56,trunk:41,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:371,front:42,rear:3,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
+ for(const [key,n] of Object.entries({frontaxle:229,suspension:41,spindle:56,caliper:24,discfit:32,splash:7,pivots:6,steering:42,rack:19,column:23,handwheel:12,universal:3,columnfit:28,rockers:2,leftsill:36,rightsill:36,jackpoint:3,sillend:4,sillbase:3,sillpin:2,hatch:24,hatchunder:15,rain:3,rearbumper:6,bumperback:6,cowl:2,cowlfit:15,windshield:8,glassfit:19,surround:15,post:25,signal:1,wheel:80,driver:11,shell:1,padding:6,trimseat:5,running:180,interior:401,allbrakes:152,targa:9,roofunder:9,roofline:56,trunk:41,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:371,front:42,rear:3,frontpan:16,rearpan:7,footwell:8,sillshell:9,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
  G.value=key;change();await wait();check(active.length===n,key+active.length);if(key==='nose'){$('face').click();check(Math.abs(az+pi/2)<1e-6,'front view')}
  }
+ G.value='structure';change();await wait();
+ const repaired=active.filter(o=>o.evidence==='cad/seams/README.md');
+ check(repaired.length===11&&repaired.every(o=>o.category==='image reference CAD'),'seam evidence');
  G.value='signal';change();await wait();
  const rect=canvas.getBoundingClientRect(),center={clientX:rect.left+rect.width/2,clientY:rect.top+rect.height/2};
  hover(center);check(!tip.hidden&&tip.textContent.includes('914 631 934 11')&&tip.textContent.includes('Domed'),'lens tooltip');

@@ -390,7 +390,7 @@
     "note": "C10R Right threshold with six upper rivet holes. Pattern estimated."
   },
   "P301-05": {
-    "note": "U03 formed windshield frame with hollow posts and header. U02 intake trough and U04 curved glass seat share the firewall row. U18 remains in cad/upper.step. Parent number only.",
+    "note": "U03 formed windshield frame with hollow posts and header. U02 intake trough and U04 curved glass seat share the firewall row. U18 footwell corners meet the revised wheelhouses in cad/seams/Seams.step. Parent number only.",
     "path": "cad/windshield/Windshield.step",
     "state": "Study"
   },
@@ -402,12 +402,12 @@
   "P301-16": {
     "state": "Study",
     "path": "cad/rear/QuarterL.step",
-    "note": "E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row."
+    "note": "E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row. U11L lower pillar return in cad/seams/Seams.step shares this parent row."
   },
   "P301-20": {
     "state": "Study",
     "path": "cad/rear/QuarterR.step",
-    "note": "E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row."
+    "note": "E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row. U11R lower pillar return in cad/seams/Seams.step shares this parent row."
   },
   "P302-16": {
     "state": "Study",
@@ -818,5 +818,45 @@
     "note": "PostRailR right seal retaining strip. Section, length and countersunk screw pattern estimated.",
     "path": "cad/windshield/Windshield.step",
     "state": "Study"
+  },
+  "P294-49": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "R02 Rear luggage floor to side walls. R03 partition remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+  },
+  "P297-05": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+  },
+  "P297-06": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+  },
+  "P297-16": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified."
+  },
+  "P297-24": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified."
+  },
+  "P297-27": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified."
+  },
+  "P297-36": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "U05L Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified."
+  },
+  "P297-37": {
+    "state": "Study",
+    "path": "cad/seams/Seams.step",
+    "note": "U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified."
   }
 }

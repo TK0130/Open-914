@@ -116,18 +116,18 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P294-27 | 914 501 183 10 | [R09L Engine carrier seat L · 801-10/3](../cad/rear.step) | Study |
 | P294-30 | 914 501 184 10 | [R09R Engine carrier seat R · 801-10/3](../cad/rear.step) | Study |
 | P294-42 | 914 501 825 10 | [R11L Engine seal channel L · PP350  /  R11R Engine seal channel R · PP350](../cad/rear.step) | Study |
-| P294-49 | 914 507 015 10 | [R02 US rear luggage floor · 801-10/(10) US / PP335 region  /  R03 Forward trunk closing wall · Raised trunk front and seal ledge](../cad/rear.step) | Study |
+| P294-49 | 914 507 015 10 | [R02 Rear luggage floor to side walls. R03 partition remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P294-61 | 914 501 077 10 | [R12L Upper shock tower L · 801-10/15 tower and reinforcement study](../cad/rear.step) | Study |
 | P295-01 | 914 501 078 10 | [R12R Upper shock tower R · 801-10/15 tower and reinforcement study](../cad/rear.step) | Study |
 | P295-12 | 914 501 594 11 | [R05 Underslung heat shield · 801-10/17](../cad/rear.step) | Study |
-| P297-05 | 914 501 033 10 | [F05L Front wheelhouse L · 801-15/2 integrated cheek, arch and wing rail  /  F06L Upper strut seat L · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
-| P297-06 | 914 501 034 10 | [F05R Front wheelhouse R · 801-15/2 integrated cheek, arch and wing rail  /  F06R Upper strut seat R · Part of wheelhouse, slot pattern provisional](../cad/front.step) | Study |
+| P297-05 | 914 501 033 10 | [F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
+| P297-06 | 914 501 034 10 | [F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P297-07 | 914 502 031 12 | [F03 Front closing panel · 801-15/3, through MY74](../cad/front.step) | Study |
-| P297-16 | 914 501 051 10 | [F04 Strut bulkhead and top return · 801-15/4, through MY74](../cad/front.step) | Study |
-| P297-24 | 914 502 041 11 | [F07L Headlamp pocket L · 801-15/5, R09 drive register and adjusting slots](../cad/front.step) | Study |
-| P297-27 | 914 502 042 11 | [F07R Headlamp pocket R · 801-15/5, R09 drive register and adjusting slots](../cad/front.step) | Study |
-| P297-36 | 914 501 903 10 | [U05L Lower A-pillar and hinge face L · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
-| P297-37 | 914 501 904 10 | [U05R Lower A-pillar and hinge face R · 801-15/7, switch and hinge references](../cad/upper.step) | Study |
+| P297-16 | 914 501 051 10 | [F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
+| P297-24 | 914 502 041 11 | [F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
+| P297-27 | 914 502 042 11 | [F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
+| P297-36 | 914 501 903 10 | [U05L Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
+| P297-37 | 914 501 904 10 | [U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P297-38 | 914 502 425 10 | [U06L Cowl corner tie L · 801-15/8, approximate corner return  /  U06R Cowl corner tie R · 801-15/8, approximate corner return](../cad/upper.step) | Study |
 | P297-45 | 914 502 011 11 | [R01 Upper cabin back panel · 801-15/10  /  U09 Rear window inner panel · 801-15/10, upper continuation  /  U10 Rear window seat and return · 801-15/10, folded aperture edge](../cad/chassis.step) | Study |
 | P297-53 | 914 501 119 14 | [C05 Lower engine firewall · PP326](../cad/center.step) | Study |
@@ -147,11 +147,11 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P298-55 | 914 501 073 10 | [R15 Battery pedestal · PP317](../cad/rear.step) | Study |
 | P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
 | P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
-| P301-05 | 914 501 195 10 | [U03 formed windshield frame with hollow posts and header. U02 intake trough and U04 curved glass seat share the firewall row. U18 remains in cad/upper.step. Parent number only.](../cad/windshield/Windshield.step) | Study |
+| P301-05 | 914 501 195 10 | [U03 formed windshield frame with hollow posts and header. U02 intake trough and U04 curved glass seat share the firewall row. U18 footwell corners meet the revised wheelhouses in cad/seams/Seams.step. Parent number only.](../cad/windshield/Windshield.step) | Study |
 | P301-08 | 914 503 057 10 | [U01 crowned cowl, front hood gutter, wiper dishes and rear return against the windshield frame. Photo study.](../cad/windshield/Windshield.step) | Study |
 | P301-09 | 914 503 065 11 | [R04 Rear cross panel and lamp apertures · PP334 / 801-20/3, R09 rear lamp lands](../cad/rear.step) | Study |
-| P301-16 | 914 503 903 11 | [E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row.](../cad/rear/QuarterL.step) | Study |
-| P301-20 | 914 503 904 11 | [E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row.](../cad/rear/QuarterR.step) | Study |
+| P301-16 | 914 503 903 11 | [E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row. U11L lower pillar return in cad/seams/Seams.step shares this parent row.](../cad/rear/QuarterL.step) | Study |
+| P301-20 | 914 503 904 11 | [E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row. U11R lower pillar return in cad/seams/Seams.step shares this parent row.](../cad/rear/QuarterR.step) | Study |
 | P301-30 | 914 503 603 10 | [U07 Targa bar outer crown · 801-20/5, open roof cap](../cad/upper.step) | Study |
 | P302-16 | 914 503 307 10 | [BrowL fixed left eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |
 | P302-19 | 914 503 308 10 | [BrowR fixed right eyebrow. Front fender photo study. Mounting and catalog assignment provisional.](../cad/fenders/FrontSet.step) | Study |

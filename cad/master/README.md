@@ -21,6 +21,7 @@ Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surfa
 | [Windshield surround](https://tk0130.github.io/Open-914/#surround) | Inspect the [left corner](https://tk0130.github.io/Open-914/#post) where the painted header, bright reveal and seal meet. Explode the surround to expose the A-post rails. |
 | [Windshield and trim](https://tk0130.github.io/Open-914/#windshield) | Eight pieces. Compare the [installed profile](https://tk0130.github.io/Open-914/#glassfit) and [before and after sections](../windshield/README.md). The seal depth is estimated. |
 | [Domed signal lens](https://tk0130.github.io/Open-914/#signal) | US indicator lens with internal prisms, two screw recesses and an oval mounting rim. |
+| [Front trunk](https://tk0130.github.io/Open-914/#frontpan) and [rear trunk](https://tk0130.github.io/Open-914/#rearpan) | Inspect the floor edges and wheelhouses. Compare the [footwell](https://tk0130.github.io/Open-914/#footwell) and [door posts](https://tk0130.github.io/Open-914/#sillshell) with the [drawings, photos and station checks](../seams/). |
 | [Body and fittings](https://tk0130.github.io/Open-914/#body) | 371 components including the [118-piece structure](https://tk0130.github.io/Open-914/#structure), panels, roof, glass, seals, trim, lights and mirrors |
 | [Removable targa top](https://tk0130.github.io/Open-914/#targa) | Nine components. Inspect the [underside](https://tk0130.github.io/Open-914/#roofunder) or the [assembled roof and glass](https://tk0130.github.io/Open-914/#roofline). |
 | [Left front brake](https://tk0130.github.io/Open-914/#discfit) | Separate the [fixed caliper](https://tk0130.github.io/Open-914/#caliper), pads, pistons and [splash plate](https://tk0130.github.io/Open-914/#splash). Also inspect the [wishbone bushings](https://tk0130.github.io/Open-914/#pivots). |
@@ -59,7 +60,10 @@ $fc = 'C:/Program Files/FreeCAD 1.1/bin/python.exe'
 # Generate Rockers.FCStd and the standalone STEP per cad/rockers/README.md.
 # Rebuild Bucket.FCStd using cad/fitments/README.md.
 # Generate the standalone front axle as described in cad/axle/README.md.
+# Generate Seams.FCStd and Seams.step per cad/seams/README.md.
 & $fc cad/master/make_master.py step
+& $fc cad/seams/audit.py
+& $fc cad/seams/stations.py
 & $fc cad/axle/fit.py
 & $fc cad/axle/clearance.py
 python cad/fitments/exchange.py FrontAxle Open914
@@ -80,6 +84,7 @@ python cad/rear/mass.py
 python cad/targa/interchange.py mass
 & $fc cad/targa/interchange.py surfaces
 & $fc cad/master/tessellate.py
+python cad/seams/collect.py
 python cad/master/pack.py
 blender --background --factory-startup --python-exit-code 1 --python cad/master/pack.py -- --stl
 python scripts/verify.py

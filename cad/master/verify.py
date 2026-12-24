@@ -279,6 +279,33 @@ for tag,r in audit.items():
         assert surf["faces"] == 9 and surf["samples"] > 700
         assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
 
+seams = here.parent / "seams"
+joint_keys = {o["key"] for o in parts if o["evidence"]=="cad/seams/README.md"}
+assert joint_keys == set("F04 F05L F05R F07L F07R R02 U05L U05R U11L U11R U18".split())
+assert features(seams/"Seams.FCStd") == {k:"Part::Feature" for k in joint_keys}
+products = (seams/"Seams.step").read_bytes()
+for k in joint_keys:
+    assert products.count(("PRODUCT('" + k + "  ").encode()) == 1
+    assert assigned[k][0] == "image reference CAD"
+seam_tests = read(seams/"interference.json")
+assert len(seam_tests)>=259 and all(0<=v<.01 for v in seam_tests.values())
+for side in "LR":
+    for a,b in [('F04','F05'+side),('F05'+side,'U18'),('F07'+side,'F03'),('R02','R12'+side)]:
+        assert any(pair in seam_tests for pair in [a+' '+b,b+' '+a]),(a,b)
+stations = read(seams/"stations.json")
+assert len(stations)==38 and all(0<=r["after_mm"]<.35<r["before_mm"] for r in stations)
+for r in stations:
+    assert any(o["xyz_mm"]==[r["xyz_mm"][0],-r["xyz_mm"][1],r["xyz_mm"][2]]
+               and o["feature"]==r["feature"] and abs(o["after_mm"]-r["after_mm"])<.001 for o in stations)
+exchange = read(seams/"checks.json")
+assert set(exchange)==joint_keys
+for k,record in exchange.items():
+    for name in ("Open914","Seams"):
+        data=record[name]
+        assert data["boundary_mm"]<.001 and data["volume_delta_mm3"]<.1 and data["centroid_delta_mm"]<.001,k
+    assert record["Open914"]["faces"]==record["Seams"]["faces"]
+    mesh = record["mesh"]
+    assert mesh["closed"] and abs(mesh["mesh_area_mm2"]/mesh["solid_area_mm2"]-1)<.002
 windshield = here.parent / "windshield"
 glass_keys = {"G01","G02","G03L","G03R","G04","G05L","G05R","G06","U01","U02","U03","U04","G38","G45L","G45R","PostRailL","PostRailR"}
 assert glass_keys <= set(active)
@@ -415,4 +442,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)} browser entries, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

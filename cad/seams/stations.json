@@ -1,0 +1,458 @@
+[
+ {
+  "feature": "tank divider",
+  "part": "F04",
+  "mate": "F05R",
+  "xyz_mm": [
+   -516.11747,
+   446.4,
+   231.37763
+  ],
+  "before_mm": 59.4,
+  "after_mm": 0.08
+ },
+ {
+  "feature": "tank divider",
+  "part": "F04",
+  "mate": "F05R",
+  "xyz_mm": [
+   -476.35313,
+   446.4,
+   410.00517
+  ],
+  "before_mm": 59.4,
+  "after_mm": 0.08
+ },
+ {
+  "feature": "pan edge",
+  "part": "F05R",
+  "mate": "F01",
+  "xyz_mm": [
+   -878.0,
+   393.26316,
+   45.4
+  ],
+  "before_mm": 53.1368,
+  "after_mm": 0.0799
+ },
+ {
+  "feature": "pan edge",
+  "part": "F05R",
+  "mate": "F01",
+  "xyz_mm": [
+   -690.0,
+   403.15789,
+   45.4
+  ],
+  "before_mm": 43.2421,
+  "after_mm": 0.0799
+ },
+ {
+  "feature": "pan edge",
+  "part": "F05R",
+  "mate": "F01",
+  "xyz_mm": [
+   -572.0,
+   356.0,
+   128.6
+  ],
+  "before_mm": 90.4,
+  "after_mm": 0.08
+ },
+ {
+  "feature": "pan edge",
+  "part": "F05R",
+  "mate": "F01",
+  "xyz_mm": [
+   -438.0,
+   437.03109,
+   157.4
+  ],
+  "before_mm": 9.3689,
+  "after_mm": 0.0799
+ },
+ {
+  "feature": "apron return",
+  "part": "F05R",
+  "mate": "U05R",
+  "xyz_mm": [
+   -77.8,
+   655.0,
+   272.0
+  ],
+  "before_mm": 20.283,
+  "after_mm": 0.3
+ },
+ {
+  "feature": "headlight pocket",
+  "part": "F07R",
+  "mate": "F03",
+  "xyz_mm": [
+   -1189.74311,
+   428.0,
+   161.0
+  ],
+  "before_mm": 32.3759,
+  "after_mm": 0.126
+ },
+ {
+  "feature": "headlight pocket",
+  "part": "F07R",
+  "mate": "F03",
+  "xyz_mm": [
+   -1164.07234,
+   531.0,
+   161.0
+  ],
+  "before_mm": 32.032,
+  "after_mm": 0.126
+ },
+ {
+  "feature": "headlight pocket",
+  "part": "F07R",
+  "mate": "F03",
+  "xyz_mm": [
+   -1149.86619,
+   588.0,
+   161.0
+  ],
+  "before_mm": 31.8419,
+  "after_mm": 0.126
+ },
+ {
+  "feature": "luggage side",
+  "part": "R02",
+  "mate": "R13R",
+  "xyz_mm": [
+   2204.0,
+   679.5,
+   435.4
+  ],
+  "before_mm": 108.8376,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "luggage side",
+  "part": "R02",
+  "mate": "R13R",
+  "xyz_mm": [
+   2310.0,
+   679.5,
+   435.4
+  ],
+  "before_mm": 74.0411,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "luggage side",
+  "part": "R02",
+  "mate": "R13R",
+  "xyz_mm": [
+   2480.0,
+   697.65027,
+   311.4
+  ],
+  "before_mm": 56.0499,
+  "after_mm": 0.0877
+ },
+ {
+  "feature": "luggage side",
+  "part": "R02",
+  "mate": "R13R",
+  "xyz_mm": [
+   2588.0,
+   711.70511,
+   311.4
+  ],
+  "before_mm": 36.8653,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "inner foot",
+  "part": "U05R",
+  "mate": "C06R",
+  "xyz_mm": [
+   12.0,
+   625.0,
+   133.23719
+  ],
+  "before_mm": 21.7993,
+  "after_mm": 0.1128
+ },
+ {
+  "feature": "inner foot",
+  "part": "U11R",
+  "mate": "C06R",
+  "xyz_mm": [
+   1234.0,
+   630.0,
+   133.25
+  ],
+  "before_mm": 22.2284,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "outer foot",
+  "part": "U05R",
+  "mate": "C07R",
+  "xyz_mm": [
+   42.0,
+   726.0,
+   134.75
+  ],
+  "before_mm": 27.2232,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "inclined toe wall",
+  "part": "U18",
+  "mate": "F05R",
+  "xyz_mm": [
+   -127.17971,
+   446.4,
+   220.0
+  ],
+  "before_mm": 20.4,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "footwell curve",
+  "part": "U18",
+  "mate": "C01",
+  "xyz_mm": [
+   -118.29506,
+   458.05069,
+   -0.01
+  ],
+  "before_mm": 106.5486,
+  "after_mm": 0.32
+ },
+ {
+  "feature": "tank divider",
+  "part": "F04",
+  "mate": "F05L",
+  "xyz_mm": [
+   -516.11747,
+   -446.4,
+   231.37763
+  ],
+  "before_mm": 59.4,
+  "after_mm": 0.08
+ },
+ {
+  "feature": "tank divider",
+  "part": "F04",
+  "mate": "F05L",
+  "xyz_mm": [
+   -476.35313,
+   -446.4,
+   410.00517
+  ],
+  "before_mm": 59.4,
+  "after_mm": 0.08
+ },
+ {
+  "feature": "pan edge",
+  "part": "F05L",
+  "mate": "F01",
+  "xyz_mm": [
+   -878.0,
+   -393.26316,
+   45.4
+  ],
+  "before_mm": 53.1368,
+  "after_mm": 0.0799
+ },
+ {
+  "feature": "pan edge",
+  "part": "F05L",
+  "mate": "F01",
+  "xyz_mm": [
+   -690.0,
+   -403.15789,
+   45.4
+  ],
+  "before_mm": 43.2421,
+  "after_mm": 0.0799
+ },
+ {
+  "feature": "pan edge",
+  "part": "F05L",
+  "mate": "F01",
+  "xyz_mm": [
+   -572.0,
+   -356.0,
+   128.6
+  ],
+  "before_mm": 90.4,
+  "after_mm": 0.08
+ },
+ {
+  "feature": "pan edge",
+  "part": "F05L",
+  "mate": "F01",
+  "xyz_mm": [
+   -438.0,
+   -437.03109,
+   157.4
+  ],
+  "before_mm": 9.3689,
+  "after_mm": 0.0799
+ },
+ {
+  "feature": "apron return",
+  "part": "F05L",
+  "mate": "U05L",
+  "xyz_mm": [
+   -77.8,
+   -655.0,
+   272.0
+  ],
+  "before_mm": 20.283,
+  "after_mm": 0.3
+ },
+ {
+  "feature": "headlight pocket",
+  "part": "F07L",
+  "mate": "F03",
+  "xyz_mm": [
+   -1189.74311,
+   -428.0,
+   161.0
+  ],
+  "before_mm": 32.3759,
+  "after_mm": 0.126
+ },
+ {
+  "feature": "headlight pocket",
+  "part": "F07L",
+  "mate": "F03",
+  "xyz_mm": [
+   -1164.07234,
+   -531.0,
+   161.0
+  ],
+  "before_mm": 32.032,
+  "after_mm": 0.126
+ },
+ {
+  "feature": "headlight pocket",
+  "part": "F07L",
+  "mate": "F03",
+  "xyz_mm": [
+   -1149.86619,
+   -588.0,
+   161.0
+  ],
+  "before_mm": 31.8419,
+  "after_mm": 0.126
+ },
+ {
+  "feature": "luggage side",
+  "part": "R02",
+  "mate": "R13L",
+  "xyz_mm": [
+   2204.0,
+   -679.5,
+   435.4
+  ],
+  "before_mm": 109.6633,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "luggage side",
+  "part": "R02",
+  "mate": "R13L",
+  "xyz_mm": [
+   2310.0,
+   -679.5,
+   435.4
+  ],
+  "before_mm": 73.9009,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "luggage side",
+  "part": "R02",
+  "mate": "R13L",
+  "xyz_mm": [
+   2480.0,
+   -697.65027,
+   311.4
+  ],
+  "before_mm": 56.0499,
+  "after_mm": 0.0877
+ },
+ {
+  "feature": "luggage side",
+  "part": "R02",
+  "mate": "R13L",
+  "xyz_mm": [
+   2588.0,
+   -711.70511,
+   311.4
+  ],
+  "before_mm": 36.8653,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "inner foot",
+  "part": "U05L",
+  "mate": "C06L",
+  "xyz_mm": [
+   12.0,
+   -625.0,
+   133.23719
+  ],
+  "before_mm": 21.7993,
+  "after_mm": 0.1128
+ },
+ {
+  "feature": "inner foot",
+  "part": "U11L",
+  "mate": "C06L",
+  "xyz_mm": [
+   1234.0,
+   -630.0,
+   133.25
+  ],
+  "before_mm": 22.2284,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "outer foot",
+  "part": "U05L",
+  "mate": "C07L",
+  "xyz_mm": [
+   42.0,
+   -726.0,
+   134.75
+  ],
+  "before_mm": 27.2232,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "inclined toe wall",
+  "part": "U18",
+  "mate": "F05L",
+  "xyz_mm": [
+   -127.17971,
+   -446.4,
+   220.0
+  ],
+  "before_mm": 20.4,
+  "after_mm": 0.1
+ },
+ {
+  "feature": "footwell curve",
+  "part": "U18",
+  "mate": "C01",
+  "xyz_mm": [
+   -118.29506,
+   -458.05069,
+   -0.01
+  ],
+  "before_mm": 106.5486,
+  "after_mm": 0.32
+ }
+]

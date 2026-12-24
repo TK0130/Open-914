@@ -1,0 +1,26 @@
+{
+  "WESeatL": {
+    "y_mm": -661.25,
+    "inside_radius_mm": 33.2,
+    "outside_radius_mm": 36.7,
+    "contact_mm2": 768.591
+  },
+  "WEPlateL": {
+    "y_mm": -698.25,
+    "inside_radius_mm": 34.3,
+    "outside_radius_mm": 36.7,
+    "contact_mm2": 535.327
+  },
+  "WESeatR": {
+    "y_mm": 661.25,
+    "inside_radius_mm": 33.2,
+    "outside_radius_mm": 36.7,
+    "contact_mm2": 768.591
+  },
+  "WEPlateR": {
+    "y_mm": 698.25,
+    "inside_radius_mm": 34.3,
+    "outside_radius_mm": 36.7,
+    "contact_mm2": 535.327
+  }
+}

@@ -70,6 +70,9 @@ const corrected=()=>['corrected','doorstations','consolefit','archfit','revisedw
 const bodyTrial=o=>Object.hasOwn(bodyPose,o.key)||/^Fit[EUR]/.test(o.key);
 const wheelTest=()=>['wheelcheck','railcheck','revisedwheel','newrail'].includes(G.value);
 const strutPart=o=>o.group==='Rear spring'||o.group==='Rear damper mount';
+const endViews=['wheelends','endright','endplate','endbolt','endstack','enddisc'];
+const wheelEnd=o=>['Bearing carriers','Bearing retainers','Bearing hardware'].includes(o.group);
+const endStack=o=>(wheelEnd(o)||rearHub(o))&&o.key.endsWith('L');
 const kitViews=['shimkit','camshims','cambolt','camplug'];
 const kitPart=o=>['Camber shims','Trailing arm fasteners'].includes(o.group);
 const strutViews=['strut','struthead','strutseat','strutbearing'];
@@ -150,6 +153,12 @@ const views={
  oil:['Oil service parts',oilPart,'Pump, filter, strainer, sender and both pressure valves. Static layout with the case hidden. Oil galleries and pickup are incomplete.'],
  wheelcheck:['Rear tire interference',o=>['RubberRR','SportRR','TubR06R','R08R','R12R','R13R','R14R'].includes(o.key),'Right side, hub fixed. The four red panels intersect the tire upright and at −30′. The rail also intersects at −30′. Probe at X 1940, Z 400. STEP contains the wheel set.'],
  railcheck:['Rear tire and rail',o=>['RubberRR','SportRR','TubR06R'].includes(o.key),'Tilt the wheel about its center. The readout measures the lateral gap at X 1940, Z 400. Negative means the tire enters the rail. STEP contains the wheel set.'],
+ wheelends:['Rear bearing carrier · left',o=>wheelEnd(o)&&o.key.endsWith('L'),'Partial trailing arm with retainer and four M8 fasteners. Explode to inspect the shoulder and blind holes. Casting and plate dimensions are estimates.'],
+ endright:['Rear bearing carrier · right',o=>wheelEnd(o)&&o.key.endsWith('R'),'Right wheel end only. The arm box, pivot and installation angle remain open.'],
+ endplate:['Bearing retainer plate',o=>o.key==='WEPlateL','914 331 213 00 · Drawn rim and centre return. The 65 mm square pattern is an image estimate.'],
+ endbolt:['Bearing screw and ring',o=>['WEFix1L','WERing1L'].includes(o.key),'M8 × 15 screw with 1.25 mm lead and a compressed B8 ring. Female thread omitted.'],
+ endstack:['Bearing carrier and hub',endStack,'Upright wheel datum. Explode to inspect the bearing, retainer and splined hub. FreeCAD includes the disc. STEP covers the carrier kits.'],
+ enddisc:['Carrier and rear rotor',o=>endStack(o)||o.key==='RearDiscL','Static comparison with the 72.5 mm rotor. Inspect the mounting ears from inboard. The caliper position is unverified. STEP covers the carrier kits.'],
  shimkit:['Rear alignment hardware',kitPart,'PET 501-00 · 2, 3 and 4 mm shim alternatives with three fastener sets per side. Bench layout only. The console pattern needs measurement.'],
  camshims:['Camber shim profiles',o=>o.group==='Camber shims','Left to right, 2, 3 and 4 mm. Only the stock thicknesses are confirmed. See the evidence notes for the photo scale and open slots.'],
  cambolt:['M10 mounting bolt',o=>['CamBoltR2','CamLockR2'].includes(o.key),'M10 × 55. Explode to slide the free split washer off the screw. Head, thread and washer use dimensional comparators.'],
@@ -223,7 +232,7 @@ const views={
  cvjoint:['Outer CV joint',o=>o.key.startsWith('CV')&&o.key.endsWith('OutL'),'Explode to separate the six balls, cage, splined star, boot and its fasteners.'],
  cvcore:['CV joint internals',o=>/^CV(Star|Cage|Ball[1-6])OutL$/.test(o.key),'Six balls in a windowed cage around a 33-spline star. Track geometry is provisional.'],
  rearhub:['Rear hub and stub axle',o=>rearHub(o)&&o.key.endsWith('L'),'Four-lug hub, 37-spline stub and a double-row wheel bearing. Inspect the castle nut and straight cotter pin.'],
- rearfit:['Rear hub and brake disc',o=>(rearHub(o)&&o.key.endsWith('L'))||o.key==='RearDiscL'||o.key.startsWith('RetainerL')||/^Lug[1-4]RL$/.test(o.key),'Wheel fasteners and disc screws align with the rear hub. The trailing arm and bearing retainer are separate future work.'],
+ rearfit:['Rear hub and brake disc',o=>(rearHub(o)&&o.key.endsWith('L'))||o.key==='RearDiscL'||o.key.startsWith('RetainerL')||/^Lug[1-4]RL$/.test(o.key),'Wheel fasteners and disc screws align with the rear hub. Choose Carrier and rear rotor to inspect the bearing seat and retainer.'],
  rearbearing:['Rear wheel bearing',o=>o.group==='Rear wheel bearings'&&o.key.endsWith('L'),'42 × 75 × 37 mm envelope. Explode to inspect the two races and seals. Internal ball sizes and counts are estimates.'],
  caliper:['Left front caliper',o=>cornerBrake(o)&&!plate(o),'Late fixed caliper with opposed 42 mm pistons. Explode to see the pads, seals and retaining pins.'],
  discfit:['Left front brake',o=>cornerBrake(o)||o.key==='FrontDiscL','Inspect the caliper, integral hub and disc, splash plate and fasteners. Static fit only.'],
@@ -309,7 +318,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -551,6 +560,7 @@ function draw(at=null){
 
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
+ if(wheelEnd(o))return o.key.endsWith('R')?'endright':'wheelends';
  if(kitPart(o))return 'shimkit';
  if(/^Fit[EUR]/.test(o.key))return 'corrected';
  if(strutPart(o))return 'strut';
@@ -583,9 +593,9 @@ async function show(){
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
  const spring=strutViews.includes(G.value),tub=tubViews.includes(G.value)||wheelTest(),bench=G.value==='cooler',air=airViews.includes(G.value)||coolingGroups.includes(G.value),mount=carrierViews.includes(G.value),rear=rearMountViews.includes(G.value),datum=datumViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
- $('native').href=raw+(kitViews.includes(G.value)?'ga/ShimKit.FCStd':corrected()?'ga/BodyFit.FCStd':wheelTest()?'ga/RearWheelCheck.FCStd':spring?'ga/Strut.FCStd':tub?'ga/CabinDrive.FCStd':datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
- $('step').href=raw+(kitViews.includes(G.value)?'ga/ShimKit.step':corrected()?(G.value==='archfit'?'ga/Arches.step':['corrected','doorstations'].includes(G.value)?'ga/Skins.step':'ga/Returns.step'):wheelTest()?'fitments/Road.step':spring?'ga/Strut.step':tub?'ga/Tub.step':datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
- $('guide').href=base+(kitViews.includes(G.value)?'/cad/ga/README.md#rear-alignment-hardware':corrected()?'/cad/ga/README.md#body-registration':spring||wheelTest()?'/cad/ga/README.md#rear-wheel-validation':tub?'/cad/ga/README.md#cabin-registration':datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
+ $('native').href=raw+(['endstack','enddisc'].includes(G.value)?'ga/RearCorner.FCStd':endViews.includes(G.value)?'ga/WheelEnds.FCStd':kitViews.includes(G.value)?'ga/ShimKit.FCStd':corrected()?'ga/BodyFit.FCStd':wheelTest()?'ga/RearWheelCheck.FCStd':spring?'ga/Strut.FCStd':tub?'ga/CabinDrive.FCStd':datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
+ $('step').href=raw+(endViews.includes(G.value)?'ga/WheelEnds.step':kitViews.includes(G.value)?'ga/ShimKit.step':corrected()?(G.value==='archfit'?'ga/Arches.step':['corrected','doorstations'].includes(G.value)?'ga/Skins.step':'ga/Returns.step'):wheelTest()?'fitments/Road.step':spring?'ga/Strut.step':tub?'ga/Tub.step':datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
+ $('guide').href=base+(endViews.includes(G.value)?'/cad/ga/README.md#rear-bearing-carriers':kitViews.includes(G.value)?'/cad/ga/README.md#rear-alignment-hardware':corrected()?'/cad/ga/README.md#body-registration':spring||wheelTest()?'/cad/ga/README.md#rear-wheel-validation':tub?'/cad/ga/README.md#cabin-registration':datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
  active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
  $('report').href=gh+'/issues/new?'+new URLSearchParams({
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
@@ -632,6 +642,8 @@ function change(){
  else if(G.value==='doorstations')pose(-.4,.45);
  else if(G.value==='consolefit')pose(-.69,-.46);
  else if(G.value==='archfit')pose(.53,.34);
+ else if(G.value==='endright'||G.value==='enddisc')pose(2.58,.32);
+ else if(endViews.includes(G.value))pose(-.56,.32);
  else if(G.value==='shimkit')pose(-.13,1.19);
  else if(G.value==='camshims')pose(0,1.35);
  else if(G.value==='cambolt')pose(-1.18,.42);
@@ -777,7 +789,7 @@ let drag=null,hoverRequest=0;
 const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
- const parent=o.key==='StrutCoil'||(rearMount(o)&&['P185-11','P294-49'].includes(o.row))||o.row==='P102-03'||/^GA(Piston|Ring|Insert|CamGear|CamFast|PumpTie|PumpPin|FilterBase|FilterSeal|SumpRim|SumpScreen|SumpNeck|TempTerminal)/.test(o.key)||(drivePart(o)&&/^(CV(Star|Cage|Ball|Race|Band|Cap|Boot)|HalfShaft|RB|Clutch|Friction|Diaphragm|InputEnd|DiffFastener)/.test(o.key))||(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
+ const parent=o.key.startsWith('WESeat')||o.key==='StrutCoil'||(rearMount(o)&&['P185-11','P294-49'].includes(o.row))||o.row==='P102-03'||/^GA(Piston|Ring|Insert|CamGear|CamFast|PumpTie|PumpPin|FilterBase|FilterSeal|SumpRim|SumpScreen|SumpNeck|TempTerminal)/.test(o.key)||(drivePart(o)&&/^(CV(Star|Cage|Ball|Race|Band|Cap|Boot)|HalfShaft|RB|Clutch|Friction|Diaphragm|InputEnd|DiffFastener)/.test(o.key))||(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

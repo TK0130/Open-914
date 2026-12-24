@@ -131,6 +131,39 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Rear bearing carriers
+
+[Left end](https://tk0130.github.io/Open-914/#wheelends) · [Right end](https://tk0130.github.io/Open-914/#endright) · [Retainer](https://tk0130.github.io/Open-914/#endplate) · [Screw and ring](https://tk0130.github.io/Open-914/#endbolt) · [Hub assembly](https://tk0130.github.io/Open-914/#endstack) · [With disc](https://tk0130.github.io/Open-914/#enddisc)
+
+**Image reference CAD.** [FreeCAD](WheelEnds.FCStd) and [STEP](WheelEnds.step) contain 20 solids. The [assembled left corner](RearCorner.FCStd) includes the existing hub, stub axle, double-row bearing and 72.5 mm rotor. These are upright static comparisons at the existing wheel datum. The arm box, pivot tube, outer pivot bracket and toe adjustment remain open. Keep these studies separate from the installed master until the suspension datums can be checked.
+
+![Section through the right wheel end, showing the outer-ring shoulder, retainer and threaded fastening](wheelends.png)
+
+### Catalog and dimensions
+
+The [US PET illustration and list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) and [501-00 cross-check](https://www.autoatlanta.com/pages/914-70-76-parts/501-00) identify the parts. Dimensions below are in mm.
+
+| Item | Porsche number | Evidence and limits |
+|---|---|---|
+| 1 | 914 331 057 03 L / 058 03 R | Partial wishbones. The [stripped 1970–71 arm](https://www.ebay.com/itm/364911247744) shows the sleeve, four projecting bosses and relieved brake ears. That earlier part only supports a shape comparison. The [replacement bearing](https://www.mecatechnic.com/en-GB/p/rear-wheel-bearing-for-porsche-914_RS90515) sets the 42 × 75 × 37 envelope. [PMB](https://pmbperformance.com/products/930-erx-brake-calipers-for-porsche-911-912-914-65-89) gives 3 inches (76.2) between rear caliper bolts. The 12.8 clearance holes use the M12 fastener on PET 603-00, row P258-17, as a guide. The 92 offset ahead of the axle, 12 ear thickness, shoulder depths, web contour, bore relief and cast transitions are provisional. |
+| 11 | 914 331 213 00 | Two pressed housings. [Three views of an original retainer](https://www.ebay.co.uk/itm/364922266276) inform the curved perimeter, central return and rim. Model choices include a 98 maximum span, 62 aperture, four 9 holes, 2 sheet, 8.2 overall height and 6.5 central return. Gauge, installed orientation and radii need confirmation. |
+| 12 | 900 075 078 03 | Eight M8 × 15 screws. [Hex-head comparison](https://lz-engineering.com/engineering-center/iso-4017/) for 13 across flats and 5.3 head height. [Metric thread profile](https://chipatlas.net/drawings-and-tolerances/iso-metric-threads/) for a 1.25 lead with rounded root and an end chamfer. Blind receiver holes show the thread envelope at 8.06 with an entry bevel and drill point. No female thread, strength class or engagement claim. |
+| 13 | 900 027 015 03 | Eight [B8 spring rings](https://www.mavment.com/en/washers-spare-parts-porsche-356/2359-spring-ring-b-8-90002701503.html). The [comparison table](https://www.tme.eu/Document/69f44140e7a46d9df29a67012be0b475/BN585.pdf#page=1) informs the 8.3 bore, 14.5 outside and 2 section. The split and compressed state are assumptions. Both -03 selections are provisional. The alternative -02 lines remain open. |
+
+### Scale and fit checks
+
+[Photo picks and calculation](bearing_photo.py) · [Scale results](bearing-photo.json) · [Internal intersections](wheelends-fit.json) · [Wheel-end checks](bearing-check.json)
+
+The four fixing centres define a square in each photograph. Rectifying each plane separately and fitting the known 75 bearing OD gives a 65.37 pitch estimate. The independent inner edge comes out at 42.95 against 42 nominal. That difference and about 0.66 radial RMS at the outer ring show why this is unsuitable as a machining template. The second photo suggests a 61.91 aperture and 8.69 fixing hole. The raised aperture lies above the plane of the screw holes, so the projection also includes parallax. The CAD uses 65 square pitch on both sides.
+
+At X 1940 and Z 150 the outer ring spans absolute Y 661.25 to 698.25. The [face intersections](bearing-lands.json) on each side give a continuous 3.5 wide annulus at the shoulder (768.6 mm²) and a 2.4 wide annulus under the retainer (535.3 mm²). These areas describe geometric contact only. The closest modeled gap to the stub is 1.14. The plate clears the outboard seal by 1.08 and the hub by 3.38. The first screw clears the hub by 5.62. The 72.5 and 79.5 rotor options leave 9 and 2 respectively at the carrier. Neither value establishes which disc belongs on a particular car. The mounting pad location is inferred and the caliper is absent.
+
+The internal check uses the actual 20 solids. The external check compares the new parts with the bearing, half-shaft joint, hub, stub, wheel, tire, fasteners and both rotor alternatives. It uses enclosing cylinders for screw interference against those external parts. Distances use the original BReps. The screw witness line at radius 3.6 confirms 1.25 pitch through the full turns after STEP import. There is no bearing press fit, fastener preload, motion or service clearance validation.
+
+**For review**, measure both hole pitches and the diagonal on a 1974 arm, then measure from the bearing abutment to the retainer face and caliper mounting face. Include the arm casting identification and a square-on photograph with a scale at the machined face. A side-on photo of the removed plate with its gauge and both return heights would resolve the draw depth.
+
+Rebuild with [bearing_photo.py](bearing_photo.py) in project Python, then [bearing_seats.py](bearing_seats.py), [bearing_check.py](bearing_check.py), [bearing_lands.py](bearing_lands.py) and [bearing_corner.py](bearing_corner.py) in FreeCAD Python. Run [bearing_sheet.py](bearing_sheet.py) and `cooler_web.publish('wheelends')` in project Python from this directory.
+
 ## Rear alignment hardware
 
 [Kit in 3D](https://tk0130.github.io/Open-914/#shimkit) · [Shims](https://tk0130.github.io/Open-914/#camshims) · [Bolt and washer](https://tk0130.github.io/Open-914/#cambolt) · [Stopper](https://tk0130.github.io/Open-914/#camplug) · [FreeCAD](ShimKit.FCStd) · [STEP](ShimKit.step)

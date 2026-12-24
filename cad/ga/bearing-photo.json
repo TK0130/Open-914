@@ -1,0 +1,29 @@
+{
+  "assumption": "Square pitch, outer ring 75 mm",
+  "pitch": 65.367,
+  "race": {
+    "diameter": 75.0,
+    "center": [
+      0.763,
+      0.44
+    ],
+    "radial_rms": 0.658
+  },
+  "inner_check": {
+    "diameter": 42.951,
+    "center": [
+      -0.76,
+      -0.928
+    ],
+    "radial_rms": 0.145
+  },
+  "aperture": {
+    "diameter": 61.913,
+    "center": [
+      0.416,
+      -2.148
+    ],
+    "radial_rms": 0.606
+  },
+  "top_left_hole": 8.687
+}

@@ -516,6 +516,55 @@ for row,i in zip(kit_rows,kit_indices):
     assert len(raw)==6*row['count']+row['faces']*(12 if row['wide'] else 6)
     assert max(memoryview(raw)[6*row['count']:].cast('I' if row['wide'] else 'H'))<row['count']
 
+# Wheel end studies share the existing bearing station. The two carrier
+# occurrences are partial wishbones, each retaining the parent PET number.
+ends=read(ga_folder/'wheelends.json')
+assert len(ends)==20 and features(ga_folder/'WheelEnds.FCStd')=={k:'Part::Feature' for k in ends}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'WheelEnds.step').read_bytes())==[b'WheelEnds']+[(k+'  '+v[0]).encode() for k,v in ends.items()]
+corner=features(ga_folder/'RearCorner.FCStd')
+corner_keys={k for k,v in corner.items() if v=='Part::Feature'}
+assert len(corner_keys)==49 and {'RearDiscL','RearHubL','RearStubL','RBOuterL'}<=corner_keys
+assert corner_keys.intersection(ends)=={k for k in ends if k.endswith('L')}
+end_fit=read(ga_folder/'wheelends-fit.json')
+assert len(end_fit)==34 and max(end_fit.values())<.001
+ref=read(ga_folder/'bearing-photo.json')
+assert 65<ref['pitch']<66 and 61<ref['aperture']['diameter']<63
+lands=read(ga_folder/'bearing-lands.json')
+for hand,sign in [('L',-1),('R',1)]:
+    for prefix,depth,width in [('WESeat',661.25,3.5),('WEPlate',698.25,2.4)]:
+        land=lands[prefix+hand]
+        assert land['y_mm']==sign*depth and land['outside_radius_mm']==36.7
+        assert abs(36.7-land['inside_radius_mm']-width)<.001
+        assert abs(land['contact_mm2']-3.141592653589793*width*(73.4-width))<.001
+end_check=read(ga_folder/'bearing-check.json')
+assert len(end_check['common_mm3'])>=230 and max(end_check['common_mm3'].values())<.001
+for side in 'LR':
+    def end_gap(a,b):return end_check['gaps_mm'][a+side+' '+b+side]
+    assert end_gap('WESeat','RBOuter')==end_gap('WEPlate','RBOuter')==0
+    assert end_gap('WESeat','RearDisc')==9 and end_gap('WESeat','RearAlt')==2
+    assert end_gap('WEPlate','RearHub')>3 and end_gap('WEFix1','RearHub')>5
+    assert end_gap('WESeat','RearStub')>1 and end_gap('WEPlate','RBSeal2')>1
+lead=end_check['native_thread_mm']
+assert len(lead)==len(end_check['step_thread_mm'])>=9
+assert max(abs(a-b) for a,b in zip(lead,end_check['step_thread_mm']))<.001
+assert all(abs(b-a-1.25)<.002 for a,b in zip(lead[1:-2],lead[2:-1]))
+el=(root/'viewer/wheelends.js').read_text(encoding='utf8').splitlines()
+er=json.loads(el[0].removeprefix('catalog.push(...').removesuffix(');'))
+em=json.loads(el[1].removeprefix('const endMeshes=').removesuffix(';'))
+ei=json.loads(el[2].removeprefix('chunks.push(...').removesuffix('.map(i=>endMeshes[i]));'))
+assert len(er)==len(ei)==20 and len(em)==8 and [r['key'] for r in er]==list(ends)
+for suffix,count in [('02',1),('05',1),('31',2),('34',8),('38',8)]:
+    key='P242-'+suffix
+    assert sum(r['row']==key for r in er)==count==int(kit_pet[key]['qty'])
+    assert progress[key]['state']=='Study' and progress[key]['path']=='cad/ga/WheelEnds.step'
+for r,i in zip(er,ei):
+    assert r['key'] in progress[r['row']]['note'] and r['number']==kit_pet[r['row']]['number']
+    assert not r['base'] and r['category']=='image reference CAD'
+    assert [r[k] for k in ('name','row','color','offset','group')]==ends[r['key']]
+    raw=zlib.decompress(base64.b64decode(em[i],validate=True))
+    assert len(raw)==6*r['count']+r['faces']*(12 if r['wide'] else 6)
+    assert max(memoryview(raw)[6*r['count']:].cast('I' if r['wide'] else 'H'))<r['count']
+
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')
 body_check=read(ga_folder/'body-fit.json')
@@ -989,4 +1038,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

@@ -2328,5 +2328,30 @@
     "state": "Study",
     "path": "cad/ga/ShimKit.step",
     "note": "CamShim4 4 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only."
+  },
+  "P242-02": {
+    "state": "Study",
+    "path": "cad/ga/WheelEnds.step",
+    "note": "WESeatL Partial left trailing arm. Bearing seat and caliper ears only. Arm box, pivot and installed angle unresolved. Static image reference only."
+  },
+  "P242-05": {
+    "state": "Study",
+    "path": "cad/ga/WheelEnds.step",
+    "note": "WESeatR Partial right trailing arm. Bearing seat and caliper ears only. Arm box, pivot and installed angle unresolved. Static image reference only."
+  },
+  "P242-31": {
+    "state": "Study",
+    "path": "cad/ga/WheelEnds.step",
+    "note": "WEPlateL WEPlateR Drawn rear bearing retainers. Image-scaled aperture and four-hole pattern. Static image reference only."
+  },
+  "P242-34": {
+    "state": "Study",
+    "path": "cad/ga/WheelEnds.step",
+    "note": "WEFix1L WEFix1R WEFix2L WEFix2R WEFix3L WEFix3R WEFix4L WEFix4R M8 x 15 retainer screws with 1.25 pitch. Suffix selection provisional. Static image reference only."
+  },
+  "P242-38": {
+    "state": "Study",
+    "path": "cad/ga/WheelEnds.step",
+    "note": "WERing1L WERing1R WERing2L WERing2R WERing3L WERing3R WERing4L WERing4R B8 split lock rings in nominal compressed position. Section and suffix provisional. Static image reference only."
   }
 }

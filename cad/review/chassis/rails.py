@@ -1,7 +1,7 @@
 """Rear box and welded console pair. X aft, Y right, Z up."""
 from pans import *
 from fit_center import read
-def rail(forward_join=None):
+def rail(forward_join=None,return_web=False):
     # First section picks up the outside envelope of the revised center sill.
     join=80+math.sqrt(1760**2-1228**2)
     stations=[(join,614,731.75,1,133),(1360,614,731.75,1,133),(1382,604,721,11,146),
@@ -14,6 +14,16 @@ def rail(forward_join=None):
         # stations unchanged. Translate only the forward rise.
         stations=[(x+forward_join-join if i<5 else x,l,r,b,t)
                   for i,(x,l,r,b,t) in enumerate(stations)]
+    if return_web:
+        # Keep the sill low through the door post. The outer wall
+        # turns inward before the top rises under the wheelhouse.
+        stations=[(forward_join,614,714.75,.75,133.25),
+                  (1140,614,714.75,.75,133.25),
+                  (1160,598,695,6,133.25),
+                  (1228,528,612,46,133.25),
+                  (1240,520,608,55,146),
+                  (1308,500,608,108,271),
+                  (1320,500,608,111,275)]+stations[5:]
     def skin(inset):
         wires=[]
         for x,l,r,b,t in stations:
@@ -30,6 +40,13 @@ def rail(forward_join=None):
         outside.append((x,y,9,6,5,h,0))
     for side,plane,features in [(1,500,inside),(-1,608,outside)]:
         local=spun(moved(shape,-plane*Y),X,-90*side)
+        if return_web and side==-1:
+            # Press the outer web toward the box cavity at wheel height.
+            # Preserve the flange plane at the outer suspension console.
+            local=spun(moved(shape,-606.4*Y),X,-90)
+            local=emboss(local,features,1.6)
+            shape=moved(spun(local,X,90),606.4*Y)
+            continue
         local=emboss(local,[(x,side*y,r,h,d,l,side*a) for x,y,r,h,d,l,a in features],1.6)
         shape=moved(spun(local,X,90*side),plane*Y)
     # Two different aperture treatments seen on the inner web and underside.

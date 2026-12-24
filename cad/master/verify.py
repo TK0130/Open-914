@@ -393,6 +393,58 @@ assert len(mounted_keys)==705
 assert features(ga_folder/'MountedDrive.FCStd')=={k:'Part::Feature' for k in mounted_keys}
 reg_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Datums.step').read_bytes())
 assert reg_products==[b'Datums']+[(k+'  '+v[0]).encode() for k,v in reg.items()]
+# Cabin alternative. Each former penetration needs an actual replacement
+# pair. Missing parts and changing the original master cannot clear a pair.
+tub=read(ga_folder/'tub.json')
+tub_set=set(read(ga_folder/'tub-assembly.json'))
+transfers=read(ga_folder/'tub-placement.json')
+assert len(tub)==11 and len(tub_set)==813 and len(transfers)==62
+assert set(transfers)<=tub_set and set(tub)<=tub_set
+assert not (set(tub)&set(active))
+assert (mounted_keys-tub_set)=={'RegWall','RegRailL','RegRailR'}
+assert features(ga_folder/'Tub.FCStd')=={k:'Part::Feature' for k in tub}
+assert features(ga_folder/'CabinDrive.FCStd')=={k:'Part::Feature' for k in tub_set}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Tub.step').read_bytes())==[b'Tub']+[(k+'  '+v[0]).encode() for k,v in tub.items()]
+for k,delta in transfers.items():
+    assert delta[1:]==[0,0] and abs(delta[0]+(282 if k in ('C12','TubeSupport3') else 135))<.001
+late=read(ga_folder/'tub-datums.json')
+early=read(ga_folder/'datums-space.json')
+assert len(late['comparison'])==64 and set(late['comparison'])==set(early['chassis']['overlap_mm3'])|set(early['air_to_body']['overlap_mm3'])
+current=(set(active)-set(early['replaced'])-{k[3:] for k in tub})|tub_set
+assert not current.intersection(early['replaced']) and not current.intersection(k[3:] for k in tub)
+space=read(ga_folder/'tub-space.json')
+local=read(ga_folder/'tub-fit.json')
+assert space['occurrences']==len(current)==1511 and len(local)==24 and len(space['volume_mm3'])==342
+volume={**local,**space['volume_mm3']}
+assert max(volume.values())<=.001
+for a,b,method in late['comparison'].values():
+    assert a in current and b in current and method in ('solid common','separated bounds')
+    if method=='solid common':assert a+' '+b in volume or b+' '+a in volume
+assert len(late['contact'])==5 and all(v['edge']==v['wall'] for v in late['contact'])
+assert [m['lane'] for m in late['mounts']]==['LI','LO','RI','RO']
+for m,y in zip(late['mounts'],(-220,-455,220,455)):
+    assert m['beam_xy']==[[417,y],[447,y]] and m['tongue_xy']==[[825.5,y],[845.5,y]]
+    assert m['hinge_xz']==[860,17.6]
+for s in 'LR':
+    assert space['wheel_lateral_bound_mm']['RubberR'+s]==1 and space['wheel_lateral_bound_mm']['SportR'+s]==3.5
+    assert space['gaps_mm']['TubR06'+s+' RegSeat'+s]==0 and space['gaps_mm']['SeatShell'+s+' RegUpper']>38
+exchange_tunnel=read(ga_folder/'tub-exchange.json')['Tub-TubC03']
+assert exchange_tunnel['adaptive_delta_mm3']<.1 and exchange_tunnel['centroid_delta_mm']<.001
+assert exchange_tunnel['boundary_mm']<.001 and exchange_tunnel['edges']==[349,349]
+tjs=(root/'viewer/tub.js').read_text(encoding='utf8').splitlines()
+trows=json.loads(tjs[0].removeprefix('catalog.push(...').removesuffix(');'))
+tblobs=json.loads(tjs[1].removeprefix('chunks.push(...').removesuffix(');'))
+assert len(tblobs)==len(tub) and [o['key'] for o in trows]==list(tub)
+assert json.loads(tjs[2].split('cabinPose=')[1].split(',cabinKeys=')[0])==transfers
+assert set(json.loads(tjs[2].split('cabinKeys=new Set(')[1].split('),cabinOmit=')[0]))==tub_set
+for o,blob in zip(trows,tblobs):
+    k=o['key']
+    assert not o['base'] and o['category']=='image reference CAD'
+    assert [o[n] for n in ('name','row','color','offset','group')]==tub[k]
+    assert k in progress[o['row']]['note'] and 'cad/ga/Tub.step' in progress[o['row']]['note']
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==o['count']*6+o['faces']*(12 if o['wide'] else 6)
+    assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
 reg_pairs=read(ga_folder/'datums-fit.json')
 assert len(reg_pairs)==106 and all(0<=v<.001 for v in reg_pairs.values())
 reg_fit=read(ga_folder/'datums-space.json')
@@ -799,4 +851,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

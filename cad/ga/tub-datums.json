@@ -1,0 +1,471 @@
+{
+  "mounts": [
+    {
+      "lane": "LI",
+      "beam_xy": [
+        [
+          417.0,
+          -220.0
+        ],
+        [
+          447.0,
+          -220.0
+        ]
+      ],
+      "tongue_xy": [
+        [
+          825.5,
+          -220.0
+        ],
+        [
+          845.5,
+          -220.0
+        ]
+      ],
+      "hinge_xz": [
+        860.0,
+        17.6
+      ]
+    },
+    {
+      "lane": "LO",
+      "beam_xy": [
+        [
+          417.0,
+          -455.0
+        ],
+        [
+          447.0,
+          -455.0
+        ]
+      ],
+      "tongue_xy": [
+        [
+          825.5,
+          -455.0
+        ],
+        [
+          845.5,
+          -455.0
+        ]
+      ],
+      "hinge_xz": [
+        860.0,
+        17.6
+      ]
+    },
+    {
+      "lane": "RI",
+      "beam_xy": [
+        [
+          417.0,
+          220.0
+        ],
+        [
+          447.0,
+          220.0
+        ]
+      ],
+      "tongue_xy": [
+        [
+          825.5,
+          220.0
+        ],
+        [
+          845.5,
+          220.0
+        ]
+      ],
+      "hinge_xz": [
+        860.0,
+        17.6
+      ]
+    },
+    {
+      "lane": "RO",
+      "beam_xy": [
+        [
+          417.0,
+          455.0
+        ],
+        [
+          447.0,
+          455.0
+        ]
+      ],
+      "tongue_xy": [
+        [
+          825.5,
+          455.0
+        ],
+        [
+          845.5,
+          455.0
+        ]
+      ],
+      "hinge_xz": [
+        860.0,
+        17.6
+      ]
+    }
+  ],
+  "contact": [
+    {
+      "key": "TubC02",
+      "y": 0,
+      "z": -0.5,
+      "edge": 1079.8,
+      "wall": 1079.8
+    },
+    {
+      "key": "TubC02",
+      "y": 100,
+      "z": -0.5,
+      "edge": 1068.26957,
+      "wall": 1068.26957
+    },
+    {
+      "key": "TubC03",
+      "y": 0,
+      "z": 86.6,
+      "edge": 1069.8,
+      "wall": 1069.8
+    },
+    {
+      "key": "TubC03",
+      "y": 50,
+      "z": 86.6,
+      "edge": 1069.8,
+      "wall": 1069.8
+    },
+    {
+      "key": "TubC03",
+      "y": 114,
+      "z": 0.6,
+      "edge": 1058.8,
+      "wall": 1058.8
+    }
+  ],
+  "comparison": {
+    "RegWall C02": [
+      "TubC05",
+      "TubC02",
+      "solid common"
+    ],
+    "RegWall C03": [
+      "TubC05",
+      "TubC03",
+      "solid common"
+    ],
+    "RegWall C13LI": [
+      "TubC05",
+      "C13LI",
+      "separated bounds"
+    ],
+    "RegWall C14LI": [
+      "TubC05",
+      "C14LI",
+      "separated bounds"
+    ],
+    "RegWall C14LO": [
+      "TubC05",
+      "C14LO",
+      "separated bounds"
+    ],
+    "RegWall C13RI": [
+      "TubC05",
+      "C13RI",
+      "separated bounds"
+    ],
+    "RegWall C14RI": [
+      "TubC05",
+      "C14RI",
+      "separated bounds"
+    ],
+    "RegWall C14RO": [
+      "TubC05",
+      "C14RO",
+      "separated bounds"
+    ],
+    "RegWall SeatShellL": [
+      "TubC05",
+      "SeatShellL",
+      "solid common"
+    ],
+    "RegWall SeatBaseFoamL": [
+      "TubC05",
+      "SeatBaseFoamL",
+      "separated bounds"
+    ],
+    "RegWall SeatBaseL": [
+      "TubC05",
+      "SeatBaseL",
+      "separated bounds"
+    ],
+    "RegWall SeatBackFoamL": [
+      "TubC05",
+      "SeatBackFoamL",
+      "solid common"
+    ],
+    "RegWall SeatBackL": [
+      "TubC05",
+      "SeatBackL",
+      "solid common"
+    ],
+    "RegWall SeatWingAFoamL": [
+      "TubC05",
+      "SeatWingAFoamL",
+      "solid common"
+    ],
+    "RegWall SeatWingAL": [
+      "TubC05",
+      "SeatWingAL",
+      "solid common"
+    ],
+    "RegWall SeatWingBFoamL": [
+      "TubC05",
+      "SeatWingBFoamL",
+      "solid common"
+    ],
+    "RegWall SeatWingBL": [
+      "TubC05",
+      "SeatWingBL",
+      "solid common"
+    ],
+    "RegWall SeatShellR": [
+      "TubC05",
+      "SeatShellR",
+      "solid common"
+    ],
+    "RegWall SeatBaseFoamR": [
+      "TubC05",
+      "SeatBaseFoamR",
+      "separated bounds"
+    ],
+    "RegWall SeatBaseR": [
+      "TubC05",
+      "SeatBaseR",
+      "separated bounds"
+    ],
+    "RegWall SeatBackFoamR": [
+      "TubC05",
+      "SeatBackFoamR",
+      "solid common"
+    ],
+    "RegWall SeatBackR": [
+      "TubC05",
+      "SeatBackR",
+      "solid common"
+    ],
+    "RegWall SeatWingAFoamR": [
+      "TubC05",
+      "SeatWingAFoamR",
+      "solid common"
+    ],
+    "RegWall SeatWingAR": [
+      "TubC05",
+      "SeatWingAR",
+      "solid common"
+    ],
+    "RegWall SeatWingBFoamR": [
+      "TubC05",
+      "SeatWingBFoamR",
+      "solid common"
+    ],
+    "RegWall SeatWingBR": [
+      "TubC05",
+      "SeatWingBR",
+      "solid common"
+    ],
+    "RegWall ClutchTube": [
+      "TubC05",
+      "TubClutchTube",
+      "solid common"
+    ],
+    "RegWall ThrottleTube": [
+      "TubC05",
+      "TubThrottleTube",
+      "solid common"
+    ],
+    "RegWall SelectorRod": [
+      "TubC05",
+      "SelectorRod",
+      "solid common"
+    ],
+    "RegRailL C02": [
+      "TubR06L",
+      "TubC02",
+      "separated bounds"
+    ],
+    "RegRailL C06L": [
+      "TubR06L",
+      "TubC06L",
+      "solid common"
+    ],
+    "RegRailL C07L": [
+      "TubR06L",
+      "C07L",
+      "solid common"
+    ],
+    "RegRailL C10L": [
+      "TubR06L",
+      "C10L",
+      "solid common"
+    ],
+    "RegRailL U11L": [
+      "TubR06L",
+      "U11L",
+      "solid common"
+    ],
+    "RegRailL E04L": [
+      "TubR06L",
+      "E04L",
+      "solid common"
+    ],
+    "RegRailL G36L": [
+      "TubR06L",
+      "G36L",
+      "solid common"
+    ],
+    "RegRailL SportRL": [
+      "TubR06L",
+      "SportRL",
+      "solid common"
+    ],
+    "RegRailL RubberRL": [
+      "TubR06L",
+      "RubberRL",
+      "solid common"
+    ],
+    "RegRailR C02": [
+      "TubR06R",
+      "TubC02",
+      "separated bounds"
+    ],
+    "RegRailR C06R": [
+      "TubR06R",
+      "TubC06R",
+      "solid common"
+    ],
+    "RegRailR C07R": [
+      "TubR06R",
+      "C07R",
+      "solid common"
+    ],
+    "RegRailR C10R": [
+      "TubR06R",
+      "C10R",
+      "solid common"
+    ],
+    "RegRailR U11R": [
+      "TubR06R",
+      "U11R",
+      "solid common"
+    ],
+    "RegRailR E04R": [
+      "TubR06R",
+      "E04R",
+      "solid common"
+    ],
+    "RegRailR G36R": [
+      "TubR06R",
+      "G36R",
+      "solid common"
+    ],
+    "RegRailR SportRR": [
+      "TubR06R",
+      "SportRR",
+      "solid common"
+    ],
+    "RegRailR RubberRR": [
+      "TubR06R",
+      "RubberRR",
+      "solid common"
+    ],
+    "RegUpper SeatShellL": [
+      "RegUpper",
+      "SeatShellL",
+      "solid common"
+    ],
+    "RegUpper SeatBackFoamL": [
+      "RegUpper",
+      "SeatBackFoamL",
+      "solid common"
+    ],
+    "RegUpper SeatBackL": [
+      "RegUpper",
+      "SeatBackL",
+      "solid common"
+    ],
+    "RegUpper SeatWingAFoamL": [
+      "RegUpper",
+      "SeatWingAFoamL",
+      "solid common"
+    ],
+    "RegUpper SeatWingAL": [
+      "RegUpper",
+      "SeatWingAL",
+      "solid common"
+    ],
+    "RegUpper SeatWingBFoamL": [
+      "RegUpper",
+      "SeatWingBFoamL",
+      "solid common"
+    ],
+    "RegUpper SeatWingBL": [
+      "RegUpper",
+      "SeatWingBL",
+      "solid common"
+    ],
+    "RegUpper SeatShellR": [
+      "RegUpper",
+      "SeatShellR",
+      "solid common"
+    ],
+    "RegUpper SeatBackFoamR": [
+      "RegUpper",
+      "SeatBackFoamR",
+      "solid common"
+    ],
+    "RegUpper SeatBackR": [
+      "RegUpper",
+      "SeatBackR",
+      "solid common"
+    ],
+    "RegUpper SeatWingAFoamR": [
+      "RegUpper",
+      "SeatWingAFoamR",
+      "solid common"
+    ],
+    "RegUpper SeatWingAR": [
+      "RegUpper",
+      "SeatWingAR",
+      "solid common"
+    ],
+    "RegUpper SeatWingBFoamR": [
+      "RegUpper",
+      "SeatWingBFoamR",
+      "solid common"
+    ],
+    "RegUpper SeatWingBR": [
+      "RegUpper",
+      "SeatWingBR",
+      "solid common"
+    ],
+    "GAAirInlet C03": [
+      "GAAirInlet",
+      "TubC03",
+      "separated bounds"
+    ],
+    "GAAirInlet C12": [
+      "GAAirInlet",
+      "C12",
+      "separated bounds"
+    ],
+    "GAAirOutlet C03": [
+      "GAAirOutlet",
+      "TubC03",
+      "separated bounds"
+    ]
+  }
+}

@@ -30,6 +30,12 @@ def publish(title):
                          size=span.round(1).tolist(),lo=low.tolist(),span=span.tolist(),faces=len(f),count=len(v),wide=wide))
     def compact(v):return json.dumps(v,separators=(',',':'))
     script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
+    if title=='tub':
+        def read(name):return json.loads((here/(name+'.json')).read_text())
+        assembly=read('tub-assembly')
+        pose=read('tub-placement')
+        omit=read('datums-space')['replaced']+[k[3:] for k in data]
+        script+='const cabinPose='+compact(pose)+',cabinKeys=new Set('+compact(assembly)+'),cabinOmit=new Set('+compact(omit)+');\n'
     if title=='transmission':
         contact=json.loads((here/'transmission-contact.json').read_text())
         script+='const forkContact='+compact(contact)+';\n'
@@ -45,3 +51,4 @@ if __name__=='__main__':
     publish('carrier')
     publish('transmission')
     publish('datums')
+    publish('tub')

@@ -662,27 +662,27 @@
   "P350-23": {
     "state": "Study",
     "path": "cad/fitments/Bucket.step",
-    "note": "Continuous fiberglass shell, five foam pieces and five cover panels. Scan-based trim and inferred shell. Seat rails and warning contact omitted."
+    "note": "Continuous fiberglass shell, five foam pieces and five cover panels. Scan-based trim and inferred shell. Seat rails and warning contact omitted. SeatShellL / SeatBackFoamL / SeatBackL / SeatWingAFoamL / SeatWingAL / SeatWingBFoamL / SeatWingBL / SeatHeadFoamL / SeatHeadL repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P351-34": {
     "state": "Study",
     "path": "cad/fitments/Bucket.step",
-    "note": "Eleven-piece passenger seat based on the driver study. Confirm trim, dimensions and application."
+    "note": "Eleven-piece passenger seat based on the driver study. Confirm trim, dimensions and application. SeatShellR / SeatBackFoamR / SeatBackR / SeatWingAFoamR / SeatWingAR / SeatWingBFoamR / SeatWingBR / SeatHeadFoamR / SeatHeadR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P352-47": {
     "state": "Study",
     "path": "cad/fitments/Bucket.step",
-    "note": "Removable seat cushion with separate foam and wrapped upholstery. Warning contact omitted."
+    "note": "Removable seat cushion with separate foam and wrapped upholstery. Warning contact omitted. SeatBaseFoamL / SeatBaseL / SeatBaseFoamR / SeatBaseR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P353-61": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "OuterSliderL / InnerSliderR. Upper seat rail, outer runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "OuterSliderL / InnerSliderR. Upper seat rail, outer runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. OuterSliderL / InnerSliderR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P353-62": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "InnerSliderL / OuterSliderR. Upper seat rail, inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "InnerSliderL / OuterSliderR. Upper seat rail, inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. InnerSliderL / OuterSliderR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P364-63": {
     "state": "Study",
@@ -1172,7 +1172,7 @@
   "P291-14": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "ClutchTube / ThrottleTube / TubeSupport1 / TubeSupport2 / TubeSupport3 / C03 / ShiftDoubler. Clutch cable conduit in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "ClutchTube / ThrottleTube / TubeSupport1 / TubeSupport2 / TubeSupport3 / C03 / ShiftDoubler. Clutch cable conduit in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. TubC03 / TubClutchTube / TubThrottleTube in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. TubeSupport3 repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P329-19": {
     "state": "Study",
@@ -1207,32 +1207,32 @@
   "P354-14": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "InnerLowerL / OuterLowerL / SeatTie1L / SeatTie2L. Tilt frame inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "InnerLowerL / OuterLowerL / SeatTie1L / SeatTie2L. Tilt frame inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. InnerLowerL / OuterLowerL / SeatTie1L / SeatTie2L repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P354-24": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "InnerLowerR / OuterLowerR / SeatTie1R / SeatTie2R. Tilt frame inner runner R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "InnerLowerR / OuterLowerR / SeatTie1R / SeatTie2R. Tilt frame inner runner R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. InnerLowerR / OuterLowerR / SeatTie1R / SeatTie2R repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P354-35": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "HeightSectorL / HeightSectorR. Notched seat height sector L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "HeightSectorL / HeightSectorR. Notched seat height sector L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. HeightSectorL / HeightSectorR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P355-46": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "SeatLatchL. Seat adjuster actuating shaft L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "SeatLatchL. Seat adjuster actuating shaft L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. SeatLatchL repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P355-51": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "SeatLatchR. Seat adjuster actuating shaft R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "SeatLatchR. Seat adjuster actuating shaft R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. SeatLatchR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P355-56": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "SeatGripL / SeatGripR. Seat adjuster grip L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "SeatGripL / SeatGripR. Seat adjuster grip L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. SeatGripL / SeatGripR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P180-36": {
     "state": "Study",
@@ -2042,7 +2042,7 @@
   "P297-53": {
     "state": "Study",
     "path": "cad/center.step",
-    "note": "MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial. RegWall. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+    "note": "MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial. RegWall. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC05 in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey."
   },
   "P132-06": {
     "state": "Study",
@@ -2172,16 +2172,31 @@
   "P294-03": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "C06L Inner longitudinal L · PP352L / cabin section | R06L Rising box section L · 801-10/1 rear continuation / PP351 | R10L Engine sealing shelf L · RD PP319L shape, PET side precedence RegRailL. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+    "note": "C06L Inner longitudinal L · PP352L / cabin section | R06L Rising box section L · 801-10/1 rear continuation / PP351 | R10L Engine sealing shelf L · RD PP319L shape, PET side precedence RegRailL. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06L / TubR06L in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey."
   },
   "P294-11": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey."
   },
   "P297-45": {
     "state": "Study",
     "path": "cad/chassis.step",
     "note": "R01 Upper cabin back panel · 801-15/10 | U09 Rear window inner panel · 801-15/10, upper continuation | U10 Rear window seat and return · 801-15/10, folded aperture edge RegUpper. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P291-03": {
+    "state": "Study",
+    "path": "cad/center.step",
+    "note": "C01 Front cabin pan · PP344 | C02 Rear cabin pan · PP345 TubC01 / TubC02 in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey."
+  },
+  "P291-16": {
+    "state": "Study",
+    "path": "cad/center.step",
+    "note": "C04 Seat crossmember · PP355 TubC04 in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey."
+  },
+  "P291-61": {
+    "state": "Study",
+    "path": "cad/center.step",
+    "note": "C12 Rear tunnel access lid · PET 801-05 rear C12 repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   }
 }

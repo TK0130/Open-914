@@ -11,6 +11,7 @@ viewer/cooling.js binary
 viewer/carrier.js binary
 viewer/transmission.js binary
 viewer/datums.js binary
+viewer/tub.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary

@@ -6,7 +6,7 @@
 
 [![GA engine, crank group, case section and both faces of the cylinder head](review.png)](https://tk0130.github.io/Open-914/#engine)
 
-[Review the 705-part mounted drivetrain](#mounting-datums) for the current registration study.
+[Review the cabin and mounted drivetrain](#cabin-registration) or [compare the previous mounting study](#mounting-datums).
 
 ## Inspect the assembly
 
@@ -130,6 +130,35 @@ The [master comparison](cooling-space.json) tested 96 candidate pairs after boun
 The [internal comparison](cooling-fit.json) found no shared solid volume above 0.001 mm³ in 137 candidate pairs. The export reopens all 56 solids. The [independent STEP audit](cooling-exchange.json) checks four parts that exceeded the first volume comparison, using trimmed-edge sampling and adaptive integration. These checks cover reproduction and a single static pose. They cannot validate factory tolerances, fan balance, running clearance, cooling performance or mounting fit.
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
+
+## Cabin registration
+
+[813-part assembly](https://tk0130.github.io/Open-914/#tubfit) · [Complete comparison car](https://tk0130.github.io/Open-914/#tubcar) · [FreeCAD assembly](CabinDrive.FCStd) · [11 revised parts in STEP](Tub.step) · [FreeCAD parts](Tub.FCStd) · [Previous interference view](https://tk0130.github.io/Open-914/#datumwall)
+
+**Image reference CAD.** This alternative keeps the GA, gearbox, carrier pockets, rear hangers, wheel centers and consoles at their [revised coordinates](#mounting-datums). All 64 previously reported intersections clear at this one static setting. The axle-to-body relationship, seat position and shape of the longitudinal returns still need a survey of a 1974 shell. The baseline car stays available in [Service](https://tk0130.github.io/Open-914/#service).
+
+[![Cabin and GA drivetrain with rail stations and the two seat support assemblies](tub.png)](https://tk0130.github.io/Open-914/#tubfit)
+
+### What constrains the fit
+
+X increases aft, Y to the passenger side, Z up. All distances are in mm. The flat pan top is Z 0. The front and rear axles remain at X −510 and 1940. The [1974 dimensions sheet](https://p914.org/p914_dim_74.htm) supports the 2450 wheelbase. Its 405–560 seat indication does not locate hinge bolts or establish the runner stroke.
+
+| Interface | Evidence and construction | What is still assumed |
+|---|---|---|
+| [Floor and beam](https://tk0130.github.io/Open-914/#tubpan) | The [factory underbody checks](../README.md) retain a 1228 inner span. The 1184 and 1272 locating spans and 1760 diagonal imply a 1260.80 projected separation for level, centered recesses. [PP344](https://www.restoration-design.com/store/product/PP344), [PP345](https://www.restoration-design.com/store/product/PP345) and the [floor installation](https://restoration-design.com/blog/how-to-914-complete-floor-pan-installation/) inform ledges, rib fields, access rings and reinforcement lanes. | That projection cannot establish absolute floor ends. The former rear cut at 1340.8 ran through the new wall. Hold the pedal notch at the front, set the repair split to X 415 and re-space the pressings around the new beam and risers. The new straight rear edge is at 1058.8. Do not transfer this cut to a car. |
+| [Seat frame](https://tk0130.github.io/Open-914/#tubseat) | The [installation sequence](https://restoration-design.com/blog/how-to-914-seat-frame-install/) locates the risers from the hinged frame squared to the beam. The [rail photograph and PET 808-00](../controls/README.md) and [support parts](../detail.md) guide the nested channels, leaves and reinforcements. | Move both complete seats, frames, hinges and floor reinforcements forward 135 as one trial group. This leaves room for the bare wall while keeping the forward edge of the offset beam bridge behind the fixed shifter housing. The bridge starts at 401 and the housing ends at 398. The frame position is a packaging choice. Check upholstery, back pad, full adjustment and pedal reach separately. |
+| [Firewall and tunnel](https://tk0130.github.io/Open-914/#tubports) | The [factory heating view, p. 108](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=108) supplies the approximate wall station and rake. Compare the [1973–76 outer wall](https://www.restoration-design.com/store/product/PP326) with the [early pressing](https://www.restoration-design.com/store/product/PP326A) used in the preceding study. The [tunnel photos](../controls/README.md) inform the conduit arrangement. | The exact two-stage draw and late port pattern remain uncertain. Trim the pan and tunnel to the inside of the pressing. Retain the front cover, three gearshift holes and existing selector. Move the rear inspection cover and last cable stay forward 282. Shorten the conduits and pierce the sheet on the three existing axes. The resulting 1 radial allowance around each conduit and 2.5 around the selector exclude boots and bushings. The inner firewall, seam sealer and weld flanges remain incomplete. |
+| [Longitudinal members](https://tk0130.github.io/Open-914/#tubsides) | [PP352L](https://www.restoration-design.com/store/product/PP352L), [PP351](https://www.restoration-design.com/store/product/PP351), [PP331](https://www.restoration-design.com/store/product/PP331) and [repair photographs](https://zyyz.com/motorsport/project_914_03_02.htm) show the sill, stepped rail and separate consoles. | The inner section ends at 1100. The transition turns inboard below the door post and reaches the pocket plane by 1320. The passenger oval moves ahead of the beam foot. Recessing the ribs into the wheel-side web keeps the outer land at Y ±608. Confirm rib direction, web depth, heater passages, jack reinforcement and structural continuity physically. |
+
+### Verification and limits
+
+* [Mounting checks](tub-datums.json) intersect the cylindrical axes of all four tracks at Y ±220 and ±455. The front holes at X 417 and 447 and rear holes at 825.5 and 845.5 coincide with the beam and moving leaves. All four hinge axes are at X 860, Z 17.6. Five line probes meet the wall, including X 1079.8 at the pan center and 1069.8 at the tunnel crown.
+* [Clearances](tub-space.json) include 38.96 from each fiberglass shell to the upper sheet, 48.80 to the lower sheet and 204.24 from the inlet to the tunnel. The model retains small gaps at the seat interfaces, including 1.64 from shell to inner slider and 0.20 from beam to outer lower runner. Fasteners, shims and load-bearing contact need inspection.
+* **Rear tire margin is only 1.0 mm.** The rim has 3.5 mm. These are lateral envelope separations across X 1500–2400 in the static model. Tire flex, suspension motion and body tolerances could consume them. No road clearance or structural safety is established.
+* The [previous 64 contacts](datums-space.json) each have a [replacement pair](tub-datums.json). Fifteen have disjoint exact bounds and 49 pass a solid intersection check. The [11 revised solids](tub-fit.json) pass 24 internal candidate pairs. Another 342 candidate pairs involving the changes or [62 moved occurrences](tub-placement.json) pass at 0.001 mm³. The comparison uses 1511 occurrences, excludes superseded geometry and skips unchanged pairs within the rigid seat group. It does not certify the whole car.
+* The [813-part assembly](tub-assembly.json) was reopened and checked by name, solid count, volume and centroid. All 11 STEP parts reopened as valid solids. Standard quadrature flagged the tunnel at the compound trim. [Bidirectional edge sampling and adaptive integration](tub-exchange.json) compare 349 edges per solid and give differences below 0.001 mm³ and 0.000001 mm in centroid. These comparisons test the file exchange only.
+
+**Most useful measurements** are the rear axle center to the firewall foot, the height and X of the four seat pivots, the front frame hole positions and a transverse section through each rear tire and rail. Please [report the year, side, seat setting and measurement method](https://github.com/TK0130/Open-914/issues/new). Exhaust and external shift linkage remain on hold.
 
 ## Mounting datums
 
@@ -304,6 +333,13 @@ python cad/ga/transmission_plate.py
 & $fc cad/ga/datums_check.py
 & $fc cad/ga/datum_sections.py
 python cad/ga/datums_plate.py
+& $fc cad/ga/tub.py
+python cad/fitments/exchange.py Tub
+& $fc cad/ga/tub_assembly.py
+& $fc cad/ga/tub_check.py
+& $fc cad/ga/tub_datums.py
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAtub GApans GAhinges GAports
+python cad/ga/tub_plate.py
 python cad/ga/cooler_web.py
 # After tessellating the master, render the inspection plates.
 blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface GAair GAfanSplit GAimpeller GAairFlaps GAstat GAtins GAcarrier GAend GAendOpen GAplatePair GAmount GAwall GAtransmount GAtransfork GAtranscore GAtransend GAtranssplit GAregister GAregisterBar GAregisterPad GAregisterBay

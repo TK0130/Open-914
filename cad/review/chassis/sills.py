@@ -15,10 +15,10 @@ def closure():
         flange=flange.cut(box(-60,y-5,-28,120,11,32))
         s=s.fuse(flange)
     return s
-def inner(left):
+def inner(left,front_port=-838):
     s=strip([V(-1275,y,z) for y,z in [(-74.5,-17),(-74.5,-111),(-62,-117),(44,-117),(56.5,-109),(56.5,-17)]],1390*X,1.5,4.8)
     # Opposite repair panels have different port stations.
-    for x,w in ([(-1090,72),(-223,58)] if left else [(-838,68),(-71,54)]):
+    for x,w in ([(-1090,72),(-223,58)] if left else [(front_port,68),(-71,54)]):
         collar=slab(w+29,73,29,-123,6, x,-5)
         collar=edge_round(collar,4,lambda e:e.BoundBox.ZMax< -122.99)
         s=s.fuse(collar).cut(slab(w+26,70,27.5,-121.5,10,x,-5))

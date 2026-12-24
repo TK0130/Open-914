@@ -66,6 +66,10 @@ const support=o=>o.key.startsWith('Mount')&&o.evidence==='cad/ga/README.md';
 const carrierViews=['carrier','isolators','bar','outermount','lowerwall','mountfit','wallfit'];
 const rearMount=o=>['Transmission mounts','Gearbox fork','Rear floor support'].includes(o.group);
 const rearMountViews=['transmount','transend','transcore','fork','tailfit','tailfloor'];
+const tubViews=['tubfit','tubcar','tubpan','tubseat','tubports','tubsides','tubparts'];
+const tubStudy=o=>o.group.startsWith('Cabin fit ');
+const tubBody=o=>tubStudy(o)||['RegUpper','C11','C12','C07L','C07R','C10L','C10R'].includes(o.key);
+const tubFit=o=>cabinKeys.has(o.key);
 const datumViews=['mounted','datums','mountcompare','casepads','datumbody','datumwall'];
 const registered=o=>o.group.startsWith('Registered ');
 const mounted=o=>registered(o)||rearMount(o)||airPart(o)||['R02','R05'].includes(o.key)||
@@ -131,6 +135,13 @@ const views={
  crank:['Crank and pistons',gaMoving,'71 mm stroke, 131 mm rods and 24 mm pins. Move Crank to inspect the slider-crank motion. No continuous clearance or timing validation.'],
  piston:['Piston and barrel',o=>o.key==='GABarrelAR'||o.group==='GA piston group'&&o.key.endsWith('RF'),'94 mm cylinder and dished piston. Use Explode to see the pin, ring lands and rod shells.'],
  oil:['Oil service parts',oilPart,'Pump, filter, strainer, sender and both pressure valves. Static layout with the case hidden. Oil galleries and pickup are incomplete.'],
+ tubfit:['Cabin and mounted drivetrain',tubFit,'813 parts in FreeCAD. Both seat frames move forward 135 mm with their hinges. The STEP file contains the 11 revised parts. Static study only.'],
+ tubcar:['Cabin trial in complete car',o=>tubFit(o)||(o.base&&!cabinOmit.has(o.key)),'Revised cabin and drivetrain in the retained body. The comparison car includes surrounding parts outside the study downloads.'],
+ tubpan:['Floor and seat supports',o=>tubBody(o)||o.group==='Seat runners'||/^C1[3-7][LR][IO]$/.test(o.key),'Inspect the pressed floor, four hinge stacks, returned runners and bridge over the tunnel. The front pedal area stays fixed.'],
+ tubseat:['Driver seat to firewall',o=>tubFit(o)&&((['Seats','Seat runners'].includes(o.group)&&o.key.endsWith('L'))||/^C1[3-7]L[IO]$/.test(o.key)||['TubC01','TubC02','TubC04','TubC05','RegUpper','GAAirInlet','GAAirOutlet'].includes(o.key)),'Side view at one rail setting. The shoulder clearance to the bare wall excludes trim and does not establish adjustment travel.'],
+ tubports:['Tunnel and firewall ports',o=>['TubC03','TubC05','TubClutchTube','TubThrottleTube','TubeSupport1','TubeSupport2','TubeSupport3','C11','C12','SelectorRod','ShiftHousing'].includes(o.key),'The pressed return meets the tunnel end and pan. The three ports follow existing centerlines. The actual bushings, boots and linkage need measurement.'],
+ tubsides:['Longitudinals and rear wheels',o=>/^(Tub[CR]06|C07|C08|C09|C10|R07|R08|RegSeat|RubberR|SportR)[LR]$/.test(o.key),'The rise moves inboard below the door post. Check the recessed web at the rear tire. The 1 mm lateral margin at rest needs physical verification.'],
+ tubparts:['Revised cabin parts',tubStudy,'The 11 STEP solids. Compare the formed tunnel end and the firewall pocket with the rear floor.'],
  mounted:['Mounted drivetrain study',mounted,'Axle-aligned trial with revised carrier pockets and both rear hangers. The cabin still conflicts. FreeCAD includes 705 parts. STEP includes the 43 revised parts.'],
  datums:['Revised mounting parts',registered,'The new rail rise and raked firewall are estimates. The carrier moves forward 123 mm while the engine stays on the axle datum.'],
  mountcompare:['Carrier position comparison',o=>o.group==='Registered carrier'||o.group==='Registered crankcase'||['GAFilterCan','GAFilterHead','GAAirOutlet'].includes(o.key),'Start at the revised position. Slide the carrier back to the old station to see the plate offset. This changes location only.'],
@@ -275,7 +286,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -458,6 +469,7 @@ function draw(at=null){
   const moving=G.value==='mountcompare'?o.group==='Registered carrier':movingUnit(o)||o.key==='ForkCover';
   o.shift=[moving?mm:0,0,0];
  }else o.shift=shift.map(x=>x*(active.length>1?+$('range').value/100:0));
+ if(tubViews.includes(G.value)&&cabinPose[o.key])o.shift[0]+=cabinPose[o.key][0];
  const [co,si,dy,dz]=o.joint;
  for(let i=0;i<3;i++){
  const u=rot[i],v=rot[i+3],w=rot[i+6],y=v*co+w*si,z=w*co-v*si;
@@ -504,6 +516,7 @@ function draw(at=null){
 
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
+ if(tubStudy(o))return 'tubparts';
  if(registered(o))return 'datums';
  if(rearMount(o))return 'transmount';
  if(support(o))return o.key==='MountWall'?'lowerwall':'carrier';
@@ -531,10 +544,10 @@ async function show(){
  clearHover();hitValid=false;
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
- const bench=G.value==='cooler',air=airViews.includes(G.value)||coolingGroups.includes(G.value),mount=carrierViews.includes(G.value),rear=rearMountViews.includes(G.value),datum=datumViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
- $('native').href=raw+(datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
- $('step').href=raw+(datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
- $('guide').href=base+(datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
+ const tub=tubViews.includes(G.value),bench=G.value==='cooler',air=airViews.includes(G.value)||coolingGroups.includes(G.value),mount=carrierViews.includes(G.value),rear=rearMountViews.includes(G.value),datum=datumViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
+ $('native').href=raw+(tub?'ga/CabinDrive.FCStd':datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
+ $('step').href=raw+(tub?'ga/Tub.step':datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
+ $('guide').href=base+(tub?'/cad/ga/README.md#cabin-registration':datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
  active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
  $('report').href=gh+'/issues/new?'+new URLSearchParams({
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
@@ -576,6 +589,11 @@ function change(){
  if(G.value==='dashboard')pose(1.66,.24);
  else if(G.value==='instruments')pose(1.58,.05);
  else if(G.value==='dashpanel')pose(1.55,.03);
+ else if(G.value==='tubfit')pose(-.88,.68);
+ else if(G.value==='tubseat')pose(.015,.045);
+ else if(G.value==='tubports')pose(1.12,.49);
+ else if(G.value==='tubsides')pose(-.44,.79);
+ else if(G.value==='tubpan'||G.value==='tubparts')pose(-1.07,1.02);
  else if(G.value==='mounted')pose(-.52,-.94);
  else if(G.value==='datums'||G.value==='datumbody')pose(2.13,.76);
  else if(G.value==='mountcompare')pose(-2.77,-.48);

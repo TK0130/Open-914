@@ -118,3 +118,16 @@ shot('GAregisterBar',bridge+select('GA oil filter')+['GAAirOutlet','GAFanWheel',
 shot('GAregisterPad',['RegCaseR']+isolator,(-1,.54,-.25),1080,950,
      {k:[-83 if 'Bolt' in k else -37,0,0] for k in isolator})
 shot('GAregisterBay',list(reg)+list(rear),(.68,-.48,.75),1200,1080)
+
+# Reuse original meshes with the placements of the native cabin study.
+tub=json.loads(Path('cad/ga/tub.json').read_text())
+moved_seats=json.loads(Path('cad/ga/tub-placement.json').read_text())
+meta.update(tub)
+shell=list(tub)+['C11','C12','C07L','C07R','C10L','C10R','RegUpper']
+runners=[k for k in moved_seats if k.startswith('C1') or k.startswith(('Inner','Outer','Height','SeatTie','SeatLatch','SeatGrip'))]
+seats=[k for k in moved_seats if k.startswith('Seat')]
+shot('GAtub',shell+runners+seats+bridge+list(air)+gear+[k for k in engine if not k.startswith('GACase')],
+     (-.93,-.66,.83),2040,1260,moved_seats)
+shot('GApans',shell+runners+['ShiftHousing','GearLever','ShiftGaiter','ShiftKnob'],(-.56,-.35,1.12),1536,1050,moved_seats)
+shot('GAhinges',[k for k in runners if k.endswith('L') or k.endswith(('LI','LO'))]+['TubC04','TubC03','C12'],(.47,-.74,.66),1250,850,moved_seats)
+shot('GAports',['TubC05','TubClutchTube','TubThrottleTube','TubC03','C12','SelectorRod','TubeSupport3'],(.86,-.46,.53),1400,790,moved_seats)

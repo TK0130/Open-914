@@ -1,0 +1,123 @@
+{
+  "TubC01": [
+    "Front pan to seat beam",
+    "P291-03",
+    "#89a5b1",
+    [
+      -0.0,
+      -0.0,
+      -28.799999999999997
+    ],
+    "Cabin fit pan"
+  ],
+  "TubC02": [
+    "Rear pan to firewall foot",
+    "P291-03",
+    "#b6bfc1",
+    [
+      -0.0,
+      -0.0,
+      -28.799999999999997
+    ],
+    "Cabin fit pan"
+  ],
+  "TubC04": [
+    "Seat crossmember with offset saddle",
+    "P291-16",
+    "#89a5b1",
+    [
+      0.0,
+      0.0,
+      105.6
+    ],
+    "Cabin fit pan"
+  ],
+  "TubC03": [
+    "Short tunnel with rear inspection opening",
+    "P291-14",
+    "#546e78",
+    [
+      -0.0,
+      -0.0,
+      -118.0
+    ],
+    "Cabin fit tunnel"
+  ],
+  "TubClutchTube": [
+    "Clutch cable conduit in tunnel",
+    "P291-14",
+    "#b6bfc1",
+    [
+      -0.0,
+      -0.0,
+      -100.0
+    ],
+    "Cabin fit tunnel"
+  ],
+  "TubThrottleTube": [
+    "Throttle cable conduit in tunnel",
+    "P291-14",
+    "#b6bfc1",
+    [
+      -0.0,
+      -0.0,
+      -100.0
+    ],
+    "Cabin fit tunnel"
+  ],
+  "TubC05": [
+    "Stepped firewall with conduit and selector ports",
+    "P297-53",
+    "#89a5b1",
+    [
+      81.6,
+      0.0,
+      0.0
+    ],
+    "Cabin fit bulkhead"
+  ],
+  "TubC06L": [
+    "Inner longitudinal to return web L",
+    "P294-03",
+    "#89a5b1",
+    [
+      -0.0,
+      -50.4,
+      -0.0
+    ],
+    "Cabin fit side"
+  ],
+  "TubR06L": [
+    "Rear longitudinal with recessed wheel ribs L",
+    "P294-03",
+    "#89a5b1",
+    [
+      134.4,
+      0.0,
+      0.0
+    ],
+    "Cabin fit side"
+  ],
+  "TubC06R": [
+    "Inner longitudinal to return web R",
+    "P294-11",
+    "#89a5b1",
+    [
+      0.0,
+      50.4,
+      0.0
+    ],
+    "Cabin fit side"
+  ],
+  "TubR06R": [
+    "Rear longitudinal with recessed wheel ribs R",
+    "P294-11",
+    "#89a5b1",
+    [
+      134.4,
+      0.0,
+      0.0
+    ],
+    "Cabin fit side"
+  ]
+}

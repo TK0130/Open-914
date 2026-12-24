@@ -66,7 +66,9 @@ const support=o=>o.key.startsWith('Mount')&&o.evidence==='cad/ga/README.md';
 const carrierViews=['carrier','isolators','bar','outermount','lowerwall','mountfit','wallfit'];
 const rearMount=o=>['Transmission mounts','Gearbox fork','Rear floor support'].includes(o.group);
 const rearMountViews=['transmount','transend','transcore','fork','tailfit','tailfloor'];
-const wheelTest=()=>['wheelcheck','railcheck'].includes(G.value);
+const corrected=()=>['corrected','doorstations','consolefit','archfit','revisedwheel','newrail'].includes(G.value);
+const bodyTrial=o=>Object.hasOwn(bodyPose,o.key)||/^Fit[EUR]/.test(o.key);
+const wheelTest=()=>['wheelcheck','railcheck','revisedwheel','newrail'].includes(G.value);
 const strutPart=o=>o.group==='Rear spring'||o.group==='Rear damper mount';
 const strutViews=['strut','struthead','strutseat','strutbearing'];
 const tubViews=['tubfit','tubcar','tubpan','tubseat','tubports','tubsides','tubparts'];
@@ -132,6 +134,12 @@ function cabinPrints(){
 const movingUnit=o=>gaPart(o)||airPart(o)||gearbox(o)||o.group==='Clutch';
 const views={
  service:['Complete car',o=>o.base,'Hover for the Porsche part number. Select a window and choose Hide to inspect the interior.'],
+ corrected:['Body registration',bodyTrial,'1974 US exterior trial · 4095 mm over guards, 2450 mm wheelbase. Estimated 827 / 818 mm split. Includes the wheelhouses and consoles. STEP contains the new skins and hinge posts.'],
+ doorstations:['Door and pillar stations',o=>/^(FitU05|U11|E03|E04)[LR]$/.test(o.key),'Switch land to striker recess 1039 mm. Hinge holes 1503 mm across. Door station estimated from two side elevations. STEP contains the new skins and hinge posts.'],
+ revisedwheel:['Revised wheel clearance',o=>['SportRR','RubberRR','FitR06R','FitR07R','FitR08R','FitR12R','FitR13R','FitR14R','FitU14R','FitU15R'].includes(o.key),'Fixed hub and zero toe. Rail reading at X 1940, Z 400. No travel or loaded tire model. STEP contains the revised rear structure.'],
+ newrail:['Revised tire and rail',o=>['SportRR','RubberRR','FitR06R'].includes(o.key),'Tilt the wheel around the fixed hub. Section reading at X 1940, Z 400. STEP contains the revised rear structure.'],
+ consolefit:['Rear console placement',o=>/^FitR0[678]R$/.test(o.key),'Right side. Rail, pivot ear and three-boss plate. X 1540 is a packaging estimate. Factory jig coordinates remain open.'],
+ archfit:['Revised wheelhouse',o=>/^Fit(U1[45]|R1[234]|E02)R$/.test(o.key),'Right side. Explode to inspect the concentric bead, aperture, tower and both inner panels. STEP contains both crowns and cheeks.'],
  powertrain:['Engine to rear hubs',o=>gaPart(o)||drivePart(o),'GA 2.0 with clutch, transmission case and rear axles. Mounts, internal transmission gearing and accessories remain open.'],
  engine:['GA 2.0 engine',gaPart,'1974 US flat four. Explode to separate the heads, barrels and split case. Dimensions outside the documented interfaces are provisional.'],
  gacase:['Split crankcase',o=>o.group==='GA crankcase','Explode the two castings to see the bearing webs, cylinder registers and cam tunnel.'],
@@ -295,7 +303,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -427,7 +435,7 @@ function draw(at=null){
  let d=Math.min(2,window.devicePixelRatio||1),w=Math.floor(canvas.clientWidth*d),h=Math.floor(canvas.clientHeight*d);
  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
  if(wheelTest()&&!at){
-  const angle=+$('range').value,gap=rearRailGaps[angle];
+  const angle=+$('range').value,gap=(corrected()?fitRailGaps:rearRailGaps)[angle];
   $('trialReadout').textContent=(angle?'−':'')+angle+'′'+(gap===undefined?' · sample at 0, 10, 30, 50′':' · Rail '+(gap>0?'+':'')+gap.toFixed(2)+' mm');
  }
  if(trialView()&&!at){
@@ -489,6 +497,7 @@ function draw(at=null){
   const moving=G.value==='mountcompare'?o.group==='Registered carrier':movingUnit(o)||o.key==='ForkCover';
   o.shift=[moving?mm:0,0,0];
  }else o.shift=shift.map(x=>x*(active.length>1?+$('range').value/100:0));
+ if(corrected()&&bodyPose[o.key])o.shift[0]+=bodyPose[o.key];
  if(tubViews.includes(G.value)&&cabinPose[o.key])o.shift[0]+=cabinPose[o.key][0];
  const [co,si,dy,dz]=o.joint;
  for(let i=0;i<3;i++){
@@ -536,6 +545,7 @@ function draw(at=null){
 
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
+ if(/^Fit[EUR]/.test(o.key))return 'corrected';
  if(strutPart(o))return 'strut';
  if(tubStudy(o))return 'tubparts';
  if(registered(o))return 'datums';
@@ -566,9 +576,9 @@ async function show(){
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
  const spring=strutViews.includes(G.value),tub=tubViews.includes(G.value)||wheelTest(),bench=G.value==='cooler',air=airViews.includes(G.value)||coolingGroups.includes(G.value),mount=carrierViews.includes(G.value),rear=rearMountViews.includes(G.value),datum=datumViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
- $('native').href=raw+(wheelTest()?'ga/RearWheelCheck.FCStd':spring?'ga/Strut.FCStd':tub?'ga/CabinDrive.FCStd':datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
- $('step').href=raw+(wheelTest()?'fitments/Road.step':spring?'ga/Strut.step':tub?'ga/Tub.step':datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
- $('guide').href=base+(spring||wheelTest()?'/cad/ga/README.md#rear-wheel-validation':tub?'/cad/ga/README.md#cabin-registration':datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
+ $('native').href=raw+(corrected()?'ga/BodyFit.FCStd':wheelTest()?'ga/RearWheelCheck.FCStd':spring?'ga/Strut.FCStd':tub?'ga/CabinDrive.FCStd':datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
+ $('step').href=raw+(corrected()?(G.value==='archfit'?'ga/Arches.step':['corrected','doorstations'].includes(G.value)?'ga/Skins.step':'ga/Returns.step'):wheelTest()?'fitments/Road.step':spring?'ga/Strut.step':tub?'ga/Tub.step':datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
+ $('guide').href=base+(corrected()?'/cad/ga/README.md#body-registration':spring||wheelTest()?'/cad/ga/README.md#rear-wheel-validation':tub?'/cad/ga/README.md#cabin-registration':datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
  active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
  $('report').href=gh+'/issues/new?'+new URLSearchParams({
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
@@ -610,7 +620,11 @@ function change(){
  if(G.value==='dashboard')pose(1.66,.24);
  else if(G.value==='instruments')pose(1.58,.05);
  else if(G.value==='dashpanel')pose(1.55,.03);
- else if(wheelTest()){$('range').value=30;pose(G.value==='railcheck'?1.55:.52,.18)}
+ else if(wheelTest()){$('range').value=30;pose(['railcheck','newrail'].includes(G.value)?1.55:.52,.18)}
+ else if(G.value==='corrected')pose(0,.03);
+ else if(G.value==='doorstations')pose(-.4,.45);
+ else if(G.value==='consolefit')pose(-.69,-.46);
+ else if(G.value==='archfit')pose(.53,.34);
  else if(strutViews.includes(G.value))pose(-.63,G.value==='struthead'||G.value==='strutbearing'?.4:.12);
  else if(G.value==='tubfit')pose(-.88,.68);
  else if(G.value==='tubseat')pose(.015,.045);

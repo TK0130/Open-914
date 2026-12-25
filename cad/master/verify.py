@@ -732,13 +732,13 @@ for side,n in [('R',1),('L',-1)]:
 # Front seal runs and damper detail are separate from the installed master.
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
-for title in ['Gutter','Boge','HoodDetail']:
+for title in ['Gutter','Boge','HoodDetail','Release']:
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
-    assert len(detail)==(23 if title=='HoodDetail' else 16) and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
+    assert len(detail)==(23 if title=='HoodDetail' else 15 if title=='Release' else 16) and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
     assert max(read(ga_folder/(tag+'-fit.json')).values())<.001
     assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())==[title.encode()]+[(k+'  '+v[0]).encode() for k,v in detail.items()]
-    objects,chunks=[json.loads(line.split('push(...')[1][:-2]) for line in (root/'viewer'/(tag+'.js')).read_text().splitlines()]
+    objects,chunks=[json.loads(line.split('push(...')[1][:-2]) for line in (root/'viewer'/(tag+'.js')).read_text().splitlines()[:2]]
     assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
     for a,blob in zip(objects,chunks):
         assert a['number']==(kit_pet if title=='Boge' else trim_pet)[a['row']]['number']
@@ -746,7 +746,7 @@ for title in ['Gutter','Boge','HoodDetail']:
         assert [a[k] for k in ('name','row','color','offset','group')]==detail[a['key']]
         record=progress[a['row']]
         assert record['state']=='Study' and a['key'] in record['note']
-        if not a['key'].startswith('Trough') and a['row']!='P314-03':assert record['path']=='cad/ga/'+title+'.step'
+        if not a['key'].startswith(('Trough','AssistSeat')) and a['row']!='P314-03':assert record['path']=='cad/ga/'+title+'.step'
         raw=zlib.decompress(base64.b64decode(blob,validate=True))
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
@@ -797,6 +797,35 @@ for side in 'RL':
     native,step=foot['native_and_step_thread_z']
     assert len(native)==len(step)>30 and max(abs(a-b) for a,b in zip(native,step))<.002
     assert max(abs(a-b-1.5) for a,b in zip(step[1:],step))<.002
+
+release=read(ga_folder/'release.json')
+assert {v[1] for v in release.values()}=={'P314-36','P314-09','P315-07','P315-08','P297-05','P297-06'}
+assert progress['P298-50']['path']==progress['P315-08']['path'] and trim_pet['P298-50']['number']==trim_pet['P315-08']['number']
+checks=read(ga_folder/'release-contact.json')
+assert max(checks['tested_mm3'].values())<.001
+assert checks['gap_mm']['ReleaseCase F03']>150
+assert min(checks['gap_mm']['ReleaseTube '+k] for k in ['F05L','F06L','HingeArmL'])>4
+assert 1<checks['gap_mm']['ReleaseFork HoodCrosspin']<1.2
+ex=read(ga_folder/'release-exchange.json')
+for s in 'LR':
+    assert checks['gap_mm']['AssistSeat'+s+' F06'+s]==0
+    wire=ex['Release-AssistCoil'+s]
+    assert wire['boundary_mm']<.001 and wire['adaptive_delta_mm3']<.1 and wire['centroid_delta_mm']<.001
+    assert 30750<wire['volume_mm3']<30770
+motion=read(ga_folder/'hood-motion.json')
+line=(root/'viewer/release.js').read_text().splitlines()[2]
+assert json.loads(line.removeprefix('const hoodMotion=').removesuffix(';'))==motion
+moving=set(motion['moving'])
+fixed=set(motion['fixed'])
+assert len(moving)==16 and len(fixed)==17 and not moving&fixed
+assert set(features(ga_folder/'HoodMotion.FCStd'))==moving|fixed|{'HingePinR','HingePinL'}
+assert [p['angle'] for p in motion['poses']]==[0,2,5,10,15,20,30,40,50,*range(60,81,2)]
+for p in motion['poses']:
+    assert all(a in moving and b in fixed for a,b in (k.split() for k in p['tested_mm3']))
+    contacts={k for k,v in p['tested_mm3'].items() if v>.001}
+    expected={'HingeArmR U01','HingeArmL U01'} if p['angle']>=62 else set()
+    if p['angle']>=76:expected.add('FitE05 U01')
+    assert contacts==expected
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

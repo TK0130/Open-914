@@ -1,0 +1,167 @@
+{
+  "ReleaseCase": [
+    "Lower latch pressing with three mounting slots",
+    "P314-36",
+    "#c2a564",
+    [
+      -47.0,
+      -0.0,
+      -0.0
+    ],
+    "Lower hood lock"
+  ],
+  "ReleaseFork": [
+    "Rotary striker fork",
+    "P314-36",
+    "#b49a64",
+    [
+      13.0,
+      0.0,
+      0.0
+    ],
+    "Lower hood lock"
+  ],
+  "ReleaseLever": [
+    "Cable-operated detent lever",
+    "P314-36",
+    "#c2a564",
+    [
+      24.0,
+      0.0,
+      0.0
+    ],
+    "Lower hood lock"
+  ],
+  "ReleasePivot1": [
+    "Peened pivot 1",
+    "P314-36",
+    "#8a8881",
+    [
+      64.0,
+      0.0,
+      0.0
+    ],
+    "Lower hood lock"
+  ],
+  "ReleasePivot2": [
+    "Peened pivot 2",
+    "P314-36",
+    "#8a8881",
+    [
+      80.0,
+      0.0,
+      0.0
+    ],
+    "Lower hood lock"
+  ],
+  "ReleaseBridge": [
+    "Two-pivot retainer",
+    "P314-36",
+    "#c2a564",
+    [
+      46.0,
+      0.0,
+      0.0
+    ],
+    "Lower hood lock"
+  ],
+  "ReleaseClamp": [
+    "Release wire pinch bolt and trunnion",
+    "P314-36",
+    "#8a8881",
+    [
+      43.0,
+      0.0,
+      0.0
+    ],
+    "Lower hood lock"
+  ],
+  "ReleaseForkSpring": [
+    "Fork return coil",
+    "P314-36",
+    "#685c47",
+    [
+      33.0,
+      0.0,
+      0.0
+    ],
+    "Lower hood lock"
+  ],
+  "ReleaseLeverSpring": [
+    "Lever return coil",
+    "P314-36",
+    "#685c47",
+    [
+      33.0,
+      0.0,
+      0.0
+    ],
+    "Lower hood lock"
+  ],
+  "ReleaseTube": [
+    "Front release guide tube",
+    "P315-08",
+    "#e3dac1",
+    [
+      -0.0,
+      -65.0,
+      -0.0
+    ],
+    "Front release cable"
+  ],
+  "ReleaseWire": [
+    "Front release solid pull wire",
+    "P315-07",
+    "#8e9697",
+    [
+      0.0,
+      38.0,
+      0.0
+    ],
+    "Front release cable"
+  ],
+  "AssistSeatR": [
+    "Three-notch spring anchor on wheelhouse R",
+    "P297-06",
+    "#b4382c",
+    [
+      -0.0,
+      -0.0,
+      -47.0
+    ],
+    "Front hood assistance"
+  ],
+  "AssistCoilR": [
+    "Late hood tension spring with bent leads R",
+    "P314-09",
+    "#39383a",
+    [
+      -0.0,
+      -46.0,
+      -0.0
+    ],
+    "Front hood assistance"
+  ],
+  "AssistSeatL": [
+    "Three-notch spring anchor on wheelhouse L",
+    "P297-05",
+    "#b4382c",
+    [
+      -0.0,
+      -0.0,
+      -47.0
+    ],
+    "Front hood assistance"
+  ],
+  "AssistCoilL": [
+    "Late hood tension spring with bent leads L",
+    "P314-09",
+    "#39383a",
+    [
+      0.0,
+      46.0,
+      0.0
+    ],
+    "Front hood assistance"
+  ]
+}

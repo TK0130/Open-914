@@ -131,6 +131,40 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Lower hood lock
+
+[Lower latch](https://tk0130.github.io/Open-914/#lowerlock) · [Both halves](https://tk0130.github.io/Open-914/#lockpair) · [Release cable](https://tk0130.github.io/Open-914/#pullroute) · [Left spring](https://tk0130.github.io/Open-914/#springend) · [Spring pair](https://tk0130.github.io/Open-914/#hoodsprings)
+
+[Release.FCStd](Release.FCStd) and [Release.step](Release.step) contain 15 solids in the revised hood frame. These are image reference CAD. The [US PET, 803-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=313) establishes the service numbers and quantities. It supplies no production dimensions for these shapes. Purchased assemblies keep their parent number in the browser.
+
+| Component | Evidence and interpretation |
+|---|---|
+| Lower lock 914 511 052 10 | [Rix mechanism side](https://www.rixaircooled.com/store/p47/porsche-914-lower-front-trunk-latch.html) and [Sierra Madre pressed face](https://sierramadrecollection.com/products/porsche-used-lower-hood-latch-914-70-76-914-511-052-10used) show the offset channel, three pierced ears, throat, fork, two pivot heads, link, return springs and cable end. The PET M6 hardware gives a rough scale. A 6.9 mm trial slot width sets the other proportions. Plate thickness, pivot spacing and hidden cam faces need measurement. Return coils omit hook ends. The lever positions illustrate layout only. |
+| Wire 914 511 091 10 and tube 914 511 231 10 | [914Rubber](https://914rubber.com/front-trunk-pull-cable-and-guide-tube-kit) and [PMB](https://pmbperformance.com/products/front-trunk-pull-cable-and-guide-tube-kit-for-porsche-914-and-914-6-1970-76) identify the separate wire and guide. [Owner description](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/212091-front-tronk-cable.html) describes the clamp. The light-coloured guide in [1974 compartment photos](https://bringatrailer.com/listing/1974-porsche-914-2-0-40/) informs the left-side route. The continuous hollow tube and solid core use tangent bends. PET 801-15 and 803-00 list the same tube. There is one occurrence. Clip locations, firewall pass-through, handle attachment, diameters and cut lengths remain open. |
+| Two springs 914 511 163 10 | [914Rubber variant comparison](https://914rubber.com/late-hood-spring) distinguishes the longer late spring under the shared number. The 1974 photos show the dark coils and bent hook. The [1973 conversion photos](https://porsche914e.blogspot.com/2012/02/front-hood-gas-strut-installation.html) show the original notched support. Only the support informed this model. Its folded foot sits on F06. The middle notch and existing hinge eye locate the leads. Mirrored winding, 48 turns, 3.3 mm wire, 23 mm mean diameter, 4 mm pitch and notch spacing are trial values. No spring rate or retention load has been measured. |
+
+**Closed trial.** The [contact report](release-contact.json) compares the assembly against HoodFit and selected old front panels. The guide clears the left wheelhouse by 6.30 mm, the strut tower by 4.21 mm and the hinge arm by 14.73 mm in this closed pose. A 1.10 mm gap remains between the fork and striker. The body-side lock follows the revised striker, leaving **153.11 mm minimum distance to the old F03 front panel**. This shortest distance is neither a required fore-aft shift nor a target dimension. Locate the actual latch shelf, three screw centres and nose panel against the hinge pins before adding attachment hardware. Do not use this study to set a safety latch or fabricate a cable.
+
+[release.py](release.py) runs under FreeCAD Python. It constructs the coil in eight-turn sections and checks the total helical length analytically. Run `python cad/fitments/exchange.py Release` with OCP for the [independent spring integration](release-exchange.json), then [release_check.py](release_check.py) in FreeCAD. [Internal intersections](release-fit.json) are recorded separately from the body comparison.
+
+## Hood opening
+
+[Move the hood in the viewer](https://tk0130.github.io/Open-914/#hoodopen) · [FreeCAD at 60°](HoodMotion.FCStd) · [Sampled poses and volumes](hood-motion.json)
+
+[hood_motion.py](hood_motion.py) recovers a common axis from the 4.98 mm radius shoulder surfaces on both saved pins at X −200.018 and Z 598.872 mm. Sixteen rigid pieces rotate together about +Y. The pins stay visible. Seventeen stationary parts include the revised front wings, closed lamp covers, cowl, screen, surround, hinge bases, bulkhead and metal troughs. Each pose uses bounding boxes followed by exact solid intersections for candidate pairs. The slider steps through the saved poses. Its result always describes the full comparison set.
+
+| Sample | Model result |
+|---|---|
+| 0°, 2°, 5°, 10°, 15°, 20°, 30°, 40°, 50°, 60° | No overlap above 0.001 mm³. The highest skin point at 60° is Z 1288.21 mm in this model frame. |
+| 62° through 74° in 2° steps | Both hinge arms intersect U01. The first affected sample gives 15.06 mm³ per side. |
+| 76°, 78°, 80° | The lid skin also intersects U01, starting at 210.91 mm³ at 76°. |
+
+[![Side cuts through the first hinge and lid overlaps, showing the prior samples at the same stations](opening.png)](opening.png)
+
+[opening_sections.py](opening_sections.py) takes transverse stations through the largest common solid at each first affected sample. [opening_sheet.py](opening_sheet.py) plots each pair at the same scale using those native sections. Yellow shows the cut through the overlap. Captions give the full volume for the named part.
+
+These are discrete checks of an unmeasured assembly. The observed intervals do not establish the real stop angle or certify continuous clearance. The study excludes seal compression, spring deformation, the lower lock and cable. Verify the pin axis, the cowl return and the arm's swept edge on an original car before changing those contours. Rebuild the browser data with `cooler_web.publish('release')` after both studies.
+
 ## Front lid hardware
 
 [Hood underside](https://tk0130.github.io/Open-914/#hood) · [Inner pressing](https://tk0130.github.io/Open-914/#hoodframe) · [Upper latch](https://tk0130.github.io/Open-914/#hoodlatch) · [Right hinge](https://tk0130.github.io/Open-914/#hoodhinge) · [Hood on seals](https://tk0130.github.io/Open-914/#hoodbed) · [Pockets and drains](https://tk0130.github.io/Open-914/#drains)

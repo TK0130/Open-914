@@ -122,6 +122,8 @@ def publish(title):
         trial=json.loads((here/'carrier-space.json').read_text())
         rim=next(p for p in trial['probes'] if p['y']==110)
         script+='const carrierTravel='+compact(dict(dx=trial['trial_shift_x'],gap=rim['revised_gap']))+';\n'
+    if title=='release':
+        script+='const hoodMotion='+compact(json.loads((here/'hood-motion.json').read_text()))+';\n'
     (root/'viewer'/(title+'.js')).write_text(script,encoding='utf8')
 
 if __name__=='__main__':
@@ -143,4 +145,5 @@ if __name__=='__main__':
     publish('rearsway')
     publish('gutter')
     publish('hooddetail')
+    publish('release')
     publish('boge')

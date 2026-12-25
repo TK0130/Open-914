@@ -376,8 +376,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P294-61 | 914 501 077 10 | [R12L Upper shock tower L · 801-10/15 tower and reinforcement study FitR12L in cad/ga/Returns.step belongs to the provisional BodyFit study.](../cad/rear.step) | Study |
 | P295-01 | 914 501 078 10 | [R12R Upper shock tower R · 801-10/15 tower and reinforcement study FitR12R in cad/ga/Returns.step belongs to the provisional BodyFit study.](../cad/rear.step) | Study |
 | P295-12 | 914 501 594 11 | [R05 Underslung heat shield · 801-10/17](../cad/rear.step) | Study |
-| P297-05 | 914 501 033 10 | [F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. TroughSideL in cad/ga/Gutter.step studies the upper return in the revised body frame.](../cad/seams/Seams.step) | Study |
-| P297-06 | 914 501 034 10 | [F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. TroughSideR in cad/ga/Gutter.step studies the upper return in the revised body frame.](../cad/seams/Seams.step) | Study |
+| P297-05 | 914 501 033 10 | [F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. TroughSideL in cad/ga/Gutter.step studies the upper return in the revised body frame. AssistSeatL in cad/ga/Release.step studies the notched hood spring anchor.](../cad/seams/Seams.step) | Study |
+| P297-06 | 914 501 034 10 | [F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. TroughSideR in cad/ga/Gutter.step studies the upper return in the revised body frame. AssistSeatR in cad/ga/Release.step studies the notched hood spring anchor.](../cad/seams/Seams.step) | Study |
 | P297-07 | 914 502 031 12 | [F03 Front closing panel. TroughNose in cad/ga/Gutter.step studies the upper return in the revised body frame.](../cad/front.step) | Study |
 | P297-16 | 914 501 051 10 | [F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P297-24 | 914 502 041 11 | [F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketL TroughStepL in cad/ga/Gutter.step studies the upper return in the revised body frame.](../cad/seams/Seams.step) | Study |
@@ -401,6 +401,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P298-38 | 914 501 014 10 | [C07R Sill closure with three provisional lower clearance holes.](../cad/rockers/Rockers.step) | Study |
 | P298-40 | 914 501 089 10 | [C10L Left threshold with six upper rivet holes. Pattern estimated.](../cad/rockers/Rockers.step) | Study |
 | P298-43 | 914 501 090 10 | [C10R Right threshold with six upper rivet holes. Pattern estimated.](../cad/rockers/Rockers.step) | Study |
+| P298-50 | 914 511 231 10 | [ReleaseTube. Same guide as P315-08. One physical tube shared between diagrams.](../cad/ga/Release.step) | Study |
 | P298-54 | 914 501 587 10 | [R16 Battery tray · PP316](../cad/rear.step) | Study |
 | P298-55 | 914 501 073 10 | [R15 Battery pedestal · PP317](../cad/rear.step) | Study |
 | P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
@@ -443,12 +444,16 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P314-06 | 914 511 037 10 | [HingeBaseL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car.](../cad/ga/HoodDetail.step) | Study |
 | P314-07 | 914 511 038 10 | [HingeBaseR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car.](../cad/ga/HoodDetail.step) | Study |
 | P314-08 | 914 512 191 10 | [HingePinR HingePinL. Shoulder bolts with plain thread envelopes. Trial pivot only.](../cad/ga/HoodDetail.step) | Study |
+| P314-09 | 914 511 163 10 | [AssistCoilR AssistCoilL. Pair of late front hood springs. Hook shape, turns, wire and preload unmeasured.](../cad/ga/Release.step) | Study |
 | P314-10 | 914 511 901 10 | [SealNose SealBucketR SealBucketL SealStepR SealStepL SealSideR SealSideL SealCowl. One front sealing frame, eight runs. Lip and molded corner dimensions unmeasured.](../cad/ga/Gutter.step) | Study |
 | P314-14 | 914 511 902 10 | [TankDivider. Front tank divider strip with a flange grip. Confirm profile and suffix.](../cad/ga/Gutter.step) | Study |
 | P314-20 | 914 511 051 10 | [HoodCatch HoodCrosspin HoodPawl HoodRivet HoodCoil. Upper lock with pivoted safety lever, coil and crossbar. Lower lock and engagement unverified.](../cad/ga/HoodDetail.step) | Study |
 | P314-22 | N 010 215 13 | [HoodScrewR HoodScrewL. M6 x 15 upper lock screws. Plain thread envelopes.](../cad/ga/HoodDetail.step) | Study |
 | P314-28 | 900 027 014 01 | [HoodLockR HoodLockL. B6 split rings shown clamped. Confirm variant.](../cad/ga/HoodDetail.step) | Study |
 | P314-34 | 900 151 006 09 | [HoodFlatR HoodFlatL. B6.4 upper lock washers. Thickness estimated.](../cad/ga/HoodDetail.step) | Study |
+| P314-36 | 914 511 052 10 | [ReleaseCase ReleaseFork ReleaseLever ReleasePivot1 ReleasePivot2 ReleaseBridge ReleaseClamp ReleaseForkSpring ReleaseLeverSpring. Lower front lid lock subassembly. Image-derived pivot and slot layout. No verified engagement or body mounting.](../cad/ga/Release.step) | Study |
+| P315-07 | 914 511 091 10 | [ReleaseWire. Pull wire at the latch clamp. Dashboard end and overall length unverified.](../cad/ga/Release.step) | Study |
+| P315-08 | 914 511 231 10 | [ReleaseTube. Guide tube on the LHD routing trial. Also listed under P298-50.](../cad/ga/Release.step) | Study |
 | P317-03 | 914 512 022 10 | [B13 Folded hatch with five unequal openings, returned lips, hinge channels and 32 louvres.](../cad/tail/Hatch.step) | Study |
 | P317-08 | 914 504 013 10 | [B14 Centre screen with 1,207 diamond apertures. Flat strands and pitch estimated.](../cad/tail/Hatch.step) | Study |
 | P317-10 | 914 504 111 10 | [B15 Leading grille edge protector. Cross-section inferred.](../cad/tail/Hatch.step) | Study |

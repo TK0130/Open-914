@@ -5,7 +5,7 @@ from bench import *
 red='#ba4434'
 gold='#b7a166'
 gray='#899398'
-def hinges():
+def hinges(retrace=False):
     # Left hand E3G-118548, DSCN6060. Scale the two hood slots to the trial
     # 83 mm pitch. Coordinates in the arm side plane, in the R orientation.
     def side(pts,r,y=13,t=2.5):
@@ -15,6 +15,12 @@ def hinges():
           (194,-70),(167,-73),(122,-88),(93,-88),(69,-78),(51,-49),
           (38,-35),(-61,-17)]
     radii=[6,6,23,19,19,21,9,6,6,11,15,12,7,17,40,43,35,21,28,6]
+    if retrace:
+        # Opposite views DSCN6060 and E3G-118549. Retain both slot lands,
+        # pin and spring eye. See hinge_trace.py for the two image scales.
+        edge[2:7]=[(78,-42),(88,-58),(105,-65),(119,-59),(140,-24)]
+        radii[2:7]=[26,21,19,18,11]
+        edge[12:16]=[(194,-70),(167,-73),(122,-92),(93,-92)]
     arm=side(edge,radii)
     # Turn the cut edge towards the inside of the arm. Stop the rim where
     # the mounting flange and pivot boss take over.
@@ -36,6 +42,10 @@ def hinges():
     rib=side([(50,-7),(62,-7),(73,-46),(87,-61),(103,-64),(120,-56),
               (145,-25),(152,-32),(125,-66),(105,-76),(81,-73),(63,-55)],
              [2,2,22,20,20,21,2,2,28,29,26,25],11,2.2)
+    if retrace:
+        rib=side([(50,-7),(62,-7),(73,-49),(87,-69),(105,-74),(122,-68),
+                  (145,-30),(151,-36),(127,-76),(106,-84),(81,-79),(63,-56)],
+                 [2,2,22,18,19,19,2,2,24,28,26,20],11,2.2)
     arm=arm.fuse(rib.cut(bore(11.1,9,8)))
     # Upright spring anchor on the rearward tail.
     tab=side([(164,-42),(181,-42),(184,-68),(162,-68)],[3,3,3,3],6,2.2)
@@ -58,6 +68,12 @@ def hinges():
             q=moved(spun(q,Y,-7.95),V(-349.5,616,599.2))
             add('Hinge'+k+hand,title+' '+hand,'P314-'+row,q if n==1 else q.mirror(O,Y),
                 c,offset,'Front lid hinges')
+        if retrace:
+            q=moved(spun(arm,Y,-7.95),V(-349.5,616,599.2))
+            add('TraceArm'+hand,'Front hood hinge, revised throat '+hand,
+                'P314-05' if n==1 else 'P314-04',q if n==1 else q.mirror(O,Y),
+                red,-68*Z,'Hinge profile trial')
+            continue
         emit('Arm','Slotted swan-neck hinge arm','05' if n==1 else '04',arm,red,-118*Z)
         emit('Base','Body-side hinge plate','07' if n==1 else '06',bracket,red,n*48*Y-118*Z)
         emit('Pin','Hinge shoulder bolt','08',screw,gray,-n*52*Y-118*Z)

@@ -25,6 +25,8 @@ viewer/rearsway.js binary
 viewer/gutter.js binary
 viewer/hooddetail.js binary
 viewer/release.js binary
+viewer/nosepanel.js binary
+viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary
 cad/discs/*.step binary

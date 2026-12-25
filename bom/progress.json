@@ -2457,7 +2457,7 @@
   "P297-07": {
     "state": "Study",
     "path": "cad/front.step",
-    "note": "F03 Front closing panel. TroughNose in cad/ga/Gutter.step studies the upper return in the revised body frame."
+    "note": "F03 Front closing panel. TroughNose in cad/ga/Gutter.step studies the upper return in the revised body frame. NosePanel and NoseSeat in cad/ga/NosePanel.step study the 1972–74 pressing and three-point lock support. Legacy floor and pocket interfaces remain unresolved."
   },
   "P245-12": {
     "state": "Study",
@@ -2482,7 +2482,7 @@
   "P314-05": {
     "path": "cad/ga/HoodDetail.step",
     "state": "Study",
-    "note": "HingeArmR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car."
+    "note": "HingeArmR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car. TraceArmR in cad/ga/HingeTrace.step revises the throat from two views. See the cowl comparison before use."
   },
   "P314-07": {
     "path": "cad/ga/HoodDetail.step",
@@ -2497,7 +2497,7 @@
   "P314-04": {
     "path": "cad/ga/HoodDetail.step",
     "state": "Study",
-    "note": "HingeArmL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car."
+    "note": "HingeArmL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car. TraceArmL in cad/ga/HingeTrace.step revises the throat from two views. See the cowl comparison before use."
   },
   "P314-06": {
     "path": "cad/ga/HoodDetail.step",
@@ -2558,5 +2558,25 @@
     "path": "cad/ga/Release.step",
     "state": "Study",
     "note": "ReleaseTube. Guide tube on the LHD routing trial. Also listed under P298-50."
+  },
+  "P298-61": {
+    "state": "Study",
+    "path": "cad/ga/NosePanel.step",
+    "note": "NoseCap1 NoseCap2 NoseCap3 NoseCap4 NoseCap5 NoseCap6 NoseCap7 NoseCap8 NoseCap9. Nine recessed front panel plugs. Hole size and rubber fit unmeasured."
+  },
+  "P314-40": {
+    "state": "Study",
+    "path": "cad/ga/NosePanel.step",
+    "note": "NoseBoltL NoseBoltR NoseBoltFoot. Three M6 x 12 socket-drive latch screws. Alternative to P314-38. Thread envelopes only."
+  },
+  "P314-42": {
+    "state": "Study",
+    "path": "cad/ga/NosePanel.step",
+    "note": "NoseRingL NoseRingR NoseRingFoot. A6 split rings at the three lower lock screws, compressed study."
+  },
+  "P314-46": {
+    "state": "Study",
+    "path": "cad/ga/NosePanel.step",
+    "note": "NoseFlatL NoseFlatR NoseFlatFoot. Plain washers at the lower latch slots, 6.4 mm bore."
   }
 }

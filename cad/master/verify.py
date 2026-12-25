@@ -732,11 +732,13 @@ for side,n in [('R',1),('L',-1)]:
 # Front seal runs and damper detail are separate from the installed master.
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
-for title in ['Gutter','Boge','HoodDetail','Release']:
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2}
+for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
-    assert len(detail)==(23 if title=='HoodDetail' else 15 if title=='Release' else 16) and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
-    assert max(read(ga_folder/(tag+'-fit.json')).values())<.001
+    assert len(detail)==count and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
+    pairs=read(ga_folder/(tag+'-fit.json'))
+    assert (pairs or title=='HingeTrace') and max(pairs.values(),default=0)<.001
     assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())==[title.encode()]+[(k+'  '+v[0]).encode() for k,v in detail.items()]
     objects,chunks=[json.loads(line.split('push(...')[1][:-2]) for line in (root/'viewer'/(tag+'.js')).read_text().splitlines()[:2]]
     assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
@@ -746,7 +748,7 @@ for title in ['Gutter','Boge','HoodDetail','Release']:
         assert [a[k] for k in ('name','row','color','offset','group')]==detail[a['key']]
         record=progress[a['row']]
         assert record['state']=='Study' and a['key'] in record['note']
-        if not a['key'].startswith(('Trough','AssistSeat')) and a['row']!='P314-03':assert record['path']=='cad/ga/'+title+'.step'
+        if not a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) and a['row']!='P314-03':assert record['path']=='cad/ga/'+title+'.step'
         raw=zlib.decompress(base64.b64decode(blob,validate=True))
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
@@ -826,6 +828,33 @@ for p in motion['poses']:
     expected={'HingeArmR U01','HingeArmL U01'} if p['angle']>=62 else set()
     if p['angle']>=76:expected.add('FitE05 U01')
     assert contacts==expected
+
+nose=read(ga_folder/'nosepanel.json')
+assert sum(v[1]=='P298-61' for v in nose.values())==9
+assert all(sum(v[1]==r for v in nose.values())==3 for r in ('P314-40','P314-42','P314-46'))
+assert set(features(ga_folder/'NoseFit.FCStd'))==set(nose)|{'TroughNose'}|{
+    k for k,r in aux.items() if r[4] in ('Lower hood lock','Front lid latch','Front release cable')}
+assert set(features(ga_folder/'NoseCheck.FCStd'))==set(nose)|{'F01','F07L','F07R','E07R','E07L','TroughNose'}
+nose_test=read(ga_folder/'nose-contact.json')
+assert {k for k,v in nose_test['tested_mm3'].items() if v>.001}=={
+    'NosePanel F07L','NosePanel F07R','NoseCap1 F07L','NoseCap9 F07R'}
+assert min(nose_test['bearing_mm2'].values())>35
+assert nose_test['gap_mm']['NoseSeat ReleaseCase']==nose_test['gap_mm']['NoseSeat NosePanel']==0
+assert 0<nose_test['gap_mm']['NosePanel TroughNose']<.4
+assert nose_test['gap_mm']['NosePanel F01']==58
+trace=read(ga_folder/'trace-motion.json')
+script=(root/'viewer/hingetrace.js').read_text().splitlines()[2]
+assert json.loads(script.removeprefix('const traceMotion=').removesuffix(';'))==trace
+assert trace['axis']==motion['axis'] and trace['fixed']==motion['fixed']
+assert trace['moving']==[k.replace('HingeArm','TraceArm') for k in motion['moving']]
+assert max(trace['closed_mm3'].values())<.001 and len(trace['poses'])==len(motion['poses'])
+assert set(features(ga_folder/'TraceMotion.FCStd'))==set(trace['moving'])|fixed|{'HingePinR','HingePinL'}
+for a,b in zip(motion['poses'],trace['poses']):
+    assert (a['angle'],a['top'])==(b['angle'],b['top'])
+    assert {k:v for k,v in a['tested_mm3'].items() if not k.startswith('HingeArm')}=={
+        k:v for k,v in b['tested_mm3'].items() if not k.startswith('TraceArm')}
+    assert all((b['tested_mm3']['TraceArm'+s+' U01']>.001)==(a['angle']>=74) for s in 'LR')
+    assert all(v<.001 for k,v in b['tested_mm3'].items() if k.startswith('TraceArm') and not k.endswith(' U01'))
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

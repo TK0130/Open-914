@@ -378,7 +378,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P295-12 | 914 501 594 11 | [R05 Underslung heat shield · 801-10/17](../cad/rear.step) | Study |
 | P297-05 | 914 501 033 10 | [F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. TroughSideL in cad/ga/Gutter.step studies the upper return in the revised body frame. AssistSeatL in cad/ga/Release.step studies the notched hood spring anchor.](../cad/seams/Seams.step) | Study |
 | P297-06 | 914 501 034 10 | [F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. TroughSideR in cad/ga/Gutter.step studies the upper return in the revised body frame. AssistSeatR in cad/ga/Release.step studies the notched hood spring anchor.](../cad/seams/Seams.step) | Study |
-| P297-07 | 914 502 031 12 | [F03 Front closing panel. TroughNose in cad/ga/Gutter.step studies the upper return in the revised body frame.](../cad/front.step) | Study |
+| P297-07 | 914 502 031 12 | [F03 Front closing panel. TroughNose in cad/ga/Gutter.step studies the upper return in the revised body frame. NosePanel and NoseSeat in cad/ga/NosePanel.step study the 1972–74 pressing and three-point lock support. Legacy floor and pocket interfaces remain unresolved.](../cad/front.step) | Study |
 | P297-16 | 914 501 051 10 | [F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P297-24 | 914 502 041 11 | [F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketL TroughStepL in cad/ga/Gutter.step studies the upper return in the revised body frame.](../cad/seams/Seams.step) | Study |
 | P297-27 | 914 502 042 11 | [F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketR TroughStepR in cad/ga/Gutter.step studies the upper return in the revised body frame.](../cad/seams/Seams.step) | Study |
@@ -404,6 +404,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P298-50 | 914 511 231 10 | [ReleaseTube. Same guide as P315-08. One physical tube shared between diagrams.](../cad/ga/Release.step) | Study |
 | P298-54 | 914 501 587 10 | [R16 Battery tray · PP316](../cad/rear.step) | Study |
 | P298-55 | 914 501 073 10 | [R15 Battery pedestal · PP317](../cad/rear.step) | Study |
+| P298-61 | 914 559 252 10 | [NoseCap1 NoseCap2 NoseCap3 NoseCap4 NoseCap5 NoseCap6 NoseCap7 NoseCap8 NoseCap9. Nine recessed front panel plugs. Hole size and rubber fit unmeasured.](../cad/ga/NosePanel.step) | Study |
 | P298-62 | 914 501 151 10 | [C09L Jack receiver reinforcement L · PP302  /  C09R Jack receiver reinforcement R · PP302](../cad/center.step) | Study |
 | P299-02 | 914 501 153 10 | [C08L Jack receiver tube L · PP303  /  C08R Jack receiver tube R · PP303](../cad/center.step) | Study |
 | P301-05 | 914 501 195 10 | [U03 formed windshield frame with hollow posts and header. U02 intake trough and U04 curved glass seat share the firewall row. U18 footwell corners meet the revised wheelhouses in cad/seams/Seams.step. Parent number only.](../cad/windshield/Windshield.step) | Study |
@@ -439,8 +440,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P306-27 | 914 505 085 10 | [B07L Left hollow rubber guard with moulded bosses and paired studs.](../cad/tail/Bumper.step) | Study |
 | P306-28 | 914 505 086 10 | [B07R Right hollow rubber guard with moulded bosses and paired studs. See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers.](../cad/tail/Bumper.step) | Study |
 | P314-03 | 914 511 001 10 | [E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts  /  E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes FitE05 in cad/ga/Skins.step belongs to the provisional BodyFit study. HoodWeb HoodDoubler in cad/ga/HoodDetail.step are the revised inner pressing and upper lock reinforcement. Stamping depths unmeasured.](../cad/exterior.step) | Study |
-| P314-04 | 914 511 035 10 | [HingeArmL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car.](../cad/ga/HoodDetail.step) | Study |
-| P314-05 | 914 511 036 10 | [HingeArmR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car.](../cad/ga/HoodDetail.step) | Study |
+| P314-04 | 914 511 035 10 | [HingeArmL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car. TraceArmL in cad/ga/HingeTrace.step revises the throat from two views. See the cowl comparison before use.](../cad/ga/HoodDetail.step) | Study |
+| P314-05 | 914 511 036 10 | [HingeArmR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car. TraceArmR in cad/ga/HingeTrace.step revises the throat from two views. See the cowl comparison before use.](../cad/ga/HoodDetail.step) | Study |
 | P314-06 | 914 511 037 10 | [HingeBaseL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car.](../cad/ga/HoodDetail.step) | Study |
 | P314-07 | 914 511 038 10 | [HingeBaseR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car.](../cad/ga/HoodDetail.step) | Study |
 | P314-08 | 914 512 191 10 | [HingePinR HingePinL. Shoulder bolts with plain thread envelopes. Trial pivot only.](../cad/ga/HoodDetail.step) | Study |
@@ -452,6 +453,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P314-28 | 900 027 014 01 | [HoodLockR HoodLockL. B6 split rings shown clamped. Confirm variant.](../cad/ga/HoodDetail.step) | Study |
 | P314-34 | 900 151 006 09 | [HoodFlatR HoodFlatL. B6.4 upper lock washers. Thickness estimated.](../cad/ga/HoodDetail.step) | Study |
 | P314-36 | 914 511 052 10 | [ReleaseCase ReleaseFork ReleaseLever ReleasePivot1 ReleasePivot2 ReleaseBridge ReleaseClamp ReleaseForkSpring ReleaseLeverSpring. Lower front lid lock subassembly. Image-derived pivot and slot layout. No verified engagement or body mounting.](../cad/ga/Release.step) | Study |
+| P314-40 | 900 119 129 01 | [NoseBoltL NoseBoltR NoseBoltFoot. Three M6 x 12 socket-drive latch screws. Alternative to P314-38. Thread envelopes only.](../cad/ga/NosePanel.step) | Study |
+| P314-42 | N 012 007 2 | [NoseRingL NoseRingR NoseRingFoot. A6 split rings at the three lower lock screws, compressed study.](../cad/ga/NosePanel.step) | Study |
+| P314-46 | N 011 524 7 | [NoseFlatL NoseFlatR NoseFlatFoot. Plain washers at the lower latch slots, 6.4 mm bore.](../cad/ga/NosePanel.step) | Study |
 | P315-07 | 914 511 091 10 | [ReleaseWire. Pull wire at the latch clamp. Dashboard end and overall length unverified.](../cad/ga/Release.step) | Study |
 | P315-08 | 914 511 231 10 | [ReleaseTube. Guide tube on the LHD routing trial. Also listed under P298-50.](../cad/ga/Release.step) | Study |
 | P317-03 | 914 512 022 10 | [B13 Folded hatch with five unequal openings, returned lips, hinge channels and 32 louvres.](../cad/tail/Hatch.step) | Study |

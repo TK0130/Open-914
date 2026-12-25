@@ -33,6 +33,6 @@ def save_study(title,tol=.018,check=None):
         value=sum(abs(s.Volume) for s in shapes[a].common(shapes[b]).Solids)
         if value>.001:print('COLLISION',a,b,value,flush=True)
         clashes[a+' '+b]=round(value,6)
-    assert max(clashes.values())<.001
+    assert max(clashes.values(),default=0)<.001
     (dest/(title.lower()+'-fit.json')).write_text(json.dumps(clashes,indent=2)+'\n')
     App.closeDocument(doc.Name)

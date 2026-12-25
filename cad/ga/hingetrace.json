@@ -1,0 +1,24 @@
+{
+  "TraceArmR": [
+    "Front hood hinge, revised throat R",
+    "P314-05",
+    "#ba4434",
+    [
+      -0.0,
+      -0.0,
+      -68.0
+    ],
+    "Hinge profile trial"
+  ],
+  "TraceArmL": [
+    "Front hood hinge, revised throat L",
+    "P314-04",
+    "#ba4434",
+    [
+      -0.0,
+      -0.0,
+      -68.0
+    ],
+    "Hinge profile trial"
+  ]
+}

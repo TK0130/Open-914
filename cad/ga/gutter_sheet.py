@@ -42,5 +42,5 @@ plot(1407,'TankDivider','03   Tank divider','Y = 0   /   F04 bulkhead','rear',-4
 for x,col,word in [(55,steel,'Steel return'),(380,seal,'Rubber'),(620,gray,'Outer lid'),(914,'#c5851d','Vertical probe')]:
     d.rectangle((x,1062,x+29,1091),fill=col)
     text(x+45,1060,word,28,ink,True)
-text(55,1128,'The revised inner lid is missing. These gaps do not establish seal compression or weather resistance.',29,gray)
+text(55,1128,'Skin-only baseline. See the front hood closing sections for the revised inner pressing and seal clearances.',29,gray)
 im.save(here/'gutter.png')

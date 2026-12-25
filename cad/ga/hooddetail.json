@@ -1,0 +1,255 @@
+{
+  "HoodWeb": [
+    "Front lid eight-window inner stamping",
+    "P314-03",
+    "#b94330",
+    [
+      -0.0,
+      -0.0,
+      -65.0
+    ],
+    "Hood pressing"
+  ],
+  "HingeArmR": [
+    "Slotted swan-neck hinge arm R",
+    "P314-05",
+    "#ba4434",
+    [
+      -0.0,
+      -0.0,
+      -118.0
+    ],
+    "Front lid hinges"
+  ],
+  "HingeBaseR": [
+    "Body-side hinge plate R",
+    "P314-07",
+    "#ba4434",
+    [
+      0.0,
+      48.0,
+      -118.0
+    ],
+    "Front lid hinges"
+  ],
+  "HingePinR": [
+    "Hinge shoulder bolt R",
+    "P314-08",
+    "#899398",
+    [
+      -0.0,
+      -52.0,
+      -118.0
+    ],
+    "Front lid hinges"
+  ],
+  "HingeArmL": [
+    "Slotted swan-neck hinge arm L",
+    "P314-04",
+    "#ba4434",
+    [
+      -0.0,
+      -0.0,
+      -118.0
+    ],
+    "Front lid hinges"
+  ],
+  "HingeBaseL": [
+    "Body-side hinge plate L",
+    "P314-06",
+    "#ba4434",
+    [
+      -0.0,
+      -48.0,
+      -118.0
+    ],
+    "Front lid hinges"
+  ],
+  "HingePinL": [
+    "Hinge shoulder bolt L",
+    "P314-08",
+    "#899398",
+    [
+      0.0,
+      52.0,
+      -118.0
+    ],
+    "Front lid hinges"
+  ],
+  "HoodDoubler": [
+    "Front lock reinforcing plate",
+    "P314-03",
+    "#ba4434",
+    [
+      -0.0,
+      -0.0,
+      -88.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodCatch": [
+    "Upper latch plate and striker cheeks",
+    "P314-20",
+    "#b7a166",
+    [
+      -0.0,
+      -0.0,
+      -116.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodCrosspin": [
+    "Riveted striker crossbar",
+    "P314-20",
+    "#899398",
+    [
+      29.0,
+      0.0,
+      -116.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodPawl": [
+    "Secondary safety catch",
+    "P314-20",
+    "#b7a166",
+    [
+      31.0,
+      0.0,
+      -144.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodRivet": [
+    "Safety catch pivot rivet",
+    "P314-20",
+    "#899398",
+    [
+      0.0,
+      40.0,
+      -128.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodCoil": [
+    "Safety catch torsion coil, end legs omitted",
+    "P314-20",
+    "#899398",
+    [
+      -0.0,
+      -33.0,
+      -139.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodScrewR": [
+    "M6 x 15 upper lock bolt R",
+    "P314-22",
+    "#b7a166",
+    [
+      -0.0,
+      -0.0,
+      -172.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodFlatR": [
+    "B6.4 latch washer R",
+    "P314-34",
+    "#899398",
+    [
+      -0.0,
+      -0.0,
+      -139.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodLockR": [
+    "B6 spring ring, compressed R",
+    "P314-28",
+    "#899398",
+    [
+      -0.0,
+      -0.0,
+      -151.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodScrewL": [
+    "M6 x 15 upper lock bolt L",
+    "P314-22",
+    "#b7a166",
+    [
+      -0.0,
+      -0.0,
+      -172.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodFlatL": [
+    "B6.4 latch washer L",
+    "P314-34",
+    "#899398",
+    [
+      -0.0,
+      -0.0,
+      -139.0
+    ],
+    "Front lid latch"
+  ],
+  "HoodLockL": [
+    "B6 spring ring, compressed L",
+    "P314-28",
+    "#899398",
+    [
+      -0.0,
+      -0.0,
+      -151.0
+    ],
+    "Front lid latch"
+  ],
+  "BucketDrainInnerR": [
+    "Inner bucket drain, suffix provisional R",
+    "P297-30",
+    "#909da2",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "Headlamp drains"
+  ],
+  "BucketDrainOuterR": [
+    "Outer bucket drain, suffix provisional R",
+    "P297-33",
+    "#909da2",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "Headlamp drains"
+  ],
+  "BucketDrainInnerL": [
+    "Inner bucket drain, suffix provisional L",
+    "P297-30",
+    "#909da2",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "Headlamp drains"
+  ],
+  "BucketDrainOuterL": [
+    "Outer bucket drain, suffix provisional L",
+    "P297-33",
+    "#909da2",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "Headlamp drains"
+  ]
+}

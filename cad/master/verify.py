@@ -732,25 +732,52 @@ for side,n in [('R',1),('L',-1)]:
 # Front seal runs and damper detail are separate from the installed master.
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
-for title in ['Gutter','Boge']:
+for title in ['Gutter','Boge','HoodDetail']:
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
-    assert len(detail)==16 and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
+    assert len(detail)==(23 if title=='HoodDetail' else 16) and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
     assert max(read(ga_folder/(tag+'-fit.json')).values())<.001
     assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())==[title.encode()]+[(k+'  '+v[0]).encode() for k,v in detail.items()]
     objects,chunks=[json.loads(line.split('push(...')[1][:-2]) for line in (root/'viewer'/(tag+'.js')).read_text().splitlines()]
     assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
     for a,blob in zip(objects,chunks):
-        assert a['number']==(trim_pet if title=='Gutter' else kit_pet)[a['row']]['number']
+        assert a['number']==(kit_pet if title=='Boge' else trim_pet)[a['row']]['number']
         assert not a['base'] and a['category']=='image reference CAD'
         assert [a[k] for k in ('name','row','color','offset','group')]==detail[a['key']]
         record=progress[a['row']]
         assert record['state']=='Study' and a['key'] in record['note']
-        if not a['key'].startswith('Trough'):assert record['path']=='cad/ga/'+title+'.step'
+        if not a['key'].startswith('Trough') and a['row']!='P314-03':assert record['path']=='cad/ga/'+title+'.step'
         raw=zlib.decompress(base64.b64decode(blob,validate=True))
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
     aux.update(detail)
+hood=read(ga_folder/'hooddetail.json')
+tubes={k for k,r in hood.items() if r[4]=='Headlamp drains'}
+assert len(tubes)==4
+assert set(features(ga_folder/'DrainFit.FCStd'))==tubes|{'F07R','F07L'}
+assert set(features(ga_folder/'HoodFit.FCStd'))==set(features(ga_folder/'GutterFit.FCStd'))|(set(hood)-tubes)
+assert len({v[1] for v in hood.values()})==12
+for row in {v[1] for v in hood.values()}-{'P314-03','P314-20'}:
+    assert sum(v[1]==row for v in hood.values())==int(trim_pet[row]['qty'])
+trial=read(ga_folder/'hood-check.json')
+assert set(trial['drains'])==tubes and (ga_folder/'hood.png').is_file()
+for k,r in trial['drains'].items():
+    assert r['center']==[-1094,(447 if 'Inner' in k else 593)*(1 if k.endswith('R') else -1)]
+    assert r['hole']==10 and r['bore']==8.2 and r['common_mm3']<.001 and r['gap']==0
+assert len(trial['common_mm3'])>=38
+assert {k for k,v in trial['common_mm3'].items() if v>.001}=={'HoodWeb SealCowl'}
+contact=trial['cowl_contacts']
+assert len(contact)==2 and abs(sum(v['common_mm3'] for v in contact)-trial['common_mm3']['HoodWeb SealCowl'])<.001
+assert {v['box'][1]>0 for v in contact}=={True,False}
+web=read(ga_folder/'hood-exchange.json')['HoodDetail-HoodWeb']
+assert web['boundary_mm']<.001 and web['adaptive_delta_mm3']<.1 and web['centroid_delta_mm']<.001
+baseline=read(ga_folder/'gutter-check.json')['sections']
+assert set(trial['sections'])==set(baseline)-{'bulkhead'}
+for k,r in trial['sections'].items():
+    z=min(baseline[k]['skin']+r['web'])
+    assert r['underside']==z and abs(r['gap']-(z-max(baseline[k]['seal'])))<.001
+assert 10<trial['sections']['TankDivider']['gap']<10.2
+assert .7<trial['sections']['SealSideR']['gap']<.9
 assert sum(v[1]=='P314-10' for v in aux.values())==8
 assert set(features(ga_folder/'GutterFit.FCStd'))==set(read(ga_folder/'gutter.json'))|{'FitE05','FitE01R','FitE01L','E07L','E07R','U01','F04'}
 test=read(ga_folder/'gutter-check.json')

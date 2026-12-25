@@ -1,0 +1,152 @@
+{
+  "drains": {
+    "BucketDrainInnerR": {
+      "center": [
+        -1094.0,
+        447.0
+      ],
+      "hole": 10.0,
+      "bore": 8.2,
+      "common_mm3": 0,
+      "gap": 0.0
+    },
+    "BucketDrainOuterR": {
+      "center": [
+        -1094.0,
+        593.0
+      ],
+      "hole": 10.0,
+      "bore": 8.2,
+      "common_mm3": 0,
+      "gap": 0.0
+    },
+    "BucketDrainInnerL": {
+      "center": [
+        -1094.0,
+        -447.0
+      ],
+      "hole": 10.0,
+      "bore": 8.2,
+      "common_mm3": 0,
+      "gap": 0.0
+    },
+    "BucketDrainOuterL": {
+      "center": [
+        -1094.0,
+        -593.0
+      ],
+      "hole": 10.0,
+      "bore": 8.2,
+      "common_mm3": 0,
+      "gap": 0.0
+    }
+  },
+  "sections": {
+    "SealNose": {
+      "web": [],
+      "underside": 401.6221,
+      "gap": 2.309
+    },
+    "SealBucketR": {
+      "web": [],
+      "underside": 453.8955,
+      "gap": 2.309
+    },
+    "SealStepR": {
+      "web": [
+        484.5466,
+        485.5466
+      ],
+      "underside": 484.5466,
+      "gap": 0.815
+    },
+    "SealSideR": {
+      "web": [
+        573.2349,
+        574.2349
+      ],
+      "underside": 573.2349,
+      "gap": 0.807
+    },
+    "SealCowl": {
+      "web": [
+        640.0614,
+        641.0614
+      ],
+      "underside": 640.0614,
+      "gap": 1.199
+    },
+    "TankDivider": {
+      "web": [
+        571.8736,
+        572.8736
+      ],
+      "underside": 571.8736,
+      "gap": 10.111
+    }
+  },
+  "common_mm3": {
+    "HoodWeb TroughNose": 0,
+    "HoodWeb SealNose": 0,
+    "HoodWeb TroughBucketR": 0,
+    "HoodWeb TroughBucketL": 0,
+    "HoodWeb SealBucketR": 0,
+    "HoodWeb SealBucketL": 0,
+    "HoodWeb TroughStepR": 0,
+    "HoodWeb TroughStepL": 0,
+    "HoodWeb SealStepR": 0,
+    "HoodWeb SealStepL": 0,
+    "HoodWeb TroughSideR": 0,
+    "HoodWeb TroughSideL": 0,
+    "HoodWeb SealSideR": 0,
+    "HoodWeb SealSideL": 0,
+    "HoodWeb SealCowl": 706.1553,
+    "HoodWeb TankDivider": 0,
+    "HoodWeb FitE05": 0,
+    "HoodWeb U01": 0,
+    "HoodWeb E07R": 0,
+    "HoodWeb E07L": 0,
+    "HoodWeb F04": 0,
+    "HingeArmR FitE05": 0,
+    "HingeArmR U01": 0,
+    "HingeBaseR U01": 0,
+    "HingeArmL FitE05": 0,
+    "HingeArmL U01": 0,
+    "HingeBaseL U01": 0,
+    "HoodDoubler FitE05": 0,
+    "HoodCatch FitE05": 0,
+    "HoodPawl FitE05": 0,
+    "HoodRivet FitE05": 0,
+    "HoodCoil FitE05": 0,
+    "HoodScrewR FitE05": 0,
+    "HoodFlatR FitE05": 0,
+    "HoodLockR FitE05": 0,
+    "HoodScrewL FitE05": 0,
+    "HoodFlatL FitE05": 0,
+    "HoodLockL FitE05": 0
+  },
+  "cowl_contacts": [
+    {
+      "box": [
+        -250.225,
+        -516.981,
+        632.543,
+        -248.0,
+        -168.551,
+        639.225
+      ],
+      "common_mm3": 354.2191
+    },
+    {
+      "box": [
+        -250.225,
+        168.551,
+        632.543,
+        -248.0,
+        516.981,
+        639.225
+      ],
+      "common_mm3": 351.9362
+    }
+  ]
+}

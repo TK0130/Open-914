@@ -382,6 +382,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P297-16 | 914 501 051 10 | [F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified.](../cad/seams/Seams.step) | Study |
 | P297-24 | 914 502 041 11 | [F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketL TroughStepL in cad/ga/Gutter.step studies the upper return in the revised body frame.](../cad/seams/Seams.step) | Study |
 | P297-27 | 914 502 042 11 | [F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketR TroughStepR in cad/ga/Gutter.step studies the upper return in the revised body frame.](../cad/seams/Seams.step) | Study |
+| P297-30 | 914 502 429 10 | [BucketDrainInnerR BucketDrainInnerL. Headlamp drain in the original F07 frame. Verify suffix, tube section and length.](../cad/ga/HoodDetail.step) | Study |
+| P297-33 | 914 502 429 11 | [BucketDrainOuterR BucketDrainOuterL. Headlamp drain in the original F07 frame. Verify suffix, tube section and length.](../cad/ga/HoodDetail.step) | Study |
 | P297-36 | 914 501 903 10 | [U05L Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified. FitU05L in cad/ga/Skins.step belongs to the provisional BodyFit study.](../cad/seams/Seams.step) | Study |
 | P297-37 | 914 501 904 10 | [U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified. FitU05R in cad/ga/Skins.step belongs to the provisional BodyFit study.](../cad/seams/Seams.step) | Study |
 | P297-38 | 914 502 425 10 | [U06L Cowl corner tie L · 801-15/8, approximate corner return  /  U06R Cowl corner tie R · 801-15/8, approximate corner return](../cad/upper.step) | Study |
@@ -435,9 +437,18 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P306-15 | PCG 722 107 10 | [B08 Lip plug and left-side tow access. Size estimated.](../cad/tail/Bumper.step) | Study |
 | P306-27 | 914 505 085 10 | [B07L Left hollow rubber guard with moulded bosses and paired studs.](../cad/tail/Bumper.step) | Study |
 | P306-28 | 914 505 086 10 | [B07R Right hollow rubber guard with moulded bosses and paired studs. See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers.](../cad/tail/Bumper.step) | Study |
-| P314-03 | 914 511 001 10 | [E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts  /  E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes FitE05 in cad/ga/Skins.step belongs to the provisional BodyFit study.](../cad/exterior.step) | Study |
+| P314-03 | 914 511 001 10 | [E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts  /  E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes FitE05 in cad/ga/Skins.step belongs to the provisional BodyFit study. HoodWeb HoodDoubler in cad/ga/HoodDetail.step are the revised inner pressing and upper lock reinforcement. Stamping depths unmeasured.](../cad/exterior.step) | Study |
+| P314-04 | 914 511 035 10 | [HingeArmL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car.](../cad/ga/HoodDetail.step) | Study |
+| P314-05 | 914 511 036 10 | [HingeArmR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car.](../cad/ga/HoodDetail.step) | Study |
+| P314-06 | 914 511 037 10 | [HingeBaseL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car.](../cad/ga/HoodDetail.step) | Study |
+| P314-07 | 914 511 038 10 | [HingeBaseR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car.](../cad/ga/HoodDetail.step) | Study |
+| P314-08 | 914 512 191 10 | [HingePinR HingePinL. Shoulder bolts with plain thread envelopes. Trial pivot only.](../cad/ga/HoodDetail.step) | Study |
 | P314-10 | 914 511 901 10 | [SealNose SealBucketR SealBucketL SealStepR SealStepL SealSideR SealSideL SealCowl. One front sealing frame, eight runs. Lip and molded corner dimensions unmeasured.](../cad/ga/Gutter.step) | Study |
 | P314-14 | 914 511 902 10 | [TankDivider. Front tank divider strip with a flange grip. Confirm profile and suffix.](../cad/ga/Gutter.step) | Study |
+| P314-20 | 914 511 051 10 | [HoodCatch HoodCrosspin HoodPawl HoodRivet HoodCoil. Upper lock with pivoted safety lever, coil and crossbar. Lower lock and engagement unverified.](../cad/ga/HoodDetail.step) | Study |
+| P314-22 | N 010 215 13 | [HoodScrewR HoodScrewL. M6 x 15 upper lock screws. Plain thread envelopes.](../cad/ga/HoodDetail.step) | Study |
+| P314-28 | 900 027 014 01 | [HoodLockR HoodLockL. B6 split rings shown clamped. Confirm variant.](../cad/ga/HoodDetail.step) | Study |
+| P314-34 | 900 151 006 09 | [HoodFlatR HoodFlatL. B6.4 upper lock washers. Thickness estimated.](../cad/ga/HoodDetail.step) | Study |
 | P317-03 | 914 512 022 10 | [B13 Folded hatch with five unequal openings, returned lips, hinge channels and 32 louvres.](../cad/tail/Hatch.step) | Study |
 | P317-08 | 914 504 013 10 | [B14 Centre screen with 1,207 diamond apertures. Flat strands and pitch estimated.](../cad/tail/Hatch.step) | Study |
 | P317-10 | 914 504 111 10 | [B15 Leading grille edge protector. Cross-section inferred.](../cad/tail/Hatch.step) | Study |

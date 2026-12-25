@@ -2262,7 +2262,7 @@
   "P314-03": {
     "state": "Study",
     "path": "cad/exterior.step",
-    "note": "E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts | E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes FitE05 in cad/ga/Skins.step belongs to the provisional BodyFit study."
+    "note": "E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts | E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes FitE05 in cad/ga/Skins.step belongs to the provisional BodyFit study. HoodWeb HoodDoubler in cad/ga/HoodDetail.step are the revised inner pressing and upper lock reinforcement. Stamping depths unmeasured."
   },
   "P294-19": {
     "state": "Study",
@@ -2478,5 +2478,60 @@
     "state": "Study",
     "path": "cad/ga/Gutter.step",
     "note": "TankDivider. Front tank divider strip with a flange grip. Confirm profile and suffix."
+  },
+  "P314-05": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HingeArmR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car."
+  },
+  "P314-07": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HingeBaseR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car."
+  },
+  "P314-08": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HingePinR HingePinL. Shoulder bolts with plain thread envelopes. Trial pivot only."
+  },
+  "P314-04": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HingeArmL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car."
+  },
+  "P314-06": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HingeBaseL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car."
+  },
+  "P314-20": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HoodCatch HoodCrosspin HoodPawl HoodRivet HoodCoil. Upper lock with pivoted safety lever, coil and crossbar. Lower lock and engagement unverified."
+  },
+  "P314-22": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HoodScrewR HoodScrewL. M6 x 15 upper lock screws. Plain thread envelopes."
+  },
+  "P314-34": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HoodFlatR HoodFlatL. B6.4 upper lock washers. Thickness estimated."
+  },
+  "P314-28": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HoodLockR HoodLockL. B6 split rings shown clamped. Confirm variant."
+  },
+  "P297-30": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "BucketDrainInnerR BucketDrainInnerL. Headlamp drain in the original F07 frame. Verify suffix, tube section and length."
+  },
+  "P297-33": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "BucketDrainOuterR BucketDrainOuterL. Headlamp drain in the original F07 frame. Verify suffix, tube section and length."
   }
 }

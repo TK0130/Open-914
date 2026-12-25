@@ -142,4 +142,5 @@ if __name__=='__main__':
     publish('rearhardware')
     publish('rearsway')
     publish('gutter')
+    publish('hooddetail')
     publish('boge')

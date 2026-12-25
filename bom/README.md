@@ -165,6 +165,22 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P142-03 |  | [GACamBearing2R / GACamBearing2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |
 | P142-07 |  | [GACamBearing3L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |
 | P142-11 |  | [GACamBearing3R. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |
+| P148-02 | 914 201 010 12 | [FuelCell. Pressed steel tank with steering recess and pinch seam. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P148-05 | 914 201 151 10 | [FuelBufferL. Slotted side buffer L. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P148-07 | 914 201 152 10 | [FuelBufferR. Slotted side buffer R. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P148-09 | 914 201 031 10 | [FuelBand. Centre restraining strap and end tabs. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P148-13 | 914 201 305 10 | [FuelBridge. Strap bridge over tank joint. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P148-15 | 900 027 014 01 | [FuelLock1, FuelLock2. B6 split ring. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P148-21 | 900 076 010 02 | [FuelNut. M6 strap nut. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P148-27 | N 010 212 14 | [FuelTension. M6 x 12 strap screw. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P148-57 | 914 201 893 10 | [FuelFlangeSeal. Eight-hole filler neck gasket. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P148-60 | 914 201 083 10 | [FuelExpansion. Expansion reservoir and recessed filler neck. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P149-04 | 914 201 207 10 | [FuelCap. Fluted fuel cap. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P149-09 | 914 201 227 10 | [FuelCapSeal. Fuel cap sealing ring. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P149-12 | N 014 741 1 | [FuelFillerFix1, FuelFillerFix2, FuelFillerFix3, FuelFillerFix4, FuelFillerFix5, FuelFillerFix6, FuelFillerFix7, FuelFillerFix8. Filler M5 x 15 screw. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P149-17 | 900 025 003 02 | [FuelFillerWasher1, FuelFillerWasher2, FuelFillerWasher3, FuelFillerWasher4, FuelFillerWasher5, FuelFillerWasher6, FuelFillerWasher7, FuelFillerWasher8. Filler 5.3 washer. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P149-20 | 900 075 057 02 | [FuelStayBolt. Expansion tank M6 x 16 screw. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P149-26 | 900 027 014 01 | [FuelStayLock. Expansion tank B6 split ring. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
 | P176-02 | 901 116 001 01 | [ClutchRing / ClutchCover / Diaphragm. Pressure ring. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P176-03 | PCG 116 011 05 | [ClutchDisc / Friction1 / Friction2. Rigid driven plate with 24 spline hub. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P178-02 | 901 116 087 11 | [ReleaseGuide. Release bearing guide sleeve. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
@@ -590,6 +606,10 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P417-15 | 111 953 245 E | [AuxNut / AuxPull / AuxInsert. Auxiliary switch switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P417-17 | 411 941 543 C | [FogNut / FogPull / FogInsert. Fog lamps switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P417-40 | PCG 652 104 11 | [LighterNut / LighterPull / LighterInsert. Lighter switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P421-10 | 901 741 801 00 | [FuelSender. Tubular fuel level sender. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P421-12 | 477 919 133 | [FuelSenderSeal. Five-hole sender seal. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P421-13 | N 011 556 2 | [FuelSenderWasher1, FuelSenderWasher2, FuelSenderWasher3, FuelSenderWasher4, FuelSenderWasher5. Sender 5.3 washer. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P421-15 | N 010 207 6 | [FuelSenderFix1, FuelSenderFix2, FuelSenderFix3, FuelSenderFix4, FuelSenderFix5. Sender M5 x 12 screw. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
 | P428-02 | 914 613 306 17 | [SwitchShell Switch housing and lock boss. No wiring or ignition internals.](../cad/axle/FrontAxle.step) | Study |
 | P428-08 | 914 613 913 14 | [SignalLever Turn signal lever. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P428-09 | 914 613 915 14 | [WiperLever Wiper lever. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |

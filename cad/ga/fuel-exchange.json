@@ -1,0 +1,29 @@
+{
+  "FuelTank-FuelCap": {
+    "faces": 75,
+    "edges": [
+      211,
+      211
+    ],
+    "boundary_mm": 1.246025375211444e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.11135975128854625,
+    "centroid_delta_mm": 3.9944698300826197e-07,
+    "volume_mm3": 58249.40788848627,
+    "adaptive_delta_mm3": 0.001785978747648187
+  },
+  "FuelTank-FuelCell": {
+    "faces": 748,
+    "edges": [
+      1670,
+      1670
+    ],
+    "boundary_mm": 1.642299852926491e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.317052882630378,
+    "centroid_delta_mm": 9.957503751673276e-08,
+    "original_centroid_delta_mm": 0.00021184478604198003,
+    "volume_mm3": 1146385.8477335712,
+    "adaptive_delta_mm3": 0.000582660548388958
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "FuelCell": [
+    "Pressed steel tank with steering recess and pinch seam",
+    "P148-02",
+    "#34383c",
+    [
+      -0.0,
+      -0.0,
+      -86.0
+    ],
+    "Fuel storage"
+  ],
+  "FuelBufferR": [
+    "Slotted side buffer R",
+    "P148-07",
+    "#49464a",
+    [
+      0.0,
+      95.0,
+      0.0
+    ],
+    "Tank retention"
+  ],
+  "FuelBufferL": [
+    "Slotted side buffer L",
+    "P148-05",
+    "#49464a",
+    [
+      -0.0,
+      -95.0,
+      -0.0
+    ],
+    "Tank retention"
+  ],
+  "FuelTension": [
+    "M6 x 12 strap screw",
+    "P148-27",
+    "#cdb687",
+    [
+      -50.0,
+      0.0,
+      115.0
+    ],
+    "Tank retention"
+  ],
+  "FuelNut": [
+    "M6 strap nut",
+    "P148-21",
+    "#cdb687",
+    [
+      55.0,
+      0.0,
+      115.0
+    ],
+    "Tank retention"
+  ],
+  "FuelLock1": [
+    "B6 split ring 1",
+    "P148-15",
+    "#a4afb3",
+    [
+      -22.0,
+      0.0,
+      115.0
+    ],
+    "Tank retention"
+  ],
+  "FuelLock2": [
+    "B6 split ring 2",
+    "P148-15",
+    "#a4afb3",
+    [
+      23.0,
+      0.0,
+      115.0
+    ],
+    "Tank retention"
+  ],
+  "FuelBridge": [
+    "Strap bridge over tank joint",
+    "P148-13",
+    "#49464a",
+    [
+      0.0,
+      0.0,
+      57.0
+    ],
+    "Tank retention"
+  ],
+  "FuelBand": [
+    "Centre restraining strap and end tabs",
+    "P148-09",
+    "#8e8274",
+    [
+      0.0,
+      0.0,
+      99.0
+    ],
+    "Tank retention"
+  ],
+  "FuelFlangeSeal": [
+    "Eight-hole filler neck gasket",
+    "P148-57",
+    "#49464a",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelStayLock": [
+    "Expansion tank B6 split ring",
+    "P149-26",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      142.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelStayBolt": [
+    "Expansion tank M6 x 16 screw",
+    "P149-20",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      175.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelExpansion": [
+    "Expansion reservoir and recessed filler neck",
+    "P148-60",
+    "#292c32",
+    [
+      0.0,
+      0.0,
+      100.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerWasher1": [
+    "Filler 5.3 washer 1",
+    "P149-17",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      147.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerFix1": [
+    "Filler M5 x 15 screw 1",
+    "P149-12",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      175.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerWasher2": [
+    "Filler 5.3 washer 2",
+    "P149-17",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      147.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerFix2": [
+    "Filler M5 x 15 screw 2",
+    "P149-12",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      175.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerWasher3": [
+    "Filler 5.3 washer 3",
+    "P149-17",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      147.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerFix3": [
+    "Filler M5 x 15 screw 3",
+    "P149-12",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      175.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerWasher4": [
+    "Filler 5.3 washer 4",
+    "P149-17",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      147.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerFix4": [
+    "Filler M5 x 15 screw 4",
+    "P149-12",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      175.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerWasher5": [
+    "Filler 5.3 washer 5",
+    "P149-17",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      147.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerFix5": [
+    "Filler M5 x 15 screw 5",
+    "P149-12",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      175.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerWasher6": [
+    "Filler 5.3 washer 6",
+    "P149-17",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      147.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerFix6": [
+    "Filler M5 x 15 screw 6",
+    "P149-12",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      175.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerWasher7": [
+    "Filler 5.3 washer 7",
+    "P149-17",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      147.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerFix7": [
+    "Filler M5 x 15 screw 7",
+    "P149-12",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      175.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerWasher8": [
+    "Filler 5.3 washer 8",
+    "P149-17",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      147.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelFillerFix8": [
+    "Filler M5 x 15 screw 8",
+    "P149-12",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      175.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelCapSeal": [
+    "Fuel cap sealing ring",
+    "P149-09",
+    "#49464a",
+    [
+      0.0,
+      0.0,
+      195.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelCap": [
+    "Fluted fuel cap",
+    "P149-04",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      232.0
+    ],
+    "Filler and vent"
+  ],
+  "FuelSenderSeal": [
+    "Five-hole sender seal",
+    "P421-12",
+    "#49464a",
+    [
+      0.0,
+      0.0,
+      240.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSender": [
+    "Tubular fuel level sender",
+    "P421-10",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      320.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSenderWasher1": [
+    "Sender 5.3 washer 1",
+    "P421-13",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      361.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSenderFix1": [
+    "Sender M5 x 12 screw 1",
+    "P421-15",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      389.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSenderWasher2": [
+    "Sender 5.3 washer 2",
+    "P421-13",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      361.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSenderFix2": [
+    "Sender M5 x 12 screw 2",
+    "P421-15",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      389.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSenderWasher3": [
+    "Sender 5.3 washer 3",
+    "P421-13",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      361.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSenderFix3": [
+    "Sender M5 x 12 screw 3",
+    "P421-15",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      389.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSenderWasher4": [
+    "Sender 5.3 washer 4",
+    "P421-13",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      361.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSenderFix4": [
+    "Sender M5 x 12 screw 4",
+    "P421-15",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      389.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSenderWasher5": [
+    "Sender 5.3 washer 5",
+    "P421-13",
+    "#a4afb3",
+    [
+      0.0,
+      0.0,
+      361.0
+    ],
+    "Tank sender"
+  ],
+  "FuelSenderFix5": [
+    "Sender M5 x 12 screw 5",
+    "P421-15",
+    "#cdb687",
+    [
+      0.0,
+      0.0,
+      389.0
+    ],
+    "Tank sender"
+  ]
+}

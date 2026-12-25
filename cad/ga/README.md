@@ -131,6 +131,43 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Fuel tank and filler
+
+[Installed study](https://tk0130.github.io/Open-914/#fuelbay) · [Tank assembly](https://tk0130.github.io/Open-914/#fueltank) · [Mountings](https://tk0130.github.io/Open-914/#fuelmount) · [Filler](https://tk0130.github.io/Open-914/#filler) · [Sender](https://tk0130.github.io/Open-914/#fuelsender) · [Steering recess](https://tk0130.github.io/Open-914/#fuelshaft) · [Both sides of the divider](https://tk0130.github.io/Open-914/#fuelcheck)
+
+**Image reference CAD.** [FuelTank.FCStd](FuelTank.FCStd) and [FuelTank.step](FuelTank.step) contain 43 solids covering 20 parts catalog lines. [FuelBay.FCStd](FuelBay.FCStd) adds 26 reference parts, with the hood, cowl and spare wheel initially hidden. The original installed master is unchanged. Use these files to compare shapes and plan measurements. Do not use them to fabricate a fuel system or certify fit.
+
+![Longitudinal CAD sections showing the spare, tank strap, steering relief, filler and fuel gauge sender](fuel.png)
+
+### Which parts are represented
+
+* [US PET 201-05, pages 147–150](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=147) lists tank **914 201 010 12** from chassis 47329 24903 and shows the side buffers, bridge over the joint, restraining strap and two lower connections. This study uses the standard US expansion tank **914 201 083 10**. The separate California entry and the 1975-on variant remain separate in the BOM. The neck belongs to item 18. Items 17, 19 and 20 supply the flange gasket, lid and lid seal. The eight M5 × 15 socket screws and 5.3 washers follow items 21 and 22. Each fastener position uses one catalog alternative.
+* The [1974 2.0 trunk photographs in lot 43444](https://bringatrailer.com/listing/1974-porsche-914-2-0-40/) show the shallow reservoir on the passenger side, its stepped rear edge, the well around the fluted cap and the central band. The [replacement tank photo](https://www.heritagepartscentre.com/uk/91420101012-fuel-tank.html) and [oblique view](https://pmbperformance.com/products/fuel-tank-for-porsche-914-74-76) guide the asymmetric shoulders, upright pinch seam, pressed relief and offset port locations. The [eight-hole gasket](https://914rubber.com/expansion-tank-gasket) helps identify the flange.
+* [US PET 903-05, items 27–30](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=421) supplies the sender **901 741 801 00**, seal and five M5 × 12 fasteners with washers. The [replacement sender listing](https://www.carid.com/uro-parts/fuel-tank-sending-unit-mpn-90174180100.html) gives a 40 mm tube diameter. The [914 sender discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/206444-troubleshooting-non-functional-fuel-guage.html) identifies ground, W and G. The tube length, terminal arrangement and bolt circle are estimates. Explode the assembly to see the sender under the expansion tank.
+* The smooth 1 mm nominal wall encloses a **62.31 L gross cavity** before the bosses and sender. The [62 L replacement specification](https://www.coolairvw.co.uk/product/91420101012/) was a scale check only. The model does not establish usable volume, reserve, baffles or fill level. In [the contact report](fuel-contact.json), `inside_mm3` measures solid material within the initial cavity. It excludes empty space inside the sender.
+
+### Static fit in the front compartment
+
+The [pair checks](fueltank-fit.json) cover the 121 internal pairs with intersecting bounding boxes. The [bay check](fuel-contact.json) covers another 100 candidate pairs against the references and rechecks the spare rim and tire against the divider. No pair exceeded 0.001 mm³ of common solid. Fifteen joints have positive planar contact, including both ends of the strap and both faces of each buffer. The contact areas count planar CAD faces only. They do not measure clamping force, rubber compression or sealing performance.
+
+| Closest surfaces in the saved pose | Gap in mm |
+|---|---:|
+| Expansion tank to fresh-air trough U02 | **1.00** |
+| Tank to revised luggage divider | 5.95 |
+| Spare tire to opposite side of divider | 20.17 |
+| Tank to lower steering shaft / boot | 35.52 / 23.38 |
+| Tank to rear wall U18 / pan | 17.72 / 15.00 |
+| Expansion tank to closed hood reinforcement | 19.39 |
+| Cap to hood reinforcement / outer skin | 32.56 / 43.45 |
+
+**Measure the trough clearance first.** A small change in the estimated reservoir lip, trough or mounting height could erase the gap. With a scale in frame, record the inboard lip relative to the fresh-air trough and bulkhead seal. Also measure the seam height, filler and sender centres, lower outlet spacing, column relief and strap anchors. Include the chassis range and emissions equipment in a [fit report](../../CONTRIBUTING.md).
+
+The drawn sections, flange pitch and clocking, gauges, threads, strap ears, end attachments and port positions remain provisional. The strap screw is represented in the clamped pose. The lower cushions, feed and return pipes, strainer, vapour plumbing, canister and drain routing remain open. The checks exclude those missing pieces, motion, service withdrawal and any existing clashes between reference parts.
+
+### Reproduce the fuel study
+
+With the [spare](#front-tow-bracket-and-spare-wheel), front bay, hood and master built, run [fuel_tank.py](fuel_tank.py) with FreeCAD Python. Run `python cad/fitments/exchange.py FuelTank` with the existing OCP environment to verify the [tank and cap STEP boundaries and mass properties](fuel-exchange.json). Run [fuel_check.py](fuel_check.py) with FreeCAD Python to reopen the solids, audit the installation and cut the four sections. Render them with [fuel_sheet.py](fuel_sheet.py) and rebuild the browser assets with [cooler_web.py](cooler_web.py).
+
 ## Headlamp mounts and travel
 
 [Operate the right lamp](https://tk0130.github.io/Open-914/#lamptravel) · [Both lamps](https://tk0130.github.io/Open-914/#liftpair) · [Inner pivot](https://tk0130.github.io/Open-914/#pivotinner) · [Outer pivot](https://tk0130.github.io/Open-914/#pivotouter) · [Beam and carrier](https://tk0130.github.io/Open-914/#liftpod) · [Earlier interference](https://tk0130.github.io/Open-914/#lampfit)

@@ -15,7 +15,7 @@ def check_seam(path,key,a,b,dv,dc,adaptive=False):
     import Part
     # The firewall trim and the long spring sweep also affect centroid
     # quadrature. Defer both integrals to the mandatory OCP audit below.
-    defer_center=adaptive and (path.stem,key) in {('Tub','TubC03'),('Strut','StrutCoil'),('HoodDetail','HoodWeb'),('Release','AssistCoilR'),('Release','AssistCoilL')}
+    defer_center=adaptive and (path.stem,key) in {('FuelTank','FuelCell'),('Tub','TubC03'),('Strut','StrutCoil'),('HoodDetail','HoodWeb'),('Release','AssistCoilR'),('Release','AssistCoilL')}
     assert len(a.Faces)==len(b.Faces) and (adaptive or dv<.1) and (defer_center or dc<.001),(key,dv,dc)
     def samples(q):
         return np.array([[list(e.valueAt(float(t))) for t in np.linspace(*e.ParameterRange,13)] for e in q.Edges])
@@ -56,7 +56,7 @@ def check_seam(path,key,a,b,dv,dc,adaptive=False):
     return False
 
 def check_fit(path,key,a,b,dv,dc):
-    engine=key in ('StowRim','ForkCover','TubC03','StrutCoil','ShockPinR','ShockPinL','SwayBar','BogeRodR','BogeRodL','HoodWeb','AssistCoilR','AssistCoilL') or key.startswith('GA') and (dv>.1 or dc>.001)
+    engine=key in ('FuelCell','FuelCap','StowRim','ForkCover','TubC03','StrutCoil','ShockPinR','ShockPinL','SwayBar','BogeRodR','BogeRodL','HoodWeb','AssistCoilR','AssistCoilL') or key.startswith('GA') and (dv>.1 or dc>.001)
     if key in drive_keys or engine:
         # STEP can split a periodic edge on the bell. Probe both trimmed
         # boundaries and send both solids to the independent OCP integrator.
@@ -103,7 +103,7 @@ if __name__=='__main__':
     tail='Hatch' in sys.argv or 'Bumper' in sys.argv
     axle='FrontAxle' in sys.argv
     drive='Drivetrain' in sys.argv
-    ga=any(k in sys.argv for k in ('GA20','Cooling','Transmission','Tub','Strut','RearHardware','RearSway','Boge','HoodDetail','Release','SpareFit'))
+    ga=any(k in sys.argv for k in ('GA20','Cooling','Transmission','Tub','Strut','RearHardware','RearSway','Boge','HoodDetail','Release','SpareFit','FuelTank'))
     pattern='-*.ga' if ga else '-*.drive' if drive else '-*.axle' if axle else '-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
     for name in sys.argv[1:]:
         for src in sorted(build.glob(name+pattern)):
@@ -131,11 +131,14 @@ if __name__=='__main__':
                 # on the original part as well as reproduce the STEP solid.
                 assert abs(raw-a)<.0001 and centre.Distance(x)<.000001,tag
                 row.update(method='analytic spherical cap',source_crosscheck_mm3=abs(raw-a))
-            if tag in ('Tub-TubC03','Strut-StrutCoil','HoodDetail-HoodWeb'):
+            if tag in ('FuelTank-FuelCell','Tub-TubC03','Strut-StrutCoil','HoodDetail-HoodWeb'):
                 row['original_centroid_delta_mm']=row['centroid_delta_mm']
             row.update(volume_mm3=a,adaptive_delta_mm3=abs(a-b),centroid_delta_mm=x.Distance(y))
             if ga or drive:assert row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001,tag
             print(tag,row,flush=True);report[tag]=row
+    if sys.argv[1:]==['FuelTank']:
+        assert set(report)=={'FuelTank-FuelCell','FuelTank-FuelCap'}
+        (here.parent/'ga/fuel-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
     if sys.argv[1:]==['SpareFit']:
         assert set(report)=={'SpareFit-StowRim'}
         (here.parent/'ga/spare-exchange.json').write_text(json.dumps(report,indent=2)+'\n')

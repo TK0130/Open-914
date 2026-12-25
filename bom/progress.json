@@ -2658,5 +2658,105 @@
     "state": "Study",
     "path": "cad/ga/SpareFit.step",
     "note": "StowSaddle. Saddle on the pan underside. Verify welds, shape and station."
+  },
+  "P148-02": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelCell. Pressed steel tank with steering recess and pinch seam. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-07": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelBufferR. Slotted side buffer R. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-05": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelBufferL. Slotted side buffer L. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-27": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelTension. M6 x 12 strap screw. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-21": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelNut. M6 strap nut. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-15": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelLock1, FuelLock2. B6 split ring. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-13": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelBridge. Strap bridge over tank joint. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-09": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelBand. Centre restraining strap and end tabs. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-57": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelFlangeSeal. Eight-hole filler neck gasket. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-26": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelStayLock. Expansion tank B6 split ring. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-20": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelStayBolt. Expansion tank M6 x 16 screw. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-60": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelExpansion. Expansion reservoir and recessed filler neck. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-17": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelFillerWasher1, FuelFillerWasher2, FuelFillerWasher3, FuelFillerWasher4, FuelFillerWasher5, FuelFillerWasher6, FuelFillerWasher7, FuelFillerWasher8. Filler 5.3 washer. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-12": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelFillerFix1, FuelFillerFix2, FuelFillerFix3, FuelFillerFix4, FuelFillerFix5, FuelFillerFix6, FuelFillerFix7, FuelFillerFix8. Filler M5 x 15 screw. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-09": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelCapSeal. Fuel cap sealing ring. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-04": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelCap. Fluted fuel cap. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P421-12": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelSenderSeal. Five-hole sender seal. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P421-10": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelSender. Tubular fuel level sender. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P421-13": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelSenderWasher1, FuelSenderWasher2, FuelSenderWasher3, FuelSenderWasher4, FuelSenderWasher5. Sender 5.3 washer. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P421-15": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelSenderFix1, FuelSenderFix2, FuelSenderFix3, FuelSenderFix4, FuelSenderFix5. Sender M5 x 12 screw. US 1974 photo and catalog study. Verify dimensions and fit on the car."
   }
 }

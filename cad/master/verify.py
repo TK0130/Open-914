@@ -732,8 +732,8 @@ for side,n in [('R',1),('L',-1)]:
 # Front seal runs and damper detail are separate from the installed master.
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
-study_pet={**trim_pet,**{r['id']:r for f in ('6','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10}
+study_pet={**trim_pet,**{r['id']:r for f in ('2','6','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -938,6 +938,26 @@ assert stow['gap_mm']['StowTire StowDivider']>19 and stow['gap_mm']['StowTire No
 assert len(stow['references'])==37 and max(stow['tested_mm3'].values())<.001
 rim=read(ga_folder/'spare-exchange.json')['SpareFit-StowRim']
 assert rim['adaptive_delta_mm3']<.1 and max(rim['centroid_delta_mm'],rim['boundary_mm'])<.001
+
+fuel=read(ga_folder/'fueltank.json')
+fuel_fit=read(ga_folder/'fuel-contact.json')
+assert set(features(ga_folder/'FuelBay.FCStd'))==set(fuel)|set(fuel_fit['references'])
+assert 'F04' not in fuel_fit['references'] and 'StowDivider' in fuel_fit['references']
+assert len({v[1] for v in fuel.values()})==20
+for key in {v[1] for v in fuel.values()}:
+    assert sum(v[1]==key for v in fuel.values())==int(study_pet[key]['qty'])
+assert 61<fuel_fit['gross_litres']<64
+assert len(fuel_fit['tested_mm3'])>=100 and max(fuel_fit['tested_mm3'].values())<.001
+assert set(fuel_fit['spare_mm3'])=={'StowRim','StowTire'} and max(fuel_fit['spare_mm3'].values())<.001
+assert len(fuel_fit['contacts_mm2'])>=15 and min(fuel_fit['contacts_mm2'].values())>0
+assert min(fuel_fit['gap_mm'].values())>0
+assert fuel_fit['gap_mm']['StowTire StowDivider']==stow['gap_mm']['StowTire StowDivider']
+assert fuel_fit['gap_mm']['FuelCell StowDivider']>5
+assert fuel_fit['gap_mm']['FuelExpansion U02']>=.99
+fuel_step=read(ga_folder/'fuel-exchange.json')
+assert set(fuel_step)=={'FuelTank-FuelCell','FuelTank-FuelCap'}
+for item in fuel_step.values():
+    assert item['adaptive_delta_mm3']<.1 and max(item['boundary_mm'],item['centroid_delta_mm'])<.001
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

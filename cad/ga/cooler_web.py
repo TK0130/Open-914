@@ -167,5 +167,6 @@ if __name__=='__main__':
     publish('frontcircuits')
     publish('supportdetails')
     publish('engineservices')
+    publish('gaexhaust')
     publish('hingetrace')
     publish('boge')

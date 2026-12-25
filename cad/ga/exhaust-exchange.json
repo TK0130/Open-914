@@ -1,0 +1,16 @@
+{
+  "GAExhaust-SilencerCan": {
+    "faces": 15,
+    "edges": [
+      35,
+      35
+    ],
+    "boundary_mm": 4.4656189879662244e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 28.319126998772845,
+    "centroid_delta_mm": 1.015446806870915e-08,
+    "original_centroid_delta_mm": 0.002113931483311739,
+    "volume_mm3": 812595.7250986863,
+    "adaptive_delta_mm3": 0.00011202762834727764
+  }
+}

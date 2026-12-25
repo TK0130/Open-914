@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -1076,6 +1076,21 @@ exchange_services=read(ga_folder/'services-exchange.json')
 assert set(exchange_services)=={'EngineServices-'+k for k in ['HeatTunnel','HeatBoxL','HeatBoxR']}
 for r in exchange_services.values():
     assert r['adaptive_delta_mm3']<.1 and r['centroid_delta_mm']<.001 and r['boundary_mm']<.001
+
+exhaust=read(ga_folder/'gaexhaust.json')
+exhaust_fit=read(ga_folder/'exhaust-check.json')
+assert len(exhaust_fit['tested_mm3'])>=121 and max(exhaust_fit['tested_mm3'].values())<.001
+assert len(exhaust_fit['contacts_mm2'])==20 and min(exhaust_fit['contacts_mm2'].values())>0
+assert len(exhaust_fit['gap_mm'])==8 and min(exhaust_fit['gap_mm'].values())>4
+assert abs(exhaust_fit['gap_mm']['SilencerTip B10']-33)<.01
+assert {exhaust['HXUpper'+h][1] for h in 'LR'}=={'P167-20','P167-30'}
+assert exhaust['SilencerCan'][1]=='P161-29' and exhaust['FuelRearBowl'][1]=='P152-50'
+assert len({v[1] for v in exhaust.values()})==16
+assert sum(v[1]=='P161-42' for v in exhaust.values())==6
+installed_exhaust={k for k,v in features(ga_folder/'ExhaustDrive.FCStd').items() if v=='Part::Feature'}
+assert len(installed_exhaust)==927 and installed_exhaust==new_drive|set(exhaust)|{'TunnelFeed','TunnelReturn','SleeveFeed','SleeveReturn'}
+can=read(ga_folder/'exhaust-exchange.json')['GAExhaust-SilencerCan']
+assert can['adaptive_delta_mm3']<.1 and can['centroid_delta_mm']<.001 and can['boundary_mm']<.001
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

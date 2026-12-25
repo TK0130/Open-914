@@ -131,6 +131,44 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## GA exhaust and fuel filter
+
+[Explode the exhaust](https://tk0130.github.io/Open-914/#gaexhaust) · [See it under the car](https://tk0130.github.io/Open-914/#exhaustfit) · [Inspect the filter and pump](https://tk0130.github.io/Open-914/#fuelrear) · [FreeCAD](GAExhaust.FCStd) · [STEP](GAExhaust.step) · [Installed drivetrain and cabin](ExhaustDrive.FCStd)
+
+**Image reference CAD.** The 62 new solids cover 16 catalog rows. The [927-part installation](https://tk0130.github.io/Open-914/#exhaustdrive) adds those solids and the two existing tunnel fuel lines and their sleeves to the 861-part rear service study. The complete car includes the same changes. Both are static layouts. Check dimensions on an identified 1974 GA car before using this study for fabrication or service.
+
+### Exhaust layout
+
+[PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) identifies the GA exchangers as **039 256 091** and **039 256 092** through GA0 016 000. The A-suffix units belong to the later arrangement. [PET 202-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=160) identifies the GA silencer, two 039 251 261 gaskets and six M8 × 31 studs.
+
+* [Left](https://tk0130.github.io/Open-914/#leftheat) and [right](https://tk0130.github.io/Open-914/#rightheat) jackets follow the curved twin-pipe layout in the [Partworks view](https://partworks.de/Waermetauscher-fuer-PORSCHE-914-4-2-0-039256091) and [SSI replacement photographs](https://www.design911.co.uk/p/exhaust-heat-exchangers--stainless-steel-porsche-914-4-72-75/). The two stampings separate at the seam. End plates close the jackets around the primaries. The outlet elbows meet the existing flapper housings. The blower inlets, original surface beads and attachment tabs still need documentation.
+* [Four primary pipes](https://tk0130.github.io/Open-914/#primaries) use the same bank stagger and exhaust port calculation as [the cylinder heads](castings.py). Each pipe has a flange and sealing ring. The assumed 33.6 mm OD and 29.8 mm bore suit the modeled head recesses. The bends, shroud profiles, inlet axes at Y ±334 and three-hole pattern are reconstructed. Check especially the two port centres and the end-flange spacing with both exchangers mounted.
+* The [silencer](https://tk0130.github.io/Open-914/#muffler) has a transverse hollow casing, folded lip, four inlet necks, two flanges and a left outlet. See the [front view of the Dansk replacement](https://patrickmotorsports.com/products/exhpcg251051d) and [Dansk 91.406 catalog](https://www.rsworkshop.ch/downloaded/pet-porsche/Porsche_Dansk_catalogue_uk.pdf#page=25). The 48 mm outlet is a replacement specification. Accessory tip length and interchangeability remain unverified. The 940 × 180 mm can envelope is estimated. The outlet follows the existing apron opening at Y −585, Z 99. Internal baffles, the gearbox hanger 039 251 067, head studs and some small hardware remain outstanding.
+
+### Rear fuel connections
+
+[PET 201-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=151) and the [1970–74 hose sketch](https://bowlsby.net/914/Classic/zTN_FI_Hose_FuelPump_1970-74.jpg) give the layout. The modeled inlet runs from the 10 mm tunnel pipe to the filter. The filter connects to the pump suction port with a 300 mm hose. The short return branch is 35 mm and the delivery stub is 80 mm. The [tee photo](https://outlawparts.eu/pt/conector-em-t-do-tubo-de-combustivel-plastico) informs the three ridged ends. The remaining return and pressure lines, clamps and filter restraint are absent. Port locations and hose expansion at barbs are trial geometry. Check stamped pump markings on the car.
+
+The factory drawing shows a box-shaped filter. The [KL 11](https://tk0130.github.io/Open-914/#filteronly) is the cylindrical replacement pictured for [311 133 511 D](https://914rubber.com/fuel-filter/). Its bowl, cap and crimp share that assembly reference. The [MAHLE table](https://shrpishro.com/wp-content/uploads/2021/11/MAHLE-FILTER.pdf#page=394) and [KL 11 dimensions](https://plenty.parts/parts/mahle-original/filters/mahle-original-kl11-fuel-filter-p2070818) give 100 mm overall, 45 × 64 mm body, 51.5 mm maximum diameter and two 8 mm connections. The crimp section and nipple beads are estimated. Filter media are omitted.
+
+### Static checks
+
+The [internal solid check](gaexhaust-fit.json) and [registered comparison](exhaust-check.json) found no common volume above 0.001 mm³ in tested pairs. The comparison covers 121 candidate pairs and confirms 20 mating faces including all four port seals and both sides of both silencer gaskets. Selected minimum distances in the model are as follows.
+
+| Pair | Gap in mm |
+|---|---:|
+| Right heater elbow to valve cover | 4.11 |
+| Left / right elbow to engine bar | 11.27 / 13.50 |
+| Left jacket to shift rod | 12.00 |
+| Filter rim to cooling air inlet | 16.84 |
+| Outlet sleeve to rear apron | 33.00 |
+
+These results exclude thermal expansion, engine roll, shifting and suspension motion. They do not establish safe heat clearances or resolve the earlier rear wheel conflicts.
+
+### Rebuild
+
+With the preceding rear service study and master meshes available, run [ga_exhaust.py](ga_exhaust.py) in FreeCAD Python. Run `python cad/fitments/exchange.py GAExhaust` using the OCP environment to check the [silencer STEP boundaries and adaptive integrals](exhaust-exchange.json). Then run [exhaust_check.py](exhaust_check.py) and [exhaust_assembly.py](exhaust_assembly.py) in FreeCAD Python. Publish `gaexhaust` through [cooler_web.py](cooler_web.py).
+
 ## Rear services
 
 [Inspect all 47 solids](https://tk0130.github.io/Open-914/#servicelayout) · [Installed drivetrain and cabin](https://tk0130.github.io/Open-914/#servicedrive) · [FreeCAD](EngineServices.FCStd) · [STEP](EngineServices.step) · [861-part installation](ServiceDrive.FCStd)

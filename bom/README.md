@@ -192,6 +192,12 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P152-10 |  | [LoopReturn. 440 mm return cut from 7 x 12 stock (P152-06). US 1974 image and catalog study. Confirm dimensions and fit on the car.](../cad/ga/FrontCircuits.step) | Study |
 | P152-15 | 914 356 062 01 | [TunnelFeed. Feed pipe through center tunnel. US 1974 image and catalog study. Confirm dimensions and fit on the car.](../cad/ga/FrontCircuits.step) | Study |
 | P152-24 | 914 356 063 00 | [TunnelReturn. Return pipe through center tunnel. US 1974 image and catalog study. Confirm dimensions and fit on the car.](../cad/ga/FrontCircuits.step) | Study |
+| P152-38 |  | [FuelRearDelivery. Image reference CAD. PET hose cut length in the installed trial. Verify connections.](../cad/ga/GAExhaust.step) | Study |
+| P152-47 | 914 356 525 00 | [FuelRearIntake. Image reference CAD. Trial moulded inlet route from 10 mm tunnel line. Verify hose profile.](../cad/ga/GAExhaust.step) | Study |
+| P152-50 | 311 133 511 D | [FuelRearBowl, FuelRearCap, FuelRearCrimp. Image reference CAD. MAHLE KL 11 replacement envelope. Original PET casing differs. Filter media omitted.](../cad/ga/GAExhaust.step) | Study |
+| P152-57 |  | [FuelRearSuction. Image reference CAD. PET hose cut length in the installed trial. Verify connections.](../cad/ga/GAExhaust.step) | Study |
+| P152-61 | 022 133 525 A | [FuelRearTee. Image reference CAD. Return tee with open ends for future engine and return pipes.](../cad/ga/GAExhaust.step) | Study |
+| P153-06 |  | [FuelRearBypass. Image reference CAD. PET hose cut length in the installed trial. Verify connections.](../cad/ga/GAExhaust.step) | Study |
 | P153-13 | 311 906 091 D | [PumpCan, PumpPortS, PumpPortD, PumpPortR, PumpHead, PumpPlug. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation.](../cad/ga/EngineServices.step) | Study |
 | P153-61 | 914 356 201 00 | [SleeveReturn. Photo-based rear firewall sleeve for 8 mm return. GA trial only. Verify hole, barrel, flange and application.](../cad/ga/FrontCircuits.step) | Study |
 | P153-62 | 914 356 202 00 | [SleeveFeed. Photo-based rear firewall sleeve for 10 mm feed. GA trial only. Verify hole, barrel, flange and application.](../cad/ga/FrontCircuits.step) | Study |
@@ -200,8 +206,18 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P154-38 | 900 076 010 02 | [PumpNut1, PumpNut2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation.](../cad/ga/EngineServices.step) | Study |
 | P154-52 | 900 027 014 01 | [PumpLock1, PumpLock2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation.](../cad/ga/EngineServices.step) | Study |
 | P154-58 | 900 076 010 02 | [PumpTopNut1, PumpTopNut2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation.](../cad/ga/EngineServices.step) | Study |
+| P161-13 | N 011 670 1 | [JointWasherL1, JointWasherL2, JointWasherL3, JointWasherR1, JointWasherR2, JointWasherR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated.](../cad/ga/GAExhaust.step) | Study |
+| P161-15 | 311 101 463 | [JointNutL1, JointNutL2, JointNutL3, JointNutR1, JointNutR2, JointNutR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated.](../cad/ga/GAExhaust.step) | Study |
+| P161-29 | PCG 251 051 D | [SilencerFlangeL, SilencerPortL1, SilencerPortL2, SilencerFlangeR, SilencerPortR1, SilencerPortR2, SilencerCan, SilencerLip, SilencerBend. Image reference CAD. GA transverse exterior and inlet tubes. No internal baffles or hanger.](../cad/ga/GAExhaust.step) | Study |
+| P161-41 | 000 071 347 | [SilencerTip. Image reference CAD. Trial tip based on 48 mm Dansk outlet. Verify accessory fit.](../cad/ga/GAExhaust.step) | Study |
+| P161-42 | N 014 463 2 | [JointStudL1, JointStudL2, JointStudL3, JointStudR1, JointStudR2, JointStudR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated.](../cad/ga/GAExhaust.step) | Study |
+| P162-47 | 039 251 261 | [HXGasketL, HXGasketR. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated.](../cad/ga/GAExhaust.step) | Study |
+| P167-20 | 039 256 091 | [HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger.](../cad/ga/GAExhaust.step) | Study |
+| P167-30 | 039 256 092 | [HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger.](../cad/ga/GAExhaust.step) | Study |
+| P167-43 | 022 256 121 | [HXElbowL, HXElbowR. Image reference CAD. Trial outlet covers to control boxes. Check elbow position and flange fit.](../cad/ga/GAExhaust.step) | Study |
 | P167-50 | 022 256 205 B | [HeatBoxL, HeatCapL, HeatVaneL. Image reference CAD. Check neck axes, flap travel and connections to the body.](../cad/ga/EngineServices.step) | Study |
 | P167-51 | 022 256 206 B | [HeatBoxR, HeatCapR, HeatVaneR. Image reference CAD. Check neck axes, flap travel and connections to the body.](../cad/ga/EngineServices.step) | Study |
+| P168-08 | 039 256 251 | [HXSealAL, HXSealBL, HXSealAR, HXSealBR. Image reference CAD. Sealing rings fitted to the CAD head counterbores. Verify production dimensions.](../cad/ga/GAExhaust.step) | Study |
 | P168-61 | 914 572 153 10 | [HeatDuctL. Image reference CAD. Check neck axes, flap travel and connections to the body.](../cad/ga/EngineServices.step) | Study |
 | P169-07 | 930 211 622 01 | [HeatDuctR. Image reference CAD. Check neck axes, flap travel and connections to the body.](../cad/ga/EngineServices.step) | Study |
 | P176-02 | 901 116 001 01 | [ClutchRing / ClutchCover / Diaphragm. Pressure ring. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |

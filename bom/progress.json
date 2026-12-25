@@ -3103,5 +3103,85 @@
     "state": "Study",
     "path": "cad/ga/EngineServices.step",
     "note": "HeatBoxR, HeatCapR, HeatVaneR. Image reference CAD. Check neck axes, flap travel and connections to the body."
+  },
+  "P167-20": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger."
+  },
+  "P168-08": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "HXSealAL, HXSealBL, HXSealAR, HXSealBR. Image reference CAD. Sealing rings fitted to the CAD head counterbores. Verify production dimensions."
+  },
+  "P162-47": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "HXGasketL, HXGasketR. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+  },
+  "P167-43": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "HXElbowL, HXElbowR. Image reference CAD. Trial outlet covers to control boxes. Check elbow position and flange fit."
+  },
+  "P167-30": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger."
+  },
+  "P161-29": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "SilencerFlangeL, SilencerPortL1, SilencerPortL2, SilencerFlangeR, SilencerPortR1, SilencerPortR2, SilencerCan, SilencerLip, SilencerBend. Image reference CAD. GA transverse exterior and inlet tubes. No internal baffles or hanger."
+  },
+  "P161-42": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "JointStudL1, JointStudL2, JointStudL3, JointStudR1, JointStudR2, JointStudR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+  },
+  "P161-13": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "JointWasherL1, JointWasherL2, JointWasherL3, JointWasherR1, JointWasherR2, JointWasherR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+  },
+  "P161-15": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "JointNutL1, JointNutL2, JointNutL3, JointNutR1, JointNutR2, JointNutR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+  },
+  "P161-41": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "SilencerTip. Image reference CAD. Trial tip based on 48 mm Dansk outlet. Verify accessory fit."
+  },
+  "P152-50": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearBowl, FuelRearCap, FuelRearCrimp. Image reference CAD. MAHLE KL 11 replacement envelope. Original PET casing differs. Filter media omitted."
+  },
+  "P152-57": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearSuction. Image reference CAD. PET hose cut length in the installed trial. Verify connections."
+  },
+  "P152-47": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearIntake. Image reference CAD. Trial moulded inlet route from 10 mm tunnel line. Verify hose profile."
+  },
+  "P152-61": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearTee. Image reference CAD. Return tee with open ends for future engine and return pipes."
+  },
+  "P153-06": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearBypass. Image reference CAD. PET hose cut length in the installed trial. Verify connections."
+  },
+  "P152-38": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearDelivery. Image reference CAD. PET hose cut length in the installed trial. Verify connections."
   }
 }

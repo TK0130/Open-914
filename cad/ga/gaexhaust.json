@@ -1,0 +1,684 @@
+{
+  "HXPipeAL": [
+    "Formed exhaust primary A L",
+    "P167-20",
+    "#928575",
+    [
+      0.0,
+      -75.0,
+      -95.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXSealAL": [
+    "Exhaust port sealing ring A L",
+    "P168-08",
+    "#b59a74",
+    [
+      0.0,
+      0.0,
+      62.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXEarAL": [
+    "Two-hole port flange A L",
+    "P167-20",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXPipeBL": [
+    "Formed exhaust primary B L",
+    "P167-20",
+    "#928575",
+    [
+      0.0,
+      60.0,
+      -95.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXSealBL": [
+    "Exhaust port sealing ring B L",
+    "P168-08",
+    "#b59a74",
+    [
+      0.0,
+      0.0,
+      62.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXEarBL": [
+    "Two-hole port flange B L",
+    "P167-20",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXUpperL": [
+    "Upper heater jacket with entry reliefs L",
+    "P167-20",
+    "#a8a499",
+    [
+      0.0,
+      0.0,
+      110.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXLowerL": [
+    "Lower heater jacket and seam L",
+    "P167-20",
+    "#a8a499",
+    [
+      -0.0,
+      -0.0,
+      -162.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXEndL": [
+    "Twin exit closing plate L",
+    "P167-20",
+    "#666b6c",
+    [
+      76.0,
+      0.0,
+      0.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXFrontL": [
+    "Air outlet end plate L",
+    "P167-20",
+    "#666b6c",
+    [
+      -60.0,
+      -0.0,
+      -0.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXRearL": [
+    "Twin port three-bolt flange L",
+    "P167-20",
+    "#666b6c",
+    [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXGasketL": [
+    "GA silencer gasket L",
+    "P162-47",
+    "#766d64",
+    [
+      87.0,
+      0.0,
+      0.0
+    ],
+    "Exhaust joints"
+  ],
+  "HXElbowL": [
+    "Hot air connection to flapper L",
+    "P167-43",
+    "#666b6c",
+    [
+      -75.0,
+      0.0,
+      85.0
+    ],
+    "Heat exchanger L"
+  ],
+  "HXPipeAR": [
+    "Formed exhaust primary A R",
+    "P167-30",
+    "#928575",
+    [
+      0.0,
+      75.0,
+      -95.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXSealAR": [
+    "Exhaust port sealing ring A R",
+    "P168-08",
+    "#b59a74",
+    [
+      0.0,
+      0.0,
+      62.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXEarAR": [
+    "Two-hole port flange A R",
+    "P167-30",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXPipeBR": [
+    "Formed exhaust primary B R",
+    "P167-30",
+    "#928575",
+    [
+      0.0,
+      -60.0,
+      -95.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXSealBR": [
+    "Exhaust port sealing ring B R",
+    "P168-08",
+    "#b59a74",
+    [
+      0.0,
+      0.0,
+      62.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXEarBR": [
+    "Two-hole port flange B R",
+    "P167-30",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXUpperR": [
+    "Upper heater jacket with entry reliefs R",
+    "P167-30",
+    "#a8a499",
+    [
+      0.0,
+      0.0,
+      110.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXLowerR": [
+    "Lower heater jacket and seam R",
+    "P167-30",
+    "#a8a499",
+    [
+      -0.0,
+      -0.0,
+      -162.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXEndR": [
+    "Twin exit closing plate R",
+    "P167-30",
+    "#666b6c",
+    [
+      76.0,
+      0.0,
+      0.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXFrontR": [
+    "Air outlet end plate R",
+    "P167-30",
+    "#666b6c",
+    [
+      -60.0,
+      -0.0,
+      -0.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXRearR": [
+    "Twin port three-bolt flange R",
+    "P167-30",
+    "#666b6c",
+    [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "Heat exchanger R"
+  ],
+  "HXGasketR": [
+    "GA silencer gasket R",
+    "P162-47",
+    "#766d64",
+    [
+      87.0,
+      0.0,
+      0.0
+    ],
+    "Exhaust joints"
+  ],
+  "HXElbowR": [
+    "Hot air connection to flapper R",
+    "P167-43",
+    "#666b6c",
+    [
+      -75.0,
+      0.0,
+      85.0
+    ],
+    "Heat exchanger R"
+  ],
+  "SilencerFlangeL": [
+    "GA silencer inlet flange L",
+    "P161-29",
+    "#666b6c",
+    [
+      105.0,
+      0.0,
+      0.0
+    ],
+    "GA muffler"
+  ],
+  "SilencerPortL1": [
+    "Inlet neck L1",
+    "P161-29",
+    "#928575",
+    [
+      100.0,
+      0.0,
+      -65.0
+    ],
+    "GA muffler"
+  ],
+  "SilencerPortL2": [
+    "Inlet neck L2",
+    "P161-29",
+    "#928575",
+    [
+      100.0,
+      0.0,
+      65.0
+    ],
+    "GA muffler"
+  ],
+  "JointStudL1": [
+    "M8 x 31 silencer stud L1",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointWasherL1": [
+    "8.4 mm flange washer L1",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointNutL1": [
+    "M8 self-locking flange nut L1",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointStudL2": [
+    "M8 x 31 silencer stud L2",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointWasherL2": [
+    "8.4 mm flange washer L2",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointNutL2": [
+    "M8 self-locking flange nut L2",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointStudL3": [
+    "M8 x 31 silencer stud L3",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointWasherL3": [
+    "8.4 mm flange washer L3",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointNutL3": [
+    "M8 self-locking flange nut L3",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "SilencerFlangeR": [
+    "GA silencer inlet flange R",
+    "P161-29",
+    "#666b6c",
+    [
+      105.0,
+      0.0,
+      0.0
+    ],
+    "GA muffler"
+  ],
+  "SilencerPortR1": [
+    "Inlet neck R1",
+    "P161-29",
+    "#928575",
+    [
+      100.0,
+      0.0,
+      -65.0
+    ],
+    "GA muffler"
+  ],
+  "SilencerPortR2": [
+    "Inlet neck R2",
+    "P161-29",
+    "#928575",
+    [
+      100.0,
+      0.0,
+      65.0
+    ],
+    "GA muffler"
+  ],
+  "JointStudR1": [
+    "M8 x 31 silencer stud R1",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointWasherR1": [
+    "8.4 mm flange washer R1",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointNutR1": [
+    "M8 self-locking flange nut R1",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointStudR2": [
+    "M8 x 31 silencer stud R2",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointWasherR2": [
+    "8.4 mm flange washer R2",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointNutR2": [
+    "M8 self-locking flange nut R2",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointStudR3": [
+    "M8 x 31 silencer stud R3",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointWasherR3": [
+    "8.4 mm flange washer R3",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "JointNutR3": [
+    "M8 self-locking flange nut R3",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Exhaust joints"
+  ],
+  "SilencerCan": [
+    "Transverse silencer casing, open interior",
+    "P161-29",
+    "#676d71",
+    [
+      210.0,
+      0.0,
+      0.0
+    ],
+    "GA muffler"
+  ],
+  "SilencerLip": [
+    "Folded silencer perimeter seam",
+    "P161-29",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      116.0
+    ],
+    "GA muffler"
+  ],
+  "SilencerBend": [
+    "Left outlet elbow",
+    "P161-29",
+    "#666b6c",
+    [
+      -0.0,
+      -130.0,
+      -0.0
+    ],
+    "GA muffler"
+  ],
+  "SilencerTip": [
+    "48 mm polished outlet sleeve",
+    "P161-41",
+    "#c3caca",
+    [
+      150.0,
+      0.0,
+      0.0
+    ],
+    "GA muffler"
+  ],
+  "FuelRearBowl": [
+    "KL 11 replacement - Inlet bowl",
+    "P152-50",
+    "#e5dcc1",
+    [
+      -0.0,
+      -80.0,
+      -0.0
+    ],
+    "Filter and return branch"
+  ],
+  "FuelRearCap": [
+    "KL 11 replacement - Outlet cap",
+    "P152-50",
+    "#b0b1a9",
+    [
+      0.0,
+      80.0,
+      0.0
+    ],
+    "Filter and return branch"
+  ],
+  "FuelRearCrimp": [
+    "KL 11 replacement - Crimped filter rim",
+    "P152-50",
+    "#c3caca",
+    [
+      0.0,
+      40.0,
+      0.0
+    ],
+    "Filter and return branch"
+  ],
+  "FuelRearSuction": [
+    "300 mm filter to pump S hose",
+    "P152-57",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      65.0
+    ],
+    "Filter and return branch"
+  ],
+  "FuelRearIntake": [
+    "Moulded intake hose to filter",
+    "P152-47",
+    "#25282c",
+    [
+      -0.0,
+      -96.0,
+      -0.0
+    ],
+    "Filter and return branch"
+  ],
+  "FuelRearTee": [
+    "Three-way return connector",
+    "P152-61",
+    "#676d71",
+    [
+      -0.0,
+      -67.0,
+      -0.0
+    ],
+    "Filter and return branch"
+  ],
+  "FuelRearBypass": [
+    "35 mm pump bypass hose",
+    "P153-06",
+    "#25282c",
+    [
+      -98.0,
+      -0.0,
+      -0.0
+    ],
+    "Filter and return branch"
+  ],
+  "FuelRearDelivery": [
+    "80 mm pump delivery hose",
+    "P152-38",
+    "#25282c",
+    [
+      -98.0,
+      -0.0,
+      -0.0
+    ],
+    "Filter and return branch"
+  ]
+}

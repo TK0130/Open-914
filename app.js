@@ -140,7 +140,12 @@ const engineSupport=o=>o.group===detailGroups[0]||supportSet.engine.includes(o.k
 const gearSupport=o=>o.group===detailGroups[1]||supportSet.gearbox.includes(o.key);
 const lateSupport=o=>engineSupport(o)||gearSupport(o);
 const revisedDrive=o=>supportNew(o)||(tubFit(o)&&!supportSet.omitted.includes(o.key));
-const assembled=o=>revisedDrive(o)||(o.base&&!cabinOmit.has(o.key)&&!supportSet.omitted.includes(o.key));
+const rearGroups=['Side shift linkage','Rear fuel pump','Heater valves and ducts','Heater controls','Service apertures'];
+const retroViews=['service','servicedrive','shiftrod','rearflow','flappers','heating','pumpfit','servicelayout'];
+const rearService=o=>rearGroups.includes(o.group);
+const retired=new Set(['SelectorRod','TubC03','TubC05','R10R']);
+const serviceDrive=o=>rearService(o)||(revisedDrive(o)&&!retired.has(o.key));
+const assembled=o=>serviceDrive(o)||(o.base&&!retired.has(o.key)&&!cabinOmit.has(o.key)&&!supportSet.omitted.includes(o.key));
 const tubViews=['tubfit','tubcar','tubpan','tubseat','tubports','tubsides','tubparts'];
 const tubStudy=o=>o.group.startsWith('Cabin fit ');
 const tubBody=o=>tubStudy(o)||['RegUpper','C11','C12','C07L','C07R','C10L','C10R'].includes(o.key);
@@ -203,7 +208,14 @@ function cabinPrints(){
 }
 const movingUnit=o=>gaPart(o)||airPart(o)||gearbox(o)||o.group==='Clutch';
 const views={
- service:['Complete car',assembled,'Includes the late engine bar and gearbox mounts. Choose Engine and gearbox supports to see them together. FreeCAD opens the 817-part drivetrain and cabin study. STEP contains the supports.'],
+ service:['Complete car',assembled,'Choose Entire vehicle or a subassembly beside Explode. Reassemble resets the slider. FreeCAD opens the drivetrain and cabin study. STEP contains the rear service parts.'],
+ servicedrive:['Drivetrain with rear services',serviceDrive,'Cabin and drivetrain with the revised tunnel and firewall, side shift, fuel pump and heating system.'],
+ servicelayout:['Rear services',rearService,'Select a group beside Explode to separate just the linkage, pump, controls or valves. The three panels carry trial holes.'],
+ shiftrod:['Side shift through engine bar',o=>o.group===rearGroups[0]||['SupportBar','ShiftBall','ShiftConsole','SelectorFork'].includes(o.key),'The static rod clears the 56 mm throat by 18 mm. The selected gear and swept envelope remain unverified.'],
+ rearflow:['Three-port fuel pump',o=>o.group===rearGroups[1],'1974 GA rear installation. The three ports are suction, delivery and return. The two straps have no separate part number in this catalog.'],
+ pumpfit:['Fuel pump under right shelf',o=>o.group===rearGroups[1]||o.key==='PumpShelf','Look up from below at the rubber mounts and trial shelf holes. The fuel hoses are not installed.'],
+ flappers:['Heater valves and ducts',o=>o.group===rearGroups[2]||/^HeatPin/.test(o.key),'Inspect the vent necks, valve spindles and the 260 mm left and 290 mm right ducts. The body ends are open.'],
+ heating:['Heater cables and lever',o=>[rearGroups[2],rearGroups[3]].includes(o.group),'Two branches of a single cable pass through the firewall to the flapper arms. The routing and lever angle are provisional.'],
  powerfix:['Engine and gearbox supports',lateSupport,'The side-shift bar and both transmission hangers share the axle-based layout. Explode to separate the hardware. The trial position needs an original shell survey.'],
  enginebar:['Engine bar and isolators',engineSupport,'The linkage passes through the flared opening on the driver side. Each rubber mount has two separate bonded plates and studs.'],
  barsolo:['Side-shift engine bar',o=>o.key==='SupportBar','914 375 161 05. Inspect the drafted shift passage, tapered I-section, oil filter offset and four mounting bores. The overall span needs measurement.'],
@@ -488,7 +500,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(![...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(![...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -636,6 +648,60 @@ function gaPose(o,t){
  if(/^GA(Rod|Bush|Shell)/.test(o.key))return [cosRod,sinRod,cy*(c-cosRod),cy*(s-sinRod)];
  return [1,0,cy*(c-1)+bank*rod*(cosRod-1),0];
 }
+const scope=$('explodeScope');
+let explodeSets=new Map(),scopeView='';
+function updateScopes(){
+ const motion=wiping()||opening()||wheelTest()||trialView();
+ const off=motion||solo||active.length<2;
+ scope.hidden=$('assemble').hidden=off;
+ if(off){if(motion)scope.value='';return;}
+ const previous=scopeView===G.value?scope.value:'';
+ scopeView=G.value;
+ scope.replaceChildren(new Option(['service','baseline'].includes(G.value)&&!category.value&&!hidden.size?'Entire vehicle':'All visible parts',''));
+ explodeSets.clear();
+ function section(title,entries){
+  const list=document.createElement('optgroup');
+  list.label=title;
+  for(const [label,items] of entries){
+   if(items.length<2||items.length===active.length)continue;
+   const key=title+'/'+label;
+   list.append(new Option(label+' ('+items.length+')',key));
+   explodeSets.set(key,new Set(items));
+  }
+  if(list.children.length)scope.append(list);
+ }
+ section('Assemblies',[
+  ['Heating system',o=>[rearGroups[2],rearGroups[3]].includes(o.group)],['Gearbox',gearbox],['Engine',gaPart],['Engine supports',engineSupport],['Transmission mounts',gearSupport],
+  ['Front suspension and steering',axlePart],['Cabin trim',cabinPart],['Cabin controls',controlsPart],
+  ['Wiper system',o=>wipePart(o)||bladePart(o)],['Front air system',o=>intakePart(o)||ductPart(o)],
+  ['Rear suspension arms',trailingPart],['Fuel tank assembly',fuelPart]
+ ].map(([label,test])=>[label,active.filter(test)]));
+ const groups=new Map();
+ for(const o of active){
+  if(!o.group)continue;
+  if(!groups.has(o.group))groups.set(o.group,[]);
+  groups.get(o.group).push(o);
+ }
+ section('Part groups',[...groups].sort(([a],[b])=>a.localeCompare(b)));
+ if(explodeSets.has(previous))scope.value=previous;
+ else if(previous)$('range').value=0;
+ scope.disabled=!explodeSets.size;
+}
+function exploded(o,shift){
+ const fraction=active.length>1?+$('range').value/100:0;
+ const members=explodeSets.get(scope.value);
+ if(!fraction||members&&!members.has(o))return [0,0,0];
+ if(!members)return shift.map(x=>x*fraction);
+ // Keep authored removal directions. Space repeated fasteners and parts
+ // with a common offset out around the centre of this assembly.
+ if(!members.origin){
+  const items=[...members];
+  members.origin=[0,1,2].map(i=>items.reduce((v,p)=>v+p.lo[i]+p.span[i]/2,0)/items.length);
+ }
+ return shift.map((x,i)=>fraction*(x+.42*(o.lo[i]+o.span[i]/2-members.origin[i])));
+}
+scope.onchange=()=>draw();
+$('assemble').onclick=()=>{scope.value='';$('range').value=0;draw()};
 function draw(at=null){
  if(!ready||!active.length)return;
  let d=Math.min(2,window.devicePixelRatio||1),w=Math.floor(canvas.clientWidth*d),h=Math.floor(canvas.clientHeight*d);
@@ -721,10 +787,10 @@ function draw(at=null){
   const mm=active.length>1?+$('range').value:0;
   const moving=G.value==='mountcompare'?o.group==='Registered carrier':movingUnit(o)||o.key==='ForkCover';
   o.shift=[moving?mm:0,0,0];
- }else o.shift=shift.map(x=>x*(active.length>1?+$('range').value/100:0));
+ }else o.shift=exploded(o,shift);
  if(sweep)o.shift=sweep.slice(9);
  if(!group&&corrected()&&bodyPose[o.key])o.shift[0]+=bodyPose[o.key];
- if((tubViews.includes(G.value)||['service','supportdrive'].includes(G.value))&&cabinPose[o.key])o.shift[0]+=cabinPose[o.key][0];
+ if((tubViews.includes(G.value)||['service','supportdrive','servicedrive'].includes(G.value))&&cabinPose[o.key])o.shift[0]+=cabinPose[o.key][0];
  const [co,si,dy,dz]=o.joint;
  for(let i=0;i<3;i++){
  const u=rot[i],v=rot[i+3],w=rot[i+6],y=v*co+w*si,z=w*co-v*si;
@@ -792,6 +858,8 @@ function draw(at=null){
 
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
+ if(rearService(o))return ['shiftrod','rearflow','flappers','heating','servicelayout'][rearGroups.indexOf(o.group)];
+ if(retired.has(o.key)&&tubFit(o))return 'supportdrive';
  if(supportNew(o))return engineSupport(o)?'enginebar':'gearfix';
  if(liftPart(o))return o.key.endsWith('L')||o.key==='LiftNose'?'liftpair':o.key.startsWith('LiftOuter')?'pivotouter':o.key.startsWith('LiftInner')?'pivotinner':'lamptravel';
  if(circuitPart(o))return bladePart(o)?'bladeparts':ductPart(o)?'distribution':o.group==='Washer system'?'washroute':'fuelrun';
@@ -843,9 +911,9 @@ async function show(){
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
  const spring=strutViews.includes(G.value),tub=tubViews.includes(G.value)||wheelTest(),bench=G.value==='cooler',air=airViews.includes(G.value)||coolingGroups.includes(G.value),mount=carrierViews.includes(G.value),rear=rearMountViews.includes(G.value),datum=datumViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
- $('native').href=raw+(supportViews.includes(G.value)?(['service','supportdrive'].includes(G.value)?'ga/SupportDrive.FCStd':'ga/PowerSupports.FCStd'):circuitViews.includes(G.value)?(G.value==='bladeparts'?'ga/WiperSweep.FCStd':'ga/CircuitFit.FCStd'):serviceViews.includes(G.value)?(['cowlbay','wiperfit','washer','fuelfit'].includes(G.value)?'ga/CowlBay.FCStd':'ga/CowlServices.FCStd'):fuelViews.includes(G.value)?(['fuelbay','fuelmount','fuelcheck','fuelshaft'].includes(G.value)?'ga/FuelBay.FCStd':'ga/FuelTank.FCStd'):liftViews.includes(G.value)?(lifting()?'ga/LampFit.FCStd':'ga/LampMount.FCStd'):spareViews.includes(G.value)?(['sparefit','stowcompare'].includes(G.value)?'ga/SpareBay.FCStd':'ga/SpareFit.FCStd'):bayViews.includes(G.value)?(['lampwell','baybrace'].includes(G.value)?'ga/FrontBay.FCStd':'ga/FrontBayFit.FCStd'):G.value==='tracehinge'?'ga/HingeTrace.FCStd':G.value==='nosecheck'?'ga/NoseCheck.FCStd':traceViews.includes(G.value)?'ga/TraceMotion.FCStd':noseViews.includes(G.value)?(['nosebare','noseplug'].includes(G.value)?'ga/NosePanel.FCStd':'ga/NoseFit.FCStd'):opening()?'ga/HoodMotion.FCStd':releaseViews.includes(G.value)?'ga/Release.FCStd':hoodViews.includes(G.value)?(G.value==='drains'?'ga/DrainFit.FCStd':['hood','hoodbed','gutterfit'].includes(G.value)?'ga/HoodFit.FCStd':'ga/HoodDetail.FCStd'):gutterViews.includes(G.value)?(['gutter','divider'].includes(G.value)?'ga/GutterFit.FCStd':'ga/Gutter.FCStd'):bogeViews.includes(G.value)?'ga/Boge.FCStd':swayViews.includes(G.value)?(['sway','swayjoint'].includes(G.value)?'ga/SwayComparison.FCStd':'ga/RearSway.FCStd'):hardwareViews.includes(G.value)?'ga/RearHardware.FCStd':jigViews.includes(G.value)?(G.value==='mountpair'?'ga/Mounts.FCStd':'ga/MountComparison.FCStd'):armViews.includes(G.value)?(G.value==='armrail'?'ga/ArmRail.FCStd':G.value==='armfit'?'ga/PivotComparison.FCStd':['arms','armleft'].includes(G.value)?'ga/TrailingArms.FCStd':'ga/Arms.FCStd'):['endstack','enddisc'].includes(G.value)?'ga/RearCorner.FCStd':endViews.includes(G.value)?'ga/WheelEnds.FCStd':kitViews.includes(G.value)?'ga/ShimKit.FCStd':corrected()?'ga/BodyFit.FCStd':wheelTest()?'ga/RearWheelCheck.FCStd':spring?'ga/Strut.FCStd':tub?'ga/CabinDrive.FCStd':datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
- $('step').href=raw+(supportViews.includes(G.value)?'ga/PowerSupports.step':circuitViews.includes(G.value)?(['sweep','bladeparts'].includes(G.value)?'ga/WiperSweep.step':'ga/FrontCircuits.step'):serviceViews.includes(G.value)?'ga/CowlServices.step':fuelViews.includes(G.value)?'ga/FuelTank.step':liftViews.includes(G.value)?'ga/LampMount.step':spareViews.includes(G.value)?'ga/SpareFit.step':bayViews.includes(G.value)?'ga/FrontBay.step':traceViews.includes(G.value)?'ga/HingeTrace.step':noseViews.includes(G.value)?'ga/NosePanel.step':releaseViews.includes(G.value)?'ga/Release.step':hoodViews.includes(G.value)?'ga/HoodDetail.step':gutterViews.includes(G.value)?'ga/Gutter.step':bogeViews.includes(G.value)?'ga/Boge.step':swayViews.includes(G.value)?'ga/RearSway.step':hardwareViews.includes(G.value)?'ga/RearHardware.step':jigViews.includes(G.value)?'ga/Mounts.step':armViews.includes(G.value)?'ga/Arms.step':endViews.includes(G.value)?'ga/WheelEnds.step':kitViews.includes(G.value)?'ga/ShimKit.step':corrected()?(G.value==='archfit'?'ga/Arches.step':['corrected','doorstations'].includes(G.value)?'ga/Skins.step':'ga/Returns.step'):wheelTest()?'fitments/Road.step':spring?'ga/Strut.step':tub?'ga/Tub.step':datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
- $('guide').href=base+(supportViews.includes(G.value)?'/cad/ga/README.md#installed-engine-and-gearbox-supports':circuitViews.includes(G.value)?'/cad/ga/README.md#wiper-sweep-and-front-circuits':serviceViews.includes(G.value)?'/cad/ga/README.md#front-compartment-services':fuelViews.includes(G.value)?'/cad/ga/README.md#fuel-tank-and-filler':liftViews.includes(G.value)?'/cad/ga/README.md#headlamp-mounts-and-travel':spareViews.includes(G.value)?'/cad/ga/README.md#front-tow-bracket-and-spare-wheel':bayViews.includes(G.value)?'/cad/ga/README.md#front-trunk-floor-and-lamp-wells':traceViews.includes(G.value)?'/cad/ga/README.md#hinge-profile':noseViews.includes(G.value)?'/cad/ga/README.md#front-cross-panel':opening()?'/cad/ga/README.md#hood-opening':releaseViews.includes(G.value)?'/cad/ga/README.md#lower-hood-lock':hoodViews.includes(G.value)?'/cad/ga/README.md#front-lid-hardware':gutterViews.includes(G.value)?'/cad/ga/README.md#front-trunk-seals':bogeViews.includes(G.value)?'/cad/ga/README.md#boge-rear-dampers':swayViews.includes(G.value)?'/cad/ga/README.md#rear-stabilizer':hardwareViews.includes(G.value)?'/cad/ga/README.md#rear-suspension-hardware':jigViews.includes(G.value)?'/cad/ga/README.md#rear-mount-study':armViews.includes(G.value)?'/cad/ga/README.md#trailing-arms':endViews.includes(G.value)?'/cad/ga/README.md#rear-bearing-carriers':kitViews.includes(G.value)?'/cad/ga/README.md#rear-alignment-hardware':corrected()?'/cad/ga/README.md#body-registration':spring||wheelTest()?'/cad/ga/README.md#rear-wheel-validation':tub?'/cad/ga/README.md#cabin-registration':datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
+ $('native').href=raw+(retroViews.includes(G.value)?(['service','servicedrive','shiftrod'].includes(G.value)?'ga/ServiceDrive.FCStd':'ga/EngineServices.FCStd'):supportViews.includes(G.value)?(G.value==='supportdrive'?'ga/SupportDrive.FCStd':'ga/PowerSupports.FCStd'):circuitViews.includes(G.value)?(G.value==='bladeparts'?'ga/WiperSweep.FCStd':'ga/CircuitFit.FCStd'):serviceViews.includes(G.value)?(['cowlbay','wiperfit','washer','fuelfit'].includes(G.value)?'ga/CowlBay.FCStd':'ga/CowlServices.FCStd'):fuelViews.includes(G.value)?(['fuelbay','fuelmount','fuelcheck','fuelshaft'].includes(G.value)?'ga/FuelBay.FCStd':'ga/FuelTank.FCStd'):liftViews.includes(G.value)?(lifting()?'ga/LampFit.FCStd':'ga/LampMount.FCStd'):spareViews.includes(G.value)?(['sparefit','stowcompare'].includes(G.value)?'ga/SpareBay.FCStd':'ga/SpareFit.FCStd'):bayViews.includes(G.value)?(['lampwell','baybrace'].includes(G.value)?'ga/FrontBay.FCStd':'ga/FrontBayFit.FCStd'):G.value==='tracehinge'?'ga/HingeTrace.FCStd':G.value==='nosecheck'?'ga/NoseCheck.FCStd':traceViews.includes(G.value)?'ga/TraceMotion.FCStd':noseViews.includes(G.value)?(['nosebare','noseplug'].includes(G.value)?'ga/NosePanel.FCStd':'ga/NoseFit.FCStd'):opening()?'ga/HoodMotion.FCStd':releaseViews.includes(G.value)?'ga/Release.FCStd':hoodViews.includes(G.value)?(G.value==='drains'?'ga/DrainFit.FCStd':['hood','hoodbed','gutterfit'].includes(G.value)?'ga/HoodFit.FCStd':'ga/HoodDetail.FCStd'):gutterViews.includes(G.value)?(['gutter','divider'].includes(G.value)?'ga/GutterFit.FCStd':'ga/Gutter.FCStd'):bogeViews.includes(G.value)?'ga/Boge.FCStd':swayViews.includes(G.value)?(['sway','swayjoint'].includes(G.value)?'ga/SwayComparison.FCStd':'ga/RearSway.FCStd'):hardwareViews.includes(G.value)?'ga/RearHardware.FCStd':jigViews.includes(G.value)?(G.value==='mountpair'?'ga/Mounts.FCStd':'ga/MountComparison.FCStd'):armViews.includes(G.value)?(G.value==='armrail'?'ga/ArmRail.FCStd':G.value==='armfit'?'ga/PivotComparison.FCStd':['arms','armleft'].includes(G.value)?'ga/TrailingArms.FCStd':'ga/Arms.FCStd'):['endstack','enddisc'].includes(G.value)?'ga/RearCorner.FCStd':endViews.includes(G.value)?'ga/WheelEnds.FCStd':kitViews.includes(G.value)?'ga/ShimKit.FCStd':corrected()?'ga/BodyFit.FCStd':wheelTest()?'ga/RearWheelCheck.FCStd':spring?'ga/Strut.FCStd':tub?'ga/CabinDrive.FCStd':datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
+ $('step').href=raw+(retroViews.includes(G.value)?'ga/EngineServices.step':supportViews.includes(G.value)?'ga/PowerSupports.step':circuitViews.includes(G.value)?(['sweep','bladeparts'].includes(G.value)?'ga/WiperSweep.step':'ga/FrontCircuits.step'):serviceViews.includes(G.value)?'ga/CowlServices.step':fuelViews.includes(G.value)?'ga/FuelTank.step':liftViews.includes(G.value)?'ga/LampMount.step':spareViews.includes(G.value)?'ga/SpareFit.step':bayViews.includes(G.value)?'ga/FrontBay.step':traceViews.includes(G.value)?'ga/HingeTrace.step':noseViews.includes(G.value)?'ga/NosePanel.step':releaseViews.includes(G.value)?'ga/Release.step':hoodViews.includes(G.value)?'ga/HoodDetail.step':gutterViews.includes(G.value)?'ga/Gutter.step':bogeViews.includes(G.value)?'ga/Boge.step':swayViews.includes(G.value)?'ga/RearSway.step':hardwareViews.includes(G.value)?'ga/RearHardware.step':jigViews.includes(G.value)?'ga/Mounts.step':armViews.includes(G.value)?'ga/Arms.step':endViews.includes(G.value)?'ga/WheelEnds.step':kitViews.includes(G.value)?'ga/ShimKit.step':corrected()?(G.value==='archfit'?'ga/Arches.step':['corrected','doorstations'].includes(G.value)?'ga/Skins.step':'ga/Returns.step'):wheelTest()?'fitments/Road.step':spring?'ga/Strut.step':tub?'ga/Tub.step':datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
+ $('guide').href=base+(retroViews.includes(G.value)?'/cad/ga/README.md#rear-services':supportViews.includes(G.value)?'/cad/ga/README.md#installed-engine-and-gearbox-supports':circuitViews.includes(G.value)?'/cad/ga/README.md#wiper-sweep-and-front-circuits':serviceViews.includes(G.value)?'/cad/ga/README.md#front-compartment-services':fuelViews.includes(G.value)?'/cad/ga/README.md#fuel-tank-and-filler':liftViews.includes(G.value)?'/cad/ga/README.md#headlamp-mounts-and-travel':spareViews.includes(G.value)?'/cad/ga/README.md#front-tow-bracket-and-spare-wheel':bayViews.includes(G.value)?'/cad/ga/README.md#front-trunk-floor-and-lamp-wells':traceViews.includes(G.value)?'/cad/ga/README.md#hinge-profile':noseViews.includes(G.value)?'/cad/ga/README.md#front-cross-panel':opening()?'/cad/ga/README.md#hood-opening':releaseViews.includes(G.value)?'/cad/ga/README.md#lower-hood-lock':hoodViews.includes(G.value)?'/cad/ga/README.md#front-lid-hardware':gutterViews.includes(G.value)?'/cad/ga/README.md#front-trunk-seals':bogeViews.includes(G.value)?'/cad/ga/README.md#boge-rear-dampers':swayViews.includes(G.value)?'/cad/ga/README.md#rear-stabilizer':hardwareViews.includes(G.value)?'/cad/ga/README.md#rear-suspension-hardware':jigViews.includes(G.value)?'/cad/ga/README.md#rear-mount-study':armViews.includes(G.value)?'/cad/ga/README.md#trailing-arms':endViews.includes(G.value)?'/cad/ga/README.md#rear-bearing-carriers':kitViews.includes(G.value)?'/cad/ga/README.md#rear-alignment-hardware':corrected()?'/cad/ga/README.md#body-registration':spring||wheelTest()?'/cad/ga/README.md#rear-wheel-validation':tub?'/cad/ga/README.md#cabin-registration':datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
  active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
  $('report').href=gh+'/issues/new?'+new URLSearchParams({
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
@@ -860,6 +928,7 @@ async function show(){
  $('sliderTitle').textContent=wiping()?'Crank':opening()?'Opening':wheelTest()?'Camber':trialView()?'Move aft':'Explode';
  $('trialReadout').hidden=(!trialView()&&!wheelTest()&&!opening()&&!wiping())||solo;
  $('range').max=wiping()?wiperMotion.poses.length-1:opening()?lidStudy().poses.length-1:wheelTest()?50:trialView()?carrierTravel.dx:100;
+ updateScopes();
  $('range').disabled=active.length<2;$('restore').disabled=!hidden.size;
  listing();
  try{
@@ -879,6 +948,7 @@ async function show(){
 }
 $('crankAngle').oninput=()=>{$('degrees').textContent=$('crankAngle').value+'°';draw()};
 function change(){
+ scopeView='';scope.value='';
  // pose() calls draw(). Wait for show() to replace the previous selection
  // before applying the new view's component-specific offsets.
  ready=false;
@@ -911,6 +981,10 @@ function change(){
  else if(G.value==='pivotouter')pose(2.93,.35);
  else if(G.value==='liftpod')pose(-1.11,-.58);
  else if(G.value==='towfit')pose(-.53,-.57);
+ else if(G.value==='shiftrod')pose(-.76,-.66);
+ else if(G.value==='pumpfit')pose(-.57,-.74);
+ else if(G.value==='rearflow')pose(-.88,.42);
+ else if(G.value==='servicedrive')pose(-.59,-.86);
  else if(G.value==='supportdrive')pose(-.52,-.91);
  else if(G.value==='powerfix')pose(-.85,.55);
  else if(G.value==='enginebar'||G.value==='barsolo')pose(-1.34,.27);
@@ -1103,7 +1177,7 @@ const tip=$('hover');
 function clearHover(){cancelAnimationFrame(hoverRequest);tip.hidden=true}
 function partReference(o){
  if(drainPiece(o))return 'Provisional Porsche P/N  '+o.number;
- const parent=(supportNew(o)&&o.key!=='SupportBar')||/^(Flap(Case|Tab|Vane|Lever)|Sweep(Bridge|Lip|Arm|Head)|PortRear)/.test(o.key)||/^Lift(Well|InnerBush|OuterBush)/.test(o.key)||/^Bay(Pocket|Rail)/.test(o.key)||o.row==='P297-07'||o.group==='Lower hood lock'||o.key.startsWith('AssistSeat')||(hoodPiece(o)&&['P314-03','P314-20'].includes(o.row))||o.group==='Front rain gutter'||(bogePart(o)&&o.row==='P245-12')||/^Pivot(Nut|Ring)/.test(o.key)||(mountStudy(o)&&!o.key.startsWith('JigShim'))||(trailingPart(o)&&o.group!=='Arm mounts')||o.key.startsWith('WESeat')||o.key==='StrutCoil'||(rearMount(o)&&['P185-11','P294-49'].includes(o.row))||o.row==='P102-03'||/^GA(Piston|Ring|Insert|CamGear|CamFast|PumpTie|PumpPin|FilterBase|FilterSeal|SumpRim|SumpScreen|SumpNeck|TempTerminal)/.test(o.key)||(drivePart(o)&&/^(CV(Star|Cage|Ball|Race|Band|Cap|Boot)|HalfShaft|RB|Clutch|Friction|Diaphragm|InputEnd|DiffFastener)/.test(o.key))||(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
+ const parent=/^(Pump(Can|Port|Head|Plug)|Heat(Box|Vane|Cap|Base|Lever|Wire)|LinkKnuckle)/.test(o.key)||(supportNew(o)&&o.key!=='SupportBar')||/^(Flap(Case|Tab|Vane|Lever)|Sweep(Bridge|Lip|Arm|Head)|PortRear)/.test(o.key)||/^Lift(Well|InnerBush|OuterBush)/.test(o.key)||/^Bay(Pocket|Rail)/.test(o.key)||o.row==='P297-07'||o.group==='Lower hood lock'||o.key.startsWith('AssistSeat')||(hoodPiece(o)&&['P314-03','P314-20'].includes(o.row))||o.group==='Front rain gutter'||(bogePart(o)&&o.row==='P245-12')||/^Pivot(Nut|Ring)/.test(o.key)||(mountStudy(o)&&!o.key.startsWith('JigShim'))||(trailingPart(o)&&o.group!=='Arm mounts')||o.key.startsWith('WESeat')||o.key==='StrutCoil'||(rearMount(o)&&['P185-11','P294-49'].includes(o.row))||o.row==='P102-03'||/^GA(Piston|Ring|Insert|CamGear|CamFast|PumpTie|PumpPin|FilterBase|FilterSeal|SumpRim|SumpScreen|SumpNeck|TempTerminal)/.test(o.key)||(drivePart(o)&&/^(CV(Star|Cage|Ball|Race|Band|Cap|Boot)|HalfShaft|RB|Clutch|Friction|Diaphragm|InputEnd|DiffFastener)/.test(o.key))||(controlsPart(o)&&/^(ClutchTube|ThrottleTube|TubeSupport|ShiftDoubler|PedalEdge|GasFoot|GasPin|InnerLower|OuterLower|SeatTie|WinderKnob)/.test(o.key))||(cabinPart(o)&&!['CrashPad','KneeRoll','MapLidL','MapBinL','MapRimL','DoorPullR','PassengerBinR','GlovePull','GloveFace','GloveBin','RadioBlank','DashAsh','DialPlate','CombiRubber','SpeedRubber','TachRubber'].includes(o.key))||/^(U03|G38|G45|G02|CaliperIn|CaliperOut|Backing|Lining|BoreSeal|FrontPivotBush|RearPivotBush)/.test(o.key)||o.key.startsWith('Cardan')||/^Sill(Rivet|Drive)/.test(o.key)||o.key.startsWith('Letter')||o.group==='Front bearings'||o.group==='Seats';
  return o.number?(parent?'Porsche assembly P/N  ':'Porsche P/N  ')+o.number:'P/N unconfirmed · '+o.row
 }
 function hover(e){

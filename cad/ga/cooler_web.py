@@ -99,3 +99,4 @@ if __name__=='__main__':
     publish('arches')
     publish('shimkit')
     publish('wheelends')
+    publish('arms')

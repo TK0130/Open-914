@@ -1,0 +1,30 @@
+{
+  "comparator": [
+    {
+      "thread_roi": [
+        57,
+        86,
+        268
+      ],
+      "period_px": 2.828,
+      "shoulder_span": 326.2,
+      "journal_diameter": 28.11,
+      "crest_check": 13.79
+    },
+    {
+      "thread_roi": [
+        714,
+        744,
+        274
+      ],
+      "period_px": 3.018,
+      "shoulder_span": 305.67,
+      "journal_diameter": 26.34,
+      "crest_check": 12.92
+    }
+  ],
+  "trial_shoulder_span": 316,
+  "trial_journal_diameter": 28,
+  "projected_bushing_body": 38.28,
+  "projected_flange": 48.25
+}

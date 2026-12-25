@@ -556,7 +556,7 @@ assert len(er)==len(ei)==20 and len(em)==8 and [r['key'] for r in er]==list(ends
 for suffix,count in [('02',1),('05',1),('31',2),('34',8),('38',8)]:
     key='P242-'+suffix
     assert sum(r['row']==key for r in er)==count==int(kit_pet[key]['qty'])
-    assert progress[key]['state']=='Study' and progress[key]['path']=='cad/ga/WheelEnds.step'
+    assert progress[key]['state']=='Study' and progress[key]['path']==('cad/ga/TrailingArms.FCStd' if count==1 else 'cad/ga/WheelEnds.step')
 for r,i in zip(er,ei):
     assert r['key'] in progress[r['row']]['note'] and r['number']==kit_pet[r['row']]['number']
     assert not r['base'] and r['category']=='image reference CAD'
@@ -564,6 +564,48 @@ for r,i in zip(er,ei):
     raw=zlib.decompress(base64.b64decode(em[i],validate=True))
     assert len(raw)==6*r['count']+r['faces']*(12 if r['wide'] else 6)
     assert max(memoryview(raw)[6*r['count']:].cast('I' if r['wide'] else 'H'))<r['count']
+
+# The arms remain off the installed set. Check the exposed contradictions
+# as well as the interfaces that do close on the wheel-end study.
+arms=read(ga_folder/'arms.json')
+assert len(arms)==34 and features(ga_folder/'Arms.FCStd')=={k:'Part::Feature' for k in arms}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Arms.step').read_bytes())==[b'Arms']+[(k+'  '+v[0]).encode() for k,v in arms.items()]
+for doc,keys in [('TrailingArms',set(arms)|set(ends)),
+                 ('PivotComparison',{k for k,v in arms.items() if k.endswith('R') and v[4]!='Arm structure'}|{'FitR07R','FitR08R'}),
+                 ('ArmRail',{'TAInnerR','TAOuterR','TATubeR','FitR06R'})]:
+    assert {k for k,v in features(ga_folder/(doc+'.FCStd')).items() if v=='Part::Feature'}==keys
+arm_fit=read(ga_folder/'arms-fit.json')
+assert len(arm_fit)==70 and max(arm_fit.values())<.001
+scale_report=read(ga_folder/'arm-scale.json')
+assert sorted(x['shoulder_span'] for x in scale_report['comparator'])==[305.67,326.2]
+registration=read(ga_folder/'arms-registration.json')
+for side in 'LR':
+    a=registration[side]
+    assert a['pivot_xz']==[1540,74] and a['inboard_stud_exposure_mm']==0
+    assert a['example_shim_top_z']-a['console_land_z']==25
+    assert a['plate_sides']==[38.3813,73.7901,85.9027] and a['pilot_sides']==kit_data['console_triangle_mm']
+    assert abs(a['minimum_unabsorbed_span_mm']-(85.9027-58.1378-2*26**.5))<.0001
+    g=a['gaps_mm']
+    assert g['TAThroat WESeat']==g['TAPlate TALink']==g['Shim TALink']==0
+    assert g['TAThroat CVRaceOut']==g['TAThroat CVCapOut']==1.5
+    assert g['TABrace RubberR']>14 and g['TAOuter SportR']==29.5
+    assert max(a['corner_and_shim_mm3'].values())<.001
+    assert a['body_trial_mm3']['TALink'+side+' FitR08'+side]>4000
+    assert a['body_trial_mm3']['TAInner'+side+' FitR06'+side]>1500
+arm_js=(root/'viewer/arms.js').read_text(encoding='utf8').splitlines()
+arm_rows=json.loads(arm_js[0].removeprefix('catalog.push(...').removesuffix(');'))
+arm_blobs=json.loads(arm_js[1].removeprefix('chunks.push(...').removesuffix(');'))
+assert [r['key'] for r in arm_rows]==list(arms) and len(arm_blobs)==len(arms)
+for a,blob in zip(arm_rows,arm_blobs):
+    key=a['row']
+    assert key in kit_pet and a['number']==kit_pet[key]['number']
+    assert not a['base'] and a['category']=='image reference CAD'
+    assert [a[k] for k in ('name','row','color','offset','group')]==arms[a['key']]
+    assert progress[key]['state']=='Study' and a['key'] in progress[key]['note']
+    assert progress[key]['path']==('cad/ga/Arms.step' if a['group']=='Arm mounts' else 'cad/ga/TrailingArms.FCStd')
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+    assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')
@@ -1038,4 +1080,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

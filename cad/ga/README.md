@@ -131,11 +131,44 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Trailing arms
+
+[Right arm](https://tk0130.github.io/Open-914/#arms) · [Left arm](https://tk0130.github.io/Open-914/#armleft) · [Open the box](https://tk0130.github.io/Open-914/#armbox) · [Pivot](https://tk0130.github.io/Open-914/#armpivot) · [End plug and bushing](https://tk0130.github.io/Open-914/#armend) · [Outer bracket](https://tk0130.github.io/Open-914/#armbracket)
+
+**Image reference CAD.** The [paired assembly](TrailingArms.FCStd) combines 34 new components with the existing 20 carrier and retainer parts. [FreeCAD](Arms.FCStd) and [STEP](Arms.step) contain the 34 additions. All dimensions below are in mm. The [console overlay](PivotComparison.FCStd) and [rail overlay](ArmRail.FCStd) deliberately preserve conflicts. Both sides are static studies outside the active vehicle assembly.
+
+![Right pivot section and the outer bracket pattern overlaid on the current console](arms.png)
+
+### Evidence for the model
+
+* [US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) lists the arms with bearings as 914 331 057 03 left and 914 331 058 03 right. The component labels use the parent number. [Group 5 workshop data](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) specifies M14 × 1.5 pivot nuts, M10 × 55 body bolts and M18 × 1.5 lower damper nuts. The pivot ends show major-diameter envelopes and reliefs. The lower sleeve uses a trial 19.3 bore. The nuts and washers remain open.
+* [Original arm photographs](https://www.ebay.com/itm/364911247744) show the seam, flared central barrel, scalloped brace, open axle throat, smaller pass-through, shock eye and folded line stays. The donor is identified as 1970–71. The mirrored stays, sheet gauge of 2.4, outer draws of radius 7, sleeve locations and gusset depth are estimates for review. The inner and outer skins close on the seam. The previous bearing carrier stays on its wheel datum, X 1940, Z 150. The 97 throat continues through the arm.
+* [914Rubber describes the factory hollow shaft and welded ends](https://914rubber.com/solid-stainless-steel-trailing-arm-pivot-shaft-set). The model includes a hollow tube, separate shouldered end plugs and two bushings on each arm. [Elephant Racing installation photos](https://www.design911.co.uk/uploads/pdfs/2290002_Trailing-Arm-Rubber-Bushing-Instructions.pdf#page=3) show the flange orientation. [Bushing photos](https://914rubber.com/rear-trailing-arm-bushing-for-porsche-914) inform the bevel, lip and shoulder. Internal pilots, tube wall and elastomer section need measurement. Weld penetration, compressive fit and stiffness are unverified.
+* The [Prekom comparison shaft](https://www.prekom-usa.com/wp-content/uploads/2021/11/PR98025P.jpg) is an aftermarket part. [Scale calculation](arm_scale.py) uses the dominant thread period in two end crops with the documented 1.5 pitch. The [two estimates](arm-scale.json) give 306–326 between shoulders and 26.3–28.1 across the journal. The 316 span and 28 journal are trial values. A nominal 14 crest checks at 12.92–13.79. Foreshortening, pixel resolution and the different part prevent a tolerance claim. The projected bushing body is about 38.3 at this scale. The trial uses 38 body, 52 flange and 28.24 bore.
+* PET items 5 and 6 are the outer carriers 914 331 051 01 / 052 01 and clamping plates 914 331 515 01 / 516 01. The [exploded drawing](https://www.autoatlanta.com/pages/914-70-76-parts/501-00) supports a dropped pivot cheek, three slots and a stepped plate. [Installed carrier photographs](https://patrickmotorsports.com/products/sus914331052rtkwcbpms) show modified toe hardware. Only the general carrier form is used here. The three centres follow A, B and C of the [camber shim study](#rear-alignment-hardware). The pattern choice, slot direction, bracket depth and joggles require confirmation on original parts.
+
+### What fits and what conflicts
+
+[Console in 3D](https://tk0130.github.io/Open-914/#armfit) · [Rail in 3D](https://tk0130.github.io/Open-914/#armrail) · [Registration results](arms-registration.json) · [Internal checks](arms-fit.json)
+
+The first box occupied absolute Y 548–620 and crossed the wheel and tire. The trial moves the box and brace 38 inboard to Y 510–582 at the side faces and lengthens the throat. This is a packaging assumption. At zero camber the revised outer pressing clears the wheel by 29.5 and the tire by 27.0. The brace clears the tire by 14.51. The CV outer race and cap each have 1.5 radial clearance to the sleeve. No common volume above 0.001 mm³ was found in the internal pairs or against the tested wheel-end parts and example shim.
+
+| Comparison | CAD result and implication |
+|---|---|
+| Inner attachment | Axis X 1540, Z 74 shared by construction. The inboard shoulder sits at absolute Y 420. The trial 21 stud ends flush with the modeled boss, leaving no thread for the nut. Check boss depth and stud projection. |
+| Outer pilot spacing | The widest slot centres are 85.90 apart. The largest console span is 58.14. A nominal 10 bolt can move at most 5 along and 1 across each 20 × 12 slot. Even allowing both centres to move by √26, at least **17.57** remains. No in-plane rotation or translation resolves that discrepancy on this three-hole hypothesis. |
+| Vertical registration | With the 3 shim example the bracket stack reaches Z 122 against a Z 97 console land. The tube, bracket and pressure plate intersect the console. The required shim stack is unknown. |
+| Longitudinal member | Each shell half overlaps the current rail by about 1,572 mm³ per side. The arm has no validated installed angle. The shock eye is a trial feature and has not been registered to a damper. |
+
+**Measurements needed.** On an identified 1974 arm, record shoulder span and threaded projections, pivot-to-hub and pivot-to-shock-eye centres, and the perpendicular offset from the hub mounting face to the arm sides. On the body record the three M10 centres and their mounting plane relative to the inner pivot axis. Photograph the original bracket with the pressure plate and shim removed. These checks come before suspension travel or exhaust clearance work.
+
+Run [arms.py](arms.py), [arm_check.py](arm_check.py) and [arm_case.py](arm_case.py) in FreeCAD Python after building the wheel ends, shims, registered body and master. Run [arm_sheet.py](arm_sheet.py) and `cooler_web.publish('arms')` in project Python. To reproduce the scale comparison, pass the original 800 × 533 PR98025P.jpg to [arm_scale.py](arm_scale.py).
+
 ## Rear bearing carriers
 
 [Left end](https://tk0130.github.io/Open-914/#wheelends) · [Right end](https://tk0130.github.io/Open-914/#endright) · [Retainer](https://tk0130.github.io/Open-914/#endplate) · [Screw and ring](https://tk0130.github.io/Open-914/#endbolt) · [Hub assembly](https://tk0130.github.io/Open-914/#endstack) · [With disc](https://tk0130.github.io/Open-914/#enddisc)
 
-**Image reference CAD.** [FreeCAD](WheelEnds.FCStd) and [STEP](WheelEnds.step) contain 20 solids. The [assembled left corner](RearCorner.FCStd) includes the existing hub, stub axle, double-row bearing and 72.5 mm rotor. These are upright static comparisons at the existing wheel datum. The arm box, pivot tube, outer pivot bracket and toe adjustment remain open. Keep these studies separate from the installed master until the suspension datums can be checked.
+**Image reference CAD.** [FreeCAD](WheelEnds.FCStd) and [STEP](WheelEnds.step) contain 20 solids. The [assembled left corner](RearCorner.FCStd) includes the existing hub, stub axle, double-row bearing and 72.5 mm rotor. These are upright static comparisons at the existing wheel datum. The [trailing arm study](#trailing-arms) includes the arm box, pivot tube and outer pivot bracket. Toe adjustment remains open. Keep these studies separate from the installed master until the suspension datums can be checked.
 
 ![Section through the right wheel end, showing the outer-ring shoulder, retainer and threaded fastening](wheelends.png)
 

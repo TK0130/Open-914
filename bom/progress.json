@@ -2331,13 +2331,13 @@
   },
   "P242-02": {
     "state": "Study",
-    "path": "cad/ga/WheelEnds.step",
-    "note": "WESeatL Partial left trailing arm. Bearing seat and caliper ears only. Arm box, pivot and installed angle unresolved. Static image reference only."
+    "path": "cad/ga/TrailingArms.FCStd",
+    "note": "WESeatL TATubeL TAShaftL TAEndInL TABushInL TAEndOutL TABushOutL TAInnerL TAOuterL TAThroatL TAPassageL TAEyeL TABraceL TAStay1L TAStay2L TAStay3L Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md."
   },
   "P242-05": {
     "state": "Study",
-    "path": "cad/ga/WheelEnds.step",
-    "note": "WESeatR Partial right trailing arm. Bearing seat and caliper ears only. Arm box, pivot and installed angle unresolved. Static image reference only."
+    "path": "cad/ga/TrailingArms.FCStd",
+    "note": "WESeatR TATubeR TAShaftR TAEndInR TABushInR TAEndOutR TABushOutR TAInnerR TAOuterR TAThroatR TAPassageR TAEyeR TABraceR TAStay1R TAStay2R TAStay3R Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md."
   },
   "P242-31": {
     "state": "Study",
@@ -2353,5 +2353,25 @@
     "state": "Study",
     "path": "cad/ga/WheelEnds.step",
     "note": "WERing1L WERing1R WERing2L WERing2R WERing3L WERing3R WERing4L WERing4R B8 split lock rings in nominal compressed position. Section and suffix provisional. Static image reference only."
+  },
+  "P242-13": {
+    "state": "Study",
+    "path": "cad/ga/Arms.step",
+    "note": "TALinkL Outer pivot carrier with three slots. Shim-based pattern hypothesis. Does not register with the trial chassis."
+  },
+  "P242-14": {
+    "state": "Study",
+    "path": "cad/ga/Arms.step",
+    "note": "TALinkR Outer pivot carrier with three slots. Shim-based pattern hypothesis. Does not register with the trial chassis."
+  },
+  "P242-15": {
+    "state": "Study",
+    "path": "cad/ga/Arms.step",
+    "note": "TAPlateL Stepped pressure plate with three holes. Shim-based pattern hypothesis. Does not register with the trial chassis."
+  },
+  "P242-16": {
+    "state": "Study",
+    "path": "cad/ga/Arms.step",
+    "note": "TAPlateR Stepped pressure plate with three holes. Shim-based pattern hypothesis. Does not register with the trial chassis."
   }
 }

@@ -18,6 +18,7 @@ viewer/returns.js binary
 viewer/arches.js binary
 viewer/shimkit.js binary
 viewer/wheelends.js binary
+viewer/arms.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary

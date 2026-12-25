@@ -1,0 +1,230 @@
+{
+  "R": {
+    "pairs_mm3": {
+      "JigR06 FitR13": 0,
+      "JigR06 FitR14": 0,
+      "JigR06 FitU15": 0,
+      "JigR06 TATube": 0,
+      "JigR06 TAShaft": 0,
+      "JigR06 TABushOut": 0,
+      "JigR06 TAInner": 0,
+      "JigR06 TAOuter": 0,
+      "JigR06 TAThroat": 0,
+      "JigR06 TAPassage": 0,
+      "JigR06 TAEye": 0,
+      "JigR06 TABrace": 0,
+      "JigR06 TAStay1": 0,
+      "JigR06 TAStay2": 0,
+      "JigR06 TAStay3": 0,
+      "JigR06 TALink": 0,
+      "JigR06 TAPlate": 0,
+      "JigR06 TubC06": 0,
+      "JigR06 RegSeat": 0,
+      "JigR06 R10": 0,
+      "JigR06 SportR": 0,
+      "JigR06 RubberR": 0,
+      "JigR07 TATube": 0,
+      "JigR07 TAShaft": 0,
+      "JigR07 TAEndIn": 0,
+      "JigR07 TABushIn": 0,
+      "JigR08 FitU14": 0,
+      "JigR08 FitU15": 0,
+      "JigShim TALink": 0
+    },
+    "gaps_mm": {
+      "JigR06 TubC06": 0.0,
+      "JigR06 RegSeat": 0.0,
+      "JigR06 JigR07": 0.0,
+      "JigR06 JigR08": 0.0,
+      "JigR06 TAInner": 15.93347,
+      "JigR06 TAOuter": 15.93347,
+      "JigR06 TATube": 14.82285,
+      "JigR07 TAEndIn": 0.0,
+      "JigShim TALink": 0.0,
+      "JigShim JigR08": 0.0,
+      "TALink TAEndOut": 0.0
+    },
+    "pivot_xz": [
+      1540.0,
+      74.0
+    ],
+    "pilot_xy": [
+      [
+        1499.54256,
+        706.07351
+      ],
+      [
+        1562.18128,
+        647.28857
+      ],
+      [
+        1570.20612,
+        684.82156
+      ]
+    ],
+    "shank_plate_link_shim_mm3": {
+      "(1499.54256, 706.07351)": [
+        0,
+        0,
+        0
+      ],
+      "(1562.18128, 647.28857)": [
+        0,
+        0,
+        0
+      ],
+      "(1570.20612, 684.82156)": [
+        0,
+        0,
+        0
+      ]
+    },
+    "land_z": [
+      122.0,
+      122.0,
+      122.0
+    ],
+    "inner_abs_y": [
+      416.0,
+      420.0
+    ],
+    "outer_abs_y": [
+      736.0,
+      745.0
+    ],
+    "stud_exposure_mm": [
+      17.0,
+      12.0
+    ],
+    "group8_c": {
+      "candidate_seat_mm": [
+        1570.20612,
+        684.82156,
+        122.0
+      ],
+      "head_mm": [
+        1570.20612,
+        684.82156,
+        -60.0
+      ],
+      "projection_mm": 182,
+      "target_mm": 846,
+      "bead_mm": null,
+      "residual_mm": null
+    }
+  },
+  "L": {
+    "pairs_mm3": {
+      "JigR06 FitR13": 0,
+      "JigR06 FitR14": 0,
+      "JigR06 FitU15": 0,
+      "JigR06 TATube": 0,
+      "JigR06 TAShaft": 0,
+      "JigR06 TABushOut": 0,
+      "JigR06 TAInner": 0,
+      "JigR06 TAOuter": 0,
+      "JigR06 TAThroat": 0,
+      "JigR06 TAPassage": 0,
+      "JigR06 TAEye": 0,
+      "JigR06 TABrace": 0,
+      "JigR06 TAStay1": 0,
+      "JigR06 TAStay2": 0,
+      "JigR06 TAStay3": 0,
+      "JigR06 TALink": 0,
+      "JigR06 TAPlate": 0,
+      "JigR06 TubC06": 0,
+      "JigR06 RegSeat": 0,
+      "JigR06 R10": 0,
+      "JigR06 SportR": 0,
+      "JigR06 RubberR": 0,
+      "JigR07 TATube": 0,
+      "JigR07 TAShaft": 0,
+      "JigR07 TAEndIn": 0,
+      "JigR07 TABushIn": 0,
+      "JigR08 FitU14": 0,
+      "JigR08 FitU15": 0,
+      "JigShim TALink": 0
+    },
+    "gaps_mm": {
+      "JigR06 TubC06": 0.0,
+      "JigR06 RegSeat": 0.0,
+      "JigR06 JigR07": 0.0,
+      "JigR06 JigR08": 0.0,
+      "JigR06 TAInner": 15.93347,
+      "JigR06 TAOuter": 15.93347,
+      "JigR06 TATube": 14.82285,
+      "JigR07 TAEndIn": 0.0,
+      "JigShim TALink": 0.0,
+      "JigShim JigR08": 0.0,
+      "TALink TAEndOut": 0.0
+    },
+    "pivot_xz": [
+      1540.0,
+      74.0
+    ],
+    "pilot_xy": [
+      [
+        1499.54256,
+        -706.07351
+      ],
+      [
+        1562.18128,
+        -647.28857
+      ],
+      [
+        1570.20612,
+        -684.82156
+      ]
+    ],
+    "shank_plate_link_shim_mm3": {
+      "(1499.54256, -706.07351)": [
+        0,
+        0,
+        0
+      ],
+      "(1562.18128, -647.28857)": [
+        0,
+        0,
+        0
+      ],
+      "(1570.20612, -684.82156)": [
+        0,
+        0,
+        0
+      ]
+    },
+    "land_z": [
+      122.0,
+      122.0,
+      122.0
+    ],
+    "inner_abs_y": [
+      416.0,
+      420.0
+    ],
+    "outer_abs_y": [
+      736.0,
+      745.0
+    ],
+    "stud_exposure_mm": [
+      17.0,
+      12.0
+    ],
+    "group8_c": {
+      "candidate_seat_mm": [
+        1570.20612,
+        -684.82156,
+        122.0
+      ],
+      "head_mm": [
+        1570.20612,
+        -684.82156,
+        -60.0
+      ],
+      "projection_mm": 182,
+      "target_mm": 846,
+      "bead_mm": null,
+      "residual_mm": null
+    }
+  }
+}

@@ -17,7 +17,7 @@ def save(title,files,select):
             o.Label=k+'  '+label
             o.Shape=q
             for key,value in dict(Tracker=row,CADCategory='image reference CAD',DisplayColor=color,
-                                  EvidencePath='cad/ga/README.md#trailing-arms').items():
+                                  EvidencePath='cad/ga/README.md#'+('rear-mount-study' if title=='MountComparison' else 'trailing-arms')).items():
                 o.addProperty('App::PropertyString',key,'Open914')
                 setattr(o,key,value)
             saved[k]=q.Solids[0].CenterOfMass,q.Volume

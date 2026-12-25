@@ -2172,12 +2172,12 @@
   "P294-03": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "C06L Inner longitudinal L · PP352L / cabin section | R06L Rising box section L · 801-10/1 rear continuation / PP351 | R10L Engine sealing shelf L · RD PP319L shape, PET side precedence RegRailL. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06L / TubR06L in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06L in cad/ga/Returns.step belongs to the provisional BodyFit study."
+    "note": "C06L Inner longitudinal L · PP352L / cabin section | R06L Rising box section L · 801-10/1 rear continuation / PP351 | R10L Engine sealing shelf L · RD PP319L shape, PET side precedence RegRailL. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06L / TubR06L in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06L in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR06L in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
   },
   "P294-11": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06R in cad/ga/Returns.step belongs to the provisional BodyFit study."
+    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06R in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR06R in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
   },
   "P297-45": {
     "state": "Study",
@@ -2267,12 +2267,12 @@
   "P294-19": {
     "state": "Study",
     "path": "cad/rear.step",
-    "note": "R07R Inner trailing-arm console R · PP318 form, mirror provisional | R08R Outer console mounting pad R · Body-side three-hole support, PET 501-00/2 interface FitR07R FitR08R in cad/ga/Returns.step belongs to the provisional BodyFit study."
+    "note": "R07R Inner trailing-arm console R · PP318 form, mirror provisional | R08R Outer console mounting pad R · Body-side three-hole support, PET 501-00/2 interface FitR07R FitR08R in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR08R JigR07R in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
   },
   "P294-23": {
     "state": "Study",
     "path": "cad/rear.step",
-    "note": "R07L Inner trailing-arm console L · PP318 form, mirror provisional | R08L Outer console mounting pad L · Body-side three-hole support, PET 501-00/2 interface FitR07L FitR08L in cad/ga/Returns.step belongs to the provisional BodyFit study."
+    "note": "R07L Inner trailing-arm console L · PP318 form, mirror provisional | R08L Outer console mounting pad L · Body-side three-hole support, PET 501-00/2 interface FitR07L FitR08L in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR08L JigR07L in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
   },
   "P295-01": {
     "state": "Study",
@@ -2322,7 +2322,7 @@
   "P242-23": {
     "state": "Study",
     "path": "cad/ga/ShimKit.step",
-    "note": "CamShim3 3 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only."
+    "note": "CamShim3 3 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout. JigShimR JigShimL in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
   },
   "P242-25": {
     "state": "Study",

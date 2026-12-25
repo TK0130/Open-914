@@ -1,7 +1,7 @@
 """Rear box and welded console pair. X aft, Y right, Z up."""
 from pans import *
 from fit_center import read
-def rail(forward_join=None,return_web=False,wheel_web=608):
+def rail(forward_join=None,return_web=False,wheel_web=608,lower_profile=None):
     # First section picks up the outside envelope of the revised center sill.
     join=80+math.sqrt(1760**2-1228**2)
     stations=[(join,614,731.75,1,133),(1360,614,731.75,1,133),(1382,604,721,11,146),
@@ -28,6 +28,21 @@ def rail(forward_join=None,return_web=False,wheel_web=608):
         # Keep the console flange and the engine carrier seat intact.
         stations=[(x,l,wheel_web if x>=1675 else r,b,t) for x,l,r,b,t in stations]
         stations.insert(7,(1610,500,608,111,275))
+    if lower_profile:
+        # Keep the upper skin, sill transition, width changes and rear
+        # closures registered. Only the bottom of the rising box varies.
+        assert forward_join and return_web and wheel_web==598
+        x0,x1=lower_profile[0][0],lower_profile[-1][0]
+        assert all(a[0]<b[0] for a,b in zip(lower_profile,lower_profile[1:]))
+        old=stations[:]
+        def interpolate(x,i):
+            for a,b in zip(old,old[1:]):
+                if a[0]<=x<=b[0]:return a[i]+(b[i]-a[i])*(x-a[0])/(b[0]-a[0])
+            raise ValueError(x)
+        assert {x for x,*_ in old if x0<x<x1}<={x for x,b in lower_profile}
+        stations=[p for p in old if p[0]<x0]+[
+            (x,interpolate(x,1),interpolate(x,2),b,interpolate(x,4)) for x,b in lower_profile
+        ]+[p for p in old if p[0]>x1]
     def skin(inset):
         wires=[]
         for x,l,r,b,t in stations:
@@ -41,6 +56,12 @@ def rail(forward_join=None,return_web=False,wheel_web=608):
     outside=[]
     for x,y,h in [(1528,192,96),(1712,205,98),(1743,225,96),(1795,257,101),(1823,281,95),
                   (1884,321,89),(1910,341,92),(2002,346,96),(2033,346,96)]:
+        if lower_profile:
+            # Retain the upper ends and leave a land above the raised lower radius.
+            start={1712:191,1743:203,1795:232,1823:243,1884:268}.get(x)
+            if start:
+                top=y+h/2
+                y,h=(top+start)/2,top-start
         outside.append((x,y,9,6,5,h,0))
     for side,plane,features in [(1,500,inside),(-1,608,outside)]:
         local=spun(moved(shape,-plane*Y),X,-90*side)

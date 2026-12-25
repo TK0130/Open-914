@@ -607,6 +607,52 @@ for a,blob in zip(arm_rows,arm_blobs):
     assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
     assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
 
+# Body-side variants remain separate from the car and the previous overlay.
+mounts=read(ga_folder/'mounts.json')
+assert len(mounts)==8 and features(ga_folder/'Mounts.FCStd')=={k:'Part::Feature' for k in mounts}
+assert {k for k,v in features(ga_folder/'MountComparison.FCStd').items() if v=='Part::Feature'}==set(mounts)|set(arms)
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Mounts.step').read_bytes())==[b'Mounts']+[(k+'  '+v[0]).encode() for k,v in mounts.items()]
+assert max(read(ga_folder/'mounts-fit.json').values())<.001
+survey=read(ga_folder/'mount-check.json')
+photo=read(ga_folder/'mount-photo.json')['triangle_hypotheses']
+assert photo['ABC']['sensitivity_2px'][0]<photo['ACD']['sensitivity_2px'][1]
+assert photo['ABD']['sensitivity_2px'][1]<photo['ABC']['sensitivity_2px'][0]
+# Synthetic readings only. A measured bolt head must never default to the trial position.
+import runpy
+compare_mount=runpy.run_path(str(ga_folder/'mount_survey.py'))['compare']
+assert compare_mount({})['L']['trial_c'] is None
+measure=compare_mount({'R':dict(seat=[10,0,182],head=[10,0,0],bead=[857,0,0],
+                                front_recess=[0,592,0],rear_recess=[0,636,0]),
+                       'L':dict(front_recess=[0,-592,0],rear_recess=[0,-636,0])})
+assert measure['R']['measured_c']==1 and measure['R']['gauge_projection']==0
+assert measure['front_recess']==measure['rear_recess']==0
+assert measure['L']['measured_c'] is None
+for s in 'LR':
+    a=survey[s]
+    assert len(a['pairs_mm3'])>=28 and max(a['pairs_mm3'].values())<.001
+    assert a['pivot_xz']==registration[s]['pivot_xz']
+    assert [[round(x,4) for x in p] for p in a['pilot_xy']]==registration[s]['plate_xy']
+    assert a['land_z']==[122]*3 and a['stud_exposure_mm']==[17,12]
+    assert list(a['shank_plate_link_shim_mm3'].values())==[[0]*3]*3
+    for k,d in a['gaps_mm'].items():
+        assert d>14 if k.split()[1] in ('TAInner','TAOuter','TATube') else d<.001
+    c=a['group8_c']
+    assert c['candidate_seat_mm']==[*a['pilot_xy'][2],122] and c['head_mm']==[*a['pilot_xy'][2],-60]
+    assert c['projection_mm']==182 and c['target_mm']==846 and c['residual_mm'] is c['bead_mm'] is None
+lines=(root/'viewer/mounts.js').read_text(encoding='utf8').splitlines()
+jig_rows,jig_meshes=[json.loads(line.split('push(...')[1][:-2]) for line in lines]
+jig_pet={**kit_pet,**{r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}}
+assert [r['key'] for r in jig_rows]==list(mounts) and len(jig_meshes)==8
+for a,blob in zip(jig_rows,jig_meshes):
+    key=a['row']
+    assert a['number']==jig_pet[key]['number']
+    assert not a['base'] and a['category']=='image reference CAD'
+    assert [a[k] for k in ('name','row','color','offset','group')]==mounts[a['key']]
+    assert progress[key]['state']=='Study' and a['key'] in progress[key]['note']
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+    assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')
 body_check=read(ga_folder/'body-fit.json')
@@ -1080,4 +1126,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

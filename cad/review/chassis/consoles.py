@@ -27,7 +27,7 @@ def outer():
     cheek=profile([V(45,y,z) for y,z in [(-33,-42),(-33,-1),(10,-1),(1,-14)]],2,2.2*X)
     s=s.fuse(cheek)
     return s.removeSplitter()
-def inner():
+def inner(short_land=False):
     # View from the drivetrain. Local X aft, Y up and Z toward the drivetrain.
     edge=[(-31,-7),(-53,92),(-60,173),(59,184),(52,88),(33,-7),
           (24,-23),(10,-32),(-10,-32),(-23,-25)]
@@ -35,17 +35,25 @@ def inner():
     # Drawn perimeter around the pivot, plain sleeve with face bevels.
     boss=lathe([(7.6,-13),(14.5,-13),(16,-11.5),(16,-2),(20,0),(25,2.4),(22,5.1),
                 (17,6.2),(16,8),(8.6,8),(7.6,7)],[0,.4,.6,.7,.7,.35,1.45,.9,.45,0,0])
+    reach=93
+    if short_land:
+        # Set the local mounting face 0.8 above the web. The cheek returns
+        # still terminate on the absolute Y=500 longitudinal inner wall.
+        reach=80.8
+        boss=lathe([(7.6,-.8),(15,-.8),(16.3,-.65),(19,0),(21,2.4),
+                    (18,2.8),(15,3.2),(8.1,3.2),(7.6,2.7)],
+                   [0,0,0,.35,.25,0,.25,0,0])
     web=web.fuse(boss).cut(cyl(0,0,-16,7.6,31))
     # Two side cheeks fan back from the pivot toward the longitudinal. Folded back edge at the sill.
     def rib(sign):
-        p=[(-2,1.8),(166,1.8),(166,-93),(61,-93),(-2,-12)]
+        p=[(-2,1.8),(166,1.8),(166,-reach),(61,-reach),(-2,-12)]
         return profile([V(sign*(28+.163*(y+2)-.1*(z-1.8)),y,z) for y,z in p],[2,2,2,5,3],-2.4*sign*X)
     for k in [-1,1]:
         web=web.fuse(rib(k))
-        gusset=profile([V(k*x,y,-93) for x,y in [(44,57),(65,46),(71,166),(63,166),(45,80)]],2,2.4*Z)
+        gusset=profile([V(k*x,y,-reach) for x,y in [(44,57),(65,46),(71,166),(63,166),(45,80)]],2,2.4*Z)
         web=web.fuse(gusset)
     # Low turned return under the cheek. Retain an opening for water to escape.
-    lip=profile([V(x,60,z) for x,z in [(-47,-93),(47,-93),(41,-31),(28,-12),(-29,-12),(-42,-34)]],6,2.4*Y)
+    lip=profile([V(x,60,z) for x,z in [(-47,-reach),(47,-reach),(41,-31),(28,-12),(-29,-12),(-42,-34)]],6,2.4*Y)
     web=web.fuse(lip.cut(cyl(0,55,-67,7,12,Y)))
     # Raised, open-ended brake line bracket visible near the top of the replacement console.
     tab=strip([V(x,119,z) for x,z in [(-41,3.35),(-25,3.35),(-17,22),(17,22),(25,3.35),(41,3.35)]],39*Y,1.9,3.35)

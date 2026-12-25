@@ -100,3 +100,4 @@ if __name__=='__main__':
     publish('shimkit')
     publish('wheelends')
     publish('arms')
+    publish('mounts')

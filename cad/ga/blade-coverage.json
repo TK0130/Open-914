@@ -1,0 +1,41 @@
+{
+  "previous_revision": "33ad1a3462b2a5b28d2e912e2dcac0431d83dfca",
+  "previous": {
+    "L": {
+      "max_station_mm": 449.28,
+      "park_midpoint_mm": [
+        127.53,
+        -457.98
+      ]
+    },
+    "R": {
+      "max_station_mm": 430.86,
+      "park_midpoint_mm": [
+        86.98,
+        -97.79
+      ]
+    },
+    "glass_percent": 25.47,
+    "outside_pixels": 0
+  },
+  "trial": {
+    "L": {
+      "max_station_mm": 464.03,
+      "park_midpoint_mm": [
+        153.59,
+        -456.91
+      ],
+      "spindle_to_adapter_mm": 337.24
+    },
+    "R": {
+      "max_station_mm": 522.16,
+      "park_midpoint_mm": [
+        177.92,
+        -146.62
+      ],
+      "spindle_to_adapter_mm": 393.53
+    },
+    "glass_percent": 27.74,
+    "outside_pixels": 0
+  }
+}

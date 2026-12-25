@@ -1,0 +1,145 @@
+{
+  "SupportBar": [
+    "Side-shift engine bar with flared shift rod passage",
+    "P132-19",
+    "#796856",
+    [
+      -0.0,
+      -0.0,
+      -80.0
+    ],
+    "Engine bar details"
+  ],
+  "SupportLowerL": [
+    "Lower bonded plate and long M8 stud L",
+    "P132-06",
+    "#9e998e",
+    [
+      -0.0,
+      -0.0,
+      -35.0
+    ],
+    "Engine bar details"
+  ],
+  "SupportCoreL": [
+    "Waisted rubber engine cushion L",
+    "P132-06",
+    "#313237",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Engine bar details"
+  ],
+  "SupportUpperL": [
+    "Upper bonded plate and short M8 stud L",
+    "P132-06",
+    "#9e998e",
+    [
+      0.0,
+      0.0,
+      72.0
+    ],
+    "Engine bar details"
+  ],
+  "SupportHousingL": [
+    "Embossed transmission mount and rolled shell L",
+    "P185-11",
+    "#44494a",
+    [
+      0.0,
+      0.0,
+      57.0
+    ],
+    "Transmission hanger details"
+  ],
+  "SupportInsertL": [
+    "Transmission cushion with molded reliefs L",
+    "P185-11",
+    "#292b2f",
+    [
+      0.0,
+      0.0,
+      18.0
+    ],
+    "Transmission hanger details"
+  ],
+  "SupportSleeveL": [
+    "Chamfered M12 transmission spacer tube L",
+    "P185-11",
+    "#b4b8bb",
+    [
+      0.0,
+      0.0,
+      95.0
+    ],
+    "Transmission hanger details"
+  ],
+  "SupportLowerR": [
+    "Lower bonded plate and long M8 stud R",
+    "P132-06",
+    "#9e998e",
+    [
+      -0.0,
+      -0.0,
+      -35.0
+    ],
+    "Engine bar details"
+  ],
+  "SupportCoreR": [
+    "Waisted rubber engine cushion R",
+    "P132-06",
+    "#313237",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Engine bar details"
+  ],
+  "SupportUpperR": [
+    "Upper bonded plate and short M8 stud R",
+    "P132-06",
+    "#9e998e",
+    [
+      0.0,
+      0.0,
+      72.0
+    ],
+    "Engine bar details"
+  ],
+  "SupportHousingR": [
+    "Embossed transmission mount and rolled shell R",
+    "P185-11",
+    "#44494a",
+    [
+      0.0,
+      0.0,
+      57.0
+    ],
+    "Transmission hanger details"
+  ],
+  "SupportInsertR": [
+    "Transmission cushion with molded reliefs R",
+    "P185-11",
+    "#292b2f",
+    [
+      0.0,
+      0.0,
+      18.0
+    ],
+    "Transmission hanger details"
+  ],
+  "SupportSleeveR": [
+    "Chamfered M12 transmission spacer tube R",
+    "P185-11",
+    "#b4b8bb",
+    [
+      0.0,
+      0.0,
+      95.0
+    ],
+    "Transmission hanger details"
+  ]
+}

@@ -2037,7 +2037,7 @@
   "P132-19": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountBar. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBar. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+    "note": "MountBar. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBar. Alternative fit study in cad/ga/Datums.step. Body registration unverified. SupportBar. Updated detail in cad/ga/SupportDetails.step. Both support sets in cad/ga/PowerSupports.step. Image reference CAD."
   },
   "P297-53": {
     "state": "Study",
@@ -2047,7 +2047,7 @@
   "P132-06": {
     "state": "Study",
     "path": "cad/ga/Carrier.step",
-    "note": "MountRubberL / MountRubberR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegRubberL / RegRubberR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+    "note": "MountRubberL / MountRubberR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegRubberL / RegRubberR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. SupportLowerL, SupportCoreL, SupportUpperL, SupportLowerR, SupportCoreR, SupportUpperR. Updated detail in cad/ga/SupportDetails.step. Both support sets in cad/ga/PowerSupports.step. Image reference CAD."
   },
   "P132-16": {
     "state": "Study",
@@ -2132,7 +2132,7 @@
   "P185-11": {
     "state": "Study",
     "path": "cad/ga/Transmission.step",
-    "note": "HangShellL / HangTubeL / HangRubberL / HangShellR / HangTubeR / HangRubberR. Rolled rim and mounting flange. Image reference study. Three components per bonded assembly."
+    "note": "HangShellL / HangTubeL / HangRubberL / HangShellR / HangTubeR / HangRubberR. Rolled rim and mounting flange. Image reference study. Three components per bonded assembly. SupportHousingL, SupportInsertL, SupportSleeveL, SupportHousingR, SupportInsertR, SupportSleeveR. Updated detail in cad/ga/SupportDetails.step. Both support sets in cad/ga/PowerSupports.step. Image reference CAD."
   },
   "P185-12": {
     "state": "Study",
@@ -2887,7 +2887,7 @@
   "P435-40": {
     "state": "Study",
     "path": "cad/ga/WiperSweep.step",
-    "note": "SweepLipL, SweepBridgeL, SweepLipR, SweepBridgeR. Two 340 mm blade assemblies. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+    "note": "SweepLipL, SweepBridgeL, SweepLipR, SweepBridgeR. Two 350 mm blade assemblies. US 1974 image and catalog study. Confirm dimensions and fit on the car."
   },
   "P435-29": {
     "state": "Study",
@@ -2922,12 +2922,12 @@
   "P376-21": {
     "state": "Study",
     "path": "cad/ga/FrontCircuits.step",
-    "note": "RainCross. Left drain and cross hose. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+    "note": "RainCross. Right drain and cross hose. US 1974 image and catalog study. Confirm dimensions and fit on the car."
   },
   "P376-25": {
     "state": "Study",
     "path": "cad/ga/FrontCircuits.step",
-    "note": "RainTail. 400 mm cut length (P376-24). US 1974 image and catalog study. Confirm dimensions and fit on the car."
+    "note": "RainTail. 400 mm cut length (P376-24). US 1974 image and catalog study. Confirm dimensions and fit on the car. Left drop toward the steering recess. Exit unverified."
   },
   "P440-19": {
     "state": "Study",
@@ -2978,5 +2978,15 @@
     "state": "Study",
     "path": "cad/ga/FrontCircuits.step",
     "note": "TunnelReturn. Return pipe through center tunnel. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P153-61": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "SleeveReturn. Photo-based rear firewall sleeve for 8 mm return. GA trial only. Verify hole, barrel, flange and application."
+  },
+  "P153-62": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "SleeveFeed. Photo-based rear firewall sleeve for 10 mm feed. GA trial only. Verify hole, barrel, flange and application."
   }
 }

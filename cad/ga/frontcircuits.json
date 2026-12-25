@@ -132,7 +132,7 @@
     "Plenum drains"
   ],
   "RainCross": [
-    "Left drain and cross hose",
+    "Right drain and cross hose",
     "P376-21",
     "#44494c",
     [
@@ -285,6 +285,17 @@
     ],
     "Tunnel fuel lines"
   ],
+  "SleeveFeed": [
+    "10 mm rear fuel line sleeve",
+    "P153-62",
+    "#44494c",
+    [
+      70.0,
+      0.0,
+      0.0
+    ],
+    "Tunnel fuel lines"
+  ],
   "LoopReturn": [
     "440 mm return service hose",
     "P152-10",
@@ -303,6 +314,17 @@
     [
       0.0,
       60.0,
+      0.0
+    ],
+    "Tunnel fuel lines"
+  ],
+  "SleeveReturn": [
+    "8 mm rear fuel line sleeve",
+    "P153-61",
+    "#44494c",
+    [
+      70.0,
+      0.0,
       0.0
     ],
     "Tunnel fuel lines"

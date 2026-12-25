@@ -68,9 +68,9 @@ def wipers():
                     (3.5,h+4.3),(3.5,-18),(-3.5,-18),(-3.5,h+4.3),
                     (-.8,h+4.3),(-.8,h+3.2),(-1.3,h+2.4)]
             return outline([V(x,i,j) for i,j in points],0)
-        lip=Part.makeLoft([edge(x) for x in range(-170,171,10)],True,True)
-        put('Lip','340 mm molded wiping edge',lip.removeSplitter(),'blade',rubber,18,'P435-40')
-        bridge=slab(336,8,3,-18,1.8)
+        lip=Part.makeLoft([edge(x) for x in range(-175,176,10)],True,True)
+        put('Lip','350 mm molded wiping edge',lip.removeSplitter(),'blade',rubber,18,'P435-40')
+        bridge=slab(346,8,3,-18,1.8)
         for s in (-1,1):
             arch=strip([V(x*s,-3,z) for x,z in [(36,-17),(50,-12),(117,-12),(135,-17)]],6*Y,2,4)
             bridge=bridge.fuse(arch)
@@ -154,11 +154,11 @@ def distribution():
         add('FlapDuct'+hand,'Flexible blower connector '+hand,'P376-57',duct.removeSplitter(),rubber,-62*Z,vent)
 
 def drains():
-    axis=world(88,114,-108)
+    axis=world(88,-114,-108)
     down=V(*(-sw.C[:,2]))
-    # Fit the right drop to the length noted for the short cut hose.
+    # Fit the left drop to the length noted for the short cut hose.
     def drop(d):
-        return [axis,axis+18*down,V(-94,114,507),V(-94,114,500-d)]
+        return [axis,axis+18*down,V(-94,-114,507),V(-94,-114,500-d)]
     right=length_fit(drop,16,75,1,50)
     cross=right[-1]-19*Z
     add('RainShort','75 mm drain to tee','P376-20',run(right,16,8,10),rubber,33*Y,drain)
@@ -166,12 +166,12 @@ def drains():
     for z in [-16,13]:q=q.fuse(cyl(0,0,z,11,3))
     q=q.fuse(bore(0,-16,0,11,3))
     q=q.cut(cyl(0,0,-20,8,40)).cut(bore(0,-20,0,8,20))
-    add('RainTee','Three-way drain junction','P376-22',moved(q,cross),beige,50*Y,drain)
-    start=axis-228*Y
-    left=[start,start+18*down,V(-94,-114,504),V(-94,28,493),cross-42*Y,cross-19*Y]
-    add('RainCross','Left drain and cross hose','P376-21',run(left,16,8,10),rubber,-40*Y,drain)
+    add('RainTee','Three-way drain junction','P376-22',moved(spun(q,Z,180),cross),beige,50*Y,drain)
+    start=axis+228*Y
+    left=[start,start+18*down,V(-94,114,504),V(-94,-28,493),cross+42*Y,cross+19*Y]
+    add('RainCross','Right drain and cross hose','P376-21',run(left,16,8,10),rubber,-40*Y,drain)
     def tail(d):
-        return [cross-19*Z,V(-94,114,337),V(-147,62,199),V(-205,8,120-d)]
+        return [cross-19*Z,V(-94,-114,371),V(-108,-147,312),V(-179,-148,197),V(-235,-145,120-d)]
     end=length_fit(tail,21,400,-25,93)
     socket=moved(tube(0,0,-14,6,10,14),end[0])
     add('RainTail','400 mm lower drain','P376-25',run(end,21,6,8).fuse(socket).removeSplitter(),rubber,-77*Z,drain)
@@ -219,16 +219,24 @@ def tunnel():
         entry=V(-219,station,43)
         def loop(w):
             if s<0:
-                return [start,start+direction*14,V(-248,-21,100),V(-246,y-w,84),V(-241.5,y-w,43),
-                        V(-241.5,station,43),entry]
-            return [start,start+direction*29,V(-248,y+s*85,76),V(-246,y+s*w,76),V(-241.5,y+s*w,43),
-                    V(-241.5,station,43),entry]
+                return [start,start+direction*11.5,V(-221,4,99),V(-248,-48,98),V(-246,y-w,84),V(-241,y-w,43),
+                        V(-241,station,43),entry]
+            return [start,start+direction*29,V(-248,y+s*85,76),V(-246,y+s*w,76),V(-241,y+s*w,43),
+                    V(-241,station,43),entry]
         pts=length_fit(loop,10 if s<0 else 14,stock,120,260)
         q=run(pts,10 if s<0 else 14,od/2-.5,7.5 if s<0 else 6)
         add('Loop'+k,str(stock)+' mm '+k.lower()+' service hose',hose,q,rubber,-70*Z,fuel)
         line=[entry,V(700,station,43),V(933,station,26),V(1160,station,26)]
         q=run(line,95,od/2-1,od/2)
         add('Tunnel'+k,k+' pipe through center tunnel',rigid,q,beige,60*s*Y,fuel)
+        # Straight lower wall is X=1079.8 to 1081.0. Model the upper
+        # flange outside the wall and a long push-in rubber barrel.
+        r=od/2
+        sleeve=lathe([(r+.12,-16),(r+3.3,-16),(r+3.85,-14.5),(r+3.85,0),
+                      (r+6.2,.2),(r+6.2,1.8),(r+5.6,2.4),(r+.12,2.4)],
+                     [.28,.35,.45,.16,.35,.32,.4,.25])
+        add('Sleeve'+k,str(od)+' mm rear fuel line sleeve','P153-62' if s<0 else 'P153-61',
+            moved(spun(sleeve,Y,90),V(1081,station,26)),rubber,70*X,fuel)
         rear=rear.cut(cyl(1050,station,26,od/2+4,45,X))
     add('PortRear','Rear firewall with trial fuel passages','P297-53',rear,'#89a5b1',150*X,'Tunnel apertures')
 

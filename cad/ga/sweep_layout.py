@@ -20,7 +20,7 @@ def cross(a,b):return unit(np.cross(a,b))
 def pane(p):return W.T@(p-glass)
 def unitframe(x,y,z):return np.column_stack([x,y,z])
 # Driver-side park. u, transverse station, blade angle in the screen plane.
-rest={'L':(128.,-460.,13.),'R':(87.,-98.,5.)}
+rest={'L':(154.,-459.,11.),'R':(178.,-147.,12.)}
 ball=29.
 def setup(hand):
     u,y,a=rest[hand]
@@ -52,7 +52,7 @@ def placement(hand,deg=0):
     # through the two end heights, allowing the lip to take up the bow.
     b=radians(rest[hand][2]+sweep)
     du,dy=sin(b),-cos(b)
-    s=(crown(u+170*du,y+170*dy)-crown(u-170*du,y-170*dy))/340
+    s=(crown(u+175*du,y+175*dy)-crown(u-175*du,y-175*dy))/350
     blade=W@np.array([[du,-dy,0],[dy,du,0],[0,0,1.]])@axes(degrees(atan2(s,1)))
     return {'head':(head,p),'arm':(arm,hinge),'blade':(blade,joint),'slope':s,
             'contact':(u,y,du,dy),'pitch':degrees(t)}

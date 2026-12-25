@@ -16,7 +16,7 @@ def label(x,y,s,size=27,c=ink,bold=False):
     d.text((x,y),s,font=f,fill=c,anchor='lt')
 def screen(x,y):return (round(855-1.15*y),round(982-1.15*x))
 label(68,42,'914   /   Wiper sweep on the inclined windshield',43,bold=True)
-label(69,106,'View from the front     •     340 mm blades     •     73 crank positions     •     Image reference CAD',26)
+label(69,106,'View from the front     •     350 mm blades     •     73 crank positions     •     Image reference CAD',26)
 # The outline uses the outer edge of the installed glass mesh.
 xyz=np.load(build/'master-mesh/G01.npz')['v']
 pane_points=(xyz+[-104,0,0]-glass)@W
@@ -46,5 +46,6 @@ for hand,fill,col in [('R','#f1d6b9','#a55321'),('L','#9bd3ce','#006862')]:
     d.line(traces[0],fill=ink,width=10)
     label(429 if hand=='R' else 1119,996,'Passenger side' if hand=='R' else 'Driver side',26,col,True)
 label(68,1052,'Dark lines show park. The colored limits are at 175° of crank rotation. Grid spacing is 100 mm.',27,bold=True)
-label(68,1104,'The upper glass remains unswept in this trial. Measure spindle angles, arm reach and blade park before using the envelope.',25)
+coverage=json.loads((here/'blade-coverage.json').read_text())
+label(68,1104,'Projected sweep   '+str(coverage['previous']['glass_percent'])+'% before     /     '+str(coverage['trial']['glass_percent'])+'% revised.   Upper reach still needs measurement on a real car.',25)
 sheet.save(here/'blade-sweep.png',optimize=True)

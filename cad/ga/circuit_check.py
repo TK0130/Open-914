@@ -8,6 +8,9 @@ def inspect():
               'SelectorRod','ColumnTube','CrossTube','C11','ShiftDoubler']:
         ref[k]=shape(k)
     ref.update(read_set(dest/'SpareFit.FCStd',{'StowRim','StowTire'}))
+    pose=data(dest/'body-pose.json')
+    for k in 'G02 G03L G03R G05L G05R G06 G38 G45L G45R PostRailL PostRailR'.split():
+        ref[k]=moved(shape(k),pose[k]*X)
     new=read_set(dest/'FrontCircuits.FCStd')
     blades=read_set(dest/'WiperSweep.FCStd')
     model={**ref,**new,**blades}
@@ -28,7 +31,8 @@ def inspect():
         contacts[a+' '+b]=planar(model[a],model[b])
         print('seat',a,b,contacts[a+' '+b],flush=True)
     for a,b in [('JetSpare','HoodWeb'),('JetAir','HoodWeb'),('JetSpare','F06R'),('JetSupply','FuelCell'),
-                ('JetSwitch','U18'),('RainTail','FuelCell'),('RainTail','U18'),('RainCross','FuelBand'),
+                ('JetSwitch','U18'),('RainTail','FuelCell'),('RainTail','U18'),('RainCross','FuelBand'),('RainTail','LowerShaft'),('RainTail','ColumnBoot'),
+                ('SleeveFeed','TunnelFeed'),('SleeveReturn','TunnelReturn'),
                 ('LoopFeed','TubC03'),('LoopReturn','StowPan'),('LoopFeed','StowPan'),
                 ('FlapDuctR','FuelExpansion'),('FlapDuctL','FuelCell'),('FlapDuctL','WipeFrame'),
                 ('FlapDuctR','WipeFrame'),('TunnelFeed','PortRear'),('TunnelReturn','PortRear'),

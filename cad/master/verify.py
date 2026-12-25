@@ -732,8 +732,8 @@ for side,n in [('R',1),('L',-1)]:
 # Front seal runs and damper detail are separate from the installed master.
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
-study_pet={**trim_pet,**{r['id']:r for f in ('2','6','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':29}
+study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -756,7 +756,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -1004,14 +1004,14 @@ assert json.loads((root/'viewer/cowlservices.js').read_text().split('const wiper
 blades=read(ga_folder/'wipersweep.json')
 routes=read(ga_folder/'frontcircuits.json')
 circuits=read(ga_folder/'circuits-check.json')
-assert len(set(v[1] for v in [*blades.values(),*routes.values()]))==23
+assert len(set(v[1] for v in [*blades.values(),*routes.values()]))==25
 assert set(features(ga_folder/'CircuitFit.FCStd'))==set(circuits['references'])|set(blades)|set(routes)
 assert 'TubC05' not in circuits['references'] and 'PortRear' in routes
 assert set(circuits['original_wall_mm3'])=={'TunnelFeed TubC05','TunnelReturn TubC05'}
 assert min(circuits['original_wall_mm3'].values())>0
-assert len(circuits['tested_mm3'])>=129 and max(circuits['tested_mm3'].values())<.001
+assert len(circuits['tested_mm3'])>=153 and max(circuits['tested_mm3'].values())<.001
 assert len(circuits['contacts_mm2'])==14 and min(circuits['contacts_mm2'].values())>0
-assert len(circuits['gap_mm'])>=19 and min(circuits['gap_mm'].values())>0
+assert len(circuits['gap_mm'])>=23 and min(circuits['gap_mm'].values())>0
 for k in ['TunnelFeed','TunnelReturn']:
     assert circuits['gap_mm'][k+' PortRear']==4
 sweep=read(ga_folder/'blade-motion.json')
@@ -1034,6 +1034,34 @@ for hand in 'LR':
     assert .35<blade_gaps['SweepLip'+hand+' G01']['mm']<.45
     assert blade_gaps['WipeLever'+hand+' FlapDuct'+hand]['mm']>10
 assert json.loads((root/'viewer/wipersweep.js').read_text().split('const bladeMotion=')[1].split(';')[0])==sweep
+
+opening=read(ga_folder/'screen-stations.json')
+assert opening['opening_mm']==[689,1171]
+assert opening['U04']['centre_mm'][3:5]==[41,730]
+coverage=read(ga_folder/'blade-coverage.json')
+assert coverage['trial']['outside_pixels']==0
+assert coverage['trial']['glass_percent']>coverage['previous']['glass_percent']
+for side in 'LR':
+    assert coverage['trial'][side]['max_station_mm']>coverage['previous'][side]['max_station_mm']
+    assert '350 mm' in blades['SweepLip'+side][0]
+for k in ['FuelCell','U18']:
+    assert circuits['gap_mm']['RainTail '+k]>8
+assert circuits['gap_mm']['LoopFeed TubC03']>=1.49
+assert routes['SleeveFeed'][1]=='P153-62' and routes['SleeveReturn'][1]=='P153-61'
+supports=read(ga_folder/'supports-check.json')
+details=read(ga_folder/'supportdetails.json')
+assert set(v[1] for v in details.values())=={'P132-19','P132-06','P185-11'}
+assert len(supports['contacts_mm2'])==18 and min(supports['contacts_mm2'].values())>0
+assert len(supports['tested_mm3'])>=82 and max(supports['tested_mm3'].values())<.001
+assert supports['gap_mm']['SupportBar GAFilterCan']>3.5
+assert len(supports['assembly'])==73 and set(supports['assembly'])==set(details)|set(supports['engine'])|set(supports['gearbox'])
+assert set(features(ga_folder/'PowerSupports.FCStd'))==set(supports['assembly'])
+assert len(re.findall(rb" = PRODUCT\(",(ga_folder/'PowerSupports.step').read_bytes()))==74
+installed={k for k,v in features(ga_folder/'SupportDrive.FCStd').items() if v=='Part::Feature'}
+assert len(installed)==817 and installed==(set(read(ga_folder/'tub-assembly.json'))-set(supports['omitted']))|set(details)
+assert set(supports['assembly'])<=installed and not set(supports['omitted'])&installed
+published=json.loads((root/'viewer/supportdetails.js').read_text().split('const supportSet=')[1].split(';')[0])
+assert published=={k:supports[k] for k in published} and len(published)==3
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

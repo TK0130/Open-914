@@ -8,7 +8,7 @@
   "FlapVaneL JetSwitch": 0,
   "FlapLeverL JetSwitch": 0,
   "FlapTabL JetSwitch": 0,
-  "FlapDuctL RainCross": 0,
+  "FlapDuctL RainShort": 0,
   "FlapDuctL JetSwitch": 0,
   "FlapDuctL JetSupply": 0,
   "FlapCaseR FlapVaneR": 0,
@@ -17,7 +17,7 @@
   "FlapVaneR FlapLeverR": 0,
   "FlapVaneR FlapTabR": 0,
   "FlapLeverR FlapTabR": 0,
-  "FlapDuctR RainShort": 0,
+  "FlapDuctR RainCross": 0,
   "FlapDuctR JetSupply": 0,
   "RainShort RainTee": 0,
   "RainShort JetSupply": 0,
@@ -27,7 +27,6 @@
   "RainCross JetSupply": 0,
   "RainTail JetSupply": 0,
   "RainTail LoopFeed": 0,
-  "RainTail LoopReturn": 0,
   "JetValve JetBranchL": 0,
   "JetValve JetBranchR": 0,
   "JetValve JetSwitch": 0,
@@ -38,7 +37,11 @@
   "JetAir JetSpare": 0,
   "LoopFeed TunnelFeed": 0,
   "LoopFeed LoopReturn": 0,
+  "TunnelFeed SleeveFeed": 0,
   "TunnelFeed PortRear": 0,
+  "SleeveFeed PortRear": 0,
   "LoopReturn TunnelReturn": 0,
-  "TunnelReturn PortRear": 0
+  "TunnelReturn SleeveReturn": 0,
+  "TunnelReturn PortRear": 0,
+  "SleeveReturn PortRear": 0
 }

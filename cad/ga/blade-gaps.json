@@ -40,20 +40,20 @@
     "crank_deg": 220
   },
   "WipeCrank RainShort": {
-    "mm": 129.75651,
-    "crank_deg": 225
+    "mm": 85.5059,
+    "crank_deg": 330
   },
   "WipeCrank RainTee": {
-    "mm": 138.23802,
-    "crank_deg": 225
+    "mm": 99.92473,
+    "crank_deg": 330
   },
   "WipeCrank RainCross": {
-    "mm": 73.60419,
-    "crank_deg": 295
+    "mm": 78.53142,
+    "crank_deg": 275
   },
   "WipeCrank RainTail": {
-    "mm": 165.07236,
-    "crank_deg": 225
+    "mm": 134.07985,
+    "crank_deg": 330
   },
   "WipeCrank JetValve": {
     "mm": 245.87312,
@@ -136,20 +136,20 @@
     "crank_deg": 175
   },
   "WipeLeverL RainShort": {
-    "mm": 254.51532,
-    "crank_deg": 175
-  },
-  "WipeLeverL RainTee": {
-    "mm": 256.66687,
-    "crank_deg": 175
-  },
-  "WipeLeverL RainCross": {
     "mm": 55.59349,
     "crank_deg": 90
   },
-  "WipeLeverL RainTail": {
-    "mm": 277.43237,
+  "WipeLeverL RainTee": {
+    "mm": 87.13446,
+    "crank_deg": 260
+  },
+  "WipeLeverL RainCross": {
+    "mm": 112.77897,
     "crank_deg": 175
+  },
+  "WipeLeverL RainTail": {
+    "mm": 117.8282,
+    "crank_deg": 170
   },
   "WipeLeverL JetValve": {
     "mm": 106.15985,
@@ -232,20 +232,20 @@
     "crank_deg": 270
   },
   "WipeLeverR RainShort": {
+    "mm": 256.52375,
+    "crank_deg": 360
+  },
+  "WipeLeverR RainTee": {
+    "mm": 262.4553,
+    "crank_deg": 0
+  },
+  "WipeLeverR RainCross": {
     "mm": 55.59349,
     "crank_deg": 295
   },
-  "WipeLeverR RainTee": {
-    "mm": 87.13572,
-    "crank_deg": 110
-  },
-  "WipeLeverR RainCross": {
-    "mm": 113.01319,
-    "crank_deg": 195
-  },
   "WipeLeverR RainTail": {
-    "mm": 117.8282,
-    "crank_deg": 350
+    "mm": 283.87925,
+    "crank_deg": 360
   },
   "WipeLeverR JetValve": {
     "mm": 412.64731,
@@ -332,7 +332,7 @@
     "crank_deg": 175
   },
   "WipeTie RainTee": {
-    "mm": 103.30485,
+    "mm": 103.30489,
     "crank_deg": 175
   },
   "WipeTie RainCross": {
@@ -424,20 +424,20 @@
     "crank_deg": 220
   },
   "WipeRod RainShort": {
-    "mm": 135.46757,
-    "crank_deg": 225
-  },
-  "WipeRod RainTee": {
-    "mm": 145.31682,
-    "crank_deg": 225
-  },
-  "WipeRod RainCross": {
     "mm": 66.45572,
     "crank_deg": 175
   },
+  "WipeRod RainTee": {
+    "mm": 94.94648,
+    "crank_deg": 175
+  },
+  "WipeRod RainCross": {
+    "mm": 88.20344,
+    "crank_deg": 275
+  },
   "WipeRod RainTail": {
-    "mm": 173.08699,
-    "crank_deg": 225
+    "mm": 132.66795,
+    "crank_deg": 175
   },
   "WipeRod JetValve": {
     "mm": 143.65741,
@@ -481,290 +481,290 @@
   },
   "SweepHeadL U01": {
     "mm": 12.00276,
-    "crank_deg": 65
+    "crank_deg": 295
   },
   "SweepHeadL G01": {
-    "mm": 20.78089,
-    "crank_deg": 240
+    "mm": 20.77943,
+    "crank_deg": 170
   },
   "SweepHeadL G04": {
-    "mm": 15.04782,
-    "crank_deg": 240
+    "mm": 15.04421,
+    "crank_deg": 165
   },
   "SweepLockL U01": {
-    "mm": 26.36601,
-    "crank_deg": 95
+    "mm": 26.36602,
+    "crank_deg": 230
   },
   "SweepLockL G01": {
     "mm": 53.07933,
-    "crank_deg": 75
+    "crank_deg": 40
   },
   "SweepLockL G04": {
     "mm": 46.90015,
-    "crank_deg": 280
+    "crank_deg": 120
   },
   "SweepNutL U01": {
-    "mm": 27.14208,
-    "crank_deg": 115
+    "mm": 27.14207,
+    "crank_deg": 240
   },
   "SweepNutL G01": {
-    "mm": 53.08075,
-    "crank_deg": 25
+    "mm": 53.0809,
+    "crank_deg": 360
   },
   "SweepNutL G04": {
-    "mm": 46.9956,
-    "crank_deg": 340
+    "mm": 46.99601,
+    "crank_deg": 360
   },
   "SweepArmL U01": {
     "mm": 13.39996,
-    "crank_deg": 335
+    "crank_deg": 325
   },
   "SweepArmL G01": {
-    "mm": 17.34734,
-    "crank_deg": 160
+    "mm": 17.319,
+    "crank_deg": 205
   },
   "SweepArmL G04": {
-    "mm": 15.64987,
-    "crank_deg": 235
+    "mm": 15.63246,
+    "crank_deg": 240
   },
   "SweepLipL U01": {
-    "mm": 75.35682,
-    "crank_deg": 0
+    "mm": 106.46689,
+    "crank_deg": 360
   },
   "SweepLipL G01": {
-    "mm": 0.38579,
-    "crank_deg": 10
+    "mm": 0.38657,
+    "crank_deg": 0
   },
   "SweepLipL G04": {
-    "mm": 58.73341,
+    "mm": 74.6957,
     "crank_deg": 0
   },
   "SweepBridgeL U01": {
-    "mm": 77.90375,
-    "crank_deg": 0
+    "mm": 108.28032,
+    "crank_deg": 360
   },
   "SweepBridgeL G01": {
-    "mm": 10.85119,
-    "crank_deg": 20
+    "mm": 10.85978,
+    "crank_deg": 5
   },
   "SweepBridgeL G04": {
-    "mm": 61.97024,
-    "crank_deg": 0
+    "mm": 76.82154,
+    "crank_deg": 360
   },
   "SweepHeadR U01": {
-    "mm": 12.00277,
-    "crank_deg": 90
+    "mm": 12.0028,
+    "crank_deg": 75
   },
   "SweepHeadR G01": {
-    "mm": 20.77967,
-    "crank_deg": 235
+    "mm": 20.77964,
+    "crank_deg": 195
   },
   "SweepHeadR G04": {
     "mm": 15.04425,
-    "crank_deg": 235
+    "crank_deg": 155
   },
   "SweepHeadR SweepHeadL": {
-    "mm": 315.93983,
+    "mm": 317.5313,
     "crank_deg": 0
   },
   "SweepHeadR SweepLockL": {
-    "mm": 318.74046,
+    "mm": 320.33057,
     "crank_deg": 0
   },
   "SweepHeadR SweepNutL": {
-    "mm": 319.43728,
+    "mm": 320.75591,
     "crank_deg": 360
   },
   "SweepHeadR SweepArmL": {
-    "mm": 339.24408,
+    "mm": 337.76337,
     "crank_deg": 175
   },
   "SweepHeadR SweepLipL": {
-    "mm": 306.12217,
+    "mm": 287.71023,
     "crank_deg": 175
   },
   "SweepHeadR SweepBridgeL": {
-    "mm": 307.61413,
+    "mm": 289.4502,
     "crank_deg": 175
   },
   "SweepLockR U01": {
-    "mm": 26.36601,
-    "crank_deg": 130
+    "mm": 26.36602,
+    "crank_deg": 140
   },
   "SweepLockR G01": {
     "mm": 53.07933,
-    "crank_deg": 215
+    "crank_deg": 50
   },
   "SweepLockR G04": {
     "mm": 46.90015,
-    "crank_deg": 350
+    "crank_deg": 180
   },
   "SweepLockR SweepHeadL": {
-    "mm": 342.76511,
+    "mm": 340.63278,
     "crank_deg": 175
   },
   "SweepLockR SweepLockL": {
-    "mm": 349.60002,
-    "crank_deg": 310
+    "mm": 349.60009,
+    "crank_deg": 195
   },
   "SweepLockR SweepNutL": {
-    "mm": 349.29596,
-    "crank_deg": 85
+    "mm": 349.29566,
+    "crank_deg": 290
   },
   "SweepLockR SweepArmL": {
-    "mm": 345.25377,
+    "mm": 340.45843,
     "crank_deg": 175
   },
   "SweepLockR SweepLipL": {
-    "mm": 319.85988,
+    "mm": 298.09425,
     "crank_deg": 175
   },
   "SweepLockR SweepBridgeL": {
-    "mm": 321.55781,
+    "mm": 300.02931,
     "crank_deg": 175
   },
   "SweepNutR U01": {
-    "mm": 27.14206,
-    "crank_deg": 15
+    "mm": 27.1421,
+    "crank_deg": 110
   },
   "SweepNutR G01": {
-    "mm": 53.08077,
-    "crank_deg": 205
+    "mm": 53.08101,
+    "crank_deg": 230
   },
   "SweepNutR G04": {
-    "mm": 46.99575,
-    "crank_deg": 35
+    "mm": 46.99619,
+    "crank_deg": 230
   },
   "SweepNutR SweepHeadL": {
-    "mm": 343.3525,
+    "mm": 340.96502,
     "crank_deg": 175
   },
   "SweepNutR SweepLockL": {
-    "mm": 349.29676,
-    "crank_deg": 95
+    "mm": 349.29452,
+    "crank_deg": 285
   },
   "SweepNutR SweepNutL": {
-    "mm": 349.01744,
-    "crank_deg": 90
+    "mm": 348.99138,
+    "crank_deg": 80
   },
   "SweepNutR SweepArmL": {
-    "mm": 345.25418,
+    "mm": 340.63052,
     "crank_deg": 175
   },
   "SweepNutR SweepLipL": {
-    "mm": 318.88469,
+    "mm": 297.14082,
     "crank_deg": 175
   },
   "SweepNutR SweepBridgeL": {
-    "mm": 320.52532,
+    "mm": 299.01573,
     "crank_deg": 175
   },
   "SweepArmR U01": {
-    "mm": 13.39997,
-    "crank_deg": 90
+    "mm": 13.4,
+    "crank_deg": 310
   },
   "SweepArmR G01": {
-    "mm": 17.38954,
-    "crank_deg": 225
+    "mm": 17.20636,
+    "crank_deg": 245
   },
   "SweepArmR G04": {
-    "mm": 15.68323,
-    "crank_deg": 225
+    "mm": 15.55397,
+    "crank_deg": 145
   },
   "SweepArmR SweepHeadL": {
-    "mm": 135.02454,
+    "mm": 188.13676,
     "crank_deg": 360
   },
   "SweepArmR SweepLockL": {
-    "mm": 137.19284,
-    "crank_deg": 360
+    "mm": 190.24155,
+    "crank_deg": 0
   },
   "SweepArmR SweepNutL": {
-    "mm": 135.48711,
+    "mm": 188.49452,
     "crank_deg": 360
   },
   "SweepArmR SweepArmL": {
-    "mm": 145.91662,
+    "mm": 182.74224,
     "crank_deg": 0
   },
   "SweepArmR SweepLipL": {
-    "mm": 190.39272,
-    "crank_deg": 345
+    "mm": 145.43886,
+    "crank_deg": 0
   },
   "SweepArmR SweepBridgeL": {
-    "mm": 192.80737,
-    "crank_deg": 15
-  },
-  "SweepLipR U01": {
-    "mm": 64.95194,
+    "mm": 147.88056,
     "crank_deg": 360
   },
+  "SweepLipR U01": {
+    "mm": 133.95835,
+    "crank_deg": 0
+  },
   "SweepLipR G01": {
-    "mm": 0.39653,
-    "crank_deg": 105
+    "mm": 0.39708,
+    "crank_deg": 40
   },
   "SweepLipR G04": {
-    "mm": 53.32147,
+    "mm": 123.129,
     "crank_deg": 360
   },
   "SweepLipR SweepHeadL": {
-    "mm": 105.64111,
-    "crank_deg": 0
+    "mm": 193.6796,
+    "crank_deg": 360
   },
   "SweepLipR SweepLockL": {
-    "mm": 121.31641,
-    "crank_deg": 0
+    "mm": 207.08999,
+    "crank_deg": 360
   },
   "SweepLipR SweepNutL": {
-    "mm": 119.65723,
+    "mm": 205.04331,
     "crank_deg": 360
   },
   "SweepLipR SweepArmL": {
-    "mm": 68.47819,
-    "crank_deg": 0
+    "mm": 120.87886,
+    "crank_deg": 360
   },
   "SweepLipR SweepLipL": {
-    "mm": 25.18198,
+    "mm": 78.26239,
     "crank_deg": 360
   },
   "SweepLipR SweepBridgeL": {
-    "mm": 28.46757,
-    "crank_deg": 360
+    "mm": 77.94727,
+    "crank_deg": 0
   },
   "SweepBridgeR U01": {
-    "mm": 66.6005,
+    "mm": 135.3533,
     "crank_deg": 360
   },
   "SweepBridgeR G01": {
-    "mm": 10.92133,
-    "crank_deg": 175
+    "mm": 10.89204,
+    "crank_deg": 170
   },
   "SweepBridgeR G04": {
-    "mm": 54.3469,
-    "crank_deg": 360
+    "mm": 124.1496,
+    "crank_deg": 0
   },
   "SweepBridgeR SweepHeadL": {
-    "mm": 104.87367,
+    "mm": 193.03983,
     "crank_deg": 360
   },
   "SweepBridgeR SweepLockL": {
-    "mm": 120.22306,
-    "crank_deg": 0
+    "mm": 205.61084,
+    "crank_deg": 360
   },
   "SweepBridgeR SweepNutL": {
-    "mm": 118.09796,
+    "mm": 203.03366,
     "crank_deg": 360
   },
   "SweepBridgeR SweepArmL": {
-    "mm": 69.05168,
+    "mm": 121.73907,
     "crank_deg": 0
   },
   "SweepBridgeR SweepLipL": {
-    "mm": 28.10676,
-    "crank_deg": 360
+    "mm": 77.77092,
+    "crank_deg": 0
   },
   "SweepBridgeR SweepBridgeL": {
-    "mm": 30.89105,
-    "crank_deg": 360
+    "mm": 77.38445,
+    "crank_deg": 0
   }
 }

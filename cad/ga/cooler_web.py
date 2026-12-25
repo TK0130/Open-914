@@ -66,7 +66,7 @@ def publish(title):
             dx=(low[0]+span[0]/2+37.5)*1.3
             if k.startswith('CoolSeal'):dx=125
             offset=[dx,0,40 if 'Foam' in k else 0]
-        number='' if row in ('P104-09','P104-47','S25','S26') else catalog[row]
+        number='' if row in ('P104-09','P104-47','S24','S25','S26') else catalog[row]
         rows.append(dict(key=k,name=name,row=row,number=number,color=col,offset=offset,
                          group=group,base=False,scan=False,category='image reference CAD',evidence='cad/ga/README.md',
                          size=span.round(1).tolist(),lo=low.tolist(),span=span.tolist(),faces=len(f),count=len(v),wide=wide))
@@ -149,5 +149,6 @@ if __name__=='__main__':
     publish('hooddetail')
     publish('release')
     publish('nosepanel')
+    publish('frontbay')
     publish('hingetrace')
     publish('boge')

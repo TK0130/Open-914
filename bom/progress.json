@@ -367,7 +367,7 @@
   "P291-04": {
     "state": "Study",
     "path": "cad/axle/FrontAxle.step",
-    "note": "F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location."
+    "note": "F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location. See cad/ga/FrontBay.step for BayPan revised front return and spare recess. Verify spare position and towing bracket."
   },
   "P298-36": {
     "state": "Study",
@@ -842,12 +842,12 @@
   "P297-24": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketL TroughStepL in cad/ga/Gutter.step studies the upper return in the revised body frame."
+    "note": "F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketL TroughStepL in cad/ga/Gutter.step studies the upper return in the revised body frame. See cad/ga/FrontBay.step for BayPocketL BayRailL left pocket and weatherstrip seat."
   },
   "P297-27": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketR TroughStepR in cad/ga/Gutter.step studies the upper return in the revised body frame."
+    "note": "F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketR TroughStepR in cad/ga/Gutter.step studies the upper return in the revised body frame. See cad/ga/FrontBay.step for BayPocketR BayRailR right pocket and weatherstrip seat."
   },
   "P297-36": {
     "state": "Study",
@@ -2527,12 +2527,12 @@
   "P297-30": {
     "path": "cad/ga/HoodDetail.step",
     "state": "Study",
-    "note": "BucketDrainInnerR BucketDrainInnerL. Headlamp drain in the original F07 frame. Verify suffix, tube section and length."
+    "note": "BucketDrainInnerR BucketDrainInnerL. Headlamp drain in the original F07 frame. Verify suffix, tube section and length. See cad/ga/FrontBay.step for BayDrainInnerL BayDrainInnerR relocated for the revised wells."
   },
   "P297-33": {
     "path": "cad/ga/HoodDetail.step",
     "state": "Study",
-    "note": "BucketDrainOuterR BucketDrainOuterL. Headlamp drain in the original F07 frame. Verify suffix, tube section and length."
+    "note": "BucketDrainOuterR BucketDrainOuterL. Headlamp drain in the original F07 frame. Verify suffix, tube section and length. See cad/ga/FrontBay.step for BayDrainOuterL BayDrainOuterR relocated for the revised wells."
   },
   "P298-50": {
     "path": "cad/ga/Release.step",
@@ -2552,12 +2552,12 @@
   "P315-07": {
     "path": "cad/ga/Release.step",
     "state": "Study",
-    "note": "ReleaseWire. Pull wire at the latch clamp. Dashboard end and overall length unverified."
+    "note": "ReleaseWire. Pull wire at the latch clamp. Dashboard end and overall length unverified. See cad/ga/FrontBay.step for BayWire alternate pull wire around the lamp well."
   },
   "P315-08": {
     "path": "cad/ga/Release.step",
     "state": "Study",
-    "note": "ReleaseTube. Guide tube on the LHD routing trial. Also listed under P298-50."
+    "note": "ReleaseTube. Guide tube on the LHD routing trial. Also listed under P298-50. See cad/ga/FrontBay.step for BayTube alternate left guide bend around the lamp well."
   },
   "P298-61": {
     "state": "Study",
@@ -2578,5 +2578,15 @@
     "state": "Study",
     "path": "cad/ga/NosePanel.step",
     "note": "NoseFlatL NoseFlatR NoseFlatFoot. Plain washers at the lower latch slots, 6.4 mm bore."
+  },
+  "P292-20": {
+    "state": "Study",
+    "path": "cad/ga/FrontBay.step",
+    "note": "BayBraceL US front cross panel reinforcement. Curved lip and three pierced ribs from 1974 photos. Verify section and weld lands."
+  },
+  "P292-24": {
+    "state": "Study",
+    "path": "cad/ga/FrontBay.step",
+    "note": "BayBraceR US front cross panel reinforcement. Curved lip and three pierced ribs from 1974 photos. Verify section and weld lands."
   }
 }

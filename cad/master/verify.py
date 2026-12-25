@@ -732,7 +732,7 @@ for side,n in [('R',1),('L',-1)]:
 # Front seal runs and damper detail are separate from the installed master.
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -743,12 +743,19 @@ for title,count in study_counts.items():
     objects,chunks=[json.loads(line.split('push(...')[1][:-2]) for line in (root/'viewer'/(tag+'.js')).read_text().splitlines()[:2]]
     assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
     for a,blob in zip(objects,chunks):
-        assert a['number']==(kit_pet if title=='Boge' else trim_pet)[a['row']]['number']
+        supplement=title=='FrontBay' and a['row']=='S24'
+        assert a['number']==('' if supplement else (kit_pet if title=='Boge' else trim_pet)[a['row']]['number'])
         assert not a['base'] and a['category']=='image reference CAD'
         assert [a[k] for k in ('name','row','color','offset','group')]==detail[a['key']]
-        record=progress[a['row']]
-        assert record['state']=='Study' and a['key'] in record['note']
-        if not a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) and a['row']!='P314-03':assert record['path']=='cad/ga/'+title+'.step'
+        if supplement:
+            bridge=next(r for r in read(root/'bom/supplement.json') if r[0]=='S24')
+            assert a['key'] in bridge[-1]
+        else:
+            record=progress[a['row']]
+            assert record['state']=='Study' and a['key'] in record['note']
+            alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
+            if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
+            if not alternate:assert record['path']=='cad/ga/'+title+'.step'
         raw=zlib.decompress(base64.b64decode(blob,validate=True))
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
@@ -855,6 +862,34 @@ for a,b in zip(motion['poses'],trace['poses']):
         k:v for k,v in b['tested_mm3'].items() if not k.startswith('TraceArm')}
     assert all((b['tested_mm3']['TraceArm'+s+' U01']>.001)==(a['angle']>=74) for s in 'LR')
     assert all(v<.001 for k,v in b['tested_mm3'].items() if k.startswith('TraceArm') and not k.endswith(' U01'))
+
+# Revised front bay. Preserve the original interfaces as a reproducible control.
+bay=read(ga_folder/'frontbay.json')
+bay_test=read(ga_folder/'frontbay-contact.json')
+bay_fit=read(ga_folder/'frontbay-fit.json')
+assert bay_test['seat_span_mm']==[778,776]
+assert set(bay_test['references'])>=set(nose)|{'F05L','F05R','F08L','F08R','ReleaseCase','TroughNose'}
+assert len(bay_test['tested_mm3'])>=110 and max(bay_test['tested_mm3'].values())<.001
+assert bay_fit['BayTube BayPocketL']==bay_fit['BayWire BayPocketL']==0
+assert min(bay_test['previous_cable_mm3'].values())>7
+holes=bay_test['pan_bores']
+assert holes==bay_test['original_bores'] and sorted(r[-1] for r in holes)==[5.75]*6+[7]*2+[39]
+pads=bay_test['bearing_mm2']
+assert 5035<pads['BayPan NosePanel']<5037 and len(pads)==11 and min(pads.values())>53
+for side in 'LR':
+    assert bay_test['gap_mm']['BayRail'+side+' BayPocket'+side]==0
+    assert pads['BayPocket'+side+' NosePanel']>4400 and pads['BayBrace'+side+' NosePanel']>1700
+    for key in ['BayPocket','BayBrace','BayDrainInner','BayDrainOuter']:
+        assert bay[key+side][1] in trim_pet
+for k in ['BayPocketL','F05L','F06L','L12L']:assert bay_test['gap_mm']['BayTube '+k]>0
+assert 19<bay_test['gap_mm']['BayPan F11']<20
+expected={f'L{i:02}{s} NosePanel' for i in range(1,6) for s in 'LR'}
+expected.update(f'L{i:02}{s} F05{s}' for i in (3,11) for s in 'LR')
+assert {k for k,v in bay_test['existing_lamp_mm3'].items() if v>.001}==expected
+bay_refs={'F04','TroughNose'}|{k+s for s in 'LR' for k in ['TroughStep','TroughSide','F05','F08','E07','Brow']}
+bay_refs.update(f'L{i:02}{s}' for i in range(1,14) for s in 'LR')
+assert set(features(ga_folder/'FrontBayFit.FCStd'))==set(bay)|set(nose)|bay_refs
+assert (ga_folder/'frontbay-sections.png').is_file()
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

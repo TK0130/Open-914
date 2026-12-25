@@ -26,6 +26,7 @@ viewer/gutter.js binary
 viewer/hooddetail.js binary
 viewer/release.js binary
 viewer/nosepanel.js binary
+viewer/frontbay.js binary
 viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary

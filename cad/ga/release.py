@@ -120,16 +120,20 @@ def latch():
         if key=='Lever':spring=spun(spring,X,-90)
         emit(key+'Spring',key+' return coil',moved(spring,p),33,'#685c47')
 
-def release_wire():
+def cable_shapes(corner,lead=-314):
     def vehicle(y):return register(Part.Vertex(V(4,y,-36))).Point
     # LHD trial, outboard under the gutter, then through towards the dash.
-    route=[vehicle(-314),V(-884,-380,398),V(-756,-569,460),V(-519,-629,524),
+    route=[vehicle(lead),corner,V(-756,-569,460),V(-519,-629,524),
            V(-336,-629,522),V(-238,-608,513),V(-148,-603,494)]
     finish=V(74,-603,425)
     sleeve=path_edges([vehicle(-57),*route,finish],59)
     tube=sweep(sleeve,3.1).cut(sweep(sleeve,1.65))
     wire=sweep(path_edges([vehicle(-3),*route,finish+44*unit(finish-route[-1])],59),.78)
     assert abs(tube.Volume/(pi*(3.1**2-1.65**2)*sum(e.Length for e in sleeve))-1)<.001
+    return tube,wire
+
+def release_wire():
+    tube,wire=cable_shapes(V(-884,-380,398))
     for key,title,row,q,col,dy in [('Tube','Front release guide tube','08',tube,'#e3dac1',-65),
                                   ('Wire','Front release solid pull wire','07',wire,'#8e9697',38)]:
         add('Release'+key,title,'P315-'+row,q,col,dy*Y,'Front release cable')

@@ -215,11 +215,11 @@ const views={
  airintake:['Fresh air inlet and drains',intakePart,'Explode to see the late seal, grille, six clips, twin drains, sealing ring and centrifugal blower.'],
  airfan:['Blower and impeller',o=>o.group==='Fresh air blower','Twin tangential outlets and 32 curved blades. Explode for an internal view. Diameter, blade count and scroll profile need measurement.'],
  wipers:['Wiper drive travel',wipePart,'Move the crank through one revolution. The linkage follows the two cowl holes. This trial checks the drive beneath the panel. Arm and blade travel remain open.'],
- wiperfit:['Wipers below the cowl',o=>wipePart(o)||intakePart(o)||['U01','U18'].includes(o.key),'Underside view. The lever sweep clears the folded cowl in the sampled positions. The two journals are 364 mm apart in this model.'],
+ wiperfit:['Wipers below the cowl',o=>wipePart(o)||intakePart(o)||o.key==='U01','Underside view. The lever sweep clears the folded cowl in the sampled positions. The two journals are 364 mm apart in this model.'],
  wiperparts:['Wiper drive and bushes',wipePart,'Explode the stationary assembly to inspect the two washer and grommet stacks, clamp nuts and caps.'],
  washer:['Windshield washer bottle',o=>o.group==='Washer bottle'||['F06R','FuelExpansion','AssistCoilR'].includes(o.key),'The pressure bottle fits beside the right strut tower. Its mounting ear, capacity and cap angle need measurement.'],
  pipes:['Tank supply and return',o=>o.group==='Fuel tank fittings','The screened connection is the larger feed. Explode to separate the union nuts, bent tubes and sealing rings. Threads and hoses are omitted.'],
- fuelfit:['Fuel unions under the tank',o=>o.group==='Fuel tank fittings'||['FuelCell','StowPan','U18'].includes(o.key),'Underside view. Hide the pan or the tank to inspect the tube ends and strainer. The fuel lines through the tunnel are still open.'],
+ fuelfit:['Fuel unions under the tank',o=>o.group==='Fuel tank fittings'||o.key==='FuelCell','Pan and firewall hidden. Hide the tank to inspect the strainer. The fuel lines through the tunnel are still open.'],
  fuelbay:['Fuel tank in the front bay',o=>fuelPart(o)||['F05R','F05L','F06R','F06L','StowDivider','U18','U02','TankDivider'].includes(o.key),'1974 US photo study. The hood and cowl are hidden. Inspect the expansion tank, centre band and the trough behind the tank.'],
  fueltank:['Fuel tank assembly',fuelPart,'Explode to separate the sender, reservoir, cap, strap and side buffers. Tank capacity is a scale check. No dimensions have been verified on a car.'],
  fuelmount:['Fuel tank mountings',o=>o.group==='Tank retention'||['FuelCell','StowDivider','U18'].includes(o.key),'Inspect the bridge over the pinch seam, tension screw and slotted rubber buffers. The end tabs are trial contact surfaces.'],
@@ -710,8 +710,12 @@ function draw(at=null){
  if(post)mid=[594,-610,1018];
  if(detail)mid=[-1128,-733,445];
  if(cowlFit)mid=[-5,0,680];
- const size=G.value==='footwell'&&fixed?zoom*Math.min(w/402,h/285):post?zoom*Math.min(w/245,h/173):detail?zoom*Math.min(w/655,h/445):cowlFit?zoom*Math.min(w/925,h/510):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
- gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,detail||cowlFit||post||G.value==='footwell'?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
+ const underCowl=G.value==='wiperfit'&&!solo&&active.some(wipePart);
+ if(underCowl)mid=[-108,0,601];
+ const unions=G.value==='fuelfit'&&fixed&&active.some(o=>o.group==='Fuel tank fittings');
+ if(unions)mid=[-231,74,143];
+ const size=unions?zoom*Math.min(w/115,h/80):underCowl?zoom*Math.min(w/306,h/191):G.value==='footwell'&&fixed?zoom*Math.min(w/402,h/285):post?zoom*Math.min(w/245,h/173):detail?zoom*Math.min(w/655,h/445):cowlFit?zoom*Math.min(w/925,h/510):1.86*zoom*Math.min(w/(hi[0]-lo[0]),h/(hi[1]-lo[1]));
+ gl.uniformMatrix3fv(U('rot'),false,rot);gl.uniform3f(U('sc'),size/w,size/h,unions||underCowl||detail||cowlFit||post||G.value==='footwell'?-.00042:-1.95/(hi[2]-lo[2]+.01));gl.uniform2fv(U('pan'),pan);
  gl.uniform1i(U('panelLight'),['hood','hoodframe','hoodhinge','hoodlatch','hoodbed'].includes(G.value));
  gl.uniform1i(U('picking'),!!at);gl.uniform1i(U('installed'),G.value==='glassfit');
  const panes=[];
@@ -864,7 +868,7 @@ function change(){
  else if(G.value==='liftpod')pose(-1.11,-.58);
  else if(G.value==='towfit')pose(-.53,-.57);
  else if(wiping()){$('range').value=0;G.value==='wipers'?pose(1.23,.85):pose(1.34,-.86)}
- else if(G.value==='fuelfit')pose(-.32,-.9);
+ else if(G.value==='fuelfit')pose(-.61,-.65);
  else if(serviceViews.includes(G.value))pose(-1.26,G.value==='cowlbay'?1.04:G.value==='pipes'?.23:.65);
  else if(G.value==='fuelshaft')pose(1.25,-.72);
  else if(G.value==='fuelcheck')pose(-.12,.31);

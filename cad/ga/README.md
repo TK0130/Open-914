@@ -131,6 +131,44 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Front compartment services
+
+[Cowl removed](https://tk0130.github.io/Open-914/#cowlbay) · [Air intake](https://tk0130.github.io/Open-914/#airintake) · [Blower](https://tk0130.github.io/Open-914/#airfan) · [Operate the wipers](https://tk0130.github.io/Open-914/#wipers) · [Under the cowl](https://tk0130.github.io/Open-914/#wiperfit) · [Wiper parts](https://tk0130.github.io/Open-914/#wiperparts) · [Washer bottle](https://tk0130.github.io/Open-914/#washer) · [Fuel fittings](https://tk0130.github.io/Open-914/#pipes) · [Under the tank](https://tk0130.github.io/Open-914/#fuelfit)
+
+**Image reference CAD.** [CowlServices.FCStd](CowlServices.FCStd) and [CowlServices.step](CowlServices.step) contain 41 solids assigned to 22 catalog rows. [CowlBay.FCStd](CowlBay.FCStd) adds 82 surrounding parts, many initially hidden. The installed master and [previous fuel bay](#fuel-tank-and-filler) retain U02 for comparison. This study replaces U02 with the inlet and blower assembly. It retains the positions of the cowl skin, tank, body panels and suspension.
+
+![Sections through the centre intake and blower, right wiper spindle, washer bottle and screened fuel connection](cowl-services.png)
+
+### Geometry and evidence
+
+* **Fresh air.** [US PET 813-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=375) shows the drain spigots, seal, blower ring and separate fan. The grille and sealing frame follow the change at chassis 47329 24929. The [Behr assembly photos](https://forums.pelicanparts.com/porsche-914-used-parts-sale-wanted/1146433-fs-behr-914-fresh-air-box-fan.html) show the tapered sides, spring clips, lower seam, round housing and paired outlets. The box sits under the 16 formed cowl slots. PET prints quantity six on both the box and the spring lines. One box and six clips are shown, consistent with the drawing and photos. The housing and the motor with its fan are counted once each. Blade profile, count, grille pattern, wall thicknesses and port sizes are estimates. Flaps, cable levers, hoses and distribution boxes are absent.
+* **Wiper mechanism.** [US PET 904-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=434) identifies motor 914 628 020 13 and drive 914 628 011 20 for the later system. The [loose linkage photo](https://www.benl.ebay.be/itm/252609578718) informs the tubular bridge, two bellcranks and long tie rod. Its listing uses a different suffix, so the catalog controls identification. The two formed pockets in [the cowl model](../windshield/scuttle914.py) locate the spindle axes at local X 104 and Y ±182 mm. Both axes follow the panel normal. Their 364 mm spacing is inherited from the model. The carrier and the lower linkage sit 12 mm deeper than the first trial, where the levers hit the lower cowl return during rotation. The spindle tops stayed fixed.
+* **Washer reservoir.** [US PET 904-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=439) shows the spare-tire pressure connection, angled mouth, single ear and lower outlet. The [1974 installation](https://autohunter.com/Listing/Details/25177105/1974-Porsche-914) and [loose bottle](https://www.autopartone.com/products/70-71-72-73-74-75-76-porsche-914-oem-windshield-wiper-washer-reservoir-tank) locate the neck ahead of the deep tail, inboard of the hood spring. The shell and cap share the container assembly number 914 628 075 12. The bracket, ear fastener, valve internals, hoses and jets are open. Plate 904-20 covers a separate headlamp washer option.
+* **Fuel connections.** [US PET 201-05, items 9–15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=147) and the [replacement tube kit](https://www.ebay.com/itm/267135001855) show two bent pipes, two union nuts, two seals and a screen on the larger feed. The [early line discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/617-fuel-line-set-up-carbs.html) distinguishes the larger feed from the smaller return. The 9.5 and 8 mm outside diameters are trial values. Both pipes seat on the existing tank bosses at X −234 and Y 54 / 94 mm. The screen is an envelope. Thread forms, tube bends, hose engagement and routing into the tunnel require measurement. These files cannot establish sealing, fuel flow or a safe installation.
+
+### What clears in this pose
+
+| Parts | Minimum CAD distance in mm |
+|---|---:|
+| Former trough U02 to expansion tank | 1.00 |
+| Revised inlet box to expansion tank | 25.81 |
+| Blower housing to expansion tank | 22.66 |
+| Blower housing to restraining strap | 10.77 |
+| Wiper motor to rear wall U18 | 5.68 |
+| Washer bottle to right hood spring | **1.40** |
+| Washer bottle to wheelhouse / hood reinforcement | 6.61 / 7.47 |
+| Feed / return tube to U18 | 27.73 / 28.24 |
+
+The [internal check](cowlservices-fit.json) tested 97 candidate pairs. The [installation check](cowl-contact.json) tested another 73 against the surrounding parts and confirmed 17 positive planar contacts. The static checks found no common volume over 0.001 mm³. The distances are between modeled hard surfaces in a fixed pose. **Measure the right spring and bottle through hood travel before trusting the bottle position.** The current check includes only the closed spring position. The missing bracket, flexible hoses, manufacturing tolerances and installation motion could change these gaps.
+
+### Wiper travel and reproduction
+
+The **Crank** slider drives [a four-bar model](wipe_path.py) with a 36 mm crank, 155 mm drive link and 65 mm levers. Each position solves the two joint circles and preserves the length of the parallel tie rod. These trial lengths give a 71.22° spindle sweep. [The mesh audit](wipe-motion.json) tests 73 positions, every 5° through one crank revolution. The only reported contact is the intended crank journal against its motor. The parked solid check finds a shared circular face and zero common volume there. [Sampled distances](wipe-gaps.json) list the closest crank station for each moving part against seven nearby surfaces. The [solid recheck](wipe-solid.json) gives **2.59 mm** from each lever to the lower windshield frame at the closest sampled positions (90° left, 275° right), **4.63 mm** between the tie rod and the inlet box at 175°, and **5.00 mm** between each spindle and the cowl bore at 185°. The degrees refer to crank travel relative to the assumed start. This does not establish continuous clearance, motor indexing, arm park or blade coverage on the glass.
+
+With the fuel bay and browser meshes built, run [cowl_services.py](cowl_services.py) using FreeCAD Python. Run `python cad/fitments/exchange.py CowlServices` with OCP to reproduce the [blower STEP check](cowl-exchange.json). Run [cowl_check.py](cowl_check.py) in FreeCAD, [cowl_sheet.py](cowl_sheet.py) with Pillow and [wipe_motion.py](wipe_motion.py) with NumPy and python-fcl. Run [wipe_check.py](wipe_check.py) in FreeCAD to recheck the closest stations on the native solids. Regenerate the browser meshes with [cooler_web.py](cooler_web.py).
+
+[Contribute a scaled photo or measurement](../../CONTRIBUTING.md). The most useful dimensions are the bottle mounting hole relative to the strut centre, spring clearance, spindle spacing and drop, blower register diameter, crank pin centres and fuel union thread sizes.
+
 ## Fuel tank and filler
 
 [Installed study](https://tk0130.github.io/Open-914/#fuelbay) · [Tank assembly](https://tk0130.github.io/Open-914/#fueltank) · [Mountings](https://tk0130.github.io/Open-914/#fuelmount) · [Filler](https://tk0130.github.io/Open-914/#filler) · [Sender](https://tk0130.github.io/Open-914/#fuelsender) · [Steering recess](https://tk0130.github.io/Open-914/#fuelshaft) · [Both sides of the divider](https://tk0130.github.io/Open-914/#fuelcheck)

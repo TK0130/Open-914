@@ -2758,5 +2758,115 @@
     "state": "Study",
     "path": "cad/ga/FuelTank.step",
     "note": "FuelSenderFix1, FuelSenderFix2, FuelSenderFix3, FuelSenderFix4, FuelSenderFix5. Sender M5 x 12 screw. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-10": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirSeal. Late inlet perimeter seal. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-12": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirScreen. Removable slotted intake grille. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-06": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirBox. Tapered inlet trough with paired drain stubs (one box shown, catalog quantity 6 unresolved). US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-07": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirClip1, AirClip2, AirClip3, AirClip4, AirClip5, AirClip6. Trough spring clip. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-31": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirRing. Fan inlet sealing ring. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-26": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirScroll. Twin outlet centrifugal fan housing (see P376-37 for the motor and wheel). US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-37": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirWheel, AirMotor. Motor and fan wheel. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-44": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeSeatL, WipeSeatR. Lower spindle grommet. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-42": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeLowerL, WipeUpperL, WipeLowerR, WipeUpperR. Upper and lower spindle flange washers. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-45": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeGrommetL, WipeGrommetR. Upper spindle grommet. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-46": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeNutL, WipeNutR. Spindle clamping nut. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-47": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeCapL, WipeCapR. Spindle weather cap. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-10": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeLeverL, WipeLeverR, WipeFrame, WipeCrank, WipeRod, WipeTie. Wiper drive subassembly. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-09": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeMotor. Wiper motor and reduction gear. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P440-02": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WashTank, WashCap. Pressure bottle and cap. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-42": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeFeedSeal. Feed seal. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-36": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeFeedTube. Feed tube. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-45": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeFeedUnion. Feed union. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-48": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeReturnSeal. Return seal. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-33": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeReturnTube. Return tube. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-49": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeReturnUnion. Return union. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-39": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeStrainer. Feed strainer and seating sleeve. US 1974 photo and catalog study. Verify dimensions and fit on the car."
   }
 }

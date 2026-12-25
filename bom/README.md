@@ -173,6 +173,13 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P148-15 | 900 027 014 01 | [FuelLock1, FuelLock2. B6 split ring. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
 | P148-21 | 900 076 010 02 | [FuelNut. M6 strap nut. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
 | P148-27 | N 010 212 14 | [FuelTension. M6 x 12 strap screw. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
+| P148-33 | 914 201 041 10 | [PipeReturnTube. Return tube. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P148-36 | 914 201 043 10 | [PipeFeedTube. Feed tube. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P148-39 | 111 209 147 A | [PipeStrainer. Feed strainer and seating sleeve. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P148-42 | 914 201 147 10 | [PipeFeedSeal. Feed seal. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P148-45 | 914 201 153 10 | [PipeFeedUnion. Feed union. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P148-48 | 311 201 235 A | [PipeReturnSeal. Return seal. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P148-49 | 311 201 231 A | [PipeReturnUnion. Return union. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
 | P148-57 | 914 201 893 10 | [FuelFlangeSeal. Eight-hole filler neck gasket. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
 | P148-60 | 914 201 083 10 | [FuelExpansion. Expansion reservoir and recessed filler neck. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
 | P149-04 | 914 201 207 10 | [FuelCap. Fluted fuel cap. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/FuelTank.step) | Study |
@@ -597,6 +604,13 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P369-27 | 914 531 186 10 | [E13R Targa top to window seal R. Hollow wiping seal. Compression unknown. Image reference CAD. Fit unverified.](../cad/targa/Targa.step) | Study |
 | P369-55 | 914 531 823 11 | [PostRailL left seal retaining strip. Section, length and countersunk screw pattern estimated.](../cad/windshield/Windshield.step) | Study |
 | P369-59 | 914 531 824 11 | [PostRailR right seal retaining strip. Section, length and countersunk screw pattern estimated.](../cad/windshield/Windshield.step) | Study |
+| P376-06 | 914 571 907 00 | [AirBox. Tapered inlet trough with paired drain stubs (one box shown, catalog quantity 6 unresolved). US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P376-07 | 914 571 905 10 | [AirClip1, AirClip2, AirClip3, AirClip4, AirClip5, AirClip6. Trough spring clip. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P376-10 | 914 571 129 10 | [AirSeal. Late inlet perimeter seal. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P376-12 | 914 571 131 10 | [AirScreen. Removable slotted intake grille. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P376-26 | 911 571 018 00 | [AirScroll. Twin outlet centrifugal fan housing (see P376-37 for the motor and wheel). US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P376-31 | 901 571 922 00 | [AirRing. Fan inlet sealing ring. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P376-37 | 911 571 320 32 | [AirWheel, AirMotor. Motor and fan wheel. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
 | P377-21 | 914 613 134 11 | [ClimateEdge / ClimateFace / Slider1 / Slider2 / Slider3 / ColdBand / HeatBand. Heater bezel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P379-06 | 914 572 045 11 | [DemistL. Windscreen demister outlet lip L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P379-07 | 914 572 046 11 | [DemistR. Windscreen demister outlet lip R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
@@ -613,6 +627,14 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P428-02 | 914 613 306 17 | [SwitchShell Switch housing and lock boss. No wiring or ignition internals.](../cad/axle/FrontAxle.step) | Study |
 | P428-08 | 914 613 913 14 | [SignalLever Turn signal lever. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P428-09 | 914 613 915 14 | [WiperLever Wiper lever. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P435-09 | 914 628 020 13 | [WipeMotor. Wiper motor and reduction gear. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P435-10 | 914 628 011 20 | [WipeLeverL, WipeLeverR, WipeFrame, WipeCrank, WipeRod, WipeTie. Wiper drive subassembly. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P435-42 | 901 628 922 00 | [WipeLowerL, WipeUpperL, WipeLowerR, WipeUpperR. Upper and lower spindle flange washers. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P435-44 | 901 628 923 01 | [WipeSeatL, WipeSeatR. Lower spindle grommet. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P435-45 | 901 628 924 00 | [WipeGrommetL, WipeGrommetR. Upper spindle grommet. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P435-46 | 901 628 925 00 | [WipeNutL, WipeNutR. Spindle clamping nut. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P435-47 | 901 628 926 00 | [WipeCapL, WipeCapR. Spindle weather cap. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
+| P440-02 | 914 628 075 12 | [WashTank, WashCap. Pressure bottle and cap. US 1974 photo and catalog study. Verify dimensions and fit on the car.](../cad/ga/CowlServices.step) | Study |
 | P444-16 | 914 631 011 10 | [LiftL03L. Revised sealed beam assembly. Trial carrier and pivot coordinates.](../cad/ga/LampMount.step) | Study |
 | P444-18 | 914 631 012 10 | [LiftL03R. Revised sealed beam assembly. Trial carrier and pivot coordinates.](../cad/ga/LampMount.step) | Study |
 | P444-24 | 914 750 131 10 | [E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow. See cad/ga/LampMount.step for LiftL05L. Revised sealed beam assembly. Trial carrier and pivot coordinates.](../cad/master/README.md) | Study |

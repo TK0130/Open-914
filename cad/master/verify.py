@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('2','6','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -958,6 +958,48 @@ fuel_step=read(ga_folder/'fuel-exchange.json')
 assert set(fuel_step)=={'FuelTank-FuelCell','FuelTank-FuelCap'}
 for item in fuel_step.values():
     assert item['adaptive_delta_mm3']<.1 and max(item['boundary_mm'],item['centroid_delta_mm'])<.001
+
+services=read(ga_folder/'cowlservices.json')
+compartment=read(ga_folder/'cowl-contact.json')
+assert set(features(ga_folder/'CowlBay.FCStd'))==set(services)|set(compartment['references'])
+assert 'U02' not in compartment['references'] and {'U01','U18','FuelCell','AssistCoilR','HoodWeb'}<=set(compartment['references'])
+assert len({v[1] for v in services.values()})==22
+for row in {v[1] for v in services.values()}:
+    # PET prints six for the box as well as six clips. One inlet sits
+    # below the grille. Three catalog assemblies have separate children.
+    count={'P376-06':1,'P376-37':2,'P435-10':6,'P440-02':2}.get(row,int(study_pet[row]['qty']))
+    assert sum(v[1]==row for v in services.values())==count
+assert len(compartment['tested_mm3'])>=73 and max(compartment['tested_mm3'].values())<.001
+assert len(compartment['contacts_mm2'])==17 and min(compartment['contacts_mm2'].values())>0
+assert compartment['previous_gap_mm']==fuel_fit['gap_mm']['FuelExpansion U02']
+assert min(compartment['gap_mm'].values())>0 and compartment['gap_mm']['AirBox FuelExpansion']>20
+assert compartment['gap_mm']['WashTank AssistCoilR']>1
+scroll=read(ga_folder/'cowl-exchange.json')['CowlServices-AirScroll']
+assert scroll['adaptive_delta_mm3']<.1 and max(scroll['centroid_delta_mm'],scroll['boundary_mm'])<.001
+wipe=read(ga_folder/'wipe-motion.json')
+assert set(wipe['moving'])=={k for k,r in services.items() if r[4]=='Wiper linkage'}
+assert set(wipe['fixed'])<=set(services)|set(compartment['references'])
+assert [p['angle'] for p in wipe['poses']]==list(range(0,361,5))
+assert 70<max(p['sweep'] for p in wipe['poses'])<73
+assert read(ga_folder/'cowlservices-fit.json')['WipeMotor WipeCrank']==0
+for p in wipe['poses']:
+    assert p['mesh_contacts']==['WipeCrank WipeMotor']
+    for g in wipe['moving'].values():
+        a=p[g]
+        assert len(a)==12
+        for i in range(3):
+            for j in range(3):
+                assert abs(sum(a[3*i+k]*a[3*j+k] for k in range(3))-int(i==j))<1e-8
+        if p['angle'] in (0,360):
+            assert max(abs(x-y) for x,y in zip(a,[1,0,0,0,1,0,0,0,1,0,0,0]))<1e-7
+wipe_gaps=read(ga_folder/'wipe-gaps.json')
+assert len(wipe_gaps)==35 and min(v['mm'] for v in wipe_gaps.values())>0
+wipe_solid=read(ga_folder/'wipe-solid.json')
+assert len(wipe_solid)==5
+for key,v in wipe_solid.items():
+    assert v['crank_deg']==wipe_gaps[key]['crank_deg'] and v['common_mm3']<.001
+    assert v['gap_mm']>0 and abs(v['gap_mm']-wipe_gaps[key]['mm'])<.15
+assert json.loads((root/'viewer/cowlservices.js').read_text().split('const wiperMotion=')[1].split(';')[0])==wipe
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

@@ -30,6 +30,7 @@ viewer/frontbay.js binary
 viewer/lampmount.js binary
 viewer/sparefit.js binary
 viewer/fueltank.js binary
+viewer/cowlservices.js binary
 viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary

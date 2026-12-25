@@ -122,6 +122,8 @@ def publish(title):
         trial=json.loads((here/'carrier-space.json').read_text())
         rim=next(p for p in trial['probes'] if p['y']==110)
         script+='const carrierTravel='+compact(dict(dx=trial['trial_shift_x'],gap=rim['revised_gap']))+';\n'
+    if title=='cowlservices':
+        script+='const wiperMotion='+compact(json.loads((here/'wipe-motion.json').read_text()))+';\n'
     if title=='lampmount':
         script+='const lampMotion='+compact(json.loads((here/'lamp-motion.json').read_text()))+';\n'
     if title=='hingetrace':
@@ -155,5 +157,6 @@ if __name__=='__main__':
     publish('lampmount')
     publish('sparefit')
     publish('fueltank')
+    publish('cowlservices')
     publish('hingetrace')
     publish('boge')

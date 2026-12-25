@@ -1,0 +1,453 @@
+{
+  "AirSeal": [
+    "Late inlet perimeter seal",
+    "P376-10",
+    "#51585e",
+    [
+      0.0,
+      0.0,
+      110.0
+    ],
+    "Air inlet box"
+  ],
+  "AirScreen": [
+    "Removable slotted intake grille",
+    "P376-12",
+    "#aeb6b8",
+    [
+      0.0,
+      0.0,
+      83.0
+    ],
+    "Air inlet box"
+  ],
+  "AirBox": [
+    "Tapered inlet trough with paired drain stubs",
+    "P376-06",
+    "#31373e",
+    [
+      0.0,
+      0.0,
+      43.0
+    ],
+    "Air inlet box"
+  ],
+  "AirClip1": [
+    "Trough spring clip 1",
+    "P376-07",
+    "#bca36c",
+    [
+      -54.0,
+      -0.0,
+      -0.0
+    ],
+    "Air inlet box"
+  ],
+  "AirClip2": [
+    "Trough spring clip 2",
+    "P376-07",
+    "#bca36c",
+    [
+      -54.0,
+      -0.0,
+      -0.0
+    ],
+    "Air inlet box"
+  ],
+  "AirClip3": [
+    "Trough spring clip 3",
+    "P376-07",
+    "#bca36c",
+    [
+      -54.0,
+      -0.0,
+      -0.0
+    ],
+    "Air inlet box"
+  ],
+  "AirClip4": [
+    "Trough spring clip 4",
+    "P376-07",
+    "#bca36c",
+    [
+      54.0,
+      0.0,
+      0.0
+    ],
+    "Air inlet box"
+  ],
+  "AirClip5": [
+    "Trough spring clip 5",
+    "P376-07",
+    "#bca36c",
+    [
+      54.0,
+      0.0,
+      0.0
+    ],
+    "Air inlet box"
+  ],
+  "AirClip6": [
+    "Trough spring clip 6",
+    "P376-07",
+    "#bca36c",
+    [
+      54.0,
+      0.0,
+      0.0
+    ],
+    "Air inlet box"
+  ],
+  "AirRing": [
+    "Fan inlet sealing ring",
+    "P376-31",
+    "#51585e",
+    [
+      -0.0,
+      -0.0,
+      -25.0
+    ],
+    "Fresh air blower"
+  ],
+  "AirScroll": [
+    "Twin outlet centrifugal fan housing",
+    "P376-26",
+    "#51585e",
+    [
+      -0.0,
+      -0.0,
+      -100.0
+    ],
+    "Fresh air blower"
+  ],
+  "AirWheel": [
+    "Forward curved fan wheel",
+    "P376-37",
+    "#31373e",
+    [
+      -0.0,
+      -0.0,
+      -56.0
+    ],
+    "Fresh air blower"
+  ],
+  "AirMotor": [
+    "Blower motor and shaft",
+    "P376-37",
+    "#aeb6b8",
+    [
+      -0.0,
+      -0.0,
+      -155.0
+    ],
+    "Fresh air blower"
+  ],
+  "WipeSeatL": [
+    "Lower spindle grommet L",
+    "P435-44",
+    "#31373e",
+    [
+      -0.0,
+      -0.0,
+      -32.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeLowerL": [
+    "Lower dished washer L",
+    "P435-42",
+    "#aeb6b8",
+    [
+      -0.0,
+      -0.0,
+      -32.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeGrommetL": [
+    "Upper spindle grommet L",
+    "P435-45",
+    "#31373e",
+    [
+      0.0,
+      0.0,
+      50.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeUpperL": [
+    "Upper dished washer L",
+    "P435-42",
+    "#aeb6b8",
+    [
+      0.0,
+      0.0,
+      50.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeNutL": [
+    "Spindle clamping nut L",
+    "P435-46",
+    "#bca36c",
+    [
+      0.0,
+      0.0,
+      83.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeCapL": [
+    "Spindle weather cap L",
+    "P435-47",
+    "#31373e",
+    [
+      0.0,
+      0.0,
+      107.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeLeverL": [
+    "Wiper spindle and lever L",
+    "P435-10",
+    "#aeb6b8",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Wiper linkage"
+  ],
+  "WipeSeatR": [
+    "Lower spindle grommet R",
+    "P435-44",
+    "#31373e",
+    [
+      -0.0,
+      -0.0,
+      -32.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeLowerR": [
+    "Lower dished washer R",
+    "P435-42",
+    "#aeb6b8",
+    [
+      -0.0,
+      -0.0,
+      -32.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeGrommetR": [
+    "Upper spindle grommet R",
+    "P435-45",
+    "#31373e",
+    [
+      0.0,
+      0.0,
+      50.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeUpperR": [
+    "Upper dished washer R",
+    "P435-42",
+    "#aeb6b8",
+    [
+      0.0,
+      0.0,
+      50.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeNutR": [
+    "Spindle clamping nut R",
+    "P435-46",
+    "#bca36c",
+    [
+      0.0,
+      0.0,
+      83.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeCapR": [
+    "Spindle weather cap R",
+    "P435-47",
+    "#31373e",
+    [
+      0.0,
+      0.0,
+      107.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeLeverR": [
+    "Wiper spindle and lever R",
+    "P435-10",
+    "#aeb6b8",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Wiper linkage"
+  ],
+  "WipeFrame": [
+    "Wiper carrier and journal sleeves",
+    "P435-10",
+    "#51585e",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeMotor": [
+    "Wiper motor and reduction gear",
+    "P435-09",
+    "#31373e",
+    [
+      -0.0,
+      -0.0,
+      -169.0
+    ],
+    "Wiper frame"
+  ],
+  "WipeCrank": [
+    "Motor crank and output journal",
+    "P435-10",
+    "#bca36c",
+    [
+      -0.0,
+      -0.0,
+      -134.0
+    ],
+    "Wiper linkage"
+  ],
+  "WipeRod": [
+    "Short wiper drive link",
+    "P435-10",
+    "#aeb6b8",
+    [
+      -0.0,
+      -0.0,
+      -111.0
+    ],
+    "Wiper linkage"
+  ],
+  "WipeTie": [
+    "Parallel wiper coupling rod",
+    "P435-10",
+    "#51585e",
+    [
+      -0.0,
+      -0.0,
+      -73.0
+    ],
+    "Wiper linkage"
+  ],
+  "WashTank": [
+    "Pressurized washer bottle with mounting ear",
+    "P440-02",
+    "#d9d6b7",
+    [
+      0.0,
+      86.0,
+      0.0
+    ],
+    "Washer bottle"
+  ],
+  "WashCap": [
+    "Pressure cap with air inlet",
+    "P440-02",
+    "#31373e",
+    [
+      -56.0,
+      0.0,
+      98.0
+    ],
+    "Washer bottle"
+  ],
+  "PipeFeedSeal": [
+    "Feed seal",
+    "P148-42",
+    "#bca36c",
+    [
+      -0.0,
+      -0.0,
+      -28.0
+    ],
+    "Fuel tank fittings"
+  ],
+  "PipeFeedTube": [
+    "Feed tube",
+    "P148-36",
+    "#aeb6b8",
+    [
+      -0.0,
+      -0.0,
+      -72.0
+    ],
+    "Fuel tank fittings"
+  ],
+  "PipeFeedUnion": [
+    "Feed union",
+    "P148-45",
+    "#bca36c",
+    [
+      -0.0,
+      -0.0,
+      -122.0
+    ],
+    "Fuel tank fittings"
+  ],
+  "PipeReturnSeal": [
+    "Return seal",
+    "P148-48",
+    "#bca36c",
+    [
+      -0.0,
+      -0.0,
+      -28.0
+    ],
+    "Fuel tank fittings"
+  ],
+  "PipeReturnTube": [
+    "Return tube",
+    "P148-33",
+    "#aeb6b8",
+    [
+      -0.0,
+      -0.0,
+      -72.0
+    ],
+    "Fuel tank fittings"
+  ],
+  "PipeReturnUnion": [
+    "Return union",
+    "P148-49",
+    "#bca36c",
+    [
+      -0.0,
+      -0.0,
+      -122.0
+    ],
+    "Fuel tank fittings"
+  ],
+  "PipeStrainer": [
+    "Feed strainer and seating sleeve",
+    "P148-39",
+    "#ad7545",
+    [
+      0.0,
+      0.0,
+      122.0
+    ],
+    "Fuel tank fittings"
+  ]
+}

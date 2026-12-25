@@ -22,6 +22,8 @@ viewer/arms.js binary
 viewer/mounts.js binary
 viewer/rearhardware.js binary
 viewer/rearsway.js binary
+viewer/gutter.js binary
+viewer/boge.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary

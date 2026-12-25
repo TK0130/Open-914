@@ -48,7 +48,13 @@ def publish(title):
                 indices.append(index)
                 continue
         with np.load(root/'build'/'ga'/(k+'.npz')) as mesh:
-            v,f=split_creases(mesh['v'],mesh['f'])
+            v,f=mesh['v'],mesh['f']
+            if title in ('gutter','boge') and len(f)>22000:
+                sys.path.insert(0,str(root/'build'/'viewer-deps'))
+                import fast_simplification as fs
+                v,f=fs.simplify(v,f,target_count=22000,agg=8)
+                assert np.isfinite(v).all() and len(f)>10000
+            v,f=split_creases(v,f)
         low=v.min(0)
         span=np.ptp(v,axis=0)
         assert span.min()>0
@@ -135,3 +141,5 @@ if __name__=='__main__':
     publish('mounts')
     publish('rearhardware')
     publish('rearsway')
+    publish('gutter')
+    publish('boge')

@@ -827,12 +827,12 @@
   "P297-05": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+    "note": "F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. TroughSideL in cad/ga/Gutter.step studies the upper return in the revised body frame."
   },
   "P297-06": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+    "note": "F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. TroughSideR in cad/ga/Gutter.step studies the upper return in the revised body frame."
   },
   "P297-16": {
     "state": "Study",
@@ -842,12 +842,12 @@
   "P297-24": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified."
+    "note": "F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketL TroughStepL in cad/ga/Gutter.step studies the upper return in the revised body frame."
   },
   "P297-27": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified."
+    "note": "F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketR TroughStepR in cad/ga/Gutter.step studies the upper return in the revised body frame."
   },
   "P297-36": {
     "state": "Study",
@@ -2453,5 +2453,30 @@
     "state": "Study",
     "path": "cad/ga/RearSway.step",
     "note": "SwayPatchR SwayPatchL Early reinforcement plates with five openings. Verify hand and floor interface."
+  },
+  "P297-07": {
+    "state": "Study",
+    "path": "cad/front.step",
+    "note": "F03 Front closing panel. TroughNose in cad/ga/Gutter.step studies the upper return in the revised body frame."
+  },
+  "P245-12": {
+    "state": "Study",
+    "path": "cad/ga/Boge.step",
+    "note": "BogeTubeR BogeTubeL BogeEyeR BogeEyeL BogeBushR BogeBushL BogeSleeveR BogeSleeveL BogeGuideR BogeGuideL BogeWiperR BogeWiperL BogeRodR BogeRodL. Boge pair, exterior studies only. Lower eye exceeds trial pin stack. No travel inference."
+  },
+  "P245-31": {
+    "state": "Study",
+    "path": "cad/ga/Boge.step",
+    "note": "BogeCapR BogeCapL. Stepped caps under the buffer washers. Profile estimated from 502-00."
+  },
+  "P314-10": {
+    "state": "Study",
+    "path": "cad/ga/Gutter.step",
+    "note": "SealNose SealBucketR SealBucketL SealStepR SealStepL SealSideR SealSideL SealCowl. One front sealing frame, eight runs. Lip and molded corner dimensions unmeasured."
+  },
+  "P314-14": {
+    "state": "Study",
+    "path": "cad/ga/Gutter.step",
+    "note": "TankDivider. Front tank divider strip with a flange grip. Confirm profile and suffix."
   }
 }

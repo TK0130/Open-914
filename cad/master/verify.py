@@ -729,6 +729,48 @@ for side,n in [('R',1),('L',-1)]:
     x,y,z=h['lower_center']
     assert pin_row['lo'][:2]==[x-13.5,y-(8 if n==1 else 146)] and abs(pin_row['lo'][2]-z+17)<.01
 
+# Front seal runs and damper detail are separate from the installed master.
+trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
+aux={}
+for title in ['Gutter','Boge']:
+    tag=title.lower()
+    detail=read(ga_folder/(tag+'.json'))
+    assert len(detail)==16 and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
+    assert max(read(ga_folder/(tag+'-fit.json')).values())<.001
+    assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())==[title.encode()]+[(k+'  '+v[0]).encode() for k,v in detail.items()]
+    objects,chunks=[json.loads(line.split('push(...')[1][:-2]) for line in (root/'viewer'/(tag+'.js')).read_text().splitlines()]
+    assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
+    for a,blob in zip(objects,chunks):
+        assert a['number']==(trim_pet if title=='Gutter' else kit_pet)[a['row']]['number']
+        assert not a['base'] and a['category']=='image reference CAD'
+        assert [a[k] for k in ('name','row','color','offset','group')]==detail[a['key']]
+        record=progress[a['row']]
+        assert record['state']=='Study' and a['key'] in record['note']
+        if not a['key'].startswith('Trough'):assert record['path']=='cad/ga/'+title+'.step'
+        raw=zlib.decompress(base64.b64decode(blob,validate=True))
+        assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+        assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+    aux.update(detail)
+assert sum(v[1]=='P314-10' for v in aux.values())==8
+assert set(features(ga_folder/'GutterFit.FCStd'))==set(read(ga_folder/'gutter.json'))|{'FitE05','FitE01R','FitE01L','E07L','E07R','U01','F04'}
+test=read(ga_folder/'gutter-check.json')
+assert test['divider_span']==1312 and (ga_folder/'gutter.png').is_file()
+assert len(test['panels_mm3'])>=17 and max(test['panels_mm3'].values())<.001
+assert test['sections']['bulkhead']['common_mm3']<.001
+for k,v in test['sections'].items():
+    if k=='bulkhead':continue
+    assert abs(v['vertical_gap']-(min(v['skin'])-max(v['seal'])))<.001
+    assert 47<v['vertical_gap']<49 if k=='TankDivider' else 2<v['vertical_gap']<3
+for side in 'RL':
+    rod=read(ga_folder/'boge-exchange.json')['Boge-BogeRod'+side]
+    assert rod['boundary_mm']<.001 and rod['adaptive_delta_mm3']<.1 and rod['centroid_delta_mm']<.001
+    foot=read(ga_folder/'boge-check.json')[side]
+    assert max(foot['common_mm3'].values())<.001 and foot['distances_mm']['pin_sleeve']==.1
+    assert foot['balance_mm']==foot['pin_allowance_mm']-foot['eye_width_mm']==-13.5
+    native,step=foot['native_and_step_thread_z']
+    assert len(native)==len(step)>30 and max(abs(a-b) for a,b in zip(native,step))<.002
+    assert max(abs(a-b-1.5) for a,b in zip(step[1:],step))<.002
+
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')
 body_check=read(ga_folder/'body-fit.json')
@@ -1202,4 +1244,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)+len(hardware)+len(sway_rows)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)+len(hardware)+len(sway_rows)+len(aux)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

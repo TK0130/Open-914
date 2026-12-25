@@ -1,0 +1,34 @@
+{
+  "Boge-BogeRodL": {
+    "faces": 72,
+    "edges": [
+      187,
+      187
+    ],
+    "boundary_mm": 2.3947744963473626e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.042346366855781525,
+    "centroid_delta_mm": 0.00011998939020561529,
+    "raw_adaptive_delta_mm3": 0.03865942207630724,
+    "raw_adaptive_centroid_mm": 0.00012000128966048915,
+    "method": "Gauss-Kronrod with knot spans",
+    "volume_mm3": 47954.19412038861,
+    "adaptive_delta_mm3": 0.03865501514519565
+  },
+  "Boge-BogeRodR": {
+    "faces": 72,
+    "edges": [
+      187,
+      187
+    ],
+    "boundary_mm": 2.3947744963473626e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.04234636684122961,
+    "centroid_delta_mm": 0.00011998939024549985,
+    "raw_adaptive_delta_mm3": 0.03865942206903128,
+    "raw_adaptive_centroid_mm": 0.00012000128988785811,
+    "method": "Gauss-Kronrod with knot spans",
+    "volume_mm3": 47954.194120388594,
+    "adaptive_delta_mm3": 0.03865501513064373
+  }
+}

@@ -653,6 +653,43 @@ for a,blob in zip(jig_rows,jig_meshes):
     assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
     assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
 
+# Rear hardware bench. The stabilizer callout is the same pair of service pins.
+hardware=read(ga_folder/'rearhardware.json')
+assert len(hardware)==18 and features(ga_folder/'RearHardware.FCStd')=={k:'Part::Feature' for k in hardware}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'RearHardware.step').read_bytes())==[b'RearHardware']+[(k+'  '+v[0]).encode() for k,v in hardware.items()]
+assert max(read(ga_folder/'rearhardware-fit.json').values())<.001
+assert kit_pet['P246-03']['number']==kit_pet['P245-54']['number']=='914 333 565 01'
+assert progress['P246-03']['state']=='Study' and 'P245-54' in progress['P246-03']['note']
+for key in ('P245-54','P245-55','P245-56','P245-58','P242-17','P242-19'):
+    assert sum(a[1]==key and not k.startswith('PivotRing') for k,a in hardware.items())==int(kit_pet[key]['qty'])
+measurements=read(ga_folder/'hardware-check.json')
+integrals=read(ga_folder/'hardware-exchange.json')
+for side in 'RL':
+    h=measurements[side]
+    assert max(h['overlap_mm3'].values())<.001 and h['sleeve_radial_gap_mm']==.65
+    assert h['grip_mm']-h['sleeve_length_mm']-h['washer_mm']-h['nut_mm']-h['ring_section_mm']==h['balance_before_eye_and_tip_mm']==18.5
+    assert h['free_ring_mm']==7.5 and h['stud_minus_example_stack_mm']==[.5,-2]
+    assert set(h['threads'])=={'ShockPin','ShockNut','PivotNut1','PivotNut2'}
+    for thread_data in h['threads'].values():
+        a,b=thread_data['native_crossings'],thread_data['step_crossings']
+        assert len(a)==len(b)>=3 and max(abs(x-y) for x,y in zip(a,b))<.002
+        assert all(abs(v-u-1.5)<.002 for u,v in zip(b,b[1:]))
+    row=integrals['RearHardware-ShockPin'+side]
+    assert row['boundary_mm']<.001 and row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001
+lines=(root/'viewer/rearhardware.js').read_text(encoding='utf8').splitlines()
+hardware_rows=json.loads(lines[0].removeprefix('catalog.push(...').removesuffix(');'))
+hardware_blobs=json.loads(lines[1].removeprefix('const hardwareMeshes=').removesuffix(';'))
+hardware_ids=json.loads(lines[2].removeprefix('chunks.push(...').removesuffix('.map(i=>hardwareMeshes[i]));'))
+assert len(hardware_blobs)==7 and len(hardware_ids)==18 and [a['key'] for a in hardware_rows]==list(hardware)
+for a,i in zip(hardware_rows,hardware_ids):
+    k=a['row']
+    assert a['number']==kit_pet[k]['number'] and not a['base'] and a['category']=='image reference CAD'
+    assert [a[f] for f in ('name','row','color','offset','group')]==hardware[a['key']]
+    assert a['key'] in progress[k]['note'] and progress[k]['path']=='cad/ga/RearHardware.step'
+    raw=zlib.decompress(base64.b64decode(hardware_blobs[i],validate=True))
+    assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+    assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')
 body_check=read(ga_folder/'body-fit.json')
@@ -1126,4 +1163,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)+len(hardware)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

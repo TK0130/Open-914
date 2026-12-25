@@ -1,0 +1,200 @@
+{
+  "ShockPinR": [
+    "Ball-ended lower shock pin R",
+    "P245-54",
+    "#a9b3bc",
+    [
+      12.0,
+      0.0,
+      0.0
+    ],
+    "Lower shock hardware"
+  ],
+  "ShockFlatR": [
+    "Lower shock thrust washer R",
+    "P245-55",
+    "#b79556",
+    [
+      -76.0,
+      -0.0,
+      -0.0
+    ],
+    "Lower shock hardware"
+  ],
+  "ShockLockR": [
+    "B18 spring washer, free R",
+    "P245-56",
+    "#716959",
+    [
+      -40.0,
+      -0.0,
+      -0.0
+    ],
+    "Lower shock hardware"
+  ],
+  "ShockNutR": [
+    "M18 x 1.5 hex nut R",
+    "P245-58",
+    "#c1a165",
+    [
+      -58.0,
+      -0.0,
+      -0.0
+    ],
+    "Lower shock hardware"
+  ],
+  "PivotNut1R": [
+    "M14 x 1.5 locking nut body R1",
+    "P242-17",
+    "#c3a36a",
+    [
+      -0.0,
+      -0.0,
+      -7.0
+    ],
+    "Pivot hardware"
+  ],
+  "PivotRing1R": [
+    "Locking insert study R1",
+    "P242-17",
+    "#487796",
+    [
+      0.0,
+      0.0,
+      21.0
+    ],
+    "Pivot hardware"
+  ],
+  "PivotNut2R": [
+    "M14 x 1.5 locking nut body R2",
+    "P242-17",
+    "#c3a36a",
+    [
+      -0.0,
+      -0.0,
+      -7.0
+    ],
+    "Pivot hardware"
+  ],
+  "PivotRing2R": [
+    "Locking insert study R2",
+    "P242-17",
+    "#487796",
+    [
+      0.0,
+      0.0,
+      21.0
+    ],
+    "Pivot hardware"
+  ],
+  "PivotFlatR": [
+    "A15 pivot washer R",
+    "P242-19",
+    "#a3aeb1",
+    [
+      -0.0,
+      -0.0,
+      -18.0
+    ],
+    "Pivot hardware"
+  ],
+  "ShockPinL": [
+    "Ball-ended lower shock pin L",
+    "P245-54",
+    "#a9b3bc",
+    [
+      12.0,
+      0.0,
+      0.0
+    ],
+    "Lower shock hardware"
+  ],
+  "ShockFlatL": [
+    "Lower shock thrust washer L",
+    "P245-55",
+    "#b79556",
+    [
+      -76.0,
+      -0.0,
+      -0.0
+    ],
+    "Lower shock hardware"
+  ],
+  "ShockLockL": [
+    "B18 spring washer, free L",
+    "P245-56",
+    "#716959",
+    [
+      -40.0,
+      -0.0,
+      -0.0
+    ],
+    "Lower shock hardware"
+  ],
+  "ShockNutL": [
+    "M18 x 1.5 hex nut L",
+    "P245-58",
+    "#c1a165",
+    [
+      -58.0,
+      -0.0,
+      -0.0
+    ],
+    "Lower shock hardware"
+  ],
+  "PivotNut1L": [
+    "M14 x 1.5 locking nut body L1",
+    "P242-17",
+    "#c3a36a",
+    [
+      -0.0,
+      -0.0,
+      -7.0
+    ],
+    "Pivot hardware"
+  ],
+  "PivotRing1L": [
+    "Locking insert study L1",
+    "P242-17",
+    "#487796",
+    [
+      0.0,
+      0.0,
+      21.0
+    ],
+    "Pivot hardware"
+  ],
+  "PivotNut2L": [
+    "M14 x 1.5 locking nut body L2",
+    "P242-17",
+    "#c3a36a",
+    [
+      -0.0,
+      -0.0,
+      -7.0
+    ],
+    "Pivot hardware"
+  ],
+  "PivotRing2L": [
+    "Locking insert study L2",
+    "P242-17",
+    "#487796",
+    [
+      0.0,
+      0.0,
+      21.0
+    ],
+    "Pivot hardware"
+  ],
+  "PivotFlatL": [
+    "A15 pivot washer L",
+    "P242-19",
+    "#a3aeb1",
+    [
+      -0.0,
+      -0.0,
+      -18.0
+    ],
+    "Pivot hardware"
+  ]
+}

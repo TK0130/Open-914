@@ -131,6 +131,42 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Rear suspension hardware
+
+[Full bench in 3D](https://tk0130.github.io/Open-914/#rearhardware) · [Lower pin](https://tk0130.github.io/Open-914/#pinball) · [M18 nut and ring](https://tk0130.github.io/Open-914/#shocknut) · [Pivot fasteners](https://tk0130.github.io/Open-914/#pivotlocks) · [Locking nut](https://tk0130.github.io/Open-914/#pivotnut) · [FreeCAD](RearHardware.FCStd) · [STEP](RearHardware.step)
+
+**Image reference CAD.** The bench contains 14 hardware items represented by 18 solids. Each of the four locking nuts has a separate insert for review. Both sides retain right-hand threads. The comparison leaves the vehicle, [mount study](#rear-mount-study) and suspension travel unchanged.
+
+[![Longitudinal cut of the lower pin in the existing sleeve and enlarged sections of the threads and locking nut](hardware.png)](hardware.png)
+
+### Catalog identity and scale
+
+The US [PET 502-00 illustration](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=244) draws a plain pin at 16 and a ball at 23. The following [damper list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) and [stabilizer list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=246) both specify **914 333 565 01**. The model uses two ball-ended service parts. P246-03 cross-references the pair at P245-54. Original plain-head equipment and stabilizer applicability on a particular 1974 car need confirmation.
+
+The [Prekom side view](https://prekom.si/product/porsche-914-sway-bar-bolt-rear/) supplies the profile. The [FVD oblique photo](https://www.fvd.net/en-us/shop/bushing-pin-914-91433356501~p237970) shows opposed flats on a round flange, a tapered neck, relief and a cropped ball. [Restoration Design](https://www.restoration-design.eu/914-rear-sway-bar-bolt.html) shows the same side view as Prekom and contributes no independent scale.
+
+The [photo calculation](hardware-scale.json) measures a median 6.765 pixels per turn in the 800 × 533 image. Using the mating nut's 1.5 mm pitch, the projected tip-to-face length is 121.51 mm. Allowing the scale to vary with the journal silhouette gives 126.86 mm. The model uses 124 mm as a provisional intermediate length. The second calculation assumes a cylindrical journal. These estimates do not bound manufacturing tolerances. The thread ends near 20 and the full journal begins near 23. The assumed Ø18 journal gives an apparent Ø19 ball and Ø35 flange. The trial uses Ø19 and Ø34 with 27 across flats. Verify the 4 mm flange thickness, center drill, runout and neck against an original pin.
+
+| Hardware | Evidence and comparison geometry in mm |
+|---|---|
+| 914 333 566 00 | Callout 17 shows a large washer at the pin. The Ø19 × Ø37 × 3 section and chamfers are provisional. |
+| 900 027 018 01 | B18 ring from PET. [DIN 127 B comparison](https://eshop.boellhoff.de/out/media/pdf/DIN_127_B_Stahl_Federstahl_mz___en.pdf#page=1) gives width 5 and thickness 3.5. The free model is 7.5 high with 18.4 bore and 28.4 OD. |
+| 900 078 007 02 | PET M18 × 1.5. [DIN 934 comparison](https://www.skdin.com/products/productid-0863FA00030) gives 27 across flats and 15 height. |
+| 999 084 029 02 | [PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=242) calls for four M14 × 1.5 nuts. [Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) describes self-locking fasteners. The [DIN 985 study](https://docs.rs-online.com/4365/A700000011075154.pdf#page=1) uses 22 across flats, 14 total height and a 9.5 metal hex. The rolled lip and captive polymer insert are an illustrative locking mechanism. Original construction is unknown. |
+| N 011 534 4 | Two [A15 pivot washers](https://www.delawareporscheparts.com/oem-parts/porsche-washer-n0115344). The [DIN 125 A comparison](https://www.pgb-europe.com/en-gb/9770/flat-washer-din-125a-m14-a2-15-28-25) supplies Ø15 × Ø28 × 2.5. The inner placement follows the [exploded view](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) as a hypothesis. |
+
+### Section checks and open dimensions
+
+The [geometric checks](hardware-check.json) use the saved arm sleeves independently of their car position. The fixture brings the washer against the pin shoulder and the 84 mm sleeve against the washer. The Ø19.3 sleeve clears the journal by 0.65 radially. With a 3 washer, 3.5 ring section and 15 nut, **18.5 mm remains for the shock eye and tip projection combined**. This balance assumes a flat spring ring. The enlarged thread view uses a nut indexed 3.75 from the tip for a separate mesh test. No damper eye or compressed ring is in that view. Measure the sleeve length, pin reach, actual bushing width, washers and usable thread together before changing the arm.
+
+The pivot nut sections reproduce the earlier 0.5 inner allowance and 2 mm outer deficit against the trial studs. The diameter profiles follow [metric thread references](https://amesweb.info/screws/metric-thread-chart.aspx) with modeled clearance. Thread fit, insert compression, strength and torque are unverified. No parts are approved for fabrication or suspension repair.
+
+### Reproduce the checks
+
+1. Run [hardware_scale.py](hardware_scale.py) on the original [PR98010P.jpg](https://prekom.si/wp-content/uploads/2021/11/PR98010P.jpg).
+2. Use FreeCAD Python for [rear_hardware.py](rear_hardware.py) and [hardware_check.py](hardware_check.py) after building the arms and mount study. [Bench interferences](rearhardware-fit.json) are checked on reopened solids. The thread checks compare successive flank locations in FreeCAD and STEP and test one indexed M18 pair per side.
+3. Run `python cad/fitments/exchange.py RearHardware` with OCP. Direct volume integration differed by 0.535 mm³ per pin. The [independent audit](hardware-exchange.json) checks trimmed boundaries and reduces the volume difference to 0.0053 mm³ or less. Run [hardware_sheet.py](hardware_sheet.py) with Pillow and publish rearhardware using [cooler_web.py](cooler_web.py).
+
 ## Rear mount study
 
 [Right in 3D](https://tk0130.github.io/Open-914/#mountcheck) · [Left](https://tk0130.github.io/Open-914/#mountleft) · [Rails and seats](https://tk0130.github.io/Open-914/#mountpair) · [42-part FreeCAD comparison](MountComparison.FCStd) · [Eight body and shim variants in FreeCAD](Mounts.FCStd) · [STEP](Mounts.step)

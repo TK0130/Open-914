@@ -1,0 +1,188 @@
+{
+  "R": {
+    "threads": {
+      "ShockPin": {
+        "native_crossings": [
+          5.27134,
+          6.77135,
+          8.27134,
+          9.77135,
+          11.27135,
+          12.77135,
+          14.27135,
+          15.77134,
+          17.27135
+        ],
+        "step_crossings": [
+          5.27134,
+          6.77135,
+          8.27134,
+          9.77135,
+          11.27135,
+          12.77135,
+          14.27135,
+          15.77134,
+          17.27135
+        ]
+      },
+      "ShockNut": {
+        "native_crossings": [
+          2.30197,
+          3.80198,
+          5.30198,
+          6.80197,
+          8.30198,
+          9.80198,
+          11.30197
+        ],
+        "step_crossings": [
+          2.30197,
+          3.80198,
+          5.30198,
+          6.80197,
+          8.30198,
+          9.80198,
+          11.30197
+        ]
+      },
+      "PivotNut1": {
+        "native_crossings": [
+          2.60196,
+          4.10196,
+          5.60197
+        ],
+        "step_crossings": [
+          2.60196,
+          4.10196,
+          5.60197
+        ]
+      },
+      "PivotNut2": {
+        "native_crossings": [
+          2.60196,
+          4.10196,
+          5.60197
+        ],
+        "step_crossings": [
+          2.60196,
+          4.10196,
+          5.60197
+        ]
+      }
+    },
+    "overlap_mm3": {
+      "pin_sleeve": 0,
+      "pin_flat": 0,
+      "sleeve_flat": 0,
+      "pin_nut": 0
+    },
+    "grip_mm": 124.0,
+    "sleeve_length_mm": 84.0,
+    "sleeve_bore_mm": 19.3,
+    "sleeve_radial_gap_mm": 0.65,
+    "washer_mm": 3.0,
+    "free_ring_mm": 7.5,
+    "ring_section_mm": 3.5,
+    "nut_mm": 15.0,
+    "balance_before_eye_and_tip_mm": 18.5,
+    "pivot_nut_mm": 14.0,
+    "pivot_flat_mm": 2.5,
+    "stud_minus_example_stack_mm": [
+      0.5,
+      -2.0
+    ]
+  },
+  "L": {
+    "threads": {
+      "ShockPin": {
+        "native_crossings": [
+          5.27134,
+          6.77135,
+          8.27134,
+          9.77135,
+          11.27135,
+          12.77135,
+          14.27135,
+          15.77134,
+          17.27135
+        ],
+        "step_crossings": [
+          5.27134,
+          6.77135,
+          8.27134,
+          9.77135,
+          11.27135,
+          12.77135,
+          14.27135,
+          15.77134,
+          17.27135
+        ]
+      },
+      "ShockNut": {
+        "native_crossings": [
+          2.30197,
+          3.80198,
+          5.30198,
+          6.80197,
+          8.30198,
+          9.80198,
+          11.30197
+        ],
+        "step_crossings": [
+          2.30197,
+          3.80198,
+          5.30198,
+          6.80197,
+          8.30198,
+          9.80198,
+          11.30197
+        ]
+      },
+      "PivotNut1": {
+        "native_crossings": [
+          2.60196,
+          4.10196,
+          5.60197
+        ],
+        "step_crossings": [
+          2.60196,
+          4.10196,
+          5.60197
+        ]
+      },
+      "PivotNut2": {
+        "native_crossings": [
+          2.60196,
+          4.10196,
+          5.60197
+        ],
+        "step_crossings": [
+          2.60196,
+          4.10196,
+          5.60197
+        ]
+      }
+    },
+    "overlap_mm3": {
+      "pin_sleeve": 0,
+      "pin_flat": 0,
+      "sleeve_flat": 0,
+      "pin_nut": 0
+    },
+    "grip_mm": 124.0,
+    "sleeve_length_mm": 84.0,
+    "sleeve_bore_mm": 19.3,
+    "sleeve_radial_gap_mm": 0.65,
+    "washer_mm": 3.0,
+    "free_ring_mm": 7.5,
+    "ring_section_mm": 3.5,
+    "nut_mm": 15.0,
+    "balance_before_eye_and_tip_mm": 18.5,
+    "pivot_nut_mm": 14.0,
+    "pivot_flat_mm": 2.5,
+    "stud_minus_example_stack_mm": [
+      0.5,
+      -2.0
+    ]
+  }
+}

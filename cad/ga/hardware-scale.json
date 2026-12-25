@@ -1,0 +1,34 @@
+{
+  "periods_px": [
+    6.765,
+    6.775,
+    6.75
+  ],
+  "journal_samples_px": [
+    [
+      170,
+      82
+    ],
+    [
+      300,
+      80
+    ],
+    [
+      450,
+      78
+    ],
+    [
+      550,
+      76
+    ]
+  ],
+  "constant_scale_mm": 121.51,
+  "under_head_mm": 126.86,
+  "thread_end_mm": 19.93,
+  "journal_start_mm": 23.28,
+  "flange_to_ball_center_mm": 21.44,
+  "radial_mm_assuming_18_journal": {
+    "ball_diameter": 19.01,
+    "flange_diameter": 35.01
+  }
+}

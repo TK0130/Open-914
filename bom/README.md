@@ -252,6 +252,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P242-14 | 914 331 052 01 | [TALinkR Outer pivot carrier with three slots. Shim-based pattern hypothesis. Does not register with the trial chassis.](../cad/ga/Arms.step) | Study |
 | P242-15 | 914 331 515 01 | [TAPlateL Stepped pressure plate with three holes. Shim-based pattern hypothesis. Does not register with the trial chassis.](../cad/ga/Arms.step) | Study |
 | P242-16 | 914 331 516 01 | [TAPlateR Stepped pressure plate with three holes. Shim-based pattern hypothesis. Does not register with the trial chassis.](../cad/ga/Arms.step) | Study |
+| P242-17 | 999 084 029 02 | [PivotNut1R PivotRing1R PivotNut2R PivotRing2R PivotNut1L PivotRing1L PivotNut2L PivotRing2L Four M14 x 1.5 pivot nuts with insert studies. Lock construction and stud engagement unverified.](../cad/ga/RearHardware.step) | Study |
+| P242-19 | N 011 534 4 | [PivotFlatR PivotFlatL A15 pivot washers. Outside diameter, thickness and position need checking.](../cad/ga/RearHardware.step) | Study |
 | P242-21 | 914 331 533 03 | [CamShim2 2 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only.](../cad/ga/ShimKit.step) | Study |
 | P242-23 | 914 331 533 04 | [CamShim3 3 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout. JigShimR JigShimL in cad/ga/Mounts.step for static comparison only. Factory gauge pending.](../cad/ga/ShimKit.step) | Study |
 | P242-25 | 914 331 533 05 | [CamShim4 4 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only.](../cad/ga/ShimKit.step) | Study |
@@ -285,6 +287,11 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P245-48 | 914 333 515 00 | [StrutTopDisc Dished top washer. PET 502-00. Right rear tower interface study. Measure the original before using this geometry.](../cad/ga/Strut.step) | Study |
 | P245-50 |  | [StrutNut Upper locking nut M12 x 1.5, thread envelope. PET 502-00. M12 x 1.5 envelope from Group 5. No confirmed four-cylinder service number.](../cad/ga/Strut.step) | Study |
 | P245-53 | 914 559 281 10 | [StrutCap Domed rear strut dust cap. PET 502-00. Right rear tower interface study. Measure the original before using this geometry.](../cad/ga/Strut.step) | Study |
+| P245-54 | 914 333 565 01 | [ShockPinR ShockPinL Lower shock pin with ball, photo-based service version. Also listed at P246-03. Plain head unresolved.](../cad/ga/RearHardware.step) | Study |
+| P245-55 | 914 333 566 00 | [ShockFlatR ShockFlatL Lower shock washer. PET silhouette, dimensions estimated.](../cad/ga/RearHardware.step) | Study |
+| P245-56 | 900 027 018 01 | [ShockLockR ShockLockL B18 lock ring, free state. DIN 127 B comparison.](../cad/ga/RearHardware.step) | Study |
+| P245-58 | 900 078 007 02 | [ShockNutR ShockNutL M18 x 1.5 shock nut with modeled thread. DIN 934 comparison.](../cad/ga/RearHardware.step) | Study |
+| P246-03 | 914 333 565 01 | [ShockPinR ShockPinL Same two pins as P245-54 at stabilizer callout 23. Shared reference only, no additional quantity.](../cad/ga/RearHardware.step) | Study |
 | P251-02 | 999 985 056 X0 | [165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber.](../cad/fitments/Road.step) | Study |
 | P251-12 | 183 601 139 A | [Four bolts per steel wheel. Simplified shank and head. Verify thread and seat.](../cad/fitments/Road.step) | Study |
 | P251-29 | 914 361 016 00 | [1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber.](../cad/fitments/Road.step) | Study |

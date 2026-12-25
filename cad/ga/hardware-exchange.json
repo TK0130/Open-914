@@ -1,0 +1,28 @@
+{
+  "RearHardware-ShockPinL": {
+    "faces": 86,
+    "edges": [
+      195,
+      195
+    ],
+    "boundary_mm": 3.315841642571216e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.5350504253801773,
+    "centroid_delta_mm": 8.232905708152606e-06,
+    "volume_mm3": 39119.4604200202,
+    "adaptive_delta_mm3": 0.005230765433225315
+  },
+  "RearHardware-ShockPinR": {
+    "faces": 86,
+    "edges": [
+      195,
+      195
+    ],
+    "boundary_mm": 3.315841642571216e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.5350504253947292,
+    "centroid_delta_mm": 8.232905708150104e-06,
+    "volume_mm3": 39119.4604200202,
+    "adaptive_delta_mm3": 0.005230765433225315
+  }
+}

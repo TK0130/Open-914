@@ -2373,5 +2373,40 @@
     "state": "Study",
     "path": "cad/ga/Arms.step",
     "note": "TAPlateR Stepped pressure plate with three holes. Shim-based pattern hypothesis. Does not register with the trial chassis."
+  },
+  "P245-54": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "ShockPinR ShockPinL Lower shock pin with ball, photo-based service version. Also listed at P246-03. Plain head unresolved."
+  },
+  "P246-03": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "ShockPinR ShockPinL Same two pins as P245-54 at stabilizer callout 23. Shared reference only, no additional quantity."
+  },
+  "P245-55": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "ShockFlatR ShockFlatL Lower shock washer. PET silhouette, dimensions estimated."
+  },
+  "P245-56": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "ShockLockR ShockLockL B18 lock ring, free state. DIN 127 B comparison."
+  },
+  "P245-58": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "ShockNutR ShockNutL M18 x 1.5 shock nut with modeled thread. DIN 934 comparison."
+  },
+  "P242-17": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "PivotNut1R PivotRing1R PivotNut2R PivotRing2R PivotNut1L PivotRing1L PivotNut2L PivotRing2L Four M14 x 1.5 pivot nuts with insert studies. Lock construction and stud engagement unverified."
+  },
+  "P242-19": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "PivotFlatR PivotFlatL A15 pivot washers. Outside diameter, thickness and position need checking."
   }
 }

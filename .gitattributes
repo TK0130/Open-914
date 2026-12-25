@@ -20,6 +20,7 @@ viewer/shimkit.js binary
 viewer/wheelends.js binary
 viewer/arms.js binary
 viewer/mounts.js binary
+viewer/rearhardware.js binary
 cad/master/*.step binary
 cad/discs/*.step binary
 cad/fenders/*.step binary

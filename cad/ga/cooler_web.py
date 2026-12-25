@@ -12,6 +12,17 @@ def publish(title):
     rows=[];chunks=[]
     used={};indices=[]
     for k,(name,row,col,offset,group) in data.items():
+        if title=='rearhardware':
+            # All duplicate hardware has identical orientation on the bench.
+            template=k[:-1].rstrip('12')
+            if template in used:
+                ref,index=used[template]
+                with np.load(root/'build'/'ga'/(k+'.npz')) as m:
+                    lo=m['v'].min(0)
+                    assert np.max(abs(np.ptp(m['v'],axis=0)-ref['span']))<.002
+                rows.append(dict(ref,key=k,name=name,offset=offset,lo=lo.tolist()))
+                indices.append(index)
+                continue
         if title=='wheelends' and k.startswith(('WEFix','WERing')):
             # Reuse one mesh per part and hand. Keep individual placements.
             template=k[:-2]+'1'+k[-1]
@@ -53,9 +64,9 @@ def publish(title):
         rows.append(dict(key=k,name=name,row=row,number=number,color=col,offset=offset,
                          group=group,base=False,scan=False,category='image reference CAD',evidence='cad/ga/README.md',
                          size=span.round(1).tolist(),lo=low.tolist(),span=span.tolist(),faces=len(f),count=len(v),wide=wide))
-        if title in ('shimkit','wheelends'):
+        if title in ('shimkit','wheelends','rearhardware'):
             indices.append(len(chunks)-1)
-            used[k]=(rows[-1],indices[-1])
+            used[template if title=='rearhardware' else k]=(rows[-1],indices[-1])
     def compact(v):return json.dumps(v,separators=(',',':'))
     script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
     if title=='shimkit':
@@ -64,6 +75,9 @@ def publish(title):
     if title=='wheelends':
         script='catalog.push(...'+compact(rows)+');\nconst endMeshes='+compact(chunks)+';\n'
         script+='chunks.push(...'+compact(indices)+'.map(i=>endMeshes[i]));\n'
+    if title=='rearhardware':
+        script='catalog.push(...'+compact(rows)+');\nconst hardwareMeshes='+compact(chunks)+';\n'
+        script+='chunks.push(...'+compact(indices)+'.map(i=>hardwareMeshes[i]));\n'
     if title=='skins':
         pose=json.loads((here/'body-pose.json').read_text())
         probes=json.loads((here/'returns-joints.json').read_text())['sections']
@@ -101,3 +115,4 @@ if __name__=='__main__':
     publish('wheelends')
     publish('arms')
     publish('mounts')
+    publish('rearhardware')

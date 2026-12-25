@@ -2382,7 +2382,7 @@
   "P246-03": {
     "state": "Study",
     "path": "cad/ga/RearHardware.step",
-    "note": "ShockPinR ShockPinL Same two pins as P245-54 at stabilizer callout 23. Shared reference only, no additional quantity."
+    "note": "ShockPinR ShockPinL Same two pins as P245-54 at stabilizer callout 23. Shared reference only, no additional quantity. SwayPinR SwayPinL reuse these parts in cad/ga/SwayComparison.FCStd."
   },
   "P245-55": {
     "state": "Study",
@@ -2408,5 +2408,50 @@
     "state": "Study",
     "path": "cad/ga/RearHardware.step",
     "note": "PivotFlatR PivotFlatL A15 pivot washers. Outside diameter, thickness and position need checking."
+  },
+  "P245-60": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayBar Optional 16 mm stabilizer with integral ball ends. Photo-based plan and trial bend radii."
+  },
+  "P245-62": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayLinkR SwayLinkL Drop links with flared weld lands and eye rings. Verify spacing. GRV is an alternate finish."
+  },
+  "P246-02": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayTopR SwayFootR SwayTopL SwayFootL Four articulated bushings. Captive lips with an estimated spherical pocket."
+  },
+  "P246-04": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayBlockR SwayBlockL Split rubber supports for the 16 mm bar. Section inferred from photos."
+  },
+  "P246-06": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayBowR SwayBowL Pressed two-hole straps. Check pitch and arch profile."
+  },
+  "P246-09": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayBolt1R SwayBolt2R SwayBolt1L SwayBolt2L M8 x 16 support bolts. Only one catalog suffix represented."
+  },
+  "P246-13": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayLock1R SwayLock2R SwayLock1L SwayLock2L B8 split rings in a compressed comparison state."
+  },
+  "P246-15": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayBaseR SwayBaseL Stepped mounts through 1974. Captive nut and flange geometry based on a repair kit."
+  },
+  "P246-17": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayPatchR SwayPatchL Early reinforcement plates with five openings. Verify hand and floor interface."
   }
 }

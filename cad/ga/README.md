@@ -131,6 +131,42 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Rear stabilizer
+
+[Assembly in 3D](https://tk0130.github.io/Open-914/#sway) · [Bar plan](https://tk0130.github.io/Open-914/#swaybar) · [Early support](https://tk0130.github.io/Open-914/#swaymount) · [Lower ball joint](https://tk0130.github.io/Open-914/#swayjoint) · [FreeCAD with pins](SwayComparison.FCStd) · [FreeCAD additions](RearSway.FCStd) · [STEP additions](RearSway.step)
+
+**Image reference CAD for the optional 16 mm rear bar.** This is a loose assembly in a local coordinate frame. The 23 new parts cover nine catalog rows. The comparison includes two previously modeled [shock pins](#rear-suspension-hardware) rotated into the lower sockets. They account for the two extra viewer occurrences. The master car and its suspension positions remain unchanged.
+
+[![Sections through the opposed ball studs, link sockets and early sway bar bracket](sway.png)](sway.png)
+
+### 1974 configuration
+
+The US [PET 502-00 illustration](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=244), [bar and link entries](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) and [mounting parts](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=246) identify the parts below. Dimensions are in mm. Check equipment on the individual car.
+
+| Item | Catalog number | Qty | Evidence and detail |
+|---|---|---:|---|
+| 20 | 914 333 055 06 | 1 | PET gives Ø16. The [used original bar](https://www.aasesales.com/products/d8c-690929) shows a central offset, two straight bearing lands, swept returns and narrow forged tips. The model uses opposed integral ball ends. The [restored kit](https://914er-shop.info/en/stabiliser/stabilizer-rear-set-16mm) shows a different threaded connection. |
+| 21 | 914 333 057 00 | 2 | [Prekom replacement](https://www.prekom-usa.com/product/porsche-914-sway-bar-shackle-rear/) with two eye rings, chamfers and flared joints at the stem. The GRV finish entry adds no second set. |
+| 22 | 901 343 782 00 | 4 | [Socket photograph](https://www.aasesales.com/products/g1a-b52-28i-103331) and [replacement listing](https://www.ebay.com/p/192637936) suggest Ø26.8 outside and Ø19.5 inside. Treating these as lip and spherical pocket diameters is a hypothesis. The Ø22.4 waist and Ø14.5 throats need a physical section. |
+| 23 | 914 333 565 01 | 2 shared | The same number appears at item 16. The comparison uses the previous two service pins and avoids duplicating the BOM quantity. |
+| 24 | 901 333 793 01 | 2 | [16 mm rubber support](https://914rubber.com/16-mm-rear-sway-bar-bushing) with a flat backing face, split and two end flanges. The outer profile, slit position and 37 width are estimates. |
+| 25 | 901 333 753 01 | 2 | The [formed bow](https://www.fvd.net/en-us/shop/rear-sway-bar-bracket-911-930-1965-77-90133375301~p244282) has curved tab ends and reverse bends into the saddle. The section uses 2 sheet, R14 inside and 30 width. The pair of Ø9 holes on 54 centers follows the approximate six-to-one pitch to hole diameter ratio in the restored kit. |
+| 26, 27 | 900 075 087 03 and 900 027 015 03 | 4 each | PET M8 × 16 screws with actual right-hand helical cuts, and compressed B8 split rings. They share the [bearing hardware](#rear-bearing-carriers) section and head assumptions. Alternative suffixes and the second rubber option remain separate catalog entries. |
+| 28, 29 | 914 501 259 10 and 914 501 532 71 | 2 each | [Early kit](https://914rubber.com/914ltd-early-rear-sway-bar-mount-bracket-set) and [914 Limited views](https://914ltd.com/product/porsche-914-original-style-rear-sway-bar-mounts/) show a joggled strap, captive nuts and a five-hole plate with a sloping end. The reproduction is strengthened. Its profiles guide the trial, including a 21 rise and approximate 3 and 1.5 stock thicknesses. The 1975-on mount is excluded. |
+
+### Dimensions to verify
+
+* [Silhouette measurements](sway-scale.json) use two independent views of the same bar. Scaling the central offset by the apparent Ø16 cross section gives 36.27 and 39.73. The trial uses 36. At the returns the apparent ball spans are about 840 and 819. Perspective, the slant of the legs and uncertain camera positions affect these values. The modeled legs end at Y ±400 and the ball centers project another 23 outward, giving a trial span of 846. Its numerical equality to the [Group 8 floor gauge](#rear-mount-study) is coincidental. These dimensions have different endpoints.
+* The link eye ellipses in PR02006P imply roughly 90 center spacing if the eye OD is 28.6. Neither is a factory dimension. The trial bar is planar, the links are upright and the clamp centers are set 850 apart on the straight lands for inspection. Verify offset in Z, reach, ball coordinates, eye spacing, bracket pitch and angle on original parts before registration.
+* The [reopened solid checks](sway-check.json) find 0.25 radial space at each Ø19 ball. The two sockets on each link open toward opposite studs in the assembly. The open throats are smaller than the balls. The centered geometry cannot establish insertion, retention, elastic preload, friction or usable angular movement.
+* Both rubber blocks contact the bar, bow and stepped support in the model. Captive nuts use plain clearance envelopes. The bracket-to-reinforcement interval of 1 represents an unmeasured floor interface. No weld pattern, structural strength, hole placement on the car, alignment or travel is established.
+
+### Regeneration and checks
+
+Run [sway_scale.py](sway_scale.py) with the original [DSCN8575](https://www.aasesales.com/cdn/shop/files/DSCN8575_8889d297-c08b-415a-9f4c-c743dd22235c.jpg?v=1742935403) and [DSCN8578](https://www.aasesales.com/cdn/shop/files/DSCN8578.jpg?v=1742935420) images in order. After building the rear hardware, run [rear_sway.py](rear_sway.py) in FreeCAD Python, then `python cad/fitments/exchange.py RearSway` with OCP. The [adaptive check](sway-exchange.json) found a 0.00245 mm³ volume difference and less than 0.000002 mm maximum sampled boundary discrepancy between the native and exchanged bar. These are export checks only.
+
+Run [sway_check.py](sway_check.py) in FreeCAD Python for the neutral pin fixture, actual screw lead checks in both formats and section data. See the [pairwise interference results](rearsway-fit.json). Render [sway_sheet.py](sway_sheet.py) with Pillow, then publish rearsway with [cooler_web.py](cooler_web.py) after rearhardware. The browser reuses the original pin meshes with rigid rotations.
+
 ## Rear suspension hardware
 
 [Full bench in 3D](https://tk0130.github.io/Open-914/#rearhardware) · [Lower pin](https://tk0130.github.io/Open-914/#pinball) · [M18 nut and ring](https://tk0130.github.io/Open-914/#shocknut) · [Pivot fasteners](https://tk0130.github.io/Open-914/#pivotlocks) · [Locking nut](https://tk0130.github.io/Open-914/#pivotnut) · [FreeCAD](RearHardware.FCStd) · [STEP](RearHardware.step)

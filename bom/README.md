@@ -291,7 +291,16 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P245-55 | 914 333 566 00 | [ShockFlatR ShockFlatL Lower shock washer. PET silhouette, dimensions estimated.](../cad/ga/RearHardware.step) | Study |
 | P245-56 | 900 027 018 01 | [ShockLockR ShockLockL B18 lock ring, free state. DIN 127 B comparison.](../cad/ga/RearHardware.step) | Study |
 | P245-58 | 900 078 007 02 | [ShockNutR ShockNutL M18 x 1.5 shock nut with modeled thread. DIN 934 comparison.](../cad/ga/RearHardware.step) | Study |
-| P246-03 | 914 333 565 01 | [ShockPinR ShockPinL Same two pins as P245-54 at stabilizer callout 23. Shared reference only, no additional quantity.](../cad/ga/RearHardware.step) | Study |
+| P245-60 | 914 333 055 06 | [SwayBar Optional 16 mm stabilizer with integral ball ends. Photo-based plan and trial bend radii.](../cad/ga/RearSway.step) | Study |
+| P245-62 | 914 333 057 00 | [SwayLinkR SwayLinkL Drop links with flared weld lands and eye rings. Verify spacing. GRV is an alternate finish.](../cad/ga/RearSway.step) | Study |
+| P246-02 | 901 343 782 00 | [SwayTopR SwayFootR SwayTopL SwayFootL Four articulated bushings. Captive lips with an estimated spherical pocket.](../cad/ga/RearSway.step) | Study |
+| P246-03 | 914 333 565 01 | [ShockPinR ShockPinL Same two pins as P245-54 at stabilizer callout 23. Shared reference only, no additional quantity. SwayPinR SwayPinL reuse these parts in cad/ga/SwayComparison.FCStd.](../cad/ga/RearHardware.step) | Study |
+| P246-04 | 901 333 793 01 | [SwayBlockR SwayBlockL Split rubber supports for the 16 mm bar. Section inferred from photos.](../cad/ga/RearSway.step) | Study |
+| P246-06 | 901 333 753 01 | [SwayBowR SwayBowL Pressed two-hole straps. Check pitch and arch profile.](../cad/ga/RearSway.step) | Study |
+| P246-09 | 900 075 087 03 | [SwayBolt1R SwayBolt2R SwayBolt1L SwayBolt2L M8 x 16 support bolts. Only one catalog suffix represented.](../cad/ga/RearSway.step) | Study |
+| P246-13 | 900 027 015 03 | [SwayLock1R SwayLock2R SwayLock1L SwayLock2L B8 split rings in a compressed comparison state.](../cad/ga/RearSway.step) | Study |
+| P246-15 | 914 501 259 10 | [SwayBaseR SwayBaseL Stepped mounts through 1974. Captive nut and flange geometry based on a repair kit.](../cad/ga/RearSway.step) | Study |
+| P246-17 | 914 501 532 71 | [SwayPatchR SwayPatchL Early reinforcement plates with five openings. Verify hand and floor interface.](../cad/ga/RearSway.step) | Study |
 | P251-02 | 999 985 056 X0 | [165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber.](../cad/fitments/Road.step) | Study |
 | P251-12 | 183 601 139 A | [Four bolts per steel wheel. Simplified shank and head. Verify thread and seat.](../cad/fitments/Road.step) | Study |
 | P251-29 | 914 361 016 00 | [1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber.](../cad/fitments/Road.step) | Study |

@@ -25,7 +25,8 @@ def pressing():
     hole=lathe([(0,-1),(4.5,-1),(4.5,1.8),(4.7,2),(4.7,4),(0,4)])
     return moved(trim(q,[moved(hole,p) for p in centres]),face_z*Z)
 
-def bolt():
+def bolt(length=15):
+    assert length in (15,16)
     head=hexagon(13,-5.3,4.95).common(Part.makeCone(6.25,6.25+4.95*sqrt(3),4.95,V(0,0,-5.3)))
     shank=lathe([(0,-.35),(6.2,-.35),(6.1,0),(4,0),(4,18),(0,18)],
                 [0,.07,.07,.22,0,0])
@@ -33,10 +34,10 @@ def bolt():
     tooth=outline([V(x,0,z) for x,z in [(3.2332,-.1042),(4.0833,-.595),
                                             (4.0833,.595),(3.2332,.1042)]],[.11,0,0,.11])
     tool=path.makePipeShell([tooth],True,True)
-    blank=shank.cut(moved(tool,1.5*Z))
+    blank=shank.cut(moved(tool,(length-13.5)*Z))
     print('thread removal',shank.Volume-blank.Volume,flush=True)
     assert shank.Volume-blank.Volume>90
-    tip=blank.common(lathe([(0,-1),(10,-1),(10,8.2),(3.2,15),(0,15)]))
+    tip=blank.common(lathe([(0,-1),(10,-1),(10,length-6.8),(3.2,length),(0,length)]))
     return moved(spun(head.fuse(tip).removeSplitter(),X,180),(face_z+4)*Z)
 
 def washer():

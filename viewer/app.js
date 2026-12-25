@@ -70,6 +70,8 @@ const corrected=()=>['corrected','doorstations','consolefit','archfit','revisedw
 const bodyTrial=o=>Object.hasOwn(bodyPose,o.key)||/^Fit[EUR]/.test(o.key);
 const wheelTest=()=>['wheelcheck','railcheck','revisedwheel','newrail'].includes(G.value);
 const strutPart=o=>o.group==='Rear spring'||o.group==='Rear damper mount';
+const swayViews=['sway','swaybar','swaylinks','swayjoint','swaysocket','swaymount','swayplates','swaystrap'];
+const swayPart=o=>['Rear stabilizer','Sway links','Sway supports','Sway pin comparison'].includes(o.group);
 const hardwareViews=['rearhardware','shockpin','pinball','shocknut','pivotlocks','pivotnut'];
 const hardwarePart=o=>['Lower shock hardware','Pivot hardware'].includes(o.group);
 const jigViews=['mountcheck','mountleft','mountprofile','mountpad','mountboss','mountpair'];
@@ -161,6 +163,14 @@ const views={
  oil:['Oil service parts',oilPart,'Pump, filter, strainer, sender and both pressure valves. Static layout with the case hidden. Oil galleries and pickup are incomplete.'],
  wheelcheck:['Rear tire interference',o=>['RubberRR','SportRR','TubR06R','R08R','R12R','R13R','R14R'].includes(o.key),'Right side, hub fixed. The four red panels intersect the tire upright and at −30′. The rail also intersects at −30′. Probe at X 1940, Z 400. STEP contains the wheel set.'],
  railcheck:['Rear tire and rail',o=>['RubberRR','SportRR','TubR06R'].includes(o.key),'Tilt the wheel about its center. The readout measures the lateral gap at X 1940, Z 400. Negative means the tire enters the rail. STEP contains the wheel set.'],
+ sway:['Rear sway bar assembly',swayPart,'Optional 16 mm stabilizer with early mounts. Detached study with two previously modeled shock pins. STEP contains the 23 new parts.'],
+ swaybar:['16 mm rear bar',o=>o.key==='SwayBar','Plan shape from two photographs. Bar height, span and drop are provisional. The outer balls belong to the bar.'],
+ swaylinks:['Right drop link and sockets',o=>o.group==='Sway links'&&o.key.endsWith('R'),'Explode to see the eye rings, blended stem and both spherical socket profiles.'],
+ swayjoint:['Lower ball joint',o=>['SwayFootR','SwayPinR','SwayLinkR'].includes(o.key),'The saved shock pin is centered on the lower pocket. Nominal radial difference 0.25 mm. No retention or articulation test.'],
+ swaysocket:['Articulated socket',o=>o.key==='SwayFootR','19.5 mm spherical cavity and two flared lips. Pocket geometry needs a section through a physical bushing.'],
+ swaymount:['Early sway bar mount',o=>o.group==='Sway supports'&&o.key.endsWith('R'),'Separate stepped bracket, reinforcement, rubber block, saddle and M8 hardware. A 1 mm space represents the unknown floor interface.'],
+ swayplates:['Early sway bar plates',o=>['SwayBaseR','SwayPatchR'].includes(o.key),'Through 1974. The five-hole plate and captured nut envelopes follow a reproduction kit. No weld locations confirmed.'],
+ swaystrap:['Sway bar clamp and bush',o=>['SwayBlockR','SwayBowR'].includes(o.key),'Split D-shaped bush with two edge flanges and a formed two-bolt strap. Explode to separate the parts.'],
  rearhardware:['Rear suspension hardware',hardwarePart,'Bench study from PET 501-00 and 502-00. Two shared service pins and four locking nuts. Use Explode to inspect inserts and thread detail.'],
  shockpin:['Lower shock pin and hardware',o=>o.group==='Lower shock hardware'&&o.key.endsWith('R'),'Ball-ended service part shared with the stabilizer. The plain head in the damper illustration is unresolved. No installed position assumed.'],
  pinball:['Ball-ended bearing pin',o=>o.key==='ShockPinR','M18 × 1.5 thread. Photo-scaled journal, two flange flats, tapered neck and cropped ball. Verify against a physical pin.'],
@@ -346,7 +356,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -426,6 +436,11 @@ async function unpack(o){
  const raw=new Uint16Array(data,0,nv),p=new Float32Array(nv),n=new Float32Array(nv);
  const end=nv*2+o.faces*(o.wide?12:6);
  const f=o.wide?new Uint32Array(data.slice(nv*2,end)):new Uint16Array(data,nv*2,3*o.faces);
+ if(o.turnZ)for(let i=0;i<nv;i+=3){
+   const a=raw[i],b=raw[i+1];
+   raw[i]=o.turnZ>0?65535-b:b;
+   raw[i+1]=o.turnZ>0?a:65535-a;
+ }
  for(let i=0;i<nv;i++)p[i]=o.lo[i%3]+raw[i]*o.span[i%3]/65535;
  if(o.smooth){
  const normals=new Int8Array(data,end);
@@ -588,6 +603,7 @@ function draw(at=null){
 
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
+ if(swayPart(o))return 'sway';
  if(hardwarePart(o))return o.group==='Pivot hardware'?'pivotlocks':'rearhardware';
  if(mountStudy(o))return o.key.endsWith('R')?'mountcheck':'mountleft';
  if(trailingPart(o))return o.key.endsWith('R')?'arms':'armleft';
@@ -624,9 +640,9 @@ async function show(){
  const id=++seq;ready=false;
  const [name,test,hint]=views[G.value];
  const spring=strutViews.includes(G.value),tub=tubViews.includes(G.value)||wheelTest(),bench=G.value==='cooler',air=airViews.includes(G.value)||coolingGroups.includes(G.value),mount=carrierViews.includes(G.value),rear=rearMountViews.includes(G.value),datum=datumViews.includes(G.value),raw='https://raw.githubusercontent.com/TK0130/Open-914/refs/heads/'+branch+'/cad/';
- $('native').href=raw+(hardwareViews.includes(G.value)?'ga/RearHardware.FCStd':jigViews.includes(G.value)?(G.value==='mountpair'?'ga/Mounts.FCStd':'ga/MountComparison.FCStd'):armViews.includes(G.value)?(G.value==='armrail'?'ga/ArmRail.FCStd':G.value==='armfit'?'ga/PivotComparison.FCStd':['arms','armleft'].includes(G.value)?'ga/TrailingArms.FCStd':'ga/Arms.FCStd'):['endstack','enddisc'].includes(G.value)?'ga/RearCorner.FCStd':endViews.includes(G.value)?'ga/WheelEnds.FCStd':kitViews.includes(G.value)?'ga/ShimKit.FCStd':corrected()?'ga/BodyFit.FCStd':wheelTest()?'ga/RearWheelCheck.FCStd':spring?'ga/Strut.FCStd':tub?'ga/CabinDrive.FCStd':datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
- $('step').href=raw+(hardwareViews.includes(G.value)?'ga/RearHardware.step':jigViews.includes(G.value)?'ga/Mounts.step':armViews.includes(G.value)?'ga/Arms.step':endViews.includes(G.value)?'ga/WheelEnds.step':kitViews.includes(G.value)?'ga/ShimKit.step':corrected()?(G.value==='archfit'?'ga/Arches.step':['corrected','doorstations'].includes(G.value)?'ga/Skins.step':'ga/Returns.step'):wheelTest()?'fitments/Road.step':spring?'ga/Strut.step':tub?'ga/Tub.step':datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
- $('guide').href=base+(hardwareViews.includes(G.value)?'/cad/ga/README.md#rear-suspension-hardware':jigViews.includes(G.value)?'/cad/ga/README.md#rear-mount-study':armViews.includes(G.value)?'/cad/ga/README.md#trailing-arms':endViews.includes(G.value)?'/cad/ga/README.md#rear-bearing-carriers':kitViews.includes(G.value)?'/cad/ga/README.md#rear-alignment-hardware':corrected()?'/cad/ga/README.md#body-registration':spring||wheelTest()?'/cad/ga/README.md#rear-wheel-validation':tub?'/cad/ga/README.md#cabin-registration':datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
+ $('native').href=raw+(swayViews.includes(G.value)?(['sway','swayjoint'].includes(G.value)?'ga/SwayComparison.FCStd':'ga/RearSway.FCStd'):hardwareViews.includes(G.value)?'ga/RearHardware.FCStd':jigViews.includes(G.value)?(G.value==='mountpair'?'ga/Mounts.FCStd':'ga/MountComparison.FCStd'):armViews.includes(G.value)?(G.value==='armrail'?'ga/ArmRail.FCStd':G.value==='armfit'?'ga/PivotComparison.FCStd':['arms','armleft'].includes(G.value)?'ga/TrailingArms.FCStd':'ga/Arms.FCStd'):['endstack','enddisc'].includes(G.value)?'ga/RearCorner.FCStd':endViews.includes(G.value)?'ga/WheelEnds.FCStd':kitViews.includes(G.value)?'ga/ShimKit.FCStd':corrected()?'ga/BodyFit.FCStd':wheelTest()?'ga/RearWheelCheck.FCStd':spring?'ga/Strut.FCStd':tub?'ga/CabinDrive.FCStd':datum?'ga/MountedDrive.FCStd':rear?'ga/Transmission.FCStd':mount?'ga/Carrier.FCStd':air?'ga/Cooling.FCStd':bench?'ga/Cooler.FCStd':'master/Open914.FCStd');
+ $('step').href=raw+(swayViews.includes(G.value)?'ga/RearSway.step':hardwareViews.includes(G.value)?'ga/RearHardware.step':jigViews.includes(G.value)?'ga/Mounts.step':armViews.includes(G.value)?'ga/Arms.step':endViews.includes(G.value)?'ga/WheelEnds.step':kitViews.includes(G.value)?'ga/ShimKit.step':corrected()?(G.value==='archfit'?'ga/Arches.step':['corrected','doorstations'].includes(G.value)?'ga/Skins.step':'ga/Returns.step'):wheelTest()?'fitments/Road.step':spring?'ga/Strut.step':tub?'ga/Tub.step':datum?'ga/Datums.step':rear?'ga/Transmission.step':mount?'ga/Carrier.step':air?'ga/Cooling.step':bench?'ga/Cooler.step':'master/Open914.step.gz');
+ $('guide').href=base+(swayViews.includes(G.value)?'/cad/ga/README.md#rear-stabilizer':hardwareViews.includes(G.value)?'/cad/ga/README.md#rear-suspension-hardware':jigViews.includes(G.value)?'/cad/ga/README.md#rear-mount-study':armViews.includes(G.value)?'/cad/ga/README.md#trailing-arms':endViews.includes(G.value)?'/cad/ga/README.md#rear-bearing-carriers':kitViews.includes(G.value)?'/cad/ga/README.md#rear-alignment-hardware':corrected()?'/cad/ga/README.md#body-registration':spring||wheelTest()?'/cad/ga/README.md#rear-wheel-validation':tub?'/cad/ga/README.md#cabin-registration':datum?'/cad/ga/README.md#mounting-datums':rear?'/cad/ga/README.md#rear-transmission-mounts':mount?'/cad/ga/README.md#engine-support':air?'/cad/ga/README.md#air-cooling':bench?'/cad/ga/README.md#oil-cooler':'/cad/master/README.md');
  active=solo&&pick?[pick]:catalog.filter(o=>test(o)&&matches(o)&&!hidden.has(o));
  $('report').href=gh+'/issues/new?'+new URLSearchParams({
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
@@ -675,6 +691,11 @@ function change(){
  else if(G.value==='archfit')pose(.53,.34);
  else if(G.value==='arms')pose(2.75,.69);
  else if(G.value==='armleft')pose(-.4,.69);
+ else if(G.value==='sway')pose(-1.36,.88);
+ else if(G.value==='swaybar')pose(-pi/2,pi/2);
+ else if(G.value==='swayjoint')pose(1.04,.32);
+ else if(['swaylinks','swaysocket'].includes(G.value))pose(.64,.38);
+ else if(swayViews.includes(G.value))pose(-.57,-.52);
  else if(G.value==='shocknut')pose(-.92,.48);
  else if(['pinball','shockpin'].includes(G.value))pose(-.36,.29);
  else if(hardwareViews.includes(G.value))pose(-.34,.88);

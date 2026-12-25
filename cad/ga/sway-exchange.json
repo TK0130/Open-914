@@ -1,0 +1,15 @@
+{
+  "RearSway-SwayBar": {
+    "faces": 63,
+    "edges": [
+      141,
+      141
+    ],
+    "boundary_mm": 1.7094804655429027e-06,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.3294255622313358,
+    "centroid_delta_mm": 1.422629439480661e-06,
+    "volume_mm3": 343802.97651393746,
+    "adaptive_delta_mm3": 0.0024467965704388916
+  }
+}

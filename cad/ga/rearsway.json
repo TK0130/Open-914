@@ -1,0 +1,255 @@
+{
+  "SwayBar": [
+    "16 mm rear stabilizer with ball ends",
+    "P245-60",
+    "#455560",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Rear stabilizer"
+  ],
+  "SwayLinkR": [
+    "Rear drop link R",
+    "P245-62",
+    "#917643",
+    [
+      0.0,
+      65.0,
+      0.0
+    ],
+    "Sway links"
+  ],
+  "SwayTopR": [
+    "Articulated socket Top R",
+    "P246-02",
+    "#efe3b0",
+    [
+      0.0,
+      33.0,
+      0.0
+    ],
+    "Sway links"
+  ],
+  "SwayFootR": [
+    "Articulated socket Foot R",
+    "P246-02",
+    "#efe3b0",
+    [
+      0.0,
+      100.0,
+      0.0
+    ],
+    "Sway links"
+  ],
+  "SwayBlockR": [
+    "16 mm split mounting bush R",
+    "P246-04",
+    "#313839",
+    [
+      -0.0,
+      -0.0,
+      -18.0
+    ],
+    "Sway supports"
+  ],
+  "SwayBowR": [
+    "Formed mounting strap R",
+    "P246-06",
+    "#b89a5b",
+    [
+      -0.0,
+      -0.0,
+      -48.0
+    ],
+    "Sway supports"
+  ],
+  "SwayBaseR": [
+    "Early stepped mount with captive nut envelopes R",
+    "P246-15",
+    "#85959e",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "Sway supports"
+  ],
+  "SwayPatchR": [
+    "Early reinforcement plate R",
+    "P246-17",
+    "#a6afb3",
+    [
+      0.0,
+      0.0,
+      67.0
+    ],
+    "Sway supports"
+  ],
+  "SwayBolt1R": [
+    "M8 x 16 support screw 1 R",
+    "P246-09",
+    "#ceb674",
+    [
+      -0.0,
+      -0.0,
+      -93.0
+    ],
+    "Sway supports"
+  ],
+  "SwayLock1R": [
+    "B8 split ring 1 R",
+    "P246-13",
+    "#73684b",
+    [
+      -0.0,
+      -0.0,
+      -69.0
+    ],
+    "Sway supports"
+  ],
+  "SwayBolt2R": [
+    "M8 x 16 support screw 2 R",
+    "P246-09",
+    "#ceb674",
+    [
+      -0.0,
+      -0.0,
+      -93.0
+    ],
+    "Sway supports"
+  ],
+  "SwayLock2R": [
+    "B8 split ring 2 R",
+    "P246-13",
+    "#73684b",
+    [
+      -0.0,
+      -0.0,
+      -69.0
+    ],
+    "Sway supports"
+  ],
+  "SwayLinkL": [
+    "Rear drop link L",
+    "P245-62",
+    "#917643",
+    [
+      -0.0,
+      -65.0,
+      -0.0
+    ],
+    "Sway links"
+  ],
+  "SwayTopL": [
+    "Articulated socket Top L",
+    "P246-02",
+    "#efe3b0",
+    [
+      -0.0,
+      -33.0,
+      -0.0
+    ],
+    "Sway links"
+  ],
+  "SwayFootL": [
+    "Articulated socket Foot L",
+    "P246-02",
+    "#efe3b0",
+    [
+      -0.0,
+      -100.0,
+      -0.0
+    ],
+    "Sway links"
+  ],
+  "SwayBlockL": [
+    "16 mm split mounting bush L",
+    "P246-04",
+    "#313839",
+    [
+      -0.0,
+      -0.0,
+      -18.0
+    ],
+    "Sway supports"
+  ],
+  "SwayBowL": [
+    "Formed mounting strap L",
+    "P246-06",
+    "#b89a5b",
+    [
+      -0.0,
+      -0.0,
+      -48.0
+    ],
+    "Sway supports"
+  ],
+  "SwayBaseL": [
+    "Early stepped mount with captive nut envelopes L",
+    "P246-15",
+    "#85959e",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "Sway supports"
+  ],
+  "SwayPatchL": [
+    "Early reinforcement plate L",
+    "P246-17",
+    "#a6afb3",
+    [
+      0.0,
+      0.0,
+      67.0
+    ],
+    "Sway supports"
+  ],
+  "SwayBolt1L": [
+    "M8 x 16 support screw 1 L",
+    "P246-09",
+    "#ceb674",
+    [
+      -0.0,
+      -0.0,
+      -93.0
+    ],
+    "Sway supports"
+  ],
+  "SwayLock1L": [
+    "B8 split ring 1 L",
+    "P246-13",
+    "#73684b",
+    [
+      -0.0,
+      -0.0,
+      -69.0
+    ],
+    "Sway supports"
+  ],
+  "SwayBolt2L": [
+    "M8 x 16 support screw 2 L",
+    "P246-09",
+    "#ceb674",
+    [
+      -0.0,
+      -0.0,
+      -93.0
+    ],
+    "Sway supports"
+  ],
+  "SwayLock2L": [
+    "B8 split ring 2 L",
+    "P246-13",
+    "#73684b",
+    [
+      -0.0,
+      -0.0,
+      -69.0
+    ],
+    "Sway supports"
+  ]
+}

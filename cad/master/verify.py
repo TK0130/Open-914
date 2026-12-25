@@ -690,6 +690,45 @@ for a,i in zip(hardware_rows,hardware_ids):
     assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
     assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
 
+# Optional early rear stabilizer. Two existing shock pins are compared separately.
+sway=read(ga_folder/'rearsway.json')
+assert len(sway)==23 and features(ga_folder/'RearSway.FCStd')=={k:'Part::Feature' for k in sway}
+assert features(ga_folder/'SwayComparison.FCStd')=={k:'Part::Feature' for k in set(sway)|{'ShockPinR','ShockPinL'}}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'RearSway.step').read_bytes())==[b'RearSway']+[(k+'  '+v[0]).encode() for k,v in sway.items()]
+assert max(read(ga_folder/'rearsway-fit.json').values())<.001
+mass_row=read(ga_folder/'sway-exchange.json')['RearSway-SwayBar']
+assert mass_row['adaptive_delta_mm3']<.1 and mass_row['centroid_delta_mm']<.001 and mass_row['boundary_mm']<.001
+sway_check=read(ga_folder/'sway-check.json')
+assert sway_check['diameter']==16 and sway_check['ball_pitch']==846
+assert len({a[1] for a in sway.values()})==9
+for k in {a[1] for a in sway.values()}:
+    assert sum(a[1]==k for a in sway.values())==int(kit_pet[k]['qty'])
+    assert progress[k]['state']=='Study' and progress[k]['path']=='cad/ga/RearSway.step'
+sway_lines=(root/'viewer/rearsway.js').read_text(encoding='utf8').splitlines()
+sway_rows,sway_chunks=[json.loads(line.split('push(...')[1][:-2]) for line in sway_lines[:2]]
+assert len(sway_rows)==25 and len(sway_chunks)==23 and [r['key'] for r in sway_rows[:23]]==list(sway)
+for a,blob in zip(sway_rows,sway_chunks):
+    assert a['number']==kit_pet[a['row']]['number'] and not a['base'] and a['category']=='image reference CAD'
+    assert [a[k] for k in ('name','row','color','offset','group')]==sway[a['key']]
+    assert a['key'] in progress[a['row']]['note']
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+    assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+for side,n in [('R',1),('L',-1)]:
+    h=sway_check[side]
+    assert h['pocket_diameters']==[19.5]*2 and h['sphere_diameters']==[19]*2 and h['link_pitch']==90
+    assert h['gaps_mm']['Bar Top']==h['gaps_mm']['Pin Foot']==.25 and max(h['pin_overlap_mm3'].values())<.001
+    assert h['gaps_mm']['Patch Base']==1 and h['gaps_mm']['Bow Base']==h['gaps_mm']['Block Bow']==0
+    assert [a['x'] for a in h['screws']]==[-27,27]
+    for a in h['screws']:
+        native,step=a['native'],a['step']
+        assert a['reach']==16 and len(native)==len(step)>=8 and max(abs(i-j) for i,j in zip(native,step))<.002
+        assert all(abs(b-a-1.25)<.002 for a,b in zip(step[1:-2],step[2:-1]))
+    pin_row=next(a for a in sway_rows if a['key']=='SwayPin'+side)
+    assert pin_row['turnZ']==-n and pin_row['row']=='P246-03' and pin_row['number']==kit_pet['P246-03']['number']
+    x,y,z=h['lower_center']
+    assert pin_row['lo'][:2]==[x-13.5,y-(8 if n==1 else 146)] and abs(pin_row['lo'][2]-z+17)<.01
+
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')
 body_check=read(ga_folder/'body-fit.json')
@@ -1163,4 +1202,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)+len(hardware)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)+len(hardware)+len(sway_rows)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

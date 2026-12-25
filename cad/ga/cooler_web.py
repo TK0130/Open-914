@@ -78,6 +78,24 @@ def publish(title):
     if title=='rearhardware':
         script='catalog.push(...'+compact(rows)+');\nconst hardwareMeshes='+compact(chunks)+';\n'
         script+='chunks.push(...'+compact(indices)+'.map(i=>hardwareMeshes[i]));\n'
+    if title=='rearsway':
+        # Reuse the two shock pin meshes with a quarter turn about Z.
+        # Quantized coordinates are permuted before expanding the new bounds.
+        study=json.loads((here/'sway-check.json').read_text())
+        with (root/'viewer/rearhardware.js').open(encoding='utf8') as f:
+            pins=json.loads(f.readline().strip().removeprefix('catalog.push(...').removesuffix(');'))
+        for s,n in [('R',1),('L',-1)]:
+            old=next(p for p in pins if p['key']=='ShockPin'+s)
+            x,y,z=study[s]['lower_center']
+            l,b,h=old['lo']
+            dx,dy,dz=old['span']
+            lo=[x+n*(b-42*n)-(dy if n<0 else 0),
+                y-n*(l-91)-(dx if n>0 else 0),z+h]
+            rows.append(dict(old,key='SwayPin'+s,row='P246-03',group='Sway pin comparison',
+                name='Lower pin reference '+s,lo=lo,span=[dy,dx,dz],size=[round(v,1) for v in (dy,dx,dz)],
+                offset=[0,158*n,0],turnZ=-n))
+        script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
+        script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
     if title=='skins':
         pose=json.loads((here/'body-pose.json').read_text())
         probes=json.loads((here/'returns-joints.json').read_text())['sections']
@@ -116,3 +134,4 @@ if __name__=='__main__':
     publish('arms')
     publish('mounts')
     publish('rearhardware')
+    publish('rearsway')

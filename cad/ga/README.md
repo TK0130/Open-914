@@ -131,11 +131,41 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Rear services
+
+[Inspect all 47 solids](https://tk0130.github.io/Open-914/#servicelayout) · [Installed drivetrain and cabin](https://tk0130.github.io/Open-914/#servicedrive) · [FreeCAD](EngineServices.FCStd) · [STEP](EngineServices.step) · [861-part installation](ServiceDrive.FCStd)
+
+**Image reference CAD.** This is one static layout of the 1974 US GA car. The new front shift rod, slotted tunnel, pierced lower firewall and right engine shelf replace the previous solids in the browser car. The earlier [mount study](https://tk0130.github.io/Open-914/#supportdrive) and [original master](https://tk0130.github.io/Open-914/#baseline) remain available. The parts in the exchange file include three trial panels. Do not transfer these holes to a shell.
+
+### Side shift linkage
+
+[View from below](https://tk0130.github.io/Open-914/#shiftrod). [PET 701-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=273) separates the forward rod, joint, bushes, 12 × 45 mm dowel, rear rod, clamp head, cone screws and socket. The [loose assembly beside the carrier](https://forums.pelicanparts.com/uploads7/914%2BShift%2BLinkage1140904600.jpg) shows the fork and offset. The [2.0 bearing listing](https://www.thoro-tec.de/en/p/shift-rod-bearing-for-porsche-914) supports a 20 mm rod. The [friction ring](https://914rubber.com/transmission-friction-ring) sits in the firewall.
+
+In vehicle coordinates the new forward tube ends at X 1119 mm, ahead of the joint pin at X 1152. The rear tube runs through Y −142, Z 35 at the bar and the nylon cup surrounds the existing selector ball at (2107, −131, 141). The assumed bend radii, joint clocking, stepped guide length and socket wall need measurement. Check the boot seats, console guide, gear positions and swept clearance before using this route for exhaust design. The boots and cover remain outstanding.
+
+### Fuel pump
+
+[Inspect the pump](https://tk0130.github.io/Open-914/#rearflow) or [look under the shelf](https://tk0130.github.io/Open-914/#pumpfit). [PET 201-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=151) lists 311 906 091 D, two GA clamps and two rubber hangers. The clamps have no separate number in this entry. Compare the [three-port pump photo](https://www.fuelinjectionproducts.com/products/porsche-914-reman-fuel-pump-bosch-0580463009), [1970–74 hose diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_FuelPump_1970-74.jpg) and [1974 location discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/626006-missing-fuel-filter-1974-2-0-a.html).
+
+The 55 mm motor diameter is a trial scale from the [listed width](https://www.fvd.net/en/shop/fuel-pump-914-1970-74-311906091d~p239313). The advertised 190 mm product length is inconsistent with the photo proportions and was not imposed on the housing. The two shelf stud centres (X 1478 and 1520, Y 470), port order, strap pattern and connector clocking are estimates. The motor, head, electrical socket and three nipples share the pump assembly number. Check the stamped S/D/R marks on the pump before routing anything. The clamp screws, pressure plumbing, filter and return tee are outstanding.
+
+### Heating
+
+[Inspect both boxes](https://tk0130.github.io/Open-914/#flappers) and [follow the cable](https://tk0130.github.io/Open-914/#heating). The hose centre lines use the 260 mm left and 290 mm right lengths in [PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166). The [body connection](https://914rubber.com/high-temp-connecting-hose/) and [left](https://pmbperformance.com/products/left-heater-control-box-for-porsche-914-1970-76) and [right](https://pmbperformance.com/products/right-heater-control-box-for-porsche-914-1970-76) valve photographs informed the discharge collars, vent hats and external levers. Both 60 mm bore hoses have smooth walls and an assumed 56 mm bend radius. Their body ends are open. The valve inlets still need heat exchangers.
+
+[PET 701-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=276), the [lever photo](https://www.ebay.com/itm/183635474936) and [control cable](https://914rubber.com/1970-74-heater-lever-control-cable) inform the saddle, bent arm, red grip, twin wire runs and grommets. Both legs represent one wire pull. The attachment at the control pin is simplified. Measure lever pivot, sleeve exits, sheath stops and flap stroke before setting cable length.
+
+### Checks and reproduction
+
+The [internal checks](engineservices-fit.json) and [108 external comparisons](services-check.json) found no shared material above 0.001 mm³ among tested pairs. The latter screen compares new components with candidate neighbours from the registered car, late mounts and tunnel fuel lines. The three cut-only panel variants are checked internally and excluded from the external screen. Existing panel and whole-car conflicts remain separate. Model gaps are 18 mm at the carrier throat, 3.28 mm from the head to the console and 16.5 mm from the pump can to the longitudinal. The 0.12 mm running gaps at the guide and ball are design assumptions. None of these values establishes factory tolerances or clearance in motion.
+
+With the previous support and front-circuit studies and master meshes built, run [engine_services.py](engine_services.py) with FreeCAD Python. Run `python cad/fitments/exchange.py EngineServices` with OCP to reproduce the [adaptive STEP audit](services-exchange.json) on both valve shells and the tunnel. Run [services_check.py](services_check.py) then [services_assembly.py](services_assembly.py) with FreeCAD Python and publish `engineservices` with [cooler_web.py](cooler_web.py).
+
 ## Installed engine and gearbox supports
 
 [Complete car](https://tk0130.github.io/Open-914/#service) · [Both support stations](https://tk0130.github.io/Open-914/#powerfix) · [Engine bar and isolators](https://tk0130.github.io/Open-914/#enginebar) · [Bare bar](https://tk0130.github.io/Open-914/#barsolo) · [Transmission hangers](https://tk0130.github.io/Open-914/#gearfix) · [Right insert](https://tk0130.github.io/Open-914/#gearinsert) · [Drivetrain underside](https://tk0130.github.io/Open-914/#supportdrive)
 
-**Image reference CAD.** The default browser car uses the [registered cabin](#cabin-registration) and late mounts. This view has 1,515 occurrences. The [817-part native assembly](SupportDrive.FCStd) includes the cabin and drivetrain portion. For the 73-part support set alone use [PowerSupports.FCStd](PowerSupports.FCStd) or [PowerSupports.step](PowerSupports.step). The [earlier master](https://tk0130.github.io/Open-914/#baseline) and its exchange files retain their original placement.
+**Image reference CAD.** The default browser car uses the [registered cabin](#cabin-registration) and late mounts. The [817-part native assembly](SupportDrive.FCStd) includes the cabin and drivetrain portion. For the 73-part support set alone use [PowerSupports.FCStd](PowerSupports.FCStd) or [PowerSupports.step](PowerSupports.step). The [earlier master](https://tk0130.github.io/Open-914/#baseline) and its exchange files retain their original placement.
 
 | Component | Basis and modeling decisions |
 |---|---|

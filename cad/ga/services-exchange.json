@@ -1,0 +1,44 @@
+{
+  "EngineServices-HeatBoxL": {
+    "faces": 24,
+    "edges": [
+      68,
+      68
+    ],
+    "boundary_mm": 2.901702867819677e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.0744979742958094,
+    "centroid_delta_mm": 0.00015143413194474716,
+    "original_centroid_delta_mm": 4.683293290892761e-05,
+    "volume_mm3": 39258.822065604196,
+    "adaptive_delta_mm3": 3.608082624850795e-05
+  },
+  "EngineServices-HeatBoxR": {
+    "faces": 24,
+    "edges": [
+      68,
+      68
+    ],
+    "boundary_mm": 2.8891452193150877e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.07449797846493311,
+    "centroid_delta_mm": 0.00015143411642086195,
+    "original_centroid_delta_mm": 4.683293172586208e-05,
+    "volume_mm3": 39258.82206560383,
+    "adaptive_delta_mm3": 3.6083278246223927e-05
+  },
+  "EngineServices-HeatTunnel": {
+    "faces": 125,
+    "edges": [
+      373,
+      373
+    ],
+    "boundary_mm": 4.309647036109828e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 92.97385776264127,
+    "centroid_delta_mm": 6.642573181196284e-08,
+    "original_centroid_delta_mm": 0.08925484529480006,
+    "volume_mm3": 530381.1719202409,
+    "adaptive_delta_mm3": 7.81023409217596e-05
+  }
+}

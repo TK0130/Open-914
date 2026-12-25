@@ -1,0 +1,519 @@
+{
+  "LinkRing": [
+    "Snap-in firewall guide, 20 mm rod",
+    "P274-63",
+    "#e1d8b9",
+    [
+      -60.0,
+      -0.0,
+      -0.0
+    ],
+    "Side shift linkage"
+  ],
+  "LinkTube": [
+    "Forward tunnel rod, shortened rear station",
+    "P274-52",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -85.0
+    ],
+    "Side shift linkage"
+  ],
+  "LinkKnuckle": [
+    "Coupling spigot and transverse eye",
+    "P274-53",
+    "#a2a9aa",
+    [
+      -0.0,
+      -62.0,
+      -0.0
+    ],
+    "Side shift linkage"
+  ],
+  "LinkPin": [
+    "Cross pin 12 x 45",
+    "P274-56",
+    "#c3caca",
+    [
+      0.0,
+      93.0,
+      0.0
+    ],
+    "Side shift linkage"
+  ],
+  "LinkBushL": [
+    "Flanged coupler bushing L",
+    "P274-54",
+    "#e1d8b9",
+    [
+      -0.0,
+      -62.0,
+      -0.0
+    ],
+    "Side shift linkage"
+  ],
+  "LinkBushR": [
+    "Flanged coupler bushing R",
+    "P274-54",
+    "#e1d8b9",
+    [
+      0.0,
+      62.0,
+      0.0
+    ],
+    "Side shift linkage"
+  ],
+  "LinkRod": [
+    "Bent rear rod with fork through carrier",
+    "P274-58",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -136.0
+    ],
+    "Side shift linkage"
+  ],
+  "LinkCup": [
+    "Nylon selector ball socket",
+    "P274-61",
+    "#e1d8b9",
+    [
+      0.0,
+      75.0,
+      0.0
+    ],
+    "Side shift linkage"
+  ],
+  "LinkHead": [
+    "Side selector clamp and socket arm",
+    "P274-59",
+    "#928e83",
+    [
+      -0.0,
+      -82.0,
+      -0.0
+    ],
+    "Side shift linkage"
+  ],
+  "LinkScrewFront": [
+    "Cone point screw Front",
+    "P274-60",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      56.0
+    ],
+    "Side shift linkage"
+  ],
+  "LinkScrewRear": [
+    "Cone point screw Rear",
+    "P274-60",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -56.0
+    ],
+    "Side shift linkage"
+  ],
+  "PumpCan": [
+    "Electric pump motor and rolled end cap",
+    "P153-13",
+    "#a89776",
+    [
+      88.0,
+      0.0,
+      0.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpPortS": [
+    "Suction nipple S",
+    "P153-13",
+    "#c49a5d",
+    [
+      -65.0,
+      0.0,
+      38.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpPortD": [
+    "Delivery nipple D",
+    "P153-13",
+    "#c49a5d",
+    [
+      -65.0,
+      0.0,
+      0.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpPortR": [
+    "Return nipple R",
+    "P153-13",
+    "#c49a5d",
+    [
+      -65.0,
+      0.0,
+      -38.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpHead": [
+    "Pump head and bypass cap",
+    "P153-13",
+    "#928e83",
+    [
+      -36.0,
+      -0.0,
+      -0.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpPlug": [
+    "Recessed two-blade feedthrough",
+    "P153-13",
+    "#343a3c",
+    [
+      0.0,
+      0.0,
+      50.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpBand1": [
+    "Split GA pump strap 1",
+    "P154-32",
+    "#666b6c",
+    [
+      -72.0,
+      -0.0,
+      -0.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpBuffer1": [
+    "Rubber hanger with M6 studs 1",
+    "P154-37",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpNut1": [
+    "Lower hanger hex nut M6 1",
+    "P154-38",
+    "#c3caca",
+    [
+      -0.0,
+      -0.0,
+      -48.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpTopNut1": [
+    "Upper hanger hex nut M6 1",
+    "P154-58",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      93.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpLock1": [
+    "Hanger spring ring B6 1",
+    "P154-52",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      80.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpBand2": [
+    "Split GA pump strap 2",
+    "P154-32",
+    "#666b6c",
+    [
+      72.0,
+      0.0,
+      0.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpBuffer2": [
+    "Rubber hanger with M6 studs 2",
+    "P154-37",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpNut2": [
+    "Lower hanger hex nut M6 2",
+    "P154-38",
+    "#c3caca",
+    [
+      -0.0,
+      -0.0,
+      -48.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpTopNut2": [
+    "Upper hanger hex nut M6 2",
+    "P154-58",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      93.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpLock2": [
+    "Hanger spring ring B6 2",
+    "P154-52",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      80.0
+    ],
+    "Rear fuel pump"
+  ],
+  "PumpShelf": [
+    "RH engine shelf with trial pump holes",
+    "P294-11",
+    "#89a5b1",
+    [
+      0.0,
+      0.0,
+      105.0
+    ],
+    "Service apertures"
+  ],
+  "HeatBase": [
+    "Heater control saddle",
+    "P278-49",
+    "#666b6c",
+    [
+      -0.0,
+      -64.0,
+      -0.0
+    ],
+    "Heater controls"
+  ],
+  "HeatLever": [
+    "Bent heater lever with pivot and pull pin",
+    "P278-49",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      58.0
+    ],
+    "Heater controls"
+  ],
+  "HeatGrip": [
+    "Red heater grip",
+    "P278-56",
+    "#b82c21",
+    [
+      0.0,
+      0.0,
+      105.0
+    ],
+    "Heater controls"
+  ],
+  "HeatDuctL": [
+    "260 mm heater duct L",
+    "P168-61",
+    "#93624a",
+    [
+      -0.0,
+      -86.0,
+      -0.0
+    ],
+    "Heater valves and ducts"
+  ],
+  "HeatBoxL": [
+    "Flapper housing with relief outlet L",
+    "P167-50",
+    "#343a3c",
+    [
+      68.0,
+      0.0,
+      0.0
+    ],
+    "Heater valves and ducts"
+  ],
+  "HeatCapL": [
+    "Raised vent cap L",
+    "P167-50",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      83.0
+    ],
+    "Heater valves and ducts"
+  ],
+  "HeatVaneL": [
+    "Butterfly spindle and outer lever L",
+    "P167-50",
+    "#666b6c",
+    [
+      0.0,
+      77.0,
+      0.0
+    ],
+    "Heater valves and ducts"
+  ],
+  "HeatPinL": [
+    "Wire clamp barrel L",
+    "P279-30",
+    "#c49a5d",
+    [
+      0.0,
+      91.0,
+      0.0
+    ],
+    "Heater controls"
+  ],
+  "HeatSealL": [
+    "Heater cable grommet L",
+    "P279-29",
+    "#25282c",
+    [
+      65.0,
+      0.0,
+      0.0
+    ],
+    "Heater controls"
+  ],
+  "HeatWireL": [
+    "Heater control wire L",
+    "P279-21",
+    "#c3caca",
+    [
+      0.0,
+      -44.0,
+      -61.0
+    ],
+    "Heater controls"
+  ],
+  "HeatDuctR": [
+    "290 mm heater duct R",
+    "P169-07",
+    "#93624a",
+    [
+      0.0,
+      86.0,
+      0.0
+    ],
+    "Heater valves and ducts"
+  ],
+  "HeatBoxR": [
+    "Flapper housing with relief outlet R",
+    "P167-51",
+    "#343a3c",
+    [
+      68.0,
+      0.0,
+      0.0
+    ],
+    "Heater valves and ducts"
+  ],
+  "HeatCapR": [
+    "Raised vent cap R",
+    "P167-51",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      83.0
+    ],
+    "Heater valves and ducts"
+  ],
+  "HeatVaneR": [
+    "Butterfly spindle and outer lever R",
+    "P167-51",
+    "#666b6c",
+    [
+      -0.0,
+      -77.0,
+      -0.0
+    ],
+    "Heater valves and ducts"
+  ],
+  "HeatPinR": [
+    "Wire clamp barrel R",
+    "P279-30",
+    "#c49a5d",
+    [
+      -0.0,
+      -91.0,
+      -0.0
+    ],
+    "Heater controls"
+  ],
+  "HeatSealR": [
+    "Heater cable grommet R",
+    "P279-29",
+    "#25282c",
+    [
+      65.0,
+      0.0,
+      0.0
+    ],
+    "Heater controls"
+  ],
+  "HeatWireR": [
+    "Heater control wire R",
+    "P279-21",
+    "#c3caca",
+    [
+      0.0,
+      44.0,
+      -61.0
+    ],
+    "Heater controls"
+  ],
+  "HeatWall": [
+    "Firewall with fuel and heater cable apertures",
+    "P297-53",
+    "#89a5b1",
+    [
+      130.0,
+      0.0,
+      0.0
+    ],
+    "Service apertures"
+  ],
+  "HeatTunnel": [
+    "Center tunnel with heater lever slot",
+    "P291-14",
+    "#546e78",
+    [
+      -0.0,
+      -0.0,
+      -125.0
+    ],
+    "Service apertures"
+  ]
+}

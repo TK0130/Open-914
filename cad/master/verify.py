@@ -732,8 +732,8 @@ for side,n in [('R',1),('L',-1)]:
 # Front seal runs and damper detail are separate from the installed master.
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
-study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13}
+study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -756,7 +756,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -1062,6 +1062,20 @@ assert len(installed)==817 and installed==(set(read(ga_folder/'tub-assembly.json
 assert set(supports['assembly'])<=installed and not set(supports['omitted'])&installed
 published=json.loads((root/'viewer/supportdetails.js').read_text().split('const supportSet=')[1].split(';')[0])
 assert published=={k:supports[k] for k in published} and len(published)==3
+
+rear_services=read(ga_folder/'engineservices.json')
+connections=read(ga_folder/'services-check.json')
+assert len(connections['tested_mm3'])>=100 and max(connections['tested_mm3'].values())<.001
+assert min(connections['gap_mm'].values())>0
+assert connections['gap_mm']['LinkRod SupportBar']==18
+assert set(connections['omitted'])=={'R10R','TubC03','TubC05','SelectorRod'}
+new_drive={k for k,v in features(ga_folder/'ServiceDrive.FCStd').items() if v=='Part::Feature'}
+assert len(new_drive)==861 and new_drive==(installed-set(connections['omitted']))|set(rear_services)
+assert all(rear_services['HeatDuct'+h][0].startswith(n) for h,n in [('L','260 mm'),('R','290 mm')])
+exchange_services=read(ga_folder/'services-exchange.json')
+assert set(exchange_services)=={'EngineServices-'+k for k in ['HeatTunnel','HeatBoxL','HeatBoxR']}
+for r in exchange_services.values():
+    assert r['adaptive_delta_mm3']<.1 and r['centroid_delta_mm']<.001 and r['boundary_mm']<.001
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

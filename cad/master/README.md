@@ -4,7 +4,11 @@
 
 [![Assembled car with transparent glass and installed road wheels](review.png)](https://tk0130.github.io/Open-914/)
 
-The browser opens with the [late supports](../ga/README.md#installed-engine-and-gearbox-supports). Its FreeCAD link opens the 817-part cabin and drivetrain subset, and its STEP link opens the 73-piece mounting set. The original master downloads above correspond to the **Original master assembly** view.
+The browser opens with the [rear services](../ga/README.md#rear-services) and late supports. Its FreeCAD link opens the [861-part cabin and drivetrain subset](../ga/ServiceDrive.FCStd). The STEP link opens the [47 rear service solids](../ga/EngineServices.step). The original master downloads above correspond to the **Original master assembly** view.
+
+### Explode one assembly
+
+Choose a scope next to **Explode**. Drag the slider to separate just that assembly or part group. Switching the scope transfers the same amount of separation to the new group. Choose **Entire vehicle** to move everything or **Reassemble** to restore all positions. The list adapts to visible parts. Motion views keep their own sliders. Exploded positions are illustrations and do not describe removal paths.
 
 ### Inspect a part
 
@@ -16,7 +20,7 @@ Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surfa
 
 | View | Contents |
 | --- | --- |
-| [Complete car](https://tk0130.github.io/Open-914/#service) | 1,515 occurrences with the registered cabin and revised engine and gearbox mounts |
+| [Complete car](https://tk0130.github.io/Open-914/#service) | 1,558 occurrences with the revised cabin, late supports and rear services |
 | [Original master](https://tk0130.github.io/Open-914/#baseline) | 1,389 active solid occurrences |
 | [Front wheel and hub](https://tk0130.github.io/Open-914/#wheel) | One wheel, front disc, caliper, splash plate and bearings. See [all four corners](https://tk0130.github.io/Open-914/#running). |
 | [GA 2.0 engine](https://tk0130.github.io/Open-914/#engine) | [Crankcase](https://tk0130.github.io/Open-914/#gacase), [rotating assembly](https://tk0130.github.io/Open-914/#crank), [single piston](https://tk0130.github.io/Open-914/#piston), [right bank](https://tk0130.github.io/Open-914/#gabank), [head](https://tk0130.github.io/Open-914/#gahead), [flywheel](https://tk0130.github.io/Open-914/#flywheel) and [powertrain](https://tk0130.github.io/Open-914/#powertrain). Move **Crank** in the piston and crank views. See [design evidence](../ga/README.md) for limitations. |

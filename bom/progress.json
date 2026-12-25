@@ -1082,7 +1082,7 @@
   "P274-52": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "SelectorRod. Forward selector tube in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "SelectorRod. Forward selector tube in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. Alternate in cad/ga/EngineServices.step. LinkTube. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
   },
   "P277-07": {
     "state": "Study",
@@ -1172,7 +1172,7 @@
   "P291-14": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "ClutchTube / ThrottleTube / TubeSupport1 / TubeSupport2 / TubeSupport3 / C03 / ShiftDoubler. Clutch cable conduit in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. TubC03 / TubClutchTube / TubThrottleTube in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. TubeSupport3 repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
+    "note": "ClutchTube / ThrottleTube / TubeSupport1 / TubeSupport2 / TubeSupport3 / C03 / ShiftDoubler. Clutch cable conduit in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. TubC03 / TubClutchTube / TubThrottleTube in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. TubeSupport3 repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json. Alternate in cad/ga/EngineServices.step. HeatTunnel. Image reference CAD. Trial openings for rear services. Do not drill from this layout."
   },
   "P329-19": {
     "state": "Study",
@@ -2042,7 +2042,7 @@
   "P297-53": {
     "state": "Study",
     "path": "cad/center.step",
-    "note": "MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial. RegWall. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC05 in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. PortRear in cad/ga/FrontCircuits.step adds trial fuel ports. Verify on a shell."
+    "note": "MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial. RegWall. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC05 in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. PortRear in cad/ga/FrontCircuits.step adds trial fuel ports. Verify on a shell. Alternate in cad/ga/EngineServices.step. HeatWall. Image reference CAD. Trial openings for rear services. Do not drill from this layout."
   },
   "P132-06": {
     "state": "Study",
@@ -2177,7 +2177,7 @@
   "P294-11": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06R in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR06R in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
+    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06R in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR06R in cad/ga/Mounts.step for static comparison only. Factory gauge pending. Alternate in cad/ga/EngineServices.step. PumpShelf. Image reference CAD. Trial openings for rear services. Do not drill from this layout."
   },
   "P297-45": {
     "state": "Study",
@@ -2988,5 +2988,120 @@
     "state": "Study",
     "path": "cad/ga/FrontCircuits.step",
     "note": "SleeveFeed. Photo-based rear firewall sleeve for 10 mm feed. GA trial only. Verify hole, barrel, flange and application."
+  },
+  "P274-63": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkRing. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-53": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkKnuckle. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-56": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkPin. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-54": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkBushL, LinkBushR. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-58": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkRod. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-61": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkCup. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-59": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkHead. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-60": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkScrewFront, LinkScrewRear. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P153-13": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpCan, PumpPortS, PumpPortD, PumpPortR, PumpHead, PumpPlug. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P154-32": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpBand1, PumpBand2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P154-37": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpBuffer1, PumpBuffer2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P154-38": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpNut1, PumpNut2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P154-58": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpTopNut1, PumpTopNut2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P154-52": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpLock1, PumpLock2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P278-49": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatBase, HeatLever. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length."
+  },
+  "P278-56": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatGrip. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length."
+  },
+  "P168-61": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatDuctL. Image reference CAD. Check neck axes, flap travel and connections to the body."
+  },
+  "P167-50": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatBoxL, HeatCapL, HeatVaneL. Image reference CAD. Check neck axes, flap travel and connections to the body."
+  },
+  "P279-30": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatPinL, HeatPinR. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length."
+  },
+  "P279-29": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatSealL, HeatSealR. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length."
+  },
+  "P279-21": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatWireL, HeatWireR. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length."
+  },
+  "P169-07": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatDuctR. Image reference CAD. Check neck axes, flap travel and connections to the body."
+  },
+  "P167-51": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatBoxR, HeatCapR, HeatVaneR. Image reference CAD. Check neck axes, flap travel and connections to the body."
   }
 }

@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('2','6','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':29}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -756,7 +756,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit'):
+            if title in ('LampMount','SpareFit','FrontCircuits'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -1000,6 +1000,40 @@ for key,v in wipe_solid.items():
     assert v['crank_deg']==wipe_gaps[key]['crank_deg'] and v['common_mm3']<.001
     assert v['gap_mm']>0 and abs(v['gap_mm']-wipe_gaps[key]['mm'])<.15
 assert json.loads((root/'viewer/cowlservices.js').read_text().split('const wiperMotion=')[1].split(';')[0])==wipe
+
+blades=read(ga_folder/'wipersweep.json')
+routes=read(ga_folder/'frontcircuits.json')
+circuits=read(ga_folder/'circuits-check.json')
+assert len(set(v[1] for v in [*blades.values(),*routes.values()]))==23
+assert set(features(ga_folder/'CircuitFit.FCStd'))==set(circuits['references'])|set(blades)|set(routes)
+assert 'TubC05' not in circuits['references'] and 'PortRear' in routes
+assert set(circuits['original_wall_mm3'])=={'TunnelFeed TubC05','TunnelReturn TubC05'}
+assert min(circuits['original_wall_mm3'].values())>0
+assert len(circuits['tested_mm3'])>=129 and max(circuits['tested_mm3'].values())<.001
+assert len(circuits['contacts_mm2'])==14 and min(circuits['contacts_mm2'].values())>0
+assert len(circuits['gap_mm'])>=19 and min(circuits['gap_mm'].values())>0
+for k in ['TunnelFeed','TunnelReturn']:
+    assert circuits['gap_mm'][k+' PortRear']==4
+sweep=read(ga_folder/'blade-motion.json')
+assert set(sweep['moving'])==set(blades) and set(sweep['plane'])=={'SweepLipL','SweepLipR'}
+assert set(sweep['routes'])=={k for k in routes if k.startswith(('Flap','Rain','Jet'))}
+assert [p['angle'] for p in sweep['poses']]==[p['angle'] for p in wipe['poses']]
+for p in sweep['poses']:
+    assert not p['mesh_contacts']
+    for g in sweep['moving'].values():
+        a=p[g]
+        assert len(a)==12
+        for i in range(3):
+            for j in range(3):
+                assert abs(sum(a[3*i+k]*a[3*j+k] for k in range(3))-int(i==j))<1e-8
+        if p['angle'] in (0,360):
+            assert max(abs(x-y) for x,y in zip(a,[1,0,0,0,1,0,0,0,1,0,0,0]))<1e-7
+blade_gaps=read(ga_folder/'blade-gaps.json')
+assert all(v['mm']>0 and v['crank_deg'] in range(0,361,5) for v in blade_gaps.values())
+for hand in 'LR':
+    assert .35<blade_gaps['SweepLip'+hand+' G01']['mm']<.45
+    assert blade_gaps['WipeLever'+hand+' FlapDuct'+hand]['mm']>10
+assert json.loads((root/'viewer/wipersweep.js').read_text().split('const bladeMotion=')[1].split(';')[0])==sweep
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

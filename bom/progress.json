@@ -2042,7 +2042,7 @@
   "P297-53": {
     "state": "Study",
     "path": "cad/center.step",
-    "note": "MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial. RegWall. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC05 in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey."
+    "note": "MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial. RegWall. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC05 in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. PortRear in cad/ga/FrontCircuits.step adds trial fuel ports. Verify on a shell."
   },
   "P132-06": {
     "state": "Study",
@@ -2868,5 +2868,115 @@
     "state": "Study",
     "path": "cad/ga/CowlServices.step",
     "note": "PipeStrainer. Feed strainer and seating sleeve. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-18": {
+    "state": "Study",
+    "path": "cad/ga/WiperSweep.step",
+    "note": "SweepHeadL, SweepArmL. Driver arm and pivot head. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P435-48": {
+    "state": "Study",
+    "path": "cad/ga/WiperSweep.step",
+    "note": "SweepLockL, SweepLockR. Split washers. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P436-03": {
+    "state": "Study",
+    "path": "cad/ga/WiperSweep.step",
+    "note": "SweepNutL, SweepNutR. Cap nuts. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P435-40": {
+    "state": "Study",
+    "path": "cad/ga/WiperSweep.step",
+    "note": "SweepLipL, SweepBridgeL, SweepLipR, SweepBridgeR. Two 340 mm blade assemblies. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P435-29": {
+    "state": "Study",
+    "path": "cad/ga/WiperSweep.step",
+    "note": "SweepHeadR, SweepArmR. Passenger arm and pivot head. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-58": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "FlapCaseL, FlapVaneL, FlapLeverL, FlapTabL. Left control box with flap and cable bracket. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-57": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "FlapDuctL, FlapDuctR. Blower to control box ducts. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-59": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "FlapCaseR, FlapVaneR, FlapLeverR, FlapTabR. Right control box with flap and cable bracket. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-20": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "RainShort. 75 mm cut length (P376-19). US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-22": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "RainTee. Three-way drain junction. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-21": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "RainCross. Left drain and cross hose. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-25": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "RainTail. 400 mm cut length (P376-24). US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-19": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetValve. Late three-way valve, external housing and drillings only. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-14": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetTipL, JetTipR. Black nozzles from 47429 02454. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-28": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetBranchL, JetBranchR, JetSwitch, JetSupply. Delivery and return branches up to the column. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-29": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetUnion. Bottle outlet ferrule. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-23": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetAir. Pressure cap line. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-25": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetSpare. Pressure hose toward spare wheel. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P152-04": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "LoopFeed. 390 mm feed cut from 9 x 15 stock (P152-02). US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P152-15": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "TunnelFeed. Feed pipe through center tunnel. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P152-10": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "LoopReturn. 440 mm return cut from 7 x 12 stock (P152-06). US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P152-24": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "TunnelReturn. Return pipe through center tunnel. US 1974 image and catalog study. Confirm dimensions and fit on the car."
   }
 }

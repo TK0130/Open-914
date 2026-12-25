@@ -1,0 +1,321 @@
+{
+  "FlapCaseL": [
+    "Distribution box with divided outlet L",
+    "P376-58",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      54.0
+    ],
+    "Fresh air distribution"
+  ],
+  "FlapVaneL": [
+    "Butterfly and spindle L",
+    "P376-58",
+    "#44494c",
+    [
+      57.0,
+      0.0,
+      0.0
+    ],
+    "Fresh air distribution"
+  ],
+  "FlapLeverL": [
+    "Cable lever L",
+    "P376-58",
+    "#b39c65",
+    [
+      -54.0,
+      -0.0,
+      -0.0
+    ],
+    "Fresh air distribution"
+  ],
+  "FlapTabL": [
+    "Folded mounting ear L",
+    "P376-58",
+    "#b39c65",
+    [
+      -42.0,
+      0.0,
+      58.0
+    ],
+    "Fresh air distribution"
+  ],
+  "FlapDuctL": [
+    "Flexible blower connector L",
+    "P376-57",
+    "#44494c",
+    [
+      -0.0,
+      -0.0,
+      -62.0
+    ],
+    "Fresh air distribution"
+  ],
+  "FlapCaseR": [
+    "Distribution box with divided outlet R",
+    "P376-59",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      54.0
+    ],
+    "Fresh air distribution"
+  ],
+  "FlapVaneR": [
+    "Butterfly and spindle R",
+    "P376-59",
+    "#44494c",
+    [
+      57.0,
+      0.0,
+      0.0
+    ],
+    "Fresh air distribution"
+  ],
+  "FlapLeverR": [
+    "Cable lever R",
+    "P376-59",
+    "#b39c65",
+    [
+      -54.0,
+      -0.0,
+      -0.0
+    ],
+    "Fresh air distribution"
+  ],
+  "FlapTabR": [
+    "Folded mounting ear R",
+    "P376-59",
+    "#b39c65",
+    [
+      -42.0,
+      0.0,
+      58.0
+    ],
+    "Fresh air distribution"
+  ],
+  "FlapDuctR": [
+    "Flexible blower connector R",
+    "P376-57",
+    "#44494c",
+    [
+      -0.0,
+      -0.0,
+      -62.0
+    ],
+    "Fresh air distribution"
+  ],
+  "RainShort": [
+    "75 mm drain to tee",
+    "P376-20",
+    "#44494c",
+    [
+      0.0,
+      33.0,
+      0.0
+    ],
+    "Plenum drains"
+  ],
+  "RainTee": [
+    "Three-way drain junction",
+    "P376-22",
+    "#b2aa88",
+    [
+      0.0,
+      50.0,
+      0.0
+    ],
+    "Plenum drains"
+  ],
+  "RainCross": [
+    "Left drain and cross hose",
+    "P376-21",
+    "#44494c",
+    [
+      -0.0,
+      -40.0,
+      -0.0
+    ],
+    "Plenum drains"
+  ],
+  "RainTail": [
+    "400 mm lower drain",
+    "P376-25",
+    "#44494c",
+    [
+      -0.0,
+      -0.0,
+      -77.0
+    ],
+    "Plenum drains"
+  ],
+  "JetValve": [
+    "Three-way check valve body",
+    "P440-19",
+    "#b2aa88",
+    [
+      -0.0,
+      -35.0,
+      -0.0
+    ],
+    "Washer system"
+  ],
+  "JetTipL": [
+    "Black spray nozzle L",
+    "P440-14",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      64.0
+    ],
+    "Washer system"
+  ],
+  "JetBranchL": [
+    "Washer branch L",
+    "P440-28",
+    "#83a8b6",
+    [
+      0.0,
+      0.0,
+      38.0
+    ],
+    "Washer system"
+  ],
+  "JetTipR": [
+    "Black spray nozzle R",
+    "P440-14",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      64.0
+    ],
+    "Washer system"
+  ],
+  "JetBranchR": [
+    "Washer branch R",
+    "P440-28",
+    "#83a8b6",
+    [
+      0.0,
+      0.0,
+      38.0
+    ],
+    "Washer system"
+  ],
+  "JetSwitch": [
+    "Return from column valve",
+    "P440-28",
+    "#83a8b6",
+    [
+      0.0,
+      0.0,
+      38.0
+    ],
+    "Washer system"
+  ],
+  "JetUnion": [
+    "Bottle outlet ferrule",
+    "P440-29",
+    "#a2a8aa",
+    [
+      -0.0,
+      -0.0,
+      -38.0
+    ],
+    "Washer system"
+  ],
+  "JetSupply": [
+    "Bottle to column valve",
+    "P440-28",
+    "#83a8b6",
+    [
+      0.0,
+      0.0,
+      38.0
+    ],
+    "Washer system"
+  ],
+  "JetAir": [
+    "Pressure cap line",
+    "P440-23",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      38.0
+    ],
+    "Washer system"
+  ],
+  "JetSpare": [
+    "Pressure hose toward spare wheel",
+    "P440-25",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      38.0
+    ],
+    "Washer system"
+  ],
+  "LoopFeed": [
+    "390 mm feed service hose",
+    "P152-04",
+    "#44494c",
+    [
+      -0.0,
+      -0.0,
+      -70.0
+    ],
+    "Tunnel fuel lines"
+  ],
+  "TunnelFeed": [
+    "Feed pipe through center tunnel",
+    "P152-15",
+    "#b2aa88",
+    [
+      -0.0,
+      -60.0,
+      -0.0
+    ],
+    "Tunnel fuel lines"
+  ],
+  "LoopReturn": [
+    "440 mm return service hose",
+    "P152-10",
+    "#44494c",
+    [
+      -0.0,
+      -0.0,
+      -70.0
+    ],
+    "Tunnel fuel lines"
+  ],
+  "TunnelReturn": [
+    "Return pipe through center tunnel",
+    "P152-24",
+    "#b2aa88",
+    [
+      0.0,
+      60.0,
+      0.0
+    ],
+    "Tunnel fuel lines"
+  ],
+  "PortRear": [
+    "Rear firewall with trial fuel passages",
+    "P297-53",
+    "#89a5b1",
+    [
+      150.0,
+      0.0,
+      0.0
+    ],
+    "Tunnel apertures"
+  ]
+}

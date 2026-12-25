@@ -732,7 +732,8 @@ for side,n in [('R',1),('L',-1)]:
 # Front seal runs and damper detail are separate from the installed master.
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15}
+study_pet={**trim_pet,**{r['id']:r for f in ('6','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -743,8 +744,8 @@ for title,count in study_counts.items():
     objects,chunks=[json.loads(line.split('push(...')[1][:-2]) for line in (root/'viewer'/(tag+'.js')).read_text().splitlines()[:2]]
     assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
     for a,blob in zip(objects,chunks):
-        supplement=title=='FrontBay' and a['row']=='S24'
-        assert a['number']==('' if supplement else (kit_pet if title=='Boge' else trim_pet)[a['row']]['number'])
+        supplement=title in ('FrontBay','SpareFit') and a['row']=='S24'
+        assert a['number']==('' if supplement else (kit_pet if title=='Boge' else study_pet)[a['row']]['number'])
         assert not a['base'] and a['category']=='image reference CAD'
         assert [a[k] for k in ('name','row','color','offset','group')]==detail[a['key']]
         if supplement:
@@ -755,6 +756,9 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
+            if title in ('LampMount','SpareFit'):
+                alternate=record['path']!='cad/ga/'+title+'.step'
+                if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
         raw=zlib.decompress(base64.b64decode(blob,validate=True))
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
@@ -890,6 +894,50 @@ bay_refs={'F04','TroughNose'}|{k+s for s in 'LR' for k in ['TroughStep','TroughS
 bay_refs.update(f'L{i:02}{s}' for i in range(1,14) for s in 'LR')
 assert set(features(ga_folder/'FrontBayFit.FCStd'))==set(bay)|set(nose)|bay_refs
 assert (ga_folder/'frontbay-sections.png').is_file()
+
+# Two late 914 lamp pivots per side, backed by 905-00 items 8 to 11.
+lights=read(ga_folder/'lampmount.json')
+light_fit=read(ga_folder/'lamp-contact.json')
+travel=read(ga_folder/'lamp-motion.json')
+assert len(features(ga_folder/'LampFit.FCStd'))==71
+assert set(lights)<=set(features(ga_folder/'LampFit.FCStd'))
+for row,n in [('P444-40',2),('P444-42',2),('P444-44',10),('P444-48',10)]:
+    assert sum(item[1]==row for item in lights.values())==n==int(study_pet[row]['qty'])
+assert all(study_pet[row]['number']=='' for row in ['P444-34','P444-38'])
+assert len(light_fit['contacts_mm2'])==8 and min(light_fit['contacts_mm2'].values())>625
+for key,n in [('closed_mm3',250),('raised_mm3',80)]:
+    assert len(light_fit[key])>=n and max(light_fit[key].values())<.001
+assert len(travel['poses'])==31 and len(travel['moving'])==20
+assert travel['poses'][0]['angle']==0 and travel['poses'][-1]['angle']==60
+assert all(a['angle']<b['angle'] for a,b in zip(travel['poses'],travel['poses'][1:]))
+assert not any(p['mesh_contacts'] for p in travel['poses'])
+assert {'LiftNose','LiftWellL','LiftWellR','F05L','F05R','BrowL','BrowR'}<=set(travel['fixed'])
+import math
+def pivot_transform(x,z,params):
+    a,dx,dz=params
+    c,s=math.cos(math.radians(a)),math.sin(math.radians(a))
+    return c*x+s*z+dx,-s*x+c*z+dz
+px,_,pz=travel['axis']
+mx,_,mz=travel['motor_axis']
+cx,cz=px-65,pz-42
+f=travel['throw_mm']/math.hypot(cx-mx,cz-mz)
+bx,bz=mx-(cx-mx)*f,mz-(cz-mz)*f
+for sample in travel['poses']:
+    assert math.dist((px,pz),pivot_transform(px,pz,sample['pod']))<1.e-5
+    assert math.dist(pivot_transform(cx,cz,sample['pod']),pivot_transform(cx,cz,sample['link']))<1.e-5
+    assert math.dist(pivot_transform(bx,bz,sample['motor']),pivot_transform(bx,bz,sample['link']))<1.e-5
+stow=read(ga_folder/'spare-contact.json')
+assert set(features(ga_folder/'SpareBay.FCStd'))>=set(read(ga_folder/'sparefit.json'))|{'F04','LiftNose','LiftWellR','LiftWellL'}
+assert stow['pan_bores']==bay_test['pan_bores']
+assert min(stow['original_divider_mm3'].values())>900
+assert len(stow['contacts_mm2'])==8 and min(stow['contacts_mm2'].values())>140
+assert stow['contacts_mm2']['StowSaddle StowPan']>5000
+assert 0<stow['gap_mm']['StowTire front']<.1
+assert 0<stow['gap_mm']['StowTire shelf']<.15
+assert stow['gap_mm']['StowTire StowDivider']>19 and stow['gap_mm']['StowTire NoseCap5']>4
+assert len(stow['references'])==37 and max(stow['tested_mm3'].values())<.001
+rim=read(ga_folder/'spare-exchange.json')['SpareFit-StowRim']
+assert rim['adaptive_delta_mm3']<.1 and max(rim['centroid_delta_mm'],rim['boundary_mm'])<.001
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

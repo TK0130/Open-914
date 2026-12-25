@@ -15,7 +15,8 @@ half=data(dest.parent/'front-dimensions.json')['workshop']['body_b_headlamp_gap'
 ax,ay,_=data(dest.parent/'front-checks.json')[2]['end']
 group='Spare wheel floor'
 
-def pan():
+def pan(spare=False):
+    center=-761. if spare else well
     # Match the flat portion just before the rise to the steering rack.
     # No local transforms on the rack plateau, pinion aperture or suspension.
     old=shape('F01')
@@ -45,22 +46,29 @@ def pan():
     for n in (-1,1):
         beads.extend([(-847,222*n,18,13,9,287,90),(-723,111*n,48,6,7,0,0),
                       (-966,299*n,13,9,7,38,90)])
+    if spare:
+        # Make room for the relocated draw and leave the tow saddle land flat.
+        beads=[beads[0]]+[b for b in beads[2:] if b[1] not in (-111,111)]
+        for n in (-1,1):beads.append((-916,115*n,43,6,7,0,0))
     s=moved(emboss(moved(s,-46*Z),beads,t),46*Z)
     def dish(a,z):
-        return moved(lathe([(0,3),(86+a,3),(86+a,0),(70+a,-17),(0,-17)],
-                           [0,0,5,7,0]),V(well,0,z))
-    bottom=dish(.52,44.8).common(box(-1000,-100,10,260,200,34.8))
+        radius=96 if spare else 86
+        return moved(lathe([(0,3),(radius+a,3),(radius+a,0),(radius-16+a,-17),(0,-17)],
+                           [0,0,5,7,0]),V(center,0,z))
+    bottom=dish(.52,44.8).common(box(-1000,-100,10,360,200,34.8))
     s=s.fuse(bottom).cut(dish(0,46))
     def ring(inner):
-        i=92+.48*inner
-        j=122-.48*inner
+        i=(102 if spare else 92)+.48*inner
+        j=(132 if spare else 122)-.48*inner
         low=44.6 if inner else 46
         top=54-t*inner
         die=lathe([(i,low),(i+9,top),(j-9,top),(j,low)],[0,3.5-inner,3.5-inner,0])
         for a in [0,45,90,135,225,270,315]:
             die=die.cut(spun(slab(66,22+2*t*inner,5,42,16,107),Z,a))
-        return moved(die,well*X)
+        if spare:die=die.cut(box(91-1.2*inner,-155,38,62,310,24))
+        return moved(die,center*X)
     s=s.fuse(ring(0)).cut(ring(1)).removeSplitter()
+    if spare:return s
     add('BayPan','Front pan with turned nose and rack shelf','P291-04',s,pan_color,-85*Z,group)
     # Trial centre for the existing PP337H pattern. Keep bridge and nut paired.
     for k in ['F02','F02N']:

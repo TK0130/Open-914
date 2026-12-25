@@ -252,7 +252,7 @@
   "P251-02": {
     "state": "Study",
     "path": "cad/fitments/Road.step",
-    "note": "165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber."
+    "note": "165 R15 representative tire. Four road positions. Tread and bead geometry estimated. PET replacement reference only. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. See cad/ga/SpareFit.step for StowTire. Fifth tire in the front luggage compartment. Verify inclination and supports."
   },
   "P251-12": {
     "state": "Study",
@@ -262,7 +262,7 @@
   "P251-29": {
     "state": "Study",
     "path": "cad/fitments/Road.step",
-    "note": "1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber."
+    "note": "1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four road positions. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. See cad/ga/SpareFit.step for StowRim. Fifth ET40 sport wheel, face down."
   },
   "P251-31": {
     "state": "Study",
@@ -367,7 +367,7 @@
   "P291-04": {
     "state": "Study",
     "path": "cad/axle/FrontAxle.step",
-    "note": "F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location. See cad/ga/FrontBay.step for BayPan revised front return and spare recess. Verify spare position and towing bracket."
+    "note": "F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location. See cad/ga/FrontBay.step for BayPan revised front return and spare recess. Verify spare position and towing bracket. See cad/ga/SpareFit.step for StowPan. Relocated draw for fifth wheel and saddle."
   },
   "P298-36": {
     "state": "Study",
@@ -762,12 +762,12 @@
   "P444-24": {
     "state": "Study",
     "path": "cad/master/README.md",
-    "note": "E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow."
+    "note": "E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow. See cad/ga/LampMount.step for LiftL05L. Revised sealed beam assembly. Trial carrier and pivot coordinates."
   },
   "P444-26": {
     "state": "Study",
     "path": "cad/master/README.md",
-    "note": "E07R moving lamp cover and L05R carrier. Verify catalog breakdown separately from fixed brow."
+    "note": "E07R moving lamp cover and L05R carrier. Verify catalog breakdown separately from fixed brow. See cad/ga/LampMount.step for LiftL05R. Revised sealed beam assembly. Trial carrier and pivot coordinates."
   },
   "P450-02": {
     "state": "Study",
@@ -837,17 +837,17 @@
   "P297-16": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified."
+    "note": "F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified. See cad/ga/SpareFit.step for StowDivider. Trial lower relief under the original top return. Verify fuel tank clearance."
   },
   "P297-24": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketL TroughStepL in cad/ga/Gutter.step studies the upper return in the revised body frame. See cad/ga/FrontBay.step for BayPocketL BayRailL left pocket and weatherstrip seat."
+    "note": "F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketL TroughStepL in cad/ga/Gutter.step studies the upper return in the revised body frame. See cad/ga/FrontBay.step for BayPocketL BayRailL left pocket and weatherstrip seat. See cad/ga/LampMount.step for LiftWellL. Extended outer pivot land and inboard holes."
   },
   "P297-27": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketR TroughStepR in cad/ga/Gutter.step studies the upper return in the revised body frame. See cad/ga/FrontBay.step for BayPocketR BayRailR right pocket and weatherstrip seat."
+    "note": "F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketR TroughStepR in cad/ga/Gutter.step studies the upper return in the revised body frame. See cad/ga/FrontBay.step for BayPocketR BayRailR right pocket and weatherstrip seat. See cad/ga/LampMount.step for LiftWellR. Extended outer pivot land and inboard holes."
   },
   "P297-36": {
     "state": "Study",
@@ -2457,7 +2457,7 @@
   "P297-07": {
     "state": "Study",
     "path": "cad/front.step",
-    "note": "F03 Front closing panel. TroughNose in cad/ga/Gutter.step studies the upper return in the revised body frame. NosePanel and NoseSeat in cad/ga/NosePanel.step study the 1972–74 pressing and three-point lock support. Legacy floor and pocket interfaces remain unresolved."
+    "note": "F03 Front closing panel. TroughNose in cad/ga/Gutter.step studies the upper return in the revised body frame. NosePanel and NoseSeat in cad/ga/NosePanel.step study the 1972–74 pressing and three-point lock support. Legacy floor and pocket interfaces remain unresolved. See cad/ga/LampMount.step for LiftNose. Alternate upper ends for lamp travel."
   },
   "P245-12": {
     "state": "Study",
@@ -2588,5 +2588,75 @@
     "state": "Study",
     "path": "cad/ga/FrontBay.step",
     "note": "BayBraceR US front cross panel reinforcement. Curved lip and three pierced ribs from 1974 photos. Verify section and weld lands."
+  },
+  "P444-16": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL03L. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P444-18": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL03R. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P444-34": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftOuterPinR LiftOuterPinL LiftOuterBushR LiftOuterBushL. Two-hole pivot and bushing. Late catalog number absent."
+  },
+  "P444-38": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftInnerPinR LiftInnerPinL LiftInnerBushR LiftInnerBushL. Three-hole pivot and bushing. Late catalog number absent."
+  },
+  "P444-40": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftOuterPlateR LiftOuterPlateL. Outer backing plate, PET 905-00/8. Verify pitch."
+  },
+  "P444-42": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftInnerPlateR LiftInnerPlateL. Inner backing plate, PET 905-00/9. Verify pitch."
+  },
+  "P444-44": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftInnerScrew1R LiftInnerScrew1L LiftInnerScrew2R LiftInnerScrew2L LiftInnerScrew3R LiftInnerScrew3L LiftOuterScrew1R LiftOuterScrew1L LiftOuterScrew2R LiftOuterScrew2L. Trial 905-00/10 M6 x 10 set. Confirm suffix against alternate P444-46."
+  },
+  "P444-48": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftInnerWasher1R LiftInnerWasher1L LiftInnerWasher2R LiftInnerWasher2L LiftInnerWasher3R LiftInnerWasher3L LiftOuterWasher1R LiftOuterWasher1L LiftOuterWasher2R LiftOuterWasher2L. J6.4 toothed washers. Tooth form estimated."
+  },
+  "P444-58": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL01R LiftL01L. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P445-13": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL02R LiftL02L. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P445-19": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL04L. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P445-20": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL04R. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P291-13": {
+    "state": "Study",
+    "path": "cad/ga/SpareFit.step",
+    "note": "StowEye. Two-bore towing eye under the revised pan. No load validation."
+  },
+  "P292-07": {
+    "state": "Study",
+    "path": "cad/ga/SpareFit.step",
+    "note": "StowSaddle. Saddle on the pan underside. Verify welds, shape and station."
   }
 }

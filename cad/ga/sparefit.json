@@ -1,0 +1,112 @@
+{
+  "StowSaddle": [
+    "Front towing lug bracket",
+    "P292-07",
+    "#879aa1",
+    [
+      -0.0,
+      -0.0,
+      -95.0
+    ],
+    "Front tow attachment"
+  ],
+  "StowEye": [
+    "Two-hole front tow lug",
+    "P291-13",
+    "#c2a970",
+    [
+      -0.0,
+      -0.0,
+      -168.0
+    ],
+    "Front tow attachment"
+  ],
+  "StowRim": [
+    "Spare 5.5J x 15 ET40 sport steel wheel",
+    "P251-29",
+    "#bac1c6",
+    [
+      0.0,
+      0.0,
+      230.0
+    ],
+    "Spare wheel installation"
+  ],
+  "StowTire": [
+    "Spare 165 R15 radial tire",
+    "P251-02",
+    "#34383c",
+    [
+      0.0,
+      0.0,
+      320.0
+    ],
+    "Spare wheel installation"
+  ],
+  "StowBridge": [
+    "Welded spare wheel bridge",
+    "S24",
+    "#c2a970",
+    [
+      0.0,
+      0.0,
+      50.0
+    ],
+    "Spare wheel installation"
+  ],
+  "StowNut": [
+    "Captive bridge nut",
+    "S24",
+    "#c2a970",
+    [
+      0.0,
+      0.0,
+      23.0
+    ],
+    "Spare wheel installation"
+  ],
+  "StowCup": [
+    "Spare wheel centre clamp study",
+    "S24",
+    "#c2a970",
+    [
+      0.0,
+      0.0,
+      404.0
+    ],
+    "Spare wheel installation"
+  ],
+  "StowBolt": [
+    "Spare wheel retaining screw study",
+    "S24",
+    "#879aa1",
+    [
+      0.0,
+      0.0,
+      456.0
+    ],
+    "Spare wheel installation"
+  ],
+  "StowDivider": [
+    "Front bulkhead with lower spare relief",
+    "P297-16",
+    "#b44635",
+    [
+      175.0,
+      0.0,
+      0.0
+    ],
+    "Spare wheel panels"
+  ],
+  "StowPan": [
+    "Spare well and tow saddle land",
+    "P291-04",
+    "#b44635",
+    [
+      -0.0,
+      -0.0,
+      -80.0
+    ],
+    "Spare wheel panels"
+  ]
+}

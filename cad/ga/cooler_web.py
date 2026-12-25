@@ -6,7 +6,7 @@ here=Path(__file__).resolve().parent
 root=here.parents[1]
 sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
-catalog={r['id']:r['number'] for f in ("1","3","5","8") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
+catalog={r['id']:r['number'] for f in ("1","3","5","6","8","9") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
 def publish(title):
     data=json.loads((here/(title+'.json')).read_text())
     rows=[];chunks=[]
@@ -122,6 +122,8 @@ def publish(title):
         trial=json.loads((here/'carrier-space.json').read_text())
         rim=next(p for p in trial['probes'] if p['y']==110)
         script+='const carrierTravel='+compact(dict(dx=trial['trial_shift_x'],gap=rim['revised_gap']))+';\n'
+    if title=='lampmount':
+        script+='const lampMotion='+compact(json.loads((here/'lamp-motion.json').read_text()))+';\n'
     if title=='hingetrace':
         script+='const traceMotion='+compact(json.loads((here/'trace-motion.json').read_text()))+';\n'
     if title=='release':
@@ -150,5 +152,7 @@ if __name__=='__main__':
     publish('release')
     publish('nosepanel')
     publish('frontbay')
+    publish('lampmount')
+    publish('sparefit')
     publish('hingetrace')
     publish('boge')

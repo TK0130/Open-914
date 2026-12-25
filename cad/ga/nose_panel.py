@@ -33,7 +33,7 @@ def drawn_field(base,contour,rad,depth):
         return Part.makeLoft(path,True,True)
     return base.fuse(die(0)).cut(die(1)).removeSplitter()
 
-def pressing():
+def pressing(lamp_trial=None):
     # PP340B and 91450203112B. Pair the end details about car centre.
     half=[(0,368),(372,368),(384,361),(398,368),(625,368),
           (625,200),(583,200),(547,136),(492,136),(460,128),(0,128)]
@@ -81,9 +81,10 @@ def pressing():
         edge=strip([V(x,n*y,204) for x,y in [(-1080.6,620),(-1080.6,625),
                    (-1048,636),(-1033,636)]],161*Z,1.2,3)
         web=web.fuse(edge)
-        for y in (429,504,573):
+        for y in (() if lamp_trial else (429,504,573)):
             web=web.fuse(strip([V(x,y*n-26,z) for x,z in [(-1080.6,363),
                          (-1080.6,368),(-1063,368),(-1063,381)]],52*Y,1.2,3))
+    if lamp_trial:web=lamp_trial(web)
     # Upper ledge follows the 9 mm plan crown of the existing trough.
     wires=[]
     for y in np.linspace(-363,363,9):

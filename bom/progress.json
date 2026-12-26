@@ -1407,7 +1407,7 @@
   "P077-08": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. See cad/ga/BreatherPad.step for GAPadCaseR, GAPadCaseL. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P083-04": {
     "state": "Study",
@@ -3407,7 +3407,7 @@
   "P126-19": {
     "state": "Study",
     "path": "cad/ga/Induction.step",
-    "note": "InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/VacuumLines.step for VacPlenum. Alternate late 1974 vacuum routing. Verify hose stock and port locations."
+    "note": "InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/VacuumLines.step for VacPlenum. Alternate late 1974 vacuum routing. Verify hose stock and port locations. See cad/ga/BreatherIntake.step for GABreatheBox. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P122-12": {
     "state": "Study",
@@ -3452,12 +3452,12 @@
   "P123-48": {
     "state": "Study",
     "path": "cad/ga/AirControls.step",
-    "note": "AuxGACup, AuxGAUpper, AuxGASlide, AuxGABend. Auxiliary regulator from D-Jet sectional drawing. No thermal or electrical calibration."
+    "note": "AuxGACup, AuxGAUpper, AuxGASlide, AuxGABend. Auxiliary regulator from D-Jet sectional drawing. No thermal or electrical calibration. See cad/ga/BreatherIntake.step for GABreatheCup, GABreatheUpper, GABreatheSlide, GABreatheBend. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P124-54": {
     "state": "Study",
     "path": "cad/ga/AirControls.step",
-    "note": "AuxGAAirIn, AuxGAAirOut. Late 1974 trial. 12 x 3.3 hoses at 254 and 304.8 mm including engagement."
+    "note": "AuxGAAirIn, AuxGAAirOut. Late 1974 trial. 12 x 3.3 hoses at 254 and 304.8 mm including engagement. See cad/ga/BreatherIntake.step for GABreatheFeed, GABreatheBypass. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P121-30": {
     "state": "Study",
@@ -3572,7 +3572,7 @@
   "P127-21": {
     "state": "Study",
     "path": "cad/ga/VacuumLines.step",
-    "note": "VacLine10. 3.5 mm advance vent. Open end follows the late 1974 chart."
+    "note": "VacLine10. 3.5 mm advance vent. Open end follows the late 1974 chart. See cad/ga/BreatherIntake.step for GABreatheVent. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P117-04": {
     "state": "Study",
@@ -3587,67 +3587,67 @@
   "P099-41": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentCork. 105 x 62 x 3 mm cork. Both halves contact the ring. Verify compressed section and inside cutout."
+    "note": "VentCork. 105 x 62 x 3 mm cork. Both halves contact the ring. Verify compressed section and inside cutout. See cad/ga/BreatherPad.step for GAPadCork. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-26": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentBox, VentBaffle. GA to 016000 breather box. Intake overlap in FillerFit. Baffle is illustrative."
+    "note": "VentBox, VentBaffle. GA to 016000 breather box. Intake overlap in FillerFit. Baffle is illustrative. See cad/ga/BreatherPad.step for GAPadBox, GAPadBaffle. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-44": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentBail. Retaining wire. Verify pivot holes, bends and preload."
+    "note": "VentBail. Retaining wire. Verify pivot holes, bends and preload. See cad/ga/BreatherPad.step for GAPadBail. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-13": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentNeck. Upper oil inlet 021 115 317 A. Replacement envelope only. Intersects existing throttle and plenum."
+    "note": "VentNeck. Upper oil inlet 021 115 317 A. Replacement envelope only. Intersects throttle and plenum in FillerFit. See cad/ga/BreatherPad.step for GAPadNeck. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-04": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentRing. Inlet sealing ring. Verify section and groove."
+    "note": "VentRing. Inlet sealing ring. Verify section and groove. See cad/ga/BreatherPad.step for GAPadRing. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-15": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentWasher. M6 lug washer. Check OD and gauge."
+    "note": "VentWasher. M6 lug washer. Check OD and gauge. See cad/ga/BreatherPad.step for GAPadWasher. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-17": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentLock. Split spring washer B6. Flattened trial."
+    "note": "VentLock. Split spring washer B6. Flattened trial. See cad/ga/BreatherPad.step for GAPadLock. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-19": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentNut. M6 securing nut. Smooth bore."
+    "note": "VentNut. M6 securing nut. Smooth bore. See cad/ga/BreatherPad.step for GAPadNut. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-05": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentCap, VentSeat. Cap and sealing insert on the replacement filler study. Verify ribs, retention and liner. Intersects existing throttle and plenum."
+    "note": "VentCap, VentSeat. Cap and sealing insert on the replacement filler study. Verify ribs, retention and liner. Intersects throttle and plenum in FillerFit. See cad/ga/BreatherPad.step for GAPadCap, GAPadSeat. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-47": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentPCV, VentPoppet, VentSpring. PCV shell, plunger and spring share the valve reference. Uncalibrated. Intake overlap."
+    "note": "VentPCV, VentPoppet, VentSpring. PCV shell, plunger and spring share the valve reference. Uncalibrated. Intake overlap in FillerFit. See cad/ga/BreatherPad.step for GAPadPCV, GAPadPoppet, GAPadSpring. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-35": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentGasket. Sealing ring at the PCV shoulder. Verify installed stack."
+    "note": "VentGasket. Sealing ring at the PCV shoulder. Verify installed stack. See cad/ga/BreatherPad.step for GAPadGasket. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-52": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentRetainer. Knurled PCV collar. Thread omitted."
+    "note": "VentRetainer. Knurled PCV collar. Thread omitted. See cad/ga/BreatherPad.step for GAPadRetainer. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P099-63": {
     "state": "Study",
     "path": "cad/ga/OilFiller.step",
-    "note": "VentHose. 10 inch PCV run, schematic intake end. Verify both port locations. Intake conflict."
+    "note": "VentHose. 10 inch PCV run, schematic intake end. Verify both port locations. Intake conflict in FillerFit. See cad/ga/BreatherIntake.step for GABreathePCV. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
   },
   "P149-62": {
     "state": "Study",

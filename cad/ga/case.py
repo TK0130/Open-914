@@ -6,13 +6,20 @@ from pressure import pressure_pad
 from filtration import filter_pad
 from sump import sump_pad
 
-def crankcase():
+def crankcase(breather=None):
+    # Keep the original study reproducible. An alternate pad supplies
+    # the cast features and aperture together, before splitting the case.
+    if breather is None:
+        pads=[slab(97,78,11,86,52,28,0),slab(105,86,12,131,9,28,0)]
+        openings=[slab(74,56,8,75,80,28,0)]
+    else:
+        pads,openings=breather()
     # Front fan end, deep sump, cast centre seam and flywheel end shield.
     shell=yz(-166,[(-79,70),(-49,95),(49,95),(79,70),(89,34),(89,-57),
         (69,-94),(69,-147),(-69,-147),(-69,-94),(-89,-57),(-89,34)],12,317)
     webs=[panel(-167,0,-22,30,249,6,319),slab(306,151,22,-151,9,-4,0),
           axle(148,0,0,164.5,9),axle(156,0,0,164.5,29.8),
-          slab(97,78,11,86,52,28,0),slab(105,86,12,131,9,28,0),
+          *pads,
           axle(-171,0,0,41,10),axle(-170,0,cam_z,36,11),axle(-153,0,cam_z,72,30)]
     for x in (-149,-119,-71,0,71,119,142):
         webs.append(panel(x-2,0,-20,184,244,35,4))
@@ -26,7 +33,7 @@ def crankcase():
     q=joined(shell,webs)
     q=trim(q,[axle(155,0,0,150,40),axle(142,0,0,43,20),
               panel(-143,0,-1,149,161,31,279),panel(-140,0,-96,121,84,11,275),
-              slab(74,56,8,75,80,28,0),cyl(-18,0,-160,43,30)])
+              *openings,cyl(-18,0,-160,43,30)])
     baffles=[]
     for a,b in [(-162,-146),(-130,-108),(-12,12),(111,131)]:
         baffles.append(panel(a,0,-15,157,206,24,b-a))

@@ -57,6 +57,8 @@ viewer/plugseats.js binary
 viewer/sparkplugs.js binary
 viewer/oilfiller.js binary
 viewer/vaporcontrol.js binary
+viewer/breatherpad.js binary
+viewer/breatherintake.js binary
 viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary

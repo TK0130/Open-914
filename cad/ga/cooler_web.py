@@ -204,5 +204,7 @@ if __name__=='__main__':
     publish('sparkplugs')
     publish('oilfiller')
     publish('vaporcontrol')
+    publish('breatherpad')
+    publish('breatherintake')
     publish('hingetrace')
     publish('boge')

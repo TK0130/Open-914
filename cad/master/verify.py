@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -759,7 +759,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -807,6 +807,17 @@ assert len(tower['conflicts_mm3'])==13 and {k.split()[1] for k in tower['conflic
 filler=set(read(ga_folder/'oilfiller.json'))|{'RegCaseL','RegCaseR','AuxGADistributor','TBHousing','TBSeal'}
 assert features(ga_folder/'FillerFit.FCStd')=={k:'Part::Feature' for k in filler}
 assert read(ga_folder/'vapor-lengths.json')==dict(zip('123456',[889,635,101.6,355.6,457.2,762]))
+breather=read(ga_folder/'breather-check.json')
+revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))
+assert len(revised)==192 and not set(breather['replaced']).intersection(revised)
+assert features(ga_folder/'BreatherFit.FCStd')=={k:'Part::Feature' for k in revised}
+assert not breather['conflicts_mm3']
+for group,n in [('obstruction_mm3',11),('lift40_mm3',6),('trial_mm3',89),('external_mm3',34)]:
+    assert len(breather[group])==n and max(breather[group].values())<.001
+assert len(breather['previous_gap_mm'])==13 and min(breather['previous_gap_mm'].values())>0
+assert set(breather['seats_mm2'])=={'L','R','TBSeal','AuxGAValve'} and min(breather['seats_mm2'].values())>900
+assert min(breather['service_gap_mm'].values())>=3 and breather['service_gap_mm']['GASeatReturn']>6
+assert read(ga_folder/'breather-lengths.json')==dict(Feed=254,Bypass=304.8,PCV=254,Vent=203.2)
 flow=read(ga_folder/'heater-flow-check.json')
 assert len(flow['common_mm3'])==142 and max(flow['common_mm3'].values())<.001
 assert len(flow['travel'])==15 and min(min(p['clearance_mm'].values()) for p in flow['travel'])>6

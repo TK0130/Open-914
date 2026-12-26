@@ -159,6 +159,40 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA breather and intake fit
+
+[192-part FreeCAD assembly](BreatherFit.FCStd) · [Browser assembly](https://tk0130.github.io/Open-914/#breatherfit) · [Filler and throttle](https://tk0130.github.io/Open-914/#oilpath) · [Crankcase](https://tk0130.github.io/Open-914/#towercase) · [Air distributor](https://tk0130.github.io/Open-914/#freshplenum) · [Bypass](https://tk0130.github.io/Open-914/#revisedair)
+
+[![Crankcase with the forward tower, oil circuit and staggered plenum](breather-review.png)](https://tk0130.github.io/Open-914/#oilpath)
+
+The first [filler trial](#ga-oil-filler-and-breather) placed the cap almost directly under the throttle. The revised layout puts it toward the cooling fan. This is a photo-based alternative for the US 2.0, separate from the complete car. Keep the revised case halves, air distributor and hose routes together.
+
+### Locating the filler
+
+The factory parts drawings show the [crankcase](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=76), [filler stack](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=98) and [intake](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=125). The [catalog listing](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=126) covers distributor 039 133 055 D for GA 006766 through 016000. The drawings establish part relationships. They do not dimension the tower location.
+
+In the [uncovered injection system](https://i.servimg.com/u/f57/18/60/65/10/im000217.jpg) the cap is above and left of the throttle. In a [GB rebuild](https://i.servimg.com/u/f91/18/60/65/10/914_m10.jpg) the fan points right and the same relationship is visible. The GB engine is useful for orientation only. Compare the [fan end of a converted long block](https://forums.pelicanparts.com/uploads16/CIMG5870%2BMedium%2B1265996586.jpg) for the position of the casting.
+
+| View | Cap center | Throttle center | Lateral offset / fore-aft separation |
+| --- | --- | --- | --- |
+| Injection photo, scaled to 740 px wide | 304, 194 | 343, 341 | 0.27 |
+| GB photo, scaled to 500 px wide | 393, 243 | 164, 288 | 0.20 |
+| Revised CAD, vehicle X and Y in mm | 1417, −32 | 1558, 0 | 0.23 |
+
+Pixels are approximate, measured from the upper left. Camera angle, different heights and unknown lens distortion limit the comparison. The 141 mm fore-aft separation is a fit estimate. The new gasket center is (1417, −14, 356) mm, relative to a crank datum at (1558, 0, 216) mm with positive X toward the gearbox. Its long edge runs across the engine. The [105 × 62 × 3 mm gasket](https://www.volkswagen-classic-parts.com/catalog/en_global/part/021115487) and [65 × 130 × 65 mm replacement filler envelope](https://www.coolairvw.co.uk/product/021115317a-type4-upper-oil-filler-pipe-includes-cap-and-clip/) constrain the stack. Verify the casting, compressed gasket, bail bores and cap retention on a GA case.
+
+**Runner offset still needs verification.** With the fan at the top of the uncovered photo, the two boots at image left appear closer to the fan than the two at image right. The GB view suggests the same ordering after rotation. In the existing model, the negative-Y pair is centered at X = 1578 mm and the positive-Y pair at X = 1538 mm, which gives the opposite ordering. The new plenum retains the installed boot centers so that the runner, injector and head studies still assemble. Before moving them, measure the distance from the fan face to each runner axis and cylinder center on an identified GA engine. A clear fit in this trial does not validate the bank offset.
+
+### Interfaces and checks
+
+* [BreatherPad STEP](BreatherPad.step) contains 18 solids including the two recast halves, new opening, gasket and formed wire. The former opening is closed. The cooling flap shaft clears each side of the tower by 3.00 mm in this model.
+* [BreatherIntake STEP](BreatherIntake.step) contains nine solids. The air distributor follows the staggered shoulders in the uncovered engine photo. It keeps the four existing runner axes and 45 mm throttle interface. The 1.35 mm wall, rolled seam, swages, port angles and [idle valve location](https://forums.pelicanparts.com/2580463-post2.html) are estimates. The mounting bracket still needs a measured attachment point.
+* The late 1974 [hose diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Vac_2.0L_Late1974_A.jpg) and [cut list](https://bowlsby.net/914/Classic/zTN_FI_Hose_Vac_2.0L_Late1974_B.jpg) set [developed lengths](breather-lengths.json) for runs 7 through 10. The cleaner feed, bypass and crankcase vent use 12 mm ID and measure 254, 304.8 and 254 mm. The open advance vent uses 3.5 mm ID and measures 203.2 mm. Routes include engagement. The 0.12 mm radial allowance at the breather hose end represents assembly clearance in CAD. It does not predict a seal.
+* The [fit report](breather-check.json) records separation for all 13 formerly intersecting pairs. The bail clears the plenum by 3.15 mm. Eleven cylindrical probes pass through the openings. The static checks cover the revised parts and local changes to the case against the previous plug trial and nearby installed parts. They do not revalidate the entire vehicle.
+* A 65 mm diameter cylinder swept through the first 40 mm of vertical cap removal leaves 6.54 mm to the fuel return and 22.93 mm to the cleaner pan. This check excludes hand space, cap rotation, hose movement and engine motion.
+
+Regenerate with [breather_pad.py](breather_pad.py), [breather_intake.py](breather_intake.py) and [breather_check.py](breather_check.py) in that order after the earlier induction, oil filler and plug studies. The comparison file reopens all 192 shapes and checks their validity and centers. For physical validation, record the pad center from the case split and fan face, its height over the crank axis, and the throttle and bypass port centers in the same frame.
+
 ## GA inclined spark plugs
 
 [132-piece fit review](https://tk0130.github.io/Open-914/#plugreview) · [Cylinder 4](https://tk0130.github.io/Open-914/#plugbank) · [Plug detail](https://tk0130.github.io/Open-914/#sparkplug) · [Heads and covers](https://tk0130.github.io/Open-914/#plugtin) · [FreeCAD comparison](PlugReview.FCStd)
@@ -179,7 +213,7 @@ The [recheck](plug-check.json) found no shared volume above 0.001 mm³ in 166 co
 
 [PET 114-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=98) separates the GA filler, lid, M6 lug hardware, breather, cork seal, bail and metering valve. [Volkswagen Classic Parts](https://www.volkswagen-classic-parts.com/catalog/en_global/part/021115487) gives 105 × 62 × 3 mm for gasket 021 115 487. The [021 115 317 A replacement photo and dimensions](https://www.coolairvw.co.uk/product/021115317a-type4-upper-oil-filler-pipe-includes-cap-and-clip/) supply the 65 × 130 × 65 mm envelope. The clip bends, inner cutout, baffle, valve internals, cap liner and lug locations are estimates. Hose 9 has a nominal 12 mm bore and 254 mm developed length. Its manifold end remains open.
 
-**The oil tower conflicts with the intake.** The [47-pair check](filler-check.json) finds 929.51 mm² of gasket support on each case half and 13 intersections with the intake plenum, throttle housing and gasket. The tower uses the current pad center at vehicle XYZ (1586, 0, 356) mm. Confirm the pad relative to the fan face and crank axis, neck inclination and throttle position before changing either casting. The bail ends stop at the case faces pending pivot measurements.
+**The first trial conflicts with the intake.** See the [revised fan-end installation](#ga-breather-and-intake-fit) for the second trial. The [47-pair check](filler-check.json) finds 929.51 mm² of gasket support on each case half and 13 intersections with the intake plenum, throttle housing and gasket. The tower uses the current pad center at vehicle XYZ (1586, 0, 356) mm. Confirm the pad relative to the fan face and crank axis, neck inclination and throttle position before changing either casting. The bail ends stop at the case faces pending pivot measurements.
 
 ## GA ventilation hoses
 

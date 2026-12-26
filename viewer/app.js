@@ -221,7 +221,20 @@ const plugReview=o=>seatingGroups.includes(o.group)||((sparkPart(o)||sparkContex
 const fillerParts=o=>ventGroups.includes(o.group);
 const bankGroups=['GA bank crank','GA bank case','GA bank heads','GA bank intake','GA bank exhaust','GA bank cylinders'];
 const bankStudy=o=>bankGroups.includes(o.group)||Object.hasOwn(bankOffsets,o.key);
-const bankViews=['bankfit','banklayout','bankcrank','bankinlet','bankout','bankbarrel'];
+const bankServiceGroups=['GA bank tin','GA bank heater','GA bank pushrods','GA bank fuel','GA bank signal','GA bank leads'];
+const bankServiceViews=['bankservice','revisedtin','bankheater','bankvalves','bankrod','bankwires','bankfuel'];
+const withServices=o=>bankStudy(o)||bankServiceGroups.includes(o.group)||Object.hasOwn(serviceOffsets,o.key);
+const serviceFocus={
+ revisedtin:/^(GAPathTin|GAFlap|GAOffsetHead|InRunner|InFlange|FireEnd|FireSeal|DistBody)/,
+ bankheater:/^(GAPathBranch|GAPathPipe|Flow|HXElbow|GAOffsetHXUpper|SupportBar|LinkRod|GAOffsetHeadL)/,
+ bankvalves:/^GA(Path(Push|Tube|Seal|Lever)|Tappet|Cam|Rocker|Spread|SideWasher|BearingBlock|Adjust|Locknut|Valve|Insert|Guide|Spring|Retainer|Lock[12])/,
+ bankrod:/^(GAPath(Push|Tube|SealInner|SealOuter|Lever)EAR|GATappetEAR|GAAdjustEAR|GALocknutEAR|GARockerShaftAR)$/,
+ bankwires:/^(GAPath(Wire|Tin)|Dist|HT|Spark|Fire)/,
+ bankfuel:/^(GAPath(Gas|Signal)|Gas|Jet|In|DReg|GASeatReturn|GAOffsetBox|AuxGAValve|Map)/
+};
+const servicePart=key=>o=>withServices(o)&&serviceFocus[key].test(o.key);
+const bankServiceGuide='ga-bank-cooling-and-services';
+const bankViews=[...bankServiceViews,'bankfit','banklayout','bankcrank','bankinlet','bankout','bankbarrel'];
 const bankGuide='ga-cylinder-bank-registration';
 const breatherGroups=['GA forward breather','GA fan-end crankcase','GA linked breather','GA plenum trial','GA forward idle air'];
 const breatherExtras=new Set(('AuxGAHookA AuxGAHookF AuxGAPin AuxGAPlug AuxGASpring AuxGAStand AuxGAStop AuxGAValve AuxGAWire '+
@@ -229,6 +242,10 @@ const breatherExtras=new Set(('AuxGAHookA AuxGAHookF AuxGAPin AuxGAPlug AuxGASpr
  'InBootAL InBootAR InBootFL InBootFR TBCoil TBDisc TBLever TBScrewL TBScrewR TBSeal TBSpindle TBSwitch').split(' '));
 const breatherFit=o=>breatherGroups.includes(o.group)||breatherExtras.has(o.key)||(plugReview(o)&&!['VacPlenum','VacLine10'].includes(o.key));
 const serviceStudies={
+ bankservice:['BankService','BankCooling',bankServiceGuide],revisedtin:['BankService','BankCooling',bankServiceGuide],
+ bankheater:['BankService','BankCooling',bankServiceGuide],bankvalves:['BankService','BankRods',bankServiceGuide],
+ bankrod:['BankService','BankRods',bankServiceGuide],bankwires:['BankService','BankLeads',bankServiceGuide],
+ bankfuel:['BankService','BankFuel',bankServiceGuide],
  bankfit:['BankFit','BankCore',bankGuide],banklayout:['BankFit','BankHeads',bankGuide],
  bankcrank:['BankFit','BankCore',bankGuide],bankinlet:['BankFit','BankIntake',bankGuide],
  bankout:['BankFit','BankExhaust',bankGuide],bankbarrel:['BankCylinders','BankCylinders',bankGuide],
@@ -301,6 +318,13 @@ const views={
  dashglass:['Through the windshield',dashGlass,'Exterior view of the closed instrument hood. Hide the pad to reveal the three gauge cases.'],
  dashback:['Instrument hood from outside',dashboard,'Same direction with the glass and cowl removed. Rotate to inspect the driver side.'],
  dashstrip:['Lower windshield strip',o=>o.key==='DashStrip','Two legs follow the turned flange under the windshield. Free profile and compression need measurements.'],
+ bankservice:['GA engine with cooling and services',withServices,'Revised 2.0 trial with cooling covers, heater branches, pushrods, plug leads and fuel hoses. The 50 mm bank stagger still needs measurement.'],
+ revisedtin:['Cooling tin and plug openings',servicePart('revisedtin'),'Inspect the fan-end transition, sloping plug seats, distributor opening and relief at the flywheel.'],
+ bankheater:['Heater connections and shift rod',servicePart('bankheater'),'The left socket is 33 mm farther forward. Check the branch under the head and the clearance above the shift rod.'],
+ bankvalves:['Camshaft to rocker arms',servicePart('bankvalves'),'The eight follower stations stay fixed while the pushrods meet the revised rocker cups. This is a static assembly.'],
+ bankrod:['One pushrod and rocker',servicePart('bankrod'),'Explode the right exhaust assembly to see the lifter, two sealing rings, tube, 270 mm pushrod and rocker.'],
+ bankwires:['Ignition leads and plug boots',servicePart('bankwires'),'Trace each cap tower to its plug connector. Route lengths are estimates for this installation.'],
+ bankfuel:['Fuel hoses and pressure signal',servicePart('bankfuel'),'Includes the cold-start feed, crossover, regulator return and manifold pressure hose. Verify on a GA engine before use.'],
  bankfit:['GA cylinder bank registration',bankStudy,'Revised engine trial. Driver side toward the fan. The 50 mm stagger is an estimate. Fuel lines between banks, valve gear and cooling tin still need fitting.'],
  banklayout:['Crankcase, cylinders and heads',o=>/^GAOffset(Case|Head|Barrel|Crank)/.test(o.key),'Plan view with the fan at the top. The crankpins, barrels and head registers follow a 124.5 mm pitch.'],
  bankcrank:['Staggered crank and pistons',o=>bankStudy(o)&&(/^GA(Offset(Crank|Barrel)|Main)/.test(o.key)||o.group==='GA piston group'),'Rotate the crank to inspect the 71 mm stroke. Explode to see the shells, rods, wrist pins and ring packs.'],
@@ -661,7 +685,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim',...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim',...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -968,6 +992,7 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  if(portPose)o.shift=o.shift.map((v,i)=>v+portPose[9+i]);
  else if(sweep)o.shift=sweep.slice(9);
  if(bankViews.includes(G.value))o.shift[0]+=bankOffsets[o.key]||0;
+ if(bankServiceViews.includes(G.value))o.shift[0]+=serviceOffsets[o.key]||0;
  if(G.value==='branchfit'&&heatGuide(o))o.shift=o.shift.map((v,i)=>v+guidePose[o.key.slice(-1)][i]);
  if(!group&&corrected(G)&&bodyPose[o.key])o.shift[0]+=bodyPose[o.key];
  if((tubViews.includes(G.value)||['service','supportdrive','servicedrive','exhaustdrive','connections','hangerdrive'].includes(G.value))&&cabinPose[o.key])o.shift[0]+=cabinPose[o.key][0];
@@ -1041,6 +1066,7 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
  if(o.key==='DashStrip')return 'dashstrip';
+ if(bankServiceGroups.includes(o.group))return 'bankservice';
  if(bankGroups.includes(o.group))return 'bankfit';
  if(breatherGroups.includes(o.group))return 'breatherfit';
  if(seatingGroups.includes(o.group))return 'plugreview';
@@ -1172,6 +1198,9 @@ function change(){
  else if(G.value==='newexhaust'||G.value==='hangerdrive')pose(.55,-.87);
  else if(G.value==='hanger'||G.value==='hangerfit')pose(1.36,.28);
  else if(['dashglass','dashback'].includes(G.value))pose(-1.37,.53);
+ else if(G.value==='bankheater')pose(-1.42,-.51);
+ else if(G.value==='bankrod')pose(-1.35,.23);
+ else if(bankServiceViews.includes(G.value))pose(-1.07,.87);
  else if(['banklayout','bankinlet'].includes(G.value))pose(Math.PI/2,Math.PI/2);
  else if(G.value==='bankout')pose(-.63,-.79);
  else if(['bankcrank','bankfit'].includes(G.value))pose(-.99,.91);

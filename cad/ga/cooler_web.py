@@ -103,6 +103,9 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='bankcooling':
+        offsets=json.loads((here/'bank-service-offsets.json').read_text())
+        script+='const serviceOffsets='+compact(offsets)+';\n'
     if title=='bankcore':
         offsets=json.loads((here/'bank-offsets.json').read_text())
         script+='const bankOffsets='+compact(offsets)+';\n'
@@ -214,5 +217,9 @@ if __name__=='__main__':
     publish('bankintake')
     publish('bankexhaust')
     publish('bankcylinders')
+    publish('bankcooling')
+    publish('bankrods')
+    publish('bankleads')
+    publish('bankfuel')
     publish('hingetrace')
     publish('boge')

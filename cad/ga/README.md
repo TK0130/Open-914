@@ -159,13 +159,47 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA bank cooling and services
+
+[582-part FreeCAD assembly](BankService.FCStd) · [Inspect in the browser](https://tk0130.github.io/Open-914/#bankservice) · [Clearances and contact areas](bank-service-check.json) · [Pair checks](bank-service-fit.json)
+
+[![Cooling covers, exploded exhaust pushrod, fuel and pressure lines](bank-service-review.png)](https://tk0130.github.io/Open-914/#bankservice)
+
+**Image reference CAD.** This separate study resolves the seven static conflicts found when fitting the earlier covers and heater duct to the [revised banks](#ga-cylinder-bank-registration). The 50 mm bank stagger and 124.5 mm pitch remain estimates. The complete vehicle retains the previous engine until original parts can establish the bank locations, tin contours and hose paths.
+
+### Cooling covers and left heater branch
+
+[Inspect the tin](https://tk0130.github.io/Open-914/#revisedtin) · [Inspect the heater](https://tk0130.github.io/Open-914/#bankheater) · [Four STEP solids](BankCooling.step)
+
+[PET 115-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=106) identifies right cover 039 119 299 A and left cover 039 119 300 through GA0 016 000. The [2.0 plug locations](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/873423-starter-solenoid-help.html) and [overhead photograph](https://i.servimg.com/u/f57/18/60/65/10/im000217.jpg) guide the openings. The 1 mm covers follow the three-stud intake flanges and inclined plugs. Each of the four plug seals seats on 173.79 mm² of sheet. The left cover clears the flap shaft by 1.30 mm. A curved cutout on the right clears the flywheel flange by 2.00 mm.
+
+[PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) and the [heater installation reference](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/236738-q-about-heater-system.html) distinguish left guide 022 256 501 A from pipe 022 256 331. Moving the modeled socket 33 mm toward the fan (X 1383 to 1350) leaves 6.75 mm between pipe and head and 6.76 mm between guide and carrier. The right branch stays in place. All three test gauges pass through the modeled junctions. The rear shift rod stays at least 6.19 mm from the left duct hardware in 15 sampled poses. Intermediate positions, mount deflection and thermal expansion remain unchecked.
+
+### Pushrods and ignition
+
+[Valve gear](https://tk0130.github.io/Open-914/#bankvalves) · [Single pushrod](https://tk0130.github.io/Open-914/#bankrod) · [40 STEP solids](BankRods.step) · [Ignition routing](https://tk0130.github.io/Open-914/#bankwires) · [Four leads](BankLeads.step)
+
+[Hoffmann](https://en.hoffmann-speedster.com/push-rod-type-4-except-hydraulic-tappet) and [VW Classic Parts](https://www.volkswagen-classic-parts.com/catalog/en_global/part/021109301A) list 270 and 271 mm respectively. This study retains a nominal 270 mm envelope with 5 mm ball radii. The oil drilling removes the tips. All eight rods measure 260 mm between centers and meet both socket centers at the reference position. The cam followers stay fixed. Each rod gets its own tube, inner and outer seals and revised rocker cup. Verify rocker sweep and adjustment on a running-geometry fixture before using these dimensions.
+
+The [ignition catalog](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=395) identifies the lead and cap parts. The distributor stays fixed while the plug ends follow their respective heads. The [wire paths](bank-wire-lengths.json) measure 1159.5, 664.5, 642.4 and 440.4 mm in cylinder order. These are modeled centerlines only. Actual slack, retention clips and terminal insertion require inspection.
+
+### Fuel and manifold pressure
+
+[Inspect the routing](https://tk0130.github.io/Open-914/#bankfuel) · [Five STEP solids](BankFuel.step) · [Developed lengths](bank-fuel-lengths.json)
+
+The [1973–74 fuel diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_1973-74.jpg), [PET fuel parts](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153) and [late 1974 vacuum diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Vac_2.0L_Late1974_B.jpg) guide the connections. The crossover follows a 34 inch path and the cold-start feed follows a 17 inch path. The supply measures 210 mm. The 166.53 mm rail-to-regulator path comes from the modeled endpoints. The existing regulator and return stay fixed. The 24 inch pressure signal line clears the right rail by 4.49 mm and the supply hose by 2.49 mm. Check hose motion, clamps, bends and hot surfaces on the car before choosing replacement lengths.
+
+### Reproducing the checks
+
+Run [bank_cooling.py](bank_cooling.py), [bank_rods.py](bank_rods.py), [bank_leads.py](bank_leads.py) and [bank_fuel.py](bank_fuel.py) in the project FreeCAD environment. Then run [bank_service.py](bank_service.py) and [bank_service_check.py](bank_service_check.py). The assembly adds 53 new solids and 306 existing components to the 223-part bank study. Beyond the 629 original bank comparisons, 1,790 bounding-box candidate pairs produced no common volume above 0.001 mm³. The [right cover STEP comparison](bank-service-exchange.json) records the independent integration and boundary checks. These comparisons test the digital models only.
+
 ## GA cylinder bank registration
 
 [223-part FreeCAD study](BankFit.FCStd) · [Assembled view](https://tk0130.github.io/Open-914/#bankfit) · [Overhead view](https://tk0130.github.io/Open-914/#banklayout) · [Crank rotation](https://tk0130.github.io/Open-914/#bankcrank) · [Cylinder](https://tk0130.github.io/Open-914/#bankbarrel) · [Induction](https://tk0130.github.io/Open-914/#bankinlet) · [Exhaust](https://tk0130.github.io/Open-914/#bankout)
 
 [![Bank positions, stepped cylinder and intake assembly](bank-review.png)](https://tk0130.github.io/Open-914/#banklayout)
 
-**Image reference CAD.** This trial puts the left (US driver’s) bank toward the fan and the right bank toward the flywheel. The earlier engine remains in the complete car. Seven overlaps with the existing cooling covers and heater duct prevent direct substitution. This assembly tests registration at one crank position. It cannot establish running clearances or machining dimensions.
+**Image reference CAD.** This trial puts the left (US driver’s) bank toward the fan and the right bank toward the flywheel. The earlier engine remains in the complete car. Seven overlaps with the original cooling covers and heater duct prevent direct substitution. The [cooling and services study](#ga-bank-cooling-and-services) fits replacement geometry around these banks. This assembly tests registration at one crank position. It cannot establish running clearances or machining dimensions.
 
 ### Evidence for bank order and spacing
 

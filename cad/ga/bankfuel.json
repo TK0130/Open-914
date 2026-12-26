@@ -1,0 +1,57 @@
+{
+  "GAPathGasBridge": [
+    "34 inch crossover",
+    "P124-50",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      86.0
+    ],
+    "GA bank fuel"
+  ],
+  "GAPathGasDelivery": [
+    "210 mm supply to right rail",
+    "P153-31",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      56.0
+    ],
+    "GA bank fuel"
+  ],
+  "GAPathGasToReg": [
+    "Left rail to regulator",
+    "P124-50",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      65.0
+    ],
+    "GA bank fuel"
+  ],
+  "GAPathGasStart": [
+    "17 inch cold start feed",
+    "P124-50",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      97.0
+    ],
+    "GA bank fuel"
+  ],
+  "GAPathSignal": [
+    "12 Manifold pressure signal",
+    "P117-04",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      104.0
+    ],
+    "GA bank signal"
+  ]
+}

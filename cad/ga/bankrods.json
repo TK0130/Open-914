@@ -1,0 +1,442 @@
+{
+  "GAPathPushIAR": [
+    "Hollow pushrod IA R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathPushIAL": [
+    "Hollow pushrod IA L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathTubeIAR": [
+    "Pushrod protection tube IA R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathTubeIAL": [
+    "Pushrod protection tube IA L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealInnerIAR": [
+    "Inner pushrod tube seal IA R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealInnerIAL": [
+    "Inner pushrod tube seal IA L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealOuterIAR": [
+    "Outer pushrod tube seal IA R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealOuterIAL": [
+    "Outer pushrod tube seal IA L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathPushEAR": [
+    "Hollow pushrod EA R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathPushEAL": [
+    "Hollow pushrod EA L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathTubeEAR": [
+    "Pushrod protection tube EA R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathTubeEAL": [
+    "Pushrod protection tube EA L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealInnerEAR": [
+    "Inner pushrod tube seal EA R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealInnerEAL": [
+    "Inner pushrod tube seal EA L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealOuterEAR": [
+    "Outer pushrod tube seal EA R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealOuterEAL": [
+    "Outer pushrod tube seal EA L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathPushIBR": [
+    "Hollow pushrod IB R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathPushIBL": [
+    "Hollow pushrod IB L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathTubeIBR": [
+    "Pushrod protection tube IB R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathTubeIBL": [
+    "Pushrod protection tube IB L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealInnerIBR": [
+    "Inner pushrod tube seal IB R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealInnerIBL": [
+    "Inner pushrod tube seal IB L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealOuterIBR": [
+    "Outer pushrod tube seal IB R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealOuterIBL": [
+    "Outer pushrod tube seal IB L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathPushEBR": [
+    "Hollow pushrod EB R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathPushEBL": [
+    "Hollow pushrod EB L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathTubeEBR": [
+    "Pushrod protection tube EB R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathTubeEBL": [
+    "Pushrod protection tube EB L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealInnerEBR": [
+    "Inner pushrod tube seal EB R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealInnerEBL": [
+    "Inner pushrod tube seal EB L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealOuterEBR": [
+    "Outer pushrod tube seal EB R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathSealOuterEBL": [
+    "Outer pushrod tube seal EB L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathLeverIAR": [
+    "Inlet rocker IA R",
+    "P093-22",
+    "#928e83",
+    [
+      -37.0,
+      478.0,
+      0.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathLeverIAL": [
+    "Inlet rocker IA L",
+    "P093-22",
+    "#928e83",
+    [
+      37.0,
+      -478.0,
+      0.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathLeverEAR": [
+    "Exhaust rocker EA R",
+    "P093-29",
+    "#928e83",
+    [
+      -37.0,
+      478.0,
+      0.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathLeverEAL": [
+    "Exhaust rocker EA L",
+    "P093-29",
+    "#928e83",
+    [
+      37.0,
+      -478.0,
+      0.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathLeverIBR": [
+    "Inlet rocker IB R",
+    "P093-22",
+    "#928e83",
+    [
+      37.0,
+      478.0,
+      0.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathLeverIBL": [
+    "Inlet rocker IB L",
+    "P093-22",
+    "#928e83",
+    [
+      -37.0,
+      -478.0,
+      0.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathLeverEBR": [
+    "Exhaust rocker EB R",
+    "P093-29",
+    "#928e83",
+    [
+      37.0,
+      478.0,
+      0.0
+    ],
+    "GA bank pushrods"
+  ],
+  "GAPathLeverEBL": [
+    "Exhaust rocker EB L",
+    "P093-29",
+    "#928e83",
+    [
+      -37.0,
+      -478.0,
+      0.0
+    ],
+    "GA bank pushrods"
+  ]
+}

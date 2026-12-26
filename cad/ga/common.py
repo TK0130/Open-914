@@ -24,9 +24,9 @@ def stud_grid(half_pitch):
 studs=stud_grid(62)
 def put(key,label,row,q,c,d,group):
     add('GA'+key,label,row,moved(q,datum),c,d,group)
-def bank(key,label,row,q,c,d,group):
+def bank(key,label,row,q,c,d,group,bank_x=-20):
     for s,side in [(1,'R'),(-1,'L')]:
-        a=moved(q,-20*X)
+        a=moved(q,bank_x*X)
         put(key+side,label+' '+side,row,a if s>0 else spun(a,Z,180),c,V(s*d.x,s*d.y,d.z),group)
 def along(q):
     return spun(q,X,-90)

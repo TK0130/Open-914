@@ -18,7 +18,7 @@ def spacer():
     path=Part.makeHelix(5.65,22.6,11.6)
     section=Part.Wire([Part.makeCircle(1.2,V(11.6,0,0),path.Edges[0].tangentAt(0))])
     return path.makePipeShell([section],True,True)
-def rocker(x,end,n):
+def rocker(x,end,n,axial_socket=False):
     # Elliptical web bulges behind the shaft. Recesses leave a raised rim
     # on the forging, a drilled boss for the adjuster and a relieved cup.
     sy=shaft_y;sz=shaft_z
@@ -31,8 +31,10 @@ def rocker(x,end,n):
         (11,13,5,-48,x+.39*(end.x-x),314),(11,11,4,-56,end.x,end.y+2)]],True,True)
     cup=Part.makeSphere(7.75,end+n*1.1)
     q=joined(pivot,[web,moved(eye,V(x,0,3)),foot,cup])
+    # Align the pole with the bore so the socket lip is a latitude in STEP.
+    socket=Part.makeSphere(5.13,end,n) if axial_socket else Part.makeSphere(5.13,end)
     cuts=[axle(x-10,sy,sz,10.035,20),bore(x,326,3,5.07,22),
-          Part.makeSphere(5.13,end),tunnel(end,n,-14,13.5,5.93),
+          socket,tunnel(end,n,-14,13.5,5.93),
           cyl(x,sy,-48,1.1,13)]
     for start in (x-6,x+4):
         cuts.append(yz(start,[(327,-18),(333,-7),(338,-8),(334,-20),(331,-24)],2,2))

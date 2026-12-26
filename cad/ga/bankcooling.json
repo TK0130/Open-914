@@ -1,0 +1,46 @@
+{
+  "GAPathTinL": [
+    "Upper tin for revised three-stud bank L",
+    "P107-28",
+    "#343638",
+    [
+      0.0,
+      -120.0,
+      220.0
+    ],
+    "GA bank tin"
+  ],
+  "GAPathTinR": [
+    "Upper tin for revised three-stud bank R",
+    "P107-06",
+    "#343638",
+    [
+      0.0,
+      120.0,
+      220.0
+    ],
+    "GA bank tin"
+  ],
+  "GAPathBranchL": [
+    "Left heater branch with forward socket",
+    "P169-14",
+    "#9a9b94",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "GA bank heater"
+  ],
+  "GAPathPipeL": [
+    "Left heater pipe to forward socket",
+    "P168-54",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      105.0
+    ],
+    "GA bank heater"
+  ]
+}

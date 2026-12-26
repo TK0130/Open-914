@@ -7,19 +7,19 @@ from tin import covers
 from front_systems import run,length_fit,path
 import math
 
-def axes(i):
+def axes(i,bank_x=-20):
     sign=-1 if i<3 else 1
     end=1 if i in (1,3) else -1
     a=math.radians(9)
     u=math.cos(a)/math.sqrt(2)
-    return V(1558-20*sign+end*70,sign*210,244),V(end*math.sin(a),sign*u,u)
+    return V(1558+bank_x*sign+end*70,sign*210,244),V(end*math.sin(a),sign*u,u)
 
 seat=22.5
 group='GA plug seating'
-def holes(s):
+def holes(s,bank_x=-20):
     tools=[]
     for i in ([1,2] if s<0 else [3,4]):
-        p,n=axes(i)
+        p,n=axes(i,bank_x)
         tools.append(Part.makeCylinder(13.6,90,p-datum+52*n,n))
     if s>0:tools.append(cyl(-128,118,90,16,80))
     return tools

@@ -1,9 +1,9 @@
 """Handed cooling tins. Section stations refer to the crank axis."""
 from common import *
 
-def covers(plug_tools=None):
+def covers(plug_tools=None,bank_x=-20):
     for s,key,row in [(1,'R','P107-06'),(-1,'L','P107-28')]:
-        mid=-20*s
+        mid=bank_x*s
         end=mid+157
         def station(x,h):
             # Top and return of a single pressed cover, open inboard.
@@ -11,12 +11,15 @@ def covers(plug_tools=None):
             # plug face descends into the outboard inlet flange.
             # Widen the leading mouth around the shaft and blade. The
             # passenger side has a shorter, horizontal guide underneath.
-            lip=266 if s<0 else 212
-            path=[(87,h),(lip if x<=-163 else 180,h),(284 if x<=-163 else 233,87),(301,87),(318,75),(318,65)]
+            lip,edge=((266 if s<0 else 212),284) if x<=-163 else (180,233)
+            # Bring the bend inboard of the plug cap only after the blade.
+            if x==-132 and bank_x>0 and s<0:lip,edge=218,242
+            path=[(87,h),(lip,h),(edge,87),(301,87),(318,75),(318,65)]
             pts=[V(x,s*y,z) for y,z in path]
             section=strip(pts,X,1.,13)
             return next(f.OuterWire for f in section.Faces if abs(f.CenterOfMass.x-x)<1e-6)
         stations=[(-189,146),(-163,146),(-81,121),(mid+96,121),(end-12,105),(end,96)]
+        if s<0 and bank_x>0:stations.insert(2,(-132,146-31*25/82))
         sections=[station(x,h) for x,h in stations]
         q=Part.makeLoft(sections,True,True)
         # The paired ports, outer fasteners and central ear are exposed

@@ -64,6 +64,10 @@ viewer/bankheads.js binary
 viewer/bankintake.js binary
 viewer/bankexhaust.js binary
 viewer/bankcylinders.js binary
+viewer/bankcooling.js binary
+viewer/bankrods.js binary
+viewer/bankleads.js binary
+viewer/bankfuel.js binary
 viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary

@@ -1602,22 +1602,22 @@
   "P092-30": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAPushIAR / GAPushIAL / GAPushEAR / GAPushEAL / GAPushIBR / GAPushIBL / GAPushEBR / GAPushEBL. GA 2.0 static valve drive study. Hollow pushrod shown in plate 113-05. Length based on a replacement. See cad/ga for sources and limitations."
+    "note": "GAPushIAR / GAPushIAL / GAPushEAR / GAPushEAL / GAPushIBR / GAPushIBL / GAPushEBR / GAPushEBL. GA 2.0 static valve drive study. Hollow pushrod shown in plate 113-05. Length based on a replacement. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathPushIAR, GAPathPushIAL, GAPathPushEAR, GAPathPushEAL, GAPathPushIBR, GAPathPushIBL, GAPathPushEBR, GAPathPushEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P092-43": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GATubeIAR / GATubeIAL / GATubeEAR / GATubeEAL / GATubeIBR / GATubeIBL / GATubeEBR / GATubeEBL. GA 2.0 static valve drive study. Tube geometry follows a 208 mm replacement. Verify revision. See cad/ga for sources and limitations."
+    "note": "GATubeIAR / GATubeIAL / GATubeEAR / GATubeEAL / GATubeIBR / GATubeIBL / GATubeEBR / GATubeEBL. GA 2.0 static valve drive study. Tube geometry follows a 208 mm replacement. Verify revision. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathTubeIAR, GAPathTubeIAL, GAPathTubeEAR, GAPathTubeEAL, GAPathTubeIBR, GAPathTubeIBL, GAPathTubeEBR, GAPathTubeEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P092-53": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASealInnerIAR / GASealInnerIAL / GASealInnerEAR / GASealInnerEAL / GASealInnerIBR / GASealInnerIBL / GASealInnerEBR / GASealInnerEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GASealInnerIAR / GASealInnerIAL / GASealInnerEAR / GASealInnerEAL / GASealInnerIBR / GASealInnerIBL / GASealInnerEBR / GASealInnerEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathSealInnerIAR, GAPathSealInnerIAL, GAPathSealInnerEAR, GAPathSealInnerEAL, GAPathSealInnerIBR, GAPathSealInnerIBL, GAPathSealInnerEBR, GAPathSealInnerEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P093-01": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASealOuterIAR / GASealOuterIAL / GASealOuterEAR / GASealOuterEAL / GASealOuterIBR / GASealOuterIBL / GASealOuterEBR / GASealOuterEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GASealOuterIAR / GASealOuterIAL / GASealOuterEAR / GASealOuterEAL / GASealOuterIBR / GASealOuterIBL / GASealOuterEBR / GASealOuterEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathSealOuterIAR, GAPathSealOuterIAL, GAPathSealOuterEAR, GAPathSealOuterEAL, GAPathSealOuterIBR, GAPathSealOuterIBL, GAPathSealOuterEBR, GAPathSealOuterEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P093-12": {
     "state": "Study",
@@ -1657,7 +1657,7 @@
   "P093-22": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverIAR, GAPathLeverIAL, GAPathLeverIBR, GAPathLeverIBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P093-38": {
     "state": "Study",
@@ -1672,7 +1672,7 @@
   "P093-29": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverEAR, GAPathLeverEAL, GAPathLeverEBR, GAPathLeverEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P096-05": {
     "state": "Study",
@@ -2027,12 +2027,12 @@
   "P107-06": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GATinR. GA air cooling study. Geometry and installation unverified. See cad/ga/PlugSeats.step for GASeatTinR. Inclined plug comparison in PlugReview.FCStd. Verify on car."
+    "note": "GATinR. GA air cooling study. Geometry and installation unverified. See cad/ga/PlugSeats.step for GASeatTinR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankCooling.step for GAPathTinR. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P107-28": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GATinL. Early GA through GA0 016 000. Pressing and plug centers unverified. See cad/ga/PlugSeats.step for GASeatTinL. Inclined plug comparison in PlugReview.FCStd. Verify on car."
+    "note": "GATinL. Early GA through GA0 016 000. Pressing and plug centers unverified. See cad/ga/PlugSeats.step for GASeatTinL. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankCooling.step for GAPathTinL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P132-19": {
     "state": "Study",
@@ -3217,7 +3217,7 @@
   "P153-31": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "RouteRail. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 210 mm. See cad/ga/FuelLoop.step for GasDelivery. Revised pose in InductionDrive.FCStd. Check on car."
+    "note": "RouteRail. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 210 mm. See cad/ga/FuelLoop.step for GasDelivery. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/BankFuel.step for GAPathGasDelivery. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P153-43": {
     "state": "Study",
@@ -3252,7 +3252,7 @@
   "P168-54": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "AuxPipeL. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. See cad/ga/HeaterFlow.step for FlowPipeL. Revised heater path in FlowDrive.FCStd. Verify on car."
+    "note": "AuxPipeL. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. See cad/ga/HeaterFlow.step for FlowPipeL. Revised heater path in FlowDrive.FCStd. Verify on car. See cad/ga/BankCooling.step for GAPathPipeL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P168-63": {
     "state": "Study",
@@ -3342,7 +3342,7 @@
   "P169-14": {
     "state": "Study",
     "path": "cad/ga/HeatGuides.step",
-    "note": "GuideDuctL. Left lower air guide. Bench study. BranchFit.FCStd records the earlier conflicts. See cad/ga/HeaterFlow.step for FlowBranchL. Revised heater path in FlowDrive.FCStd. Verify on car."
+    "note": "GuideDuctL. Left lower air guide. Bench study. BranchFit.FCStd records the earlier conflicts. See cad/ga/HeaterFlow.step for FlowBranchL. Revised heater path in FlowDrive.FCStd. Verify on car. See cad/ga/BankCooling.step for GAPathBranchL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P168-36": {
     "state": "Study",
@@ -3427,7 +3427,7 @@
   "P124-50": {
     "state": "Study",
     "path": "cad/ga/FuelLoop.step",
-    "note": "GasElbowLF, GasElbowLA, GasElbowRF, GasElbowRA, GasBridge, GasToReg. 7 x 2.5 fuel hose. Four 76.2 mm injector elbows, 863.6 mm crossover, estimated regulator connection and separate cold-start feed. See cad/ga/AirControls.step for GasStart. Revised pose in InductionDrive.FCStd. Check on car."
+    "note": "GasElbowLF, GasElbowLA, GasElbowRF, GasElbowRA, GasBridge, GasToReg. 7 x 2.5 fuel hose. Four 76.2 mm injector elbows, 863.6 mm crossover, estimated regulator connection and separate cold-start feed. See cad/ga/AirControls.step for GasStart. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/BankFuel.step for GAPathGasBridge, GAPathGasToReg, GAPathGasStart. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P115-44": {
     "state": "Study",
@@ -3547,7 +3547,7 @@
   "P396-59": {
     "state": "Study",
     "path": "cad/ga/PlugLeads.step",
-    "note": "HTCable1, HTCable4, HTCable3, HTCable2, HTCable0. Five leads in trial 7 mm stock. Do not use routed lengths to cut cable. See cad/ga/SparkPlugs.step for FireWire1, FireWire2, FireWire3, FireWire4. Inclined plug comparison in PlugReview.FCStd. Verify on car."
+    "note": "HTCable1, HTCable4, HTCable3, HTCable2, HTCable0. Five leads in trial 7 mm stock. Do not use routed lengths to cut cable. See cad/ga/SparkPlugs.step for FireWire1, FireWire2, FireWire3, FireWire4. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankLeads.step for GAPathWire1, GAPathWire2, GAPathWire3, GAPathWire4. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P397-19": {
     "state": "Study",
@@ -3577,7 +3577,7 @@
   "P117-04": {
     "state": "Study",
     "path": "cad/ga/VacuumLines.step",
-    "note": "VacLine12. 7 x 2.5 mm hose stock reference for the 24 inch sensor line. Verify stock and application."
+    "note": "VacLine12. 7 x 2.5 mm hose stock reference for the 24 inch sensor line. Verify stock and application. See cad/ga/BankFuel.step for GAPathSignal. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P396-56": {
     "state": "Study",

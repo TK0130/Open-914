@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -759,7 +759,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -830,6 +830,30 @@ assert len(bank['obstruction_mm3'])==11 and not any(bank['obstruction_mm3'].valu
 exch=read(ga_folder/'bank-exchange.json')
 assert len(exch)==9
 for row in exch.values():
+    assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
+service_parts=set().union(*(read(ga_folder/(t+'.json')) for t in ('bankcooling','bankrods','bankleads','bankfuel')))
+service_dx=read(ga_folder/'bank-service-offsets.json')
+service_keys=bank_keys|set(offsets)|service_parts|set(service_dx)
+assert len(service_parts)==53 and len(service_keys)==582
+assert not service_keys.intersection(('FlowBranchL','FlowPipeL','GASeatTinL','GASeatTinR','GasBridge','VacLine12'))
+assert features(ga_folder/'BankService.FCStd')=={k:'Part::Feature' for k in service_keys}
+script=(root/'viewer/bankcooling.js').read_text().splitlines()[2]
+assert json.loads(script.removeprefix('const serviceOffsets=').removesuffix(';'))==service_dx
+fit=read(ga_folder/'bank-service-fit.json')
+assert len(fit['pairs_mm3'])==1790 and max(fit['pairs_mm3'].values())<.001 and not fit['conflicts_mm3']
+assert all(set(k.split())<=service_keys for k in fit['pairs_mm3'])
+service=read(ga_folder/'bank-service-check.json')
+assert len(service['gap_mm'])==14 and min(service['gap_mm'].values())>=.25
+assert len(service['pushrods'])==8 and all(r['center_length_mm']==260 and r['misalignment_mm']<.001 for r in service['pushrods'].values())
+assert len(service['leads'])==4 and all(r['water_cap_mm2']>173 and r['cap_wire_mm']<=.05 and r['plug_wire_mm']<=.1 for r in service['leads'].values())
+assert len(service['heater_contact_mm2'])==2 and min(service['heater_contact_mm2'].values())>193
+assert len(service['blocked_mm3'])==3 and not any(service['blocked_mm3'].values())
+assert len(service['shift'])==15 and min(r['clearance_mm'] for r in service['shift'])>6
+assert read(ga_folder/'bank-fuel-lengths.json')=={'Bridge':863.6,'Delivery':210,'ToReg':166.5348,'Start':431.8,'Signal':609.6}
+assert set(read(ga_folder/'bank-wire-lengths.json'))==set('1234')
+exchange=read(ga_folder/'bank-service-exchange.json')
+assert set(exchange)=={'BankCooling-GAPathTinR'}
+for row in exchange.values():
     assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
 breather=read(ga_folder/'breather-check.json')
 revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))

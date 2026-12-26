@@ -12,7 +12,7 @@ fx,fy,fz=1301,170,114
 tip_y=241
 jx,jy=1383,232
 mouth=144
-def manifold(s):
+def manifold(s,left_x=1383):
     # Cross sections normal to X. Rise over the carrier, keep the oil can
     # clear, and return to the inboard side of the exchanger end plate.
     sections=[(-23,170,92,89),(-20,170,92,91),(23,170,92,91),
@@ -43,10 +43,10 @@ def manifold(s):
         stock.append(moved(cyl(0,y,-21,6.3,3),p))
         tools.extend([moved(cyl(0,y,-26,3.35,52),p),
                       Part.makeCone(3,5.6,1.4,p+V(0,y,-19.4))])
-    jx=1383 if s<0 else 1356
+    jx=left_x if s<0 else 1356
     neck=lathe([(27.65,79),(28.9,79),(28.9,mouth-7),(30,mouth-6),(30,mouth-4),
                 (28.9,mouth-3),(28.9,mouth),(27.65,mouth)],.34)
-    if s>0:
+    if s>0 or left_x<1360:
         # Short splayed foot closes the outboard edge on the rising seam.
         stock.append(cyl(jx,s*jy,89,29,28))
     stock.append(moved(neck,V(jx,s*jy,0)))

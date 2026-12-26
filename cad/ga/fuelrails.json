@@ -1,0 +1,46 @@
+{
+  "DJetRailL": [
+    "Fuel distributor L",
+    "P122-62",
+    "#c2ab7d",
+    [
+      -0.0,
+      -40.0,
+      -0.0
+    ],
+    "D-Jet fuel distributors"
+  ],
+  "DJetRailR": [
+    "Fuel distributor R",
+    "P123-05",
+    "#c2ab7d",
+    [
+      0.0,
+      40.0,
+      0.0
+    ],
+    "D-Jet fuel distributors"
+  ],
+  "DJetPlug": [
+    "M4 x 8 fuel pressure test plug",
+    "P123-01",
+    "#c3caca",
+    [
+      0.0,
+      -40.0,
+      48.0
+    ],
+    "D-Jet fuel distributors"
+  ],
+  "DJetSeal": [
+    "Test plug sealing ring",
+    "P123-01",
+    "#a56947",
+    [
+      0.0,
+      -40.0,
+      22.0
+    ],
+    "D-Jet fuel distributors"
+  ]
+}

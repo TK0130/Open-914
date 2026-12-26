@@ -49,10 +49,11 @@ def publish(title):
                 continue
         with np.load(root/'build'/'ga'/(k+'.npz')) as mesh:
             v,f=mesh['v'],mesh['f']
-            if title in ('gutter','boge') and len(f)>22000:
+            if title in ('gutter','boge','dashseal') and len(f)>22000:
                 sys.path.insert(0,str(root/'build'/'viewer-deps'))
                 import fast_simplification as fs
-                v,f=fs.simplify(v,f,target_count=22000,agg=8)
+                target=84000 if title=='dashseal' else 22000
+                v,f=fs.simplify(v,f,target_count=target,agg=8)
                 assert np.isfinite(v).all() and len(f)>10000
             v,f=split_creases(v,f)
         low=v.min(0)
@@ -177,5 +178,7 @@ if __name__=='__main__':
     publish('rearconnections')
     publish('hungexhaust')
     publish('pumphardware')
+    publish('dashseal')
+    publish('fuelrails')
     publish('hingetrace')
     publish('boge')

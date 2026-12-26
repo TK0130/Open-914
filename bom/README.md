@@ -4,19 +4,21 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,596 working lines** cover 2,526 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-| PET group | EC only | GA only | Both indicated | Review | Working lines | Outside |
-|---|---:|---:|---:|---:|---:|---:|
-| [0 · Tools & labels](0.jsonl) | 0 | 2 | 9 | 12 | 23 | 125 |
-| [1 · Engine](1.jsonl) | 99 | 108 | 40 | 509 | 756 | 1052 |
-| [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | 287 |
-| [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | 367 |
-| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | 114 |
-| [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | 17 |
-| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | 137 |
-| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | 209 |
-| [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | 403 |
-| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | 400 |
-| **Total** | **162** | **242** | **482** | **2710** | **3596** | **3111** |
+**2,861 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,861 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+
+| PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [0 · Tools & labels](0.jsonl) | 0 | 2 | 9 | 12 | 23 | **23** | 125 |
+| [1 · Engine](1.jsonl) | 99 | 108 | 40 | 509 | 756 | **612** | 1052 |
+| [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | **152** | 287 |
+| [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **279** | 367 |
+| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **138** | 114 |
+| [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **12** | 17 |
+| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **157** | 137 |
+| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **161** | 209 |
+| [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **705** | 403 |
+| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **622** | 400 |
+| **Total** | **162** | **242** | **482** | **2710** | **3596** | **2861** | **3111** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -145,6 +147,9 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P111-47 | 021 119 769 A | [GAStatWheel. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P111-48 | 271 821 767 | [GAStatBolt. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P111-50 | 021 119 955 | [GAStatSeal. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P122-62 | 022 133 315 B | [DJetRailL. Left distributor with test port, two injector branches and raised end. Bench study only. Pitch, bend and bore dimensions provisional.](../cad/ga/FuelRails.step) | Study |
+| P123-01 | N 090 196 1 | [DJetPlug and DJetSeal. M4 x 8 test port plug and separate sealing ring. Thread envelope only. Ring dimensions unverified.](../cad/ga/FuelRails.step) | Study |
+| P123-05 | 022 133 321 B | [DJetRailR. Right two-branch distributor without a pressure port. Bench study only. Pitch, bend and bore dimensions provisional.](../cad/ga/FuelRails.step) | Study |
 | P132-02 | 039 199 221 | [MountBracketL. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketL. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
 | P132-04 | 039 199 222 | [MountBracketR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketR. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
 | P132-06 | 039 199 231 | [MountRubberL / MountRubberR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegRubberL / RegRubberR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. SupportLowerL, SupportCoreL, SupportUpperL, SupportLowerR, SupportCoreR, SupportUpperR. Updated detail in cad/ga/SupportDetails.step. Both support sets in cad/ga/PowerSupports.step. Image reference CAD.](../cad/ga/Carrier.step) | Study |
@@ -640,9 +645,10 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P358-37 | 914 731 116 10 | [L22L Mirror base pad L · 809-00/8, second pad for optional RH mirror  /  L22R Mirror base pad R · 809-00/8, second pad for optional RH mirror](../cad/lighting.step) | Study |
 | P358-48 | 914 552 022 11 | [DashShelf / DashCarrier. Upper shelf with twin defrost slots. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P358-51 | 914 552 202 10 | [DialPlate. Flanged three-instrument panel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P358-52 | 914 552 263 10 | [DashStrip. Windshield to dash strip following U04. Crown, jaws and end cuts are photo estimates. No compression data.](../cad/ga/DashSeal.step) | Study |
 | P359-11 | 914 552 041 12 | [KneeRoll. Lower knee pad with upswept end cheeks. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P359-31 | 914 552 075 10 | [DashAsh. Hollow pull-out ashtray with padded front. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
-| P359-35 | 914 552 031 12 | [CrashPad. Upper dash pad with arched binnacle and ashtray recess. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P359-35 | 914 552 031 12 | [CrashPad. Closed windshield face, blind instrument recess and rolled driver edge. See cad/cabin/sightlines.json and cad/ga/DashFit.FCStd for the windshield study. Profile and clearances are estimates.](../cad/cabin/Cabin.step) | Study |
 | P361-21 | 914 552 556 10 | [GloveBarrel. Slotted glove compartment lock barrel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P361-47 | 914 552 051 11 | [GloveDoor. Glove compartment lid. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P361-51 | 914 552 086 10 | [GlovePull. Return handle with tapped-hole pilots. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |

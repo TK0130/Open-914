@@ -39,6 +39,8 @@ viewer/gaexhaust.js binary
 viewer/rearconnections.js binary
 viewer/hungexhaust.js binary
 viewer/pumphardware.js binary
+viewer/dashseal.js binary
+viewer/fuelrails.js binary
 viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary

@@ -1598,9 +1598,9 @@ const groups=["Tools & labels","Engine","Fuel, exhaust & heat","Clutch & transax
 ["P122-57","117-10","(27)","039 133 285 B","Support","1","GA","Unmodeled","","914-2,0","","","","model","","line"],
 ["P122-58","117-10","28","311 133 307","Hexagon nut","1","GA","Unmodeled","","914-4/1,7 914-2,0","","","","model","","line"],
 ["P122-60","117-10","29","311 133 309","Insulating piece","1","GA","Unmodeled","","914-4/1,7 914-2,0","","","","model","","line"],
-["P122-62","117-10","30","022 133 315 B","Fuel line","1","review","Unmodeled","/L","","Distributor","","","no specific engine","","line"],
-["P123-01","117-10","31","N 090 196 1","Hexagon-head bolt","1","review","Unmodeled","","","with Sealing ring M 4 X 8","","","no specific engine","","line"],
-["P123-05","117-10","32","022 133 321 B","Fuel line","1","review","Unmodeled","/R","","Distributor","","","no specific engine","","line"],
+["P122-62","117-10","30","022 133 315 B","Fuel line","1","review","Study","/L","","Distributor","cad/ga/FuelRails.step","DJetRailL. Left distributor with test port, two injector branches and raised end. Bench study only. Pitch, bend and bore dimensions provisional.","no specific engine","","line"],
+["P123-01","117-10","31","N 090 196 1","Hexagon-head bolt","1","review","Study","","","with Sealing ring M 4 X 8","cad/ga/FuelRails.step","DJetPlug and DJetSeal. M4 x 8 test port plug and separate sealing ring. Thread envelope only. Ring dimensions unverified.","no specific engine","","line"],
+["P123-05","117-10","32","022 133 321 B","Fuel line","1","review","Study","/R","","Distributor","cad/ga/FuelRails.step","DJetRailR. Right two-branch distributor without a pressure port. Bench study only. Pitch, bend and bore dimensions provisional.","no specific engine","","line"],
 ["P123-07","117-10","33","999 512 255 02","Hose clamp","11","review","Unmodeled","","","for Fuel hose $ 13 MM","","","no specific engine","","line"],
 ["P123-11","117-10","34","022 906 031 A","Injector valve","4","outside","Unmodeled","","914-4/1,7","Use also: 311.133.261 A M >> W0 057 460","","","model","","line"],
 ["P123-15","117-10","(34)","022 906 031 C","Injector valve","1","EC","Unmodeled","","914-1,8","","","","model","","line"],
@@ -5265,7 +5265,7 @@ const groups=["Tools & labels","Engine","Fuel, exhaust & heat","Clutch & transax
 ["P358-45","809-00","(10)","914 552 022 10","Bracket","1","outside","Unmodeled","-71","914-4","for Instruments","","","year","","line"],
 ["P358-48","809-00","(10)","914 552 022 11","Bracket","1","review","Study","72-","","for Instruments","cad/cabin/Cabin.step","DashShelf / DashCarrier. Upper shelf with twin defrost slots. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.","no specific engine","","line"],
 ["P358-51","809-00","11","914 552 202 10","Dashboard trim","1","review","Study","","","","cad/cabin/Cabin.step","DialPlate. Flanged three-instrument panel. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.","no specific engine","","line"],
-["P358-52","809-00","12","914 552 263 10","Sealing frame","1","review","Unmodeled","","","","","","no specific engine","","line"],
+["P358-52","809-00","12","914 552 263 10","Sealing frame","1","review","Study","","","","cad/ga/DashSeal.step","DashStrip. Windshield to dash strip following U04. Crown, jaws and end cuts are photo estimates. No compression data.","no specific engine","","line"],
 ["P358-53","809-00","13","999 507 228 00","Speed nut","6","review","Unmodeled","","","","","","no specific engine","","line"],
 ["P358-54","809-00","14","999 704 122 50","Rubber base","4","review","Unmodeled","","","","","","no specific engine","","line"],
 ["P358-55","809-00","15","900 076 010 02","Nut","4","review","Unmodeled","","","M 6","","","no specific engine","","line"],
@@ -5291,7 +5291,7 @@ const groups=["Tools & labels","Engine","Fuel, exhaust & heat","Clutch & transax
 ["P359-29","809-00","27","N 012 224 3","Spring washer","3","review","Unmodeled","","","B 4","","","no specific engine","","line"],
 ["P359-31","809-00","28","914 552 075 10","Ashtray","1","review","Study","","","Complete","cad/cabin/Cabin.step","DashAsh. Hollow pull-out ashtray with padded front. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.","no specific engine","","line"],
 ["P359-33","809-00","29","900 143 063 02","Oval-head sheetmetal screw","2","review","Unmodeled","","","B 3,9 X 9,5","","","no specific engine","","line"],
-["P359-35","809-00","30","914 552 031 12","Dashboard trim","1","review","Study","","","","cad/cabin/Cabin.step","CrashPad. Upper dash pad with arched binnacle and ashtray recess. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.","no specific engine","","line"],
+["P359-35","809-00","30","914 552 031 12","Dashboard trim","1","review","Study","","","","cad/cabin/Cabin.step","CrashPad. Closed windshield face, blind instrument recess and rolled driver edge. See cad/cabin/sightlines.json and cad/ga/DashFit.FCStd for the windshield study. Profile and clearances are estimates.","no specific engine","","line"],
 ["P359-36","809-00","31","N 015 429 2","Speed nut","2","review","Unmodeled","","","","","","no specific engine","","line"],
 ["P359-37","809-00","31","N 015 429 6","Speed nut","2","review","Unmodeled","","","","","","no specific engine","","line"],
 ["P359-38","809-00","32","900 143 007 02","Oval-head sheetmetal screw","2","review","Unmodeled","","","B 4,2 X 13","","","no specific engine","","line"],
@@ -6761,7 +6761,7 @@ const keys=records.map(r=>norm(r.join(' ')+plates[r[1]]));
 groups.forEach((n,i)=>$('sys').add(new Option(i+' · '+n,i)));
 [...new Set(records.map(r=>r[7]))].sort().forEach(v=>$('status').add(new Option(v,v)));
 const working=r=>!['supplement','outside'].includes(r[6]), pool=records.filter(working);
-$('stats').innerHTML=[[pool.length,'working lines'],[new Set(pool.map(r=>r[3]).filter(Boolean)).size,'distinct part numbers'],[pool.filter(r=>r[6]==='review').length,'fitment reviews'],[pool.filter(r=>r[7]==='Study').length,'PET lines in study'],[pool.filter(r=>r[7]==='CAD on file').length,'existing CAD line']].map(([n,t])=>'<div><b class="count">'+n.toLocaleString('en-US')+'</b>'+t+'</div>').join('');
+$('stats').innerHTML=[[pool.length,'working lines'],[pool.filter(r=>r[7]==='Unmodeled').length,'unmodeled rows'],[new Set(pool.map(r=>r[3]).filter(Boolean)).size,'distinct part numbers'],[pool.filter(r=>r[6]==='review').length,'fitment reviews'],[pool.filter(r=>r[7]==='Study').length,'PET lines in study'],[pool.filter(r=>r[7]==='CAD on file').length,'existing CAD line']].map(([n,t])=>'<div><b class="count">'+n.toLocaleString('en-US')+'</b>'+t+'</div>').join('');
 let page=0, size=50, list=[];
 function filter(){
 const scope=$('scope').value,sys=$('sys').value,status=$('status').value,terms=$('query').value.toLowerCase().split(/\s+/).map(norm);

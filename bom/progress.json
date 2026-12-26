@@ -877,7 +877,7 @@
   "P359-35": {
     "state": "Study",
     "path": "cad/cabin/Cabin.step",
-    "note": "CrashPad. Upper dash pad with arched binnacle and ashtray recess. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+    "note": "CrashPad. Closed windshield face, blind instrument recess and rolled driver edge. See cad/cabin/sightlines.json and cad/ga/DashFit.FCStd for the windshield study. Profile and clearances are estimates."
   },
   "P359-11": {
     "state": "Study",
@@ -3288,5 +3288,25 @@
     "state": "Study",
     "path": "cad/ga/PumpHardware.step",
     "note": "StrapWasher1, StrapWasher2. Image reference CAD. 6.4 mm bore on lower pump hangers. Check OD and thickness."
+  },
+  "P358-52": {
+    "state": "Study",
+    "path": "cad/ga/DashSeal.step",
+    "note": "DashStrip. Windshield to dash strip following U04. Crown, jaws and end cuts are photo estimates. No compression data."
+  },
+  "P122-62": {
+    "state": "Study",
+    "path": "cad/ga/FuelRails.step",
+    "note": "DJetRailL. Left distributor with test port, two injector branches and raised end. Bench study only. Pitch, bend and bore dimensions provisional."
+  },
+  "P123-01": {
+    "state": "Study",
+    "path": "cad/ga/FuelRails.step",
+    "note": "DJetPlug and DJetSeal. M4 x 8 test port plug and separate sealing ring. Thread envelope only. Ring dimensions unverified."
+  },
+  "P123-05": {
+    "state": "Study",
+    "path": "cad/ga/FuelRails.step",
+    "note": "DJetRailR. Right two-branch distributor without a pressure port. Bench study only. Pitch, bend and bore dimensions provisional."
   }
 }

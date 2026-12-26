@@ -27,7 +27,7 @@ const keys=records.map(r=>norm(r.join(' ')+plates[r[1]]));
 groups.forEach((n,i)=>$('sys').add(new Option(i+' · '+n,i)));
 [...new Set(records.map(r=>r[7]))].sort().forEach(v=>$('status').add(new Option(v,v)));
 const working=r=>!['supplement','outside'].includes(r[6]), pool=records.filter(working);
-$('stats').innerHTML=[[pool.length,'working lines'],[new Set(pool.map(r=>r[3]).filter(Boolean)).size,'distinct part numbers'],[pool.filter(r=>r[6]==='review').length,'fitment reviews'],[pool.filter(r=>r[7]==='Study').length,'PET lines in study'],[pool.filter(r=>r[7]==='CAD on file').length,'existing CAD line']].map(([n,t])=>'<div><b class="count">'+n.toLocaleString('en-US')+'</b>'+t+'</div>').join('');
+$('stats').innerHTML=[[pool.length,'working lines'],[pool.filter(r=>r[7]==='Unmodeled').length,'unmodeled rows'],[new Set(pool.map(r=>r[3]).filter(Boolean)).size,'distinct part numbers'],[pool.filter(r=>r[6]==='review').length,'fitment reviews'],[pool.filter(r=>r[7]==='Study').length,'PET lines in study'],[pool.filter(r=>r[7]==='CAD on file').length,'existing CAD line']].map(([n,t])=>'<div><b class="count">'+n.toLocaleString('en-US')+'</b>'+t+'</div>').join('');
 let page=0, size=50, list=[];
 function filter(){
 const scope=$('scope').value,sys=$('sys').value,status=$('status').value,terms=$('query').value.toLowerCase().split(/\s+/).map(norm);

@@ -733,14 +733,17 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
     assert len(detail)==count and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
     pairs=read(ga_folder/(tag+'-fit.json'))
-    assert (pairs or title=='HingeTrace') and max(pairs.values(),default=0)<.001
-    assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())==[title.encode()]+[(k+'  '+v[0]).encode() for k,v in detail.items()]
+    assert (pairs or title in ('HingeTrace','DashSeal')) and max(pairs.values(),default=0)<.001
+    # FreeCAD writes a single product directly, with no assembly wrapper.
+    expected=[] if count==1 else [title.encode()]
+    expected.extend((k+'  '+v[0]).encode() for k,v in detail.items())
+    assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())==expected,title
     objects,chunks=[json.loads(line.split('push(...')[1][:-2]) for line in (root/'viewer'/(tag+'.js')).read_text().splitlines()[:2]]
     assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
     for a,blob in zip(objects,chunks):
@@ -1339,6 +1342,18 @@ gaps=dimensions["clearance_mm"]
 assert {"DoorSkinL G34L","DoorSkinR G34R","GloveBin DashShelf"} <= set(gaps)
 assert len(gaps)==14 and min(gaps.values())>0
 assert gaps["DialPlate CrashPad"]<1.0 and gaps["TachRim SwitchShell"]>4
+assert gaps["CrashPad G01"]>4
+sightlines=read(cabin/"sightlines.json")
+assert len(sightlines)==len({tuple(r['eye_mm']) for r in sightlines})==15
+for r in sightlines:
+    shot=r['through_glass_and_blocked']
+    assert set(shot)=={'Combi','Tach','Speed'} and all(a==b and a>0 for a,b in shot.values())
+trim_check=read(ga_folder/'dash-glass.json')
+assert set(trim_check['clearance_mm'])=={'CrashPad','G01','G02','U04'}
+assert min(trim_check['clearance_mm'].values())>0 and max(trim_check['common_mm3'].values())<.001
+dash_keys={k for k,v in fittings.items() if v[4]!='Door furniture'}
+dash_keys.update('G01 G02 U01 U03 U04 G03L G03R G04 G05L G05R G06 DashStrip'.split())
+assert features(ga_folder/'DashFit.FCStd')=={k:'Part::Feature' for k in dash_keys}
 tail_pairs = 0
 for name, count, pairs in [("Hatch", 24, 49), ("Bumper", 6, 25)]:
     keys = groups[name]

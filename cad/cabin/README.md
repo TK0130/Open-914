@@ -23,16 +23,22 @@ Each [BOM](../../bom/README.md) entry links to the shared STEP assembly. Where a
 
 ![Exploded dashboard and instruments](exploded.png)
 
+## Windshield sightlines
+
+[Look through the windshield](https://tk0130.github.io/Open-914/#dashglass) or [remove the glass and cowl](https://tk0130.github.io/Open-914/#dashback). The [dash top photographs](https://914rubber.com/dash-top-for-914) show a continuous molded surface toward the windshield. The former sloping cut opened the hood all the way through. The [revised pad](dash.py) has a blind recess opening toward the driver, a rounded front wall, a return over the tachometer and clearance for the glass at the left A-pillar. Gauge cans and glass retain their positions. The section is inferred from images and existing CAD clearances.
+
+The [ray test](sightlines.py) samples the three case meshes on a 3 mm grid from 15 eye positions forward of the car. Only rays passing through G01 before reaching a case count. The pad alone intercepted [all 56,647 qualifying rays](sightlines.json). The previous pad left 56,132 of the same rays open. This tests the sampled views without relying on tint, trim, cowl or shading. It does not establish factory dimensions. The [lower windshield strip study](../ga/README.md#windshield-and-instrument-hood) checks the interface at the flange.
+
 ## Fit checks
 
 The [installed measurements](dimensions.json) give the shortest distances between the named solids, taken in the closed position. The 120 mm gauge pitch, nominal 0.9 mm plate-to-hood edge allowance and 1.2 mm carrier thickness are design choices for this study. They have no factory tolerance attached.
 
 | Interface | Clearance in this assembly |
 |---|---:|
-| Removable instrument plate to padded hood | 0.91 mm |
+| Removable instrument plate to padded hood | 0.90 mm |
 | Instrument plate to column switch housing | 4.10 mm |
 | Tachometer bezel to column switch housing | 4.09 mm |
-| Upper pad to windshield | 15.08 mm |
+| Upper pad to windshield | 4.69 mm |
 | Glovebox door to dash carrier | 1.00 mm |
 | Liner to upper shelf | 3.90 mm |
 | Door coverings to existing crank escutcheons | 0.55 mm each |
@@ -52,6 +58,7 @@ $fc = 'C:/Program Files/FreeCAD 1.1/bin/python.exe'
 & $fc cad/cabin/check.py
 & $fc cad/cabin/measure.py
 & $fc cad/master/tessellate.py
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/sightlines.py
 blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- Panel Left Right Bench Instruments
 python cad/cabin/board.py
 ```

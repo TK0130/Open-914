@@ -131,6 +131,26 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Windshield and instrument hood
+
+Inspect the [view through the glass](https://tk0130.github.io/Open-914/#dashglass), [bare dashboard from the same side](https://tk0130.github.io/Open-914/#dashback) or [strip alone](https://tk0130.github.io/Open-914/#dashstrip). The [82-part comparison](DashFit.FCStd) includes the cabin dashboard, cowl, windshield, flange, trim and new strip. The dashboard [STEP](../cabin/Cabin.step) and the strip [FreeCAD](DashSeal.FCStd) and [STEP](DashSeal.step) are separate. The strip is installed in the browser and comparison file only. The browser reduces the strip mesh to 84,000 triangles. All clearances use the original solids.
+
+[PET 809-00, item 12](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=358) identifies **914 552 263 10**. The [replacement extrusion end view](https://914rubber.com/windshield-to-dash-seal) shows a crowned cap, extended lips and two rounded legs. The [carrier photo](https://zyyz.com/motorsport/images/IMG_2991.JPG) shows the shelf below the glass. [DashStrip](dash_seal.py) follows 21 sections across the existing U04 edge at 61 mm intervals. Each section follows the crown and rake of the windshield. The legs straddle the sheet below the butyl. The CAD leaves a small assembly gap for inspection. The actual jaw preload, free profile and cut length require a sample.
+
+The [reopened solids](dash-glass.json) show 0.16 mm to U04, 0.22 mm to the pad, 1.85 mm to the butyl and 7.54 mm to glass. The seven candidate pairs have zero reported common volume. These are modeled gaps. See the [visibility test](../cabin/README.md#windshield-sightlines) for the change to the gauge hood itself.
+
+After rebuilding the master, run `dash_seal.py` followed by `dash_seal_check.py` with the FreeCAD Python interpreter from the repository root under `cad/ga/`. Run `python cad/ga/cooler_web.py` after all the browser studies are built.
+
+## D-Jet fuel distributors
+
+[Inspect the rails](https://tk0130.github.io/Open-914/#fuelrails) · [FreeCAD](FuelRails.FCStd) · [STEP](FuelRails.step) · [Generator](fuel_rails.py) · [Solid checks](fuelrails-fit.json)
+
+The [factory injection illustration](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=120) shows two injector drops per distributor, turned ends and one pressure tap. [Items 30–32](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=122) identify the left distributor **022 133 315 B**, **N 090 196 1** plug with sealing ring, and right distributor **022 133 321 B**. The plug is M4 × 8, represented by a smooth thread envelope. Its separate ring shares the kit row. [Item 50](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124) lists 7 × 2.5 mm hose.
+
+The study sweeps hollow tubes through tangent bends, opens the branch bores into the main passage and models the rolled mouths. The script tests for residual solids in the bores before export. All three candidate pairs have zero reported common volume. Run `cad/ga/fuel_rails.py` with FreeCAD Python before repacking the browser.
+
+**Bench study only.** The 124 mm trial pitch comes from the engine model. The actual injection takeoff pitch may differ. The 8 mm OD, 6 mm bore, 19 mm bend radius, end clocking, boss and seal dimensions are estimates. The bench separation does not represent engine connections. Measure both rails, injector axes and regulator position before routing hoses. No pressure or sealing performance is inferred.
+
 ## GA hanger and pump hardware
 
 [Hanger and flanges](https://tk0130.github.io/Open-914/#gahanger) · [Cover studs](https://tk0130.github.io/Open-914/#coverposts) · [Revised exhaust](https://tk0130.github.io/Open-914/#newexhaust) · [Pump straps](https://tk0130.github.io/Open-914/#pumpmount) · [Hose clip](https://tk0130.github.io/Open-914/#clipdetail) · [973-part FreeCAD assembly](HangerDrive.FCStd)

@@ -1,0 +1,31 @@
+{
+  "open_inlet_gaps_mm": {
+    "LF": 24.7,
+    "LA": 24.7,
+    "RF": 24.7,
+    "RA": 24.7
+  },
+  "contacts_mm2": {
+    "CanSocketLF": 382.9023,
+    "CanSeatLF": 51.2859,
+    "SocketInletLF": 16.9948,
+    "SocketPin1LF": 1.6361,
+    "SocketPin2LF": 1.6361,
+    "CanSocketLA": 382.9023,
+    "CanSeatLA": 51.2859,
+    "SocketInletLA": 16.9948,
+    "SocketPin1LA": 1.6361,
+    "SocketPin2LA": 1.6361,
+    "CanSocketRF": 382.9023,
+    "CanSeatRF": 51.2859,
+    "SocketInletRF": 16.9948,
+    "SocketPin1RF": 1.6361,
+    "SocketPin2RF": 1.6361,
+    "CanSocketRA": 382.9023,
+    "CanSeatRA": 51.2859,
+    "SocketInletRA": 16.9948,
+    "SocketPin1RA": 1.6361,
+    "SocketPin2RA": 1.6361
+  },
+  "common_mm3": {}
+}

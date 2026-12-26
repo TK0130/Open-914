@@ -3308,5 +3308,70 @@
     "state": "Study",
     "path": "cad/ga/FuelRails.step",
     "note": "DJetRailR. Right two-branch distributor without a pressure port. Bench study only. Pitch, bend and bore dimensions provisional."
+  },
+  "P123-16": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "JetCanLF, JetSocketLF, JetInletLF, JetPin1LF, JetPin2LF, JetCanLA, JetSocketLA, JetInletLA, JetPin1LA, JetPin2LA, JetCanRF, JetSocketRF, JetInletRF, JetPin1RF, JetPin2RF, JetCanRA, JetSocketRA, JetInletRA, JetPin1RA, JetPin2RA. Four GA green-top injectors. External case, connector, terminals and inlet share the injector number. No metering internals."
+  },
+  "P122-35": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "JetSeatLF, JetSeatLA, JetSeatRF, JetSeatRA. Inner seat, nominal 8.5 x 13.6 x 5.1 mm from a replacement listing. Compression unknown."
+  },
+  "P122-44": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "JetCushionLF, JetCushionLA, JetCushionRF, JetCushionRA. Outer cushion, 32 x 8 mm envelope from VW Classic Parts. ID and section estimated."
+  },
+  "P121-42": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "DRegCup, DRegCap, DRegTail, DRegInlet, DRegAdjust, DRegLock. Pressure regulator, external pressing, ports and adjuster. Proportioned from a DS 11194 replacement. No pressure calibration."
+  },
+  "P122-60": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "DRegInsulator. Insulator under the regulator. Profile and thickness need a sample."
+  },
+  "P122-58": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "DRegNut. Axial stem retaining nut. Thread and wrench size are estimates."
+  },
+  "P169-14": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideDuctL. Left lower air guide. Bench study. See BranchFit.FCStd for unresolved fan, J-pipe, elbow and bar conflicts."
+  },
+  "P168-36": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideLidL. Numbered left inspection lid through GA 012220. Mirrored estimate from the opposite VW cover. Check engine number."
+  },
+  "P168-49": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideSealL. Left inspection gasket. Flange holes and section estimated."
+  },
+  "P168-52": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideScrew1L, GuideScrew2L, GuideScrew1R, GuideScrew2R. Four AM6 x 12 oval screws. Smooth shanks and estimated countersinks."
+  },
+  "P169-15": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideDuctR. Right lower air guide. Bench study. See BranchFit.FCStd for unresolved fan, J-pipe, elbow and bar conflicts."
+  },
+  "P168-26": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideLidR. Numbered right inspection lid through GA 012220. VW 87 x 43 x 15 mm envelope. Porsche orientation per PET."
+  },
+  "P168-46": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideSealR. Right inspection gasket. Flange holes and section estimated."
   }
 }

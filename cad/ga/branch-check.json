@@ -1,0 +1,74 @@
+{
+  "L": {
+    "shift_mm": [
+      1322.0,
+      -155.0,
+      52.0
+    ],
+    "lid_mm": [
+      43.0,
+      87.0,
+      15.0
+    ],
+    "seats_mm2": [
+      1408.3772,
+      1557.6319,
+      67.574,
+      67.574
+    ],
+    "fan_gap_mm": 208.0,
+    "socket_to_pipe_mm": [
+      6.0,
+      -1.0,
+      58.0
+    ],
+    "end_contact_mm2": 208.9772,
+    "solid_inside_probe_mm3": 960.0,
+    "comparison_mm3": {
+      "GuideDuctL GAAirInlet": 0,
+      "GuideDuctL GAAirOutlet": 0,
+      "GuideDuctL SupportBar": 1158.56947,
+      "GuideDuctL HXFrontL": 0,
+      "GuideDuctL HXElbowL": 8.17068,
+      "GuideLidL SupportBar": 0,
+      "GuideLidL HXElbowL": 0,
+      "GuideSealL SupportBar": 0
+    }
+  },
+  "R": {
+    "shift_mm": [
+      1322.0,
+      155.0,
+      52.0
+    ],
+    "lid_mm": [
+      43.0,
+      87.0,
+      15.0
+    ],
+    "seats_mm2": [
+      1408.3772,
+      1557.6319,
+      67.574,
+      67.574
+    ],
+    "fan_gap_mm": 88.2297,
+    "socket_to_pipe_mm": [
+      -37.0,
+      77.0,
+      108.0
+    ],
+    "end_contact_mm2": 208.9772,
+    "solid_inside_probe_mm3": 960.0,
+    "comparison_mm3": {
+      "GuideDuctR GAAirInlet": 0,
+      "GuideDuctR GAAirOutlet": 0,
+      "GuideDuctR SupportBar": 1032.23069,
+      "GuideDuctR HXFrontR": 0,
+      "GuideDuctR HXElbowR": 76.11942,
+      "GuideLidR SupportBar": 0,
+      "GuideLidR HXElbowR": 0,
+      "GuideSealR SupportBar": 0
+    }
+  }
+}

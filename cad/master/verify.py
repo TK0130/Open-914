@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -767,6 +767,24 @@ for title,count in study_counts.items():
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
     aux.update(detail)
+jet_fit=read(ga_folder/'injection-check.json')
+assert set(jet_fit['open_inlet_gaps_mm'])=={'LF','LA','RF','RA'}
+assert set(jet_fit['open_inlet_gaps_mm'].values())=={24.7}
+assert len(jet_fit['contacts_mm2'])==20 and min(jet_fit['contacts_mm2'].values())>0
+assert max(jet_fit['common_mm3'].values(),default=0)<.001
+jet_keys=set(read(ga_folder/'injection.json'))|set(read(ga_folder/'fuelrails.json'))
+assert len(jet_keys)==40 and features(ga_folder/'InjectionFit.FCStd')=={k:'Part::Feature' for k in jet_keys}
+branches=read(ga_folder/'branch-check.json')
+guide_keys=set(read(ga_folder/'heatguides.json'))|set('SupportBar GAAirInlet GAAirOutlet AuxPipeL AuxPipeR HXElbowL HXElbowR HXFrontL HXFrontR'.split())
+assert len(guide_keys)==19 and features(ga_folder/'BranchFit.FCStd')=={k:'Part::Feature' for k in guide_keys}
+pose=json.loads((root/'viewer/heatguides.js').read_text().split('const guidePose=')[1].strip()[:-1])
+assert set(branches)=={'L','R'} and pose=={k:v['shift_mm'] for k,v in branches.items()}
+for h,r in branches.items():
+    assert r['lid_mm']==[43,87,15] and len(r['seats_mm2'])==4 and min(r['seats_mm2'])>0
+    # This trial has unresolved gaps and overlaps, and must stay off the installed car.
+    assert r['solid_inside_probe_mm3']==960 and r['end_contact_mm2']>0 and r['fan_gap_mm']>0
+    assert r['comparison_mm3']['GuideDuct'+h+' SupportBar']>0
+    assert r['comparison_mm3']['GuideDuct'+h+' HXElbow'+h]>0
 hood=read(ga_folder/'hooddetail.json')
 tubes={k for k,r in hood.items() if r[4]=='Headlamp drains'}
 assert len(tubes)==4

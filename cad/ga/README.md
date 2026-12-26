@@ -141,6 +141,52 @@ The [reopened solids](dash-glass.json) show 0.16 mm to U04, 0.22 mm to the pad, 
 
 After rebuilding the master, run `dash_seal.py` followed by `dash_seal_check.py` with the FreeCAD Python interpreter from the repository root under `cad/ga/`. Run `python cad/ga/cooler_web.py` after all the browser studies are built.
 
+## GA injectors and regulator
+
+[Fuel bench](https://tk0130.github.io/Open-914/#injection) · [One injector](https://tk0130.github.io/Open-914/#injector) · [Regulator](https://tk0130.github.io/Open-914/#fuelreg) · [40-piece FreeCAD comparison](InjectionFit.FCStd) · [36 new solids](Injection.FCStd) · [STEP](Injection.step)
+
+**Image reference CAD.** The [generator](injection.py) uses the GA 2.0 D-Jet configuration. The [Porsche illustration](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=120) and [parts list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) distinguish the four GA 039 906 031 injectors through GA 016000 from EC and GC variants. The [Bosch 0 280 150 019 side view](https://www.injectorplanet.com/products/bosch-0280150019-porsche-039906031) informs the stepped case, nozzle, groove, green angled socket and hose nipple. The two terminals share the injector number. Internal windings, valve travel, electrical plug and retaining plate are outside this study.
+
+| Feature | Dimensional basis | Still needed |
+| --- | --- | --- |
+| Inner seat 311 133 261 A | [Replacement dimensions](https://9zwo8.com/en/products/4x-valve-bearing-inner-gasket-injector-311133261a) of 8.5 mm bore, 13.6 mm OD and 5.1 mm height | Compression, material and installed section |
+| Outer seat 311 133 263 | [VW Classic Parts](https://www.volkswagen-classic-parts.com/catalog/en_de/part/311133263?ct=2&epis=034&f=type-4&g=vw-411-412) lists a 32 × 32 × 8 mm envelope | The 21 mm bore and edge profiles are estimates |
+| Regulator PCG 133 030 A | [D-Jet cross-reference](https://members.rennlist.com/pbanders/DJetParts.htm) identifies Bosch 0 280 160 001. Three [DS 11194 replacement views](https://www.ds.ind.br/pt/produtos/regulador-de-pressao/11194) show the pressed shells, rolled joint, radial inlet, mounting stem and socket adjuster. [PET item 7](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121) and items 28 and 29 distinguish the unit, nut and insulator. | Original can diameters, bracket, stem thread and port projection. Internal passages stop inside the case. No pressure calibration or fuel containment is implied. |
+
+The [bench check](injection-check.json) compares the actual STEP source solids after reopening their FreeCAD files. All four nozzle seats, housing joints, inlet lands and eight terminal roots have face contact. The 124 mm trial pitch follows the previous rails. Injector tips are aligned axially with their respective rail outlets with **24.7 mm of open space** between metal ends. This is a display spacing, unsuitable for cutting hose. The regulator is beside the bank for inspection. No hardware is located from measured engine datums. See [internal pair tests](injection-fit.json).
+
+## Lower heater branches
+
+[Left side](https://tk0130.github.io/Open-914/#guideleft) · [Right side](https://tk0130.github.io/Open-914/#guideright) · [Interface comparison](https://tk0130.github.io/Open-914/#branchfit) · [19-piece FreeCAD comparison](BranchFit.FCStd) · [Bench FreeCAD](HeatGuides.FCStd) · [STEP](HeatGuides.step)
+
+**Fit unresolved.** [PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) and the [heater flow illustration](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/236738-q-about-heater-system.html) show separate J-pipes and a pair of lower branches between the fan housing and heat exchangers. The [guide study](heat_guides.py) includes a flattened hollow passage, offset seams, a beaded J-pipe socket, fan aperture, service opening, formed lid, separate gasket and two AM6 × 12 oval screws per side. The 1.1 mm wall, 71 mm screw pitch, flange shape and duct stations are estimates. Each socket allows 0.25 mm radial clearance on the modeled pipe when coaxial.
+
+The [87 × 43 × 15 mm VW listing](https://www.volkswagen-classic-parts.com/catalog/en_de/part/021256321D?ct=2&epis=034&f=type-4&g=vw-411-412), [cover photo](https://www.coolairvw.co.uk/product/021256321d-type4-heat-exchanger-air-inlet-cover-plate/) and [gasket reference](https://www.paruzzi.com/en/heat-exchanger-air-duct-inspection-cover-gasket-left/41086) constrain the pressing and two captive nuts. VW calls 021 256 321 D left. This model follows [Porsche PET page 168](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=168) for vehicle sides, using 321 D on the right and a mirrored estimate for 322 B on the left. The numbered lids apply through GA 012220. The later unnumbered alternatives remain open. The assembled cover and gasket orientation needs confirmation on a real branch. [Internal pair checks](heatguides-fit.json) report no solid overlap.
+
+### Why the guides remain separate
+
+The [comparison](branch-check.json) fixes each exit at the inboard land of the existing exchanger front plate, X 1452.5, Y ±245, Z 52 mm. The guide is held level for repeatability. The fan gap is the vertical distance to the first solid hit above each aperture centre. The J-pipe offset is the pipe end minus the socket mouth in vehicle XYZ. These measurements describe a failed CAD alignment trial.
+
+| Trial | Fan gap | J-pipe offset XYZ | Carrier overlap | Heater elbow overlap |
+| --- | ---: | --- | ---: | ---: |
+| Left | 208.00 mm | +6, −1, +58 mm | 1,158.57 mm³ | 8.17 mm³ |
+| Right | 88.23 mm | −37, +77, +108 mm | 1,032.23 mm³ | 76.12 mm³ |
+
+A 32 × 20 mm probe at each outlet intersects all 1.5 mm of the exchanger closing plate. The modeled fan housing also lacks the required lower apertures. No holes have been cut or guides added to the installed car. Survey both fan outlet footprints relative to the crank axis, the guide exit openings relative to the exhaust studs, and the two J-pipe directions before revising those castings and pressings.
+
+### Rebuild these service studies
+
+With the existing rail and HangerDrive models available, run these commands from the repository root. Use the master guide's Python environments and viewer dependencies.
+
+```powershell
+& $fc cad/ga/injection.py
+& $fc cad/ga/heat_guides.py
+& $fc cad/ga/branch_check.py
+python cad/ga/cooler_web.py
+python scripts/tracker.py
+python scripts/verify.py
+```
+
 ## D-Jet fuel distributors
 
 [Inspect the rails](https://tk0130.github.io/Open-914/#fuelrails) · [FreeCAD](FuelRails.FCStd) · [STEP](FuelRails.step) · [Generator](fuel_rails.py) · [Solid checks](fuelrails-fit.json)
@@ -192,7 +238,7 @@ The [hardware list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=154) 
 
 The [clearance report](hanger-clearance.json) replays all 15 trial positions against both revised left primary pipes. The minimum of the 60 rod and head measurements is **27.27 mm**, from the rod to the inner primary at X travel −10 mm and axial offset −4 mm. The earlier 11.40 mm rod-to-jacket check concerns a different surface. Neither includes heat growth, movement on the isolators or a calibrated shift pattern.
 
-[PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) identifies separate left and right guides 022 256 501 A and 022 256 502 A (items 24 and 25). They remain unmodelled. The following are minimum straight-line distances from each open J-pipe end face to nearby surfaces. They are unsuitable as hose lengths.
+[PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) identifies separate left and right guides 022 256 501 A and 022 256 502 A (items 24 and 25). See the [bench models and unresolved fit](#lower-heater-branches). The following are minimum straight-line distances from each open J-pipe end face to nearby surfaces. They are unsuitable as hose lengths.
 
 | Side | Open end in vehicle XYZ, mm | Fan outlet casting, mm | Heater elbow, mm |
 | --- | --- | ---: | ---: |
@@ -223,7 +269,7 @@ Both arms contact the flanges, but the central pressing overlaps the gearbox cov
 
 ### Heater air and rear fuel lines
 
-* [PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166), the [blower listing](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=169), a [single-outlet motor photo](https://www.ebay.com/p/1823307590) and [1973–74 routing discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/80853-heater-hoses.html) inform the left blower, left hose and capped passenger inlet. The scroll, outlet, 30-vane wheel, motor, saddle and clip are estimates. A radiused centreline fits the 55 × 460 mm hose. Both J pipes end above the missing lower ducts. The cap shares the pipe's tracker row pending identification.
+* [PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166), the [blower listing](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=169), a [single-outlet motor photo](https://www.ebay.com/p/1823307590) and [1973–74 routing discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/80853-heater-hoses.html) inform the left blower, left hose and capped passenger inlet. The scroll, outlet, 30-vane wheel, motor, saddle and clip are estimates. A radiused centreline fits the 55 × 460 mm hose. Both J pipes end above the trial lower ducts. The cap shares the pipe's tracker row pending identification.
 * [PET 201-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=151), the [GA engine connections](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153), the [three-port pump diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_FuelPump_1970-74.jpg) and [fuel line photos and routing notes](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/226015-fuel-line-routing.html) inform the return tee, pump branch and two sleeved shelf passages. Hose centrelines include engagement. The model uses 65 and 150 mm at the return junction and 210 and 820 mm at the engine. The holes at X 1391, Y 456 and 478 mm and the hose endpoints are trial coordinates. Rails, regulator, injectors, remaining clamps, bend limits and hot clearances need verification. Do not use this layout to route fuel on a vehicle.
 
 ### Side-shift clearance

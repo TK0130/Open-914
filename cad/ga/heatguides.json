@@ -1,0 +1,112 @@
+{
+  "GuideDuctL": [
+    "Lower fan and heater branch L",
+    "P169-14",
+    "#9a9b94",
+    [
+      0.0,
+      -33.0,
+      25.0
+    ],
+    "Heater branch L"
+  ],
+  "GuideLidL": [
+    "Heater inspection cover L",
+    "P168-36",
+    "#a2a9aa",
+    [
+      -0.0,
+      -33.0,
+      -44.0
+    ],
+    "Heater branch L"
+  ],
+  "GuideSealL": [
+    "Inspection cover gasket L",
+    "P168-49",
+    "#849ca2",
+    [
+      -0.0,
+      -33.0,
+      -20.0
+    ],
+    "Heater branch L"
+  ],
+  "GuideScrew1L": [
+    "Oval M6 x 12 screw 1 L",
+    "P168-52",
+    "#c3caca",
+    [
+      -0.0,
+      -33.0,
+      -66.0
+    ],
+    "Heater branch L"
+  ],
+  "GuideScrew2L": [
+    "Oval M6 x 12 screw 2 L",
+    "P168-52",
+    "#c3caca",
+    [
+      -0.0,
+      -33.0,
+      -66.0
+    ],
+    "Heater branch L"
+  ],
+  "GuideDuctR": [
+    "Lower fan and heater branch R",
+    "P169-15",
+    "#9a9b94",
+    [
+      0.0,
+      33.0,
+      25.0
+    ],
+    "Heater branch R"
+  ],
+  "GuideLidR": [
+    "Heater inspection cover R",
+    "P168-26",
+    "#a2a9aa",
+    [
+      0.0,
+      33.0,
+      -44.0
+    ],
+    "Heater branch R"
+  ],
+  "GuideSealR": [
+    "Inspection cover gasket R",
+    "P168-46",
+    "#849ca2",
+    [
+      0.0,
+      33.0,
+      -20.0
+    ],
+    "Heater branch R"
+  ],
+  "GuideScrew1R": [
+    "Oval M6 x 12 screw 1 R",
+    "P168-52",
+    "#c3caca",
+    [
+      0.0,
+      33.0,
+      -66.0
+    ],
+    "Heater branch R"
+  ],
+  "GuideScrew2R": [
+    "Oval M6 x 12 screw 2 R",
+    "P168-52",
+    "#c3caca",
+    [
+      0.0,
+      33.0,
+      -66.0
+    ],
+    "Heater branch R"
+  ]
+}

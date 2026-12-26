@@ -1,0 +1,398 @@
+{
+  "JetCanLF": [
+    "Nozzle and stepped solenoid case LF",
+    "P123-16",
+    "#484947",
+    [
+      -11.0,
+      -14.0,
+      -15.0
+    ],
+    "GA injectors"
+  ],
+  "JetSocketLF": [
+    "Green terminal housing LF",
+    "P123-16",
+    "#178453",
+    [
+      -11.0,
+      -14.0,
+      16.0
+    ],
+    "GA injectors"
+  ],
+  "JetInletLF": [
+    "Beaded fuel inlet LF",
+    "P123-16",
+    "#a6a798",
+    [
+      -11.0,
+      -14.0,
+      34.0
+    ],
+    "GA injectors"
+  ],
+  "JetSeatLF": [
+    "Inner valve seat LF",
+    "P122-35",
+    "#25282c",
+    [
+      -11.0,
+      -14.0,
+      -38.0
+    ],
+    "GA injectors"
+  ],
+  "JetCushionLF": [
+    "Outer support ring LF",
+    "P122-44",
+    "#272625",
+    [
+      -11.0,
+      -14.0,
+      -26.0
+    ],
+    "GA injectors"
+  ],
+  "JetPin1LF": [
+    "Terminal blade 1 LF",
+    "P123-16",
+    "#c49a5d",
+    [
+      -11.0,
+      -35.62325282965806,
+      26.413209738821394
+    ],
+    "GA injectors"
+  ],
+  "JetPin2LF": [
+    "Terminal blade 2 LF",
+    "P123-16",
+    "#c49a5d",
+    [
+      -11.0,
+      -35.62325282965806,
+      26.413209738821394
+    ],
+    "GA injectors"
+  ],
+  "JetCanLA": [
+    "Nozzle and stepped solenoid case LA",
+    "P123-16",
+    "#484947",
+    [
+      11.0,
+      -14.0,
+      -15.0
+    ],
+    "GA injectors"
+  ],
+  "JetSocketLA": [
+    "Green terminal housing LA",
+    "P123-16",
+    "#178453",
+    [
+      11.0,
+      -14.0,
+      16.0
+    ],
+    "GA injectors"
+  ],
+  "JetInletLA": [
+    "Beaded fuel inlet LA",
+    "P123-16",
+    "#a6a798",
+    [
+      11.0,
+      -14.0,
+      34.0
+    ],
+    "GA injectors"
+  ],
+  "JetSeatLA": [
+    "Inner valve seat LA",
+    "P122-35",
+    "#25282c",
+    [
+      11.0,
+      -14.0,
+      -38.0
+    ],
+    "GA injectors"
+  ],
+  "JetCushionLA": [
+    "Outer support ring LA",
+    "P122-44",
+    "#272625",
+    [
+      11.0,
+      -14.0,
+      -26.0
+    ],
+    "GA injectors"
+  ],
+  "JetPin1LA": [
+    "Terminal blade 1 LA",
+    "P123-16",
+    "#c49a5d",
+    [
+      11.0,
+      -35.62325282965806,
+      26.413209738821394
+    ],
+    "GA injectors"
+  ],
+  "JetPin2LA": [
+    "Terminal blade 2 LA",
+    "P123-16",
+    "#c49a5d",
+    [
+      11.0,
+      -35.62325282965806,
+      26.413209738821394
+    ],
+    "GA injectors"
+  ],
+  "JetCanRF": [
+    "Nozzle and stepped solenoid case RF",
+    "P123-16",
+    "#484947",
+    [
+      -11.0,
+      14.0,
+      -15.0
+    ],
+    "GA injectors"
+  ],
+  "JetSocketRF": [
+    "Green terminal housing RF",
+    "P123-16",
+    "#178453",
+    [
+      -11.0,
+      14.0,
+      16.0
+    ],
+    "GA injectors"
+  ],
+  "JetInletRF": [
+    "Beaded fuel inlet RF",
+    "P123-16",
+    "#a6a798",
+    [
+      -11.0,
+      14.0,
+      34.0
+    ],
+    "GA injectors"
+  ],
+  "JetSeatRF": [
+    "Inner valve seat RF",
+    "P122-35",
+    "#25282c",
+    [
+      -11.0,
+      14.0,
+      -38.0
+    ],
+    "GA injectors"
+  ],
+  "JetCushionRF": [
+    "Outer support ring RF",
+    "P122-44",
+    "#272625",
+    [
+      -11.0,
+      14.0,
+      -26.0
+    ],
+    "GA injectors"
+  ],
+  "JetPin1RF": [
+    "Terminal blade 1 RF",
+    "P123-16",
+    "#c49a5d",
+    [
+      -11.0,
+      35.62325282965806,
+      26.413209738821394
+    ],
+    "GA injectors"
+  ],
+  "JetPin2RF": [
+    "Terminal blade 2 RF",
+    "P123-16",
+    "#c49a5d",
+    [
+      -11.0,
+      35.62325282965806,
+      26.413209738821394
+    ],
+    "GA injectors"
+  ],
+  "JetCanRA": [
+    "Nozzle and stepped solenoid case RA",
+    "P123-16",
+    "#484947",
+    [
+      11.0,
+      14.0,
+      -15.0
+    ],
+    "GA injectors"
+  ],
+  "JetSocketRA": [
+    "Green terminal housing RA",
+    "P123-16",
+    "#178453",
+    [
+      11.0,
+      14.0,
+      16.0
+    ],
+    "GA injectors"
+  ],
+  "JetInletRA": [
+    "Beaded fuel inlet RA",
+    "P123-16",
+    "#a6a798",
+    [
+      11.0,
+      14.0,
+      34.0
+    ],
+    "GA injectors"
+  ],
+  "JetSeatRA": [
+    "Inner valve seat RA",
+    "P122-35",
+    "#25282c",
+    [
+      11.0,
+      14.0,
+      -38.0
+    ],
+    "GA injectors"
+  ],
+  "JetCushionRA": [
+    "Outer support ring RA",
+    "P122-44",
+    "#272625",
+    [
+      11.0,
+      14.0,
+      -26.0
+    ],
+    "GA injectors"
+  ],
+  "JetPin1RA": [
+    "Terminal blade 1 RA",
+    "P123-16",
+    "#c49a5d",
+    [
+      11.0,
+      35.62325282965806,
+      26.413209738821394
+    ],
+    "GA injectors"
+  ],
+  "JetPin2RA": [
+    "Terminal blade 2 RA",
+    "P123-16",
+    "#c49a5d",
+    [
+      11.0,
+      35.62325282965806,
+      26.413209738821394
+    ],
+    "GA injectors"
+  ],
+  "DRegCup": [
+    "Regulator lower pressing",
+    "P121-42",
+    "#a6a798",
+    [
+      -0.0,
+      -0.0,
+      -10.0
+    ],
+    "D-Jet pressure regulator"
+  ],
+  "DRegCap": [
+    "Rolled regulator cover",
+    "P121-42",
+    "#bcc0b6",
+    [
+      0.0,
+      0.0,
+      9.0
+    ],
+    "D-Jet pressure regulator"
+  ],
+  "DRegTail": [
+    "Axial outlet and mounting stem",
+    "P121-42",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -24.0
+    ],
+    "D-Jet pressure regulator"
+  ],
+  "DRegInlet": [
+    "Radial pressure inlet",
+    "P121-42",
+    "#a2a9aa",
+    [
+      -0.0,
+      -23.0,
+      -10.0
+    ],
+    "D-Jet pressure regulator"
+  ],
+  "DRegAdjust": [
+    "Socket adjuster",
+    "P121-42",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "D-Jet pressure regulator"
+  ],
+  "DRegLock": [
+    "Adjuster locknut",
+    "P121-42",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      20.0
+    ],
+    "D-Jet pressure regulator"
+  ],
+  "DRegInsulator": [
+    "Outlet insulator",
+    "P122-60",
+    "#25282c",
+    [
+      -0.0,
+      -0.0,
+      -38.0
+    ],
+    "D-Jet pressure regulator"
+  ],
+  "DRegNut": [
+    "Outlet retaining nut",
+    "P122-58",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "D-Jet pressure regulator"
+  ]
+}

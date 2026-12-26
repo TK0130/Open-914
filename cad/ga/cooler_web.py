@@ -127,6 +127,9 @@ def publish(title):
         check='hanger-check' if title=='hungexhaust' else 'pump-fitting-check'
         mapping=json.loads((here/(check+'.json')).read_text())['replacements']
         script+='const '+title+'Originals='+compact(list(mapping.values()))+';\n'
+    if title=='heatguides':
+        fit=json.loads((here/'branch-check.json').read_text())
+        script+='const guidePose='+compact({h:d['shift_mm'] for h,d in fit.items()})+';\n'
     if title=='rearconnections':
         script+='const shiftMotion='+compact(json.loads((here/'shift-motion.json').read_text()))+';\n'
     if title=='supportdetails':
@@ -180,5 +183,7 @@ if __name__=='__main__':
     publish('pumphardware')
     publish('dashseal')
     publish('fuelrails')
+    publish('injection')
+    publish('heatguides')
     publish('hingetrace')
     publish('boge')

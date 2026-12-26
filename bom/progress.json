@@ -2177,7 +2177,7 @@
   "P294-11": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06R in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR06R in cad/ga/Mounts.step for static comparison only. Factory gauge pending. Alternate in cad/ga/EngineServices.step. PumpShelf. Image reference CAD. Trial openings for rear services. Do not drill from this layout."
+    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06R in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR06R in cad/ga/Mounts.step for static comparison only. Factory gauge pending. Alternate in cad/ga/EngineServices.step. PumpShelf. Image reference CAD. Trial openings for rear services. Do not drill from this layout. cad/ga/RearConnections.step includes RouteShelf. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints."
   },
   "P297-45": {
     "state": "Study",
@@ -2977,7 +2977,7 @@
   "P152-24": {
     "state": "Study",
     "path": "cad/ga/FrontCircuits.step",
-    "note": "TunnelReturn. Return pipe through center tunnel. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+    "note": "TunnelReturn. Return pipe through center tunnel. US 1974 image and catalog study. Confirm dimensions and fit on the car. cad/ga/RearConnections.step includes RouteTunnel. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints."
   },
   "P153-61": {
     "state": "Study",
@@ -3017,7 +3017,7 @@
   "P274-61": {
     "state": "Study",
     "path": "cad/ga/EngineServices.step",
-    "note": "LinkCup. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+    "note": "LinkCup. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car. cad/ga/RearConnections.step includes TrialSocket. Image reference CAD. Flared opening for the 15-pose shift study. Retention and travel unverified."
   },
   "P274-59": {
     "state": "Study",
@@ -3142,12 +3142,12 @@
   "P161-13": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "JointWasherL1, JointWasherL2, JointWasherL3, JointWasherR1, JointWasherR2, JointWasherR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+    "note": "JointWasherL1, JointWasherL2, JointWasherL3, JointWasherR1, JointWasherR2, JointWasherR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/RearConnections.step includes BraceWasherL3, BraceWasherR1. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
   },
   "P161-15": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "JointNutL1, JointNutL2, JointNutL3, JointNutR1, JointNutR2, JointNutR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+    "note": "JointNutL1, JointNutL2, JointNutL3, JointNutR1, JointNutR2, JointNutR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/RearConnections.step includes BraceNutL3, BraceNutR1. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
   },
   "P161-41": {
     "state": "Study",
@@ -3183,5 +3183,80 @@
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
     "note": "FuelRearDelivery. Image reference CAD. PET hose cut length in the installed trial. Verify connections."
+  },
+  "P161-08": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "BraceTrial. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
+  },
+  "P152-37": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "RouteTee. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints."
+  },
+  "P152-40": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "RouteBranch. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints."
+  },
+  "P153-19": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "RoutePressure. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints."
+  },
+  "P153-46": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "RouteBootPressure, RouteBootReturn. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints."
+  },
+  "P153-35": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "RouteReturn. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints."
+  },
+  "P153-31": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "RouteRail. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 210 mm."
+  },
+  "P153-43": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "RouteRegulator. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 820 mm."
+  },
+  "P169-56": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "AuxScroll, AuxMotor, AuxRotor, AuxSpout. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry."
+  },
+  "P169-57": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "AuxPad. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry."
+  },
+  "P169-58": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "AuxStrap. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry."
+  },
+  "P169-60": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "AuxHose. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. PET 55 x 460 mm."
+  },
+  "P170-01": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "AuxClamp1. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry."
+  },
+  "P168-54": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "AuxPipeL. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry."
+  },
+  "P168-63": {
+    "state": "Study",
+    "path": "cad/ga/RearConnections.step",
+    "note": "AuxPipeR, AuxCap. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. Cap grouped with the pipe pending identification."
   }
 }

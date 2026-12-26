@@ -1,0 +1,299 @@
+{
+  "BraceTrial": [
+    "GA stamped muffler hanger - flange registration",
+    "P161-08",
+    "#363a3f",
+    [
+      -100.0,
+      -0.0,
+      -0.0
+    ],
+    "Hanger trial"
+  ],
+  "BraceWasherL3": [
+    "Washer on hanger L3",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -150.0,
+      -0.0,
+      -0.0
+    ],
+    "Hanger trial"
+  ],
+  "BraceNutL3": [
+    "Nut on hanger L3",
+    "P161-15",
+    "#c49a5d",
+    [
+      -195.0,
+      -0.0,
+      -0.0
+    ],
+    "Hanger trial"
+  ],
+  "BraceWasherR1": [
+    "Washer on hanger R1",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -150.0,
+      -0.0,
+      -0.0
+    ],
+    "Hanger trial"
+  ],
+  "BraceNutR1": [
+    "Nut on hanger R1",
+    "P161-15",
+    "#c49a5d",
+    [
+      -195.0,
+      -0.0,
+      -0.0
+    ],
+    "Hanger trial"
+  ],
+  "RouteTunnel": [
+    "Return line through tunnel to rear tee",
+    "P152-24",
+    "#b2aa88",
+    [
+      -0.0,
+      -0.0,
+      -75.0
+    ],
+    "Rear fuel plumbing"
+  ],
+  "RouteTee": [
+    "65 mm tunnel return connection",
+    "P152-37",
+    "#25282c",
+    [
+      0.0,
+      65.0,
+      0.0
+    ],
+    "Rear fuel plumbing"
+  ],
+  "RouteBranch": [
+    "150 mm branch from engine return",
+    "P152-40",
+    "#25282c",
+    [
+      -55.0,
+      -0.0,
+      -0.0
+    ],
+    "Rear fuel plumbing"
+  ],
+  "RoutePressure": [
+    "Pressure line through RH engine shelf",
+    "P153-19",
+    "#666b6c",
+    [
+      75.0,
+      0.0,
+      0.0
+    ],
+    "Rear fuel plumbing"
+  ],
+  "RouteBootPressure": [
+    "Shelf sleeve - Pressure",
+    "P153-46",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      48.0
+    ],
+    "Rear fuel plumbing"
+  ],
+  "RouteReturn": [
+    "Return line through RH engine shelf",
+    "P153-35",
+    "#666b6c",
+    [
+      75.0,
+      0.0,
+      0.0
+    ],
+    "Rear fuel plumbing"
+  ],
+  "RouteBootReturn": [
+    "Shelf sleeve - Return",
+    "P153-46",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      48.0
+    ],
+    "Rear fuel plumbing"
+  ],
+  "RouteShelf": [
+    "RH shelf with two fuel line passages",
+    "P294-11",
+    "#89a5b1",
+    [
+      0.0,
+      0.0,
+      128.0
+    ],
+    "Rear fuel plumbing"
+  ],
+  "RouteRail": [
+    "210 mm hose toward RH rail",
+    "P153-31",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      87.0
+    ],
+    "Rear fuel plumbing"
+  ],
+  "RouteRegulator": [
+    "820 mm hose toward LH regulator",
+    "P153-43",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      120.0
+    ],
+    "Rear fuel plumbing"
+  ],
+  "AuxScroll": [
+    "Pressed blower housing with underside inlet",
+    "P169-56",
+    "#363a3f",
+    [
+      -0.0,
+      -0.0,
+      -87.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "AuxMotor": [
+    "Motor and rolled mounting flange",
+    "P169-56",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      95.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "AuxRotor": [
+    "Centrifugal wheel and hub",
+    "P169-56",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "AuxSpout": [
+    "Single round outlet adaptor",
+    "P169-56",
+    "#585d61",
+    [
+      -73.0,
+      -0.0,
+      -0.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "AuxPad": [
+    "Rubber blower saddle",
+    "P169-57",
+    "#25282c",
+    [
+      -0.0,
+      -0.0,
+      -63.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "AuxStrap": [
+    "Bent outlet retaining clip",
+    "P169-58",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      64.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "AuxHose": [
+    "55 x 460 mm auxiliary hot-air hose",
+    "P169-60",
+    "#a57750",
+    [
+      0.0,
+      0.0,
+      125.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "AuxClamp1": [
+    "Hose band 1",
+    "P170-01",
+    "#a2a9aa",
+    [
+      0.0,
+      53.0,
+      0.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "AuxPipeL": [
+    "Hot-air J pipe L",
+    "P168-54",
+    "#585d61",
+    [
+      -0.0,
+      -82.0,
+      -0.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "AuxPipeR": [
+    "Hot-air J pipe R",
+    "P168-63",
+    "#585d61",
+    [
+      0.0,
+      82.0,
+      0.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "AuxCap": [
+    "Closed passenger-side inlet",
+    "P168-63",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      81.0
+    ],
+    "Auxiliary heater blower"
+  ],
+  "TrialSocket": [
+    "Selector socket with flared stem relief",
+    "P274-61",
+    "#e1d8b9",
+    [
+      0.0,
+      65.0,
+      0.0
+    ],
+    "Socket trial"
+  ]
+}

@@ -36,6 +36,7 @@ viewer/frontcircuits.js binary
 viewer/supportdetails.js binary
 viewer/engineservices.js binary
 viewer/gaexhaust.js binary
+viewer/rearconnections.js binary
 viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary

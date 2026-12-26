@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -756,7 +756,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -1091,6 +1091,27 @@ installed_exhaust={k for k,v in features(ga_folder/'ExhaustDrive.FCStd').items()
 assert len(installed_exhaust)==927 and installed_exhaust==new_drive|set(exhaust)|{'TunnelFeed','TunnelReturn','SleeveFeed','SleeveReturn'}
 can=read(ga_folder/'exhaust-exchange.json')['GAExhaust-SilencerCan']
 assert can['adaptive_delta_mm3']<.1 and can['centroid_delta_mm']<.001 and can['boundary_mm']<.001
+
+connections=read(ga_folder/'rearconnections.json')
+installed_connections={k for k,v in features(ga_folder/'ConnectedDrive.FCStd').items() if v=='Part::Feature'}
+rear_fit=read(ga_folder/'connections-check.json')
+hanger_trial={k for k,v in connections.items() if v[4]=='Hanger trial'}
+assert len(hanger_trial)==5 and len(installed_connections)==946
+assert set(rear_fit['replaced'])=={'PumpShelf','TunnelReturn','LinkCup'}
+assert installed_connections==(installed_exhaust-set(rear_fit['replaced']))|(set(connections)-hanger_trial)
+assert len(rear_fit['contacts_mm2'])==5 and min(rear_fit['contacts_mm2'].values())>0
+assert len(rear_fit['tested_mm3'])>=107
+assert {k for k,v in rear_fit['tested_mm3'].items() if v>.001}==set(rear_fit['comparison_only'])=={'BraceTrial ForkCover'}
+motion=read(ga_folder/'shift-motion.json')
+embedded=(root/'viewer/rearconnections.js').read_text().split('const shiftMotion=')[1].split(';')[0]
+assert json.loads(embedded)==motion and len(motion['groups'])==11
+poses=motion['samples']
+assert [(p['dx'],p['dy']) for p in poses]==[(x,y) for y in [-4,0,4] for x in [-10,-5,0,5,10]]
+for p in poses:
+    assert set(p['pose'])=={'front','rear','finger'} and all(len(t)==12 for t in p['pose'].values())
+    assert set(p['overlap_mm3'])==({'LinkCup ShiftBall'} if p['dy'] or p['dx'] else set())
+    assert p['gap_mm']['TrialSocket ShiftBall']>=.119 and p['gap_mm']['LinkRod SupportBar']>13.7
+    assert min(p['gap_mm']['LinkRod HX'+s+'L'] for s in ('Upper','Lower'))>11.39
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

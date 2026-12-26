@@ -7,20 +7,20 @@ test = """<script>
 (async()=>{
  const check=(x,m)=>{if(!x)throw Error(m)};
  const wait=async()=>{while(!ready)await new Promise(r=>setTimeout(r,50))};await wait();
- check(active.length===1624,'active');
+ check(active.length===1643,'active');
  check(active.filter(lateSupport).length===73&&!active.some(o=>supportSet.omitted.includes(o.key)||['TailCase','GACaseL','GACaseR'].includes(o.key)),'no old supports');
  check(active.every(o=>!cabinPose[o.key]||o.shift[0]===cabinPose[o.key][0]),'service cabin placement');
- check($('native').href.endsWith('/ExhaustDrive.FCStd')&&$('step').href.endsWith('/GAExhaust.step'),'installed exhaust');
+ check($('native').href.endsWith('/ConnectedDrive.FCStd')&&$('step').href.endsWith('/RearConnections.step'),'installed exhaust');
  check(active.find(o=>o.key==='SupportBar').number==='914 375 161 05'&&active.find(o=>o.key==='SupportHousingR').number==='914 375 025 00','mount numbers');
  const restPose=new Map(active.map(o=>[o.key,o.shift.slice()]));
  const shifted=o=>o.shift.some((x,i)=>Math.abs(x-restPose.get(o.key)[i])>.00001);
- check(active.filter(rearService).length===47&&!active.some(o=>retired.has(o.key)),'rear service registration');
+ check(active.filter(rearService).length===45&&!active.some(o=>retired.has(o.key)),'rear service registration');
  check(!scope.hidden&&scope.options[0].text==='Entire vehicle','whole car scope');
  scope.value='Part groups/Rear fuel pump';$('range').value=67;$('range').oninput();
  check(active.filter(shifted).length===16&&active.filter(shifted).every(o=>o.group==='Rear fuel pump'),'local pump explosion');
  scope.value='Assemblies/GA exhaust';scope.onchange();
  check(active.filter(shifted).length===54&&active.filter(shifted).every(hotSide),'exhaust scope');
- check(active.filter(tunnelFuel).length===4&&active.filter(exhaustParts).length===62,'exhaust and filter installed');
+ check(active.filter(tunnelFuel).length===3&&active.some(o=>o.key==='RouteTunnel')&&active.filter(exhaustParts).length===62,'exhaust and filter installed');
  scope.value='Assemblies/Engine supports';scope.onchange();
  check(active.some(shifted)&&active.filter(shifted).every(engineSupport),'switch assembly');
  scope.value='';scope.onchange();check(active.filter(shifted).length>900,'global explode');
@@ -28,10 +28,30 @@ test = """<script>
  check(partReference(catalog.find(o=>o.key==='E01L')).includes('unconfirmed'),'no invented number');
  check(partReference(catalog.find(o=>o.key==='SeatHeadL')).includes('assembly P/N'),'assembly number');
  const xy=canvas.getBoundingClientRect(),pt={clientX:xy.left+xy.width*.5,clientY:xy.top+xy.height*.5};
- const hit=draw(pt);check(hit,'pick');pick=hit;await show();$('hide').click();await wait();check(active.length===1623,'hide');
- $('restore').click();await wait();check(active.length===1624,'restore');
- for(const [key,n] of Object.entries({engine:365,powertrain:575,oil:71,cooler:24,arms:27,armleft:27,armbox:9,armpivot:6,armend:2,armbracket:2,armfit:10,armrail:4,mountcheck:21,mountleft:21,mountprofile:4,mountpad:4,mountboss:5,mountpair:8,rearhardware:18,liftpair:71,lamptravel:34,pivotinner:11,pivotouter:9,liftpod:5,powerfix:73,enginebar:41,gearfix:32,gearinsert:3,barsolo:1,supportdrive:817,servicedrive:861,exhaustdrive:927,gaexhaust:54,exhaustfit:63,leftheat:13,rightheat:13,primaries:18,muffler:30,fuelrear:24,filteronly:3,servicelayout:47,shiftrod:15,rearflow:16,pumpfit:17,flappers:10,heating:17,baseline:1389,sweep:49,bladeparts:12,distribution:27,drainfit:8,washroute:12,tankloops:9,fuelrun:13,circuits:71,cowlbay:91,airintake:13,airfan:4,wipers:19,wiperfit:33,wiperparts:19,washer:5,pipes:7,fuelfit:8,fuelbay:51,fueltank:43,fuelmount:11,filler:22,fuelsender:12,fuelcheck:48,fuelshaft:10,sparefit:29,spareclamp:5,towfit:3,stowfloor:8,stowcompare:4,frontbay:45,baycable:9,baypan:13,lampwell:5,baybrace:5,lampfit:21,crosspanel:30,nosebare:1,nosecheck:26,noseplug:1,lockseat:19,hoodtrace:35,tracehinge:5,lowerlock:9,lockpair:21,pullroute:17,hoodsprings:12,springend:6,hoodopen:35,gutter:22,gutterfit:42,hood:20,hoodframe:1,hoodhinge:3,hoodlatch:12,hoodbed:35,drains:6,drainpipe:1,lidseal:8,trough:7,sealprofile:2,divider:2,boge:16,damper:8,damperfoot:3,damperhead:4,sway:25,swaybar:1,swaylinks:3,swayjoint:3,swaysocket:1,swaymount:8,swayplates:2,swaystrap:2,shockpin:4,pinball:1,shocknut:2,pivotlocks:10,pivotnut:2,wheelends:10,endright:10,endbolt:2,endplate:1,endstack:48,enddisc:49,shimkit:21,camshims:3,cambolt:2,camplug:1,corrected:286,doorstations:8,revisedwheel:10,newrail:3,consolefit:3,archfit:6,wheelcheck:7,railcheck:3,strut:12,struthead:10,strutseat:3,strutbearing:11,tubfit:813,tubcar:1511,tubpan:56,tubseat:37,tubports:11,tubsides:22,tubparts:11,mounted:705,datums:43,mountcompare:42,casepads:8,datumbody:73,datumwall:9,transmount:32,transend:15,transcore:3,fork:1,tailfit:31,tailfloor:38,carrier:37,isolators:14,outermount:11,bar:1,lowerwall:1,mountfit:597,wallfit:98,cooling:56,airfit:421,airspace:60,fan:17,housing:19,flaps:18,thermostat:9,tin:2,oilfit:73,oilpump:32,pumppair:3,oilfilter:11,strainer:10,sender:10,pressure:8,timing:182,camshaft:14,camgears:7,pushrods:40,follower:5,rockerarms:36,rockerfit:65,valves:29,intake:7,exhaust:7,locks:4,chambers:5,crank:50,gacase:2,gahead:1,gabank:58,piston:10,flywheel:17,drivetrain:210,transaxle:27,diff:21,clutch:9,shaft:51,cvjoint:24,cvcore:8,rearhub:38,rearfit:45,rearbearing:33,frontaxle:229,suspension:41,spindle:56,caliper:24,discfit:32,splash:7,pivots:6,steering:42,rack:19,column:23,handwheel:12,universal:3,columnfit:28,rockers:2,leftsill:36,rightsill:36,jackpoint:3,sillend:4,sillbase:3,sillpin:2,hatch:24,hatchunder:15,rain:3,rearbumper:6,bumperback:6,cowl:2,cowlfit:15,windshield:8,glassfit:19,surround:15,post:25,signal:1,wheel:80,driver:11,shell:1,padding:6,trimseat:5,running:180,interior:559,dashboard:70,instruments:28,dashpanel:42,doorleft:14,doorright:13,cockpit:109,lower:91,pedals:18,boards:19,shifter:14,tunnel:23,handbrake:8,runners:39,release:4,grab:2,winder:4,allbrakes:152,targa:9,roofunder:9,roofline:56,trunk:41,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:371,front:42,rear:3,frontpan:16,rearpan:7,footwell:8,sillshell:9,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
- G.value=key;change();await wait();check(active.length===n,key+active.length);if(key==='nose'){$('face').click();check(Math.abs(az+pi/2)<1e-6,'front view')}
+ const hit=draw(pt);check(hit,'pick');const list=$('list');list.scrollTop=854;
+ const top=list.scrollTop,pageTop=window.scrollY;
+ drag=[pt.clientX,pt.clientY,0,false];canvas.onpointerup(pt);await wait();
+ const detail=inspect.state;
+ async function detailReady(n){
+  for(let i=0;i<150&&detail.active.length!==n;i++)await new Promise(r=>setTimeout(r,50));
+  check(detail.active.length===n&&!$('detailMessage').textContent&&detail.gl.getError()===0,'detail '+n+' '+$('detailMessage').textContent);
+ }
+ await detailReady(1);
+ check(pick===hit&&detail.active[0].key===hit.key&&list.scrollTop===top&&top>0&&window.scrollY===pageTop,'pick without scrolling');
+ const mainZoom=zoom;$('detailIn').click();check(detail.zoom>1&&zoom===mainZoom,'independent zoom');
+ $('detailSource').value='view/muffler';$('detailSource').onchange();await detailReady(30);
+ $('detailRange').value=275;$('detailRange').oninput();
+ check(detail.active.some(o=>o.shift.some(Boolean))&&+$('range').value===0&&pick===hit,'assembly explosion');
+ await selectPart(hit);await detailReady(1);
+ $('hide').click();await wait();check(active.length===1642,'hide');
+ $('restore').click();await wait();check(active.length===1643,'restore');
+ for(const [key,n] of Object.entries({engine:365,powertrain:575,oil:71,cooler:24,arms:27,armleft:27,armbox:9,armpivot:6,armend:2,armbracket:2,armfit:10,armrail:4,mountcheck:21,mountleft:21,mountprofile:4,mountpad:4,mountboss:5,mountpair:8,rearhardware:18,liftpair:71,lamptravel:34,pivotinner:11,pivotouter:9,liftpod:5,powerfix:73,enginebar:41,gearfix:32,gearinsert:3,barsolo:1,supportdrive:817,servicedrive:861,exhaustdrive:927,gaexhaust:54,connections:946,blower:11,fuelplumbing:34,hanger:5,hangerfit:15,shifttravel:16,shiftoriginal:16,exhaustfit:63,leftheat:13,rightheat:13,primaries:18,muffler:30,fuelrear:24,filteronly:3,servicelayout:47,shiftrod:15,rearflow:16,pumpfit:17,flappers:10,heating:17,baseline:1389,sweep:49,bladeparts:12,distribution:27,drainfit:8,washroute:12,tankloops:9,fuelrun:13,circuits:71,cowlbay:91,airintake:13,airfan:4,wipers:19,wiperfit:33,wiperparts:19,washer:5,pipes:7,fuelfit:8,fuelbay:51,fueltank:43,fuelmount:11,filler:22,fuelsender:12,fuelcheck:48,fuelshaft:10,sparefit:29,spareclamp:5,towfit:3,stowfloor:8,stowcompare:4,frontbay:45,baycable:9,baypan:13,lampwell:5,baybrace:5,lampfit:21,crosspanel:30,nosebare:1,nosecheck:26,noseplug:1,lockseat:19,hoodtrace:35,tracehinge:5,lowerlock:9,lockpair:21,pullroute:17,hoodsprings:12,springend:6,hoodopen:35,gutter:22,gutterfit:42,hood:20,hoodframe:1,hoodhinge:3,hoodlatch:12,hoodbed:35,drains:6,drainpipe:1,lidseal:8,trough:7,sealprofile:2,divider:2,boge:16,damper:8,damperfoot:3,damperhead:4,sway:25,swaybar:1,swaylinks:3,swayjoint:3,swaysocket:1,swaymount:8,swayplates:2,swaystrap:2,shockpin:4,pinball:1,shocknut:2,pivotlocks:10,pivotnut:2,wheelends:10,endright:10,endbolt:2,endplate:1,endstack:48,enddisc:49,shimkit:21,camshims:3,cambolt:2,camplug:1,corrected:286,doorstations:8,revisedwheel:10,newrail:3,consolefit:3,archfit:6,wheelcheck:7,railcheck:3,strut:12,struthead:10,strutseat:3,strutbearing:11,tubfit:813,tubcar:1511,tubpan:56,tubseat:37,tubports:11,tubsides:22,tubparts:11,mounted:705,datums:43,mountcompare:42,casepads:8,datumbody:73,datumwall:9,transmount:32,transend:15,transcore:3,fork:1,tailfit:31,tailfloor:38,carrier:37,isolators:14,outermount:11,bar:1,lowerwall:1,mountfit:597,wallfit:98,cooling:56,airfit:421,airspace:60,fan:17,housing:19,flaps:18,thermostat:9,tin:2,oilfit:73,oilpump:32,pumppair:3,oilfilter:11,strainer:10,sender:10,pressure:8,timing:182,camshaft:14,camgears:7,pushrods:40,follower:5,rockerarms:36,rockerfit:65,valves:29,intake:7,exhaust:7,locks:4,chambers:5,crank:50,gacase:2,gahead:1,gabank:58,piston:10,flywheel:17,drivetrain:210,transaxle:27,diff:21,clutch:9,shaft:51,cvjoint:24,cvcore:8,rearhub:38,rearfit:45,rearbearing:33,frontaxle:229,suspension:41,spindle:56,caliper:24,discfit:32,splash:7,pivots:6,steering:42,rack:19,column:23,handwheel:12,universal:3,columnfit:28,rockers:2,leftsill:36,rightsill:36,jackpoint:3,sillend:4,sillbase:3,sillpin:2,hatch:24,hatchunder:15,rain:3,rearbumper:6,bumperback:6,cowl:2,cowlfit:15,windshield:8,glassfit:19,surround:15,post:25,signal:1,wheel:80,driver:11,shell:1,padding:6,trimseat:5,running:180,interior:559,dashboard:70,instruments:28,dashpanel:42,doorleft:14,doorright:13,cockpit:109,lower:91,pedals:18,boards:19,shifter:14,tunnel:23,handbrake:8,runners:39,release:4,grab:2,winder:4,allbrakes:152,targa:9,roofunder:9,roofline:56,trunk:41,quarters:2,deck:2,nose:55,bumper:7,corner:55,wings:2,body:371,front:42,rear:3,frontpan:16,rearpan:7,footwell:8,sillshell:9,structure:118,inner:24,outer:17,skins:16,seat:1,foam:1,roller:1,seal40:3,seal38:3,rearalt:1})){
+ G.value=key;change();await wait();check(active.length===n,key+active.length);if(shiftStudy()){
+  check($('range').max==='4'&&+$('range').value===2,'travel scale');
+  $('shaftOffset').value=-4;$('range').value=0;draw();
+  check($('trialReadout').textContent.includes(key==='shifttravel'?'0.12 mm':'Interference')&&active.find(o=>o.key==='ShiftBall').shift.some(Boolean),'shift offset');
+ }
+ if(key==='nose'){$('face').click();check(Math.abs(az+pi/2)<1e-6,'front view')}
  }
  G.value='mountfit';change();await wait();$('range').value=123;draw();
  const sx=k=>active.find(o=>o.key===k).shift[0];
@@ -186,7 +206,7 @@ test = """<script>
  G.value='wallfit';change();await wait();$('range').value=123;draw();
  check($('trialReadout').textContent.includes('55.0 mm')&&sx('GAFanWheel')===123&&sx('MountWall')===0,'rim sample');
  G.value='cooling';change();await wait();
- check($('range').max==='100'&&$('trialReadout').hidden,'restore explode');
+ check($('range').max==='300'&&$('trialReadout').hidden,'restore explode');
  check(active.every(o=>!o.base&&viewFor(o)==='cooling')&&$('step').href.endsWith('/Cooling.step')&&$('native').href.endsWith('/Cooling.FCStd'),'cooling study');
  check(partReference(active.find(o=>o.key==='GAFanWheel')).includes('unconfirmed'),'fan GA reference');
  check(partReference(active.find(o=>o.key==='GAStatBody')).includes('021 119 159 A'),'thermostat number');
@@ -283,14 +303,14 @@ test = """<script>
   check($('list').childElementCount===list.length,name+' list');
   check($('loading').hidden===(expected.length>0),name+' empty state');
  }
- $('reset').click();await wait();check(active.length===1624&&!category.value,'reset category');
+ $('reset').click();await wait();check(active.length===1643&&!category.value,'reset category');
  G.value='roofunder';change();await wait();check(el<0,'underside pose');
  category.value='image reference CAD';category.onchange();await wait();check(active.length===9&&active.every(o=>roofKeys.has(o.key)),'roof studies');
  G.value='trunk';change();await wait();category.value='image reference CAD';category.onchange();await wait();
  check(active.length===catalog.filter(o=>trunkKeys.has(o.key)&&o.category===category.value).length,'rear studies');$('filter').value='view';listing();check($('list').childElementCount===active.length,'rear list');
  $('list').firstChild.click();await wait();check($('meta').textContent.includes('image reference CAD')&&$('report').href.includes(pick.key),'evidence');
  $('filter').value='all';G.value='service';$('reset').click();await wait();
- $('query').value="411407075B";listing();check($('list').childElementCount===2,'search');$('list').firstChild.click();await wait();$('isolate').click();await wait();check(active.length===1,'isolate');$('back').click();await wait();check(active.length===1624,'return');
+ $('query').value="411407075B";listing();check($('list').childElementCount===2,'search');$('list').firstChild.click();await wait();$('isolate').click();await wait();check(active.length===1,'isolate');$('back').click();await wait();check(active.length===1643,'return');
  G.value='front';change();await wait();$('range').value=52;draw();check(gl.getError()===0,'gl error');
  document.querySelector('h1').textContent='PASSED · '+catalog.length
 })().catch(e=>document.querySelector('h1').textContent='FAILED '+e.message)

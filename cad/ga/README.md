@@ -131,11 +131,36 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## Rear connections and shift travel
+
+[Blower](https://tk0130.github.io/Open-914/#blower) · [Fuel circuit](https://tk0130.github.io/Open-914/#fuelplumbing) · [Hanger conflict](https://tk0130.github.io/Open-914/#hangerfit) · [Shift travel](https://tk0130.github.io/Open-914/#shifttravel) · [Original socket](https://tk0130.github.io/Open-914/#shiftoriginal)
+
+**Image reference CAD.** The [27-part study](RearConnections.FCStd) and [STEP](RearConnections.step) cover 20 catalog rows, including five previously tracked rows. The [946-part cabin and drivetrain](ConnectedDrive.FCStd) replaces the earlier tunnel return, engine shelf and socket and adds the blower and fuel connections. It omits the hanger and its four relocated fasteners. The [927-part version](ExhaustDrive.FCStd) preserves all three earlier shapes.
+
+### Hanger registration
+
+The [039 251 067 photograph](https://sierramadrecollection.com/products/porsche-muffler-bracket-914-4-2-0-73-75-039-251-067) and [PET 202-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=160) inform the curved stamped arms, paired ribs and slotted ends. The trial locates each hook on the current inner flange stud at Y ±288 and Z 32 mm. A 2 mm sheet moves the model washers and nuts forward by 2 mm. The two upper holes at Y ±74 and Z 133 mm are estimates.
+
+Both arms contact the flanges, but the central pressing overlaps the gearbox cover by **5,798.52 mm³**. Measure the mounting studs, cover projection, rib section and flange offset together before resolving this conflict. The [107 static pair checks](connections-check.json) include the comparison stack in place of the original two washer and nut pairs. The five contact areas include the blower pad. The check uses candidate bounding boxes and omits the cut-only shelf from comparison with the older car. These checks cannot establish overall fit.
+
+### Heater air and rear fuel lines
+
+* [PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166), the [blower listing](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=169), a [single-outlet motor photo](https://www.ebay.com/p/1823307590) and [1973–74 routing discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/80853-heater-hoses.html) inform the left blower, left hose and capped passenger inlet. The scroll, outlet, 30-vane wheel, motor, saddle and clip are estimates. A radiused centreline fits the 55 × 460 mm hose. Both J pipes end above the missing lower ducts. The cap shares the pipe's tracker row pending identification.
+* [PET 201-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=151), the [GA engine connections](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153), the [three-port pump diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_FuelPump_1970-74.jpg) and [fuel line photos and routing notes](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/226015-fuel-line-routing.html) inform the return tee, pump branch and two sleeved shelf passages. Hose centrelines include engagement. The model uses 65 and 150 mm at the return junction and 210 and 820 mm at the engine. The holes at X 1391, Y 456 and 478 mm and the hose endpoints are trial coordinates. Rails, regulator, injectors, remaining clamps, bend limits and hot clearances need verification. Do not use this layout to route fuel on a vehicle.
+
+### Side-shift clearance
+
+The [ball cup photo](https://www.ebay.com/itm/151061718060) informs the relieved mouth. [JWest's adjustment instructions](https://www.jwesteng.com/shop/instructions/RennShift_web_instructions.pdf) provide context for linkage adjustment. Neither gives factory travel stops. The simulation holds the cross pin on its sliding axis, maintains pin-to-ball length and solves rear rod pitch and front tube roll for each ball centre. The selector swings about the model Y axis with a 36 mm arm.
+
+The [15 samples](shift-motion.json) use X offsets of −10, −5, 0, 5 and 10 mm at each of three axial offsets (−4, 0 and 4 mm). The original CAD cup intersects the stem in 14 poses. The flared trial retains the 9.12 mm spherical seat radius and leaves a minimum 0.12 mm gap to the model ball and stem. Minimum sampled rod clearances are 13.70 mm at the bar and 11.40 mm at the left upper jacket. These are discrete checks of rigid parts. They do not establish cup retention, gear engagement, motion between samples or clearance under engine movement.
+
+To reproduce, start with the preceding GA exhaust build. Run `rear_connections.py`, `connections_check.py`, `shift_motion.py` and `connections_assembly.py` with FreeCAD Python. Publish `rearconnections` with `cooler_web.py` after generating the motion data. The assembly script reopens the saved document and compares solid counts, volumes and centres of mass.
+
 ## GA exhaust and fuel filter
 
 [Explode the exhaust](https://tk0130.github.io/Open-914/#gaexhaust) · [See it under the car](https://tk0130.github.io/Open-914/#exhaustfit) · [Inspect the filter and pump](https://tk0130.github.io/Open-914/#fuelrear) · [FreeCAD](GAExhaust.FCStd) · [STEP](GAExhaust.step) · [Installed drivetrain and cabin](ExhaustDrive.FCStd)
 
-**Image reference CAD.** The 62 new solids cover 16 catalog rows. The [927-part installation](https://tk0130.github.io/Open-914/#exhaustdrive) adds those solids and the two existing tunnel fuel lines and their sleeves to the 861-part rear service study. The complete car includes the same changes. Both are static layouts. Check dimensions on an identified 1974 GA car before using this study for fabrication or service.
+**Image reference CAD.** The 62 new solids cover 16 catalog rows. The [927-part installation](https://tk0130.github.io/Open-914/#exhaustdrive) adds those solids and the two existing tunnel fuel lines and their sleeves to the 861-part rear service study. The current car extends this layout with the rear connections above. Check dimensions on an identified 1974 GA car before using this study for fabrication or service.
 
 ### Exhaust layout
 

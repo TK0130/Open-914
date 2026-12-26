@@ -122,6 +122,8 @@ def publish(title):
         trial=json.loads((here/'carrier-space.json').read_text())
         rim=next(p for p in trial['probes'] if p['y']==110)
         script+='const carrierTravel='+compact(dict(dx=trial['trial_shift_x'],gap=rim['revised_gap']))+';\n'
+    if title=='rearconnections':
+        script+='const shiftMotion='+compact(json.loads((here/'shift-motion.json').read_text()))+';\n'
     if title=='supportdetails':
         check=json.loads((here/'supports-check.json').read_text())
         script+='const supportSet='+compact({k:check[k] for k in ('omitted','engine','gearbox')})+';\n'
@@ -168,5 +170,6 @@ if __name__=='__main__':
     publish('supportdetails')
     publish('engineservices')
     publish('gaexhaust')
+    publish('rearconnections')
     publish('hingetrace')
     publish('boge')

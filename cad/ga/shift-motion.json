@@ -1,0 +1,990 @@
+{
+  "groups": {
+    "LinkTube": "front",
+    "LinkKnuckle": "front",
+    "LinkScrewFront": "front",
+    "LinkPin": "front",
+    "LinkRod": "rear",
+    "LinkBushL": "rear",
+    "LinkBushR": "rear",
+    "LinkHead": "rear",
+    "LinkCup": "rear",
+    "LinkScrewRear": "rear",
+    "ShiftBall": "finger"
+  },
+  "samples": [
+    {
+      "dx": -10,
+      "dy": -4,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.99919849198,
+          0.04002965924,
+          0.0,
+          -0.04002965924,
+          0.99919849198,
+          -9.66408367,
+          1.66681854,
+          0.7541972
+        ],
+        "rear": [
+          0.99999442449,
+          -0.00013367145,
+          0.00333663377,
+          0.0,
+          0.99919849198,
+          0.04002965924,
+          -0.00333931026,
+          -0.04002943606,
+          0.99919292094,
+          -9.51740965,
+          1.82079868,
+          -3.08937092
+        ],
+        "finger": [
+          0.96064535921,
+          0.0,
+          0.27777777778,
+          0.0,
+          1.0,
+          0.0,
+          -0.27777777778,
+          0.0,
+          0.96064535921,
+          112.08689481,
+          -4.0,
+          -581.14554049
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 2.16451,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 1.12531,
+        "LinkRod SupportBar": 13.77022,
+        "LinkRod HXUpperL": 11.39858,
+        "LinkRod HXLowerL": 11.44662,
+        "LinkScrewFront LinkRing": 9.33592,
+        "LinkKnuckle LinkRing": 2.54748,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 3.81568,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 162.29632
+      }
+    },
+    {
+      "dx": -5,
+      "dy": -4,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9992149816,
+          0.0396159127,
+          0.0,
+          -0.0396159127,
+          0.9992149816,
+          -4.55432692,
+          1.649738,
+          0.7460572
+        ],
+        "rear": [
+          0.99999028459,
+          -0.00017462809,
+          0.00440456855,
+          -0.0,
+          0.9992149816,
+          0.0396159127,
+          -0.00440802893,
+          -0.03961552781,
+          0.99920527382,
+          -4.35799756,
+          1.8508934,
+          -4.32759804
+        ],
+        "finger": [
+          0.99030797055,
+          0.0,
+          0.13888888889,
+          0.0,
+          1.0,
+          0.0,
+          -0.13888888889,
+          0.0,
+          0.99030797055,
+          35.00443938,
+          -4.0,
+          -291.6212258
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 2.72838,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 3.0,
+        "LinkRod SupportBar": 14.03674,
+        "LinkRod HXUpperL": 11.40636,
+        "LinkRod HXLowerL": 11.4539,
+        "LinkScrewFront LinkRing": 14.44567,
+        "LinkKnuckle LinkRing": 6.13252,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 4.14338,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 51.41357
+      }
+    },
+    {
+      "dx": 0,
+      "dy": -4,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.99922026089,
+          0.03948253055,
+          0.0,
+          -0.03948253055,
+          0.99922026089,
+          0.48179693,
+          1.64423098,
+          0.74343459
+        ],
+        "rear": [
+          0.99998868318,
+          -0.00018783689,
+          0.00475375876,
+          -0.0,
+          0.99922026089,
+          0.03948253055,
+          -0.00475746834,
+          -0.03948208374,
+          0.9992089529,
+          0.69464757,
+          1.86060031,
+          -4.73242056
+        ],
+        "finger": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -4.0,
+          0.0
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 2.95354,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 3.0,
+        "LinkRod SupportBar": 14.10527,
+        "LinkRod HXUpperL": 11.40887,
+        "LinkRod HXLowerL": 11.45624,
+        "LinkScrewFront LinkRing": 19.4818,
+        "LinkKnuckle LinkRing": 10.85451,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 4.03228,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 0.07804
+      }
+    },
+    {
+      "dx": 5,
+      "dy": -4,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9992149816,
+          0.0396159127,
+          0.0,
+          -0.0396159127,
+          0.9992149816,
+          5.44567308,
+          1.649738,
+          0.7460572
+        ],
+        "rear": [
+          0.99999028459,
+          -0.00017462809,
+          0.00440456855,
+          -0.0,
+          0.9992149816,
+          0.0396159127,
+          -0.00440802893,
+          -0.03961552781,
+          0.99920527382,
+          5.64200244,
+          1.8508934,
+          -4.32759804
+        ],
+        "finger": [
+          0.99030797055,
+          0.0,
+          -0.13888888889,
+          0.0,
+          1.0,
+          0.0,
+          0.13888888889,
+          0.0,
+          0.99030797055,
+          5.83777271,
+          -4.0,
+          293.65655198
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 2.63808,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 3.0,
+        "LinkRod SupportBar": 13.9927,
+        "LinkRod HXUpperL": 11.40636,
+        "LinkRod HXLowerL": 11.4539,
+        "LinkScrewFront LinkRing": 24.44567,
+        "LinkKnuckle LinkRing": 15.70099,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 4.06221,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 57.27887
+      }
+    },
+    {
+      "dx": 10,
+      "dy": -4,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.99919849198,
+          0.04002965924,
+          0.0,
+          -0.04002965924,
+          0.99919849198,
+          10.33591633,
+          1.66681854,
+          0.7541972
+        ],
+        "rear": [
+          0.99999442449,
+          -0.00013367145,
+          0.00333663377,
+          0.0,
+          0.99919849198,
+          0.04002965924,
+          -0.00333931026,
+          -0.04002943606,
+          0.99919292094,
+          10.48259035,
+          1.82079868,
+          -3.08937092
+        ],
+        "finger": [
+          0.96064535921,
+          0.0,
+          -0.27777777778,
+          0.0,
+          1.0,
+          0.0,
+          0.27777777778,
+          0.0,
+          0.96064535921,
+          53.75356148,
+          -4.0,
+          589.41001506
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 2.11124,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 1.0205,
+        "LinkRod SupportBar": 13.7035,
+        "LinkRod HXUpperL": 11.39858,
+        "LinkRod HXLowerL": 11.44662,
+        "LinkScrewFront LinkRing": 29.33592,
+        "LinkKnuckle LinkRing": 20.53051,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 3.76795,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 168.26063
+      }
+    },
+    {
+      "dx": -10,
+      "dy": 0,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          -10.14580701,
+          0.0,
+          0.0
+        ],
+        "rear": [
+          0.99999889974,
+          0.0,
+          -0.00148341167,
+          0.0,
+          1.0,
+          0.0,
+          0.00148341167,
+          0.0,
+          0.99999889974,
+          -10.20684281,
+          0.0,
+          1.70893645
+        ],
+        "finger": [
+          0.96064535921,
+          0.0,
+          0.27777777778,
+          0.0,
+          1.0,
+          0.0,
+          -0.27777777778,
+          0.0,
+          0.96064535921,
+          112.08689481,
+          0.0,
+          -581.14554049
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 2.1416,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 1.09315,
+        "LinkRod SupportBar": 17.65411,
+        "LinkRod HXUpperL": 12.0,
+        "LinkRod HXLowerL": 12.0,
+        "LinkScrewFront LinkRing": 8.85419,
+        "LinkKnuckle LinkRing": 2.28495,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 3.79701,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 164.12095
+      }
+    },
+    {
+      "dx": -5,
+      "dy": 0,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          -5.03610562,
+          0.0,
+          0.0
+        ],
+        "rear": [
+          0.99999993326,
+          0.0,
+          -0.00036534707,
+          0.0,
+          1.0,
+          0.0,
+          0.00036534707,
+          0.0,
+          0.99999993326,
+          -5.05137332,
+          0.0,
+          0.42088263
+        ],
+        "finger": [
+          0.99030797055,
+          0.0,
+          0.13888888889,
+          0.0,
+          1.0,
+          0.0,
+          -0.13888888889,
+          0.0,
+          0.99030797055,
+          35.00443938,
+          0.0,
+          -291.6212258
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 2.71126,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 3.0,
+        "LinkRod SupportBar": 17.91669,
+        "LinkRod HXUpperL": 12.0,
+        "LinkRod HXLowerL": 12.0,
+        "LinkScrewFront LinkRing": 13.96389,
+        "LinkKnuckle LinkRing": 5.709,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 4.13548,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 50.80671
+      }
+    },
+    {
+      "dx": 0,
+      "dy": 0,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "finger": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 3.27536,
+        "LinkCup ShiftBall": 0.12,
+        "LinkHead ShiftBall": 3.0,
+        "LinkRod SupportBar": 18.0,
+        "LinkRod HXUpperL": 12.0,
+        "LinkRod HXLowerL": 12.0,
+        "LinkScrewFront LinkRing": 19.0,
+        "LinkKnuckle LinkRing": 10.39001,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 4.44208,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {}
+    },
+    {
+      "dx": 5,
+      "dy": 0,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          4.96389438,
+          0.0,
+          0.0
+        ],
+        "rear": [
+          0.99999993326,
+          0.0,
+          -0.00036534707,
+          0.0,
+          1.0,
+          0.0,
+          0.00036534707,
+          0.0,
+          0.99999993326,
+          4.94862668,
+          0.0,
+          0.42088263
+        ],
+        "finger": [
+          0.99030797055,
+          0.0,
+          -0.13888888889,
+          0.0,
+          1.0,
+          0.0,
+          0.13888888889,
+          0.0,
+          0.99030797055,
+          5.83777271,
+          0.0,
+          293.65655198
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 2.71881,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 3.0,
+        "LinkRod SupportBar": 17.92034,
+        "LinkRod HXUpperL": 12.0,
+        "LinkRod HXLowerL": 12.0,
+        "LinkScrewFront LinkRing": 23.96389,
+        "LinkKnuckle LinkRing": 15.2273,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 4.14231,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 50.30807
+      }
+    },
+    {
+      "dx": 10,
+      "dy": 0,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          9.85419299,
+          0.0,
+          0.0
+        ],
+        "rear": [
+          0.99999889974,
+          0.0,
+          -0.00148341167,
+          0.0,
+          1.0,
+          0.0,
+          0.00148341167,
+          0.0,
+          0.99999889974,
+          9.79315719,
+          0.0,
+          1.70893645
+        ],
+        "finger": [
+          0.96064535921,
+          0.0,
+          -0.27777777778,
+          0.0,
+          1.0,
+          0.0,
+          0.27777777778,
+          0.0,
+          0.96064535921,
+          53.75356148,
+          0.0,
+          589.41001506
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 2.16536,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 1.14009,
+        "LinkRod SupportBar": 17.68378,
+        "LinkRod HXUpperL": 12.0,
+        "LinkRod HXLowerL": 12.0,
+        "LinkScrewFront LinkRing": 28.85419,
+        "LinkKnuckle LinkRing": 20.05346,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 3.81834,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 161.45889
+      }
+    },
+    {
+      "dx": -10,
+      "dy": 4,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.99911865692,
+          -0.04197510446,
+          0.0,
+          0.04197510446,
+          0.99911865692,
+          -10.61054444,
+          -1.77881856,
+          -0.71853547
+        ],
+        "rear": [
+          0.99997975998,
+          -0.00026706073,
+          -0.00635675279,
+          0.0,
+          0.99911865692,
+          -0.04197510446,
+          0.00636236021,
+          0.04197425488,
+          0.99909843474,
+          -10.85444707,
+          -1.47112891,
+          6.60529307
+        ],
+        "finger": [
+          0.96064535921,
+          0.0,
+          0.27777777778,
+          0.0,
+          1.0,
+          0.0,
+          -0.27777777778,
+          0.0,
+          0.96064535921,
+          112.08689481,
+          4.0,
+          -581.14554049
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 1.33947,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 0.96868,
+        "LinkRod SupportBar": 14.20218,
+        "LinkRod HXUpperL": 12.27282,
+        "LinkRod HXLowerL": 12.27283,
+        "LinkScrewFront LinkRing": 8.38946,
+        "LinkKnuckle LinkRing": 2.03167,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 3.33947,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 171.22914
+      }
+    },
+    {
+      "dx": -5,
+      "dy": 4,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.99913855556,
+          -0.04149875659,
+          0.0,
+          0.04149875659,
+          0.99913855556,
+          -5.50089641,
+          -1.75845378,
+          -0.71079695
+        ],
+        "rear": [
+          0.9999865347,
+          -0.00021535582,
+          -0.00518498182,
+          0.0,
+          0.99913855556,
+          -0.04149875659,
+          0.00518945225,
+          0.0414981978,
+          0.99912510186,
+          -5.70334138,
+          -1.51034041,
+          5.26286716
+        ],
+        "finger": [
+          0.99030797055,
+          0.0,
+          0.13888888889,
+          0.0,
+          1.0,
+          0.0,
+          -0.13888888889,
+          0.0,
+          0.99030797055,
+          35.00443938,
+          4.0,
+          -291.6212258
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 1.32313,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 3.0,
+        "LinkRod SupportBar": 13.97422,
+        "LinkRod HXUpperL": 12.28687,
+        "LinkRod HXLowerL": 12.29012,
+        "LinkScrewFront LinkRing": 13.4991,
+        "LinkKnuckle LinkRing": 5.30983,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 3.32313,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 58.15986
+      }
+    },
+    {
+      "dx": 0,
+      "dy": 4,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.99914490905,
+          -0.04134550418,
+          0.0,
+          0.04134550418,
+          0.99914490905,
+          -0.46480835,
+          -1.75190281,
+          -0.70830526
+        ],
+        "rear": [
+          0.9999884489,
+          -0.00019872556,
+          -0.00480235119,
+          -0.0,
+          0.99914490905,
+          -0.04134550418,
+          0.00480646115,
+          0.04134502659,
+          0.99913336783,
+          -0.65337285,
+          -1.52295091,
+          4.82448805
+        ],
+        "finger": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          4.0,
+          0.0
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 1.31794,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 3.0,
+        "LinkRod SupportBar": 13.88592,
+        "LinkRod HXUpperL": 12.2914,
+        "LinkRod HXLowerL": 12.29699,
+        "LinkScrewFront LinkRing": 18.53519,
+        "LinkKnuckle LinkRing": 9.94345,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 3.31794,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 0.19755
+      }
+    },
+    {
+      "dx": 5,
+      "dy": 4,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.99913855556,
+          -0.04149875659,
+          0.0,
+          0.04149875659,
+          0.99913855556,
+          4.49910359,
+          -1.75845378,
+          -0.71079695
+        ],
+        "rear": [
+          0.9999865347,
+          -0.00021535582,
+          -0.00518498182,
+          0.0,
+          0.99913855556,
+          -0.04149875659,
+          0.00518945225,
+          0.0414981978,
+          0.99912510186,
+          4.29665862,
+          -1.51034041,
+          5.26286716
+        ],
+        "finger": [
+          0.99030797055,
+          0.0,
+          -0.13888888889,
+          0.0,
+          1.0,
+          0.0,
+          0.13888888889,
+          0.0,
+          0.99030797055,
+          5.83777271,
+          4.0,
+          293.65655198
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 1.32256,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 3.0,
+        "LinkRod SupportBar": 13.92257,
+        "LinkRod HXUpperL": 12.28687,
+        "LinkRod HXLowerL": 12.29012,
+        "LinkScrewFront LinkRing": 23.4991,
+        "LinkKnuckle LinkRing": 14.7708,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 3.32256,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 51.27114
+      }
+    },
+    {
+      "dx": 10,
+      "dy": 4,
+      "pose": {
+        "front": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.99911865692,
+          -0.04197510446,
+          0.0,
+          0.04197510446,
+          0.99911865692,
+          9.38945556,
+          -1.77881856,
+          -0.71853547
+        ],
+        "rear": [
+          0.99997975998,
+          -0.00026706073,
+          -0.00635675279,
+          0.0,
+          0.99911865692,
+          -0.04197510446,
+          0.00636236021,
+          0.04197425488,
+          0.99909843474,
+          9.14555293,
+          -1.47112891,
+          6.60529307
+        ],
+        "finger": [
+          0.96064535921,
+          0.0,
+          -0.27777777778,
+          0.0,
+          1.0,
+          0.0,
+          0.27777777778,
+          0.0,
+          0.96064535921,
+          53.75356148,
+          4.0,
+          589.41001506
+        ]
+      },
+      "gap_mm": {
+        "LinkHead ShiftConsole": 1.33794,
+        "LinkCup ShiftBall": 0.0,
+        "LinkHead ShiftBall": 1.16822,
+        "LinkRod SupportBar": 14.07562,
+        "LinkRod HXUpperL": 12.27282,
+        "LinkRod HXLowerL": 12.27283,
+        "LinkScrewFront LinkRing": 28.38946,
+        "LinkKnuckle LinkRing": 19.59345,
+        "LinkRod LinkKnuckle": 3.0,
+        "ShiftBall ShiftConsole": 4.7,
+        "LinkCup ShiftConsole": 3.33794,
+        "TrialSocket ShiftBall": 0.12
+      },
+      "overlap_mm3": {
+        "LinkCup ShiftBall": 159.8692
+      }
+    }
+  ]
+}

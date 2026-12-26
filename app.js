@@ -219,7 +219,15 @@ const emissionGroups=['GA carbon canister','GA flashback arrestor'];
 const plugOmitted=new Set(['GAHeadL','GAHeadR','GATinL','GATinR','GasReturn']);
 const plugReview=o=>seatingGroups.includes(o.group)||((sparkPart(o)||sparkContext.has(o.key))&&!plugOmitted.has(o.key)&&!/^HT(Plug|Cable|Seal)[1-4]$/.test(o.key));
 const fillerParts=o=>ventGroups.includes(o.group);
+const breatherGroups=['GA forward breather','GA fan-end crankcase','GA linked breather','GA plenum trial','GA forward idle air'];
+const breatherExtras=new Set(('AuxGAHookA AuxGAHookF AuxGAPin AuxGAPlug AuxGASpring AuxGAStand AuxGAStop AuxGAValve AuxGAWire '+
+ 'BoxBand1 BoxBand2 BoxBoot BoxClipAI BoxClipAO BoxClipFI BoxClipFO BoxPaper BoxSeal FlowHousing FlowReturn GAAirLid GAFlapRod GasStart '+
+ 'InBootAL InBootAR InBootFL InBootFR TBCoil TBDisc TBLever TBScrewL TBScrewR TBSeal TBSpindle TBSwitch').split(' '));
+const breatherFit=o=>breatherGroups.includes(o.group)||breatherExtras.has(o.key)||(plugReview(o)&&!['VacPlenum','VacLine10'].includes(o.key));
 const serviceStudies={
+ breatherfit:['BreatherFit','BreatherIntake','ga-breather-and-intake-fit'],towercase:['BreatherPad','BreatherPad','ga-breather-and-intake-fit'],
+ oilpath:['BreatherFit','BreatherPad','ga-breather-and-intake-fit'],freshplenum:['BreatherIntake','BreatherIntake','ga-breather-and-intake-fit'],
+ revisedair:['BreatherFit','BreatherIntake','ga-breather-and-intake-fit'],
  plugreview:['PlugReview','PlugSeats','ga-inclined-spark-plugs'],plugtin:['PlugSeats','PlugSeats','ga-inclined-spark-plugs'],
  sparkplug:['SparkPlugs','SparkPlugs','ga-inclined-spark-plugs'],plugbank:['PlugReview','SparkPlugs','ga-inclined-spark-plugs'],
  oilfiller:['OilFiller','OilFiller','ga-oil-filler-and-breather'],fillerfit:['FillerFit','OilFiller','ga-oil-filler-and-breather'],
@@ -286,6 +294,11 @@ const views={
  dashglass:['Through the windshield',dashGlass,'Exterior view of the closed instrument hood. Hide the pad to reveal the three gauge cases.'],
  dashback:['Instrument hood from outside',dashboard,'Same direction with the glass and cowl removed. Rotate to inspect the driver side.'],
  dashstrip:['Lower windshield strip',o=>o.key==='DashStrip','Two legs follow the turned flange under the windshield. Free profile and compression need measurements.'],
+ breatherfit:['Fan-end filler and intake fit',breatherFit,'Photo-based fit trial with the revised heads, fuel return and air cleaner. The oil cap clears a 40 mm vertical lift in this model.'],
+ oilpath:['Filler, breather and throttle',o=>o.group===breatherGroups[0]||o.key.startsWith('GABreathe')||['VacNeck','TBSeal'].includes(o.key),'Follow the red breather hose to the plenum. The filler position still needs measurement on a GA case.'],
+ towercase:['Breather pad on the crankcase',o=>breatherGroups.slice(0,2).includes(o.group),'Explode to inspect the opening, pivot holes, wire bail and gasket on the two crankcase halves.'],
+ freshplenum:['Staggered air distributor',o=>o.key==='GABreatheBox','Four runner outlets, throttle seat, cold-start opening, idle bypass, breather and three vacuum ports. The shell contour is estimated.'],
+ revisedair:['Idle valve and bypass hoses',o=>o.group===breatherGroups[4]||['BoxPan','BoxCover','GABreatheBox','GASeatReturn'].includes(o.key),'Check the auxiliary air return beside the fuel line. The valve still needs a measured bracket position.'],
  plugreview:['Inclined plugs and revised cooling tin',plugReview,'Second trial. The four washers seat on the heads and all nine earlier overlaps clear in this arrangement. Bore directions and the distributor opening still need measurement.'],
  sparkplug:['Spark plug section',o=>o.group==='GA spark plugs'&&o.key.endsWith('1'),'Explode to see the shell, washer, insulator, central electrode, ground strap and terminal. The thread is a smooth M14 envelope.'],
  plugbank:['Right bank plug installation',o=>['GASeatHeadR','GASeatTinR','GAFlapGuide'].includes(o.key)||seatingGroups.slice(1).includes(o.group)&&o.key.endsWith('4')&&!o.key.startsWith('FireWire'),'Cylinder 4 at the oil cooler guide. The water cap sits on the outer bend. Explode for the connector and washer.'],
@@ -635,7 +648,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim',...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim',...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -1014,6 +1027,7 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
  if(o.key==='DashStrip')return 'dashstrip';
+ if(breatherGroups.includes(o.group))return 'breatherfit';
  if(seatingGroups.includes(o.group))return 'plugreview';
  if(fillerParts(o))return 'oilfiller';
  if(emissionGroups.includes(o.group))return o.key.startsWith('VaporLine')?'vaporlines':o.group===emissionGroups[0]?'canister':'flashback';
@@ -1143,6 +1157,9 @@ function change(){
  else if(G.value==='newexhaust'||G.value==='hangerdrive')pose(.55,-.87);
  else if(G.value==='hanger'||G.value==='hangerfit')pose(1.36,.28);
  else if(['dashglass','dashback'].includes(G.value))pose(-1.37,.53);
+ else if(['breatherfit','revisedair'].includes(G.value))pose(-.93,.98);
+ else if(G.value==='oilpath')pose(-2.14,.58);
+ else if(['towercase','freshplenum'].includes(G.value))pose(-.92,.66);
  else if(['plugreview','vaporlines'].includes(G.value))pose(-.55,1.03);
  else if(['plugbank','plugtin','fillerfit'].includes(G.value))pose(2.45,.48);
  else if(serviceStudies[G.value])pose(-.91,.36);

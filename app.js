@@ -222,7 +222,9 @@ const fillerParts=o=>ventGroups.includes(o.group);
 const bankGroups=['GA bank crank','GA bank case','GA bank heads','GA bank intake','GA bank exhaust','GA bank cylinders'];
 const bankStudy=o=>bankGroups.includes(o.group)||Object.hasOwn(bankOffsets,o.key);
 const bankServiceGroups=['GA bank tin','GA bank heater','GA bank pushrods','GA bank fuel','GA bank signal','GA bank leads'];
-const bankServiceViews=['bankservice','revisedtin','bankheater','bankvalves','bankrod','bankwires','bankfuel'];
+const cycleViews=['valvecycle','valveone','camphase','covertravel'];
+const cycleSet=new Set(cycleKeys);
+const bankServiceViews=[...cycleViews,'bankservice','revisedtin','bankheater','bankvalves','bankrod','bankwires','bankfuel'];
 const withServices=o=>bankStudy(o)||bankServiceGroups.includes(o.group)||Object.hasOwn(serviceOffsets,o.key);
 const serviceFocus={
  revisedtin:/^(GAPathTin|GAFlap|GAOffsetHead|InRunner|InFlange|FireEnd|FireSeal|DistBody)/,
@@ -242,6 +244,8 @@ const breatherExtras=new Set(('AuxGAHookA AuxGAHookF AuxGAPin AuxGAPlug AuxGASpr
  'InBootAL InBootAR InBootFL InBootFR TBCoil TBDisc TBLever TBScrewL TBScrewR TBSeal TBSpindle TBSwitch').split(' '));
 const breatherFit=o=>breatherGroups.includes(o.group)||breatherExtras.has(o.key)||(plugReview(o)&&!['VacPlenum','VacLine10'].includes(o.key));
 const serviceStudies={
+ covertravel:['CycleCover','CycleCam','ga-valve-motion'],
+ valvecycle:['ValveCycle','CycleCam','ga-valve-motion'],valveone:['ValveCycle','CycleCam','ga-valve-motion'],camphase:['ValveCycle','CycleCam','ga-valve-motion'],
  bankservice:['BankService','BankCooling',bankServiceGuide],revisedtin:['BankService','BankCooling',bankServiceGuide],
  bankheater:['BankService','BankCooling',bankServiceGuide],bankvalves:['BankService','BankRods',bankServiceGuide],
  bankrod:['BankService','BankRods',bankServiceGuide],bankwires:['BankService','BankLeads',bankServiceGuide],
@@ -318,6 +322,10 @@ const views={
  dashglass:['Through the windshield',dashGlass,'Exterior view of the closed instrument hood. Hide the pad to reveal the three gauge cases.'],
  dashback:['Instrument hood from outside',dashboard,'Same direction with the glass and cowl removed. Rotate to inspect the driver side.'],
  dashstrip:['Lower windshield strip',o=>o.key==='DashStrip','Two legs follow the turned flange under the windshield. Free profile and compression need measurements.'],
+ covertravel:['Cylinder 1 · rocker and cover',o=>/^GA((PathLever|Adjust|Locknut)[IE]AL|RockerShaftAL|CoverL|CorkL)$/.test(o.key),'Looking inside the left cover. Red marks a predicted rocker collision at the lower lip. Compare firing TDC and peak lift. The cover and gasket need measurements.'],
+ valvecycle:['GA valve motion · 720°',o=>cycleSet.has(o.key),'Turn the crank through two revolutions. Firing order 1–4–3–2. Timing follows the workshop data. Lift and clearances are estimates. FreeCAD opens at 360°. STEP contains the cam.'],
+ valveone:['Cylinder 1 · piston and valves',o=>cycleSet.has(o.key)&&(/^(GAPistonLA|GAPinLA|GARing[123]LA|GARockerShaftAL)$/.test(o.key)||/[IE]AL$/.test(o.key))&&!/^GA(Tappet|PathPush)/.test(o.key),'Scrub the crank or jump to the closest valve approaches near overlap. Gaps use the modeled crown and move with the crank. Dimensions need physical confirmation.'],
+ camphase:['Cam timing and followers',o=>cycleSet.has(o.key)&&/^GA(CycleCam|CamGear|CamFast|TimingPinion|Tappet)/.test(o.key),'The 28-tooth pinion turns twice per cam revolution. Each lobe serves opposing tappets. The reconstructed profile is for motion review only.'],
  bankservice:['GA engine with cooling and services',withServices,'Revised 2.0 trial with cooling covers, heater branches, pushrods, plug leads and fuel hoses. The 50 mm bank stagger still needs measurement.'],
  revisedtin:['Cooling tin and plug openings',servicePart('revisedtin'),'Inspect the fan-end transition, sloping plug seats, distributor opening and relief at the flywheel.'],
  bankheater:['Heater connections and shift rod',servicePart('bankheater'),'The left socket is 33 mm farther forward. Check the branch under the head and the clearance above the shift rod.'],
@@ -685,7 +693,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim',...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study',...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -697,7 +705,7 @@ function makeProgram(gl,prints){
  for(const [type,code] of [[gl.VERTEX_SHADER,`#version 300 es
  layout(location=0) in vec3 p;layout(location=1) in vec3 normal;
  uniform mat3 rot;uniform vec3 off,sc;uniform vec2 pan;out vec3 world,n,local;
- uniform vec4 joint,lid;uniform mat3 spindle;
+ uniform float compression;uniform vec4 joint,lid;uniform mat3 spindle;
  uniform vec4 lipPlane;uniform vec3 delta;
  // Same projected crown as cad/ga/sweep_layout.py. The spine stays rigid.
  float clearance(vec3 v){
@@ -710,6 +718,8 @@ function makeProgram(gl,prints){
  void main(){local=p;
  mat2 tilt=mat2(joint.x,joint.y,-joint.y,joint.x);
  vec3 pos=vec3(p.x,tilt*(p.yz-vec2(0.,216.))+joint.zw+vec2(0.,216.));
+ // Preserve the end turns. Shorten the active span in the browser.
+ if(compression>0.)pos.y-=sign(p.y)*compression*clamp((abs(p.y)-281.11)/28.38,0.,1.);
  mat2 lift=mat2(lid.x,-lid.y,lid.y,lid.x);
  pos.xz=lift*pos.xz+lid.zw;
  vec3 nn=vec3(normal.x,tilt*normal.yz);
@@ -823,6 +833,50 @@ function readHit(at,w,h){
  return catalog[px[0]+256*px[1]-1]||null
 }
 // Rigid rotations about vehicle X. Translation is relative to the main axis, Z 216.
+// The FreeCAD crank starts at front-pair TDC. Cycle zero is #1 firing TDC.
+const cyclePhase={AL:0,AR:180,BR:360,BL:540};
+function cycleRow(tag,angle){
+ const t=(angle-cyclePhase[tag.slice(1)]+720)%720,i=Math.floor(t),u=t-i;
+ const table=cycleTraces[tag.slice(0,2)];
+ return table[i].map((v,j)=>v+(table[i+1][j]-v)*u);
+}
+function cyclePose(o,angle){
+ const k=o.key,t=angle*pi/180;
+ const turn=(a,y,z,slide=0)=>{
+   const c=Math.cos(a),s=Math.sin(a);
+   return [c,s,y*(1-c)+z*s+slide,z*(1-c)-y*s];
+ };
+ if(/^GA(CycleCam|CamGear|CamFast)/.test(k))return turn(-t/2,0,-98);
+ if(k==='GATimingPinion')return turn(t+pi,0,0);
+ const tag=k.slice(-3);
+ if(!/^[IE][AB][LR]$/.test(tag))return gaPose(o,t+pi);
+ const [rise,rock,rod,lift]=cycleRow(tag,angle),side=tag[2]==='R'?1:-1;
+ if(k.startsWith('GATappet'))return [1,0,side*rise,0];
+ if(k.startsWith('GAPathPush'))return turn(side*rod,side*50,-98,side*rise);
+ if(/^GA(PathLever|Adjust|Locknut)/.test(k))return turn(side*rock,side*318,-29);
+ if(/^GA(Valve|Retainer|Lock[12])/.test(k))return [1,0,-side*lift,0];
+ if(k.startsWith('GASpring'))o.compression=lift;
+ return [1,0,0,0];
+}
+function hitsCover(o){
+ if(G.value!=='covertravel'||!o.key.startsWith('GAPathLever')||+$('range').value>0)return false;
+ const tag=o.key.slice(-3),center=tag[0]==='I'?465:250.5;
+ return Math.abs(+$('crankAngle').value-center)<center-cycleCover[tag].first_contact_deg[1];
+}
+function updateCycle(){
+ const angle=+$('crankAngle').value;
+ $('degrees').textContent=angle+'°';
+ if(!cycleViews.includes(G.value))return;
+ const t=angle*pi/180;
+ const deck=210.5-35.2-35.5*Math.cos(t)-Math.sqrt(131**2-(35.5*Math.sin(t))**2);
+ $('liftReadout').textContent=['I','E'].map(k=>{
+   const lift=cycleRow(k+'AL',angle)[3];
+   return (k==='I'?'Intake':'Exhaust')+' '+lift.toFixed(2)+' mm lift · '+(deck-lift).toFixed(2)+' mm to piston';
+ }).join('  /  ');
+}
+for(const b of document.querySelectorAll('#valvePanel button'))b.onclick=()=>{
+ $('crankAngle').value=b.dataset.angle;updateCycle();draw();
+};
 function gaPose(o,t){
  if(!t)return [1,0,0,0];
  const c=Math.cos(t),s=Math.sin(t);
@@ -940,7 +994,8 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  // registration in the moving transform and remove it from the final offset.
  const dx=bodyPose[o.key]||0;
  o.lid=group?[lc,ls,sample[group][1]+dx*lc,sample[group][2]-dx*ls]:[lc,ls,px*(1-lc)-pz*ls,pz*(1-lc)+px*ls];
- o.joint=gaPose(o,secondary||$('angleControl').hidden?0:+$('crankAngle').value*pi/180);
+ o.compression=0;
+ o.joint=cycleViews.includes(G.value)?cyclePose(o,+$('crankAngle').value):gaPose(o,secondary||$('angleControl').hidden?0:+$('crankAngle').value*pi/180);
  if(['sillend','sillbase','sillpin'].includes(G.value)){
   shift[1]=0;shift[2]=(shift[2]+({sillend:0,sillbase:52,sillpin:-42})[G.value])*.52;
  }
@@ -1042,12 +1097,13 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  const lip=wipe&&bladeMotion.plane[o.key];
  if(lip){gl.uniform4fv(U('lipPlane'),lip);gl.uniform3fv(U('delta'),o.shift)}
  else gl.uniform4f(U('lipPlane'),0,0,0,0);
+ gl.uniform1f(U('compression'),o.compression||0);
  gl.uniform4fv(U('joint'),o.joint);gl.uniform4fv(U('lid'),o.lid);
  gl.bindVertexArray(o.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
  gl.uniform1i(U('topFinish'),o.key==='E10');
  gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')||/^G0[3456]|^Release(Lever|Lock|Pivot)|^GearLever$/.test(o.key)));
  let id=o.i+1;
- gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:(!secondary&&wheelTest())&&/^R(08|12|13|14)R$/.test(o.key)?[.86,.32,.2]:o.rgb);
+ gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:hitsCover(o)?[.94,.12,.04]:(!secondary&&wheelTest())&&/^R(08|12|13|14)R$/.test(o.key)?[.86,.32,.2]:o.rgb);
  gl.drawElements(gl.TRIANGLES,o.faces*3,o.wide?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}
  for(const o of active){
    if(!at&&glass(o)&&o!==pick&&!solo)panes.push(o);else paint(o,false)
@@ -1066,6 +1122,7 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
  if(o.key==='DashStrip')return 'dashstrip';
+ if(o.key==='GACycleCam')return 'valvecycle';
  if(bankServiceGroups.includes(o.group))return 'bankservice';
  if(bankGroups.includes(o.group))return 'bankfit';
  if(breatherGroups.includes(o.group))return 'breatherfit';
@@ -1157,7 +1214,10 @@ async function show(){
   title:'[Fit report] '+(pick?pick.key+' '+pick.name:''),
   body:'Part and BOM row: '+(pick?pick.key+' '+pick.row+' '+pick.number:'')+'\nCAD revision or file: \nVehicle year, market, side and part markings: \nOriginal or replacement: \nReference points, tools and uncertainty: \nMeasured vs CAD (mm): \nFit result or mismatch: \nPhotos or scan and permission to share: '
  });
- $('angleControl').hidden=solo||!['crank','piston','bankcrank'].includes(G.value);
+ const cycling=cycleViews.includes(G.value);
+ $('angleControl').hidden=solo||!(cycling||['crank','piston','bankcrank'].includes(G.value));
+ $('valvePanel').hidden=solo||!cycling;
+ updateCycle();
  $('title').textContent=solo?pick.name:name;$('hint').textContent=hint;
  $('visible').textContent=active.length+' / '+catalog.filter(test).length+' shown';
  $('label').textContent=pick?pick.key+' · '+pick.name:'Select a component';
@@ -1185,19 +1245,25 @@ async function show(){
  }else{$('loading').hidden=true;draw()}
  }catch(e){problem(e)}
 }
-$('crankAngle').oninput=()=>{$('degrees').textContent=$('crankAngle').value+'°';draw()};
+$('crankAngle').oninput=()=>{updateCycle();draw()};
 function change(){
  scopeView='';scope.value='';
  // pose() calls draw(). Wait for show() to replace the previous selection
  // before applying the new view's component-specific offsets.
  ready=false;
- $('crankAngle').value=0;$('degrees').textContent='0°';
+ const cycle=cycleViews.includes(G.value);
+ $('crankAngle').max=cycle?720:360;$('crankAngle').step=cycle ? .5 : 1;
+ $('crankAngle').value=G.value==='covertravel'?465:cycle?360:0;updateCycle();
  solo=false;pick=null;hidden.clear();$('range').value=0;$('query').value='';
  if(shiftStudy()){$('range').value=2;$('shaftOffset').value=0;pose(.39,-.88)}
  else if(['gahanger','coverposts','jointpair'].includes(G.value))pose(1.39,.18);
  else if(G.value==='newexhaust'||G.value==='hangerdrive')pose(.55,-.87);
  else if(G.value==='hanger'||G.value==='hangerfit')pose(1.36,.28);
  else if(['dashglass','dashback'].includes(G.value))pose(-1.37,.53);
+ else if(G.value==='covertravel')pose(3.44,.17);
+ else if(G.value==='valveone')pose(-1.37,.35);
+ else if(G.value==='camphase')pose(-.47,.76);
+ else if(G.value==='valvecycle')pose(-1.18,.62);
  else if(G.value==='bankheater')pose(-1.42,-.51);
  else if(G.value==='bankrod')pose(-1.35,.23);
  else if(bankServiceViews.includes(G.value))pose(-1.07,.87);

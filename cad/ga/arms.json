@@ -1,0 +1,376 @@
+{
+  "TATubeR": [
+    "Swaged pivot tube R",
+    "P242-05",
+    "#4c565b",
+    [
+      -60.0,
+      -0.0,
+      -0.0
+    ],
+    "Arm pivot"
+  ],
+  "TATubeL": [
+    "Swaged pivot tube L",
+    "P242-02",
+    "#4c565b",
+    [
+      -60.0,
+      0.0,
+      -0.0
+    ],
+    "Arm pivot"
+  ],
+  "TAShaftR": [
+    "Hollow pivot shaft R",
+    "P242-05",
+    "#a2a9aa",
+    [
+      -125.0,
+      -0.0,
+      -0.0
+    ],
+    "Arm pivot"
+  ],
+  "TAShaftL": [
+    "Hollow pivot shaft L",
+    "P242-02",
+    "#a2a9aa",
+    [
+      -125.0,
+      0.0,
+      -0.0
+    ],
+    "Arm pivot"
+  ],
+  "TAEndInR": [
+    "Pivot shaft end, M14 x 1.5 envelope In R",
+    "P242-05",
+    "#c3caca",
+    [
+      -125.0,
+      -136.0,
+      -0.0
+    ],
+    "Arm pivot"
+  ],
+  "TAEndInL": [
+    "Pivot shaft end, M14 x 1.5 envelope In L",
+    "P242-02",
+    "#c3caca",
+    [
+      -125.0,
+      136.0,
+      -0.0
+    ],
+    "Arm pivot"
+  ],
+  "TABushInR": [
+    "Flanged rubber pivot bushing In R",
+    "P242-05",
+    "#25282c",
+    [
+      -125.0,
+      -76.0,
+      -0.0
+    ],
+    "Arm pivot"
+  ],
+  "TABushInL": [
+    "Flanged rubber pivot bushing In L",
+    "P242-02",
+    "#25282c",
+    [
+      -125.0,
+      76.0,
+      -0.0
+    ],
+    "Arm pivot"
+  ],
+  "TAEndOutR": [
+    "Pivot shaft end, M14 x 1.5 envelope Out R",
+    "P242-05",
+    "#c3caca",
+    [
+      -125.0,
+      136.0,
+      0.0
+    ],
+    "Arm pivot"
+  ],
+  "TAEndOutL": [
+    "Pivot shaft end, M14 x 1.5 envelope Out L",
+    "P242-02",
+    "#c3caca",
+    [
+      -125.0,
+      -136.0,
+      0.0
+    ],
+    "Arm pivot"
+  ],
+  "TABushOutR": [
+    "Flanged rubber pivot bushing Out R",
+    "P242-05",
+    "#25282c",
+    [
+      -125.0,
+      76.0,
+      0.0
+    ],
+    "Arm pivot"
+  ],
+  "TABushOutL": [
+    "Flanged rubber pivot bushing Out L",
+    "P242-02",
+    "#25282c",
+    [
+      -125.0,
+      -76.0,
+      0.0
+    ],
+    "Arm pivot"
+  ],
+  "TAInnerR": [
+    "Inboard pressing R",
+    "P242-05",
+    "#657075",
+    [
+      -0.0,
+      -115.0,
+      -0.0
+    ],
+    "Arm structure"
+  ],
+  "TAInnerL": [
+    "Inboard pressing L",
+    "P242-02",
+    "#657075",
+    [
+      -0.0,
+      115.0,
+      -0.0
+    ],
+    "Arm structure"
+  ],
+  "TAOuterR": [
+    "Outboard pressing R",
+    "P242-05",
+    "#515d62",
+    [
+      0.0,
+      106.0,
+      0.0
+    ],
+    "Arm structure"
+  ],
+  "TAOuterL": [
+    "Outboard pressing L",
+    "P242-02",
+    "#515d62",
+    [
+      0.0,
+      -106.0,
+      0.0
+    ],
+    "Arm structure"
+  ],
+  "TAThroatR": [
+    "CV access sleeve R",
+    "P242-05",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      90.0
+    ],
+    "Arm structure"
+  ],
+  "TAThroatL": [
+    "CV access sleeve L",
+    "P242-02",
+    "#666b6c",
+    [
+      0.0,
+      -0.0,
+      90.0
+    ],
+    "Arm structure"
+  ],
+  "TAPassageR": [
+    "Forward pass-through sleeve R",
+    "P242-05",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -75.0
+    ],
+    "Arm structure"
+  ],
+  "TAPassageL": [
+    "Forward pass-through sleeve L",
+    "P242-02",
+    "#666b6c",
+    [
+      -0.0,
+      0.0,
+      -75.0
+    ],
+    "Arm structure"
+  ],
+  "TAEyeR": [
+    "Lower shock mounting sleeve R",
+    "P242-05",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -90.0
+    ],
+    "Arm structure"
+  ],
+  "TAEyeL": [
+    "Lower shock mounting sleeve L",
+    "P242-02",
+    "#666b6c",
+    [
+      -0.0,
+      0.0,
+      -90.0
+    ],
+    "Arm structure"
+  ],
+  "TABraceR": [
+    "Scalloped pivot reinforcement R",
+    "P242-05",
+    "#555e63",
+    [
+      0.0,
+      145.0,
+      0.0
+    ],
+    "Arm structure"
+  ],
+  "TABraceL": [
+    "Scalloped pivot reinforcement L",
+    "P242-02",
+    "#555e63",
+    [
+      0.0,
+      -145.0,
+      0.0
+    ],
+    "Arm structure"
+  ],
+  "TAStay1R": [
+    "Folded line stay 1 R",
+    "P242-05",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -56.0
+    ],
+    "Arm structure"
+  ],
+  "TAStay1L": [
+    "Folded line stay 1 L",
+    "P242-02",
+    "#444b50",
+    [
+      -0.0,
+      0.0,
+      -56.0
+    ],
+    "Arm structure"
+  ],
+  "TAStay2R": [
+    "Folded line stay 2 R",
+    "P242-05",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -56.0
+    ],
+    "Arm structure"
+  ],
+  "TAStay2L": [
+    "Folded line stay 2 L",
+    "P242-02",
+    "#444b50",
+    [
+      -0.0,
+      0.0,
+      -56.0
+    ],
+    "Arm structure"
+  ],
+  "TAStay3R": [
+    "Folded line stay 3 R",
+    "P242-05",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -56.0
+    ],
+    "Arm structure"
+  ],
+  "TAStay3L": [
+    "Folded line stay 3 L",
+    "P242-02",
+    "#444b50",
+    [
+      -0.0,
+      0.0,
+      -56.0
+    ],
+    "Arm structure"
+  ],
+  "TALinkR": [
+    "Outer pivot carrier R",
+    "P242-14",
+    "#3c494e",
+    [
+      0.0,
+      128.0,
+      0.0
+    ],
+    "Arm mounts"
+  ],
+  "TALinkL": [
+    "Outer pivot carrier L",
+    "P242-13",
+    "#3c494e",
+    [
+      0.0,
+      -128.0,
+      0.0
+    ],
+    "Arm mounts"
+  ],
+  "TAPlateR": [
+    "Stepped clamping plate R",
+    "P242-16",
+    "#98876b",
+    [
+      0.0,
+      128.0,
+      -80.0
+    ],
+    "Arm mounts"
+  ],
+  "TAPlateL": [
+    "Stepped clamping plate L",
+    "P242-15",
+    "#98876b",
+    [
+      0.0,
+      -128.0,
+      -80.0
+    ],
+    "Arm mounts"
+  ]
+}

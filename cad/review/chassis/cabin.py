@@ -41,9 +41,12 @@ def lid(front):
     if not front:s=s.cut(cyl(40,-19,-8,4.25,7))
     if front:s=spun(s,Z,180)
     return moved(s,V(x,0,87.2))
-def beam():
+def beam(bridge_half=None):
     p=[(-58,.65),(-38,.65),(-29,49),(29,49),(38,.65),(58,.65)]
     mid=[(-58,90),(-38,90),(-29,106),(29,106),(38,90),(58,90)]
+    if bridge_half:
+        mid=[(-bridge_half,90),(-bridge_half+8,90),(-bridge_half+14,106),
+             (29,106),(38,90),(58,90)]
     # Constant bend radii along the outboard hats. A narrowed bridge clears the tunnel.
     def section(q,y):
         return strip([V(x+592,y,z) for x,z in q],Y,1.3,3.6)
@@ -68,7 +71,7 @@ def beam():
     right=right.cut(slab(23,101,10,42,12,592,344))
     right=right.cut(cyl(592,560,44,7,10))
     a=bridge.fuse(right).fuse(right.mirror(O,Y))
-    for y in (-75,75):a=a.cut(cyl(592,y,102,3,10))
+    for y in (-75,75):a=a.cut(cyl(599 if bridge_half else 592,y,102,3,10))
     return moved(a,-25*X)
 if __name__=='__main__':
     export('Cabin',[('C03',tunnel(),O,steel),('C11',lid(True),100*Z,zinc),('C12',lid(False),100*Z,zinc),

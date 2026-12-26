@@ -1,0 +1,178 @@
+{
+  "TroughNose": [
+    "Front apron channel",
+    "P297-07",
+    "#bc4634",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "Front rain gutter"
+  ],
+  "SealNose": [
+    "Front apron seal run",
+    "P314-10",
+    "#292d32",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Front lid seal"
+  ],
+  "TroughBucketR": [
+    "Headlamp recess channel R",
+    "P297-27",
+    "#bc4634",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "Front rain gutter"
+  ],
+  "TroughBucketL": [
+    "Headlamp recess channel L",
+    "P297-24",
+    "#bc4634",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "Front rain gutter"
+  ],
+  "SealBucketR": [
+    "Headlamp recess seal run R",
+    "P314-10",
+    "#292d32",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Front lid seal"
+  ],
+  "SealBucketL": [
+    "Headlamp recess seal run L",
+    "P314-10",
+    "#292d32",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Front lid seal"
+  ],
+  "TroughStepR": [
+    "Headlamp rear ledge channel R",
+    "P297-27",
+    "#bc4634",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "Front rain gutter"
+  ],
+  "TroughStepL": [
+    "Headlamp rear ledge channel L",
+    "P297-24",
+    "#bc4634",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "Front rain gutter"
+  ],
+  "SealStepR": [
+    "Headlamp rear ledge seal run R",
+    "P314-10",
+    "#292d32",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Front lid seal"
+  ],
+  "SealStepL": [
+    "Headlamp rear ledge seal run L",
+    "P314-10",
+    "#292d32",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Front lid seal"
+  ],
+  "TroughSideR": [
+    "Wheelhouse channel R",
+    "P297-06",
+    "#bc4634",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "Front rain gutter"
+  ],
+  "TroughSideL": [
+    "Wheelhouse channel L",
+    "P297-05",
+    "#bc4634",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "Front rain gutter"
+  ],
+  "SealSideR": [
+    "Wheelhouse seal run R",
+    "P314-10",
+    "#292d32",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Front lid seal"
+  ],
+  "SealSideL": [
+    "Wheelhouse seal run L",
+    "P314-10",
+    "#292d32",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Front lid seal"
+  ],
+  "SealCowl": [
+    "Scuttle run of front sealing frame",
+    "P314-10",
+    "#292d32",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Front lid seal"
+  ],
+  "TankDivider": [
+    "Front luggage compartment bulkhead seal",
+    "P314-14",
+    "#404448",
+    [
+      0.0,
+      0.0,
+      50.0
+    ],
+    "Front bulkhead seal"
+  ]
+}

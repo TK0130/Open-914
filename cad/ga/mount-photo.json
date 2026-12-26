@@ -1,0 +1,44 @@
+{
+  "PP318IL_centres_px": [
+    [
+      212,
+      206
+    ],
+    [
+      121,
+      160
+    ],
+    [
+      118,
+      200
+    ]
+  ],
+  "shoulder_px": [
+    39,
+    31
+  ],
+  "shoulder_ratio": 0.7949,
+  "triangle_hypotheses": {
+    "ABC": {
+      "axis_ratio": 0.802,
+      "sensitivity_2px": [
+        0.6742,
+        0.9375
+      ]
+    },
+    "ABD": {
+      "axis_ratio": 0.48,
+      "sensitivity_2px": [
+        0.4092,
+        0.5542
+      ]
+    },
+    "ACD": {
+      "axis_ratio": 0.6988,
+      "sensitivity_2px": [
+        0.5914,
+        0.8334
+      ]
+    }
+  }
+}

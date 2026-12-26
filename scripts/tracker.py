@@ -34,6 +34,7 @@ assert all(r["scope"] in ("EC","GA","EC+GA","review","outside") for r in rows)
 assert all(r["name"] for r in rows)
 assert {r["id"] for r in rows if not r["qty"]}=={"P089-02","P376-25"}
 assert all(r["scope"]=="outside" for r in rows if r["plate"] in ("802-05","802-10","304-00"))
+assert idmap["P093-56"]["scope"]=="GA" and idmap["P093-56"]["number"]=="039 109 601 G"
 assert idmap["P297-53"]["scope"]=="EC+GA"
 assert idmap["P291-14"]["number"]=="914 501 062 13"
 assert all((ROOT/"cad"/f).stat().st_size>10000 for f in ["center.step","center.FCStd"])

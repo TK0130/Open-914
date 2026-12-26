@@ -1,0 +1,134 @@
+{
+  "SweepHeadL": [
+    "Clamping head and hinge pin L",
+    "P435-18",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      35.0
+    ],
+    "Windshield wiper arms"
+  ],
+  "SweepLockL": [
+    "Spindle lock washer L",
+    "P435-48",
+    "#a2a8aa",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Windshield wiper arms"
+  ],
+  "SweepNutL": [
+    "Domed spindle nut L",
+    "P436-03",
+    "#a2a8aa",
+    [
+      0.0,
+      0.0,
+      82.0
+    ],
+    "Windshield wiper arms"
+  ],
+  "SweepArmL": [
+    "Hinged channel and tapered wiper arm L",
+    "P435-18",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      109.0
+    ],
+    "Windshield wiper arms"
+  ],
+  "SweepLipL": [
+    "350 mm molded wiping edge L",
+    "P435-40",
+    "#44494c",
+    [
+      0.0,
+      0.0,
+      18.0
+    ],
+    "Windshield blades"
+  ],
+  "SweepBridgeL": [
+    "Articulated blade carrier and adapter L",
+    "P435-40",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Windshield blades"
+  ],
+  "SweepHeadR": [
+    "Clamping head and hinge pin R",
+    "P435-29",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      35.0
+    ],
+    "Windshield wiper arms"
+  ],
+  "SweepLockR": [
+    "Spindle lock washer R",
+    "P435-48",
+    "#a2a8aa",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Windshield wiper arms"
+  ],
+  "SweepNutR": [
+    "Domed spindle nut R",
+    "P436-03",
+    "#a2a8aa",
+    [
+      0.0,
+      0.0,
+      82.0
+    ],
+    "Windshield wiper arms"
+  ],
+  "SweepArmR": [
+    "Hinged channel and tapered wiper arm R",
+    "P435-29",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      109.0
+    ],
+    "Windshield wiper arms"
+  ],
+  "SweepLipR": [
+    "350 mm molded wiping edge R",
+    "P435-40",
+    "#44494c",
+    [
+      0.0,
+      0.0,
+      18.0
+    ],
+    "Windshield blades"
+  ],
+  "SweepBridgeR": [
+    "Articulated blade carrier and adapter R",
+    "P435-40",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Windshield blades"
+  ]
+}

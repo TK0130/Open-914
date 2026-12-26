@@ -1,0 +1,16 @@
+{
+  "HoodDetail-HoodWeb": {
+    "faces": 642,
+    "edges": [
+      1408,
+      1408
+    ],
+    "boundary_mm": 3.53871357220412e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.0008777795592322946,
+    "centroid_delta_mm": 5.883976298278572e-09,
+    "original_centroid_delta_mm": 0.0021311719618084704,
+    "volume_mm3": 706111.6153385167,
+    "adaptive_delta_mm3": 0.0002091004280373454
+  }
+}

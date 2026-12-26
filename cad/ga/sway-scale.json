@@ -1,0 +1,37 @@
+{
+  "8575": {
+    "main_diameter_px": 51.0,
+    "offset_px": 115.61,
+    "apparent_offset_mm": 36.27,
+    "leg_width_px": 59.5,
+    "ball_picks_x_px": [
+      235,
+      3360
+    ],
+    "apparent_centers_mm": 840.34
+  },
+  "8578": {
+    "main_diameter_px": 49.0,
+    "offset_px": 121.68,
+    "apparent_offset_mm": 39.73,
+    "leg_width_px": 56.0,
+    "ball_picks_x_px": [
+      366,
+      3232
+    ],
+    "apparent_centers_mm": 818.86
+  },
+  "link": {
+    "outer_widths_px": [
+      106,
+      122
+    ],
+    "heights_px": [
+      77,
+      102
+    ],
+    "spacing_px": 281,
+    "assumed_eye_od": 28.6,
+    "apparent_pitch_mm": 89.79
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "WipeCrank U01": {
+    "mm": 25.25131,
+    "crank_deg": 330
+  },
+  "WipeCrank U03": {
+    "mm": 19.56381,
+    "crank_deg": 340
+  },
+  "WipeCrank AirBox": {
+    "mm": 12.5,
+    "crank_deg": 285
+  },
+  "WipeCrank AirScroll": {
+    "mm": 13.23716,
+    "crank_deg": 270
+  },
+  "WipeCrank FuelCell": {
+    "mm": 127.20302,
+    "crank_deg": 285
+  },
+  "WipeCrank FuelExpansion": {
+    "mm": 160.36566,
+    "crank_deg": 265
+  },
+  "WipeCrank U18": {
+    "mm": 56.40406,
+    "crank_deg": 180
+  },
+  "WipeLeverL U01": {
+    "mm": 4.99347,
+    "crank_deg": 185
+  },
+  "WipeLeverL U03": {
+    "mm": 2.62541,
+    "crank_deg": 90
+  },
+  "WipeLeverL AirBox": {
+    "mm": 8.12515,
+    "crank_deg": 175
+  },
+  "WipeLeverL AirScroll": {
+    "mm": 85.85838,
+    "crank_deg": 350
+  },
+  "WipeLeverL FuelCell": {
+    "mm": 84.02515,
+    "crank_deg": 15
+  },
+  "WipeLeverL FuelExpansion": {
+    "mm": 224.36571,
+    "crank_deg": 175
+  },
+  "WipeLeverL U18": {
+    "mm": 74.88015,
+    "crank_deg": 270
+  },
+  "WipeLeverR U01": {
+    "mm": 4.99347,
+    "crank_deg": 185
+  },
+  "WipeLeverR U03": {
+    "mm": 2.62557,
+    "crank_deg": 275
+  },
+  "WipeLeverR AirBox": {
+    "mm": 9.90559,
+    "crank_deg": 0
+  },
+  "WipeLeverR AirScroll": {
+    "mm": 54.84077,
+    "crank_deg": 0
+  },
+  "WipeLeverR FuelCell": {
+    "mm": 47.11012,
+    "crank_deg": 190
+  },
+  "WipeLeverR FuelExpansion": {
+    "mm": 62.46647,
+    "crank_deg": 175
+  },
+  "WipeLeverR U18": {
+    "mm": 74.88015,
+    "crank_deg": 270
+  },
+  "WipeTie U01": {
+    "mm": 16.25131,
+    "crank_deg": 285
+  },
+  "WipeTie U03": {
+    "mm": 11.23157,
+    "crank_deg": 90
+  },
+  "WipeTie AirBox": {
+    "mm": 4.6331,
+    "crank_deg": 175
+  },
+  "WipeTie AirScroll": {
+    "mm": 18.01352,
+    "crank_deg": 175
+  },
+  "WipeTie FuelCell": {
+    "mm": 99.11664,
+    "crank_deg": 175
+  },
+  "WipeTie FuelExpansion": {
+    "mm": 64.72622,
+    "crank_deg": 175
+  },
+  "WipeTie U18": {
+    "mm": 97.08538,
+    "crank_deg": 360
+  },
+  "WipeRod U01": {
+    "mm": 26.25131,
+    "crank_deg": 335
+  },
+  "WipeRod U03": {
+    "mm": 20.49876,
+    "crank_deg": 55
+  },
+  "WipeRod AirBox": {
+    "mm": 11.22258,
+    "crank_deg": 175
+  },
+  "WipeRod AirScroll": {
+    "mm": 16.32577,
+    "crank_deg": 270
+  },
+  "WipeRod FuelCell": {
+    "mm": 129.9533,
+    "crank_deg": 175
+  },
+  "WipeRod FuelExpansion": {
+    "mm": 162.57477,
+    "crank_deg": 265
+  },
+  "WipeRod U18": {
+    "mm": 87.08537,
+    "crank_deg": 0
+  }
+}

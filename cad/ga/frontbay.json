@@ -1,0 +1,167 @@
+{
+  "BayTube": [
+    "Front release guide around lamp well",
+    "P315-08",
+    "#e3dac1",
+    [
+      -0.0,
+      -65.0,
+      -0.0
+    ],
+    "Lamp well cable route"
+  ],
+  "BayWire": [
+    "Release pull wire around lamp well",
+    "P315-07",
+    "#8e9697",
+    [
+      0.0,
+      38.0,
+      0.0
+    ],
+    "Lamp well cable route"
+  ],
+  "BayPocketR": [
+    "Headlamp housing and motor register R",
+    "P297-27",
+    "#b44232",
+    [
+      0.0,
+      107.0,
+      0.0
+    ],
+    "Lamp wells"
+  ],
+  "BayRailR": [
+    "Headlamp weatherstrip seat R",
+    "P297-27",
+    "#b44232",
+    [
+      0.0,
+      0.0,
+      68.0
+    ],
+    "Lamp wells"
+  ],
+  "BayDrainInnerR": [
+    "Inner lamp drain R",
+    "P297-30",
+    "#929da1",
+    [
+      -0.0,
+      -0.0,
+      -65.0
+    ],
+    "Lamp drains"
+  ],
+  "BayDrainOuterR": [
+    "Outer lamp drain R",
+    "P297-33",
+    "#929da1",
+    [
+      -0.0,
+      -0.0,
+      -65.0
+    ],
+    "Lamp drains"
+  ],
+  "BayPocketL": [
+    "Headlamp housing and motor register L",
+    "P297-24",
+    "#b44232",
+    [
+      -0.0,
+      -107.0,
+      -0.0
+    ],
+    "Lamp wells"
+  ],
+  "BayRailL": [
+    "Headlamp weatherstrip seat L",
+    "P297-24",
+    "#b44232",
+    [
+      0.0,
+      0.0,
+      68.0
+    ],
+    "Lamp wells"
+  ],
+  "BayDrainInnerL": [
+    "Inner lamp drain L",
+    "P297-30",
+    "#929da1",
+    [
+      -0.0,
+      -0.0,
+      -65.0
+    ],
+    "Lamp drains"
+  ],
+  "BayDrainOuterL": [
+    "Outer lamp drain L",
+    "P297-33",
+    "#929da1",
+    [
+      -0.0,
+      -0.0,
+      -65.0
+    ],
+    "Lamp drains"
+  ],
+  "BayBraceR": [
+    "Front cross panel reinforcement R",
+    "P292-24",
+    "#cb533b",
+    [
+      0.0,
+      0.0,
+      72.0
+    ],
+    "Front corner reinforcements"
+  ],
+  "BayBraceL": [
+    "Front cross panel reinforcement L",
+    "P292-20",
+    "#cb533b",
+    [
+      0.0,
+      0.0,
+      72.0
+    ],
+    "Front corner reinforcements"
+  ],
+  "BayPan": [
+    "Front pan with turned nose and rack shelf",
+    "P291-04",
+    "#bd4936",
+    [
+      -0.0,
+      -0.0,
+      -85.0
+    ],
+    "Spare wheel floor"
+  ],
+  "BayF02": [
+    "Spare wheel bridge",
+    "S24",
+    "#bcad79",
+    [
+      0.0,
+      0.0,
+      55.0
+    ],
+    "Spare wheel floor"
+  ],
+  "BayF02N": [
+    "Spare wheel captive nut",
+    "S24",
+    "#bcad79",
+    [
+      0.0,
+      0.0,
+      91.0
+    ],
+    "Spare wheel floor"
+  ]
+}

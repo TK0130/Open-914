@@ -1,0 +1,90 @@
+{
+  "JigR08R": [
+    "Outer console mounting pad R (trial)",
+    "P294-19",
+    "#d1b388",
+    [
+      134.4,
+      76.8,
+      0.0
+    ],
+    "Rear mount trial"
+  ],
+  "JigR08L": [
+    "Outer console mounting pad L (trial)",
+    "P294-23",
+    "#d1b388",
+    [
+      134.4,
+      -76.8,
+      0.0
+    ],
+    "Rear mount trial"
+  ],
+  "JigR07R": [
+    "Inner trailing-arm console R (trial)",
+    "P294-19",
+    "#415c69",
+    [
+      134.4,
+      -79.2,
+      0.0
+    ],
+    "Rear mount trial"
+  ],
+  "JigR07L": [
+    "Inner trailing-arm console L (trial)",
+    "P294-23",
+    "#415c69",
+    [
+      134.4,
+      79.2,
+      0.0
+    ],
+    "Rear mount trial"
+  ],
+  "JigR06R": [
+    "Rising box section R (trial)",
+    "P294-11",
+    "#89a5b1",
+    [
+      134.4,
+      0.0,
+      0.0
+    ],
+    "Rear mount trial"
+  ],
+  "JigR06L": [
+    "Rising box section L (trial)",
+    "P294-03",
+    "#89a5b1",
+    [
+      134.4,
+      0.0,
+      0.0
+    ],
+    "Rear mount trial"
+  ],
+  "JigShimR": [
+    "3 mm example shim R (trial)",
+    "P242-23",
+    "#b1b8c1",
+    [
+      0.0,
+      0.0,
+      -55.0
+    ],
+    "Rear mount trial"
+  ],
+  "JigShimL": [
+    "3 mm example shim L (trial)",
+    "P242-23",
+    "#b1b8c1",
+    [
+      0.0,
+      0.0,
+      -55.0
+    ],
+    "Rear mount trial"
+  ]
+}

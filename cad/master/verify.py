@@ -74,9 +74,10 @@ assert 50 < float(signal["new_fender_minus_hood_mm"]) < 53
 assert 30 < float(stations[-510]["new_fender_minus_hood_mm"]) < 34
 assert abs(float(stations[-145]["new_fender_minus_hood_mm"])) < 5
 
+import gzip
 parts = read(here / "parts.json")
 active = [o["key"] for o in parts if o["base"]]
-assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 1057
+assert len(parts) == len({o["key"] for o in parts}) == len({o["native"] for o in parts}) == 1422
 assert set(front) <= set(active)
 
 # A category belongs to a physical occurrence and must point to its evidence.
@@ -164,18 +165,1034 @@ for key, label in [("E02L","QuarterL"),("E02R","QuarterR"),("E08","Deck"),("E09"
             surf = supports[tag]
             assert surf["faces"] >= 100 and surf["samples"] > 7000
             assert surf["max_surface_distance_mm"] < .001 and surf["area_weighted_distance_mm3"] < .1
-assert len(active) == 1024 and sum(o["scan"] for o in parts) == 2
+assert len(active) == 1389 and sum(o["scan"] for o in parts) == 2
 assert features(here / "Open914.FCStd") == {
     o["native"]: "Mesh::Feature" if o["scan"] else "Part::Feature" for o in parts}
-products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", (here / "Open914.step").read_bytes())
+products = re.findall(rb" = PRODUCT\(\s*'([^']*)'", gzip.decompress((here / "Open914.step.gz").read_bytes()))
 assert products[0] == b"Open914"
 assert [p.split(b"  ")[0].decode() for p in products[1:]] == active
 
 tail = here.parent / "tail"
 groups = read(tail / "groups.json")
 progress = read(root / "bom/progress.json")
+ga_folder=here.parent/"ga"
+ga=read(ga_folder/"parts.json")
+ga_checks=read(ga_folder/"checks.json")
+assert len(ga)==365 and set(ga)==set(ga_checks)=={r["key"] for r in parts if r["evidence"]=="cad/ga/README.md"}
+assert features(ga_folder/"GA20.FCStd")=={k:"Part::Feature" for k in ga}
+products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"GA20.step").read_bytes())
+assert products==[b"GA20"]+[(k+"  "+v[0]).encode() for k,v in ga.items()]
+assert len({v[1] for v in ga.values()})==94
+for k,record in ga.items():
+    entry=next(o for o in parts if o["key"]==k)
+    assert entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[a] for a in ("name","row","color","offset","group")]==record
+    assert progress[record[1]]["path"]=="cad/ga/GA20.step" and k in progress[record[1]]["note"]
+    q=ga_checks[k]
+    assert q["closed"] and q["mesh_area_delta"]<.002 and q["volume_mm3"]>0
+pair_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"ValvePair.step").read_bytes())
+pair_members=[(k+"  "+v[0]).encode() for k,v in ga.items() if k.endswith("AR") and v[-1]=="GA valve gear"]
+assert len(pair_members)==14 and pair_products==[b"ValvePair"]+pair_members
+valve_dims=read(ga_folder/"valve-dimensions.json")
+assert len(valve_dims)==8 and len(ElementTree.parse(ga_folder/"valves.svg").findall(".//{*}title"))==30
+for tag,v in valve_dims.items():
+    assert (v["head"],v["stem"],v["guide_length"])==((42,8,58) if tag.startswith("I") else (36,9,55))
+    assert v["length"]==117 and abs(v["spring_od"]-34.06)<.01 and abs(v["spring_height"]-39.6)<.01
+    assert 0<v["guide_gap"]<.05 and 0<v["cone_gap"]<.12 and 0<v["groove_gap"]<.07
+    assert 0<v["keeper_taper_gap"]<.08 and v["split_gap"]==.1
+    for k in ("Valve","Guide","Insert","Spring","Retainer","Lock1","Lock2"):
+        assert ga["GA"+k+tag][-1]=="GA valve gear"
+drive_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"ValveDrive.step").read_bytes())
+drive_members=[(k+"  "+v[0]).encode() for k,v in ga.items() if v[-1] in ("GA camshaft","GA pushrods","GA rockers")]
+assert len(drive_members)==126 and drive_products==[b"ValveDrive"]+drive_members
+rocker_dims=read(ga_folder/"rocker-dimensions.json")
+assert set(rocker_dims)=={kind+letter+side for kind in "IE" for letter in "AB" for side in "LR"}
+for tag,v in rocker_dims.items():
+    assert (v["centres"],v["tube_length"],v["shaft_od"],v["follower_od"])==(260,208,19.96,23.97)
+    assert max(v["axis_error"],v["lower_error"],v["upper_error"])<.00001
+    assert v["lash"]==(.15 if tag[0]=="I" else .2) and v["cam_gap"]==.15 and v["rocker_gap"]==.055
+oil_groups=['GA oil pump','GA oil filter','GA oil pressure','GA strainer','GA temperature sender']
+oil_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"Lubrication.step").read_bytes())
+oil_members=[(k+"  "+v[0]).encode() for k,v in ga.items() if v[-1] in oil_groups]
+assert len(oil_members)==71 and oil_products==[b"Lubrication"]+oil_members
+oil=read(ga_folder/"oil-dimensions.json")
+od=oil["dimensions"]
+assert [od[k] for k in ("filter_od","filter_height","filter_seal_id","screen_bore","gear_face","center_distance")]==[93.2,96,62,28.2,24,25]
+assert [od[k] for k in ("idler_pin","idler_bore","idler_radial_gap","piston_od","piston_height")]==[13.97,14.0208,.0254,16,24]
+assert od["terminal_to_guard"]>0 and od["drive_to_cam"]>0
+assert [r["deg"] for r in oil["gear_samples"]]==list(range(0,41,2))
+assert all(r["overlap_mm3"]==0 and r["separation"]>0 for r in oil["gear_samples"])
+assert len(ElementTree.parse(ga_folder/"pump.svg").findall(".//{*}title"))==9
+cooler=read(ga_folder/"cooler.json")
+assert len(cooler)==24 and not set(cooler).intersection(active)
+assert features(ga_folder/"Cooler.FCStd")=={k:"Part::Feature" for k in cooler}
+cooler_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"Cooler.step").read_bytes())
+assert cooler_products==[b"Cooler"]+[(k+"  "+v[0]).encode() for k,v in cooler.items()]
+assert max(read(ga_folder/"cooler-fit.json").values())<.001
+trial=read(ga_folder/"cooler-space.json")
+assert set(trial["core_intersections_mm3"])=={"C05","R01"} and min(r["gap"] for r in trial["sections"])<trial["envelope"][0]
+bench_script=(root/"viewer/cooler.js").read_text(encoding="utf8").splitlines()
+bench=json.loads(bench_script[0].removeprefix("catalog.push(...").removesuffix(");"))
+bench_chunks=json.loads(bench_script[1].removeprefix("chunks.push(...").removesuffix(");"))
+assert len(bench)==len(bench_chunks)==len(cooler) and [o["key"] for o in bench]==list(cooler)
+for entry,payload in zip(bench,bench_chunks):
+    k=entry["key"]
+    assert not entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[n] for n in ("name","row","color")]==cooler[k][:3]
+    assert progress[entry["row"]]["path"]=="cad/ga/Cooler.step" and k in progress[entry["row"]]["note"]
+    assert len(zlib.decompress(base64.b64decode(payload,validate=True)))==entry["count"]*6+entry["faces"]*(12 if entry["wide"] else 6)
+air=read(ga_folder/"cooling.json")
+assert len(air)==56 and not set(air).intersection(set(active)|set(cooler))
+assert features(ga_folder/"Cooling.FCStd")=={k:"Part::Feature" for k in air}
+air_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"Cooling.step").read_bytes())
+assert air_products==[b"Cooling"]+[(k+"  "+v[0]).encode() for k,v in air.items()]
+air_pairs=read(ga_folder/"cooling-fit.json")
+assert len(air_pairs)==137 and all(0<=v<.001 for v in air_pairs.values())
+space=read(ga_folder/"cooling-space.json")
+assert space["active_master"]==len(active) and space["cooling"]==len(air)
+assert {k.split()[1] for k in space["intersections_mm3"]}=={"C03","C05","C12","R01"}
+assert len(space["sections"])==7
+for probe in space["sections"]:
+    assert abs(probe["gap_mm"]-(probe["forward_x"]-probe["wall_aft_x"]))<.0002
+    if abs(probe["y"])==110:assert abs(probe["gap_mm"]+68)<.001
+exchange=read(ga_folder/"cooling-exchange.json")
+assert set(exchange)=={"Cooling-"+k for k in ("GATinL","GATinR","GAAirOutlet","GAFanPulley")}
+for comparison in exchange.values():
+    assert comparison["adaptive_delta_mm3"]<.1 and comparison["centroid_delta_mm"]<.001
+    assert comparison["boundary_mm"]<.001
+js=(root/"viewer/cooling.js").read_text(encoding="utf8").splitlines()
+air_rows=json.loads(js[0].removeprefix("catalog.push(...").removesuffix(");"))
+payloads=json.loads(js[1].removeprefix("chunks.push(...").removesuffix(");"))
+assert len(air_rows)==len(payloads)==len(air) and [o["key"] for o in air_rows]==list(air)
+assert len({o["row"] for o in air_rows})==30
+for entry,payload in zip(air_rows,payloads):
+    k=entry["key"]
+    assert not entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[n] for n in ("name","row","color","offset","group")]==air[k]
+    assert bool(entry["number"])==(entry["row"] not in ("P104-09","P104-47"))
+    assert progress[entry["row"]]["path"]=="cad/ga/Cooling.step" and k in progress[entry["row"]]["note"]
+    stream=zlib.decompress(base64.b64decode(payload,validate=True))
+    n=entry["count"]
+    assert len(stream)==n*6+entry["faces"]*(12 if entry["wide"] else 6)
+    assert max(memoryview(stream)[n*6:].cast("I" if entry["wide"] else "H"))<n
+carrier=read(ga_folder/"carrier.json")
+assert len(carrier)==38 and not set(carrier).intersection(set(active)|set(cooler)|set(air))
+assert features(ga_folder/"Carrier.FCStd")=={k:"Part::Feature" for k in carrier}
+carrier_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/"Carrier.step").read_bytes())
+assert carrier_products==[b"Carrier"]+[(k+"  "+v[0]).encode() for k,v in carrier.items()]
+carrier_pairs=read(ga_folder/"carrier-fit.json")
+assert len(carrier_pairs)==84 and all(0<=v<.001 for v in carrier_pairs.values())
+fit=read(ga_folder/"carrier-space.json")
+assert fit["master_count"]==len(active) and fit["moving_count"]==457
+assert len(fit["samples"])==4 and len(fit["probes"])==7
+assert fit["trial_shift_x"]==123 and fit["output_axis_x"]==[1940,2063]
+for sample in fit["samples"]:
+    assert sample["plate_x"]-sample["case_x"]==sample["offset"]==fit["trial_shift_x"]
+for p in fit["probes"]:
+    assert abs(p["shifted_gap"]-p["revised_gap"]-fit["trial_shift_x"])<.001
+    assert p["shifted_gap"]>0
+assert not fit["body"]["intersections_mm3"]
+assert "MountWall GAFanWheel" in fit["current"]["intersections_mm3"]
+assert "MountBar GAFilterCan" in fit["seat_trial"]["intersections_mm3"]
+assert "TailCase R05" in fit["trial_vehicle"]["intersections_mm3"]
+assert len(ElementTree.parse(ga_folder/"carrier.svg").findall(".//{*}title"))==20
+js=(root/"viewer/carrier.js").read_text(encoding="utf8").splitlines()
+rows=json.loads(js[0].removeprefix("catalog.push(...").removesuffix(");"))
+payloads=json.loads(js[1].removeprefix("chunks.push(...").removesuffix(");"))
+travel=json.loads(js[2].removeprefix("const carrierTravel=").removesuffix(";"))
+assert travel["dx"]==fit["trial_shift_x"] and travel["gap"]==next(p["revised_gap"] for p in fit["probes"] if p["y"]==110)
+assert len(rows)==len(payloads)==len(carrier) and [o["key"] for o in rows]==list(carrier)
+assert len({o["row"] for o in rows})==18
+for entry,payload in zip(rows,payloads):
+    k=entry["key"]
+    assert not entry["base"] and entry["category"]=="image reference CAD"
+    assert [entry[n] for n in ("name","row","color","offset","group")]==carrier[k]
+    record=progress[entry["row"]]
+    assert k in record["note"] and "cad/ga/Carrier.step" in (record["path"]+record["note"])
+    stream=zlib.decompress(base64.b64decode(payload,validate=True))
+    n=entry["count"]
+    assert len(stream)==n*6+entry["faces"]*(12 if entry["wide"] else 6)
+    assert max(memoryview(stream)[n*6:].cast("I" if entry["wide"] else "H"))<n
+rear_set=read(ga_folder/'transmission.json')
+assert len(rear_set)==32 and not set(rear_set).intersection(set(active)|set(cooler)|set(air)|set(carrier))
+assert features(ga_folder/'Transmission.FCStd')=={k:'Part::Feature' for k in rear_set}
+products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Transmission.step').read_bytes())
+assert products==[b'Transmission']+[(k+'  '+v[0]).encode() for k,v in rear_set.items()]
+pairs=read(ga_folder/'transmission-fit.json')
+assert len(pairs)==94 and all(0<=v<.001 for v in pairs.values())
+audit=read(ga_folder/'transmission-exchange.json')['Transmission-ForkCover']
+assert audit['boundary_mm']<.001 and audit['adaptive_delta_mm3']<.1 and audit['centroid_delta_mm']<.001
+space=read(ga_folder/'transmission-space.json')
+assert space['retained']==len(active)-1 and space['replaced']=='TailCase'
+assert space['shift_x']==travel['dx']
+for side,y in [('L',-197),('R',197)]:
+    a=space['axes'][side]
+    assert a['through']==[2264,y] and a['flange']==[[2221,y],[2307,y]]
+    assert a['output_x']==a['cv_x']==1940 and a['shifted_x']==1940+travel['dx']
+for name in ('body','gearbox','current_fork','current_mounts','aft_mounts'):
+    assert not space[name]['overlap_mm3']
+assert space['aft_fork']['overlap_mm3']['ForkCover R05']>3000
+assert space['current_floor_mm3']==0 and space['aft_floor_mm3']>2800
+assert space['current_land_mm2']>space['aft_land_mm2']>0
+contact=read(ga_folder/'transmission-contact.json')
+assert len(contact)==travel['dx']+1 and contact.index(0)==37
+assert all(a>=b>=0 for a,b in zip(contact,contact[1:]))
+assert all(contact[int(p['shift'])]==p['contact_mm2'] for p in space['right_washer'])
+assert len(ElementTree.parse(ga_folder/'transmission.svg').findall('.//{*}title'))==16
+js=(root/'viewer/transmission.js').read_text(encoding='utf8').splitlines()
+rows=json.loads(js[0].removeprefix('catalog.push(...').removesuffix(');'))
+payloads=json.loads(js[1].removeprefix('chunks.push(...').removesuffix(');'))
+assert json.loads(js[2].removeprefix('const forkContact=').removesuffix(';'))==contact
+assert len(rows)==len(payloads)==len(rear_set) and [o['key'] for o in rows]==list(rear_set)
+assert len({o['row'] for o in rows})==11
+for entry,payload in zip(rows,payloads):
+    k=entry['key']
+    assert not entry['base'] and entry['category']=='image reference CAD'
+    assert [entry[n] for n in ('name','row','color','offset','group')]==rear_set[k]
+    record=progress[entry['row']]
+    assert k in record['note'] and 'cad/ga/Transmission.step' in (record['path']+record['note'])
+    stream=zlib.decompress(base64.b64decode(payload,validate=True))
+    n=entry['count']
+    assert len(stream)==n*6+entry['faces']*(12 if entry['wide'] else 6)
+    assert max(memoryview(stream)[n*6:].cast('I' if entry['wide'] else 'H'))<n
+ga_pairs=read(ga_folder/"interference.json")
+assert len(ga_pairs)==1340 and all(0<=v<.001 for v in ga_pairs.values())
+ga_gaps=read(ga_folder/"dimensions.json")
+assert len(ga_gaps)==18 and min(ga_gaps.values())>0
+for pair,gap in [("GAFlywheel Friction1",.1),("GAPilot InputEnd",.08),("GACaseR GearCase",.2)]:
+    assert abs(ga_gaps[pair]-gap)<1e-5
+ga_sizes=read(ga_folder/"stations.json")
+assert ga_sizes["displacement_cc"]==1970.897
+for side in "LR":
+    assert ga_sizes[side]["bore_mm"]==[94,94] and ga_sizes[side]["stroke_mm"]==71
+    assert ga_sizes[side]["pitch_mm"]==124 and ga_gaps["GACover"+side+" GABail"+side]==.55
+assert len(ElementTree.parse(ga_folder/"section.svg").findall(".//{*}title"))==140
+samples=read(ga_folder/"motion.json")
+assert [r["crank_deg"] for r in samples]==list(range(0,361,45))
+assert all(r["max_overlap_mm3"]<.001 for r in samples)
+assert [samples[i]["pin_travel_mm"] for i in (0,4,8)]==[0,-71,0]
+ga_audit=read(ga_folder/"exchange.json")
+assert len(ga_audit)==43
+assert {k for k in ga_audit if k.startswith("ValveDrive-")}=={"ValveDrive-GALeverI"+station+side for station in "AB" for side in "RL"}
+assert len(ElementTree.parse(ga_folder/"pushrod.svg").findall(".//{*}title"))==14
+for tag,row in ga_audit.items():
+    doc,k=tag.split("-",1)
+    assert k in ga and doc in ("GA20","Open914","ValveDrive","Lubrication")
+    if k.startswith("GALever"):
+        assert row["method"]=="analytic spherical cap" and row["source_crosscheck_mm3"]<.0001
+        assert row["adaptive_delta_mm3"]<.0001 and row["centroid_delta_mm"]<.000001
+    assert "Open914-"+k in ga_audit and "GA20-"+k in ga_audit
+    assert row["boundary_mm"]<.001 and row["adaptive_delta_mm3"]<.1 and row["centroid_delta_mm"]<.001
 drive = here.parent / "drive"
 driveline = read(drive/"parts.json")
+reg=read(ga_folder/'datums.json')
+assert len(reg)==43 and not set(reg).intersection(set(active)|set(cooler)|set(air)|set(carrier)|set(rear_set))
+assert features(ga_folder/'Datums.FCStd')=={k:'Part::Feature' for k in reg}
+mounted_keys=(set(reg)|set(ga)|set(driveline)|set(rear_set)|set(air)|{'R02','R05'})-{'GACaseL','GACaseR','TailCase'}
+assert len(mounted_keys)==705
+assert features(ga_folder/'MountedDrive.FCStd')=={k:'Part::Feature' for k in mounted_keys}
+reg_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Datums.step').read_bytes())
+assert reg_products==[b'Datums']+[(k+'  '+v[0]).encode() for k,v in reg.items()]
+# Cabin alternative. Each former penetration needs an actual replacement
+# pair. Missing parts and changing the original master cannot clear a pair.
+tub=read(ga_folder/'tub.json')
+tub_set=set(read(ga_folder/'tub-assembly.json'))
+transfers=read(ga_folder/'tub-placement.json')
+assert len(tub)==11 and len(tub_set)==813 and len(transfers)==62
+assert set(transfers)<=tub_set and set(tub)<=tub_set
+assert not (set(tub)&set(active))
+assert (mounted_keys-tub_set)=={'RegWall','RegRailL','RegRailR'}
+assert features(ga_folder/'Tub.FCStd')=={k:'Part::Feature' for k in tub}
+assert features(ga_folder/'CabinDrive.FCStd')=={k:'Part::Feature' for k in tub_set}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Tub.step').read_bytes())==[b'Tub']+[(k+'  '+v[0]).encode() for k,v in tub.items()]
+for k,delta in transfers.items():
+    assert delta[1:]==[0,0] and abs(delta[0]+(282 if k in ('C12','TubeSupport3') else 135))<.001
+late=read(ga_folder/'tub-datums.json')
+early=read(ga_folder/'datums-space.json')
+assert len(late['comparison'])==64 and set(late['comparison'])==set(early['chassis']['overlap_mm3'])|set(early['air_to_body']['overlap_mm3'])
+current=(set(active)-set(early['replaced'])-{k[3:] for k in tub})|tub_set
+assert not current.intersection(early['replaced']) and not current.intersection(k[3:] for k in tub)
+space=read(ga_folder/'tub-space.json')
+local=read(ga_folder/'tub-fit.json')
+assert space['occurrences']==len(current)==1511 and len(local)==24 and len(space['volume_mm3'])==342
+volume={**local,**space['volume_mm3']}
+assert max(volume.values())<=.001
+for a,b,method in late['comparison'].values():
+    assert a in current and b in current and method in ('solid common','separated bounds')
+    if method=='solid common':assert a+' '+b in volume or b+' '+a in volume
+assert len(late['contact'])==5 and all(v['edge']==v['wall'] for v in late['contact'])
+assert [m['lane'] for m in late['mounts']]==['LI','LO','RI','RO']
+for m,y in zip(late['mounts'],(-220,-455,220,455)):
+    assert m['beam_xy']==[[417,y],[447,y]] and m['tongue_xy']==[[825.5,y],[845.5,y]]
+    assert m['hinge_xz']==[860,17.6]
+for s in 'LR':
+    assert space['wheel_lateral_bound_mm']['RubberR'+s]==1 and space['wheel_lateral_bound_mm']['SportR'+s]==3.5
+    assert space['gaps_mm']['TubR06'+s+' RegSeat'+s]==0 and space['gaps_mm']['SeatShell'+s+' RegUpper']>38
+exchange_tunnel=read(ga_folder/'tub-exchange.json')['Tub-TubC03']
+assert exchange_tunnel['adaptive_delta_mm3']<.1 and exchange_tunnel['centroid_delta_mm']<.001
+assert exchange_tunnel['boundary_mm']<.001 and exchange_tunnel['edges']==[349,349]
+tjs=(root/'viewer/tub.js').read_text(encoding='utf8').splitlines()
+trows=json.loads(tjs[0].removeprefix('catalog.push(...').removesuffix(');'))
+tblobs=json.loads(tjs[1].removeprefix('chunks.push(...').removesuffix(');'))
+assert len(tblobs)==len(tub) and [o['key'] for o in trows]==list(tub)
+assert json.loads(tjs[2].split('cabinPose=')[1].split(',cabinKeys=')[0])==transfers
+assert set(json.loads(tjs[2].split('cabinKeys=new Set(')[1].split('),cabinOmit=')[0]))==tub_set
+for o,blob in zip(trows,tblobs):
+    k=o['key']
+    assert not o['base'] and o['category']=='image reference CAD'
+    assert [o[n] for n in ('name','row','color','offset','group')]==tub[k]
+    assert k in progress[o['row']]['note'] and 'cad/ga/Tub.step' in progress[o['row']]['note']
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==o['count']*6+o['faces']*(12 if o['wide'] else 6)
+    assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+# Rear wheel comparisons intentionally report interference. Preserve the
+# actual intersecting pairs instead of treating the upright margin as fit.
+wheel_report=read(ga_folder/'wheel-audit.json')
+centers=wheel_report['wheel_centers']
+for end,x,track in [('F',-510,1343),('R',1940,1383)]:
+    for side,sign in [('L',-1),('R',1)]:
+        assert centers[end+side]==[x,sign*track/2,150]
+assert abs(sum(wheel_report['overhang_with_guards'])+2450-4395.873)<.001
+for minutes in ['0','-30']:
+    checks=wheel_report['camber_minutes'][minutes]
+    expected=['R08','R12','R13','R14']+(['TubR06'] if minutes=='-30' else [])
+    assert len(checks)==32
+    assert {k for k,p in checks.items() if p['volume']>.001}=={
+        'RubberR'+s+' '+k+s for k in expected for s in 'LR'}
+    assert all(len(p['region'])==6 for p in checks.values() if p['volume']>.001)
+rear_probe=read(ga_folder/'rear-sections.json')
+assert rear_probe['rail_gap_at_z400']=={'0':1,'10':.27243,'30':-1.18486,'50':-2.64509}
+mount=rear_probe['mount']
+assert mount['seat_z']==[578.8,581] and mount['free_height']==471
+assert len(mount['wire_crossings'])==12 and set(mount['spring_contacts_mm'].values())=={0}
+assert mount['tower_gaps_mm']['StrutLower']==mount['tower_gaps_mm']['StrutUpper']==0
+spring=read(ga_folder/'strut.json')
+assert len(spring)==12 and features(ga_folder/'Strut.FCStd')=={k:'Part::Feature' for k in spring}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Strut.step').read_bytes())==[b'Strut']+[(k+'  '+v[0]).encode() for k,v in spring.items()]
+case_set={'RubberRR','SportRR','TubR06R','R08R','R12R','R13R','R14R'}|{k for k,v in spring.items() if v[-1]=='Rear damper mount'}
+assert len(case_set)==17 and features(ga_folder/'RearWheelCheck.FCStd')=={k:'Part::Feature' for k in case_set}
+stations_report=read(ga_folder/'body-stations.json')
+assert stations_report['length_error']==300.873 and stations_report['cad_x'][1:5]==[-510,104,1135,1940]
+for ref in ('manual','brochure'):
+    x=stations_report[ref]['x']
+    assert x[1]==-510 and x[-2]==1940 and x[2]<104 and x[3]<1135
+spairs=read(ga_folder/'strut-fit.json')
+assert len(spairs)==17 and max(spairs.values())<.001
+wound=read(ga_folder/'strut-exchange.json')['Strut-StrutCoil']
+assert wound['adaptive_delta_mm3']<.1 and wound['boundary_mm']<.001 and wound['centroid_delta_mm']<.001
+# PET 501-00. Three alternative blanks plus two sets of fixing hardware.
+kit=read(ga_folder/'shimkit.json')
+assert len(kit)==21 and features(ga_folder/'ShimKit.FCStd')=={k:'Part::Feature' for k in kit}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'ShimKit.step').read_bytes())==[b'ShimKit']+[(k+'  '+v[0]).encode() for k,v in kit.items()]
+kit_fit=read(ga_folder/'shimkit-fit.json')
+assert len(kit_fit)==6 and max(kit_fit.values())==0
+kit_data=read(ga_folder/'shim-check.json')
+assert [r['thickness'] for r in kit_data['shims']]==[2,3,4]
+assert kit_data['console_triangle_mm']==[26,52,58.1378]
+assert len(kit_data['center_comparisons'])==4 and min(a['max_side_error'] for a in kit_data['center_comparisons'].values())>13
+thread=kit_data['bolt']
+assert (thread['under_head'],thread['head_height'],thread['across_flats'],thread['pitch'])==(55,6.4,17,1.5)
+assert len(thread['witness_z'])==len(thread['step_z'])>=14
+assert max(abs(a-b) for a,b in zip(thread['witness_z'],thread['step_z']))<.001
+assert all(abs(b-a-1.5)<.002 for a,b in zip(thread['step_z'][1:],thread['step_z'][2:]))
+assert len(kit_data['washer_radial_gaps'])==6 and min(kit_data['washer_radial_gaps'])>.14
+kit_lines=(root/'viewer/shimkit.js').read_text(encoding='utf8').splitlines()
+kit_rows=json.loads(kit_lines[0].removeprefix('catalog.push(...').removesuffix(');'))
+kit_blobs=json.loads(kit_lines[1].removeprefix('const kitMeshes=').removesuffix(';'))
+kit_indices=json.loads(kit_lines[2].removeprefix('chunks.push(...').removesuffix('.map(i=>kitMeshes[i]));'))
+assert len(kit_blobs)==9 and len(kit_indices)==21 and [r['key'] for r in kit_rows]==list(kit)
+kit_pet={r['id']:r for r in map(json.loads,(root/'bom/5.jsonl').read_text(encoding='utf8').splitlines())}
+for row in ('08','10','12','21','23','25'):
+    key='P242-'+row
+    records=[r for r in kit_rows if r['row']==key]
+    assert len(records)==(6 if int(row)<20 else 1)
+    assert kit_pet[key]['qty']==('6' if int(row)<20 else 'X')
+    assert all(r['number']==kit_pet[key]['number'] and r['key'] in progress[key]['note'] for r in records)
+    assert progress[key]['state']=='Study' and progress[key]['path']=='cad/ga/ShimKit.step'
+for row,i in zip(kit_rows,kit_indices):
+    assert not row['base'] and row['category']=='image reference CAD'
+    assert [row[k] for k in ('name','row','color','offset','group')]==kit[row['key']]
+    raw=zlib.decompress(base64.b64decode(kit_blobs[i],validate=True))
+    assert len(raw)==6*row['count']+row['faces']*(12 if row['wide'] else 6)
+    assert max(memoryview(raw)[6*row['count']:].cast('I' if row['wide'] else 'H'))<row['count']
+
+# Wheel end studies share the existing bearing station. The two carrier
+# occurrences are partial wishbones, each retaining the parent PET number.
+ends=read(ga_folder/'wheelends.json')
+assert len(ends)==20 and features(ga_folder/'WheelEnds.FCStd')=={k:'Part::Feature' for k in ends}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'WheelEnds.step').read_bytes())==[b'WheelEnds']+[(k+'  '+v[0]).encode() for k,v in ends.items()]
+corner=features(ga_folder/'RearCorner.FCStd')
+corner_keys={k for k,v in corner.items() if v=='Part::Feature'}
+assert len(corner_keys)==49 and {'RearDiscL','RearHubL','RearStubL','RBOuterL'}<=corner_keys
+assert corner_keys.intersection(ends)=={k for k in ends if k.endswith('L')}
+end_fit=read(ga_folder/'wheelends-fit.json')
+assert len(end_fit)==34 and max(end_fit.values())<.001
+ref=read(ga_folder/'bearing-photo.json')
+assert 65<ref['pitch']<66 and 61<ref['aperture']['diameter']<63
+lands=read(ga_folder/'bearing-lands.json')
+for hand,sign in [('L',-1),('R',1)]:
+    for prefix,depth,width in [('WESeat',661.25,3.5),('WEPlate',698.25,2.4)]:
+        land=lands[prefix+hand]
+        assert land['y_mm']==sign*depth and land['outside_radius_mm']==36.7
+        assert abs(36.7-land['inside_radius_mm']-width)<.001
+        assert abs(land['contact_mm2']-3.141592653589793*width*(73.4-width))<.001
+end_check=read(ga_folder/'bearing-check.json')
+assert len(end_check['common_mm3'])>=230 and max(end_check['common_mm3'].values())<.001
+for side in 'LR':
+    def end_gap(a,b):return end_check['gaps_mm'][a+side+' '+b+side]
+    assert end_gap('WESeat','RBOuter')==end_gap('WEPlate','RBOuter')==0
+    assert end_gap('WESeat','RearDisc')==9 and end_gap('WESeat','RearAlt')==2
+    assert end_gap('WEPlate','RearHub')>3 and end_gap('WEFix1','RearHub')>5
+    assert end_gap('WESeat','RearStub')>1 and end_gap('WEPlate','RBSeal2')>1
+lead=end_check['native_thread_mm']
+assert len(lead)==len(end_check['step_thread_mm'])>=9
+assert max(abs(a-b) for a,b in zip(lead,end_check['step_thread_mm']))<.001
+assert all(abs(b-a-1.25)<.002 for a,b in zip(lead[1:-2],lead[2:-1]))
+el=(root/'viewer/wheelends.js').read_text(encoding='utf8').splitlines()
+er=json.loads(el[0].removeprefix('catalog.push(...').removesuffix(');'))
+em=json.loads(el[1].removeprefix('const endMeshes=').removesuffix(';'))
+ei=json.loads(el[2].removeprefix('chunks.push(...').removesuffix('.map(i=>endMeshes[i]));'))
+assert len(er)==len(ei)==20 and len(em)==8 and [r['key'] for r in er]==list(ends)
+for suffix,count in [('02',1),('05',1),('31',2),('34',8),('38',8)]:
+    key='P242-'+suffix
+    assert sum(r['row']==key for r in er)==count==int(kit_pet[key]['qty'])
+    assert progress[key]['state']=='Study' and progress[key]['path']==('cad/ga/TrailingArms.FCStd' if count==1 else 'cad/ga/WheelEnds.step')
+for r,i in zip(er,ei):
+    assert r['key'] in progress[r['row']]['note'] and r['number']==kit_pet[r['row']]['number']
+    assert not r['base'] and r['category']=='image reference CAD'
+    assert [r[k] for k in ('name','row','color','offset','group')]==ends[r['key']]
+    raw=zlib.decompress(base64.b64decode(em[i],validate=True))
+    assert len(raw)==6*r['count']+r['faces']*(12 if r['wide'] else 6)
+    assert max(memoryview(raw)[6*r['count']:].cast('I' if r['wide'] else 'H'))<r['count']
+
+# The arms remain off the installed set. Check the exposed contradictions
+# as well as the interfaces that do close on the wheel-end study.
+arms=read(ga_folder/'arms.json')
+assert len(arms)==34 and features(ga_folder/'Arms.FCStd')=={k:'Part::Feature' for k in arms}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Arms.step').read_bytes())==[b'Arms']+[(k+'  '+v[0]).encode() for k,v in arms.items()]
+for doc,keys in [('TrailingArms',set(arms)|set(ends)),
+                 ('PivotComparison',{k for k,v in arms.items() if k.endswith('R') and v[4]!='Arm structure'}|{'FitR07R','FitR08R'}),
+                 ('ArmRail',{'TAInnerR','TAOuterR','TATubeR','FitR06R'})]:
+    assert {k for k,v in features(ga_folder/(doc+'.FCStd')).items() if v=='Part::Feature'}==keys
+arm_fit=read(ga_folder/'arms-fit.json')
+assert len(arm_fit)==70 and max(arm_fit.values())<.001
+scale_report=read(ga_folder/'arm-scale.json')
+assert sorted(x['shoulder_span'] for x in scale_report['comparator'])==[305.67,326.2]
+registration=read(ga_folder/'arms-registration.json')
+for side in 'LR':
+    a=registration[side]
+    assert a['pivot_xz']==[1540,74] and a['inboard_stud_exposure_mm']==0
+    assert a['example_shim_top_z']-a['console_land_z']==25
+    assert a['plate_sides']==[38.3813,73.7901,85.9027] and a['pilot_sides']==kit_data['console_triangle_mm']
+    assert abs(a['minimum_unabsorbed_span_mm']-(85.9027-58.1378-2*26**.5))<.0001
+    g=a['gaps_mm']
+    assert g['TAThroat WESeat']==g['TAPlate TALink']==g['Shim TALink']==0
+    assert g['TAThroat CVRaceOut']==g['TAThroat CVCapOut']==1.5
+    assert g['TABrace RubberR']>14 and g['TAOuter SportR']==29.5
+    assert max(a['corner_and_shim_mm3'].values())<.001
+    assert a['body_trial_mm3']['TALink'+side+' FitR08'+side]>4000
+    assert a['body_trial_mm3']['TAInner'+side+' FitR06'+side]>1500
+arm_js=(root/'viewer/arms.js').read_text(encoding='utf8').splitlines()
+arm_rows=json.loads(arm_js[0].removeprefix('catalog.push(...').removesuffix(');'))
+arm_blobs=json.loads(arm_js[1].removeprefix('chunks.push(...').removesuffix(');'))
+assert [r['key'] for r in arm_rows]==list(arms) and len(arm_blobs)==len(arms)
+for a,blob in zip(arm_rows,arm_blobs):
+    key=a['row']
+    assert key in kit_pet and a['number']==kit_pet[key]['number']
+    assert not a['base'] and a['category']=='image reference CAD'
+    assert [a[k] for k in ('name','row','color','offset','group')]==arms[a['key']]
+    assert progress[key]['state']=='Study' and a['key'] in progress[key]['note']
+    assert progress[key]['path']==('cad/ga/Arms.step' if a['group']=='Arm mounts' else 'cad/ga/TrailingArms.FCStd')
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+    assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+
+# Body-side variants remain separate from the car and the previous overlay.
+mounts=read(ga_folder/'mounts.json')
+assert len(mounts)==8 and features(ga_folder/'Mounts.FCStd')=={k:'Part::Feature' for k in mounts}
+assert {k for k,v in features(ga_folder/'MountComparison.FCStd').items() if v=='Part::Feature'}==set(mounts)|set(arms)
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'Mounts.step').read_bytes())==[b'Mounts']+[(k+'  '+v[0]).encode() for k,v in mounts.items()]
+assert max(read(ga_folder/'mounts-fit.json').values())<.001
+survey=read(ga_folder/'mount-check.json')
+photo=read(ga_folder/'mount-photo.json')['triangle_hypotheses']
+assert photo['ABC']['sensitivity_2px'][0]<photo['ACD']['sensitivity_2px'][1]
+assert photo['ABD']['sensitivity_2px'][1]<photo['ABC']['sensitivity_2px'][0]
+# Synthetic readings only. A measured bolt head must never default to the trial position.
+import runpy
+compare_mount=runpy.run_path(str(ga_folder/'mount_survey.py'))['compare']
+assert compare_mount({})['L']['trial_c'] is None
+measure=compare_mount({'R':dict(seat=[10,0,182],head=[10,0,0],bead=[857,0,0],
+                                front_recess=[0,592,0],rear_recess=[0,636,0]),
+                       'L':dict(front_recess=[0,-592,0],rear_recess=[0,-636,0])})
+assert measure['R']['measured_c']==1 and measure['R']['gauge_projection']==0
+assert measure['front_recess']==measure['rear_recess']==0
+assert measure['L']['measured_c'] is None
+for s in 'LR':
+    a=survey[s]
+    assert len(a['pairs_mm3'])>=28 and max(a['pairs_mm3'].values())<.001
+    assert a['pivot_xz']==registration[s]['pivot_xz']
+    assert [[round(x,4) for x in p] for p in a['pilot_xy']]==registration[s]['plate_xy']
+    assert a['land_z']==[122]*3 and a['stud_exposure_mm']==[17,12]
+    assert list(a['shank_plate_link_shim_mm3'].values())==[[0]*3]*3
+    for k,d in a['gaps_mm'].items():
+        assert d>14 if k.split()[1] in ('TAInner','TAOuter','TATube') else d<.001
+    c=a['group8_c']
+    assert c['candidate_seat_mm']==[*a['pilot_xy'][2],122] and c['head_mm']==[*a['pilot_xy'][2],-60]
+    assert c['projection_mm']==182 and c['target_mm']==846 and c['residual_mm'] is c['bead_mm'] is None
+lines=(root/'viewer/mounts.js').read_text(encoding='utf8').splitlines()
+jig_rows,jig_meshes=[json.loads(line.split('push(...')[1][:-2]) for line in lines]
+jig_pet={**kit_pet,**{r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}}
+assert [r['key'] for r in jig_rows]==list(mounts) and len(jig_meshes)==8
+for a,blob in zip(jig_rows,jig_meshes):
+    key=a['row']
+    assert a['number']==jig_pet[key]['number']
+    assert not a['base'] and a['category']=='image reference CAD'
+    assert [a[k] for k in ('name','row','color','offset','group')]==mounts[a['key']]
+    assert progress[key]['state']=='Study' and a['key'] in progress[key]['note']
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+    assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+
+# Rear hardware bench. The stabilizer callout is the same pair of service pins.
+hardware=read(ga_folder/'rearhardware.json')
+assert len(hardware)==18 and features(ga_folder/'RearHardware.FCStd')=={k:'Part::Feature' for k in hardware}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'RearHardware.step').read_bytes())==[b'RearHardware']+[(k+'  '+v[0]).encode() for k,v in hardware.items()]
+assert max(read(ga_folder/'rearhardware-fit.json').values())<.001
+assert kit_pet['P246-03']['number']==kit_pet['P245-54']['number']=='914 333 565 01'
+assert progress['P246-03']['state']=='Study' and 'P245-54' in progress['P246-03']['note']
+for key in ('P245-54','P245-55','P245-56','P245-58','P242-17','P242-19'):
+    assert sum(a[1]==key and not k.startswith('PivotRing') for k,a in hardware.items())==int(kit_pet[key]['qty'])
+measurements=read(ga_folder/'hardware-check.json')
+integrals=read(ga_folder/'hardware-exchange.json')
+for side in 'RL':
+    h=measurements[side]
+    assert max(h['overlap_mm3'].values())<.001 and h['sleeve_radial_gap_mm']==.65
+    assert h['grip_mm']-h['sleeve_length_mm']-h['washer_mm']-h['nut_mm']-h['ring_section_mm']==h['balance_before_eye_and_tip_mm']==18.5
+    assert h['free_ring_mm']==7.5 and h['stud_minus_example_stack_mm']==[.5,-2]
+    assert set(h['threads'])=={'ShockPin','ShockNut','PivotNut1','PivotNut2'}
+    for thread_data in h['threads'].values():
+        a,b=thread_data['native_crossings'],thread_data['step_crossings']
+        assert len(a)==len(b)>=3 and max(abs(x-y) for x,y in zip(a,b))<.002
+        assert all(abs(v-u-1.5)<.002 for u,v in zip(b,b[1:]))
+    row=integrals['RearHardware-ShockPin'+side]
+    assert row['boundary_mm']<.001 and row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001
+lines=(root/'viewer/rearhardware.js').read_text(encoding='utf8').splitlines()
+hardware_rows=json.loads(lines[0].removeprefix('catalog.push(...').removesuffix(');'))
+hardware_blobs=json.loads(lines[1].removeprefix('const hardwareMeshes=').removesuffix(';'))
+hardware_ids=json.loads(lines[2].removeprefix('chunks.push(...').removesuffix('.map(i=>hardwareMeshes[i]));'))
+assert len(hardware_blobs)==7 and len(hardware_ids)==18 and [a['key'] for a in hardware_rows]==list(hardware)
+for a,i in zip(hardware_rows,hardware_ids):
+    k=a['row']
+    assert a['number']==kit_pet[k]['number'] and not a['base'] and a['category']=='image reference CAD'
+    assert [a[f] for f in ('name','row','color','offset','group')]==hardware[a['key']]
+    assert a['key'] in progress[k]['note'] and progress[k]['path']=='cad/ga/RearHardware.step'
+    raw=zlib.decompress(base64.b64decode(hardware_blobs[i],validate=True))
+    assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+    assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+
+# Optional early rear stabilizer. Two existing shock pins are compared separately.
+sway=read(ga_folder/'rearsway.json')
+assert len(sway)==23 and features(ga_folder/'RearSway.FCStd')=={k:'Part::Feature' for k in sway}
+assert features(ga_folder/'SwayComparison.FCStd')=={k:'Part::Feature' for k in set(sway)|{'ShockPinR','ShockPinL'}}
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'RearSway.step').read_bytes())==[b'RearSway']+[(k+'  '+v[0]).encode() for k,v in sway.items()]
+assert max(read(ga_folder/'rearsway-fit.json').values())<.001
+mass_row=read(ga_folder/'sway-exchange.json')['RearSway-SwayBar']
+assert mass_row['adaptive_delta_mm3']<.1 and mass_row['centroid_delta_mm']<.001 and mass_row['boundary_mm']<.001
+sway_check=read(ga_folder/'sway-check.json')
+assert sway_check['diameter']==16 and sway_check['ball_pitch']==846
+assert len({a[1] for a in sway.values()})==9
+for k in {a[1] for a in sway.values()}:
+    assert sum(a[1]==k for a in sway.values())==int(kit_pet[k]['qty'])
+    assert progress[k]['state']=='Study' and progress[k]['path']=='cad/ga/RearSway.step'
+sway_lines=(root/'viewer/rearsway.js').read_text(encoding='utf8').splitlines()
+sway_rows,sway_chunks=[json.loads(line.split('push(...')[1][:-2]) for line in sway_lines[:2]]
+assert len(sway_rows)==25 and len(sway_chunks)==23 and [r['key'] for r in sway_rows[:23]]==list(sway)
+for a,blob in zip(sway_rows,sway_chunks):
+    assert a['number']==kit_pet[a['row']]['number'] and not a['base'] and a['category']=='image reference CAD'
+    assert [a[k] for k in ('name','row','color','offset','group')]==sway[a['key']]
+    assert a['key'] in progress[a['row']]['note']
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+    assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+for side,n in [('R',1),('L',-1)]:
+    h=sway_check[side]
+    assert h['pocket_diameters']==[19.5]*2 and h['sphere_diameters']==[19]*2 and h['link_pitch']==90
+    assert h['gaps_mm']['Bar Top']==h['gaps_mm']['Pin Foot']==.25 and max(h['pin_overlap_mm3'].values())<.001
+    assert h['gaps_mm']['Patch Base']==1 and h['gaps_mm']['Bow Base']==h['gaps_mm']['Block Bow']==0
+    assert [a['x'] for a in h['screws']]==[-27,27]
+    for a in h['screws']:
+        native,step=a['native'],a['step']
+        assert a['reach']==16 and len(native)==len(step)>=8 and max(abs(i-j) for i,j in zip(native,step))<.002
+        assert all(abs(b-a-1.25)<.002 for a,b in zip(step[1:-2],step[2:-1]))
+    pin_row=next(a for a in sway_rows if a['key']=='SwayPin'+side)
+    assert pin_row['turnZ']==-n and pin_row['row']=='P246-03' and pin_row['number']==kit_pet['P246-03']['number']
+    x,y,z=h['lower_center']
+    assert pin_row['lo'][:2]==[x-13.5,y-(8 if n==1 else 146)] and abs(pin_row['lo'][2]-z+17)<.01
+
+# Front seal runs and damper detail are separate from the installed master.
+trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
+aux={}
+study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62}
+for title,count in study_counts.items():
+    tag=title.lower()
+    detail=read(ga_folder/(tag+'.json'))
+    assert len(detail)==count and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
+    pairs=read(ga_folder/(tag+'-fit.json'))
+    assert (pairs or title=='HingeTrace') and max(pairs.values(),default=0)<.001
+    assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())==[title.encode()]+[(k+'  '+v[0]).encode() for k,v in detail.items()]
+    objects,chunks=[json.loads(line.split('push(...')[1][:-2]) for line in (root/'viewer'/(tag+'.js')).read_text().splitlines()[:2]]
+    assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
+    for a,blob in zip(objects,chunks):
+        supplement=title in ('FrontBay','SpareFit') and a['row']=='S24'
+        assert a['number']==('' if supplement else (kit_pet if title=='Boge' else study_pet)[a['row']]['number'])
+        assert not a['base'] and a['category']=='image reference CAD'
+        assert [a[k] for k in ('name','row','color','offset','group')]==detail[a['key']]
+        if supplement:
+            bridge=next(r for r in read(root/'bom/supplement.json') if r[0]=='S24')
+            assert a['key'] in bridge[-1]
+        else:
+            record=progress[a['row']]
+            assert record['state']=='Study' and a['key'] in record['note']
+            alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
+            if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices'):
+                alternate=record['path']!='cad/ga/'+title+'.step'
+                if alternate:assert 'cad/ga/'+title+'.step' in record['note']
+            if not alternate:assert record['path']=='cad/ga/'+title+'.step'
+        raw=zlib.decompress(base64.b64decode(blob,validate=True))
+        assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+        assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+    aux.update(detail)
+hood=read(ga_folder/'hooddetail.json')
+tubes={k for k,r in hood.items() if r[4]=='Headlamp drains'}
+assert len(tubes)==4
+assert set(features(ga_folder/'DrainFit.FCStd'))==tubes|{'F07R','F07L'}
+assert set(features(ga_folder/'HoodFit.FCStd'))==set(features(ga_folder/'GutterFit.FCStd'))|(set(hood)-tubes)
+assert len({v[1] for v in hood.values()})==12
+for row in {v[1] for v in hood.values()}-{'P314-03','P314-20'}:
+    assert sum(v[1]==row for v in hood.values())==int(trim_pet[row]['qty'])
+trial=read(ga_folder/'hood-check.json')
+assert set(trial['drains'])==tubes and (ga_folder/'hood.png').is_file()
+for k,r in trial['drains'].items():
+    assert r['center']==[-1094,(447 if 'Inner' in k else 593)*(1 if k.endswith('R') else -1)]
+    assert r['hole']==10 and r['bore']==8.2 and r['common_mm3']<.001 and r['gap']==0
+assert len(trial['common_mm3'])>=38
+assert {k for k,v in trial['common_mm3'].items() if v>.001}=={'HoodWeb SealCowl'}
+contact=trial['cowl_contacts']
+assert len(contact)==2 and abs(sum(v['common_mm3'] for v in contact)-trial['common_mm3']['HoodWeb SealCowl'])<.001
+assert {v['box'][1]>0 for v in contact}=={True,False}
+web=read(ga_folder/'hood-exchange.json')['HoodDetail-HoodWeb']
+assert web['boundary_mm']<.001 and web['adaptive_delta_mm3']<.1 and web['centroid_delta_mm']<.001
+baseline=read(ga_folder/'gutter-check.json')['sections']
+assert set(trial['sections'])==set(baseline)-{'bulkhead'}
+for k,r in trial['sections'].items():
+    z=min(baseline[k]['skin']+r['web'])
+    assert r['underside']==z and abs(r['gap']-(z-max(baseline[k]['seal'])))<.001
+assert 10<trial['sections']['TankDivider']['gap']<10.2
+assert .7<trial['sections']['SealSideR']['gap']<.9
+assert sum(v[1]=='P314-10' for v in aux.values())==8
+assert set(features(ga_folder/'GutterFit.FCStd'))==set(read(ga_folder/'gutter.json'))|{'FitE05','FitE01R','FitE01L','E07L','E07R','U01','F04'}
+test=read(ga_folder/'gutter-check.json')
+assert test['divider_span']==1312 and (ga_folder/'gutter.png').is_file()
+assert len(test['panels_mm3'])>=17 and max(test['panels_mm3'].values())<.001
+assert test['sections']['bulkhead']['common_mm3']<.001
+for k,v in test['sections'].items():
+    if k=='bulkhead':continue
+    assert abs(v['vertical_gap']-(min(v['skin'])-max(v['seal'])))<.001
+    assert 47<v['vertical_gap']<49 if k=='TankDivider' else 2<v['vertical_gap']<3
+for side in 'RL':
+    rod=read(ga_folder/'boge-exchange.json')['Boge-BogeRod'+side]
+    assert rod['boundary_mm']<.001 and rod['adaptive_delta_mm3']<.1 and rod['centroid_delta_mm']<.001
+    foot=read(ga_folder/'boge-check.json')[side]
+    assert max(foot['common_mm3'].values())<.001 and foot['distances_mm']['pin_sleeve']==.1
+    assert foot['balance_mm']==foot['pin_allowance_mm']-foot['eye_width_mm']==-13.5
+    native,step=foot['native_and_step_thread_z']
+    assert len(native)==len(step)>30 and max(abs(a-b) for a,b in zip(native,step))<.002
+    assert max(abs(a-b-1.5) for a,b in zip(step[1:],step))<.002
+
+release=read(ga_folder/'release.json')
+assert {v[1] for v in release.values()}=={'P314-36','P314-09','P315-07','P315-08','P297-05','P297-06'}
+assert progress['P298-50']['path']==progress['P315-08']['path'] and trim_pet['P298-50']['number']==trim_pet['P315-08']['number']
+checks=read(ga_folder/'release-contact.json')
+assert max(checks['tested_mm3'].values())<.001
+assert checks['gap_mm']['ReleaseCase F03']>150
+assert min(checks['gap_mm']['ReleaseTube '+k] for k in ['F05L','F06L','HingeArmL'])>4
+assert 1<checks['gap_mm']['ReleaseFork HoodCrosspin']<1.2
+ex=read(ga_folder/'release-exchange.json')
+for s in 'LR':
+    assert checks['gap_mm']['AssistSeat'+s+' F06'+s]==0
+    wire=ex['Release-AssistCoil'+s]
+    assert wire['boundary_mm']<.001 and wire['adaptive_delta_mm3']<.1 and wire['centroid_delta_mm']<.001
+    assert 30750<wire['volume_mm3']<30770
+motion=read(ga_folder/'hood-motion.json')
+line=(root/'viewer/release.js').read_text().splitlines()[2]
+assert json.loads(line.removeprefix('const hoodMotion=').removesuffix(';'))==motion
+moving=set(motion['moving'])
+fixed=set(motion['fixed'])
+assert len(moving)==16 and len(fixed)==17 and not moving&fixed
+assert set(features(ga_folder/'HoodMotion.FCStd'))==moving|fixed|{'HingePinR','HingePinL'}
+assert [p['angle'] for p in motion['poses']]==[0,2,5,10,15,20,30,40,50,*range(60,81,2)]
+for p in motion['poses']:
+    assert all(a in moving and b in fixed for a,b in (k.split() for k in p['tested_mm3']))
+    contacts={k for k,v in p['tested_mm3'].items() if v>.001}
+    expected={'HingeArmR U01','HingeArmL U01'} if p['angle']>=62 else set()
+    if p['angle']>=76:expected.add('FitE05 U01')
+    assert contacts==expected
+
+nose=read(ga_folder/'nosepanel.json')
+assert sum(v[1]=='P298-61' for v in nose.values())==9
+assert all(sum(v[1]==r for v in nose.values())==3 for r in ('P314-40','P314-42','P314-46'))
+assert set(features(ga_folder/'NoseFit.FCStd'))==set(nose)|{'TroughNose'}|{
+    k for k,r in aux.items() if r[4] in ('Lower hood lock','Front lid latch','Front release cable')}
+assert set(features(ga_folder/'NoseCheck.FCStd'))==set(nose)|{'F01','F07L','F07R','E07R','E07L','TroughNose'}
+nose_test=read(ga_folder/'nose-contact.json')
+assert {k for k,v in nose_test['tested_mm3'].items() if v>.001}=={
+    'NosePanel F07L','NosePanel F07R','NoseCap1 F07L','NoseCap9 F07R'}
+assert min(nose_test['bearing_mm2'].values())>35
+assert nose_test['gap_mm']['NoseSeat ReleaseCase']==nose_test['gap_mm']['NoseSeat NosePanel']==0
+assert 0<nose_test['gap_mm']['NosePanel TroughNose']<.4
+assert nose_test['gap_mm']['NosePanel F01']==58
+trace=read(ga_folder/'trace-motion.json')
+script=(root/'viewer/hingetrace.js').read_text().splitlines()[2]
+assert json.loads(script.removeprefix('const traceMotion=').removesuffix(';'))==trace
+assert trace['axis']==motion['axis'] and trace['fixed']==motion['fixed']
+assert trace['moving']==[k.replace('HingeArm','TraceArm') for k in motion['moving']]
+assert max(trace['closed_mm3'].values())<.001 and len(trace['poses'])==len(motion['poses'])
+assert set(features(ga_folder/'TraceMotion.FCStd'))==set(trace['moving'])|fixed|{'HingePinR','HingePinL'}
+for a,b in zip(motion['poses'],trace['poses']):
+    assert (a['angle'],a['top'])==(b['angle'],b['top'])
+    assert {k:v for k,v in a['tested_mm3'].items() if not k.startswith('HingeArm')}=={
+        k:v for k,v in b['tested_mm3'].items() if not k.startswith('TraceArm')}
+    assert all((b['tested_mm3']['TraceArm'+s+' U01']>.001)==(a['angle']>=74) for s in 'LR')
+    assert all(v<.001 for k,v in b['tested_mm3'].items() if k.startswith('TraceArm') and not k.endswith(' U01'))
+
+# Revised front bay. Preserve the original interfaces as a reproducible control.
+bay=read(ga_folder/'frontbay.json')
+bay_test=read(ga_folder/'frontbay-contact.json')
+bay_fit=read(ga_folder/'frontbay-fit.json')
+assert bay_test['seat_span_mm']==[778,776]
+assert set(bay_test['references'])>=set(nose)|{'F05L','F05R','F08L','F08R','ReleaseCase','TroughNose'}
+assert len(bay_test['tested_mm3'])>=110 and max(bay_test['tested_mm3'].values())<.001
+assert bay_fit['BayTube BayPocketL']==bay_fit['BayWire BayPocketL']==0
+assert min(bay_test['previous_cable_mm3'].values())>7
+holes=bay_test['pan_bores']
+assert holes==bay_test['original_bores'] and sorted(r[-1] for r in holes)==[5.75]*6+[7]*2+[39]
+pads=bay_test['bearing_mm2']
+assert 5035<pads['BayPan NosePanel']<5037 and len(pads)==11 and min(pads.values())>53
+for side in 'LR':
+    assert bay_test['gap_mm']['BayRail'+side+' BayPocket'+side]==0
+    assert pads['BayPocket'+side+' NosePanel']>4400 and pads['BayBrace'+side+' NosePanel']>1700
+    for key in ['BayPocket','BayBrace','BayDrainInner','BayDrainOuter']:
+        assert bay[key+side][1] in trim_pet
+for k in ['BayPocketL','F05L','F06L','L12L']:assert bay_test['gap_mm']['BayTube '+k]>0
+assert 19<bay_test['gap_mm']['BayPan F11']<20
+expected={f'L{i:02}{s} NosePanel' for i in range(1,6) for s in 'LR'}
+expected.update(f'L{i:02}{s} F05{s}' for i in (3,11) for s in 'LR')
+assert {k for k,v in bay_test['existing_lamp_mm3'].items() if v>.001}==expected
+bay_refs={'F04','TroughNose'}|{k+s for s in 'LR' for k in ['TroughStep','TroughSide','F05','F08','E07','Brow']}
+bay_refs.update(f'L{i:02}{s}' for i in range(1,14) for s in 'LR')
+assert set(features(ga_folder/'FrontBayFit.FCStd'))==set(bay)|set(nose)|bay_refs
+assert (ga_folder/'frontbay-sections.png').is_file()
+
+# Two late 914 lamp pivots per side, backed by 905-00 items 8 to 11.
+lights=read(ga_folder/'lampmount.json')
+light_fit=read(ga_folder/'lamp-contact.json')
+travel=read(ga_folder/'lamp-motion.json')
+assert len(features(ga_folder/'LampFit.FCStd'))==71
+assert set(lights)<=set(features(ga_folder/'LampFit.FCStd'))
+for row,n in [('P444-40',2),('P444-42',2),('P444-44',10),('P444-48',10)]:
+    assert sum(item[1]==row for item in lights.values())==n==int(study_pet[row]['qty'])
+assert all(study_pet[row]['number']=='' for row in ['P444-34','P444-38'])
+assert len(light_fit['contacts_mm2'])==8 and min(light_fit['contacts_mm2'].values())>625
+for key,n in [('closed_mm3',250),('raised_mm3',80)]:
+    assert len(light_fit[key])>=n and max(light_fit[key].values())<.001
+assert len(travel['poses'])==31 and len(travel['moving'])==20
+assert travel['poses'][0]['angle']==0 and travel['poses'][-1]['angle']==60
+assert all(a['angle']<b['angle'] for a,b in zip(travel['poses'],travel['poses'][1:]))
+assert not any(p['mesh_contacts'] for p in travel['poses'])
+assert {'LiftNose','LiftWellL','LiftWellR','F05L','F05R','BrowL','BrowR'}<=set(travel['fixed'])
+import math
+def pivot_transform(x,z,params):
+    a,dx,dz=params
+    c,s=math.cos(math.radians(a)),math.sin(math.radians(a))
+    return c*x+s*z+dx,-s*x+c*z+dz
+px,_,pz=travel['axis']
+mx,_,mz=travel['motor_axis']
+cx,cz=px-65,pz-42
+f=travel['throw_mm']/math.hypot(cx-mx,cz-mz)
+bx,bz=mx-(cx-mx)*f,mz-(cz-mz)*f
+for sample in travel['poses']:
+    assert math.dist((px,pz),pivot_transform(px,pz,sample['pod']))<1.e-5
+    assert math.dist(pivot_transform(cx,cz,sample['pod']),pivot_transform(cx,cz,sample['link']))<1.e-5
+    assert math.dist(pivot_transform(bx,bz,sample['motor']),pivot_transform(bx,bz,sample['link']))<1.e-5
+stow=read(ga_folder/'spare-contact.json')
+assert set(features(ga_folder/'SpareBay.FCStd'))>=set(read(ga_folder/'sparefit.json'))|{'F04','LiftNose','LiftWellR','LiftWellL'}
+assert stow['pan_bores']==bay_test['pan_bores']
+assert min(stow['original_divider_mm3'].values())>900
+assert len(stow['contacts_mm2'])==8 and min(stow['contacts_mm2'].values())>140
+assert stow['contacts_mm2']['StowSaddle StowPan']>5000
+assert 0<stow['gap_mm']['StowTire front']<.1
+assert 0<stow['gap_mm']['StowTire shelf']<.15
+assert stow['gap_mm']['StowTire StowDivider']>19 and stow['gap_mm']['StowTire NoseCap5']>4
+assert len(stow['references'])==37 and max(stow['tested_mm3'].values())<.001
+rim=read(ga_folder/'spare-exchange.json')['SpareFit-StowRim']
+assert rim['adaptive_delta_mm3']<.1 and max(rim['centroid_delta_mm'],rim['boundary_mm'])<.001
+
+fuel=read(ga_folder/'fueltank.json')
+fuel_fit=read(ga_folder/'fuel-contact.json')
+assert set(features(ga_folder/'FuelBay.FCStd'))==set(fuel)|set(fuel_fit['references'])
+assert 'F04' not in fuel_fit['references'] and 'StowDivider' in fuel_fit['references']
+assert len({v[1] for v in fuel.values()})==20
+for key in {v[1] for v in fuel.values()}:
+    assert sum(v[1]==key for v in fuel.values())==int(study_pet[key]['qty'])
+assert 61<fuel_fit['gross_litres']<64
+assert len(fuel_fit['tested_mm3'])>=100 and max(fuel_fit['tested_mm3'].values())<.001
+assert set(fuel_fit['spare_mm3'])=={'StowRim','StowTire'} and max(fuel_fit['spare_mm3'].values())<.001
+assert len(fuel_fit['contacts_mm2'])>=15 and min(fuel_fit['contacts_mm2'].values())>0
+assert min(fuel_fit['gap_mm'].values())>0
+assert fuel_fit['gap_mm']['StowTire StowDivider']==stow['gap_mm']['StowTire StowDivider']
+assert fuel_fit['gap_mm']['FuelCell StowDivider']>5
+assert fuel_fit['gap_mm']['FuelExpansion U02']>=.99
+fuel_step=read(ga_folder/'fuel-exchange.json')
+assert set(fuel_step)=={'FuelTank-FuelCell','FuelTank-FuelCap'}
+for item in fuel_step.values():
+    assert item['adaptive_delta_mm3']<.1 and max(item['boundary_mm'],item['centroid_delta_mm'])<.001
+
+services=read(ga_folder/'cowlservices.json')
+compartment=read(ga_folder/'cowl-contact.json')
+assert set(features(ga_folder/'CowlBay.FCStd'))==set(services)|set(compartment['references'])
+assert 'U02' not in compartment['references'] and {'U01','U18','FuelCell','AssistCoilR','HoodWeb'}<=set(compartment['references'])
+assert len({v[1] for v in services.values()})==22
+for row in {v[1] for v in services.values()}:
+    # PET prints six for the box as well as six clips. One inlet sits
+    # below the grille. Three catalog assemblies have separate children.
+    count={'P376-06':1,'P376-37':2,'P435-10':6,'P440-02':2}.get(row,int(study_pet[row]['qty']))
+    assert sum(v[1]==row for v in services.values())==count
+assert len(compartment['tested_mm3'])>=73 and max(compartment['tested_mm3'].values())<.001
+assert len(compartment['contacts_mm2'])==17 and min(compartment['contacts_mm2'].values())>0
+assert compartment['previous_gap_mm']==fuel_fit['gap_mm']['FuelExpansion U02']
+assert min(compartment['gap_mm'].values())>0 and compartment['gap_mm']['AirBox FuelExpansion']>20
+assert compartment['gap_mm']['WashTank AssistCoilR']>1
+scroll=read(ga_folder/'cowl-exchange.json')['CowlServices-AirScroll']
+assert scroll['adaptive_delta_mm3']<.1 and max(scroll['centroid_delta_mm'],scroll['boundary_mm'])<.001
+wipe=read(ga_folder/'wipe-motion.json')
+assert set(wipe['moving'])=={k for k,r in services.items() if r[4]=='Wiper linkage'}
+assert set(wipe['fixed'])<=set(services)|set(compartment['references'])
+assert [p['angle'] for p in wipe['poses']]==list(range(0,361,5))
+assert 70<max(p['sweep'] for p in wipe['poses'])<73
+assert read(ga_folder/'cowlservices-fit.json')['WipeMotor WipeCrank']==0
+for p in wipe['poses']:
+    assert p['mesh_contacts']==['WipeCrank WipeMotor']
+    for g in wipe['moving'].values():
+        a=p[g]
+        assert len(a)==12
+        for i in range(3):
+            for j in range(3):
+                assert abs(sum(a[3*i+k]*a[3*j+k] for k in range(3))-int(i==j))<1e-8
+        if p['angle'] in (0,360):
+            assert max(abs(x-y) for x,y in zip(a,[1,0,0,0,1,0,0,0,1,0,0,0]))<1e-7
+wipe_gaps=read(ga_folder/'wipe-gaps.json')
+assert len(wipe_gaps)==35 and min(v['mm'] for v in wipe_gaps.values())>0
+wipe_solid=read(ga_folder/'wipe-solid.json')
+assert len(wipe_solid)==5
+for key,v in wipe_solid.items():
+    assert v['crank_deg']==wipe_gaps[key]['crank_deg'] and v['common_mm3']<.001
+    assert v['gap_mm']>0 and abs(v['gap_mm']-wipe_gaps[key]['mm'])<.15
+assert json.loads((root/'viewer/cowlservices.js').read_text().split('const wiperMotion=')[1].split(';')[0])==wipe
+
+blades=read(ga_folder/'wipersweep.json')
+routes=read(ga_folder/'frontcircuits.json')
+circuits=read(ga_folder/'circuits-check.json')
+assert len(set(v[1] for v in [*blades.values(),*routes.values()]))==25
+assert set(features(ga_folder/'CircuitFit.FCStd'))==set(circuits['references'])|set(blades)|set(routes)
+assert 'TubC05' not in circuits['references'] and 'PortRear' in routes
+assert set(circuits['original_wall_mm3'])=={'TunnelFeed TubC05','TunnelReturn TubC05'}
+assert min(circuits['original_wall_mm3'].values())>0
+assert len(circuits['tested_mm3'])>=153 and max(circuits['tested_mm3'].values())<.001
+assert len(circuits['contacts_mm2'])==14 and min(circuits['contacts_mm2'].values())>0
+assert len(circuits['gap_mm'])>=23 and min(circuits['gap_mm'].values())>0
+for k in ['TunnelFeed','TunnelReturn']:
+    assert circuits['gap_mm'][k+' PortRear']==4
+sweep=read(ga_folder/'blade-motion.json')
+assert set(sweep['moving'])==set(blades) and set(sweep['plane'])=={'SweepLipL','SweepLipR'}
+assert set(sweep['routes'])=={k for k in routes if k.startswith(('Flap','Rain','Jet'))}
+assert [p['angle'] for p in sweep['poses']]==[p['angle'] for p in wipe['poses']]
+for p in sweep['poses']:
+    assert not p['mesh_contacts']
+    for g in sweep['moving'].values():
+        a=p[g]
+        assert len(a)==12
+        for i in range(3):
+            for j in range(3):
+                assert abs(sum(a[3*i+k]*a[3*j+k] for k in range(3))-int(i==j))<1e-8
+        if p['angle'] in (0,360):
+            assert max(abs(x-y) for x,y in zip(a,[1,0,0,0,1,0,0,0,1,0,0,0]))<1e-7
+blade_gaps=read(ga_folder/'blade-gaps.json')
+assert all(v['mm']>0 and v['crank_deg'] in range(0,361,5) for v in blade_gaps.values())
+for hand in 'LR':
+    assert .35<blade_gaps['SweepLip'+hand+' G01']['mm']<.45
+    assert blade_gaps['WipeLever'+hand+' FlapDuct'+hand]['mm']>10
+assert json.loads((root/'viewer/wipersweep.js').read_text().split('const bladeMotion=')[1].split(';')[0])==sweep
+
+opening=read(ga_folder/'screen-stations.json')
+assert opening['opening_mm']==[689,1171]
+assert opening['U04']['centre_mm'][3:5]==[41,730]
+coverage=read(ga_folder/'blade-coverage.json')
+assert coverage['trial']['outside_pixels']==0
+assert coverage['trial']['glass_percent']>coverage['previous']['glass_percent']
+for side in 'LR':
+    assert coverage['trial'][side]['max_station_mm']>coverage['previous'][side]['max_station_mm']
+    assert '350 mm' in blades['SweepLip'+side][0]
+for k in ['FuelCell','U18']:
+    assert circuits['gap_mm']['RainTail '+k]>8
+assert circuits['gap_mm']['LoopFeed TubC03']>=1.49
+assert routes['SleeveFeed'][1]=='P153-62' and routes['SleeveReturn'][1]=='P153-61'
+supports=read(ga_folder/'supports-check.json')
+details=read(ga_folder/'supportdetails.json')
+assert set(v[1] for v in details.values())=={'P132-19','P132-06','P185-11'}
+assert len(supports['contacts_mm2'])==18 and min(supports['contacts_mm2'].values())>0
+assert len(supports['tested_mm3'])>=82 and max(supports['tested_mm3'].values())<.001
+assert supports['gap_mm']['SupportBar GAFilterCan']>3.5
+assert len(supports['assembly'])==73 and set(supports['assembly'])==set(details)|set(supports['engine'])|set(supports['gearbox'])
+assert set(features(ga_folder/'PowerSupports.FCStd'))==set(supports['assembly'])
+assert len(re.findall(rb" = PRODUCT\(",(ga_folder/'PowerSupports.step').read_bytes()))==74
+installed={k for k,v in features(ga_folder/'SupportDrive.FCStd').items() if v=='Part::Feature'}
+assert len(installed)==817 and installed==(set(read(ga_folder/'tub-assembly.json'))-set(supports['omitted']))|set(details)
+assert set(supports['assembly'])<=installed and not set(supports['omitted'])&installed
+published=json.loads((root/'viewer/supportdetails.js').read_text().split('const supportSet=')[1].split(';')[0])
+assert published=={k:supports[k] for k in published} and len(published)==3
+
+rear_services=read(ga_folder/'engineservices.json')
+connections=read(ga_folder/'services-check.json')
+assert len(connections['tested_mm3'])>=100 and max(connections['tested_mm3'].values())<.001
+assert min(connections['gap_mm'].values())>0
+assert connections['gap_mm']['LinkRod SupportBar']==18
+assert set(connections['omitted'])=={'R10R','TubC03','TubC05','SelectorRod'}
+new_drive={k for k,v in features(ga_folder/'ServiceDrive.FCStd').items() if v=='Part::Feature'}
+assert len(new_drive)==861 and new_drive==(installed-set(connections['omitted']))|set(rear_services)
+assert all(rear_services['HeatDuct'+h][0].startswith(n) for h,n in [('L','260 mm'),('R','290 mm')])
+exchange_services=read(ga_folder/'services-exchange.json')
+assert set(exchange_services)=={'EngineServices-'+k for k in ['HeatTunnel','HeatBoxL','HeatBoxR']}
+for r in exchange_services.values():
+    assert r['adaptive_delta_mm3']<.1 and r['centroid_delta_mm']<.001 and r['boundary_mm']<.001
+
+exhaust=read(ga_folder/'gaexhaust.json')
+exhaust_fit=read(ga_folder/'exhaust-check.json')
+assert len(exhaust_fit['tested_mm3'])>=121 and max(exhaust_fit['tested_mm3'].values())<.001
+assert len(exhaust_fit['contacts_mm2'])==20 and min(exhaust_fit['contacts_mm2'].values())>0
+assert len(exhaust_fit['gap_mm'])==8 and min(exhaust_fit['gap_mm'].values())>4
+assert abs(exhaust_fit['gap_mm']['SilencerTip B10']-33)<.01
+assert {exhaust['HXUpper'+h][1] for h in 'LR'}=={'P167-20','P167-30'}
+assert exhaust['SilencerCan'][1]=='P161-29' and exhaust['FuelRearBowl'][1]=='P152-50'
+assert len({v[1] for v in exhaust.values()})==16
+assert sum(v[1]=='P161-42' for v in exhaust.values())==6
+installed_exhaust={k for k,v in features(ga_folder/'ExhaustDrive.FCStd').items() if v=='Part::Feature'}
+assert len(installed_exhaust)==927 and installed_exhaust==new_drive|set(exhaust)|{'TunnelFeed','TunnelReturn','SleeveFeed','SleeveReturn'}
+can=read(ga_folder/'exhaust-exchange.json')['GAExhaust-SilencerCan']
+assert can['adaptive_delta_mm3']<.1 and can['centroid_delta_mm']<.001 and can['boundary_mm']<.001
+
+# Separate static body trial. Keep old and new positions independently inspectable.
+body_pose=read(ga_folder/'body-pose.json')
+body_check=read(ga_folder/'body-fit.json')
+body_keys=set(body_pose)
+assert abs(body_pose['BrowL']-body_pose['B03L'])<1e-6 and body_pose['E03L']==-104
+assert abs(body_pose['B07R']+197)<.001 and body_pose['SportRR']==0
+for title,count in [('Arches',4),('Returns',12),('Skins',8)]:
+    study=read(ga_folder/(title.lower()+'.json'))
+    assert len(study)==count and set(study).isdisjoint(body_keys)
+    body_keys.update(study)
+    assert features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in study}
+    assert max(read(ga_folder/(title.lower()+'-fit.json')).values())<.001
+    products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())
+    assert products==[title.encode()]+[(k+'  '+v[0]).encode() for k,v in study.items()]
+    lines=(root/('viewer/'+title.lower()+'.js')).read_text(encoding='utf8').splitlines()
+    items=json.loads(lines[0].removeprefix('catalog.push(...').removesuffix(');'))
+    blobs=json.loads(lines[1].removeprefix('chunks.push(...').removesuffix(');'))
+    assert len(blobs)==count and [o['key'] for o in items]==list(study)
+    for item,blob in zip(items,blobs):
+        assert [item[n] for n in ('name','row','color','offset','group')]==study[item['key']]
+        assert not item['base'] and item['category']=='image reference CAD'
+        payload=zlib.decompress(base64.b64decode(blob,validate=True))
+        assert len(payload)==item['count']*6+item['faces']*(12 if item['wide'] else 6)
+        assert max(memoryview(payload)[item['count']*6:].cast('I' if item['wide'] else 'H'))<item['count']
+    if title=='Skins':
+        pose_js,rail_js=lines[2].removeprefix('const bodyPose=').removesuffix(';').split(',fitRailGaps=')
+        assert json.loads(pose_js)==body_pose
+        assert json.loads(rail_js)==read(ga_folder/'returns-joints.json')['sections']
+assert len(body_keys)==body_check['parts']==286
+assert features(ga_folder/'BodyFit.FCStd')=={k:'Part::Feature' for k in body_keys}
+assert len(features(ga_folder/'ConsoleGauge.FCStd'))==8
+for hand,sign in [('R',1),('L',-1)]:
+    a=body_check[hand]
+    assert a['x']==[-1337,-510,0,1031,1940,2758] and a['length']==4095
+    assert a['overhang']==[827,818] and a['shut_lines']==[4,4]
+    assert a['hinge_y']==[751.5*sign]*2 and a['switch_striker']==[4.4,1043.4,1039]
+    assert a['pivot_xz']==[[1540,74]] and [1566,sign*680.1] in a['pilot_xy']
+    gauge=read(ga_folder/'console-gauge.json')[hand]
+    assert gauge['head_mm']==[1566,sign*680.1,-85] and gauge['projection_mm']==182
+    assert gauge['target_mm']==846 and gauge['residual_mm'] is None
+joints=read(ga_folder/'returns-joints.json')
+assert max(joints['pairs_mm3'].values())<.001 and min(joints['sections'].values())>7
+assert max(read(ga_folder/'body-contacts.json').values())<.001
+for item in read(ga_folder/'skins-exchange.json').values():
+    assert item['edge_mm']<.001 and item['centroid_delta_mm']<.001 and item['adaptive_delta_mm3']<.1
+static=read(ga_folder/'static-wheels.json')
+assert set(static)=={'0','-10','-30','-50'}
+for pairs in static.values():
+    assert len(pairs)==30 and max(pairs.values())<.001
+    for hand in 'LR':
+        assert all('RubberR'+hand+' Fit'+k+hand in pairs for k in ('R06','R12','R13','R14','U14','U15','E02'))
+
+sjs=(root/'viewer/strut.js').read_text(encoding='utf8').splitlines()
+srows=json.loads(sjs[0].removeprefix('catalog.push(...').removesuffix(');'))
+sblobs=json.loads(sjs[1].removeprefix('chunks.push(...').removesuffix(');'))
+assert len(sblobs)==12 and [o['key'] for o in srows]==list(spring)
+assert json.loads(sjs[2].removeprefix('const rearRailGaps=').removesuffix(';'))==rear_probe['rail_gap_at_z400']
+for item,blob in zip(srows,sblobs):
+    name=item['key']
+    assert [item[n] for n in ('name','row','color','offset','group')]==spring[name]
+    assert not item['base'] and item['category']=='image reference CAD'
+    entry=progress[item['row']]
+    assert name in entry['note'] and entry['path']=='cad/ga/Strut.step'
+    stream=zlib.decompress(base64.b64decode(blob,validate=True))
+    n=item['count']
+    assert len(stream)==n*6+item['faces']*(12 if item['wide'] else 6)
+    assert max(memoryview(stream)[n*6:].cast('I' if item['wide'] else 'H'))<n
+reg_pairs=read(ga_folder/'datums-fit.json')
+assert len(reg_pairs)==106 and all(0<=v<.001 for v in reg_pairs.values())
+reg_fit=read(ga_folder/'datums-space.json')
+assert reg_fit['motor']==dict(candidates=375,overlap_mm3={}) and not reg_fit['rear_floor']['overlap_mm3']
+assert reg_fit['filter_gap']>3 and min(p['gap'] for p in reg_fit['fan'])>0
+assert len(reg_fit['chassis']['overlap_mm3'])==61 and len(reg_fit['air_to_body']['overlap_mm3'])==3
+chain=read(ga_folder/'datum-chain.json')
+stations_mm=chain['measured']
+assert chain['frame']['rear_x']-chain['frame']['front_x']==chain['frame']['wheelbase']==2450
+assert stations_mm['fork_x']-stations_mm['bar_x']==stations_mm['bar_to_fork']==894
+assert stations_mm['rise']==66 and stations_mm['bell']==196 and stations_mm['fork']==324
+assert all(abs(chain['scale_check'][1][k]-stations_mm[k])<4 for k in ('fork','rise','bell','separation'))
+for side,sign in [('L',-1),('R',1)]:
+    side_fit=reg_fit['axes'][side]
+    assert side_fit['cv']==side_fit['output']==1940
+    assert side_fit['through_pin']==stations_mm['bar_x']==1370
+    assert side_fit['bores']==[[sign*60,92],[sign*60,121]]
+    assert side_fit['bracket_to_case']==side_fit['pocket_to_rail']==0 and side_fit['plate_to_scroll']>1
+    assert all(v['residual']==0 and v['case']==v['plate']==stations_mm['case_x'] for v in side_fit['samples'])
+assert len(ElementTree.parse(ga_folder/'datums.svg').findall('.//{*}title'))==29
+reg_js=(root/'viewer/datums.js').read_text(encoding='utf8').splitlines()
+reg_rows=json.loads(reg_js[0].removeprefix('catalog.push(...').removesuffix(');'))
+reg_payloads=json.loads(reg_js[1].removeprefix('chunks.push(...').removesuffix(');'))
+assert len(reg_rows)==len(reg_payloads)==len(reg) and [o['key'] for o in reg_rows]==list(reg)
+for item,blob in zip(reg_rows,reg_payloads):
+    k=item['key']
+    assert not item['base'] and item['category']=='image reference CAD'
+    assert [item[n] for n in ('name','row','color','offset','group')]==reg[k]
+    note=progress[item['row']]['note']
+    assert k in note and 'cad/ga/Datums.step' in note
+    stream=zlib.decompress(base64.b64decode(blob,validate=True))
+    n=item['count']
+    assert len(stream)==n*6+item['faces']*(12 if item['wide'] else 6)
+    assert max(memoryview(stream)[n*6:].cast('I' if item['wide'] else 'H'))<n
 meshing = read(drive/"checks.json")
 assert len(driveline)==210 and set(driveline)==set(meshing)
 assert set(driveline)=={r["key"] for r in parts if r["evidence"]=="cad/drive/README.md"}
@@ -486,6 +1503,10 @@ script = (root / "viewer/model.js").read_text(encoding="utf8").strip()
 metadata, payload = script.removeprefix("const catalog=").removesuffix(";").split(",chunks=")
 catalog, chunks = json.loads(metadata), json.loads(payload)
 assert len(catalog) == len(chunks) == len(parts)
+extra=(root / "viewer/engine.js").read_text(encoding="utf8").strip()
+for i,blob in json.loads(extra.removeprefix("Object.assign(chunks,").removesuffix(");")).items():
+    assert chunks[int(i)] is None and parts[int(i)]["key"] in ga
+    chunks[int(i)]=blob
 by_key = {o["key"]:o for o in catalog}
 def middle(o,i):
     return o["lo"][i]+o["span"][i]/2
@@ -544,4 +1565,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)} browser entries, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)+len(hardware)+len(sway_rows)+len(aux)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

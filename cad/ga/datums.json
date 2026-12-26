@@ -1,0 +1,475 @@
+{
+  "RegBar": [
+    "Side-shift engine carrier with linkage window",
+    "P132-19",
+    "#554e46",
+    [
+      -0.0,
+      -0.0,
+      -64.0
+    ],
+    "Registered carrier"
+  ],
+  "RegWall": [
+    "Two-stage lower firewall pressing",
+    "P297-53",
+    "#769da7",
+    [
+      -180.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered structure"
+  ],
+  "RegRubberL": [
+    "Bonded engine isolator and asymmetric studs L",
+    "P132-06",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      15.0
+    ],
+    "Registered carrier"
+  ],
+  "RegLowerL": [
+    "Lower M8 isolator nut L",
+    "P132-16",
+    "#625d52",
+    [
+      -0.0,
+      -0.0,
+      -100.0
+    ],
+    "Registered carrier"
+  ],
+  "RegBracketL": [
+    "Crankcase support plate L",
+    "P132-02",
+    "#99988c",
+    [
+      36.0,
+      0.0,
+      76.0
+    ],
+    "Registered carrier"
+  ],
+  "RegSpringL": [
+    "B8 spring washer L",
+    "P132-14",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      106.0
+    ],
+    "Registered carrier"
+  ],
+  "RegUpperL": [
+    "Upper M8 isolator nut L",
+    "P132-12",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      132.0
+    ],
+    "Registered carrier"
+  ],
+  "RegCaseBolt1L": [
+    "M8 x 20 case bolt 1 L",
+    "P132-09",
+    "#a2a9aa",
+    [
+      -58.0,
+      0.0,
+      76.0
+    ],
+    "Registered carrier"
+  ],
+  "RegCaseBolt2L": [
+    "M8 x 20 case bolt 2 L",
+    "P132-09",
+    "#a2a9aa",
+    [
+      -58.0,
+      0.0,
+      76.0
+    ],
+    "Registered carrier"
+  ],
+  "RegSeatL": [
+    "Trial engine carrier pocket L",
+    "P294-27",
+    "#709b99",
+    [
+      0.0,
+      0.0,
+      155.0
+    ],
+    "Registered carrier"
+  ],
+  "RegBaseL": [
+    "Offset solid outer base L",
+    "P132-22",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Registered carrier"
+  ],
+  "RegPinL": [
+    "M10 x 85 carrier bolt L",
+    "P132-36",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -162.0
+    ],
+    "Registered carrier"
+  ],
+  "RegRingL": [
+    "10.5 carrier washer L",
+    "P132-40",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      94.0
+    ],
+    "Registered carrier"
+  ],
+  "RegNutL": [
+    "Self-locking M10 carrier nut L",
+    "P132-48",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      122.0
+    ],
+    "Registered carrier"
+  ],
+  "RegFix1L": [
+    "M8 x 20 base bolt 1 L",
+    "P132-51",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      203.0
+    ],
+    "Registered carrier"
+  ],
+  "RegPad1L": [
+    "Base retaining plate 1 L",
+    "P132-57",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      -55.0
+    ],
+    "Registered carrier"
+  ],
+  "RegLock1L": [
+    "Base lock nut 1 L",
+    "P132-59",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      -89.0
+    ],
+    "Registered carrier"
+  ],
+  "RegFix2L": [
+    "M8 x 20 base bolt 2 L",
+    "P132-51",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      203.0
+    ],
+    "Registered carrier"
+  ],
+  "RegPad2L": [
+    "Base retaining plate 2 L",
+    "P132-57",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      -55.0
+    ],
+    "Registered carrier"
+  ],
+  "RegLock2L": [
+    "Base lock nut 2 L",
+    "P132-59",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      -89.0
+    ],
+    "Registered carrier"
+  ],
+  "RegRubberR": [
+    "Bonded engine isolator and asymmetric studs R",
+    "P132-06",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      15.0
+    ],
+    "Registered carrier"
+  ],
+  "RegLowerR": [
+    "Lower M8 isolator nut R",
+    "P132-16",
+    "#625d52",
+    [
+      -0.0,
+      -0.0,
+      -100.0
+    ],
+    "Registered carrier"
+  ],
+  "RegBracketR": [
+    "Crankcase support plate R",
+    "P132-04",
+    "#99988c",
+    [
+      36.0,
+      0.0,
+      76.0
+    ],
+    "Registered carrier"
+  ],
+  "RegSpringR": [
+    "B8 spring washer R",
+    "P132-14",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      106.0
+    ],
+    "Registered carrier"
+  ],
+  "RegUpperR": [
+    "Upper M8 isolator nut R",
+    "P132-12",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      132.0
+    ],
+    "Registered carrier"
+  ],
+  "RegCaseBolt1R": [
+    "M8 x 20 case bolt 1 R",
+    "P132-09",
+    "#a2a9aa",
+    [
+      -58.0,
+      0.0,
+      76.0
+    ],
+    "Registered carrier"
+  ],
+  "RegCaseBolt2R": [
+    "M8 x 20 case bolt 2 R",
+    "P132-09",
+    "#a2a9aa",
+    [
+      -58.0,
+      0.0,
+      76.0
+    ],
+    "Registered carrier"
+  ],
+  "RegSeatR": [
+    "Trial engine carrier pocket R",
+    "P294-30",
+    "#709b99",
+    [
+      0.0,
+      0.0,
+      155.0
+    ],
+    "Registered carrier"
+  ],
+  "RegBaseR": [
+    "Offset solid outer base R",
+    "P132-22",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "Registered carrier"
+  ],
+  "RegPinR": [
+    "M10 x 85 carrier bolt R",
+    "P132-36",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -162.0
+    ],
+    "Registered carrier"
+  ],
+  "RegRingR": [
+    "10.5 carrier washer R",
+    "P132-40",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      94.0
+    ],
+    "Registered carrier"
+  ],
+  "RegNutR": [
+    "Self-locking M10 carrier nut R",
+    "P132-48",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      122.0
+    ],
+    "Registered carrier"
+  ],
+  "RegFix1R": [
+    "M8 x 20 base bolt 1 R",
+    "P132-51",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      203.0
+    ],
+    "Registered carrier"
+  ],
+  "RegPad1R": [
+    "Base retaining plate 1 R",
+    "P132-57",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      -55.0
+    ],
+    "Registered carrier"
+  ],
+  "RegLock1R": [
+    "Base lock nut 1 R",
+    "P132-59",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      -89.0
+    ],
+    "Registered carrier"
+  ],
+  "RegFix2R": [
+    "M8 x 20 base bolt 2 R",
+    "P132-51",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      203.0
+    ],
+    "Registered carrier"
+  ],
+  "RegPad2R": [
+    "Base retaining plate 2 R",
+    "P132-57",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      -55.0
+    ],
+    "Registered carrier"
+  ],
+  "RegLock2R": [
+    "Base lock nut 2 R",
+    "P132-59",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      -89.0
+    ],
+    "Registered carrier"
+  ],
+  "RegCaseL": [
+    "Crankcase with support bores L",
+    "P077-08",
+    "#99988c",
+    [
+      -0.0,
+      -190.0,
+      -0.0
+    ],
+    "Registered crankcase"
+  ],
+  "RegRailL": [
+    "Revised forward rail transition L",
+    "P294-03",
+    "#89a5b1",
+    [
+      -0.0,
+      -130.0,
+      -0.0
+    ],
+    "Registered structure"
+  ],
+  "RegCaseR": [
+    "Crankcase with support bores R",
+    "P077-08",
+    "#99988c",
+    [
+      0.0,
+      190.0,
+      0.0
+    ],
+    "Registered crankcase"
+  ],
+  "RegRailR": [
+    "Revised forward rail transition R",
+    "P294-11",
+    "#89a5b1",
+    [
+      0.0,
+      130.0,
+      0.0
+    ],
+    "Registered structure"
+  ],
+  "RegUpper": [
+    "Raked engine compartment wall",
+    "P297-45",
+    "#89a5b1",
+    [
+      -160.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered structure"
+  ]
+}

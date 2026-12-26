@@ -1,0 +1,28 @@
+{
+  "Release-AssistCoilL": {
+    "faces": 20,
+    "edges": [
+      37,
+      37
+    ],
+    "boundary_mm": 1.6607562407088288e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.002263161353767e-08,
+    "centroid_delta_mm": 1.2969983461377739e-08,
+    "volume_mm3": 30760.063221633965,
+    "adaptive_delta_mm3": 6.003047019476071e-06
+  },
+  "Release-AssistCoilR": {
+    "faces": 20,
+    "edges": [
+      37,
+      37
+    ],
+    "boundary_mm": 1.579946849849748e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.6007106751203537e-09,
+    "centroid_delta_mm": 1.2052105210430612e-08,
+    "volume_mm3": 30760.063221633965,
+    "adaptive_delta_mm3": 5.957896064501256e-06
+  }
+}

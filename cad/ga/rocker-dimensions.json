@@ -1,0 +1,98 @@
+{
+  "IAR": {
+    "centres": 260.0,
+    "lower_error": 0.0,
+    "upper_error": 0.0,
+    "tube_length": 208.0,
+    "axis_error": 0.0,
+    "follower_od": 23.97,
+    "shaft_od": 19.96,
+    "rocker_gap": 0.055,
+    "lash": 0.15,
+    "cam_gap": 0.15
+  },
+  "IAL": {
+    "centres": 260.0,
+    "lower_error": 0.0,
+    "upper_error": 0.0,
+    "tube_length": 208.0,
+    "axis_error": 0.0,
+    "follower_od": 23.97,
+    "shaft_od": 19.96,
+    "rocker_gap": 0.055,
+    "lash": 0.15,
+    "cam_gap": 0.15
+  },
+  "IBR": {
+    "centres": 260.0,
+    "lower_error": 0.0,
+    "upper_error": 0.0,
+    "tube_length": 208.0,
+    "axis_error": 0.0,
+    "follower_od": 23.97,
+    "shaft_od": 19.96,
+    "rocker_gap": 0.055,
+    "lash": 0.15,
+    "cam_gap": 0.15
+  },
+  "IBL": {
+    "centres": 260.0,
+    "lower_error": 0.0,
+    "upper_error": 0.0,
+    "tube_length": 208.0,
+    "axis_error": 0.0,
+    "follower_od": 23.97,
+    "shaft_od": 19.96,
+    "rocker_gap": 0.055,
+    "lash": 0.15,
+    "cam_gap": 0.15
+  },
+  "EAR": {
+    "centres": 260.0,
+    "lower_error": 0.0,
+    "upper_error": 0.0,
+    "tube_length": 208.0,
+    "axis_error": 0.0,
+    "follower_od": 23.97,
+    "shaft_od": 19.96,
+    "rocker_gap": 0.055,
+    "lash": 0.2,
+    "cam_gap": 0.15
+  },
+  "EAL": {
+    "centres": 260.0,
+    "lower_error": 0.0,
+    "upper_error": 0.0,
+    "tube_length": 208.0,
+    "axis_error": 0.0,
+    "follower_od": 23.97,
+    "shaft_od": 19.96,
+    "rocker_gap": 0.055,
+    "lash": 0.2,
+    "cam_gap": 0.15
+  },
+  "EBR": {
+    "centres": 260.0,
+    "lower_error": 0.0,
+    "upper_error": 0.0,
+    "tube_length": 208.0,
+    "axis_error": 0.0,
+    "follower_od": 23.97,
+    "shaft_od": 19.96,
+    "rocker_gap": 0.055,
+    "lash": 0.2,
+    "cam_gap": 0.15
+  },
+  "EBL": {
+    "centres": 260.0,
+    "lower_error": 0.0,
+    "upper_error": 0.0,
+    "tube_length": 208.0,
+    "axis_error": 0.0,
+    "follower_od": 23.97,
+    "shaft_od": 19.96,
+    "rocker_gap": 0.055,
+    "lash": 0.2,
+    "cam_gap": 0.15
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "WESeatR": [
+    "Trailing arm bearing carrier and brake ears only R",
+    "P242-05",
+    "#565d61",
+    [
+      -0.0,
+      -82.0,
+      -0.0
+    ],
+    "Bearing carriers"
+  ],
+  "WESeatL": [
+    "Trailing arm bearing carrier and brake ears only L",
+    "P242-02",
+    "#565d61",
+    [
+      0.0,
+      82.0,
+      0.0
+    ],
+    "Bearing carriers"
+  ],
+  "WEPlateL": [
+    "Rear bearing retainer L",
+    "P242-31",
+    "#393f48",
+    [
+      0.0,
+      -64.0,
+      0.0
+    ],
+    "Bearing retainers"
+  ],
+  "WEPlateR": [
+    "Rear bearing retainer R",
+    "P242-31",
+    "#393f48",
+    [
+      0.0,
+      64.0,
+      -0.0
+    ],
+    "Bearing retainers"
+  ],
+  "WERing1L": [
+    "B8 split lock ring 1 L",
+    "P242-38",
+    "#ac9871",
+    [
+      0.0,
+      -95.0,
+      0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WERing1R": [
+    "B8 split lock ring 1 R",
+    "P242-38",
+    "#ac9871",
+    [
+      0.0,
+      95.0,
+      -0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WEFix1L": [
+    "M8 x 15 bearing retainer screw 1 L",
+    "P242-34",
+    "#c9b384",
+    [
+      0.0,
+      -137.0,
+      0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WEFix1R": [
+    "M8 x 15 bearing retainer screw 1 R",
+    "P242-34",
+    "#c9b384",
+    [
+      0.0,
+      137.0,
+      -0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WERing2L": [
+    "B8 split lock ring 2 L",
+    "P242-38",
+    "#ac9871",
+    [
+      0.0,
+      -95.0,
+      0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WERing2R": [
+    "B8 split lock ring 2 R",
+    "P242-38",
+    "#ac9871",
+    [
+      0.0,
+      95.0,
+      -0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WEFix2L": [
+    "M8 x 15 bearing retainer screw 2 L",
+    "P242-34",
+    "#c9b384",
+    [
+      0.0,
+      -137.0,
+      0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WEFix2R": [
+    "M8 x 15 bearing retainer screw 2 R",
+    "P242-34",
+    "#c9b384",
+    [
+      0.0,
+      137.0,
+      -0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WERing3L": [
+    "B8 split lock ring 3 L",
+    "P242-38",
+    "#ac9871",
+    [
+      0.0,
+      -95.0,
+      0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WERing3R": [
+    "B8 split lock ring 3 R",
+    "P242-38",
+    "#ac9871",
+    [
+      0.0,
+      95.0,
+      -0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WEFix3L": [
+    "M8 x 15 bearing retainer screw 3 L",
+    "P242-34",
+    "#c9b384",
+    [
+      0.0,
+      -137.0,
+      0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WEFix3R": [
+    "M8 x 15 bearing retainer screw 3 R",
+    "P242-34",
+    "#c9b384",
+    [
+      0.0,
+      137.0,
+      -0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WERing4L": [
+    "B8 split lock ring 4 L",
+    "P242-38",
+    "#ac9871",
+    [
+      0.0,
+      -95.0,
+      0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WERing4R": [
+    "B8 split lock ring 4 R",
+    "P242-38",
+    "#ac9871",
+    [
+      0.0,
+      95.0,
+      -0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WEFix4L": [
+    "M8 x 15 bearing retainer screw 4 L",
+    "P242-34",
+    "#c9b384",
+    [
+      0.0,
+      -137.0,
+      0.0
+    ],
+    "Bearing hardware"
+  ],
+  "WEFix4R": [
+    "M8 x 15 bearing retainer screw 4 R",
+    "P242-34",
+    "#c9b384",
+    [
+      0.0,
+      137.0,
+      -0.0
+    ],
+    "Bearing hardware"
+  ]
+}

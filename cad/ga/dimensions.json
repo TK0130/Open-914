@@ -1,0 +1,20 @@
+{
+  "GAFlywheel Friction1": 0.1,
+  "GAFlywheel ClutchCover": 0.08,
+  "GAPilot InputEnd": 0.08,
+  "GACaseR GearCase": 0.2,
+  "GACrank GAMain1": 0.06,
+  "GACrank GAMain4": 0.06,
+  "GAHeadL GABarrelAL": 0.1,
+  "GACoverL GABailL": 0.55,
+  "GAPinLA GABushLA": 0.04,
+  "GAPistonLA GABarrelAL": 0.08,
+  "GAPinLF GABushLF": 0.04,
+  "GAPistonLF GABarrelBL": 0.08,
+  "GAHeadR GABarrelAR": 0.1,
+  "GACoverR GABailR": 0.55,
+  "GAPinRA GABushRA": 0.04,
+  "GAPistonRA GABarrelBR": 0.08,
+  "GAPinRF GABushRF": 0.04,
+  "GAPistonRF GABarrelAR": 0.08
+}

@@ -1,8 +1,14 @@
 # Open 914 master assembly
 
-[Launch the browser viewer](https://tk0130.github.io/Open-914/) · [GitHub 3D preview](Open914-preview.stl) · [FreeCAD](Open914.FCStd) · [STEP](Open914.step) · [Occurrence list](parts.json)
+[Launch the browser viewer](https://tk0130.github.io/Open-914/) · [GitHub 3D preview](Open914-preview.stl) · [FreeCAD](Open914.FCStd) · [STEP, gzip](Open914.step.gz) · [Occurrence list](parts.json)
 
 [![Assembled car with transparent glass and installed road wheels](review.png)](https://tk0130.github.io/Open-914/)
+
+The browser opens with the [GA exhaust and fuel filter](../ga/README.md#ga-exhaust-and-fuel-filter), rear services and late supports. Its FreeCAD link opens the [927-part cabin and drivetrain subset](../ga/ExhaustDrive.FCStd). The STEP link opens the [62 exhaust and fuel filter solids](../ga/GAExhaust.step). The original master downloads above correspond to the **Original master assembly** view.
+
+### Explode one assembly
+
+Choose a scope next to **Explode**. Drag the slider to separate just that assembly or part group. Switching the scope transfers the same amount of separation to the new group. Choose **Entire vehicle** to move everything or **Reassemble** to restore all positions. The list adapts to visible parts. Motion views keep their own sliders. Exploded positions are illustrations and do not describe removal paths.
 
 ### Inspect a part
 
@@ -14,8 +20,26 @@ Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surfa
 
 | View | Contents |
 | --- | --- |
-| [Complete car](https://tk0130.github.io/Open-914/) | 1,024 active solid occurrences |
+| [Complete car](https://tk0130.github.io/Open-914/#service) | 1,624 occurrences including the revised cabin, exhaust and rear fuel system |
+| [GA exhaust](https://tk0130.github.io/Open-914/#gaexhaust) | [Exchangers and muffler under the car](https://tk0130.github.io/Open-914/#exhaustfit) / [Rear fuel system](https://tk0130.github.io/Open-914/#fuelrear) |
+| [Original master](https://tk0130.github.io/Open-914/#baseline) | 1,389 active solid occurrences |
 | [Front wheel and hub](https://tk0130.github.io/Open-914/#wheel) | One wheel, front disc, caliper, splash plate and bearings. See [all four corners](https://tk0130.github.io/Open-914/#running). |
+| [GA 2.0 engine](https://tk0130.github.io/Open-914/#engine) | [Crankcase](https://tk0130.github.io/Open-914/#gacase), [rotating assembly](https://tk0130.github.io/Open-914/#crank), [single piston](https://tk0130.github.io/Open-914/#piston), [right bank](https://tk0130.github.io/Open-914/#gabank), [head](https://tk0130.github.io/Open-914/#gahead), [flywheel](https://tk0130.github.io/Open-914/#flywheel) and [powertrain](https://tk0130.github.io/Open-914/#powertrain). Move **Crank** in the piston and crank views. See [design evidence](../ga/README.md) for limitations. |
+| [Oil service parts](https://tk0130.github.io/Open-914/#oil) | [Underside](https://tk0130.github.io/Open-914/#oilfit), [pump](https://tk0130.github.io/Open-914/#oilpump), [gears](https://tk0130.github.io/Open-914/#pumppair), [filter](https://tk0130.github.io/Open-914/#oilfilter), [strainer](https://tk0130.github.io/Open-914/#strainer), [temperature sender](https://tk0130.github.io/Open-914/#sender) and [pressure valves](https://tk0130.github.io/Open-914/#pressure). |
+| [Body registration](https://tk0130.github.io/Open-914/#corrected) · [New rail section](https://tk0130.github.io/Open-914/#newrail) | [BodyFit.FCStd](../ga/BodyFit.FCStd) combines 24 new or revised solids with 262 positioned parts. [Published dimensions and provisional positions](../ga/README.md#body-registration). |
+| [Earlier rear wheel check](https://tk0130.github.io/Open-914/#wheelcheck) · [Rail section](https://tk0130.github.io/Open-914/#railcheck) | [17-part FreeCAD interference assembly](../ga/RearWheelCheck.FCStd). The tire intersects five parts per side at −30′. [Body stations, sources and limits](../ga/README.md#rear-wheel-validation). |
+| [Trailing arms](https://tk0130.github.io/Open-914/#arms) · [Pivot conflict](https://tk0130.github.io/Open-914/#armfit) | [Paired arms](../ga/TrailingArms.FCStd) and [registration checks](../ga/README.md#trailing-arms). Static comparison only. |
+| [Rear bearing carrier](https://tk0130.github.io/Open-914/#wheelends) · [Hub stack](https://tk0130.github.io/Open-914/#endstack) | [Carrier kit](../ga/WheelEnds.FCStd) and [static checks](../ga/README.md#rear-bearing-carriers). The carrier kit alone omits the arm boxes. |
+| [Rear alignment hardware](https://tk0130.github.io/Open-914/#shimkit) · [Shim profiles](https://tk0130.github.io/Open-914/#camshims) | [Bench CAD](../ga/ShimKit.FCStd) and [evidence notes](../ga/README.md#rear-alignment-hardware). Console registration remains open. |
+| [Rear spring](https://tk0130.github.io/Open-914/#strut) · [Upper mount](https://tk0130.github.io/Open-914/#struthead) · [Tower](https://tk0130.github.io/Open-914/#strutbearing) | [FreeCAD](../ga/Strut.FCStd) · [STEP](../ga/Strut.step). The free spring and seats are a bench study. |
+| [Cabin registration](https://tk0130.github.io/Open-914/#tubfit) · [Car comparison](https://tk0130.github.io/Open-914/#tubcar) · [Seat mounts](https://tk0130.github.io/Open-914/#tubpan) | [813-part FreeCAD assembly](../ga/CabinDrive.FCStd) · [11 STEP parts](../ga/Tub.step). The static fit clears the previous 64 conflicts. The [1 mm tire margin and trial seat position](../ga/README.md#cabin-registration) require a physical survey. |
+| [Mounted drivetrain](https://tk0130.github.io/Open-914/#mounted) · [Plate offset](https://tk0130.github.io/Open-914/#mountcompare) · [Cabin interference](https://tk0130.github.io/Open-914/#datumwall) | The 705-piece registration study keeps the outputs aligned with the rear CVs. [FreeCAD](../ga/MountedDrive.FCStd) includes the assembly. [STEP](../ga/Datums.step) contains only the 43 revised parts. [Read the body fit limitations](../ga/README.md#mounting-datums). |
+| [Rear mounting study](https://tk0130.github.io/Open-914/#transmount) · [Fork contact](https://tk0130.github.io/Open-914/#tailfit) · [Trunk clearance](https://tk0130.github.io/Open-914/#tailfloor) | Six views use the [revised rear cover and mounts](../ga/README.md#rear-transmission-mounts). Move the gearbox aft to see the right washer contact area. The first zero sample is at 37 mm. Downloads contain the 32 study parts. |
+| [Engine support](https://tk0130.github.io/Open-914/#carrier) · [Drivetrain trial](https://tk0130.github.io/Open-914/#mountfit) · [Rim clearance](https://tk0130.github.io/Open-914/#wallfit) | Move the engine and gearbox aft from 0 to 123 mm. The upper limit registers the case to the trial plates and disconnects the CV joints. All seven support views download the separate [carrier study](../ga/README.md#engine-support). |
+| [Air cooling study](https://tk0130.github.io/Open-914/#cooling) · [Engine trial](https://tk0130.github.io/Open-914/#airfit) · [Body conflict](https://tk0130.github.io/Open-914/#airspace) | The [56 cooling parts](../ga/README.md#air-cooling) are separate from the installed car. Explode the body conflict view to pull the firewall and tunnel forward. These views download Cooling only. |
+| [Oil cooler](https://tk0130.github.io/Open-914/#cooler) | A separate study in local coordinates. The trial core intersects the [firewall and bulkhead](../ga/README.md#oil-cooler). The two download links in this view point to the standalone cooler. |
+| [Cam to valves](https://tk0130.github.io/Open-914/#timing) | [Camshaft](https://tk0130.github.io/Open-914/#camshaft), [gears](https://tk0130.github.io/Open-914/#camgears), [tubes](https://tk0130.github.io/Open-914/#pushrods), [one lifter and rod](https://tk0130.github.io/Open-914/#follower), [rocker shafts](https://tk0130.github.io/Open-914/#rockerarms) and [installed rockers](https://tk0130.github.io/Open-914/#rockerfit). [Static study](../ga/README.md#camshaft-to-rocker-arms) with estimated cam profiles. |
+| [Valve gear](https://tk0130.github.io/Open-914/#valves) | [Chambers](https://tk0130.github.io/Open-914/#chambers), [intake](https://tk0130.github.io/Open-914/#intake), [exhaust](https://tk0130.github.io/Open-914/#exhaust) and [keeper pair](https://tk0130.github.io/Open-914/#locks). See [section drawings and assumptions](../ga/README.md#valves-and-springs). |
 | [Drivetrain](https://tk0130.github.io/Open-914/#drivetrain) | [Transaxle](https://tk0130.github.io/Open-914/#transaxle), [differential](https://tk0130.github.io/Open-914/#diff), [clutch](https://tk0130.github.io/Open-914/#clutch), [drive axle](https://tk0130.github.io/Open-914/#shaft), [CV joint](https://tk0130.github.io/Open-914/#cvjoint), [ball cage](https://tk0130.github.io/Open-914/#cvcore), [hub](https://tk0130.github.io/Open-914/#rearhub), [wheel bearing](https://tk0130.github.io/Open-914/#rearbearing) and [rotor fit](https://tk0130.github.io/Open-914/#rearfit). See the [210-solid study](../drive/) for estimated sections and missing components. |
 | [Floor and controls](https://tk0130.github.io/Open-914/#lower) | [Pedals](https://tk0130.github.io/Open-914/#pedals), [boards](https://tk0130.github.io/Open-914/#boards), [side shift](https://tk0130.github.io/Open-914/#shifter), [tunnel](https://tk0130.github.io/Open-914/#tunnel), [parking brake](https://tk0130.github.io/Open-914/#handbrake) and [seat rails](https://tk0130.github.io/Open-914/#runners). See [placement and limits](../controls/). |
 | [Door release](https://tk0130.github.io/Open-914/#release) | [Passenger pull](https://tk0130.github.io/Open-914/#grab) and [crank](https://tk0130.github.io/Open-914/#winder) |
@@ -46,11 +70,11 @@ Drag to orbit, Shift-drag or right-drag to pan and scroll to zoom. Click a surfa
 
 ### What the files represent
 
-* **FreeCAD** contains 1,057 entries in switchable groups. It opens with 1,024 visible solids and 33 hidden references or alternatives. Display one study at a time. The closed body combines [the reviewed vehicle](../review/chassis/Vehicle/Vehicle.FCStd) with [the front fender revision](../fenders/README.md), which replaces 19 solids and adds two fixed eyebrows. The [rear revision](../rear/README.md) replaces both quarters, the lid skin, its inner pressing and the bumper top. The [late roof](../targa/README.md) replaces seven components and adds two rear seal retainers. The [wheel, seat and signal revision](../fitments/README.md) adds 28 wheel and 12 seat components, replaces both front lenses and shortens the rocker covers at the rear wheel openings. The [windshield revision](../windshield/README.md) replaces the pane, bonding envelope, three trim runs and three joint sleeves. The [new frame](../windshield/README.md#windshield-surround) replaces the hollow box and three regions of the main seal and adds the left and right retaining strips. The cowl skin, air trough and glass ledge use the same reference surface for installation checks. The [lid and bumper study](../tail/README.md) supersedes the rear pad, updates 19 other existing solids and adds the seven grille letters, two spring bars and latch hook. The [rocker revision](../rockers/README.md) supersedes the shortened covers, seats both jack caps, revises four mating flanges and adds 58 fastener components. Each occurrence has a CADCategory property. The [curved panels](../review/outer/Outer.FCStd) need registration and interface checks before replacing the body panels. Prior revisions, cutaways and motion poses remain in their source folders.
+* **FreeCAD** contains 1,422 entries in switchable groups. It opens with 1,389 visible solids and 33 hidden references or alternatives. Display one study at a time. The closed body combines [the reviewed vehicle](../review/chassis/Vehicle/Vehicle.FCStd) with [the front fender revision](../fenders/README.md), which replaces 19 solids and adds two fixed eyebrows. The [rear revision](../rear/README.md) replaces both quarters, the lid skin, its inner pressing and the bumper top. The [late roof](../targa/README.md) replaces seven components and adds two rear seal retainers. The [wheel, seat and signal revision](../fitments/README.md) adds 28 wheel and 12 seat components, replaces both front lenses and shortens the rocker covers at the rear wheel openings. The [windshield revision](../windshield/README.md) replaces the pane, bonding envelope, three trim runs and three joint sleeves. The [new frame](../windshield/README.md#windshield-surround) replaces the hollow box and three regions of the main seal and adds the left and right retaining strips. The cowl skin, air trough and glass ledge use the same reference surface for installation checks. The [lid and bumper study](../tail/README.md) supersedes the rear pad, updates 19 other existing solids and adds the seven grille letters, two spring bars and latch hook. The [rocker revision](../rockers/README.md) supersedes the shortened covers, seats both jack caps, revises four mating flanges and adds 58 fastener components. Each occurrence has a CADCategory property. The [curved panels](../review/outer/Outer.FCStd) need registration and interface checks before replacing the body panels. Prior revisions, cutaways and motion poses remain in their source folders.
 * The [cabin study](../cabin/) adds 89 solids. The [controls study](../controls/) updates the tunnel, two window cranks and their rosettes, then adds 69 more solids. It locates the existing seats at X 598, Y ±337.5, Z 146 over the hinge pairs. These are provisional placement coordinates for the seat model origins.
 * The [front axle study](../axle/README.md) adds 145 solids and revises the pan to clear the steering shaft. The assembly is shown straight ahead. No suspension movement or steering travel has been verified.
-* **STEP** contains all 1,024 active solids with unique labels. The [export script](compact.py) shares identical point and direction definitions without rounding coordinates. The generator reopens the compacted file for validation. Each occurrence represents one geometric component. Both sides and all individual bearing rollers count separately. These counts differ from the [BOM](../../bom/README.md), which includes unmodeled parts and variant rows.
-* **Browser** includes all 1,057 entries as reduced meshes with per-part position quantization. The [standalone viewer](../../viewer/index.html) works offline after downloading the viewer directory and opening index.html in a modern browser with WebGL 2 and DecompressionStream support. The smaller STL provides a single-color GitHub preview of only the active set. [Triangle ranges](preview-index.json) identify every component in the STL.
+* **STEP** contains all 1,389 active solids with unique labels. The [export script](compact.py) shares identical point and direction definitions without rounding coordinates. The generator reopens the compacted file for validation and checks a byte-for-byte gzip round trip. Unpack the repository download once before import. The STEP button in the browser viewer decompresses it automatically. Each occurrence represents one geometric component. Both sides and all individual bearing rollers count separately. These counts differ from the [BOM](../../bom/README.md), which includes unmodeled parts and variant rows.
+* **Browser** includes 2,199 entries, comprising 1,422 master items, 24 oil cooler parts, 56 air cooling parts, 38 carrier and firewall parts, 32 rear support parts, 43 revised mounting parts plus 11 revised cabin parts, 12 rear spring and mount parts, 24 body trial parts, 21 rear alignment kit items, 20 rear carrier parts, 34 trailing arm parts, 8 [rear mount alternatives](../ga/README.md#rear-mount-study), 18 [rear hardware solids](../ga/README.md#rear-suspension-hardware), 25 [rear stabilizer occurrences](../ga/README.md#rear-stabilizer), 16 [front seal and gutter pieces](../ga/README.md#front-trunk-seals), 16 [damper pieces](../ga/README.md#boge-rear-dampers), 23 [front hood and drain pieces](../ga/README.md#front-lid-hardware), 15 [lock, cable and spring pieces](../ga/README.md#lower-hood-lock), 20 [cross panel and latch components](../ga/README.md#front-cross-panel), 15 [front trunk floor, lamp well and cable pieces](../ga/README.md#front-trunk-floor-and-lamp-wells), 45 [headlamp and pivot pieces](../ga/README.md#headlamp-mounts-and-travel), ten [spare wheel and towing pieces](../ga/README.md#front-tow-bracket-and-spare-wheel), 43 [fuel tank and mounting pieces](../ga/README.md#fuel-tank-and-filler), 41 [front compartment service parts](../ga/README.md#front-compartment-services), 13 [revised bar and mount parts](../ga/README.md#installed-engine-and-gearbox-supports), 43 [external wiper and circuit parts](../ga/README.md#wiper-sweep-and-front-circuits), 47 [rear service parts](../ga/README.md#rear-services), 62 [exhaust and filter solids](../ga/README.md#ga-exhaust-and-fuel-filter) and two [revised hinge arms](../ga/README.md#hinge-profile), as reduced meshes with per-part position quantization. The [standalone viewer](../../viewer/index.html) works offline after downloading the viewer directory and opening index.html in a modern browser with WebGL 2 and DecompressionStream support. The smaller STL provides a single-color GitHub preview of only the active set. [Triangle ranges](preview-index.json) identify every component in the STL.
 * **Positioning** uses millimeters. Axle stations are X −510 and 1940 with static Z 150. Wheel centers are Y ±671.5 front and ±691.5 rear. The rotor and wheel mounting faces coincide at Y ±711.5 and ±731.5 respectively. **Rear wheel clearance is unresolved.** See the [interference report](../fitments/README.md#wheels-and-brakes). The [brake notes](../discs/README.md) and [bearing notes](../front-bearings/README.md) identify the measured or published inputs and assumptions. No complete vehicle clearance or factory tolerance validation has been performed. Do not use display meshes for measurement or fabrication.
 
 [![Seat shell, foam, covers and exploded view](../fitments/seat-layers.png)](https://tk0130.github.io/Open-914/#driver)
@@ -71,7 +95,58 @@ $fc = 'C:/Program Files/FreeCAD 1.1/bin/python.exe'
 & $fc cad/drive/sections.py
 python cad/drive/drawing.py
 # Generate Seams.FCStd and Seams.step per cad/seams/README.md.
+& $fc cad/ga/assembly.py
+& $fc cad/ga/section.py
+& $fc cad/ga/pair.py
+& $fc cad/ga/valve_drive.py
+& $fc cad/ga/oil_export.py
+& $fc cad/ga/oil_check.py
+python cad/ga/oil_plate.py
+& $fc cad/ga/cooler.py
+& $fc cad/ga/cooling.py
+python cad/fitments/exchange.py Cooling
+& $fc cad/ga/carrier.py
+& $fc cad/ga/transmission.py
+python cad/fitments/exchange.py Transmission
+& $fc cad/ga/carrier_sections.py
+& $fc cad/ga/axis_check.py
+python cad/ga/pushrod_plate.py
+& $fc cad/ga/valve_sections.py
+python cad/ga/valve_plate.py
+& $fc cad/ga/motion.py
+python cad/ga/drawing.py
 & $fc cad/master/make_master.py step
+& $fc cad/ga/check.py
+& $fc cad/ga/cooler_space.py
+& $fc cad/ga/cooling_space.py
+python cad/ga/cooling_plate.py
+& $fc cad/ga/carrier_check.py
+python cad/ga/carrier_plate.py
+& $fc cad/ga/transmission_check.py
+& $fc cad/ga/transmission_sections.py
+python cad/ga/transmission_plate.py
+& $fc cad/ga/datums.py
+& $fc cad/ga/mounted_drive.py
+& $fc cad/ga/datums_check.py
+& $fc cad/ga/datum_sections.py
+python cad/ga/datums_plate.py
+& $fc cad/ga/tub.py
+python cad/fitments/exchange.py Tub
+& $fc cad/ga/tub_assembly.py
+& $fc cad/ga/tub_check.py
+& $fc cad/ga/tub_datums.py
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAtub GApans GAhinges GAports
+python cad/ga/tub_plate.py
+& $fc cad/ga/wheel_audit.py
+& $fc cad/ga/strut.py
+python cad/fitments/exchange.py Strut
+& $fc cad/ga/rear_sections.py
+& $fc cad/ga/wheel_case.py
+python cad/ga/body_stations.py
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAstrut GAstack GAcup GAhat
+python cad/ga/rear_plates.py
+python cad/ga/cooler_web.py
+python cad/fitments/exchange.py GA20 ValveDrive Lubrication Open914
 & $fc cad/drive/check.py
 & $fc cad/controls/check.py
 & $fc cad/cabin/check.py

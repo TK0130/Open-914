@@ -1,0 +1,770 @@
+{
+  "WipeCrank FlapCaseL": {
+    "mm": 186.7615,
+    "crank_deg": 15
+  },
+  "WipeCrank FlapVaneL": {
+    "mm": 227.13593,
+    "crank_deg": 15
+  },
+  "WipeCrank FlapLeverL": {
+    "mm": 232.6979,
+    "crank_deg": 5
+  },
+  "WipeCrank FlapTabL": {
+    "mm": 226.89987,
+    "crank_deg": 5
+  },
+  "WipeCrank FlapDuctL": {
+    "mm": 100.2809,
+    "crank_deg": 310
+  },
+  "WipeCrank FlapCaseR": {
+    "mm": 252.69352,
+    "crank_deg": 195
+  },
+  "WipeCrank FlapVaneR": {
+    "mm": 295.26386,
+    "crank_deg": 195
+  },
+  "WipeCrank FlapLeverR": {
+    "mm": 307.58161,
+    "crank_deg": 200
+  },
+  "WipeCrank FlapTabR": {
+    "mm": 292.40516,
+    "crank_deg": 200
+  },
+  "WipeCrank FlapDuctR": {
+    "mm": 100.42075,
+    "crank_deg": 220
+  },
+  "WipeCrank RainShort": {
+    "mm": 85.5059,
+    "crank_deg": 330
+  },
+  "WipeCrank RainTee": {
+    "mm": 99.92473,
+    "crank_deg": 330
+  },
+  "WipeCrank RainCross": {
+    "mm": 78.53142,
+    "crank_deg": 275
+  },
+  "WipeCrank RainTail": {
+    "mm": 134.07985,
+    "crank_deg": 330
+  },
+  "WipeCrank JetValve": {
+    "mm": 245.87312,
+    "crank_deg": 335
+  },
+  "WipeCrank JetTipL": {
+    "mm": 279.19183,
+    "crank_deg": 355
+  },
+  "WipeCrank JetBranchL": {
+    "mm": 270.46003,
+    "crank_deg": 340
+  },
+  "WipeCrank JetTipR": {
+    "mm": 340.45052,
+    "crank_deg": 210
+  },
+  "WipeCrank JetBranchR": {
+    "mm": 149.56018,
+    "crank_deg": 285
+  },
+  "WipeCrank JetSwitch": {
+    "mm": 169.24043,
+    "crank_deg": 15
+  },
+  "WipeCrank JetUnion": {
+    "mm": 553.19733,
+    "crank_deg": 210
+  },
+  "WipeCrank JetSupply": {
+    "mm": 143.86858,
+    "crank_deg": 320
+  },
+  "WipeCrank JetAir": {
+    "mm": 571.62123,
+    "crank_deg": 230
+  },
+  "WipeCrank JetSpare": {
+    "mm": 608.74124,
+    "crank_deg": 240
+  },
+  "WipeLeverL FlapCaseL": {
+    "mm": 54.67326,
+    "crank_deg": 360
+  },
+  "WipeLeverL FlapVaneL": {
+    "mm": 84.72238,
+    "crank_deg": 0
+  },
+  "WipeLeverL FlapLeverL": {
+    "mm": 93.64701,
+    "crank_deg": 0
+  },
+  "WipeLeverL FlapTabL": {
+    "mm": 76.55041,
+    "crank_deg": 0
+  },
+  "WipeLeverL FlapDuctL": {
+    "mm": 12.0712,
+    "crank_deg": 140
+  },
+  "WipeLeverL FlapCaseR": {
+    "mm": 402.75114,
+    "crank_deg": 175
+  },
+  "WipeLeverL FlapVaneR": {
+    "mm": 444.32709,
+    "crank_deg": 175
+  },
+  "WipeLeverL FlapLeverR": {
+    "mm": 453.76974,
+    "crank_deg": 175
+  },
+  "WipeLeverL FlapTabR": {
+    "mm": 437.51244,
+    "crank_deg": 175
+  },
+  "WipeLeverL FlapDuctR": {
+    "mm": 236.25749,
+    "crank_deg": 175
+  },
+  "WipeLeverL RainShort": {
+    "mm": 55.59349,
+    "crank_deg": 90
+  },
+  "WipeLeverL RainTee": {
+    "mm": 87.13446,
+    "crank_deg": 260
+  },
+  "WipeLeverL RainCross": {
+    "mm": 112.77897,
+    "crank_deg": 175
+  },
+  "WipeLeverL RainTail": {
+    "mm": 117.8282,
+    "crank_deg": 170
+  },
+  "WipeLeverL JetValve": {
+    "mm": 106.15985,
+    "crank_deg": 300
+  },
+  "WipeLeverL JetTipL": {
+    "mm": 126.19366,
+    "crank_deg": 0
+  },
+  "WipeLeverL JetBranchL": {
+    "mm": 124.04416,
+    "crank_deg": 0
+  },
+  "WipeLeverL JetTipR": {
+    "mm": 470.49343,
+    "crank_deg": 175
+  },
+  "WipeLeverL JetBranchR": {
+    "mm": 84.20779,
+    "crank_deg": 175
+  },
+  "WipeLeverL JetSwitch": {
+    "mm": 55.16473,
+    "crank_deg": 360
+  },
+  "WipeLeverL JetUnion": {
+    "mm": 689.4399,
+    "crank_deg": 175
+  },
+  "WipeLeverL JetSupply": {
+    "mm": 121.2577,
+    "crank_deg": 310
+  },
+  "WipeLeverL JetAir": {
+    "mm": 670.74826,
+    "crank_deg": 175
+  },
+  "WipeLeverL JetSpare": {
+    "mm": 699.27578,
+    "crank_deg": 175
+  },
+  "WipeLeverR FlapCaseL": {
+    "mm": 404.42236,
+    "crank_deg": 0
+  },
+  "WipeLeverR FlapVaneL": {
+    "mm": 443.32592,
+    "crank_deg": 0
+  },
+  "WipeLeverR FlapLeverL": {
+    "mm": 445.30423,
+    "crank_deg": 0
+  },
+  "WipeLeverR FlapTabL": {
+    "mm": 439.30272,
+    "crank_deg": 0
+  },
+  "WipeLeverR FlapDuctL": {
+    "mm": 252.60806,
+    "crank_deg": 0
+  },
+  "WipeLeverR FlapCaseR": {
+    "mm": 59.10484,
+    "crank_deg": 175
+  },
+  "WipeLeverR FlapVaneR": {
+    "mm": 96.83244,
+    "crank_deg": 175
+  },
+  "WipeLeverR FlapLeverR": {
+    "mm": 99.01443,
+    "crank_deg": 175
+  },
+  "WipeLeverR FlapTabR": {
+    "mm": 74.77088,
+    "crank_deg": 175
+  },
+  "WipeLeverR FlapDuctR": {
+    "mm": 11.12269,
+    "crank_deg": 270
+  },
+  "WipeLeverR RainShort": {
+    "mm": 256.52375,
+    "crank_deg": 360
+  },
+  "WipeLeverR RainTee": {
+    "mm": 262.4553,
+    "crank_deg": 0
+  },
+  "WipeLeverR RainCross": {
+    "mm": 55.59349,
+    "crank_deg": 295
+  },
+  "WipeLeverR RainTail": {
+    "mm": 283.87925,
+    "crank_deg": 360
+  },
+  "WipeLeverR JetValve": {
+    "mm": 412.64731,
+    "crank_deg": 360
+  },
+  "WipeLeverR JetTipL": {
+    "mm": 472.43794,
+    "crank_deg": 360
+  },
+  "WipeLeverR JetBranchL": {
+    "mm": 442.82749,
+    "crank_deg": 0
+  },
+  "WipeLeverR JetTipR": {
+    "mm": 124.06391,
+    "crank_deg": 175
+  },
+  "WipeLeverR JetBranchR": {
+    "mm": 84.20779,
+    "crank_deg": 175
+  },
+  "WipeLeverR JetSwitch": {
+    "mm": 382.56826,
+    "crank_deg": 0
+  },
+  "WipeLeverR JetUnion": {
+    "mm": 364.83946,
+    "crank_deg": 175
+  },
+  "WipeLeverR JetSupply": {
+    "mm": 121.90298,
+    "crank_deg": 225
+  },
+  "WipeLeverR JetAir": {
+    "mm": 379.23068,
+    "crank_deg": 275
+  },
+  "WipeLeverR JetSpare": {
+    "mm": 431.58427,
+    "crank_deg": 105
+  },
+  "WipeTie FlapCaseL": {
+    "mm": 57.79988,
+    "crank_deg": 0
+  },
+  "WipeTie FlapVaneL": {
+    "mm": 85.34921,
+    "crank_deg": 0
+  },
+  "WipeTie FlapLeverL": {
+    "mm": 97.08831,
+    "crank_deg": 360
+  },
+  "WipeTie FlapTabL": {
+    "mm": 75.80361,
+    "crank_deg": 0
+  },
+  "WipeTie FlapDuctL": {
+    "mm": 31.21931,
+    "crank_deg": 0
+  },
+  "WipeTie FlapCaseR": {
+    "mm": 57.22045,
+    "crank_deg": 175
+  },
+  "WipeTie FlapVaneR": {
+    "mm": 94.94141,
+    "crank_deg": 175
+  },
+  "WipeTie FlapLeverR": {
+    "mm": 96.68526,
+    "crank_deg": 175
+  },
+  "WipeTie FlapTabR": {
+    "mm": 74.01152,
+    "crank_deg": 175
+  },
+  "WipeTie FlapDuctR": {
+    "mm": 26.62686,
+    "crank_deg": 175
+  },
+  "WipeTie RainShort": {
+    "mm": 67.24272,
+    "crank_deg": 175
+  },
+  "WipeTie RainTee": {
+    "mm": 103.30489,
+    "crank_deg": 175
+  },
+  "WipeTie RainCross": {
+    "mm": 67.24272,
+    "crank_deg": 175
+  },
+  "WipeTie RainTail": {
+    "mm": 141.30376,
+    "crank_deg": 175
+  },
+  "WipeTie JetValve": {
+    "mm": 141.81047,
+    "crank_deg": 360
+  },
+  "WipeTie JetTipL": {
+    "mm": 129.33156,
+    "crank_deg": 360
+  },
+  "WipeTie JetBranchL": {
+    "mm": 126.18623,
+    "crank_deg": 0
+  },
+  "WipeTie JetTipR": {
+    "mm": 127.24511,
+    "crank_deg": 175
+  },
+  "WipeTie JetBranchR": {
+    "mm": 124.03994,
+    "crank_deg": 175
+  },
+  "WipeTie JetSwitch": {
+    "mm": 60.31043,
+    "crank_deg": 0
+  },
+  "WipeTie JetUnion": {
+    "mm": 362.85238,
+    "crank_deg": 175
+  },
+  "WipeTie JetSupply": {
+    "mm": 161.98685,
+    "crank_deg": 175
+  },
+  "WipeTie JetAir": {
+    "mm": 393.18548,
+    "crank_deg": 175
+  },
+  "WipeTie JetSpare": {
+    "mm": 457.84299,
+    "crank_deg": 175
+  },
+  "WipeRod FlapCaseL": {
+    "mm": 52.47478,
+    "crank_deg": 360
+  },
+  "WipeRod FlapVaneL": {
+    "mm": 82.08256,
+    "crank_deg": 360
+  },
+  "WipeRod FlapLeverL": {
+    "mm": 91.63456,
+    "crank_deg": 0
+  },
+  "WipeRod FlapTabL": {
+    "mm": 75.54488,
+    "crank_deg": 360
+  },
+  "WipeRod FlapDuctL": {
+    "mm": 21.25189,
+    "crank_deg": 360
+  },
+  "WipeRod FlapCaseR": {
+    "mm": 254.27226,
+    "crank_deg": 195
+  },
+  "WipeRod FlapVaneR": {
+    "mm": 297.74118,
+    "crank_deg": 195
+  },
+  "WipeRod FlapLeverR": {
+    "mm": 309.45446,
+    "crank_deg": 200
+  },
+  "WipeRod FlapTabR": {
+    "mm": 293.37042,
+    "crank_deg": 200
+  },
+  "WipeRod FlapDuctR": {
+    "mm": 102.90773,
+    "crank_deg": 220
+  },
+  "WipeRod RainShort": {
+    "mm": 66.45572,
+    "crank_deg": 175
+  },
+  "WipeRod RainTee": {
+    "mm": 94.94648,
+    "crank_deg": 175
+  },
+  "WipeRod RainCross": {
+    "mm": 88.20344,
+    "crank_deg": 275
+  },
+  "WipeRod RainTail": {
+    "mm": 132.66795,
+    "crank_deg": 175
+  },
+  "WipeRod JetValve": {
+    "mm": 143.65741,
+    "crank_deg": 360
+  },
+  "WipeRod JetTipL": {
+    "mm": 132.69077,
+    "crank_deg": 360
+  },
+  "WipeRod JetBranchL": {
+    "mm": 128.48302,
+    "crank_deg": 360
+  },
+  "WipeRod JetTipR": {
+    "mm": 339.96265,
+    "crank_deg": 210
+  },
+  "WipeRod JetBranchR": {
+    "mm": 139.75433,
+    "crank_deg": 175
+  },
+  "WipeRod JetSwitch": {
+    "mm": 53.48878,
+    "crank_deg": 0
+  },
+  "WipeRod JetUnion": {
+    "mm": 557.41911,
+    "crank_deg": 210
+  },
+  "WipeRod JetSupply": {
+    "mm": 153.37302,
+    "crank_deg": 175
+  },
+  "WipeRod JetAir": {
+    "mm": 572.00575,
+    "crank_deg": 230
+  },
+  "WipeRod JetSpare": {
+    "mm": 609.30283,
+    "crank_deg": 240
+  },
+  "SweepHeadL U01": {
+    "mm": 12.00276,
+    "crank_deg": 295
+  },
+  "SweepHeadL G01": {
+    "mm": 20.77943,
+    "crank_deg": 170
+  },
+  "SweepHeadL G04": {
+    "mm": 15.04421,
+    "crank_deg": 165
+  },
+  "SweepLockL U01": {
+    "mm": 26.36602,
+    "crank_deg": 230
+  },
+  "SweepLockL G01": {
+    "mm": 53.07933,
+    "crank_deg": 40
+  },
+  "SweepLockL G04": {
+    "mm": 46.90015,
+    "crank_deg": 120
+  },
+  "SweepNutL U01": {
+    "mm": 27.14207,
+    "crank_deg": 240
+  },
+  "SweepNutL G01": {
+    "mm": 53.0809,
+    "crank_deg": 360
+  },
+  "SweepNutL G04": {
+    "mm": 46.99601,
+    "crank_deg": 360
+  },
+  "SweepArmL U01": {
+    "mm": 13.39996,
+    "crank_deg": 325
+  },
+  "SweepArmL G01": {
+    "mm": 17.319,
+    "crank_deg": 205
+  },
+  "SweepArmL G04": {
+    "mm": 15.63246,
+    "crank_deg": 240
+  },
+  "SweepLipL U01": {
+    "mm": 106.46689,
+    "crank_deg": 360
+  },
+  "SweepLipL G01": {
+    "mm": 0.38657,
+    "crank_deg": 0
+  },
+  "SweepLipL G04": {
+    "mm": 74.6957,
+    "crank_deg": 0
+  },
+  "SweepBridgeL U01": {
+    "mm": 108.28032,
+    "crank_deg": 360
+  },
+  "SweepBridgeL G01": {
+    "mm": 10.85978,
+    "crank_deg": 5
+  },
+  "SweepBridgeL G04": {
+    "mm": 76.82154,
+    "crank_deg": 360
+  },
+  "SweepHeadR U01": {
+    "mm": 12.0028,
+    "crank_deg": 75
+  },
+  "SweepHeadR G01": {
+    "mm": 20.77964,
+    "crank_deg": 195
+  },
+  "SweepHeadR G04": {
+    "mm": 15.04425,
+    "crank_deg": 155
+  },
+  "SweepHeadR SweepHeadL": {
+    "mm": 317.5313,
+    "crank_deg": 0
+  },
+  "SweepHeadR SweepLockL": {
+    "mm": 320.33057,
+    "crank_deg": 0
+  },
+  "SweepHeadR SweepNutL": {
+    "mm": 320.75591,
+    "crank_deg": 360
+  },
+  "SweepHeadR SweepArmL": {
+    "mm": 337.76337,
+    "crank_deg": 175
+  },
+  "SweepHeadR SweepLipL": {
+    "mm": 287.71023,
+    "crank_deg": 175
+  },
+  "SweepHeadR SweepBridgeL": {
+    "mm": 289.4502,
+    "crank_deg": 175
+  },
+  "SweepLockR U01": {
+    "mm": 26.36602,
+    "crank_deg": 140
+  },
+  "SweepLockR G01": {
+    "mm": 53.07933,
+    "crank_deg": 50
+  },
+  "SweepLockR G04": {
+    "mm": 46.90015,
+    "crank_deg": 180
+  },
+  "SweepLockR SweepHeadL": {
+    "mm": 340.63278,
+    "crank_deg": 175
+  },
+  "SweepLockR SweepLockL": {
+    "mm": 349.60009,
+    "crank_deg": 195
+  },
+  "SweepLockR SweepNutL": {
+    "mm": 349.29566,
+    "crank_deg": 290
+  },
+  "SweepLockR SweepArmL": {
+    "mm": 340.45843,
+    "crank_deg": 175
+  },
+  "SweepLockR SweepLipL": {
+    "mm": 298.09425,
+    "crank_deg": 175
+  },
+  "SweepLockR SweepBridgeL": {
+    "mm": 300.02931,
+    "crank_deg": 175
+  },
+  "SweepNutR U01": {
+    "mm": 27.1421,
+    "crank_deg": 110
+  },
+  "SweepNutR G01": {
+    "mm": 53.08101,
+    "crank_deg": 230
+  },
+  "SweepNutR G04": {
+    "mm": 46.99619,
+    "crank_deg": 230
+  },
+  "SweepNutR SweepHeadL": {
+    "mm": 340.96502,
+    "crank_deg": 175
+  },
+  "SweepNutR SweepLockL": {
+    "mm": 349.29452,
+    "crank_deg": 285
+  },
+  "SweepNutR SweepNutL": {
+    "mm": 348.99138,
+    "crank_deg": 80
+  },
+  "SweepNutR SweepArmL": {
+    "mm": 340.63052,
+    "crank_deg": 175
+  },
+  "SweepNutR SweepLipL": {
+    "mm": 297.14082,
+    "crank_deg": 175
+  },
+  "SweepNutR SweepBridgeL": {
+    "mm": 299.01573,
+    "crank_deg": 175
+  },
+  "SweepArmR U01": {
+    "mm": 13.4,
+    "crank_deg": 310
+  },
+  "SweepArmR G01": {
+    "mm": 17.20636,
+    "crank_deg": 245
+  },
+  "SweepArmR G04": {
+    "mm": 15.55397,
+    "crank_deg": 145
+  },
+  "SweepArmR SweepHeadL": {
+    "mm": 188.13676,
+    "crank_deg": 360
+  },
+  "SweepArmR SweepLockL": {
+    "mm": 190.24155,
+    "crank_deg": 0
+  },
+  "SweepArmR SweepNutL": {
+    "mm": 188.49452,
+    "crank_deg": 360
+  },
+  "SweepArmR SweepArmL": {
+    "mm": 182.74224,
+    "crank_deg": 0
+  },
+  "SweepArmR SweepLipL": {
+    "mm": 145.43886,
+    "crank_deg": 0
+  },
+  "SweepArmR SweepBridgeL": {
+    "mm": 147.88056,
+    "crank_deg": 360
+  },
+  "SweepLipR U01": {
+    "mm": 133.95835,
+    "crank_deg": 0
+  },
+  "SweepLipR G01": {
+    "mm": 0.39708,
+    "crank_deg": 40
+  },
+  "SweepLipR G04": {
+    "mm": 123.129,
+    "crank_deg": 360
+  },
+  "SweepLipR SweepHeadL": {
+    "mm": 193.6796,
+    "crank_deg": 360
+  },
+  "SweepLipR SweepLockL": {
+    "mm": 207.08999,
+    "crank_deg": 360
+  },
+  "SweepLipR SweepNutL": {
+    "mm": 205.04331,
+    "crank_deg": 360
+  },
+  "SweepLipR SweepArmL": {
+    "mm": 120.87886,
+    "crank_deg": 360
+  },
+  "SweepLipR SweepLipL": {
+    "mm": 78.26239,
+    "crank_deg": 360
+  },
+  "SweepLipR SweepBridgeL": {
+    "mm": 77.94727,
+    "crank_deg": 0
+  },
+  "SweepBridgeR U01": {
+    "mm": 135.3533,
+    "crank_deg": 360
+  },
+  "SweepBridgeR G01": {
+    "mm": 10.89204,
+    "crank_deg": 170
+  },
+  "SweepBridgeR G04": {
+    "mm": 124.1496,
+    "crank_deg": 0
+  },
+  "SweepBridgeR SweepHeadL": {
+    "mm": 193.03983,
+    "crank_deg": 360
+  },
+  "SweepBridgeR SweepLockL": {
+    "mm": 205.61084,
+    "crank_deg": 360
+  },
+  "SweepBridgeR SweepNutL": {
+    "mm": 203.03366,
+    "crank_deg": 360
+  },
+  "SweepBridgeR SweepArmL": {
+    "mm": 121.73907,
+    "crank_deg": 0
+  },
+  "SweepBridgeR SweepLipL": {
+    "mm": 77.77092,
+    "crank_deg": 0
+  },
+  "SweepBridgeR SweepBridgeL": {
+    "mm": 77.38445,
+    "crank_deg": 0
+  }
+}

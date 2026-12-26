@@ -13,7 +13,10 @@ def check_seam(path,key,a,b,dv,dc,adaptive=False):
     # edge loci both ways while keeping the normal solid tolerances.
     import numpy as np
     import Part
-    assert len(a.Faces)==len(b.Faces) and (adaptive or dv<.1) and dc<.001,(key,dv,dc)
+    # The firewall trim and the long spring sweep also affect centroid
+    # quadrature. Defer both integrals to the mandatory OCP audit below.
+    defer_center=adaptive and (path.stem,key) in {('GAExhaust','SilencerCan'),('EngineServices','HeatTunnel'),('EngineServices','HeatBoxL'),('EngineServices','HeatBoxR'),('FuelTank','FuelCell'),('Tub','TubC03'),('Strut','StrutCoil'),('HoodDetail','HoodWeb'),('Release','AssistCoilR'),('Release','AssistCoilL')}
+    assert len(a.Faces)==len(b.Faces) and (adaptive or dv<.1) and (defer_center or dc<.001),(key,dv,dc)
     def samples(q):
         return np.array([[list(e.valueAt(float(t))) for t in np.linspace(*e.ParameterRange,13)] for e in q.Edges])
     projected=[]
@@ -53,19 +56,20 @@ def check_seam(path,key,a,b,dv,dc,adaptive=False):
     return False
 
 def check_fit(path,key,a,b,dv,dc):
-    if key in drive_keys:
+    engine=key in ('SilencerCan','HeatTunnel','HeatBoxL','HeatBoxR','AirScroll','FuelCell','FuelCap','StowRim','ForkCover','TubC03','StrutCoil','ShockPinR','ShockPinL','SwayBar','BogeRodR','BogeRodL','HoodWeb','AssistCoilR','AssistCoilL') or key.startswith('GA') and (dv>.1 or dc>.001)
+    if key in drive_keys or engine:
         # STEP can split a periodic edge on the bell. Probe both trimmed
         # boundaries and send both solids to the independent OCP integrator.
         row=check_seam(path,key,a,b,dv,dc,adaptive=True)
         tag=path.stem+'-'+key
         for label,q in [('source',a),('reopened',b)]:q.exportBrep(str(build/(tag+'-'+label+'.brp')))
-        (build/(tag+'.drive')).write_text(json.dumps(row))
+        (build/(tag+('.ga' if engine else '.drive'))).write_text(json.dumps(row))
         print('Drivetrain boundary',key,row,flush=True)
         return True
     if key in seam_keys:return check_seam(path,key,a,b,dv,dc)
     if key=='B06' and path.stem=='Open914':return False
     if key not in glass_keys and dv<=.1 and dc<=.001:return False
-    if key not in glass_keys|tail_keys|axle_keys and not key.startswith(('L15','Sport','Rubber','Lug','Cap','Seat','B11')):return False
+    if key not in glass_keys|tail_keys|axle_keys and not key.startswith(('FitE01','FitE02','L15','Sport','Rubber','Lug','Cap','Seat','B11')):return False
     assert len(a.Faces)==len(b.Faces) and len(a.Edges)==len(b.Edges),(key,len(a.Faces),len(b.Faces))
     import numpy as np
     def edges(q):
@@ -99,17 +103,83 @@ if __name__=='__main__':
     tail='Hatch' in sys.argv or 'Bumper' in sys.argv
     axle='FrontAxle' in sys.argv
     drive='Drivetrain' in sys.argv
-    pattern='-*.drive' if drive else '-*.axle' if axle else '-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
+    ga=any(k in sys.argv for k in ('GAExhaust','EngineServices','GA20','Cooling','Transmission','Tub','Strut','RearHardware','RearSway','Boge','HoodDetail','Release','SpareFit','FuelTank','CowlServices'))
+    pattern='-*.ga' if ga else '-*.drive' if drive else '-*.axle' if axle else '-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
     for name in sys.argv[1:]:
         for src in sorted(build.glob(name+pattern)):
+            if ga:
+                # Each STEP is written before its comparison probes. A rebuilt
+                # part may pass the direct check and leave an older probe behind.
+                step=(build if name=='Open914' else here.parent/'ga')/(name+'.step')
+                if src.stat().st_mtime_ns<step.stat().st_mtime_ns:continue
             tag=src.stem;row=json.loads(src.read_text())
             a,x,_=volume(tag,'-source',measure);b,y,_=volume(tag,'-reopened',measure)
+            if name=='Boge':
+                row.update(raw_adaptive_delta_mm3=abs(a-b),raw_adaptive_centroid_mm=x.Distance(y))
+                a,x,_=volume(tag,'-source')
+                b,y,_=volume(tag,'-reopened')
+                row['method']='Gauss-Kronrod with knot spans'
+                print(tag,row['raw_adaptive_delta_mm3'],abs(a-b),x.Distance(y),flush=True)
+            if ga and '-GALever' in tag:
+                sys.path.insert(0,str(here.parent/'ga'))
+                from socket_mass import socket_mass
+                row.update(raw_adaptive_delta_mm3=abs(a-b),raw_adaptive_centroid_mm=x.Distance(y))
+                raw,centre=a,x
+                a,x,_=volume(tag,'-source',socket_mass)
+                b,y,_=volume(tag,'-reopened',socket_mass)
+                # The closed form must agree with independent integration
+                # on the original part as well as reproduce the STEP solid.
+                assert abs(raw-a)<.0001 and centre.Distance(x)<.000001,tag
+                row.update(method='analytic spherical cap',source_crosscheck_mm3=abs(raw-a))
+            if tag in ('GAExhaust-SilencerCan','EngineServices-HeatTunnel','EngineServices-HeatBoxL','EngineServices-HeatBoxR','FuelTank-FuelCell','Tub-TubC03','Strut-StrutCoil','HoodDetail-HoodWeb'):
+                row['original_centroid_delta_mm']=row['centroid_delta_mm']
             row.update(volume_mm3=a,adaptive_delta_mm3=abs(a-b),centroid_delta_mm=x.Distance(y))
-            if drive:assert row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001,tag
+            if ga or drive:assert row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001,tag
             print(tag,row,flush=True);report[tag]=row
+    if sys.argv[1:]==['GAExhaust']:
+        assert set(report)=={'GAExhaust-SilencerCan'}
+        (here.parent/'ga/exhaust-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['EngineServices']:
+        assert set(report)=={'EngineServices-'+k for k in ('HeatTunnel','HeatBoxL','HeatBoxR')}
+        (here.parent/'ga/services-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['CowlServices']:
+        assert set(report)=={'CowlServices-AirScroll'}
+        (here.parent/'ga/cowl-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['FuelTank']:
+        assert set(report)=={'FuelTank-FuelCell','FuelTank-FuelCap'}
+        (here.parent/'ga/fuel-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['SpareFit']:
+        assert set(report)=={'SpareFit-StowRim'}
+        (here.parent/'ga/spare-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['Release']:
+        assert set(report)=={'Release-AssistCoil'+s for s in 'RL'}
+        (here.parent/'ga/release-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['HoodDetail']:
+        assert set(report)=={'HoodDetail-HoodWeb'}
+        (here.parent/'ga/hood-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['Boge']:
+        assert set(report)=={'Boge-BogeRod'+s for s in 'RL'}
+        (here.parent/'ga/boge-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['RearSway']:
+        assert set(report)=={'RearSway-SwayBar'}
+        (here.parent/'ga/sway-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['RearHardware']:
+        assert set(report)=={'RearHardware-ShockPin'+s for s in 'RL'}
+        (here.parent/'ga/hardware-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['Strut']:
+        assert 'Strut-StrutCoil' in report
+        (here.parent/'ga/strut-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['Tub']:
+        assert 'Tub-TubC03' in report
+        (here.parent/'ga/tub-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['Transmission']:
+        assert 'Transmission-ForkCover' in report
+        (here.parent/'ga/transmission-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if sys.argv[1:]==['Cooling']:
+        (here.parent/'ga/cooling-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
     if 'Open914' in sys.argv:
         if drive:assert set(report)=={doc+'-'+k for doc in ('Drivetrain','Open914') for k in drive_keys}
         if glazing:
             assert set(report)=={doc+'-'+k for doc in ('Windshield','Open914') for k in glass_keys}
-        output=here.parent/'drive' if drive else here.parent/'axle' if axle else here.parent/'windshield' if glazing else here.parent/'tail' if tail else here
+        output=here.parent/'ga' if ga else here.parent/'drive' if drive else here.parent/'axle' if axle else here.parent/'windshield' if glazing else here.parent/'tail' if tail else here
         (output/'exchange.json').write_text(json.dumps(report,indent=2)+'\n')

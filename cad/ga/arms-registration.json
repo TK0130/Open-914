@@ -1,0 +1,264 @@
+{
+  "R": {
+    "plate_xy": [
+      [
+        1499.5426,
+        706.0735
+      ],
+      [
+        1562.1813,
+        647.2886
+      ],
+      [
+        1570.2061,
+        684.8216
+      ]
+    ],
+    "pilot_xy": [
+      [
+        1514.0,
+        680.1
+      ],
+      [
+        1566.0,
+        654.1
+      ],
+      [
+        1566.0,
+        680.1
+      ]
+    ],
+    "pivot_xz": [
+      1540.0,
+      74.0
+    ],
+    "plate_sides": [
+      38.3813,
+      73.7901,
+      85.9027
+    ],
+    "pilot_sides": [
+      26.0,
+      52.0,
+      58.1378
+    ],
+    "minimum_unabsorbed_span_mm": 17.5669,
+    "console_land_z": 97.0,
+    "example_shim_top_z": 122.0,
+    "gaps_mm": {
+      "TAThroat WESeat": 0.0,
+      "TAThroat CVRaceOut": 1.5,
+      "TAThroat CVCapOut": 1.5,
+      "TAInner TAThroat": 0.0,
+      "TAOuter TAThroat": 0.0,
+      "TATube TAInner": 0.0,
+      "TATube TAOuter": 0.0,
+      "TAPlate TALink": 0.0,
+      "Shim TALink": 0.0,
+      "TAEndOut TALink": 0.0,
+      "TAEndIn FitR07": 0.0,
+      "TAShaft TABushIn": 0.12,
+      "TATube TABushOut": 0.0,
+      "TAOuter TABrace": 0.0,
+      "TAInner TAStay2": 0.0,
+      "TAOuter SportR": 29.5,
+      "TAOuter RubberR": 27.0,
+      "TABrace SportR": 28.08817,
+      "TABrace RubberR": 14.50925,
+      "TALink SportR": 147.18742,
+      "TALink RubberR": 17.98548
+    },
+    "corner_and_shim_mm3": {
+      "TAInnerR HalfShaftR": 0,
+      "TAInnerR CVBootOutR": 0,
+      "TAInnerR CVBandOutR": 0,
+      "TAOuterR HalfShaftR": 0,
+      "TAOuterR CVBootOutR": 0,
+      "TAThroatR WESeatR": 0,
+      "TAThroatR SportRR": 0,
+      "TAThroatR RubberRR": 0,
+      "TAThroatR HalfShaftR": 0,
+      "TAThroatR CVRaceOutR": 0,
+      "TAThroatR CVStarOutR": 0,
+      "TAThroatR CVCageOutR": 0,
+      "TAThroatR CVBall1OutR": 0,
+      "TAThroatR CVBall2OutR": 0,
+      "TAThroatR CVBall3OutR": 0,
+      "TAThroatR CVBall4OutR": 0,
+      "TAThroatR CVBall5OutR": 0,
+      "TAThroatR CVBall6OutR": 0,
+      "TAThroatR CVSpringOutR": 0,
+      "TAThroatR CVLinerOutR": 0,
+      "TAThroatR CVCapOutR": 0,
+      "TAThroatR CVBootOutR": 0,
+      "TAThroatR CVBandOutR": 0,
+      "TAThroatR CVDowel1OutR": 0,
+      "TAThroatR CVDowel2OutR": 0,
+      "TAThroatR CVBridge1OutR": 0,
+      "TAThroatR CVBridge2OutR": 0,
+      "TAThroatR CVScrew1OutR": 0,
+      "TAThroatR CVScrew2OutR": 0,
+      "TAThroatR CVScrew3OutR": 0,
+      "TAThroatR CVScrew4OutR": 0,
+      "TABraceR SportRR": 0,
+      "TABraceR RubberRR": 0,
+      "TALinkR Shim": 0
+    },
+    "body_trial_mm3": {
+      "TATubeR FitR06R": 0,
+      "TATubeR FitR07R": 0,
+      "TATubeR FitR08R": 1784.50103,
+      "TAShaftR FitR06R": 0,
+      "TAShaftR FitR07R": 0,
+      "TAEndInR FitR07R": 0,
+      "TABushInR FitR07R": 0,
+      "TABushOutR FitR06R": 0,
+      "TABushOutR FitR08R": 0,
+      "TAInnerR FitR06R": 1571.64261,
+      "TAOuterR FitR06R": 1571.64261,
+      "TAThroatR FitR06R": 0,
+      "TAPassageR FitR06R": 0,
+      "TAEyeR FitR06R": 0,
+      "TABraceR FitR06R": 0,
+      "TAStay1R FitR06R": 0,
+      "TAStay2R FitR06R": 0,
+      "TAStay3R FitR06R": 0,
+      "TALinkR FitR06R": 0,
+      "TALinkR FitR08R": 4290.5838,
+      "TAPlateR FitR06R": 0,
+      "TAPlateR FitR08R": 1426.55829
+    },
+    "inboard_stud_exposure_mm": 0.0
+  },
+  "L": {
+    "plate_xy": [
+      [
+        1499.5426,
+        -706.0735
+      ],
+      [
+        1562.1813,
+        -647.2886
+      ],
+      [
+        1570.2061,
+        -684.8216
+      ]
+    ],
+    "pilot_xy": [
+      [
+        1514.0,
+        -680.1
+      ],
+      [
+        1566.0,
+        -680.1
+      ],
+      [
+        1566.0,
+        -654.1
+      ]
+    ],
+    "pivot_xz": [
+      1540.0,
+      74.0
+    ],
+    "plate_sides": [
+      38.3813,
+      73.7901,
+      85.9027
+    ],
+    "pilot_sides": [
+      26.0,
+      52.0,
+      58.1378
+    ],
+    "minimum_unabsorbed_span_mm": 17.5669,
+    "console_land_z": 97.0,
+    "example_shim_top_z": 122.0,
+    "gaps_mm": {
+      "TAThroat WESeat": 0.0,
+      "TAThroat CVRaceOut": 1.5,
+      "TAThroat CVCapOut": 1.5,
+      "TAInner TAThroat": 0.0,
+      "TAOuter TAThroat": 0.0,
+      "TATube TAInner": 0.0,
+      "TATube TAOuter": 0.0,
+      "TAPlate TALink": 0.0,
+      "Shim TALink": 0.0,
+      "TAEndOut TALink": 0.0,
+      "TAEndIn FitR07": 0.0,
+      "TAShaft TABushIn": 0.12,
+      "TATube TABushOut": 0.0,
+      "TAOuter TABrace": 0.0,
+      "TAInner TAStay2": 0.0,
+      "TAOuter SportR": 29.5,
+      "TAOuter RubberR": 27.0,
+      "TABrace SportR": 28.08817,
+      "TABrace RubberR": 14.50925,
+      "TALink SportR": 147.18742,
+      "TALink RubberR": 17.98548
+    },
+    "corner_and_shim_mm3": {
+      "TAInnerL HalfShaftL": 0,
+      "TAInnerL CVBootOutL": 0,
+      "TAInnerL CVBandOutL": 0,
+      "TAOuterL HalfShaftL": 0,
+      "TAOuterL CVBootOutL": 0,
+      "TAThroatL WESeatL": 0,
+      "TAThroatL SportRL": 0,
+      "TAThroatL RubberRL": 0,
+      "TAThroatL HalfShaftL": 0,
+      "TAThroatL CVRaceOutL": 0,
+      "TAThroatL CVStarOutL": 0,
+      "TAThroatL CVCageOutL": 0,
+      "TAThroatL CVBall1OutL": 0,
+      "TAThroatL CVBall2OutL": 0,
+      "TAThroatL CVBall3OutL": 0,
+      "TAThroatL CVBall4OutL": 0,
+      "TAThroatL CVBall5OutL": 0,
+      "TAThroatL CVBall6OutL": 0,
+      "TAThroatL CVSpringOutL": 0,
+      "TAThroatL CVLinerOutL": 0,
+      "TAThroatL CVCapOutL": 0,
+      "TAThroatL CVBootOutL": 0,
+      "TAThroatL CVBandOutL": 0,
+      "TAThroatL CVDowel1OutL": 0,
+      "TAThroatL CVDowel2OutL": 0,
+      "TAThroatL CVBridge1OutL": 0,
+      "TAThroatL CVBridge2OutL": 0,
+      "TAThroatL CVScrew1OutL": 0,
+      "TAThroatL CVScrew2OutL": 0,
+      "TAThroatL CVScrew3OutL": 0,
+      "TAThroatL CVScrew4OutL": 0,
+      "TABraceL SportRL": 0,
+      "TABraceL RubberRL": 0,
+      "TALinkL Shim": 0
+    },
+    "body_trial_mm3": {
+      "TATubeL FitR06L": 0,
+      "TATubeL FitR07L": 0,
+      "TATubeL FitR08L": 1784.50103,
+      "TAShaftL FitR06L": 0,
+      "TAShaftL FitR07L": 0,
+      "TAEndInL FitR07L": 0,
+      "TABushInL FitR07L": 0,
+      "TABushOutL FitR06L": 0,
+      "TABushOutL FitR08L": 0,
+      "TAInnerL FitR06L": 1571.64261,
+      "TAOuterL FitR06L": 1571.64261,
+      "TAThroatL FitR06L": 0,
+      "TAPassageL FitR06L": 0,
+      "TAEyeL FitR06L": 0,
+      "TABraceL FitR06L": 0,
+      "TAStay1L FitR06L": 0,
+      "TAStay2L FitR06L": 0,
+      "TAStay3L FitR06L": 0,
+      "TALinkL FitR06L": 0,
+      "TALinkL FitR08L": 4290.5838,
+      "TAPlateL FitR06L": 0,
+      "TAPlateL FitR08L": 1426.55829
+    },
+    "inboard_stud_exposure_mm": 0.0
+  }
+}

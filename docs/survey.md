@@ -68,3 +68,29 @@ Photograph each side with a scale in the same plane. Record at least two perpend
 | L22–26, E03 | Door insert pitch and angle, shoulder section, housing depth, pivot travel and convex glass radius | | |
 
 For each accepted change, record the BOM ID, CAD revision, evidence file, signed deviation, fit result and unresolved discrepancies. Review structural work with a qualified body specialist before any repair.
+
+## Rear mount survey
+
+Use the [factory check and trial diagram](../cad/ga/README.md#rear-mount-study). Record left and right independently. Include the actual support and fixture setup, calibration and uncertainty. Preserve raw scan coordinates and the transform to the project frame (X aft, Y right, Z up). Do not use the trial mounts to register the scan.
+
+| Feature in mm | Left | Right |
+|---|---|---|
+| Front and rear floor recess centers, XYZ | | |
+| Form-bead center and gauge bolt head center, XYZ | | |
+| Rear outer seat center, XYZ and bore direction, confirm hole against factory figure | | |
+| Other two seat centers, XYZ, in order A then B on the sketch | | |
+| Pivot bore centers on both faces, bore diameter, flange and web thickness | | |
+| Stud projection, full threads, chamfers, washer location and locknut height, both ends | | |
+| Shim count and thickness, outer bracket thickness and hole spacings | | |
+| Rail sections normal to X at 1490, 1540, 1610, 1675, 1720, 1800 and 1900, inner and outer skin contours | | |
+
+For a numerical comparison run `python cad/ga/mount_survey.py observations.json` with a copy of this template. Replace observed nulls with XYZ arrays in mm. Use the arm-side center for pivot_face. Verify the seat identity on the car before comparing it with C.
+
+```json
+{
+  "L": {"front_recess": null, "rear_recess": null, "bead": null, "seat": null, "head": null, "pivot_face": null, "other_pilot_1": null, "other_pilot_2": null},
+  "R": {"front_recess": null, "rear_recess": null, "bead": null, "seat": null, "head": null, "pivot_face": null, "other_pilot_1": null, "other_pilot_2": null}
+}
+```
+
+Distances report observed minus manual nominal. Check the 182 mm projection and the recess spacings and diagonals before interpreting measured_c. Trial_c uses the measured bead and the provisional CAD head. Coordinate deltas are measured minus trial. Null results indicate missing inputs. No tolerances or corrections are applied automatically.

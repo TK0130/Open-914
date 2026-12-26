@@ -1,0 +1,16 @@
+{
+  "Tub-TubC03": {
+    "faces": 117,
+    "edges": [
+      349,
+      349
+    ],
+    "boundary_mm": 4.309647036109828e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 94.17555599333718,
+    "centroid_delta_mm": 6.766837440074828e-08,
+    "original_centroid_delta_mm": 0.08997666504882551,
+    "volume_mm3": 530803.9011184446,
+    "adaptive_delta_mm3": 7.97719694674015e-05
+  }
+}

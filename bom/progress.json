@@ -252,7 +252,7 @@
   "P251-02": {
     "state": "Study",
     "path": "cad/fitments/Road.step",
-    "note": "165 R15 representative tire. Four installed, no spare. Tread and bead geometry estimated. PET replacement reference only."
+    "note": "165 R15 representative tire. Four road positions. Tread and bead geometry estimated. PET replacement reference only. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. See cad/ga/SpareFit.step for StowTire. Fifth tire in the front luggage compartment. Verify inclination and supports."
   },
   "P251-12": {
     "state": "Study",
@@ -262,7 +262,7 @@
   "P251-29": {
     "state": "Study",
     "path": "cad/fitments/Road.step",
-    "note": "1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four installed, spare not modeled."
+    "note": "1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four road positions. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. See cad/ga/SpareFit.step for StowRim. Fifth ET40 sport wheel, face down."
   },
   "P251-31": {
     "state": "Study",
@@ -367,7 +367,7 @@
   "P291-04": {
     "state": "Study",
     "path": "cad/axle/FrontAxle.step",
-    "note": "F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location."
+    "note": "F01 Rack shelf with local aperture on the lower steering shaft axis. Verify its size and location. See cad/ga/FrontBay.step for BayPan revised front return and spare recess. Verify spare position and towing bracket. See cad/ga/SpareFit.step for StowPan. Relocated draw for fifth wheel and saddle."
   },
   "P298-36": {
     "state": "Study",
@@ -402,12 +402,12 @@
   "P301-16": {
     "state": "Study",
     "path": "cad/rear/QuarterL.step",
-    "note": "E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row. U11L lower pillar return in cad/seams/Seams.step shares this parent row."
+    "note": "E02L Left rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11L lock pillar and U12L sail panel under this row. U11L lower pillar return in cad/seams/Seams.step shares this parent row. FitE02L in cad/ga/Skins.step belongs to the provisional BodyFit study. See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
   },
   "P301-20": {
     "state": "Study",
     "path": "cad/rear/QuarterR.step",
-    "note": "E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row. U11R lower pillar return in cad/seams/Seams.step shares this parent row."
+    "note": "E02R Right rear quarter with rolled wheel opening, finger recess and lamp return. Image reference CAD. Verify against original parts. See the master for U11R lock pillar and U12R sail panel under this row. U11R lower pillar return in cad/seams/Seams.step shares this parent row. FitE02R in cad/ga/Skins.step belongs to the provisional BodyFit study. See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
   },
   "P302-16": {
     "state": "Study",
@@ -512,7 +512,7 @@
   "P305-38": {
     "state": "Study",
     "path": "cad/fenders/Bumper.step",
-    "note": "B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified."
+    "note": "B03R right US rubber over-rider and studs. Photo study, placement and dimensions unverified. See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
   },
   "P305-49": {
     "state": "Study",
@@ -537,7 +537,7 @@
   "P306-28": {
     "state": "Study",
     "path": "cad/tail/Bumper.step",
-    "note": "B07R Right hollow rubber guard with moulded bosses and paired studs."
+    "note": "B07R Right hollow rubber guard with moulded bosses and paired studs. See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
   },
   "P317-03": {
     "state": "Study",
@@ -612,7 +612,7 @@
   "P320-03": {
     "state": "Study",
     "path": "cad/rear/Deck.step",
-    "note": "E08 and E09 Rear trunk lid with compound crown and matching inner pressing. Image reference CAD. Verify against original parts."
+    "note": "E08 and E09 Rear trunk lid with compound crown and matching inner pressing. Image reference CAD. Verify against original parts. FitE08 in cad/ga/Skins.step belongs to the provisional BodyFit study."
   },
   "P321-38": {
     "state": "CAD on file",
@@ -662,27 +662,27 @@
   "P350-23": {
     "state": "Study",
     "path": "cad/fitments/Bucket.step",
-    "note": "Continuous fiberglass shell, five foam pieces and five cover panels. Scan-based trim and inferred shell. Seat rails and warning contact omitted."
+    "note": "Continuous fiberglass shell, five foam pieces and five cover panels. Scan-based trim and inferred shell. Seat rails and warning contact omitted. SeatShellL / SeatBackFoamL / SeatBackL / SeatWingAFoamL / SeatWingAL / SeatWingBFoamL / SeatWingBL / SeatHeadFoamL / SeatHeadL repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P351-34": {
     "state": "Study",
     "path": "cad/fitments/Bucket.step",
-    "note": "Eleven-piece passenger seat based on the driver study. Confirm trim, dimensions and application."
+    "note": "Eleven-piece passenger seat based on the driver study. Confirm trim, dimensions and application. SeatShellR / SeatBackFoamR / SeatBackR / SeatWingAFoamR / SeatWingAR / SeatWingBFoamR / SeatWingBR / SeatHeadFoamR / SeatHeadR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P352-47": {
     "state": "Study",
     "path": "cad/fitments/Bucket.step",
-    "note": "Removable seat cushion with separate foam and wrapped upholstery. Warning contact omitted."
+    "note": "Removable seat cushion with separate foam and wrapped upholstery. Warning contact omitted. SeatBaseFoamL / SeatBaseL / SeatBaseFoamR / SeatBaseR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P353-61": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "OuterSliderL / InnerSliderR. Upper seat rail, outer runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "OuterSliderL / InnerSliderR. Upper seat rail, outer runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. OuterSliderL / InnerSliderR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P353-62": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "InnerSliderL / OuterSliderR. Upper seat rail, inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "InnerSliderL / OuterSliderR. Upper seat rail, inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. InnerSliderL / OuterSliderR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P364-63": {
     "state": "Study",
@@ -762,12 +762,12 @@
   "P444-24": {
     "state": "Study",
     "path": "cad/master/README.md",
-    "note": "E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow."
+    "note": "E07L moving lamp cover and L05L carrier. Verify catalog breakdown separately from fixed brow. See cad/ga/LampMount.step for LiftL05L. Revised sealed beam assembly. Trial carrier and pivot coordinates."
   },
   "P444-26": {
     "state": "Study",
     "path": "cad/master/README.md",
-    "note": "E07R moving lamp cover and L05R carrier. Verify catalog breakdown separately from fixed brow."
+    "note": "E07R moving lamp cover and L05R carrier. Verify catalog breakdown separately from fixed brow. See cad/ga/LampMount.step for LiftL05R. Revised sealed beam assembly. Trial carrier and pivot coordinates."
   },
   "P450-02": {
     "state": "Study",
@@ -822,42 +822,42 @@
   "P294-49": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "R02 Rear luggage floor to side walls. R03 partition remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+    "note": "R02 Rear luggage floor to side walls. R03 partition remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. HangSaddleL / HangSaddleR / HangChannel. See cad/ga/Transmission.step for the trial floor reinforcement, tracked under the floor assembly."
   },
   "P297-05": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+    "note": "F05L Wheelhouse to front floor and hinge pillar. Shared F06L strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. TroughSideL in cad/ga/Gutter.step studies the upper return in the revised body frame. AssistSeatL in cad/ga/Release.step studies the notched hood spring anchor."
   },
   "P297-06": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified."
+    "note": "F05R Wheelhouse to front floor and hinge pillar. Shared F06R strut seat remains in cad/review/chassis/Vehicle/Vehicle.step. Image reference study. Fit unverified. TroughSideR in cad/ga/Gutter.step studies the upper return in the revised body frame. AssistSeatR in cad/ga/Release.step studies the notched hood spring anchor."
   },
   "P297-16": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified."
+    "note": "F04 Fuel tank divider end lands and folded returns. Image reference study. Fit unverified. See cad/ga/SpareFit.step for StowDivider. Trial lower relief under the original top return. Verify fuel tank clearance."
   },
   "P297-24": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified."
+    "note": "F07L Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketL TroughStepL in cad/ga/Gutter.step studies the upper return in the revised body frame. See cad/ga/FrontBay.step for BayPocketL BayRailL left pocket and weatherstrip seat. See cad/ga/LampMount.step for LiftWellL. Extended outer pivot land and inboard holes."
   },
   "P297-27": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified."
+    "note": "F07R Headlamp pocket with front return and outer cheek. Image reference study. Fit unverified. TroughBucketR TroughStepR in cad/ga/Gutter.step studies the upper return in the revised body frame. See cad/ga/FrontBay.step for BayPocketR BayRailR right pocket and weatherstrip seat. See cad/ga/LampMount.step for LiftWellR. Extended outer pivot land and inboard holes."
   },
   "P297-36": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "U05L Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified."
+    "note": "U05L Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified. FitU05L in cad/ga/Skins.step belongs to the provisional BodyFit study."
   },
   "P297-37": {
     "state": "Study",
     "path": "cad/seams/Seams.step",
-    "note": "U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified."
+    "note": "U05R Hinge pillar with lower flanges at the longitudinal. Image reference study. Fit unverified. FitU05R in cad/ga/Skins.step belongs to the provisional BodyFit study."
   },
   "P379-06": {
     "state": "Study",
@@ -1082,7 +1082,7 @@
   "P274-52": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "SelectorRod. Forward selector tube in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "SelectorRod. Forward selector tube in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. Alternate in cad/ga/EngineServices.step. LinkTube. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
   },
   "P277-07": {
     "state": "Study",
@@ -1172,7 +1172,7 @@
   "P291-14": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "ClutchTube / ThrottleTube / TubeSupport1 / TubeSupport2 / TubeSupport3 / C03 / ShiftDoubler. Clutch cable conduit in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "ClutchTube / ThrottleTube / TubeSupport1 / TubeSupport2 / TubeSupport3 / C03 / ShiftDoubler. Clutch cable conduit in tunnel. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. TubC03 / TubClutchTube / TubThrottleTube in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. TubeSupport3 repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json. Alternate in cad/ga/EngineServices.step. HeatTunnel. Image reference CAD. Trial openings for rear services. Do not drill from this layout."
   },
   "P329-19": {
     "state": "Study",
@@ -1207,32 +1207,32 @@
   "P354-14": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "InnerLowerL / OuterLowerL / SeatTie1L / SeatTie2L. Tilt frame inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "InnerLowerL / OuterLowerL / SeatTie1L / SeatTie2L. Tilt frame inner runner L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. InnerLowerL / OuterLowerL / SeatTie1L / SeatTie2L repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P354-24": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "InnerLowerR / OuterLowerR / SeatTie1R / SeatTie2R. Tilt frame inner runner R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "InnerLowerR / OuterLowerR / SeatTie1R / SeatTie2R. Tilt frame inner runner R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. InnerLowerR / OuterLowerR / SeatTie1R / SeatTie2R repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P354-35": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "HeightSectorL / HeightSectorR. Notched seat height sector L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "HeightSectorL / HeightSectorR. Notched seat height sector L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. HeightSectorL / HeightSectorR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P355-46": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "SeatLatchL. Seat adjuster actuating shaft L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "SeatLatchL. Seat adjuster actuating shaft L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. SeatLatchL repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P355-51": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "SeatLatchR. Seat adjuster actuating shaft R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "SeatLatchR. Seat adjuster actuating shaft R. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. SeatLatchR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P355-56": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "SeatGripL / SeatGripR. Seat adjuster grip L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "SeatGripL / SeatGripR. Seat adjuster grip L. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. SeatGripL / SeatGripR repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
   },
   "P180-36": {
     "state": "Study",
@@ -1257,7 +1257,7 @@
   "P184-07": {
     "state": "Study",
     "path": "cad/drive/Drivetrain.step",
-    "note": "TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+    "note": "TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits. ForkCover. See cad/ga/Transmission.step for the alternate forward-opening fork."
   },
   "P194-30": {
     "state": "Study",
@@ -1403,5 +1403,1785 @@
     "state": "Study",
     "path": "cad/drive/Drivetrain.step",
     "note": "CVScrew1InL / CVScrew1InR / CVScrew1OutL / CVScrew1OutR / CVScrew2InL / CVScrew2InR / CVScrew2OutL / CVScrew2OutR / CVScrew3InL / CVScrew3InR / CVScrew3OutL / CVScrew3OutR / CVScrew4InL / CVScrew4InR / CVScrew4OutL / CVScrew4OutR. Inner M8 x 45 multiple tooth screw 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits."
+  },
+  "P077-08": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P083-04": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACrank. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P084-10": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAMain1. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P084-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAMain2A / GAMain2B. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P084-58": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAMain3. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P085-15": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAMain4. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFlywheel. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-56": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPilot. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-31": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GALockPlate. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-49": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFlyBolt1 / GAFlyBolt2 / GAFlyBolt3 / GAFlyBolt4 / GAFlyBolt5. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P083-63": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARodRF / GARodLF / GARodRA / GARodLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P084-09": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GABushRF / GABushLF / GABushRA / GABushLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P085-37": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAShellARF / GAShellBRF / GAShellALF / GAShellBLF / GAShellARA / GAShellBRA / GAShellALA / GAShellBLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P087-07": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPistonRF / GAPistonLF / GAPistonRA / GAPistonLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P087-28": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPinRF / GAPinLF / GAPinRA / GAPinLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P087-21": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARing1RF / GARing2RF / GARing3RF / GARing1LF / GARing2LF / GARing3LF / GARing1RA / GARing2RA / GARing3RA / GARing1LA / GARing2LA / GARing3LA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P139-57": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P079-47": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAStud1R / GAStud1L / GAStud3R / GAStud3L / GAStud5R / GAStud5L / GAStud7R / GAStud7L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P090-22": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAWasher1R / GAWasher1L / GAWasher2R / GAWasher2L / GAWasher3R / GAWasher3L / GAWasher4R / GAWasher4L / GAWasher5R / GAWasher5L / GAWasher6R / GAWasher6L / GAWasher7R / GAWasher7L / GAWasher8R / GAWasher8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P090-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GANut1R / GANut1L / GANut2R / GANut2L / GANut3R / GANut3L / GANut4R / GANut4L / GANut5R / GANut5L / GANut6R / GANut6L / GANut7R / GANut7L / GANut8R / GANut8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P079-36": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAStud2R / GAStud2L / GAStud4R / GAStud4L / GAStud6R / GAStud6L / GAStud8R / GAStud8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P089-46": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates."
+  },
+  "P090-53": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACorkR / GACorkL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P090-52": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACoverR / GACoverL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P090-54": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GABailR / GABailL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+  },
+  "P093-56": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAValveIAR / GAValveIAL / GAValveIBR / GAValveIBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+  },
+  "P090-34": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAGuideIAR / GAGuideIAL / GAGuideIBR / GAGuideIBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates."
+  },
+  "P094-05": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASpringIAR / GASpringIAL / GASpringIBR / GASpringIBL / GASpringEAR / GASpringEAL / GASpringEBR / GASpringEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+  },
+  "P094-06": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARetainerIAR / GARetainerIAL / GARetainerIBR / GARetainerIBL / GARetainerEAR / GARetainerEAL / GARetainerEBR / GARetainerEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+  },
+  "P094-07": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GALock1IAR / GALock1IAL / GALock2IAR / GALock2IAL / GALock1IBR / GALock1IBL / GALock2IBR / GALock2IBL / GALock1EAR / GALock1EAL / GALock2EAR / GALock2EAL / GALock1EBR / GALock1EBL / GALock2EBR / GALock2EBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+  },
+  "P094-03": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAValveEAR / GAValveEAL / GAValveEBR / GAValveEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+  },
+  "P090-49": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAGuideEAR / GAGuideEAL / GAGuideEBR / GAGuideEBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates."
+  },
+  "P092-15": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACam / GACamGear / GACamFast1 / GACamFast2 / GACamFast3 / GACamFast4 / GACamFast5. GA 2.0 static valve drive study. Parent cam assembly. Gear grade and lobe timing unverified. See cad/ga for sources and limitations."
+  },
+  "P083-08": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATimingPinion. GA 2.0 static valve drive study. Inferred 28 teeth. Flanks and mesh need measurement. See cad/ga for sources and limitations."
+  },
+  "P141-62": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACamBearing1R / GACamBearing1L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P142-03": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACamBearing2R / GACamBearing2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P142-11": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACamBearing3R. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P142-07": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GACamBearing3L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P092-31": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATappetIAR / GATappetIAL / GATappetEAR / GATappetEAL / GATappetIBR / GATappetIBL / GATappetEBR / GATappetEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P092-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPushIAR / GAPushIAL / GAPushEAR / GAPushEAL / GAPushIBR / GAPushIBL / GAPushEBR / GAPushEBL. GA 2.0 static valve drive study. Hollow pushrod shown in plate 113-05. Length based on a replacement. See cad/ga for sources and limitations."
+  },
+  "P092-43": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATubeIAR / GATubeIAL / GATubeEAR / GATubeEAL / GATubeIBR / GATubeIBL / GATubeEBR / GATubeEBL. GA 2.0 static valve drive study. Tube geometry follows a 208 mm replacement. Verify revision. See cad/ga for sources and limitations."
+  },
+  "P092-53": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASealInnerIAR / GASealInnerIAL / GASealInnerEAR / GASealInnerEAL / GASealInnerIBR / GASealInnerIBL / GASealInnerEBR / GASealInnerEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-01": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASealOuterIAR / GASealOuterIAL / GASealOuterEAR / GASealOuterEAL / GASealOuterIBR / GASealOuterIBL / GASealOuterEBR / GASealOuterEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-12": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARockerShaftAR / GARockerShaftAL / GARockerShaftBR / GARockerShaftBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-13": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASpreadAR / GASpreadAL / GASpreadBR / GASpreadBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-19": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASideWasherA1R / GASideWasherA1L / GASideWasherA2R / GASideWasherA2L / GASideWasherB1R / GASideWasherB1L / GASideWasherB2R / GASideWasherB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-16": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GABearingBlockA1R / GABearingBlockA1L / GABearingBlockA2R / GABearingBlockA2L / GABearingBlockB1R / GABearingBlockB1L / GABearingBlockB2R / GABearingBlockB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P090-15": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARockerStudA1R / GARockerStudA1L / GARockerStudA2R / GARockerStudA2L / GARockerStudB1R / GARockerStudB1L / GARockerStudB2R / GARockerStudB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P090-18": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARockerRingA1R / GARockerRingA1L / GARockerRingA2R / GARockerRingA2L / GARockerRingB1R / GARockerRingB1L / GARockerRingB2R / GARockerRingB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P090-20": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GARockerNutA1R / GARockerNutA1L / GARockerNutA2R / GARockerNutA2L / GARockerNutB1R / GARockerNutB1L / GARockerNutB2R / GARockerNutB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-22": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-38": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAAdjustIAR / GAAdjustIAL / GAAdjustEAR / GAAdjustEAL / GAAdjustIBR / GAAdjustIBL / GAAdjustEBR / GAAdjustEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-47": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GALocknutIAR / GALocknutIAL / GALocknutEAR / GALocknutEAL / GALocknutIBR / GALocknutIBL / GALocknutEBR / GALocknutEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P093-29": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+  },
+  "P096-05": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpBody / GAPumpTie1 / GAPumpTie2 / GAPumpTie3 / GAPumpTie4. GA 2.0 oil service study. Housing includes the four cover studs. See cad/ga for sources and assumptions."
+  },
+  "P096-07": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpFlangeSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-08": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpDrive. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-09": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpIdler. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-11": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpPin / GAPumpLid. GA 2.0 oil service study. Lid includes the idler pin. See cad/ga for sources and assumptions."
+  },
+  "P096-17": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpSleeve. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-10": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpRing. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-12": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpLock1 / GAPumpLock2 / GAPumpLock3 / GAPumpLock4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-14": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpNut1 / GAPumpNut2 / GAPumpNut3 / GAPumpNut4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P077-57": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpStud1 / GAPumpStud2 / GAPumpStud3 / GAPumpStud4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P078-03": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpWasher1 / GAPumpWasher2 / GAPumpWasher3 / GAPumpWasher4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P078-05": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAPumpMount1 / GAPumpMount2 / GAPumpMount3 / GAPumpMount4. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-18": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpRim / GASumpScreen / GASumpNeck. GA 2.0 oil service study. Three-piece study. Gauze is a continuous envelope. See cad/ga for sources and assumptions."
+  },
+  "P096-20": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpUpper / GASumpLower. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-19": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpLid. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-21": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-25": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpCap. GA 2.0 oil service study. M8 cap nut. No confirmed number for GA. See cad/ga for sources and assumptions."
+  },
+  "P080-15": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpDrain. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-16": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GASumpCrush. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-20": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempPlate. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempGasket. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P097-13": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempRing. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P097-07": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempProbe / GATempTerminal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-37": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempGuard. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-33": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempWasher1 / GATempWasher2. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P080-35": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GATempBolt1 / GATempBolt2. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-61": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilControlPlug. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-53": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilControlSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-40": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilControlSpring. GA 2.0 oil service study. B spring is provisional. Verify revision and rate. See cad/ga for sources and assumptions."
+  },
+  "P096-30": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilControlPiston. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-63": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilReliefPlug. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-55": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilReliefSeal. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-46": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilReliefSpring. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-33": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAOilReliefPiston. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-29": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterGasket. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P096-28": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterHead. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P078-47": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterStud1 / GAFilterStud2. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions."
+  },
+  "P078-58": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterLock1 / GAFilterLock2. GA 2.0 oil service study. Only two washers of the shared catalog quantity. See cad/ga for sources and assumptions."
+  },
+  "P078-60": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterNut1 / GAFilterNut2. GA 2.0 oil service study. Only two nuts of the shared catalog quantity. See cad/ga for sources and assumptions."
+  },
+  "P096-27": {
+    "state": "Study",
+    "path": "cad/ga/GA20.step",
+    "note": "GAFilterCan / GAFilterBase / GAFilterSeal. GA 2.0 oil service study. OC 28 replacement envelope. No media or bypass internals. See cad/ga for sources and assumptions."
+  },
+  "P102-03": {
+    "state": "Study",
+    "path": "cad/ga/Cooler.step",
+    "note": "CoolTube1 / CoolFin1 / CoolTube2 / CoolFin2 / CoolTube3 / CoolFin3 / CoolTube4 / CoolFin4 / CoolTube5 / CoolFin5 / CoolTube6 / CoolFin6 / CoolTube7 / CoolFin7 / CoolTube8 / CoolFin8 / CoolTube9 / CoolFoot / CoolBack / CoolWrap / CoolFoam1 / CoolFoam2. Uninstalled cooler study. Trial core envelope intersects C05 and R01. See cad/ga."
+  },
+  "P102-04": {
+    "state": "Study",
+    "path": "cad/ga/Cooler.step",
+    "note": "CoolSeal1 / CoolSeal2. Uninstalled cooler study. Trial core envelope intersects C05 and R01. See cad/ga."
+  },
+  "P104-16": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanHub. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-18": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanSeal. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-19": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanCenter. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-17": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanSpacer. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-43": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanPlate. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-09": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanWheel / GAFanPulley / GAFanRivet1 / GAFanRivet2 / GAFanRivet3 / GAFanRivet4. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed."
+  },
+  "P104-26": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanBolt1 / GAFanBolt2 / GAFanBolt3. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-33": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFanLock1 / GAFanLock2 / GAFanLock3. GA air cooling study. Geometry and installation unverified."
+  },
+  "P104-47": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAAirInlet / GAAirOutlet. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed."
+  },
+  "P105-05": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAAirLid. GA air cooling study. Geometry and installation unverified."
+  },
+  "P105-03": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAAirScrew1 / GAAirScrew2 / GAAirScrew3 / GAAirScrew4 / GAAirScrew5 / GAAirScrew6 / GAAirScrew7 / GAAirScrew8. GA air cooling study. Geometry and installation unverified."
+  },
+  "P105-01": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAAirLock1 / GAAirLock2 / GAAirLock3 / GAAirLock4 / GAAirLock5 / GAAirLock6 / GAAirLock7 / GAAirLock8. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-25": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapRod. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-23": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapGuide. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-22": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapBushL / GAFlapBushR. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-36": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapClipL / GAFlapClipR. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-34": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapNut. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-30": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapWasher. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-28": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAFlapBolt. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-05": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatBody. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-02": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatSupport. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-12": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatFix. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-16": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatWasher. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-43": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatUnion. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-47": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatWheel. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-48": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatBolt. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-50": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatSeal. GA air cooling study. Geometry and installation unverified."
+  },
+  "P111-42": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GAStatWire. GA air cooling study. Geometry and installation unverified."
+  },
+  "P107-06": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GATinR. GA air cooling study. Geometry and installation unverified."
+  },
+  "P107-28": {
+    "state": "Study",
+    "path": "cad/ga/Cooling.step",
+    "note": "GATinL. Early GA through GA0 016 000. Pressing and plug centers unverified."
+  },
+  "P132-19": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountBar. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBar. Alternative fit study in cad/ga/Datums.step. Body registration unverified. SupportBar. Updated detail in cad/ga/SupportDetails.step. Both support sets in cad/ga/PowerSupports.step. Image reference CAD."
+  },
+  "P297-53": {
+    "state": "Study",
+    "path": "cad/center.step",
+    "note": "MountWall. C05 lower firewall. See cad/ga/Carrier.step for the repair-panel pressing trial. RegWall. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC05 in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. PortRear in cad/ga/FrontCircuits.step adds trial fuel ports. Verify on a shell. Alternate in cad/ga/EngineServices.step. HeatWall. Image reference CAD. Trial openings for rear services. Do not drill from this layout."
+  },
+  "P132-06": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountRubberL / MountRubberR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegRubberL / RegRubberR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. SupportLowerL, SupportCoreL, SupportUpperL, SupportLowerR, SupportCoreR, SupportUpperR. Updated detail in cad/ga/SupportDetails.step. Both support sets in cad/ga/PowerSupports.step. Image reference CAD."
+  },
+  "P132-16": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountLowerL / MountLowerR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegLowerL / RegLowerR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-02": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountBracketL. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketL. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-14": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountSpringL / MountSpringR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegSpringL / RegSpringR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-12": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountUpperL / MountUpperR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegUpperL / RegUpperR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-09": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountCaseBolt1L / MountCaseBolt2L / MountCaseBolt1R / MountCaseBolt2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegCaseBolt1L / RegCaseBolt2L / RegCaseBolt1R / RegCaseBolt2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P294-27": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "MountSeatL. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores. RegSeatL. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-22": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountBaseL / MountBaseR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBaseL / RegBaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-36": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountPinL / MountPinR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegPinL / RegPinR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-40": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountRingL / MountRingR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegRingL / RegRingR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-48": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountNutL / MountNutR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegNutL / RegNutR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-51": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountFix1L / MountFix2L / MountFix1R / MountFix2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegFix1L / RegFix2L / RegFix1R / RegFix2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-57": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountPad1L / MountPad2L / MountPad1R / MountPad2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegPad1L / RegPad2L / RegPad1R / RegPad2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-59": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountLock1L / MountLock2L / MountLock1R / MountLock2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegLock1L / RegLock2L / RegLock1R / RegLock2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P132-04": {
+    "state": "Study",
+    "path": "cad/ga/Carrier.step",
+    "note": "MountBracketR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P294-30": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "MountSeatR. Carrier pocket study in cad/ga/Carrier.step uses 8.7 mm bores. Installed R09 has 7 mm bores. RegSeatR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P185-08": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangBaseL / HangBaseR. Upper stop plate with edge relief. Image reference study. Verify original dimensions and installation."
+  },
+  "P185-11": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangShellL / HangTubeL / HangRubberL / HangShellR / HangTubeR / HangRubberR. Rolled rim and mounting flange. Image reference study. Three components per bonded assembly. SupportHousingL, SupportInsertL, SupportSleeveL, SupportHousingR, SupportInsertR, SupportSleeveR. Updated detail in cad/ga/SupportDetails.step. Both support sets in cad/ga/PowerSupports.step. Image reference CAD."
+  },
+  "P185-12": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangCupL / HangCupR. Dished lower seat. Image reference study. Verify original dimensions and installation."
+  },
+  "P185-14": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangBoltL / HangBoltR. M12 x 1.5 x 125 through bolt. Image reference study. Item 38, alternate P185-16 not counted twice."
+  },
+  "P185-18": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangWasherL / HangWasherR. Washer under through bolt head. Image reference study. Verify original dimensions and installation."
+  },
+  "P185-19": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangNutL / HangNutR. M12 x 1.5 lock nut. Image reference study. Verify original dimensions and installation."
+  },
+  "P185-21": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangFrontScrewL / HangBackScrewL / HangFrontScrewR / HangBackScrewR. Front M8 x 20 flange screw. Image reference study. Verify original dimensions and installation."
+  },
+  "P185-23": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangFrontRingL / HangBackRingL / HangFrontRingR / HangBackRingR. Front 8.4 flange washer. Image reference study. Item 42, alternate P185-25 not counted twice."
+  },
+  "P185-27": {
+    "state": "Study",
+    "path": "cad/ga/Transmission.step",
+    "note": "HangFrontLockL / HangBackLockL / HangFrontLockR / HangBackLockR. Front Flange lock nut. Image reference study. Verify original dimensions and installation."
+  },
+  "P294-03": {
+    "state": "Study",
+    "path": "cad/chassis.step",
+    "note": "C06L Inner longitudinal L · PP352L / cabin section | R06L Rising box section L · 801-10/1 rear continuation / PP351 | R10L Engine sealing shelf L · RD PP319L shape, PET side precedence RegRailL. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06L / TubR06L in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06L in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR06L in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
+  },
+  "P294-11": {
+    "state": "Study",
+    "path": "cad/chassis.step",
+    "note": "C06R Inner longitudinal R · PP352R / cabin section | R06R Rising box section R · 801-10/1 rear continuation / PP351 | R10R Engine sealing shelf R · RD PP319R shape, PET side precedence RegRailR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. TubC06R / TubR06R in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. FitR06R in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR06R in cad/ga/Mounts.step for static comparison only. Factory gauge pending. Alternate in cad/ga/EngineServices.step. PumpShelf. Image reference CAD. Trial openings for rear services. Do not drill from this layout."
+  },
+  "P297-45": {
+    "state": "Study",
+    "path": "cad/chassis.step",
+    "note": "R01 Upper cabin back panel · 801-15/10 | U09 Rear window inner panel · 801-15/10, upper continuation | U10 Rear window seat and return · 801-15/10, folded aperture edge RegUpper. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+  },
+  "P291-03": {
+    "state": "Study",
+    "path": "cad/center.step",
+    "note": "C01 Front cabin pan · PP344 | C02 Rear cabin pan · PP345 TubC01 / TubC02 in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey."
+  },
+  "P291-16": {
+    "state": "Study",
+    "path": "cad/center.step",
+    "note": "C04 Seat crossmember · PP355 TubC04 in cad/ga/Tub.step. Alternative cabin geometry for the registered GA, pending a shell survey."
+  },
+  "P291-61": {
+    "state": "Study",
+    "path": "cad/center.step",
+    "note": "C12 Rear tunnel access lid · PET 801-05 rear C12 repositioned in cad/ga/CabinDrive.FCStd for the static cabin study. See cad/ga/tub-placement.json."
+  },
+  "P245-38": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutCoil Rear coil spring, one of pair, free length. PET 502-00. One spring from the pair. Free length 471 mm, 95 mm mean diameter, 9.6 mm wire, 11.5 turns with 10 active. End pitch and grinding estimated."
+  },
+  "P245-22": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutCup Lower spring seat, Boge. PET 502-00. Lower plate for the Boge study. Confirm section and drain holes."
+  },
+  "P245-41": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutHat Dished upper spring seat. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-34": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutStop Rear damper compression buffer. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-33": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutStopDisc Bump stop backing washer. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-43": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutSeatDisc Upper seat load washer. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-44": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutSleeve Flanged threaded sleeve M12 x 1.5. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-45": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutLower Lower articulated ring. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-46": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutUpper Upper articulated ring. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-48": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutTopDisc Dished top washer. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P245-50": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutNut Upper locking nut M12 x 1.5, thread envelope. PET 502-00. M12 x 1.5 envelope from Group 5. No confirmed four-cylinder service number."
+  },
+  "P245-53": {
+    "state": "Study",
+    "path": "cad/ga/Strut.step",
+    "note": "StrutCap Domed rear strut dust cap. PET 502-00. Right rear tower interface study. Measure the original before using this geometry."
+  },
+  "P314-03": {
+    "state": "Study",
+    "path": "cad/exterior.step",
+    "note": "E05 Front lid outer skin · 803-00/1, double crown and two headlamp cutouts | E06 Front lid inner perimeter · 803-00/1, estimated return depth and hinge holes FitE05 in cad/ga/Skins.step belongs to the provisional BodyFit study. HoodWeb HoodDoubler in cad/ga/HoodDetail.step are the revised inner pressing and upper lock reinforcement. Stamping depths unmeasured."
+  },
+  "P294-19": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "R07R Inner trailing-arm console R · PP318 form, mirror provisional | R08R Outer console mounting pad R · Body-side three-hole support, PET 501-00/2 interface FitR07R FitR08R in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR08R JigR07R in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
+  },
+  "P294-23": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "R07L Inner trailing-arm console L · PP318 form, mirror provisional | R08L Outer console mounting pad L · Body-side three-hole support, PET 501-00/2 interface FitR07L FitR08L in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR08L JigR07L in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
+  },
+  "P295-01": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "R12R Upper shock tower R · 801-10/15 tower and reinforcement study FitR12R in cad/ga/Returns.step belongs to the provisional BodyFit study."
+  },
+  "P294-61": {
+    "state": "Study",
+    "path": "cad/rear.step",
+    "note": "R12L Upper shock tower L · 801-10/15 tower and reinforcement study FitR12L in cad/ga/Returns.step belongs to the provisional BodyFit study."
+  },
+  "P298-08": {
+    "state": "Study",
+    "path": "cad/chassis.step",
+    "note": "R13R Luggage side wall and gutter R · 801-15/13, aft return | R14R Engine bay side closing panel R · PP331 region / 801-15/13 | U14R Rear wheelhouse crown and arch lip R · 801-15/13, estimated wheel envelope | U15R Rear inner arch cheek and tie flanges R · 801-15/13, forward ports and aft return | U16R Sail base closing return R · 801-15/13, estimated wheelhouse to sail joint FitR13R FitR14R in cad/ga/Returns.step belongs to the provisional BodyFit study. FitU14R FitU15R in cad/ga/Arches.step belongs to the provisional BodyFit study."
+  },
+  "P297-60": {
+    "state": "Study",
+    "path": "cad/chassis.step",
+    "note": "R13L Luggage side wall and gutter L · 801-15/13, aft return | R14L Engine bay side closing panel L · PP331 region / 801-15/13 | U14L Rear wheelhouse crown and arch lip L · 801-15/13, estimated wheel envelope | U15L Rear inner arch cheek and tie flanges L · 801-15/13, forward ports and aft return | U16L Sail base closing return L · 801-15/13, estimated wheelhouse to sail joint FitR13L FitR14L in cad/ga/Returns.step belongs to the provisional BodyFit study. FitU14L FitU15L in cad/ga/Arches.step belongs to the provisional BodyFit study."
+  },
+  "P324-08": {
+    "state": "Study",
+    "path": "cad/exterior.step",
+    "note": "E03R Door skin with folded hems R · 804-00/1, skin region | E04R Pierced inner door pressing R · 804-00/1, five service openings and R08 winder pressing See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers."
+  },
+  "P242-08": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamBoltR1 CamBoltR2 CamBoltR3 CamBoltL1 CamBoltL2 CamBoltL3 Six M10 x 55 bolts. The partial thread and hex head follow a DIN 931 comparator. Bench layout only."
+  },
+  "P242-10": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamLockR1 CamLockR2 CamLockR3 CamLockL1 CamLockL2 CamLockL3 Six M10 lock washers. Free split form follows the replacement kit. Bench layout only."
+  },
+  "P242-12": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamPlugR1 CamPlugR2 CamPlugR3 CamPlugL1 CamPlugL2 CamPlugL3 Six stopper plugs. Underside and retention lip inferred. Bench layout only."
+  },
+  "P242-21": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamShim2 2 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only."
+  },
+  "P242-23": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamShim3 3 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout. JigShimR JigShimL in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
+  },
+  "P242-25": {
+    "state": "Study",
+    "path": "cad/ga/ShimKit.step",
+    "note": "CamShim4 4 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only."
+  },
+  "P242-02": {
+    "state": "Study",
+    "path": "cad/ga/TrailingArms.FCStd",
+    "note": "WESeatL TATubeL TAShaftL TAEndInL TABushInL TAEndOutL TABushOutL TAInnerL TAOuterL TAThroatL TAPassageL TAEyeL TABraceL TAStay1L TAStay2L TAStay3L Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md."
+  },
+  "P242-05": {
+    "state": "Study",
+    "path": "cad/ga/TrailingArms.FCStd",
+    "note": "WESeatR TATubeR TAShaftR TAEndInR TABushInR TAEndOutR TABushOutR TAInnerR TAOuterR TAThroatR TAPassageR TAEyeR TABraceR TAStay1R TAStay2R TAStay3R Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md."
+  },
+  "P242-31": {
+    "state": "Study",
+    "path": "cad/ga/WheelEnds.step",
+    "note": "WEPlateL WEPlateR Drawn rear bearing retainers. Image-scaled aperture and four-hole pattern. Static image reference only."
+  },
+  "P242-34": {
+    "state": "Study",
+    "path": "cad/ga/WheelEnds.step",
+    "note": "WEFix1L WEFix1R WEFix2L WEFix2R WEFix3L WEFix3R WEFix4L WEFix4R M8 x 15 retainer screws with 1.25 pitch. Suffix selection provisional. Static image reference only."
+  },
+  "P242-38": {
+    "state": "Study",
+    "path": "cad/ga/WheelEnds.step",
+    "note": "WERing1L WERing1R WERing2L WERing2R WERing3L WERing3R WERing4L WERing4R B8 split lock rings in nominal compressed position. Section and suffix provisional. Static image reference only."
+  },
+  "P242-13": {
+    "state": "Study",
+    "path": "cad/ga/Arms.step",
+    "note": "TALinkL Outer pivot carrier with three slots. Shim-based pattern hypothesis. Does not register with the trial chassis."
+  },
+  "P242-14": {
+    "state": "Study",
+    "path": "cad/ga/Arms.step",
+    "note": "TALinkR Outer pivot carrier with three slots. Shim-based pattern hypothesis. Does not register with the trial chassis."
+  },
+  "P242-15": {
+    "state": "Study",
+    "path": "cad/ga/Arms.step",
+    "note": "TAPlateL Stepped pressure plate with three holes. Shim-based pattern hypothesis. Does not register with the trial chassis."
+  },
+  "P242-16": {
+    "state": "Study",
+    "path": "cad/ga/Arms.step",
+    "note": "TAPlateR Stepped pressure plate with three holes. Shim-based pattern hypothesis. Does not register with the trial chassis."
+  },
+  "P245-54": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "ShockPinR ShockPinL Lower shock pin with ball, photo-based service version. Also listed at P246-03. Plain head unresolved."
+  },
+  "P246-03": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "ShockPinR ShockPinL Same two pins as P245-54 at stabilizer callout 23. Shared reference only, no additional quantity. SwayPinR SwayPinL reuse these parts in cad/ga/SwayComparison.FCStd."
+  },
+  "P245-55": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "ShockFlatR ShockFlatL Lower shock washer. PET silhouette, dimensions estimated."
+  },
+  "P245-56": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "ShockLockR ShockLockL B18 lock ring, free state. DIN 127 B comparison."
+  },
+  "P245-58": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "ShockNutR ShockNutL M18 x 1.5 shock nut with modeled thread. DIN 934 comparison."
+  },
+  "P242-17": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "PivotNut1R PivotRing1R PivotNut2R PivotRing2R PivotNut1L PivotRing1L PivotNut2L PivotRing2L Four M14 x 1.5 pivot nuts with insert studies. Lock construction and stud engagement unverified."
+  },
+  "P242-19": {
+    "state": "Study",
+    "path": "cad/ga/RearHardware.step",
+    "note": "PivotFlatR PivotFlatL A15 pivot washers. Outside diameter, thickness and position need checking."
+  },
+  "P245-60": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayBar Optional 16 mm stabilizer with integral ball ends. Photo-based plan and trial bend radii."
+  },
+  "P245-62": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayLinkR SwayLinkL Drop links with flared weld lands and eye rings. Verify spacing. GRV is an alternate finish."
+  },
+  "P246-02": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayTopR SwayFootR SwayTopL SwayFootL Four articulated bushings. Captive lips with an estimated spherical pocket."
+  },
+  "P246-04": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayBlockR SwayBlockL Split rubber supports for the 16 mm bar. Section inferred from photos."
+  },
+  "P246-06": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayBowR SwayBowL Pressed two-hole straps. Check pitch and arch profile."
+  },
+  "P246-09": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayBolt1R SwayBolt2R SwayBolt1L SwayBolt2L M8 x 16 support bolts. Only one catalog suffix represented."
+  },
+  "P246-13": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayLock1R SwayLock2R SwayLock1L SwayLock2L B8 split rings in a compressed comparison state."
+  },
+  "P246-15": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayBaseR SwayBaseL Stepped mounts through 1974. Captive nut and flange geometry based on a repair kit."
+  },
+  "P246-17": {
+    "state": "Study",
+    "path": "cad/ga/RearSway.step",
+    "note": "SwayPatchR SwayPatchL Early reinforcement plates with five openings. Verify hand and floor interface."
+  },
+  "P297-07": {
+    "state": "Study",
+    "path": "cad/front.step",
+    "note": "F03 Front closing panel. TroughNose in cad/ga/Gutter.step studies the upper return in the revised body frame. NosePanel and NoseSeat in cad/ga/NosePanel.step study the 1972–74 pressing and three-point lock support. Legacy floor and pocket interfaces remain unresolved. See cad/ga/LampMount.step for LiftNose. Alternate upper ends for lamp travel."
+  },
+  "P245-12": {
+    "state": "Study",
+    "path": "cad/ga/Boge.step",
+    "note": "BogeTubeR BogeTubeL BogeEyeR BogeEyeL BogeBushR BogeBushL BogeSleeveR BogeSleeveL BogeGuideR BogeGuideL BogeWiperR BogeWiperL BogeRodR BogeRodL. Boge pair, exterior studies only. Lower eye exceeds trial pin stack. No travel inference."
+  },
+  "P245-31": {
+    "state": "Study",
+    "path": "cad/ga/Boge.step",
+    "note": "BogeCapR BogeCapL. Stepped caps under the buffer washers. Profile estimated from 502-00."
+  },
+  "P314-10": {
+    "state": "Study",
+    "path": "cad/ga/Gutter.step",
+    "note": "SealNose SealBucketR SealBucketL SealStepR SealStepL SealSideR SealSideL SealCowl. One front sealing frame, eight runs. Lip and molded corner dimensions unmeasured."
+  },
+  "P314-14": {
+    "state": "Study",
+    "path": "cad/ga/Gutter.step",
+    "note": "TankDivider. Front tank divider strip with a flange grip. Confirm profile and suffix."
+  },
+  "P314-05": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HingeArmR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car. TraceArmR in cad/ga/HingeTrace.step revises the throat from two views. See the cowl comparison before use."
+  },
+  "P314-07": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HingeBaseR. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car."
+  },
+  "P314-08": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HingePinR HingePinL. Shoulder bolts with plain thread envelopes. Trial pivot only."
+  },
+  "P314-04": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HingeArmL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car. TraceArmL in cad/ga/HingeTrace.step revises the throat from two views. See the cowl comparison before use."
+  },
+  "P314-06": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HingeBaseL. Front lid hinge from PET and used hinge photos. Check bolt spacing and pivot on the car."
+  },
+  "P314-20": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HoodCatch HoodCrosspin HoodPawl HoodRivet HoodCoil. Upper lock with pivoted safety lever, coil and crossbar. Lower lock and engagement unverified."
+  },
+  "P314-22": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HoodScrewR HoodScrewL. M6 x 15 upper lock screws. Plain thread envelopes."
+  },
+  "P314-34": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HoodFlatR HoodFlatL. B6.4 upper lock washers. Thickness estimated."
+  },
+  "P314-28": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "HoodLockR HoodLockL. B6 split rings shown clamped. Confirm variant."
+  },
+  "P297-30": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "BucketDrainInnerR BucketDrainInnerL. Headlamp drain in the original F07 frame. Verify suffix, tube section and length. See cad/ga/FrontBay.step for BayDrainInnerL BayDrainInnerR relocated for the revised wells."
+  },
+  "P297-33": {
+    "path": "cad/ga/HoodDetail.step",
+    "state": "Study",
+    "note": "BucketDrainOuterR BucketDrainOuterL. Headlamp drain in the original F07 frame. Verify suffix, tube section and length. See cad/ga/FrontBay.step for BayDrainOuterL BayDrainOuterR relocated for the revised wells."
+  },
+  "P298-50": {
+    "path": "cad/ga/Release.step",
+    "state": "Study",
+    "note": "ReleaseTube. Same guide as P315-08. One physical tube shared between diagrams."
+  },
+  "P314-09": {
+    "path": "cad/ga/Release.step",
+    "state": "Study",
+    "note": "AssistCoilR AssistCoilL. Pair of late front hood springs. Hook shape, turns, wire and preload unmeasured."
+  },
+  "P314-36": {
+    "path": "cad/ga/Release.step",
+    "state": "Study",
+    "note": "ReleaseCase ReleaseFork ReleaseLever ReleasePivot1 ReleasePivot2 ReleaseBridge ReleaseClamp ReleaseForkSpring ReleaseLeverSpring. Lower front lid lock subassembly. Image-derived pivot and slot layout. No verified engagement or body mounting."
+  },
+  "P315-07": {
+    "path": "cad/ga/Release.step",
+    "state": "Study",
+    "note": "ReleaseWire. Pull wire at the latch clamp. Dashboard end and overall length unverified. See cad/ga/FrontBay.step for BayWire alternate pull wire around the lamp well."
+  },
+  "P315-08": {
+    "path": "cad/ga/Release.step",
+    "state": "Study",
+    "note": "ReleaseTube. Guide tube on the LHD routing trial. Also listed under P298-50. See cad/ga/FrontBay.step for BayTube alternate left guide bend around the lamp well."
+  },
+  "P298-61": {
+    "state": "Study",
+    "path": "cad/ga/NosePanel.step",
+    "note": "NoseCap1 NoseCap2 NoseCap3 NoseCap4 NoseCap5 NoseCap6 NoseCap7 NoseCap8 NoseCap9. Nine recessed front panel plugs. Hole size and rubber fit unmeasured."
+  },
+  "P314-40": {
+    "state": "Study",
+    "path": "cad/ga/NosePanel.step",
+    "note": "NoseBoltL NoseBoltR NoseBoltFoot. Three M6 x 12 socket-drive latch screws. Alternative to P314-38. Thread envelopes only."
+  },
+  "P314-42": {
+    "state": "Study",
+    "path": "cad/ga/NosePanel.step",
+    "note": "NoseRingL NoseRingR NoseRingFoot. A6 split rings at the three lower lock screws, compressed study."
+  },
+  "P314-46": {
+    "state": "Study",
+    "path": "cad/ga/NosePanel.step",
+    "note": "NoseFlatL NoseFlatR NoseFlatFoot. Plain washers at the lower latch slots, 6.4 mm bore."
+  },
+  "P292-20": {
+    "state": "Study",
+    "path": "cad/ga/FrontBay.step",
+    "note": "BayBraceL US front cross panel reinforcement. Curved lip and three pierced ribs from 1974 photos. Verify section and weld lands."
+  },
+  "P292-24": {
+    "state": "Study",
+    "path": "cad/ga/FrontBay.step",
+    "note": "BayBraceR US front cross panel reinforcement. Curved lip and three pierced ribs from 1974 photos. Verify section and weld lands."
+  },
+  "P444-16": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL03L. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P444-18": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL03R. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P444-34": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftOuterPinR LiftOuterPinL LiftOuterBushR LiftOuterBushL. Two-hole pivot and bushing. Late catalog number absent."
+  },
+  "P444-38": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftInnerPinR LiftInnerPinL LiftInnerBushR LiftInnerBushL. Three-hole pivot and bushing. Late catalog number absent."
+  },
+  "P444-40": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftOuterPlateR LiftOuterPlateL. Outer backing plate, PET 905-00/8. Verify pitch."
+  },
+  "P444-42": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftInnerPlateR LiftInnerPlateL. Inner backing plate, PET 905-00/9. Verify pitch."
+  },
+  "P444-44": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftInnerScrew1R LiftInnerScrew1L LiftInnerScrew2R LiftInnerScrew2L LiftInnerScrew3R LiftInnerScrew3L LiftOuterScrew1R LiftOuterScrew1L LiftOuterScrew2R LiftOuterScrew2L. Trial 905-00/10 M6 x 10 set. Confirm suffix against alternate P444-46."
+  },
+  "P444-48": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftInnerWasher1R LiftInnerWasher1L LiftInnerWasher2R LiftInnerWasher2L LiftInnerWasher3R LiftInnerWasher3L LiftOuterWasher1R LiftOuterWasher1L LiftOuterWasher2R LiftOuterWasher2L. J6.4 toothed washers. Tooth form estimated."
+  },
+  "P444-58": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL01R LiftL01L. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P445-13": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL02R LiftL02L. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P445-19": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL04L. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P445-20": {
+    "state": "Study",
+    "path": "cad/ga/LampMount.step",
+    "note": "LiftL04R. Revised sealed beam assembly. Trial carrier and pivot coordinates."
+  },
+  "P291-13": {
+    "state": "Study",
+    "path": "cad/ga/SpareFit.step",
+    "note": "StowEye. Two-bore towing eye under the revised pan. No load validation."
+  },
+  "P292-07": {
+    "state": "Study",
+    "path": "cad/ga/SpareFit.step",
+    "note": "StowSaddle. Saddle on the pan underside. Verify welds, shape and station."
+  },
+  "P148-02": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelCell. Pressed steel tank with steering recess and pinch seam. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-07": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelBufferR. Slotted side buffer R. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-05": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelBufferL. Slotted side buffer L. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-27": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelTension. M6 x 12 strap screw. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-21": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelNut. M6 strap nut. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-15": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelLock1, FuelLock2. B6 split ring. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-13": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelBridge. Strap bridge over tank joint. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-09": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelBand. Centre restraining strap and end tabs. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-57": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelFlangeSeal. Eight-hole filler neck gasket. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-26": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelStayLock. Expansion tank B6 split ring. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-20": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelStayBolt. Expansion tank M6 x 16 screw. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-60": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelExpansion. Expansion reservoir and recessed filler neck. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-17": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelFillerWasher1, FuelFillerWasher2, FuelFillerWasher3, FuelFillerWasher4, FuelFillerWasher5, FuelFillerWasher6, FuelFillerWasher7, FuelFillerWasher8. Filler 5.3 washer. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-12": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelFillerFix1, FuelFillerFix2, FuelFillerFix3, FuelFillerFix4, FuelFillerFix5, FuelFillerFix6, FuelFillerFix7, FuelFillerFix8. Filler M5 x 15 screw. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-09": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelCapSeal. Fuel cap sealing ring. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P149-04": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelCap. Fluted fuel cap. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P421-12": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelSenderSeal. Five-hole sender seal. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P421-10": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelSender. Tubular fuel level sender. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P421-13": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelSenderWasher1, FuelSenderWasher2, FuelSenderWasher3, FuelSenderWasher4, FuelSenderWasher5. Sender 5.3 washer. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P421-15": {
+    "state": "Study",
+    "path": "cad/ga/FuelTank.step",
+    "note": "FuelSenderFix1, FuelSenderFix2, FuelSenderFix3, FuelSenderFix4, FuelSenderFix5. Sender M5 x 12 screw. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-10": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirSeal. Late inlet perimeter seal. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-12": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirScreen. Removable slotted intake grille. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-06": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirBox. Tapered inlet trough with paired drain stubs (one box shown, catalog quantity 6 unresolved). US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-07": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirClip1, AirClip2, AirClip3, AirClip4, AirClip5, AirClip6. Trough spring clip. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-31": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirRing. Fan inlet sealing ring. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-26": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirScroll. Twin outlet centrifugal fan housing (see P376-37 for the motor and wheel). US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P376-37": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "AirWheel, AirMotor. Motor and fan wheel. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-44": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeSeatL, WipeSeatR. Lower spindle grommet. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-42": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeLowerL, WipeUpperL, WipeLowerR, WipeUpperR. Upper and lower spindle flange washers. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-45": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeGrommetL, WipeGrommetR. Upper spindle grommet. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-46": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeNutL, WipeNutR. Spindle clamping nut. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-47": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeCapL, WipeCapR. Spindle weather cap. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-10": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeLeverL, WipeLeverR, WipeFrame, WipeCrank, WipeRod, WipeTie. Wiper drive subassembly. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-09": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WipeMotor. Wiper motor and reduction gear. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P440-02": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "WashTank, WashCap. Pressure bottle and cap. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-42": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeFeedSeal. Feed seal. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-36": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeFeedTube. Feed tube. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-45": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeFeedUnion. Feed union. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-48": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeReturnSeal. Return seal. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-33": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeReturnTube. Return tube. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-49": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeReturnUnion. Return union. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P148-39": {
+    "state": "Study",
+    "path": "cad/ga/CowlServices.step",
+    "note": "PipeStrainer. Feed strainer and seating sleeve. US 1974 photo and catalog study. Verify dimensions and fit on the car."
+  },
+  "P435-18": {
+    "state": "Study",
+    "path": "cad/ga/WiperSweep.step",
+    "note": "SweepHeadL, SweepArmL. Driver arm and pivot head. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P435-48": {
+    "state": "Study",
+    "path": "cad/ga/WiperSweep.step",
+    "note": "SweepLockL, SweepLockR. Split washers. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P436-03": {
+    "state": "Study",
+    "path": "cad/ga/WiperSweep.step",
+    "note": "SweepNutL, SweepNutR. Cap nuts. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P435-40": {
+    "state": "Study",
+    "path": "cad/ga/WiperSweep.step",
+    "note": "SweepLipL, SweepBridgeL, SweepLipR, SweepBridgeR. Two 350 mm blade assemblies. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P435-29": {
+    "state": "Study",
+    "path": "cad/ga/WiperSweep.step",
+    "note": "SweepHeadR, SweepArmR. Passenger arm and pivot head. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-58": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "FlapCaseL, FlapVaneL, FlapLeverL, FlapTabL. Left control box with flap and cable bracket. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-57": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "FlapDuctL, FlapDuctR. Blower to control box ducts. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-59": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "FlapCaseR, FlapVaneR, FlapLeverR, FlapTabR. Right control box with flap and cable bracket. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-20": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "RainShort. 75 mm cut length (P376-19). US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-22": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "RainTee. Three-way drain junction. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-21": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "RainCross. Right drain and cross hose. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P376-25": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "RainTail. 400 mm cut length (P376-24). US 1974 image and catalog study. Confirm dimensions and fit on the car. Left drop toward the steering recess. Exit unverified."
+  },
+  "P440-19": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetValve. Late three-way valve, external housing and drillings only. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-14": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetTipL, JetTipR. Black nozzles from 47429 02454. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-28": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetBranchL, JetBranchR, JetSwitch, JetSupply. Delivery and return branches up to the column. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-29": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetUnion. Bottle outlet ferrule. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-23": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetAir. Pressure cap line. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P440-25": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "JetSpare. Pressure hose toward spare wheel. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P152-04": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "LoopFeed. 390 mm feed cut from 9 x 15 stock (P152-02). US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P152-15": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "TunnelFeed. Feed pipe through center tunnel. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P152-10": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "LoopReturn. 440 mm return cut from 7 x 12 stock (P152-06). US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P152-24": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "TunnelReturn. Return pipe through center tunnel. US 1974 image and catalog study. Confirm dimensions and fit on the car."
+  },
+  "P153-61": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "SleeveReturn. Photo-based rear firewall sleeve for 8 mm return. GA trial only. Verify hole, barrel, flange and application."
+  },
+  "P153-62": {
+    "state": "Study",
+    "path": "cad/ga/FrontCircuits.step",
+    "note": "SleeveFeed. Photo-based rear firewall sleeve for 10 mm feed. GA trial only. Verify hole, barrel, flange and application."
+  },
+  "P274-63": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkRing. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-53": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkKnuckle. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-56": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkPin. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-54": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkBushL, LinkBushR. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-58": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkRod. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-61": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkCup. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-59": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkHead. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P274-60": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "LinkScrewFront, LinkScrewRear. Image reference CAD. Static side shift trial. Check bends, guide and joint centres on a late car."
+  },
+  "P153-13": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpCan, PumpPortS, PumpPortD, PumpPortR, PumpHead, PumpPlug. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P154-32": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpBand1, PumpBand2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P154-37": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpBuffer1, PumpBuffer2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P154-38": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpNut1, PumpNut2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P154-58": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpTopNut1, PumpTopNut2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P154-52": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "PumpLock1, PumpLock2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+  },
+  "P278-49": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatBase, HeatLever. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length."
+  },
+  "P278-56": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatGrip. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length."
+  },
+  "P168-61": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatDuctL. Image reference CAD. Check neck axes, flap travel and connections to the body."
+  },
+  "P167-50": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatBoxL, HeatCapL, HeatVaneL. Image reference CAD. Check neck axes, flap travel and connections to the body."
+  },
+  "P279-30": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatPinL, HeatPinR. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length."
+  },
+  "P279-29": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatSealL, HeatSealR. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length."
+  },
+  "P279-21": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatWireL, HeatWireR. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length."
+  },
+  "P169-07": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatDuctR. Image reference CAD. Check neck axes, flap travel and connections to the body."
+  },
+  "P167-51": {
+    "state": "Study",
+    "path": "cad/ga/EngineServices.step",
+    "note": "HeatBoxR, HeatCapR, HeatVaneR. Image reference CAD. Check neck axes, flap travel and connections to the body."
+  },
+  "P167-20": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger."
+  },
+  "P168-08": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "HXSealAL, HXSealBL, HXSealAR, HXSealBR. Image reference CAD. Sealing rings fitted to the CAD head counterbores. Verify production dimensions."
+  },
+  "P162-47": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "HXGasketL, HXGasketR. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+  },
+  "P167-43": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "HXElbowL, HXElbowR. Image reference CAD. Trial outlet covers to control boxes. Check elbow position and flange fit."
+  },
+  "P167-30": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger."
+  },
+  "P161-29": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "SilencerFlangeL, SilencerPortL1, SilencerPortL2, SilencerFlangeR, SilencerPortR1, SilencerPortR2, SilencerCan, SilencerLip, SilencerBend. Image reference CAD. GA transverse exterior and inlet tubes. No internal baffles or hanger."
+  },
+  "P161-42": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "JointStudL1, JointStudL2, JointStudL3, JointStudR1, JointStudR2, JointStudR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+  },
+  "P161-13": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "JointWasherL1, JointWasherL2, JointWasherL3, JointWasherR1, JointWasherR2, JointWasherR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+  },
+  "P161-15": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "JointNutL1, JointNutL2, JointNutL3, JointNutR1, JointNutR2, JointNutR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+  },
+  "P161-41": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "SilencerTip. Image reference CAD. Trial tip based on 48 mm Dansk outlet. Verify accessory fit."
+  },
+  "P152-50": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearBowl, FuelRearCap, FuelRearCrimp. Image reference CAD. MAHLE KL 11 replacement envelope. Original PET casing differs. Filter media omitted."
+  },
+  "P152-57": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearSuction. Image reference CAD. PET hose cut length in the installed trial. Verify connections."
+  },
+  "P152-47": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearIntake. Image reference CAD. Trial moulded inlet route from 10 mm tunnel line. Verify hose profile."
+  },
+  "P152-61": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearTee. Image reference CAD. Return tee with open ends for future engine and return pipes."
+  },
+  "P153-06": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearBypass. Image reference CAD. PET hose cut length in the installed trial. Verify connections."
+  },
+  "P152-38": {
+    "state": "Study",
+    "path": "cad/ga/GAExhaust.step",
+    "note": "FuelRearDelivery. Image reference CAD. PET hose cut length in the installed trial. Verify connections."
   }
 }

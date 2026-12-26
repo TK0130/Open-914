@@ -23,11 +23,10 @@ def compact(path):
     out=token.sub(lookup,slim)
     assert out.count(b" = PRODUCT(")==raw.count(b" = PRODUCT(")
     print('Shared',len(aliases),'identical STEP definitions.',len(raw),'to',len(out),'bytes',flush=True)
-    assert len(out)<104857600,'Check GitHub file size before publishing'
     path.write_bytes(out)
 if __name__=='__main__':
-    from shutil import copyfile
+    import gzip
     folder=Path(__file__).resolve().parent
     dest=folder.parents[1]/'build'/'compact-test.step'
-    copyfile(folder/'Open914.step',dest)
+    dest.write_bytes(gzip.decompress((folder/'Open914.step.gz').read_bytes()))
     compact(dest)

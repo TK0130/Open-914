@@ -45,7 +45,7 @@ def point(x,t,low):
     if t<0:return [x,c+(c-e)*t,h+(z-h)*t*t]
     a=h-(h-low)*t*t
     return [x,flank(x,a),a]
-def quarter():
+def quarter(remap=None,tail_dx=0):
     p=Panel('E02R')
     a,n=arc_path(REAR,3)
     # Seat the two ends on the sill and the raised rear skirt, preserving the photo trace.
@@ -101,18 +101,19 @@ def quarter():
         end[-1 if i==0 else 0]=band[i]
         end=tangent_end(end,us,v,i==0,lambda t:field.normal(0 if i==0 else 1,t))
         p.add(end,u=us,v=v,back=reverse(end,v),tag='door relief' if i==0 else 'tail')
+    if remap:remap(p)
     q=p.make()
     print('quarter skin',q.Volume,flush=True)
     # Rounded wraparound lamp opening and the oblique cut below the bumper corner.
-    aperture=profile([V(x,694,z) for x,z in [(2670,477),(2790,477),(2790,592),(2670,592)]],
+    aperture=profile([V(x+tail_dx,694,z) for x,z in [(2670,477),(2790,477),(2790,592),(2670,592)]],
                      [9,0,0,9],190*Y)
     q=check(q.cut(aperture),'tail lamp')
-    trim=profile([V(x,680,z) for x,z in [(2598,120),(2754,461),(2810,461),(2810,120)]],
+    trim=profile([V(x+tail_dx,680,z) for x,z in [(2598,120),(2754,461),(2810,461),(2810,120)]],
                  [0,12,0,0],220*Y)
     return check(q.cut(trim),'bumper end')
 
 # A common tensor product surface defines the lid and the inner pressing.
-def lidblank(xs,lo,hi,inset=0):
+def lidblank(xs,lo,hi,inset=0,remap=None):
     grid=[]
     for x in xs:
         w,z,crown=deck(x)
@@ -126,10 +127,11 @@ def lidblank(xs,lo,hi,inset=0):
     back=a.copy()
     back[:,:,2]-=depth[:,None]
     p.add(a,u=xs,back=back)
+    if remap:remap(p)
     return p.make()
-def lid():
+def lid(remap=None):
     xs=np.array([x0,1950,2010,2110,2220,2320,2440,2560,2630,2668,2710,2735,2748,2754])
-    skin=lidblank(xs,0,1)
+    skin=lidblank(xs,0,1,remap=remap)
     return skin
 def frame():
     # Open hat-section perimeter and diagonals. The punch clears the grip and hinge lands.

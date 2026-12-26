@@ -1,0 +1,1032 @@
+# 1974 US 914-4  |  GA 2.0 engine
+
+[Open engine in 3D](https://tk0130.github.io/Open-914/#engine) · [Crank angle](https://tk0130.github.io/Open-914/#crank) · [Installed powertrain](https://tk0130.github.io/Open-914/#powertrain) · [FreeCAD](GA20.FCStd) · [STEP](GA20.step) · [365 occurrences](parts.json)
+
+**Image reference CAD.** This is a partial Type 4 engine for visual review. Its casting shapes, deck stack, port geometry and installation coordinates need measurement on an identified GA engine. Do not take machining, compression, bearing, cooling or assembly specifications from these files.
+
+[![GA engine, crank group, case section and both faces of the cylinder head](review.png)](https://tk0130.github.io/Open-914/#engine)
+
+[Check rear wheel clearance and the spring stack](#rear-wheel-validation). [Review the cabin and mounted drivetrain](#cabin-registration) or [compare the previous mounting study](#mounting-datums).
+
+## Inspect the assembly
+
+| View | What to inspect |
+|---|---|
+| [Case halves](https://tk0130.github.io/Open-914/#gacase) | Separate the two halves to inspect the main bearing webs, lower cam tunnel, sump opening, breather tower and cylinder registers. |
+| [Crank and pistons](https://tk0130.github.io/Open-914/#crank) | Move **Crank** with **Explode** at zero. The adjacent car-forward throws reach outer dead centre together while the other pair is at inner dead centre. |
+| [Single cylinder](https://tk0130.github.io/Open-914/#piston) | Explode the forward right barrel to expose the three rings, relieved skirt, oil drillings, pin bosses, pin, bush, rod and bearing shells. |
+| [Right bank](https://tk0130.github.io/Open-914/#gabank) · [Bare head](https://tk0130.github.io/Open-914/#gahead) | Inspect the two registers, chambers, intake face, underside exhaust openings, pushrod holes, stud rows, cover lip, gasket and wire clip. |
+| [Clutch interface](https://tk0130.github.io/Open-914/#flywheel) | Check the starter rim, stepped flywheel, retaining plate, five bolts and pilot sleeve against the [previous drivetrain study](../drive/). |
+
+![Horizontal section through the four cylinder axes](section.svg)
+
+The [section](section.svg) comes from the closed wires cut at vehicle Z 216 mm through the saved FreeCAD solids. X increases toward the rear. Positive Y is the passenger side. F and A mean forward and aft in the car. Barrel suffixes A and B identify a local casting pattern rotated 180° on the other bank. They do not denote factory cylinder numbers.
+
+[![Right forward piston and barrel separated for inspection](piston.png)](https://tk0130.github.io/Open-914/#piston)
+
+## Valves and springs
+
+[Assembled right head](https://tk0130.github.io/Open-914/#valves) · [Cylinder side](https://tk0130.github.io/Open-914/#chambers) · [Intake](https://tk0130.github.io/Open-914/#intake) · [Exhaust](https://tk0130.github.io/Open-914/#exhaust) · [Keepers](https://tk0130.github.io/Open-914/#locks) · [14-piece STEP](ValvePair.step)
+
+[![Valve assembly and exploded parts](valves.png)](https://tk0130.github.io/Open-914/#valves)
+
+The engine contains four intake and four exhaust assemblies. Each has seven solids. Use **Explode** on a single valve to see its seat insert, guide, coil spring, retainer and two tapered keepers. The small STEP contains the two right forward assemblies in vehicle coordinates. The two sections below cut the right aft pair through the stem axes. [Measured model dimensions](valve-dimensions.json) are in mm.
+
+![Intake and exhaust valve sections through the actual solid models](valves.svg)
+
+| Feature | Evidence and application |
+|---|---|
+| Parts and applicability | Porsche USA [113-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) and [113-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=91) give the guide references, order of parts, four valves of each type, eight springs, eight concave retainers and sixteen keepers. Position 16 groups successive GA serial ranges. The 006 050 through 016 000 interval includes the 1974 study. |
+| 039 109 601 G intake | [Hoffmann Speedster](https://en.hoffmann-speedster.com/intake-valve-42mm-914-912e-2.0) lists 42 × 8 × 117. [AE V94551](https://www.kmotorshop.com/en/article-detail/view/62733/intake-valve-v94551-ae-039109601g-1424-032-3996) lists 41.9 × 8 × 116.8 with a 45° seat. The model uses the nominal dimensions. The [AA replacement photograph](https://aapistons.com/products/42mm-intake-valve-2-0l-porsche-914-912e) informs the margin, curved tulip and groove layout. |
+| 039 109 611 L exhaust | [Design911](https://www.design911.co.uk/p/exhaust-valve-porsche-914-20l_2/) gives 36 × 9 × 117 and 45°. The [SI replacement catalog](https://sivalves.com/wp-content/uploads/2024/04/SI-2024-Catalog-V1.pdf#page=49) documents a multi-groove 9 mm stem. The model represents the exterior only. |
+| Guides | [021 101 403 A replacement](https://www.coolairvw.co.uk/product/021101403a-8mm-inlet-valve-guide/) gives 12 OD and 58 length. [FVD 039 101 421](https://www.fvd.net/en/shop/valve-guide-outlet-039101421eq-039101421~p270395) lists a 55 mm envelope length. Exhaust body OD 13 is an estimate. The [later 039 101 403 image](https://sierramadrecollection.com/products/porsche-engine-valve-guide-914-912e-75-76-039-101-403) informs the lead and shoulder only. PET calls both selected rows first oversize. Confirm repair size, projection and guide fit separately. |
+| 021 109 623 E spring | [CSP replacement data](https://www.csp-shop.com/en/engine/valve-spring-109-623-021e-31828a.html) gives about 34.06 OD, 24.28 ID and a load reference at 39.6 height. The model uses that height for display. The wire section follows the diameter difference. The 5½ turns, end pitch and grind follow the approximate form in PET. No rate, fatigue, preload or coil-bind calculation. |
+| 021 109 641 B and 113 109 651 A | [CSP](https://www.csp-shop.com/en/engine/valve-spring-retainer-109-641-021b-24486a.html) gives a 24.1 mm pilot. The [JBugs keeper photo](https://www.jbugs.com/product/113109651A.html) shows the split and three ribs. Cone angle, rib radii and groove spacing are reconstructed. Keeper bores follow the two nominal stems. Verify the exhaust locks on an original 9 mm stem. |
+
+The [head photos](https://aapistons.com/products/aa-2-0l-porsche-914-912e-aircooled-cylinder-head-3-stud) guide the locations of the inboard intakes and outboard exhausts. Both heads now have stepped pockets, separate insert rings, guide drillings and four spring pads. The intake flange and passage centres moved toward the cylinder to retain a wall behind the spring seats. Valve axes remain parallel to the cylinder axes as a provisional simplification. The 45 and 39 mm insert ODs are estimates. Their catalog link identifies the parent head.
+
+The saved model leaves an intentional 0.113 mm separation at the 45° seat, 0.045 mm radial stem gap and 0.10 mm between keeper halves. These display gaps make the parts separable and do not specify service clearances. The **Crank** control only moves the lower assembly. Valve lift, cam timing, rocker geometry and piston clearance under lift are unverified. A useful next measurement is the valve axis relative to the head deck, with the stem tip, guide end and spring platform measured from the same datum.
+
+## Camshaft to rocker arms
+
+[Complete valve train](https://tk0130.github.io/Open-914/#timing) · [Camshaft](https://tk0130.github.io/Open-914/#camshaft) · [Gear pair](https://tk0130.github.io/Open-914/#camgears) · [Pushrods](https://tk0130.github.io/Open-914/#pushrods) · [Left rocker arms](https://tk0130.github.io/Open-914/#rockerarms) · [Installed rockers](https://tk0130.github.io/Open-914/#rockerfit) · [Valve drive STEP](ValveDrive.step)
+
+[![Valve train, cam, rocker assembly, tube and left head](timing.png)](https://tk0130.github.io/Open-914/#timing)
+
+The 126-piece STEP contains the 14 cam and gear components, 40 lifter and pushrod components and 72 rocker components. The browser adds the 56 existing valve parts for context. Choose [Single pushrod](https://tk0130.github.io/Open-914/#follower) and move **Explode** to see the two seal grooves and hollow rod.
+
+**Static inspection only.** All eight valves are shown closed. The four shared lobes are turned away from opposing followers to expose the base circles. This artificial pose has no corresponding crank angle. The viewer crank control excludes the cam and valves.
+
+![Oblique section through the right forward intake pushrod, lifter and rocker cup](pushrod.svg)
+
+The [axis check](axis_check.py) reads the spherical faces of both rod ends and both sockets from the reopened engine. It measures the tube relative to that axis and the adjuster face relative to the valve tip. [Results for all eight rods](rocker-dimensions.json) use mm. The 0.055 radial rocker gap, 0.13 ball radius difference and 0.15 cam gap are display allowances. The section follows the two ball centres and vehicle vertical, so it cuts the lifter at an angle.
+
+| Reference | How it was used |
+|---|---|
+| Porsche USA [crankshaft](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83), [head hardware and valve drive](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90), [bearing sets](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) | Plate 113-05 locates the paired arms, shaft, spring, washers, blocks, adjusters and tube seals. P092-30 is the pushrod in this plate despite the catalog wording. The cam wheel and five rivets share the cam assembly reference. Verify the actual gear grade and engine number. The six split shells use the 27.5 mm OD family. The bearing breakdown, arms and tubes retain unresolved numbers where applicable. |
+| [914 workshop manual, engine chapter](https://www.scribd.com/document/968307588/Porsche-914-Owners-Workshop-Manual) | The model uses 25.00 mm cam journals, 23.97 mm lifters and 19.96 mm shafts within the listed 24.99–25.00, 23.96–23.98 and 19.95–19.97 ranges. The adjuster positions represent 0.15 intake and 0.20 exhaust cold gaps. Thread envelopes omit the helical cut. |
+| [Hoffmann non-hydraulic rod](https://en.hoffmann-speedster.com/push-rod-type-4-except-hydraulic-tappet) and [VW Classic Parts 021 109 301 A](https://www.volkswagen-classic-parts.com/catalog/en_global/part/021109301A) | Listings differ at 270 and 271 mm. The study uses a nominal 270 mm envelope, 260 mm centre distance and estimated 5 mm ball radii. The axial drilling removes the extreme tips. Verify effective length between seat datums. |
+| [Febi 06594](https://www.simplycarparts.co.uk/products/6594), [mechanical lifter photo](https://www.coolairvw.co.uk/product/021109309g-type4-cam-follower-lifter-mechanical/) and [208 mm replacement tube](https://www.coolairvw.co.uk/product/021109335c-type4-pushrod-tube/) | 24 × 50 nominal lifter, flat foot, neck, lateral oil hole and deep cup. The stepped tube uses 21.3 and 25.1 groove root diameters based on catalog seal sizes. These replacement images do not establish GA part suffixes, seal squeeze or oil flow. |
+| [NOS inlet arm](https://www.coolairvw.co.uk/product/022109443-type4-rocker-arm-inlet/) and [Type 4 rocker set](https://germansupply.com/rocker-arm-set-type-4-engine-10mm-adjusters-early-style.html) | The relieved forging, pivot boss, offset socket and assembly order follow the photos. The 10 mm slotted adjuster and locknut follow the late pattern. Lever ratio, contact patch, pad widths, spacer preload and support locations need measurements on original parts. |
+| [Camshaft photograph](https://images.ca.khaos-cdn.net/2019%20Images/2019%20Website%20Images/021109021.jpg), [wheel photograph](https://www.aircooledlegend.com/cdn/shop/products/WC-00-273.jpg?v=1631182457&width=533) and [Schleicher replacement cams](https://www.ahnendorp.com/VW-Type-4---Porsche-914-engineparts-and-machining/Camshafts-and-Supplies/Schleicher-Camshafts-117/) | Four lobes and three journals. Counting repeating rim features in the wheel image suggests 56 teeth. The 28-tooth pinion follows the 2 to 1 speed ratio. Opposite-hand ruled flanks approximate the appearance only. The tangent lobes use a trial 7.5 mm rise informed by aftermarket examples. Tooth mesh, helix, backlash, ramp shape, lift law and phase need original drawings or measurements. |
+
+**Changes to the castings.** The study places the cam axis 98 mm below the crank and adds a gear recess. Each angled tube passage follows a separate rod from its shared lobe station to its bank's staggered rocker socket. The lower exhaust passages and pads move between the tubes. Raised shaft supports, local gasket reliefs and 16 mm deeper covers with matching bails provide room for the arms. These changes solve fit in this model. Please verify the cam centre distance, head port positions, cover depth and gasket profile on an original GA before designing mating parts.
+
+## Oil service components
+
+[Case underside](https://tk0130.github.io/Open-914/#oilfit) · [Oil service set](https://tk0130.github.io/Open-914/#oil) · [Pump](https://tk0130.github.io/Open-914/#oilpump) · [Gears](https://tk0130.github.io/Open-914/#pumppair) · [Filter](https://tk0130.github.io/Open-914/#oilfilter) · [Strainer](https://tk0130.github.io/Open-914/#strainer) · [Sender](https://tk0130.github.io/Open-914/#sender) · [Pressure valves](https://tk0130.github.io/Open-914/#pressure) · [71-piece STEP](Lubrication.step)
+
+[![Oil pump, filter, sump and pressure control components](oil.png)](https://tk0130.github.io/Open-914/#oilfit)
+
+The oil service set adds 71 installed solids across 40 catalog rows. Positions, fastener seats, threads, cover depths, sump pads and bores are reconstructed. Several pieces share a parent number. The model omits the pickup tube and its retaining hardware, internal galleries, filter media and bypass valve. The sender wire, cable clips and oil pressure switch remain open. **The model does not establish a functioning oil circuit, service clearances or sealing pressure.**
+
+| Reference | Application and uncertainty |
+|---|---|
+| Porsche US catalog [111-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=76) and [114-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=95) | Pump, filter, valve and strainer order. Four M8 × 32 mounting studs, four internal M6 nuts, two M8 × 35 filter studs and two M6 × 10 cover screws. The 1.8/2.0 M8 strainer cap entry P096-25 has no confirmed number. The catalog's numbered 1.7 cap does not establish the GA number. |
+| [Original Type 4 pump teardown](https://www.thesamba.com/vw/forum/viewtopic.php?t=699156), [casting](https://www.thesamba.com/vw/gallery/pix/1774369.jpg), [inside face](https://www.thesamba.com/vw/gallery/pix/1774366.jpg) and [idler](https://www.thesamba.com/vw/gallery/pix/1774378.jpg) | Two lobes on the outer casting, idler pin, four nuts, cover recesses, drive tang and nine teeth. The 24 mm gear width and the example's 0.550 inch pin and 0.552 inch bore anchor the model. The 25 mm centres and rounded flanks are estimates. The 0.0254 mm radial difference reflects that example alone. |
+| [Mahle OC 28](https://www.ws-autoteile.com/en/i72832/mahle-oelfilter-oc28) | Replacement reference for 021 115 351 A. The model uses 93.2 mm maximum OD, 96 mm overall height, 62 mm seal ID and a nominal 3/4 inch interface without the 16 TPI thread. The photograph informs the rolled edge, grip band, eight inlet ports and black shell. The console shape and oil passages are provisional. |
+| [Type 4 strainer](https://www.coolairvw.co.uk/product/021115175-oil-strainer/) | The 28.2 mm pickup bore, raised collar, tapered gauze and slotted rim follow the part listing. The gauze is a thin continuous shell. Lid ribs, diameter and depth are inferred. Both paper gaskets and the separate C12 × 18 seals are modeled. |
+| [Original sender and cover photos](https://www.ratwell.com/technical/VDOGauges.html) | The dashboard includes a temperature gauge, so this build uses the 039 101 267 plate with angled boss, M14 sender, gasket and 039 101 275 wind cover. Pocket shape, sender projection, terminal and cable opening need measurements. Confirm which gauge and cover the car has. |
+| [Main piston dimensions](https://volkswagen.steingruppe.de/detail/index/sArticle/128841), [control spring](https://www.coolairvw.co.uk/product/021115421b-type4-oil-pressure-relief-spring/) and [secondary plug location](https://www.thesamba.com/vw/forum/viewtopic.php?start=0&t=610140) | Primary 16 × 24 mm piston and 15 mm spring envelope. The B spring is a study choice. The catalog lists another revision. The M22 and M16 plugs, copper rings and secondary spring follow plate 114-00 for the selected early GA range. The smaller piston, installed lengths and both spring rates require verification. |
+
+![Pump cross section and sampled separation](pump.svg)
+
+The [saved-solid check](oil_check.py) measures the filter, pin, bore, strainer neck, piston, terminal clearance and cam tang. It also rotates the two gears in opposite directions in 2° increments over a 40° tooth pitch. [All 21 samples](oil-dimensions.json) have a positive gap. The gears cannot drive each other at the illustrated phase. Establish the real tooth form and centres before studying operation.
+
+## Oil cooler
+
+[Open cooler in 3D](https://tk0130.github.io/Open-914/#cooler) · [FreeCAD](Cooler.FCStd) · [STEP](Cooler.step) · [24 pieces](cooler.json) · [Internal checks](cooler-fit.json)
+
+![Standalone oil cooler and stepped seals](cooler.png)
+
+This separate study follows the Porsche [114-10 drawing](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=101), the [Cool Air replacement images](https://www.coolairvw.co.uk/product/021117021b-type4-oil-cooler/), the [AKS DASIS 046013N listing](https://www.autodoc.parts/car-parts/oem/021117021b) and [10 mm seal reference](https://www.bughaus.com/Oil_Cooler_Seals_-_021117151A.htm). It uses a 130 × 75 × 85 mm core, nine flattened passages, eight folded fin sheets, two header plates, a formed shroud, two sealing strips and two oil seals. The core dimensions come from a replacement listing. Fin spacing, header shape and mounting pattern are estimates. The flattened passages are solid envelopes. Only the two catalog rows for the cooler and seals are counted.
+
+**Placement remains unresolved.** The [air flap discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/93504-pics-how-cooling-flaps-work.html) supports a passenger-side location. For a [trial placement](cooler-space.json), the seals meet the current fan face with the ports facing aft. The rectangular core envelope intersects C05 and R01. At Y 145, Z 216 the model gives 72.4 mm between C05 and the forward right cylinder fin, less than the assumed 75 mm stack. This is a conflict between provisional models. The cooler remains in local coordinates outside the installed master. Please measure the fan face relative to the bell, the port heights, three mounting stud centres and clearance to the firewall on an original car.
+
+## Air cooling
+
+[On the GA engine](https://tk0130.github.io/Open-914/#airfit) · [Cooling assembly](https://tk0130.github.io/Open-914/#cooling) · [FreeCAD](Cooling.FCStd) · [STEP](Cooling.step) · [56 occurrences](cooling.json) · [Firewall conflict](https://tk0130.github.io/Open-914/#airspace)
+
+**The fan crosses the firewall in this trial.** The cooling files share the crank datum of GA20. Load the two files at their saved origins to reproduce the engine view. The installed master excludes the cooling study. All eight cooling presets download the separate cooling files, including when the viewer shows the engine or body for context.
+
+[![GA cooling trial on the engine, split housing, radial fan, controls and cylinder covers](cooling.png)](https://tk0130.github.io/Open-914/#airfit)
+
+| Inspect | Evidence and assumptions |
+|---|---|
+| [Impeller and pulley](https://tk0130.github.io/Open-914/#fan) | The [front and rear photos of a refurbished Type 4 wheel](https://www.aircooledshop.com/category-6/category-140/category-144/VW-021119113E.html?language=en) show four tie positions. I counted eleven blades between adjacent ties and nine webs behind the dish. The three M8 × 45 bolts and B8 × 15 washers follow [Porsche USA plate 115-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=103). The 236 mm outer diameter, 48 mm bolt circle, hub register, blade section and belt profile are estimates. The modeled M8 central bolt sits in the existing 10 mm crank drilling. Thread engagement and crank keying remain open. |
+| [Fan housing](https://tk0130.github.io/Open-914/#housing) | [Front and rear photos of a 914 2.0 housing](https://www.craigslist.org/view/d/san-jose-porsche-engine-cooling-fan/sQT5yy3g4WJLed3JNJjLnS) show the asymmetric outlets, stepped intake, rib grid, case ears and split casting. The lid and eight M6 × 20 fasteners follow plate 115-00. Plenum sections, the 4 mm nominal wall and screw locations need measurements. The generator and heater connections remain open. |
+| [Shaft and flaps](https://tk0130.github.io/Open-914/#flaps) | [Plate 115-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=110) and [Type 4 engine photo](https://www.ratwell.com/dotmac/Pictures/Engine2/06-AsymmetricFlaps.jpg) show a ribbed driver blade and a separate bent cooler guide. The pivot, clips, lever, clamp stack and guide are static. The return spring, guide hinge, mounting seats and hot travel still need verification. |
+| [Thermostat](https://tk0130.github.io/Open-914/#thermostat) | [Ratwell’s Type 4 guide](https://www.ratwell.com/technical/Thermostats.html), [hardware photo](https://www.ratwell.com/dotmac/Pictures/Maintenance2/220-ThermostatHardware.jpg) and [installed routing](https://www.ratwell.com/dotmac/Pictures/AVP/82-Thermostat.jpg) support the 35 mm cold body, M8 × 15 bolt, M7 × 0.75 union and 469 mm cable. The script checks both tangents and the quarter-circle length. The roller radius, bellows folds, free tail, bracket position and cable tension need a GA sample. |
+| [Cylinder covers](https://tk0130.github.io/Open-914/#tin) | [Plate 115-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=106) identifies 039 119 299 A on the right and 039 119 300 on the left through GA0 016 000. The [914 2.0 replacement set](https://lnengineering.com/rabys-aircooled-technology-porsche-914-2-0l-carbon-fiber-engine-tin-set/) shows the raised inlets, paired beads, plug apertures and scalloped intake openings. It is a composite replacement. The original pressing profiles, 1 mm nominal gauge, holes and returns are estimates. Lower deflectors, peripheral tin and seals remain open. |
+
+The 30 study rows include P104-09 and P104-47 as diagram references. Their engine ranges name EC. The viewer withholds both numbers pending GA identification. The reference parts and subcomponents do not establish interchangeability or EC fit.
+
+### Clearance and checks
+
+[![Horizontal section of the modeled firewall, fan, housing and crankshaft](cooling.svg)](cooling.svg)
+
+The [master comparison](cooling-space.json) tested 96 candidate pairs after bounding-box rejection across 1,389 active solids. The trial has 13 positive intersections involving the lower firewall C05, upper back panel R01, tunnel C03 and access lid C12. None involves the GA engine. The separate oil cooler remains unregistered and was excluded. Negative gaps give the axial distance by which the front of the cooling part passes the rear surface of the wall at that probe. They do not specify a repair or a translation for the drivetrain.
+
+The [internal comparison](cooling-fit.json) found no shared solid volume above 0.001 mm³ in 137 candidate pairs. The export reopens all 56 solids. The [independent STEP audit](cooling-exchange.json) checks four parts that exceeded the first volume comparison, using trimmed-edge sampling and adaptive integration. These checks cover reproduction and a single static pose. They cannot validate factory tolerances, fan balance, running clearance, cooling performance or mounting fit.
+
+**Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
+
+## GA exhaust and fuel filter
+
+[Explode the exhaust](https://tk0130.github.io/Open-914/#gaexhaust) · [See it under the car](https://tk0130.github.io/Open-914/#exhaustfit) · [Inspect the filter and pump](https://tk0130.github.io/Open-914/#fuelrear) · [FreeCAD](GAExhaust.FCStd) · [STEP](GAExhaust.step) · [Installed drivetrain and cabin](ExhaustDrive.FCStd)
+
+**Image reference CAD.** The 62 new solids cover 16 catalog rows. The [927-part installation](https://tk0130.github.io/Open-914/#exhaustdrive) adds those solids and the two existing tunnel fuel lines and their sleeves to the 861-part rear service study. The complete car includes the same changes. Both are static layouts. Check dimensions on an identified 1974 GA car before using this study for fabrication or service.
+
+### Exhaust layout
+
+[PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) identifies the GA exchangers as **039 256 091** and **039 256 092** through GA0 016 000. The A-suffix units belong to the later arrangement. [PET 202-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=160) identifies the GA silencer, two 039 251 261 gaskets and six M8 × 31 studs.
+
+* [Left](https://tk0130.github.io/Open-914/#leftheat) and [right](https://tk0130.github.io/Open-914/#rightheat) jackets follow the curved twin-pipe layout in the [Partworks view](https://partworks.de/Waermetauscher-fuer-PORSCHE-914-4-2-0-039256091) and [SSI replacement photographs](https://www.design911.co.uk/p/exhaust-heat-exchangers--stainless-steel-porsche-914-4-72-75/). The two stampings separate at the seam. End plates close the jackets around the primaries. The outlet elbows meet the existing flapper housings. The blower inlets, original surface beads and attachment tabs still need documentation.
+* [Four primary pipes](https://tk0130.github.io/Open-914/#primaries) use the same bank stagger and exhaust port calculation as [the cylinder heads](castings.py). Each pipe has a flange and sealing ring. The assumed 33.6 mm OD and 29.8 mm bore suit the modeled head recesses. The bends, shroud profiles, inlet axes at Y ±334 and three-hole pattern are reconstructed. Check especially the two port centres and the end-flange spacing with both exchangers mounted.
+* The [silencer](https://tk0130.github.io/Open-914/#muffler) has a transverse hollow casing, folded lip, four inlet necks, two flanges and a left outlet. See the [front view of the Dansk replacement](https://patrickmotorsports.com/products/exhpcg251051d) and [Dansk 91.406 catalog](https://www.rsworkshop.ch/downloaded/pet-porsche/Porsche_Dansk_catalogue_uk.pdf#page=25). The 48 mm outlet is a replacement specification. Accessory tip length and interchangeability remain unverified. The 940 × 180 mm can envelope is estimated. The outlet follows the existing apron opening at Y −585, Z 99. Internal baffles, the gearbox hanger 039 251 067, head studs and some small hardware remain outstanding.
+
+### Rear fuel connections
+
+[PET 201-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=151) and the [1970–74 hose sketch](https://bowlsby.net/914/Classic/zTN_FI_Hose_FuelPump_1970-74.jpg) give the layout. The modeled inlet runs from the 10 mm tunnel pipe to the filter. The filter connects to the pump suction port with a 300 mm hose. The short return branch is 35 mm and the delivery stub is 80 mm. The [tee photo](https://outlawparts.eu/pt/conector-em-t-do-tubo-de-combustivel-plastico) informs the three ridged ends. The remaining return and pressure lines, clamps and filter restraint are absent. Port locations and hose expansion at barbs are trial geometry. Check stamped pump markings on the car.
+
+The factory drawing shows a box-shaped filter. The [KL 11](https://tk0130.github.io/Open-914/#filteronly) is the cylindrical replacement pictured for [311 133 511 D](https://914rubber.com/fuel-filter/). Its bowl, cap and crimp share that assembly reference. The [MAHLE table](https://shrpishro.com/wp-content/uploads/2021/11/MAHLE-FILTER.pdf#page=394) and [KL 11 dimensions](https://plenty.parts/parts/mahle-original/filters/mahle-original-kl11-fuel-filter-p2070818) give 100 mm overall, 45 × 64 mm body, 51.5 mm maximum diameter and two 8 mm connections. The crimp section and nipple beads are estimated. Filter media are omitted.
+
+### Static checks
+
+The [internal solid check](gaexhaust-fit.json) and [registered comparison](exhaust-check.json) found no common volume above 0.001 mm³ in tested pairs. The comparison covers 121 candidate pairs and confirms 20 mating faces including all four port seals and both sides of both silencer gaskets. Selected minimum distances in the model are as follows.
+
+| Pair | Gap in mm |
+|---|---:|
+| Right heater elbow to valve cover | 4.11 |
+| Left / right elbow to engine bar | 11.27 / 13.50 |
+| Left jacket to shift rod | 12.00 |
+| Filter rim to cooling air inlet | 16.84 |
+| Outlet sleeve to rear apron | 33.00 |
+
+These results exclude thermal expansion, engine roll, shifting and suspension motion. They do not establish safe heat clearances or resolve the earlier rear wheel conflicts.
+
+### Rebuild
+
+With the preceding rear service study and master meshes available, run [ga_exhaust.py](ga_exhaust.py) in FreeCAD Python. Run `python cad/fitments/exchange.py GAExhaust` using the OCP environment to check the [silencer STEP boundaries and adaptive integrals](exhaust-exchange.json). Then run [exhaust_check.py](exhaust_check.py) and [exhaust_assembly.py](exhaust_assembly.py) in FreeCAD Python. Publish `gaexhaust` through [cooler_web.py](cooler_web.py).
+
+## Rear services
+
+[Inspect all 47 solids](https://tk0130.github.io/Open-914/#servicelayout) · [Installed drivetrain and cabin](https://tk0130.github.io/Open-914/#servicedrive) · [FreeCAD](EngineServices.FCStd) · [STEP](EngineServices.step) · [861-part installation](ServiceDrive.FCStd)
+
+**Image reference CAD.** This is one static layout of the 1974 US GA car. The new front shift rod, slotted tunnel, pierced lower firewall and right engine shelf replace the previous solids in the browser car. The earlier [mount study](https://tk0130.github.io/Open-914/#supportdrive) and [original master](https://tk0130.github.io/Open-914/#baseline) remain available. The parts in the exchange file include three trial panels. Do not transfer these holes to a shell.
+
+### Side shift linkage
+
+[View from below](https://tk0130.github.io/Open-914/#shiftrod). [PET 701-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=273) separates the forward rod, joint, bushes, 12 × 45 mm dowel, rear rod, clamp head, cone screws and socket. The [loose assembly beside the carrier](https://forums.pelicanparts.com/uploads7/914%2BShift%2BLinkage1140904600.jpg) shows the fork and offset. The [2.0 bearing listing](https://www.thoro-tec.de/en/p/shift-rod-bearing-for-porsche-914) supports a 20 mm rod. The [friction ring](https://914rubber.com/transmission-friction-ring) sits in the firewall.
+
+In vehicle coordinates the new forward tube ends at X 1119 mm, ahead of the joint pin at X 1152. The rear tube runs through Y −142, Z 35 at the bar and the nylon cup surrounds the existing selector ball at (2107, −131, 141). The assumed bend radii, joint clocking, stepped guide length and socket wall need measurement. Check the boot seats, console guide, gear positions and swept clearance before using this route for exhaust design. The boots and cover remain outstanding.
+
+### Fuel pump
+
+[Inspect the pump](https://tk0130.github.io/Open-914/#rearflow) or [look under the shelf](https://tk0130.github.io/Open-914/#pumpfit). [PET 201-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=151) lists 311 906 091 D, two GA clamps and two rubber hangers. The clamps have no separate number in this entry. Compare the [three-port pump photo](https://www.fuelinjectionproducts.com/products/porsche-914-reman-fuel-pump-bosch-0580463009), [1970–74 hose diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_FuelPump_1970-74.jpg) and [1974 location discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/626006-missing-fuel-filter-1974-2-0-a.html).
+
+The 55 mm motor diameter is a trial scale from the [listed width](https://www.fvd.net/en/shop/fuel-pump-914-1970-74-311906091d~p239313). The advertised 190 mm product length is inconsistent with the photo proportions and was not imposed on the housing. The two shelf stud centres (X 1478 and 1520, Y 470), port order, strap pattern and connector clocking are estimates. The motor, head, electrical socket and three nipples share the pump assembly number. Check the stamped S/D/R marks on the pump before routing anything. The clamp screws, pressure plumbing, filter and return tee are outstanding.
+
+### Heating
+
+[Inspect both boxes](https://tk0130.github.io/Open-914/#flappers) and [follow the cable](https://tk0130.github.io/Open-914/#heating). The hose centre lines use the 260 mm left and 290 mm right lengths in [PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166). The [body connection](https://914rubber.com/high-temp-connecting-hose/) and [left](https://pmbperformance.com/products/left-heater-control-box-for-porsche-914-1970-76) and [right](https://pmbperformance.com/products/right-heater-control-box-for-porsche-914-1970-76) valve photographs informed the discharge collars, vent hats and external levers. Both 60 mm bore hoses have smooth walls and an assumed 56 mm bend radius. Their body ends are open. The valve inlets still need heat exchangers.
+
+[PET 701-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=276), the [lever photo](https://www.ebay.com/itm/183635474936) and [control cable](https://914rubber.com/1970-74-heater-lever-control-cable) inform the saddle, bent arm, red grip, twin wire runs and grommets. Both legs represent one wire pull. The attachment at the control pin is simplified. Measure lever pivot, sleeve exits, sheath stops and flap stroke before setting cable length.
+
+### Checks and reproduction
+
+The [internal checks](engineservices-fit.json) and [108 external comparisons](services-check.json) found no shared material above 0.001 mm³ among tested pairs. The latter screen compares new components with candidate neighbours from the registered car, late mounts and tunnel fuel lines. The three cut-only panel variants are checked internally and excluded from the external screen. Existing panel and whole-car conflicts remain separate. Model gaps are 18 mm at the carrier throat, 3.28 mm from the head to the console and 16.5 mm from the pump can to the longitudinal. The 0.12 mm running gaps at the guide and ball are design assumptions. None of these values establishes factory tolerances or clearance in motion.
+
+With the previous support and front-circuit studies and master meshes built, run [engine_services.py](engine_services.py) with FreeCAD Python. Run `python cad/fitments/exchange.py EngineServices` with OCP to reproduce the [adaptive STEP audit](services-exchange.json) on both valve shells and the tunnel. Run [services_check.py](services_check.py) then [services_assembly.py](services_assembly.py) with FreeCAD Python and publish `engineservices` with [cooler_web.py](cooler_web.py).
+
+## Installed engine and gearbox supports
+
+[Complete car](https://tk0130.github.io/Open-914/#service) · [Both support stations](https://tk0130.github.io/Open-914/#powerfix) · [Engine bar and isolators](https://tk0130.github.io/Open-914/#enginebar) · [Bare bar](https://tk0130.github.io/Open-914/#barsolo) · [Transmission hangers](https://tk0130.github.io/Open-914/#gearfix) · [Right insert](https://tk0130.github.io/Open-914/#gearinsert) · [Drivetrain underside](https://tk0130.github.io/Open-914/#supportdrive)
+
+**Image reference CAD.** The default browser car uses the [registered cabin](#cabin-registration) and late mounts. The [817-part native assembly](SupportDrive.FCStd) includes the cabin and drivetrain portion. For the 73-part support set alone use [PowerSupports.FCStd](PowerSupports.FCStd) or [PowerSupports.step](PowerSupports.step). The [earlier master](https://tk0130.github.io/Open-914/#baseline) and its exchange files retain their original placement.
+
+| Component | Basis and modeling decisions |
+|---|---|
+| 914 375 161 05, side-shift carrier | [US PET 119-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=131), [whole linkage](https://forums.pelicanparts.com/uploads7/914%2BShift%2BLinkage1140904600.jpg) and [loose bar viewed across the web](https://www.ebay.com/itm/256470259123). In the 899 × 1200 product image, the eyes are roughly 1,110 pixels apart and the opening is about 70 pixels across. Scaling to the assumed 900 mm eye spacing suggests a bore near 57 mm. The new cast surround blends into both flanges and tapers from a 64 mm mouth to a 56 mm throat. The actual section, offset and shift-rod travel still need measurement. |
+| 039 199 231, two inner mounts | [AASE isolator views](https://www.aasesales.com/collections/porsche-914/products/h2c-u64-10i-101138) show unequal studs. Each mount now has separate long and short stud plates and a waisted rubber core. The two M8 studs terminate on opposite sides of the cushion. Contact faces remain at Z 35 and 65 mm. Internal bonding, stiffness and loaded height are unknown. |
+| 914 375 025 00, two transmission mounts | [US PET 302-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=183), [AASE](https://www.aasesales.com/products/noloc-s54-u64-691250) and the [replacement mount underside](https://pmbperformance.com/products/rubber-transmission-mount-for-porsche-914-1970-76) inform the rolled shell, opposing curved ribs, four molded recesses and chamfered M12 sleeve. The replacement photo shows a transverse envelope about as wide as the flange pitch. The trial uses 88 mm over the sides and retains 86 mm between fasteners. Replacement photos establish form only. Check the original stamping, bolt pitch and sleeve projection. |
+
+[SupportDetails.FCStd](SupportDetails.FCStd) and [its STEP](SupportDetails.step) contain 13 replacement solids for three catalog rows. They replace nine previous occurrences. The combined assembly also carries forward 34 engine support components and 26 gearbox components. The [registration check](supports-check.json) tests the replacements against 82 candidate pairs in the retained car and checks 18 planar seats. The [internal solid check](supportdetails-fit.json) covers the replacement set. No tested common volume exceeded 0.001 mm³. Filter clearance is 3.57 mm and the through-bolt radial gap is 0.30 mm on each side. The shared fork export uses the existing trimmed-face and boundary check. Its standard mass integration differs by 27.60 mm³ even though the sampled boundary distance is below 0.000001 mm.
+
+These are static fits. The [894 mm station difference](#mounting-datums), rail coordinates and 394 mm fork spacing still depend on photographic and drawing estimates. Before making parts, measure the eye spacing, shift passage and case offset from the same bar, then measure the two hanger centers and the loaded height on a shell referenced to both axles. No strength or vibration test has been performed.
+
+To rebuild after the existing cabin study, run `support_details.py`, `support_check.py` and `support_assembly.py` in order with the FreeCAD Python interpreter, then publish `supportdetails` using `cooler_web.py`.
+
+## Wiper sweep and front circuits
+
+[Operate the blades](https://tk0130.github.io/Open-914/#sweep) · [Explode arms](https://tk0130.github.io/Open-914/#bladeparts) · [Front circuits together](https://tk0130.github.io/Open-914/#circuits) · [Air distribution](https://tk0130.github.io/Open-914/#distribution) · [Drains](https://tk0130.github.io/Open-914/#drainfit) · [Washer lines](https://tk0130.github.io/Open-914/#washroute) · [Under-tank loops](https://tk0130.github.io/Open-914/#tankloops) · [Tunnel pipes](https://tk0130.github.io/Open-914/#fuelrun)
+
+**Image reference CAD.** [CircuitFit.FCStd](CircuitFit.FCStd) registers 43 trial solids against 145 surrounding parts. Toggle hidden references in FreeCAD to inspect the panels. [WiperSweep.FCStd](WiperSweep.FCStd) and [STEP](WiperSweep.step) contain the 12 parked wiper solids. [FrontCircuits.FCStd](FrontCircuits.FCStd) and [STEP](FrontCircuits.step) contain the other 31, including an alternative rear firewall. The installed master is unchanged. The tracker adds 24 study rows and records the firewall variant against P297-53. Assembly numbers identify the parent part where a single catalog item is split for inspection.
+
+### Blade reach
+
+[![Projected wiping edges at park and during travel on the inclined windshield](blade-sweep.png)](https://tk0130.github.io/Open-914/#sweep)
+
+* [US PET 904-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=434) identifies the two handed arms, washers, nuts and blades. [Parked 1974 car](https://davidsclassiccars.com/porsche/110092-porsche-914-targa-18-l-1974-garage-find-one-owner-great-restoration-project.html) and [restoration photos](https://www.martinmidengine.com/bend-rg-732liter) inform orientation. The [350 mm blade for 914 628 311 10](https://www.dream-machine.fr/en/front-wiper-blade-black-350mm-porsche-911-914-91462831110.html) and [34.9 cm listing for the same reference](https://www.fvd.net/en-ch/shop/wiper-blade-black-metal-left-right-91462831110eq-91462831110~p293835) supersede the previous 340 mm replacement pair. The [left](https://www.finditparts.com/products/10703826/uro-parts-91462831310) and [right](https://www.zoro.com/uro-parts-wiper-arm-uro-wiper-arm-91462831410-91462831410/i/G4036500/) replacement listings give 400 mm overall. They do not specify the effective spindle-to-adapter distances. The [installed reference](https://www.europeancollectibles.com/vehicles/1249/1974-porsche-914-2-0) informs the staggered park.
+* [Sections of the reopened solids](screen-stations.json) give 689 mm between the center ledge returns and 1,171 mm across the upper opening at inclined station 670. These reproduce the two [body drawing dimensions](../windshield/README.md#windshield-surround) used to construct the frame. They constrain the opening only. The projected center span of the glass itself is 732 mm. The 34° rake and quartic crown remain assumptions, so the glass surface is unchanged.
+* [Layout](sweep_layout.py) takes the existing 364 mm spindle spacing and [crank solution](wipe_path.py). Each spring channel hinges about a transverse pin. The adapter center tracks 29 mm above the [glass graph](../windshield/shape914.py) along the inclined plane normal. The carrier pitches toward the chord between tip heights. The projection preserves the parked profile of the rubber below the spine with a nominal 0.4 mm numerical offset. The browser and [mesh audit](blade_motion.py) apply the same deformation. The STEP model is static. Spring load, rubber compression, adapter articulation and streaking are outside this test.
+* **Coverage needs review.** Increasing the projected park stations to 154 and 178 mm and staggering the blades gives modeled spindle-to-adapter spans of 337.24 mm left and 393.53 mm right. The left span in particular needs a direct measurement. [Projected coverage](blade-coverage.json) rose from 25.47% to 27.74%. The left tip reaches station 464.03 mm and the right reaches 522.16 mm. A substantial upper band remains untouched. The [comparison](blade_coverage.py) joins successive rubber edge stations on a 0.5 mm grid and counts their union inside the entire projected G01 pane, including its concealed margins. This is a geometric comparison, with no regulatory or rain-clearing claim. Verify park, arm reach and linkage stroke on a real car.
+* [73 poses](blade-motion.json) sample the motor every 5° including closure. The moving groups clear each other and the tested neighboring meshes at the samples. The [minimum mesh distances](blade-gaps.json) include 0.387 mm left and 0.397 mm right between lip and glass, and 12.07 mm left and 11.12 mm right between spindle levers and ducts. The underlying [drive audit](wipe-motion.json) still has the intended motor-to-crank contact. A discrete mesh test cannot certify continuous travel.
+
+### Distribution and washer routes
+
+* [US PET 813-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=375), [control box photographs](https://www.ddk-online.com/phpBB2/viewtopic.php?t=70860), [right box](https://www.ebay.com/itm/154460205788) and [connecting hose](https://914rubber.com/air-box-hose) inform the split upper mouths, transverse hose seats, flap spindles, levers and folded ears. The housings are hollow. The spindle, lever and vane are shown in one trial position. Duct bends, cuffs, housing sizes and symmetry are inferred. Cable adjustment, warm-air connections and defroster outlets remain open.
+* The [workshop removal sequence](https://documents.cdn.ifixit.com/aAOKKbQxSVbGeMVx.pdf#page=99) and PET inform the paired drops, tee and common tail. P376-20 and P376-25 give 75 and 400 mm. The model fits those centerline lengths with tangent bends. Moving the tee to the left lets the tail descend beside the steering recess while preserving both cut lengths. The CAD gaps to the lower shaft and column boot are 84.99 and 59.73 mm. Tee side, 16 mm lower hose outside diameter, reducer and final exit are provisional. The outlet ends above the floor. **Measure the gap to the tank before routing a real hose.**
+* [US PET 904-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=439) distinguishes the black jets and valve starting at 47429 02454. Earlier cars need the other nozzle arrangement. The [pressure washer description](https://914electric.wordpress.com/2011/04/24/washer-switch-hack/) informs the air line and two lines to the column. The jets use the existing cowl holes. Water lines stop near the column and the air hose ends above the spare. The column switch, internal check valve, guide sleeves and tire valve coupling remain open.
+
+### Fuel pipes and remaining conflicts
+
+[US PET 201-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=151) identifies 914 356 062 01 feed and 914 356 063 00 return. The [1970–74 fuel diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_FuelPump_1970-74.jpg) in the [914 technical notebook](https://bowlsby.net/914/Classic/TechNotebook.htm) gives 10 and 8 mm pipe outside diameters, with 9 × 15 and 7 × 12 hose stock cut to 390 and 440 mm. [1974 installation discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/1061401-trying-replace-old-fuel-lines-1974-1-8l-914-4-a.html) provides context for the tube ends. Material transitions, clamps and engagement lengths remain unresolved. Hoses meet the pipes face to face. The feed turns out of the tank fitting earlier to pass above the tunnel. Tight 10 and 14 mm model bend radii and full cut lengths between faces are **packaging assumptions only**. Verify insertion, allowable bends, retention and chafe protection independently.
+
+The lines enter the existing front tunnel opening on the passenger side. The unmodified TubC05 rear wall overlaps the feed by 33.93 mm³ and return by 26.39 mm³. PortRear trials two passages at Y = 38 and 66 mm, Z = 26 mm with 4 mm radial space around each pipe. The flanged [10 mm feed sleeve](https://914rubber.com/10-mm-fuel-line-grommet) and [8 mm return sleeve](https://914rubber.com/8-mm-fuel-line-grommet) have a 0.12 mm display gap to the pipes. Their barrel lengths and flange sections are photo estimates. The larger sleeve has a PET 1.8V exclusion. The [twin front grommet](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/374354-fuel-line-grommet-part.html) remains separate work. These coordinates are inferred. **Do not use them as drilling locations.** The lines end at X = 1160 mm ahead of the pump plumbing.
+
+| Selected registered surfaces | Closest model gap (mm) |
+|---|---:|
+| Drain tail to tank / toe panel | 25.52 / 9.11 |
+| Feed hose to center tunnel | 1.50 |
+| Feed / return hose to stowage pan | 3.13 / 4.63 |
+| Two air hose sections to hood reinforcement | 2.27 / 2.16 |
+| Water supply to tank | 3.19 |
+| Left / right blower ducts to fixed wiper carrier | 5.67 / 5.16 |
+
+The old routing had 0.23 mm from the drain to the tank and 0.50 mm from the feed to the tunnel. The feed still has little allowance for movement or manufacturing variation. [Static checks](circuits-check.json) record 153 candidate pairs against the registered references and between studies, 14 positive planar mating areas, and 23 minimum distances. The [wiper](wipersweep-fit.json) and [circuit](frontcircuits-fit.json) internal reports check the other candidate pairs. All tested combinations in the proposed placement stay below 0.001 mm³ common volume. The original wall conflicts are recorded separately. Adjacent reference parts were not revalidated against one another.
+
+To reproduce, use the project FreeCAD Python environment and run `front_systems.py wipers`, `front_systems.py` and `circuit_check.py` from this directory after building the cowl and cabin studies. Use Python with NumPy and python-fcl for `blade_motion.py`, then publish both studies using `cooler_web.py`. Run `screen_stations.py` with FreeCAD and use Python with Pillow for `blade_coverage.py` and `sweep_sheet.py`. The coverage comparison reads the previous viewer from Git revision 33ad1a3. Please contribute scaled photos of the parked and fully swept blades, the lower drain exit, and both faces of the original tunnel penetrations with the VIN range and measurement datums.
+
+## Front compartment services
+
+[Cowl removed](https://tk0130.github.io/Open-914/#cowlbay) · [Air intake](https://tk0130.github.io/Open-914/#airintake) · [Blower](https://tk0130.github.io/Open-914/#airfan) · [Operate the wipers](https://tk0130.github.io/Open-914/#wipers) · [Under the cowl](https://tk0130.github.io/Open-914/#wiperfit) · [Wiper parts](https://tk0130.github.io/Open-914/#wiperparts) · [Washer bottle](https://tk0130.github.io/Open-914/#washer) · [Fuel fittings](https://tk0130.github.io/Open-914/#pipes) · [Under the tank](https://tk0130.github.io/Open-914/#fuelfit)
+
+**Image reference CAD.** [CowlServices.FCStd](CowlServices.FCStd) and [CowlServices.step](CowlServices.step) contain 41 solids assigned to 22 catalog rows. [CowlBay.FCStd](CowlBay.FCStd) adds 82 surrounding parts, many initially hidden. The installed master and [previous fuel bay](#fuel-tank-and-filler) retain U02 for comparison. This study replaces U02 with the inlet and blower assembly. It retains the positions of the cowl skin, tank, body panels and suspension.
+
+![Sections through the centre intake and blower, right wiper spindle, washer bottle and screened fuel connection](cowl-services.png)
+
+### Geometry and evidence
+
+* **Fresh air.** [US PET 813-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=375) shows the drain spigots, seal, blower ring and separate fan. The grille and sealing frame follow the change at chassis 47329 24929. The [Behr assembly photos](https://forums.pelicanparts.com/porsche-914-used-parts-sale-wanted/1146433-fs-behr-914-fresh-air-box-fan.html) show the tapered sides, spring clips, lower seam, round housing and paired outlets. The box sits under the 16 formed cowl slots. PET prints quantity six on both the box and the spring lines. One box and six clips are shown, consistent with the drawing and photos. The housing and the motor with its fan are counted once each. Blade profile, count, grille pattern, wall thicknesses and port sizes are estimates. Flaps, cable levers, hoses and distribution boxes are absent.
+* **Wiper mechanism.** [US PET 904-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=434) identifies motor 914 628 020 13 and drive 914 628 011 20 for the later system. The [loose linkage photo](https://www.benl.ebay.be/itm/252609578718) informs the tubular bridge, two bellcranks and long tie rod. Its listing uses a different suffix, so the catalog controls identification. The two formed pockets in [the cowl model](../windshield/scuttle914.py) locate the spindle axes at local X 104 and Y ±182 mm. Both axes follow the panel normal. Their 364 mm spacing is inherited from the model. The carrier and the lower linkage sit 12 mm deeper than the first trial, where the levers hit the lower cowl return during rotation. The spindle tops stayed fixed.
+* **Washer reservoir.** [US PET 904-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=439) shows the spare-tire pressure connection, angled mouth, single ear and lower outlet. The [1974 installation](https://autohunter.com/Listing/Details/25177105/1974-Porsche-914) and [loose bottle](https://www.autopartone.com/products/70-71-72-73-74-75-76-porsche-914-oem-windshield-wiper-washer-reservoir-tank) locate the neck ahead of the deep tail, inboard of the hood spring. The shell and cap share the container assembly number 914 628 075 12. The bracket, ear fastener and valve internals remain open. See the [washer routing study](#distribution-and-washer-routes) for the hoses and jets. Plate 904-20 covers a separate headlamp washer option.
+* **Fuel connections.** [US PET 201-05, items 9–15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=147) and the [replacement tube kit](https://www.ebay.com/itm/267135001855) show two bent pipes, two union nuts, two seals and a screen on the larger feed. The [early line discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/617-fuel-line-set-up-carbs.html) distinguishes the larger feed from the smaller return. The 9.5 and 8 mm outside diameters are trial values. Both pipes seat on the existing tank bosses at X −234 and Y 54 / 94 mm. The screen is an envelope. Thread forms, tube bends, hose engagement and routing into the tunnel require measurement. These files cannot establish sealing, fuel flow or a safe installation.
+
+### What clears in this pose
+
+| Parts | Minimum CAD distance in mm |
+|---|---:|
+| Former trough U02 to expansion tank | 1.00 |
+| Revised inlet box to expansion tank | 25.81 |
+| Blower housing to expansion tank | 22.66 |
+| Blower housing to restraining strap | 10.77 |
+| Wiper motor to rear wall U18 | 5.68 |
+| Washer bottle to right hood spring | **1.40** |
+| Washer bottle to wheelhouse / hood reinforcement | 6.61 / 7.47 |
+| Feed / return tube to U18 | 27.73 / 28.24 |
+
+The [internal check](cowlservices-fit.json) tested 97 candidate pairs. The [installation check](cowl-contact.json) tested another 73 against the surrounding parts and confirmed 17 positive planar contacts. The static checks found no common volume over 0.001 mm³. The distances are between modeled hard surfaces in a fixed pose. **Measure the right spring and bottle through hood travel before trusting the bottle position.** The current check includes only the closed spring position. The missing bracket, flexible hoses, manufacturing tolerances and installation motion could change these gaps.
+
+### Wiper travel and reproduction
+
+The **Crank** slider drives [a four-bar model](wipe_path.py) with a 36 mm crank, 155 mm drive link and 65 mm levers. Each position solves the two joint circles and preserves the length of the parallel tie rod. These trial lengths give a 71.22° spindle sweep. [The mesh audit](wipe-motion.json) tests 73 positions, every 5° through one crank revolution. The only reported contact is the intended crank journal against its motor. The parked solid check finds a shared circular face and zero common volume there. [Sampled distances](wipe-gaps.json) list the closest crank station for each moving part against seven nearby surfaces. The [solid recheck](wipe-solid.json) gives **2.59 mm** from each lever to the lower windshield frame at the closest sampled positions (90° left, 275° right), **4.63 mm** between the tie rod and the inlet box at 175°, and **5.00 mm** between each spindle and the cowl bore at 185°. The degrees refer to crank travel relative to the assumed start. This does not establish continuous clearance, motor indexing, arm park or blade coverage on the glass.
+
+With the fuel bay and browser meshes built, run [cowl_services.py](cowl_services.py) using FreeCAD Python. Run `python cad/fitments/exchange.py CowlServices` with OCP to reproduce the [blower STEP check](cowl-exchange.json). Run [cowl_check.py](cowl_check.py) in FreeCAD, [cowl_sheet.py](cowl_sheet.py) with Pillow and [wipe_motion.py](wipe_motion.py) with NumPy and python-fcl. Run [wipe_check.py](wipe_check.py) in FreeCAD to recheck the closest stations on the native solids. Regenerate the browser meshes with [cooler_web.py](cooler_web.py).
+
+[Contribute a scaled photo or measurement](../../CONTRIBUTING.md). The most useful dimensions are the bottle mounting hole relative to the strut centre, spring clearance, spindle spacing and drop, blower register diameter, crank pin centres and fuel union thread sizes.
+
+## Fuel tank and filler
+
+[Installed study](https://tk0130.github.io/Open-914/#fuelbay) · [Tank assembly](https://tk0130.github.io/Open-914/#fueltank) · [Mountings](https://tk0130.github.io/Open-914/#fuelmount) · [Filler](https://tk0130.github.io/Open-914/#filler) · [Sender](https://tk0130.github.io/Open-914/#fuelsender) · [Steering recess](https://tk0130.github.io/Open-914/#fuelshaft) · [Both sides of the divider](https://tk0130.github.io/Open-914/#fuelcheck)
+
+**Image reference CAD.** [FuelTank.FCStd](FuelTank.FCStd) and [FuelTank.step](FuelTank.step) contain 43 solids covering 20 parts catalog lines. [FuelBay.FCStd](FuelBay.FCStd) adds 26 reference parts, with the hood, cowl and spare wheel initially hidden. The original installed master is unchanged. Use these files to compare shapes and plan measurements. Do not use them to fabricate a fuel system or certify fit.
+
+![Longitudinal CAD sections showing the spare, tank strap, steering relief, filler and fuel gauge sender](fuel.png)
+
+### Which parts are represented
+
+* [US PET 201-05, pages 147–150](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=147) lists tank **914 201 010 12** from chassis 47329 24903 and shows the side buffers, bridge over the joint, restraining strap and two lower connections. This study uses the standard US expansion tank **914 201 083 10**. The separate California entry and the 1975-on variant remain separate in the BOM. The neck belongs to item 18. Items 17, 19 and 20 supply the flange gasket, lid and lid seal. The eight M5 × 15 socket screws and 5.3 washers follow items 21 and 22. Each fastener position uses one catalog alternative.
+* The [1974 2.0 trunk photographs in lot 43444](https://bringatrailer.com/listing/1974-porsche-914-2-0-40/) show the shallow reservoir on the passenger side, its stepped rear edge, the well around the fluted cap and the central band. The [replacement tank photo](https://www.heritagepartscentre.com/uk/91420101012-fuel-tank.html) and [oblique view](https://pmbperformance.com/products/fuel-tank-for-porsche-914-74-76) guide the asymmetric shoulders, upright pinch seam, pressed relief and offset port locations. The [eight-hole gasket](https://914rubber.com/expansion-tank-gasket) helps identify the flange.
+* [US PET 903-05, items 27–30](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=421) supplies the sender **901 741 801 00**, seal and five M5 × 12 fasteners with washers. The [replacement sender listing](https://www.carid.com/uro-parts/fuel-tank-sending-unit-mpn-90174180100.html) gives a 40 mm tube diameter. The [914 sender discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/206444-troubleshooting-non-functional-fuel-guage.html) identifies ground, W and G. The tube length, terminal arrangement and bolt circle are estimates. Explode the assembly to see the sender under the expansion tank.
+* The smooth 1 mm nominal wall encloses a **62.31 L gross cavity** before the bosses and sender. The [62 L replacement specification](https://www.coolairvw.co.uk/product/91420101012/) was a scale check only. The model does not establish usable volume, reserve, baffles or fill level. In [the contact report](fuel-contact.json), `inside_mm3` measures solid material within the initial cavity. It excludes empty space inside the sender.
+
+### Static fit in the front compartment
+
+The [pair checks](fueltank-fit.json) cover the 121 internal pairs with intersecting bounding boxes. The [bay check](fuel-contact.json) covers another 100 candidate pairs against the references and rechecks the spare rim and tire against the divider. No pair exceeded 0.001 mm³ of common solid. Fifteen joints have positive planar contact, including both ends of the strap and both faces of each buffer. The contact areas count planar CAD faces only. They do not measure clamping force, rubber compression or sealing performance.
+
+| Closest surfaces in the saved pose | Gap in mm |
+|---|---:|
+| Expansion tank to fresh-air trough U02 | **1.00** |
+| Tank to revised luggage divider | 5.95 |
+| Spare tire to opposite side of divider | 20.17 |
+| Tank to lower steering shaft / boot | 35.52 / 23.38 |
+| Tank to rear wall U18 / pan | 17.72 / 15.00 |
+| Expansion tank to closed hood reinforcement | 19.39 |
+| Cap to hood reinforcement / outer skin | 32.56 / 43.45 |
+
+**Measure the trough clearance first.** A small change in the estimated reservoir lip, trough or mounting height could erase the gap. With a scale in frame, record the inboard lip relative to the fresh-air trough and bulkhead seal. Also measure the seam height, filler and sender centres, lower outlet spacing, column relief and strap anchors. Include the chassis range and emissions equipment in a [fit report](../../CONTRIBUTING.md).
+
+The drawn sections, flange pitch and clocking, gauges, threads, strap ears, end attachments and port positions remain provisional. The strap screw is represented in the clamped pose. The lower cushions, feed and return pipes, strainer, vapour plumbing, canister and drain routing remain open. The checks exclude those missing pieces, motion, service withdrawal and any existing clashes between reference parts.
+
+### Reproduce the fuel study
+
+With the [spare](#front-tow-bracket-and-spare-wheel), front bay, hood and master built, run [fuel_tank.py](fuel_tank.py) with FreeCAD Python. Run `python cad/fitments/exchange.py FuelTank` with the existing OCP environment to verify the [tank and cap STEP boundaries and mass properties](fuel-exchange.json). Run [fuel_check.py](fuel_check.py) with FreeCAD Python to reopen the solids, audit the installation and cut the four sections. Render them with [fuel_sheet.py](fuel_sheet.py) and rebuild the browser assets with [cooler_web.py](cooler_web.py).
+
+## Headlamp mounts and travel
+
+[Operate the right lamp](https://tk0130.github.io/Open-914/#lamptravel) · [Both lamps](https://tk0130.github.io/Open-914/#liftpair) · [Inner pivot](https://tk0130.github.io/Open-914/#pivotinner) · [Outer pivot](https://tk0130.github.io/Open-914/#pivotouter) · [Beam and carrier](https://tk0130.github.io/Open-914/#liftpod) · [Earlier interference](https://tk0130.github.io/Open-914/#lampfit)
+
+Move **Opening** to turn the motor cranks, rods, sleeves, carriers and lids together. The right-side view omits the cross panel and wheelhouse for access. Both are present in the two-lamp view. The original installed master stays available as a control. The revised assemblies are **image reference CAD**.
+
+[![Lamp travel, spare installation, tow bracket and centre clamp in section](lamp-spare-sections.png)](lamp-spare-sections.png)
+
+[**LampMount.FCStd**](LampMount.FCStd) and [**LampMount.step**](LampMount.step) contain 45 solids. [**LampFit.FCStd**](LampFit.FCStd) contains 71 solids closed, including the earlier actuators, covers, drains, adjoining wheelhouses and gutter sections.
+
+| Evidence | Interpretation in this study |
+|---|---|
+| [US PET 905-00, items 6–11](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=443), [inner backing plate](https://914rubber.com/3-hole-inner-backing-plate-for-headlight-pivot) and [adjustment notes](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/122041-adjusting-headlight-door-height.html) | Three inner screws and two outer screws per side. The plates are 914 750 169 10 inboard and 914 750 167 10 outboard. The upright on the outer cheek now steps over its edge. Ten M6 × 10 screws and ten J6.4 washers complete the two stacks. The screw uses the first PET alternative N 014 750 3. Check against N 014 750 13. Head, tooth form, adjustment clearance and pitches are estimates. Threads use smooth cylinders. |
+| [Pivot bushing](https://914rubber.com/headlight-pivot-bushing/) and [PET continuation](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=444) | The flanged sleeves fit reamed ends of the tube. Trial dimensions are 7.9 mm journal OD, 8 mm sleeve ID and 11 mm carrier bore. The blank post-1970 bracket numbers remain unconfirmed. Sleeves use the parent rows for tracking. |
+| [US lamp reference and source photos](../lighting.md), [PET 905-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=443) and [1974 car](https://bringatrailer.com/listing/1974-porsche-914-2-0-40/) | The 178 mm sealed beam, band and aiming bucket move 6.8 mm rearward in the **deployed beam frame**. Shorter carrier ears meet the new cup location. The rounded black surround has tapered cheeks, side vents and clearance for the bellcrank. The existing lever, motor and transverse axis remain registered. |
+| [PP340B](https://www.restoration-design.com/store/product/PP340B) and [original cross panel](#front-cross-panel) | The previous rearward-facing tabs crossed the lens path. The alternate end webs turn forward under the brows and leave the lower pressings, nine ports, bracket lands and latch centre unchanged. The depth of this draw is a clearance hypothesis. Check the upper section and attachment details before accepting it. |
+
+**Checks.** The [native contact audit](lamp-contact.json) finds positive planar seats at the four brackets and four backing plates. It checks 258 closed and 82 raised candidate pairs against the surrounding parts. The [internal fit audit](lampmount-fit.json) covers the closed assembly. No common volume above 0.001 mm³ was found in these tests.
+
+The [motion file](lamp-motion.json) drives both the mesh check and the viewer. The journals share X = −887.127 mm and Z = 457 mm. The output axes sit at X = −956.127 mm and Z = 301 mm. The inherited 60° lift and estimated lever geometry imply a 38.61 mm crank throw and 152.68 mm rod span. Solving the two circle constraints at 31 crank positions closes the linkage at both pins. No triangles intersected in the sampled moving-to-fixed or separate linkage group checks. The checks cannot certify continuous travel. Stops, backlash, lid attachment hardware, wiring clearance and motor timing remain open. Measure both pin centres relative to the 776 mm seat edges, the two screw patterns, crank radius and actual closed and raised stops.
+
+## Front tow bracket and spare wheel
+
+[Installed trial](https://tk0130.github.io/Open-914/#sparefit) · [Centre clamp](https://tk0130.github.io/Open-914/#spareclamp) · [Underside and tow eye](https://tk0130.github.io/Open-914/#towfit) · [Bare floor](https://tk0130.github.io/Open-914/#stowfloor) · [Earlier divider conflict](https://tk0130.github.io/Open-914/#stowcompare)
+
+[**SpareFit.FCStd**](SpareFit.FCStd) and [**SpareFit.step**](SpareFit.step) contain ten solids. [**SpareBay.FCStd**](SpareBay.FCStd) places them in the revised nose with the earlier F04 hidden. To compare the two dividers, hide StowDivider before showing F04.
+
+* **Tow attachment.** [US PET 801-05, items 5 and 21](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=290) identifies the forward lug 914 501 531 10 and the through-1974 bracket 914 501 408 10. The [lug photograph](https://www.aasesales.com/collections/porsche-914-body/products/c5d-r77-36d-106607) and [prior scaled profile](../review/chassis/README.md) establish the two-hole form. The bracket and lug move together from X = −1118 to −973 mm. The saddle lands on the flat floor between the front bend and the draw. The initial 19.26 mm gap is gone. Model contact is 5,201 mm² at the pan and 298 mm² at the lug. The saddle profile, station, attachment method and welds need inspection. **Do not use this study to fabricate or rate a towing point.**
+* **Wheel.** [US PET 601-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=251) lists five wheels. The [road wheel study](../fitments/README.md) documents the 5½J × 15 ET40 sport wheel 914 361 016 00 and 165 R15 tire. This fifth copy uses the full tread and steel pressing. The [1974 compartment photo with carpet lifted](https://bringatrailer.com/listing/1974-porsche-914-2-0-40/) shows a face-down wheel. The photo establishes orientation only. The selected model is the steel option. The wheel centre at (−733, 0, 196.245) mm and 13.71° rearward rise are fitted values, chosen to put the tire close to both the forward bead and the rack shelf.
+* **Retention.** The [PP337H repair part](https://www.autoatlanta.com/collections/914-70-76-body/products/914-spare-tire-hold-down-in-front-trunk-914) locates a welded bridge and captive nut in the floor. The revised circular draw is centred at X = −761 mm. The offset bridge places the vertical screw at X = −723 mm through the inclined wheel bore. A dished clamp seats on the mounting face and carries a level screw pad. S24 tracks these estimates. No service number, thread engagement, fastener length or tightening specification has been established for the clamp.
+* **Bulkhead.** The [bare 1972 shell](https://www.martinmidengine.com/1972-porsche-914-17l) shows the stepped division behind the spare. With the revised wheel, the old F04 cuts through both rim and tire. The revised lower central relief and four feet preserve the original upper return and outer flanges. The existing rack shelf, six suspension bores, two crossmember holes and steering opening retain their prior axes. The recess depth is inferred. Verify the tank envelope, divider section and full wheel position on a 1974 car before combining these alternatives with the master.
+
+The [spare audit](spare-contact.json) and [internal volume checks](sparefit-fit.json) document the static pose. The nearest nose plug is 4.78 mm from the tire and the revised divider is 20.17 mm away. Nominal separations of 0.025 mm at the front bead and 0.086 mm at the shelf represent near seating in a rigid model. There is no tire deformation or clamp load in this calculation. The [independent STEP audit](spare-exchange.json) resolves an initial 10.14 mm³ rim volume difference to less than 0.00002 mm³ with adaptive integration. Both trimmed boundaries agree within 0.001 mm.
+
+**Reproduction.** With the [front bay](#front-trunk-floor-and-lamp-wells), original road wheel and master meshes built, run [lamp_mount.py](lamp_mount.py) in FreeCAD Python, then [lamp_motion.py](lamp_motion.py) with NumPy and python-fcl. Run [lamp_check.py](lamp_check.py), [spare_fit.py](spare_fit.py) and [spare_check.py](spare_check.py) with FreeCAD Python. Run `python cad/fitments/exchange.py SpareFit` with the existing OCP environment. Extract the [section curves](lamp_spare_sections.py) in FreeCAD and [plot them](lamp_spare_sheet.py) with Pillow. Regenerate the browser meshes with [cooler_web.py](cooler_web.py). [Contribute a measurement or a fit report](../../CONTRIBUTING.md).
+
+## Front trunk floor and lamp wells
+
+[Revised assembly](https://tk0130.github.io/Open-914/#frontbay) · [Spare wheel recess](https://tk0130.github.io/Open-914/#baypan) · [Right well](https://tk0130.github.io/Open-914/#lampwell) · [US reinforcement](https://tk0130.github.io/Open-914/#baybrace) · [Left cable bend](https://tk0130.github.io/Open-914/#baycable) · [Lamp conflicts](https://tk0130.github.io/Open-914/#lampfit) · [Original panels](https://tk0130.github.io/Open-914/#nosecheck)
+
+[FrontBay.FCStd](FrontBay.FCStd) and [FrontBay.step](FrontBay.step) contain 15 **image reference CAD** solids. [FrontBayFit.FCStd](FrontBayFit.FCStd) adds the cross panel, adjoining gutters, wheelhouses, suspension reinforcements and bulkhead. The two closed lamps, brows and covers start hidden. These alternatives leave the installed master and previous studies intact.
+
+[![Longitudinal cuts comparing the old and revised pan and right lamp shelf against the cross panel](frontbay-sections.png)](frontbay-sections.png)
+
+### Evidence and assumptions
+
+* **Width.** [Porsche workshop manual, body alignment dimension b, figure 1](https://documents.cdn.ifixit.com/aAOKKbQxSVbGeMVx.pdf#page=130) specifies 776 mm across the outer edges of the weatherstrip seats between the lamp compartments. The old seats span 778 mm. Trimming 1 mm per outer edge gives Y = ±388 mm with the channel bottom, mitres and bulb path retained. This measurement constrains one width. It cannot establish depth, rake or sheet thickness.
+* **Floor.** [US PET 801-05, item 2](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=290) identifies 914 501 938 11. [PP337](https://www.restoration-design.com/store/product/PP337) and the [partial PP337B repair](https://www.restoration-design.com/store/product/PP337B) inform the recess, interrupted annular pressing and bead layout. [Workshop repair sequence 20.1-4/6–7](https://documents.cdn.ifixit.com/aAOKKbQxSVbGeMVx.pdf#page=147) shows how the floor, housing and nose come together. The front return laps the saved pressing. The steering shelf comes from F01 aft of X = −664 mm. All six front suspension hole axes, two crossmember holes and the inclined steering opening carry over. The spare recess, bridge and captive nut move together by 80 mm to a trial X = −862 mm. Verify the wheel centre, tilt, tyre envelope and retaining screw on a car.
+* **Wells.** [US PET 801-15, items 5 and 6](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=296) identifies the left and right housings and two pairs of drains. The folded wall, motor mounting area and access openings follow the [1974 2.0 compartment photos, lot 43444](https://bringatrailer.com/listing/1974-porsche-914-2-0-40/). The existing motor sets the provisional crank axis. The 32 mm opening, three 7 × 14 mm adjusting slots at 42 mm radius and harness collars need measurement. Both drain pairs reuse the prior tube profiles and 10 mm shelf holes. Confirm which suffix belongs inboard. The pocket and weatherstrip seat share their housing number.
+* **US corner plates.** [US PET 801-05, item 26](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=290) lists 914 502 109 10 left and 914 502 110 10 right through 1974. The photo with the carpet lifted in [lot 43444](https://bringatrailer.com/listing/1974-porsche-914-2-0-40/) shows the curved relief beside the spare, the flange and three pierced beads. Mirroring, 245 mm shelf height, rib sizes, concealed returns and nominal 1.2 mm sheet are estimates. The model does not establish weld locations or structural performance.
+* **Release cable.** The same car shows a guide along the left side. The [prior cable](#lower-hood-lock) cuts through the new pocket wall and back. This separate route turns inboard of the motor before passing behind the well. Only the first two bend locations change. Both ends, the 59 mm trial radius, and the guide and wire sections stay fixed. The exact bend, clips and travel still need inspection.
+
+### Closed fit and open questions
+
+The [contact report](frontbay-contact.json) compares the saved pieces against 109 neighbours. Of these pairs, 124 required a solid intersection after the bounding box screen. No new pair exceeds 0.001 mm³, including the [internal checks](frontbay-fit.json). The original 58 mm floor gap becomes 5,036 mm² of planar contact. Each well shares 4,468 mm² with the nose, and each corner plate shares 1,765 mm² with the nose and 864 mm² with its well. Each drain seats on the shelf. The new guide clears the left lamp motor by 14.67 mm and the wheelhouse by 6.30 mm. These are static model results. Contact area does not establish production fit.
+
+**Earlier conflicts.** See the [revised pivot trial](#headlamp-mounts-and-travel) and [revised towing and spare study](#front-tow-bracket-and-spare-wheel). On each side five original lamp pieces intersect the cross panel. The surround and outer pivot also touch through the wheelhouse. The old F11 towing saddle sits 19.26 mm from the pan. Check the lamp pivot axis, closed rim to gutter distance, tow-lug attachment and spare-wheel section on one unmodified car before adjusting these parts. [Contribute measurements](../../CONTRIBUTING.md) with scales and identifiable datum points. Do not use these estimates for cutting, suspension alignment, towing or latch adjustment.
+
+**Reproduction.** After building the master, HoodFit, HoodDetail, Release and NosePanel studies, run [front_bay.py](front_bay.py), [front_bay_check.py](front_bay_check.py) and [front_bay_sections.py](front_bay_sections.py) with FreeCAD Python. Run [front_bay_sheet.py](front_bay_sheet.py) with Pillow to plot the saved sections and [cooler_web.py](cooler_web.py) to publish the meshes.
+
+## Front cross panel
+
+[Cross panel and lower lock](https://tk0130.github.io/Open-914/#crosspanel) · [Bare pressing](https://tk0130.github.io/Open-914/#nosebare) · [Lock mounting](https://tk0130.github.io/Open-914/#lockseat) · [Plug profile](https://tk0130.github.io/Open-914/#noseplug) · [Unresolved pocket and pan interfaces](https://tk0130.github.io/Open-914/#nosecheck)
+
+[NosePanel.FCStd](NosePanel.FCStd) and [NosePanel.step](NosePanel.step) contain the pressing, saddle, nine plugs and three sets of fasteners. [NoseFit.FCStd](NoseFit.FCStd) adds the two lock assemblies, transverse gutter, wire and guide for a 44-solid comparison. The CAD is a **photo-based fit study** in the revised lid frame. The original F03, front floor and pockets are still available in the master.
+
+### Shape and parts evidence
+
+* **Cross panel 914 502 031 12.** [US PET 801-15, item 3](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=296) and [Restoration Design PP340B](https://www.restoration-design.com/store/product/PP340B) identify the 1972–74 pressing. The front and oblique photos show the turned edges, two vertical ribs, end pads and shield-shaped draw around the latch. The [Heritage face view](https://www.heritagepartscentre.com/uk/91450203112b-front-cross-panel.html) distinguishes the round holes from the small horizontal slots and shows increasing pitch toward the ends. The paired half-pattern was rounded to 90, 181, 280 and 391 mm from the central hole. The scale uses the approximate 1,277 mm width of the previous F03 study. The return angle follows its 81 mm change in X over 325 mm in Y. The 1.2 mm sheet, die depths, local radii, generally flat centre and outer tab shapes need verification. These parameters are not a developed blank or a constant-thickness forming solution.
+* **Lock support.** The image shows an access hole and three piercings. The hidden support shape is an inference. The model treats the saddle as part of the cross panel for tracking and provides a separate solid for review. The sloped face picks up the three slots on the [lower lock](#lower-hood-lock). The screw axes project through the front draw. The triangular layout spans 84 mm across the upper pair with a 45 mm drop to the third screw in the lock frame. Those values follow the existing latch estimate. Captive boss shape, joining method and hole tolerances are unknown.
+* **Fasteners.** [PET 803-00, items 13–15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=313) gives M6 × 12, A6 and 6.4 mm, three of each. The [socket-drive screw photo](https://www.aasesales.com/collections/porsche-914/products/d2b-b52-005i-103770) guides the 900 119 129 01 option. N 012 007 2 and N 011 524 7 are the selected washer rows. Check the actual finish and variant on a 1974 car. Alternate rows are not additional installed sets. Threads are smooth envelopes.
+* **Nine stoppers 914 559 252 10.** [914Rubber](https://914rubber.com/front-trunk-nose-panel-plug-for-porsche-914) confirms the quantity and location at 801-15/24. The [Mavment side view](https://www.mavment.com/en/caps-grille-spare-parts-porsche-914/48103-front-cross-panel-sealing-cap-91455925210.html) shows the two lips and recessed face. The 42 mm aperture is a trial based on the prior 42.4 mm estimate and image proportions. The model shows static clearance only. It gives no reliable interference, pull-out force or sealing specification.
+
+### Fit results
+
+In the old comparison the lower lock was 153.11 mm from F03. This revision locates the support from the striker and the revised gutter. It does not translate the old panel by that distance. The [reopened assembly](nose-contact.json) shows face contact at both saddle interfaces and 37.06 mm² of bearing area per washer on the slotted pressing. There is 4.07 mm between the saddle and the wire. The upper return follows the gutter within 0.27 mm at its closest point. [Internal solid checks](nosepanel-fit.json) exclude the adjacent older panels.
+
+**Original interfaces.** The [revised front bay](#front-trunk-floor-and-lamp-wells) addresses the pan and pockets separately. In [NoseCheck.FCStd](NoseCheck.FCStd) and the [comparison view](https://tk0130.github.io/Open-914/#nosecheck), the saved F07 pockets intersect the pressing and two outboard plugs. The nearest F01 pan surface is 58 mm away. The old headlamp pocket and floor stations predate the body-length revision. Check the pan seam height, pocket leading flanges, bumper attachment planes and lock depth against a single car before combining the parts. The simulated washer seats do not establish latch engagement or safety.
+
+Run [nose_panel.py](nose_panel.py) and [nose_check.py](nose_check.py) in FreeCAD Python. The second script needs the saved HoodFit, Release and master documents. Publish the meshes with `cooler_web.publish('nosepanel')`.
+
+## Hinge profile
+
+[Revised opening](https://tk0130.github.io/Open-914/#hoodtrace) · [Previous opening](https://tk0130.github.io/Open-914/#hoodopen) · [Left hinge](https://tk0130.github.io/Open-914/#tracehinge) · [Arm pair STEP](HingeTrace.step) · [Arm pair FreeCAD](HingeTrace.FCStd) · [FreeCAD at 62°](TraceMotion.FCStd)
+
+[![Same-station sections of both arm versions at 62 and 74 degrees](hinge-compare.png)](hinge-compare.png)
+
+The [left](https://www.aasesales.com/products/e3g-118548) and [right](https://www.aasesales.com/products/e3g-118549) used-arm photos give projected pivot-to-throat drops of 84 and 93 pixels. The two slot spacings are about 163 and 183 pixels. Scaling each view by the existing **assumed 83 mm slot pitch** gives 42.8 and 42.2 mm respectively. Both share the scale assumption and perspective bias. The revised arms follow this deeper opening with a new turned rim, lower edge and stiffening rib. The two mounting slots, spring eyes, shoulder bolts and cowl remain at the same coordinates.
+
+[Twenty static poses](trace-motion.json) reuse the unchanged pairs of the [previous sweep](hood-motion.json) and recalculate every candidate involving either revised arm. No positive common volume above 0.001 mm³ was found through the 72° sample. At 74° each arm contacts the cowl by 0.62 mm³. The skin first contacts at 76° as before. The earlier arms first touched at 62°. These samples cannot establish the car's opening limit. Spring motion, seals, lock release and structural deflection remain outside the sweep.
+
+Run [hinge_trace.py](hinge_trace.py), [trace_motion.py](trace_motion.py) and [trace_sections.py](trace_sections.py) in FreeCAD Python after rebuilding [the baseline](#hood-opening). [hinge_sheet.py](hinge_sheet.py) draws the two pairs of sections with Pillow. Each row uses the same cutting plane for both arms. Volume labels describe the complete left arm. Publish with `cooler_web.publish('hingetrace')`.
+
+## Lower hood lock
+
+[Lower latch](https://tk0130.github.io/Open-914/#lowerlock) · [Both halves](https://tk0130.github.io/Open-914/#lockpair) · [Release cable](https://tk0130.github.io/Open-914/#pullroute) · [Left spring](https://tk0130.github.io/Open-914/#springend) · [Spring pair](https://tk0130.github.io/Open-914/#hoodsprings)
+
+[Release.FCStd](Release.FCStd) and [Release.step](Release.step) contain 15 solids in the revised hood frame. These are image reference CAD. The [US PET, 803-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=313) establishes the service numbers and quantities. It supplies no production dimensions for these shapes. Purchased assemblies keep their parent number in the browser.
+
+| Component | Evidence and interpretation |
+|---|---|
+| Lower lock 914 511 052 10 | [Rix mechanism side](https://www.rixaircooled.com/store/p47/porsche-914-lower-front-trunk-latch.html) and [Sierra Madre pressed face](https://sierramadrecollection.com/products/porsche-used-lower-hood-latch-914-70-76-914-511-052-10used) show the offset channel, three pierced ears, throat, fork, two pivot heads, link, return springs and cable end. The PET M6 hardware gives a rough scale. A 6.9 mm trial slot width sets the other proportions. Plate thickness, pivot spacing and hidden cam faces need measurement. Return coils omit hook ends. The lever positions illustrate layout only. |
+| Wire 914 511 091 10 and tube 914 511 231 10 | [914Rubber](https://914rubber.com/front-trunk-pull-cable-and-guide-tube-kit) and [PMB](https://pmbperformance.com/products/front-trunk-pull-cable-and-guide-tube-kit-for-porsche-914-and-914-6-1970-76) identify the separate wire and guide. [Owner description](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/212091-front-tronk-cable.html) describes the clamp. The light-coloured guide in [1974 compartment photos](https://bringatrailer.com/listing/1974-porsche-914-2-0-40/) informs the left-side route. The continuous hollow tube and solid core use tangent bends. PET 801-15 and 803-00 list the same tube. There is one occurrence. Clip locations, firewall pass-through, handle attachment, diameters and cut lengths remain open. |
+| Two springs 914 511 163 10 | [914Rubber variant comparison](https://914rubber.com/late-hood-spring) distinguishes the longer late spring under the shared number. The 1974 photos show the dark coils and bent hook. The [1973 conversion photos](https://porsche914e.blogspot.com/2012/02/front-hood-gas-strut-installation.html) show the original notched support. Only the support informed this model. Its folded foot sits on F06. The middle notch and existing hinge eye locate the leads. Mirrored winding, 48 turns, 3.3 mm wire, 23 mm mean diameter, 4 mm pitch and notch spacing are trial values. No spring rate or retention load has been measured. |
+
+**Closed trial.** The [contact report](release-contact.json) compares the assembly against HoodFit and selected old front panels. The guide clears the left wheelhouse by 6.30 mm, the strut tower by 4.21 mm and the hinge arm by 14.73 mm in this closed pose. A 1.10 mm gap remains between the fork and striker. The body-side lock follows the revised striker, leaving **153.11 mm minimum distance to the old F03 front panel**. This shortest distance is neither a required fore-aft shift nor a target dimension. The [new cross panel study](#front-cross-panel) adds trial hardware. Survey the shelf, three screw centres and nose panel against the hinge pins to verify it. Do not use this study to set a safety latch or fabricate a cable.
+
+[release.py](release.py) runs under FreeCAD Python. It constructs the coil in eight-turn sections and checks the total helical length analytically. Run `python cad/fitments/exchange.py Release` with OCP for the [independent spring integration](release-exchange.json), then [release_check.py](release_check.py) in FreeCAD. [Internal intersections](release-fit.json) are recorded separately from the body comparison.
+
+## Hood opening
+
+[Move the hood in the viewer](https://tk0130.github.io/Open-914/#hoodopen) · [FreeCAD at 60°](HoodMotion.FCStd) · [Sampled poses and volumes](hood-motion.json)
+
+[hood_motion.py](hood_motion.py) recovers a common axis from the 4.98 mm radius shoulder surfaces on both saved pins at X −200.018 and Z 598.872 mm. Sixteen rigid pieces rotate together about +Y. The pins stay visible. Seventeen stationary parts include the revised front wings, closed lamp covers, cowl, screen, surround, hinge bases, bulkhead and metal troughs. Each pose uses bounding boxes followed by exact solid intersections for candidate pairs. The slider steps through the saved poses. Its result always describes the full comparison set.
+
+| Sample | Model result |
+|---|---|
+| 0°, 2°, 5°, 10°, 15°, 20°, 30°, 40°, 50°, 60° | No overlap above 0.001 mm³. The highest skin point at 60° is Z 1288.21 mm in this model frame. |
+| 62° through 74° in 2° steps | Both hinge arms intersect U01. The first affected sample gives 15.06 mm³ per side. |
+| 76°, 78°, 80° | The lid skin also intersects U01, starting at 210.91 mm³ at 76°. |
+
+[![Side cuts through the first hinge and lid overlaps, showing the prior samples at the same stations](opening.png)](opening.png)
+
+[opening_sections.py](opening_sections.py) takes transverse stations through the largest common solid at each first affected sample. [opening_sheet.py](opening_sheet.py) plots each pair at the same scale using those native sections. Yellow shows the cut through the overlap. Captions give the full volume for the named part.
+
+These are discrete checks of an unmeasured assembly. The observed intervals do not establish the real stop angle or certify continuous clearance. The study excludes seal compression, spring deformation, the lower lock and cable. Verify the pin axis, the cowl return and the arm's swept edge on an original car before changing those contours. Rebuild the browser data with `cooler_web.publish('release')` after both studies.
+
+## Front lid hardware
+
+[Hood underside](https://tk0130.github.io/Open-914/#hood) · [Inner pressing](https://tk0130.github.io/Open-914/#hoodframe) · [Upper latch](https://tk0130.github.io/Open-914/#hoodlatch) · [Right hinge](https://tk0130.github.io/Open-914/#hoodhinge) · [Hood on seals](https://tk0130.github.io/Open-914/#hoodbed) · [Pockets and drains](https://tk0130.github.io/Open-914/#drains)
+
+[HoodFit.FCStd](HoodFit.FCStd) combines the revised lid, upper latch and both hinge assemblies with the saved GutterFit geometry. Toggle FitE05 to see the underside. [DrainFit.FCStd](DrainFit.FCStd) uses the original F07 pocket coordinates. [HoodDetail.step](HoodDetail.step) and [HoodDetail.FCStd](HoodDetail.FCStd) contain all 23 new solids, including the four drains at their original pocket locations. Keep these two coordinate studies separate when assessing clearances. No new geometry replaces the installed master. All dimensions below are in mm.
+
+### Evidence and assumptions
+
+* **Lid 914 511 001 10.** The [open hood in 1974 lot 43444](https://bringatrailer.com/listing/1974-porsche-914-2-0-40/) shows two center apertures and three pairs of smaller openings. The lamp steps and outer corners register this view to FitE05. The wide front opening tapers towards the striker. The shallow rear opening spans the tank. The new web follows the double crown, with a deeper crossmember above the divider. The eight draw walls, outer return, bonding flange, two lock holes and four hinge slots form one solid. The 1 mm vertical sheet allowance, 20 mm nominal drop and additional 19 mm center draw are estimates. The cross sections use sloped faces between shoulder stations. The rolled outer hem, adhesive and spot welds are unresolved.
+* **Hinge arms and brackets.** [US PET 803-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=313) gives the four handed parts at positions 2 and 3 and the two fit bolts at 4. The [left arm](https://www.aasesales.com/products/e3g-118548) and [right assembly](https://www.aasesales.com/products/e3g-118549) show a turned rim, curved web stiffener, notched mounting shelf, spring tab and two-hole body plate. In the 600 × 450 DSCN6060 view the slot centers are near (363, 132) and (526, 134). Their separation sets the image scale using an assumed 83 mm pitch. The resulting pivot and body holes need a survey. Handed parts use reflected geometry. The fit bolt has a plain thread envelope. See the separate [spring study](#lower-hood-lock) and [revised hinge sweep](#hinge-profile). Hood mounting screws and body attachment still need verification.
+* **Lock 914 511 051 10.** [Rix's upper lock photos](https://www.rixaircooled.com/store/p49/porsche-914-upper-hood-latch.html) show the slotted plate, returned ears, riveted striker and sprung secondary catch. The existing E06 study supplies the provisional 62 mm pitch. PET positions 9–11 guide the M6 × 15 screws, compressed B6 rings and B6.4 washers. Check the finish variants, backing plate dimensions, grip length and threads. The six-turn coil omits the terminal legs. No engagement with the lower lock or release cable is implied.
+* **Headlamp drains.** [US PET 801-15, position 6](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=296) lists two each of 914 502 429 10 and 914 502 429 11. F07 has two 10 mm holes per side at X = −1094, absolute Y = 447 and 593. Both variants use the same estimated 9.8 mm shank, 8.2 mm open bore, 35 mm drop and flared seat. The inboard 10 and outboard 11 assignments are provisional. The drawings do not establish which tube goes where, or their section and length. The saved solids show both seats touching the pocket floor with no common volume and a clear axial ray through all four openings. Downstream routing is unverified.
+
+![Three sections of the closed hood, including local contact with the cowl rubber](hood.png)
+
+### What the contacts mean
+
+[The saved comparison](hood-check.json) checks 38 candidate pairs against the surrounding panels and seals. Only the undeformed cowl rubber intersects the inner pressing. The two regions extend from approximately 169 to 517 mm either side of center. At Y = 0 the same seal still shows a 1.20 mm vertical gap. The tank divider gap at X = −477 falls from 48.05 mm on the skin-only baseline to 10.11 mm under the new crossmember. The right side probe at X = −560 reads 0.81 mm. The nose and bucket probes still reach the outer skin. These checks do not establish sealing pressure, watertightness or safe latch operation.
+
+For a useful physical comparison, measure the hood skin to inner flange at the center crossmember and both hinge lands, the uncompressed seal height and the cowl groove depth at Y = 0 and ±335. A full-size side tracing of the hinge with bolt centers and a photo of both drains beside a rule would resolve the scale and suffix questions.
+
+### Rebuild and audit
+
+Use FreeCAD Python with [hood_detail.py](hood_detail.py), which imports [hood_web.py](hood_web.py). Then run `python cad/fitments/exchange.py HoodDetail` with OCP, [hood_check.py](hood_check.py) with FreeCAD and [hood_sheet.py](hood_sheet.py) with Pillow. Publish `hooddetail` through [cooler_web.py](cooler_web.py). [Internal comparisons](hooddetail-fit.json) check the 23 solids. The default STEP integration shifted the calculated centroid of the thin pressing by 0.00213 mm. [Adaptive integration and two-way edge samples](hood-exchange.json) resolve the difference below 0.001 mm without changing the geometry.
+
+## Front trunk seals
+
+[Open trunk](https://tk0130.github.io/Open-914/#gutter) · [Closed lid](https://tk0130.github.io/Open-914/#gutterfit) · [Headlamp ledge](https://tk0130.github.io/Open-914/#sealprofile) · [Bare gutter](https://tk0130.github.io/Open-914/#trough) · [FreeCAD comparison](GutterFit.FCStd) · [New solids](Gutter.FCStd) · [STEP](Gutter.step)
+
+[US PET 803-00, items 6 and 7](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=313) shows the stepped outline and separates the center strip. [PMB's kit photo](https://pmbperformance.com/products/front-trunk-and-bulkhead-seal-kit-for-porsche-914-all-years) shows a complete perimeter frame and a separate coil. The [1974 car in lot 43444](https://bringatrailer.com/listing/1974-porsche-914-2-0-40/) shows the bonded turns along both lamp boxes, a bow across the latch panel and a second strip curving around the strut tops. See the frontal open-trunk view and the close-up of the stamped chassis number. The [installation notes](https://wiki.914rubber.com/doku.php?id=front_trunk_seal) describe the thin edge facing up and a stepped corner on the replacement. The [bulkhead listing](https://914rubber.com/bulkhead-seal-for-front-rear-trunk) identifies the strip that separates the tank from the luggage space.
+
+* **914 511 901 10** is one gasket. Eight solids distinguish the nose, two pairs of headlamp returns, two side runs and the scuttle segment. The foot, offset shoulder and inclined wiping edge follow the PET inset. The 14 mm foot, 17 mm height, lip section and radii are estimates. The aft segment uses a narrower, tilted section inside the existing U01 pressing. Small reliefs at the mitres and open end transitions at the scuttle stand in for unmeasured bonded corners.
+* **914 511 902 10** follows the F04 flange and turns outboard past the tank. The tower bends use a cubic control polygon with a constant section. The suffix follows the replacement listing. PET also lists 914 511 902 12. Confirm the original profile and application before substituting either one.
+* **Seven sheet-metal returns** are associated with the cross panel, wheelhouses and headlamp pockets. PET numbers identify their parent panels. These are local sections of the pressings. The 1.2 mm stock, 17.6 mm clear trough width, return heights, bend radii, 9 mm nose bow and weld lands are trial dimensions. The cowl already carries the eighth channel. No drain holes, adhesive, seam sealer or spot welds have been inferred.
+
+![Vertical sections of the side channel, cowl channel and fuel tank divider](gutter.png)
+
+The bed follows the double crown of FitE05 in the **revised body coordinates**. The comparison includes both revised wings, both translated headlamp covers, U01, F04 and the outer lid. Toggle FitE05 to inspect the closing line. [Internal intersections](gutter-fit.json) and [panel checks](gutter-check.json) use the saved solids. This skin-only baseline excludes the [new inner pressing](#front-lid-hardware). The 2.31 to 2.70 mm perimeter gaps and 48.05 mm divider gap are vertical samples to that skin. They do not predict rubber squeeze. The original master and its older lid structure remain separate. Useful measurements include an end view of each uncompressed extrusion beside a scale, channel depths at the lamps and latch, both corner radii and a transverse section through the closed lid reinforcement above the tank wall. The current studies cannot establish drainage or weather resistance.
+
+Rebuild with FreeCAD Python in order using [gutter.py](gutter.py), [gutter_check.py](gutter_check.py) and [gutter_sections.py](gutter_sections.py). Run [gutter_sheet.py](gutter_sheet.py) with Pillow to draw the saved cuts. The section positions are in the vehicle frame in mm. The 1,312 mm model span checks the end curves for regressions. The actual span is unknown.
+
+## Boge rear dampers
+
+[Pair](https://tk0130.github.io/Open-914/#boge) · [One damper](https://tk0130.github.io/Open-914/#damper) · [Lower eye](https://tk0130.github.io/Open-914/#damperfoot) · [Rod and cap](https://tk0130.github.io/Open-914/#damperhead) · [FreeCAD](Boge.FCStd) · [STEP](Boge.step)
+
+[US PET 502-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=244) specifies **914 333 051 02** for the four-cylinder Boge pair and **914 333 503 00** for the stepped caps. The line drawing guides the lower eye, pan ledges, cylindrical housing, rod and raised cap boss. The guide, scraper and rubber-to-sleeve interface are inferred exterior details. Seven pieces describe each damper assembly and the cap is a separate service part. The Bilstein support ring has been left out.
+
+The [Bilstein replacement data](https://eeuroparts.com/product/bilstein-24-001793-suspension-shock-absorber-rear) list an 18 mm eye. That agrees with the existing nominal pin. The 18.2 mm sleeve bore, 32 mm sleeve width, 44.5 mm barrel, 16 mm rod, seat location, cap section and 460 mm eye-to-shoulder display length are estimates. The M12 × 1.5 stud follows the upper hardware study. The free spring remains separate. No load curve, piston internals, travel limits or installed angle are represented.
+
+[Interface checks](boge-check.json) place the existing pin in the eye and compare the lower pan and stop disc locally. The cup and cap touch their respective seats in these separate checks, with 0.10 mm radial clearance to the pin. The [previous pin budget](hardware-check.json) leaves 18.5 mm before the eye and exposed threads. The trial sleeve exceeds it by **13.5 mm**. Measure the actual underhead length, trailing arm sleeve, clamped eye width, washer stack and thread projection together before revising the mount. This discrepancy belongs to the model.
+
+Run [boge.py](boge.py) with FreeCAD, then `python cad/fitments/exchange.py Boge` with OCP and [boge_check.py](boge_check.py) with FreeCAD. The [STEP audit](boge-exchange.json) checks trimmed edges in both directions and independently integrates the two helical rods. The [pair checks](boge-fit.json) cover overlapping bounding boxes in the loose assembly. Publish both mesh sets with [cooler_web.py](cooler_web.py) and the viewer mesh simplifier.
+
+## Rear stabilizer
+
+[Assembly in 3D](https://tk0130.github.io/Open-914/#sway) · [Bar plan](https://tk0130.github.io/Open-914/#swaybar) · [Early support](https://tk0130.github.io/Open-914/#swaymount) · [Lower ball joint](https://tk0130.github.io/Open-914/#swayjoint) · [FreeCAD with pins](SwayComparison.FCStd) · [FreeCAD additions](RearSway.FCStd) · [STEP additions](RearSway.step)
+
+**Image reference CAD for the optional 16 mm rear bar.** This is a loose assembly in a local coordinate frame. The 23 new parts cover nine catalog rows. The comparison includes two previously modeled [shock pins](#rear-suspension-hardware) rotated into the lower sockets. They account for the two extra viewer occurrences. The master car and its suspension positions remain unchanged.
+
+[![Sections through the opposed ball studs, link sockets and early sway bar bracket](sway.png)](sway.png)
+
+### 1974 configuration
+
+The US [PET 502-00 illustration](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=244), [bar and link entries](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) and [mounting parts](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=246) identify the parts below. Dimensions are in mm. Check equipment on the individual car.
+
+| Item | Catalog number | Qty | Evidence and detail |
+|---|---|---:|---|
+| 20 | 914 333 055 06 | 1 | PET gives Ø16. The [used original bar](https://www.aasesales.com/products/d8c-690929) shows a central offset, two straight bearing lands, swept returns and narrow forged tips. The model uses opposed integral ball ends. The [restored kit](https://914er-shop.info/en/stabiliser/stabilizer-rear-set-16mm) shows a different threaded connection. |
+| 21 | 914 333 057 00 | 2 | [Prekom replacement](https://www.prekom-usa.com/product/porsche-914-sway-bar-shackle-rear/) with two eye rings, chamfers and flared joints at the stem. The GRV finish entry adds no second set. |
+| 22 | 901 343 782 00 | 4 | [Socket photograph](https://www.aasesales.com/products/g1a-b52-28i-103331) and [replacement listing](https://www.ebay.com/p/192637936) suggest Ø26.8 outside and Ø19.5 inside. Treating these as lip and spherical pocket diameters is a hypothesis. The Ø22.4 waist and Ø14.5 throats need a physical section. |
+| 23 | 914 333 565 01 | 2 shared | The same number appears at item 16. The comparison uses the previous two service pins and avoids duplicating the BOM quantity. |
+| 24 | 901 333 793 01 | 2 | [16 mm rubber support](https://914rubber.com/16-mm-rear-sway-bar-bushing) with a flat backing face, split and two end flanges. The outer profile, slit position and 37 width are estimates. |
+| 25 | 901 333 753 01 | 2 | The [formed bow](https://www.fvd.net/en-us/shop/rear-sway-bar-bracket-911-930-1965-77-90133375301~p244282) has curved tab ends and reverse bends into the saddle. The section uses 2 sheet, R14 inside and 30 width. The pair of Ø9 holes on 54 centers follows the approximate six-to-one pitch to hole diameter ratio in the restored kit. |
+| 26, 27 | 900 075 087 03 and 900 027 015 03 | 4 each | PET M8 × 16 screws with actual right-hand helical cuts, and compressed B8 split rings. They share the [bearing hardware](#rear-bearing-carriers) section and head assumptions. Alternative suffixes and the second rubber option remain separate catalog entries. |
+| 28, 29 | 914 501 259 10 and 914 501 532 71 | 2 each | [Early kit](https://914rubber.com/914ltd-early-rear-sway-bar-mount-bracket-set) and [914 Limited views](https://914ltd.com/product/porsche-914-original-style-rear-sway-bar-mounts/) show a joggled strap, captive nuts and a five-hole plate with a sloping end. The reproduction is strengthened. Its profiles guide the trial, including a 21 rise and approximate 3 and 1.5 stock thicknesses. The 1975-on mount is excluded. |
+
+### Dimensions to verify
+
+* [Silhouette measurements](sway-scale.json) use two independent views of the same bar. Scaling the central offset by the apparent Ø16 cross section gives 36.27 and 39.73. The trial uses 36. At the returns the apparent ball spans are about 840 and 819. Perspective, the slant of the legs and uncertain camera positions affect these values. The modeled legs end at Y ±400 and the ball centers project another 23 outward, giving a trial span of 846. Its numerical equality to the [Group 8 floor gauge](#rear-mount-study) is coincidental. These dimensions have different endpoints.
+* The link eye ellipses in PR02006P imply roughly 90 center spacing if the eye OD is 28.6. Neither is a factory dimension. The trial bar is planar, the links are upright and the clamp centers are set 850 apart on the straight lands for inspection. Verify offset in Z, reach, ball coordinates, eye spacing, bracket pitch and angle on original parts before registration.
+* The [reopened solid checks](sway-check.json) find 0.25 radial space at each Ø19 ball. The two sockets on each link open toward opposite studs in the assembly. The open throats are smaller than the balls. The centered geometry cannot establish insertion, retention, elastic preload, friction or usable angular movement.
+* Both rubber blocks contact the bar, bow and stepped support in the model. Captive nuts use plain clearance envelopes. The bracket-to-reinforcement interval of 1 represents an unmeasured floor interface. No weld pattern, structural strength, hole placement on the car, alignment or travel is established.
+
+### Regeneration and checks
+
+Run [sway_scale.py](sway_scale.py) with the original [DSCN8575](https://www.aasesales.com/cdn/shop/files/DSCN8575_8889d297-c08b-415a-9f4c-c743dd22235c.jpg?v=1742935403) and [DSCN8578](https://www.aasesales.com/cdn/shop/files/DSCN8578.jpg?v=1742935420) images in order. After building the rear hardware, run [rear_sway.py](rear_sway.py) in FreeCAD Python, then `python cad/fitments/exchange.py RearSway` with OCP. The [adaptive check](sway-exchange.json) found a 0.00245 mm³ volume difference and less than 0.000002 mm maximum sampled boundary discrepancy between the native and exchanged bar. These are export checks only.
+
+Run [sway_check.py](sway_check.py) in FreeCAD Python for the neutral pin fixture, actual screw lead checks in both formats and section data. See the [pairwise interference results](rearsway-fit.json). Render [sway_sheet.py](sway_sheet.py) with Pillow, then publish rearsway with [cooler_web.py](cooler_web.py) after rearhardware. The browser reuses the original pin meshes with rigid rotations.
+
+## Rear suspension hardware
+
+[Full bench in 3D](https://tk0130.github.io/Open-914/#rearhardware) · [Lower pin](https://tk0130.github.io/Open-914/#pinball) · [M18 nut and ring](https://tk0130.github.io/Open-914/#shocknut) · [Pivot fasteners](https://tk0130.github.io/Open-914/#pivotlocks) · [Locking nut](https://tk0130.github.io/Open-914/#pivotnut) · [FreeCAD](RearHardware.FCStd) · [STEP](RearHardware.step)
+
+**Image reference CAD.** The bench contains 14 hardware items represented by 18 solids. Each of the four locking nuts has a separate insert for review. Both sides retain right-hand threads. The comparison leaves the vehicle, [mount study](#rear-mount-study) and suspension travel unchanged.
+
+[![Longitudinal cut of the lower pin in the existing sleeve and enlarged sections of the threads and locking nut](hardware.png)](hardware.png)
+
+### Catalog identity and scale
+
+The US [PET 502-00 illustration](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=244) draws a plain pin at 16 and a ball at 23. The following [damper list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) and [stabilizer list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=246) both specify **914 333 565 01**. The model uses two ball-ended service parts. P246-03 cross-references the pair at P245-54. Original plain-head equipment and stabilizer applicability on a particular 1974 car need confirmation.
+
+The [Prekom side view](https://prekom.si/product/porsche-914-sway-bar-bolt-rear/) supplies the profile. The [FVD oblique photo](https://www.fvd.net/en-us/shop/bushing-pin-914-91433356501~p237970) shows opposed flats on a round flange, a tapered neck, relief and a cropped ball. [Restoration Design](https://www.restoration-design.eu/914-rear-sway-bar-bolt.html) shows the same side view as Prekom and contributes no independent scale.
+
+The [photo calculation](hardware-scale.json) measures a median 6.765 pixels per turn in the 800 × 533 image. Using the mating nut's 1.5 mm pitch, the projected tip-to-face length is 121.51 mm. Allowing the scale to vary with the journal silhouette gives 126.86 mm. The model uses 124 mm as a provisional intermediate length. The second calculation assumes a cylindrical journal. These estimates do not bound manufacturing tolerances. The thread ends near 20 and the full journal begins near 23. The assumed Ø18 journal gives an apparent Ø19 ball and Ø35 flange. The trial uses Ø19 and Ø34 with 27 across flats. Verify the 4 mm flange thickness, center drill, runout and neck against an original pin.
+
+| Hardware | Evidence and comparison geometry in mm |
+|---|---|
+| 914 333 566 00 | Callout 17 shows a large washer at the pin. The Ø19 × Ø37 × 3 section and chamfers are provisional. |
+| 900 027 018 01 | B18 ring from PET. [DIN 127 B comparison](https://eshop.boellhoff.de/out/media/pdf/DIN_127_B_Stahl_Federstahl_mz___en.pdf#page=1) gives width 5 and thickness 3.5. The free model is 7.5 high with 18.4 bore and 28.4 OD. |
+| 900 078 007 02 | PET M18 × 1.5. [DIN 934 comparison](https://www.skdin.com/products/productid-0863FA00030) gives 27 across flats and 15 height. |
+| 999 084 029 02 | [PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=242) calls for four M14 × 1.5 nuts. [Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) describes self-locking fasteners. The [DIN 985 study](https://docs.rs-online.com/4365/A700000011075154.pdf#page=1) uses 22 across flats, 14 total height and a 9.5 metal hex. The rolled lip and captive polymer insert are an illustrative locking mechanism. Original construction is unknown. |
+| N 011 534 4 | Two [A15 pivot washers](https://www.delawareporscheparts.com/oem-parts/porsche-washer-n0115344). The [DIN 125 A comparison](https://www.pgb-europe.com/en-gb/9770/flat-washer-din-125a-m14-a2-15-28-25) supplies Ø15 × Ø28 × 2.5. The inner placement follows the [exploded view](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) as a hypothesis. |
+
+### Section checks and open dimensions
+
+The [geometric checks](hardware-check.json) use the saved arm sleeves independently of their car position. The fixture brings the washer against the pin shoulder and the 84 mm sleeve against the washer. The Ø19.3 sleeve clears the journal by 0.65 radially. With a 3 washer, 3.5 ring section and 15 nut, **18.5 mm remains for the shock eye and tip projection combined**. This balance assumes a flat spring ring. The enlarged thread view uses a nut indexed 3.75 from the tip for a separate mesh test. No damper eye or compressed ring is in that view. Measure the sleeve length, pin reach, actual bushing width, washers and usable thread together before changing the arm.
+
+The pivot nut sections reproduce the earlier 0.5 inner allowance and 2 mm outer deficit against the trial studs. The diameter profiles follow [metric thread references](https://amesweb.info/screws/metric-thread-chart.aspx) with modeled clearance. Thread fit, insert compression, strength and torque are unverified. No parts are approved for fabrication or suspension repair.
+
+### Reproduce the checks
+
+1. Run [hardware_scale.py](hardware_scale.py) on the original [PR98010P.jpg](https://prekom.si/wp-content/uploads/2021/11/PR98010P.jpg).
+2. Use FreeCAD Python for [rear_hardware.py](rear_hardware.py) and [hardware_check.py](hardware_check.py) after building the arms and mount study. [Bench interferences](rearhardware-fit.json) are checked on reopened solids. The thread checks compare successive flank locations in FreeCAD and STEP and test one indexed M18 pair per side.
+3. Run `python cad/fitments/exchange.py RearHardware` with OCP. Direct volume integration differed by 0.535 mm³ per pin. The [independent audit](hardware-exchange.json) checks trimmed boundaries and reduces the volume difference to 0.0053 mm³ or less. Run [hardware_sheet.py](hardware_sheet.py) with Pillow and publish rearhardware using [cooler_web.py](cooler_web.py).
+
+## Rear mount study
+
+[Right in 3D](https://tk0130.github.io/Open-914/#mountcheck) · [Left](https://tk0130.github.io/Open-914/#mountleft) · [Rails and seats](https://tk0130.github.io/Open-914/#mountpair) · [42-part FreeCAD comparison](MountComparison.FCStd) · [Eight body and shim variants in FreeCAD](Mounts.FCStd) · [STEP](Mounts.step)
+
+**Image reference CAD. Installed geometry remains open.** This comparison holds both [arm studies](#trailing-arms) fixed and changes the body interfaces. The two arms and their brackets share the same image-derived dimensions. A clean fit against them cannot establish original tolerances. The master, [previous rail](https://tk0130.github.io/Open-914/#armrail) and [old consoles](https://tk0130.github.io/Open-914/#armfit) remain available for comparison.
+
+[![Saved rail and arm section, pivot stud sections and candidate gauge hole](mounts.png)](mounts.png)
+
+### Factory references and remaining measurements
+
+The Porsche 914 Workshop Manual, [Group 8, sheet 18.1-3/1, dimension c](https://documents.cdn.ifixit.com/aAOKKbQxSVbGeMVx.pdf#page=137) specifies **846 mm** between the floor form-bead center and bolt-head center. The manual uses an approximately 230 mm M10 gauge bolt in the rear outer attaching hole. Projection to the top of its head is **182 mm**. The floor locating recesses have front spacing 1184, rear spacing 1272 and cross diagonal 1760 mm (e, f, d). These check body registration. A single distance from the bead constrains the head to a sphere and leaves the pivot, pad orientation and rail section undetermined. The [December 1973 repair instructions](https://documents.cdn.ifixit.com/aAOKKbQxSVbGeMVx.pdf#page=138) specify an alignment frame for damage at these mounts and identify the Celette MUF 5 / 5 R and ENS 153 adapters.
+
+X increases aft, Y right, Z up, in mm. Trial C is the aft member of the two more outboard holes. Its seat is at (1570.21, ±684.82, 122), with a vertical test axis putting the head at Z −60. **Hole correspondence, axis direction and the floor bead are unverified.** The [original gauge](console-gauge.json) applies to the earlier console only. The [new report](mount-check.json) leaves the bead and residual empty. No point was back-solved to force an 846 result. See the [survey form](../../docs/survey.md#rear-mount-survey) for the missing measurements. Obtain a registered original shell survey or a dimensioned adapter drawing before setting alignment, travel or installed suspension positions.
+
+### What changed in the comparison
+
+| Region | Evidence and modeling decision | Result on each side |
+|---|---|---|
+| [Longitudinal](https://tk0130.github.io/Open-914/#mountprofile) | The rising underside in [PP331](https://www.restoration-design.com/store/product/PP331), the web in [PP351](https://www.restoration-design.com/store/product/PP351) and [repair photographs](https://zyyz.com/motorsport/project_914_03_02.htm) guide the form. The fitted lower surface starts rising near X 1490, reaches Z 141 at X 1610 and rejoins Z 250 at X 1900. Shorter beads keep their original upper ends. The upper skin, lateral section, forward joint and axle station stay fixed. | Each pressing previously intersected the rail by 1,572 mm³. Minimum 3D distances are now 15.93 mm to each pressing and 14.82 mm to the tube. The sill splice, engine support and both consoles still touch the rail. |
+| [Inner boss](https://tk0130.github.io/Open-914/#mountboss) | [PP318](https://www.restoration-design.com/store/product/PP318) and the repair sequence show a shallow rim on a formed web. The trial replaces the 21 mm axial boss with a 4 mm land at absolute Y 416–420 and shortens the returns to the same wall. Bore Ø15.2 and X/Z 1540/74 remain estimates. | Stud exposure rises from zero to 17 mm. Shell gauge, reinforcing layers, the exact land and the pivot position require a section or scan. |
+| [Outer console](https://tk0130.github.io/Open-914/#mountpad) | [PP318IL](https://www.restoration-design.com/store/product/PP318IL) and [PP318IR](https://www.restoration-design.com/store/product/PP318IR) show an asymmetric hollow stamping with three collars. The old pad was 25 mm below the example shim top. This tray places its three seats against a 3 mm [shim](#rear-alignment-hardware) on the carrier at Z 119. | All three Ø8.5 pilot axes match the saved plate pattern. Ø10 shank tools pass through plate, carrier and shim up to the seats. No threads, welds, nut seating or fastener strength validated. The two shims are examples of P242-23 and add no BOM quantity. |
+
+The [photo check](mount-photo.json) uses the 350 × 350 left pad image and [914Rubber shim](https://914rubber.com/914-trailing-arm-shim-hw-kit). With the remote boss assigned to the toe fork A, the upper and lower near bosses are compared to pairs drawn from top fork B, large hole C and small hole D. Under weak perspective the smaller/larger singular value ratio of the planar mapping should resemble the apparent axis ratio of a circular shoulder, about 31/39 = 0.795. ABC gives 0.802, ABD 0.480 and ACD 0.699. Varying each picked coordinate by −2, 0 or +2 pixels gives overlapping ranges for ABC and ACD. Three points fully determine this mapping. This is a plausibility check with no independent scale. Both the carrier and console use ABC by construction.
+
+**Fastener check remains open.** [Porsche Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) and [US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) distinguish the three M10 × 55 body screws per side from M14 × 1.5 pivot nuts. For comparison a [DIN 985 nut](https://docs.rs-online.com/4365/A700000011075154.pdf#page=1) is 14 mm high and a [15 × 28 washer](https://www.pgb-europe.com/en-gb/9770/flat-washer-din-125a-m14-a2-15-28-25) is 2.5 mm thick. The inner trial leaves only 0.5 mm beyond that example stack before chamfer and runout. The 9 mm outer cheek leaves 12 mm of stud, **2 mm short of the example nut alone**. Original locknut height, stud lengths, effective threads, washer placement and bracket thickness need direct measurement. No stud was extended to hide this discrepancy.
+
+### Reproduction
+
+Build the prior body, arm and alignment studies first. Run [rear_jig.py](rear_jig.py) and [mount_check.py](mount_check.py) in FreeCAD Python. The [internal check](mounts-fit.json) and [external checks](mount-check.json) use reopened solids, bounding-box filtering and a 0.001 mm³ interference threshold. They cover the comparison parts and selected neighbors in one pose. The master has separate unresolved wheel and chassis conflicts. Run [mount_photo.py](mount_photo.py) with NumPy, [mount_sheet.py](mount_sheet.py) with Pillow and publish mounts with [cooler_web.py](cooler_web.py). The section plot uses different horizontal and vertical scales. The pivot details use equal scales. The seat sketch identifies the holes only.
+
+## Trailing arms
+
+[Right arm](https://tk0130.github.io/Open-914/#arms) · [Left arm](https://tk0130.github.io/Open-914/#armleft) · [Open the box](https://tk0130.github.io/Open-914/#armbox) · [Pivot](https://tk0130.github.io/Open-914/#armpivot) · [End plug and bushing](https://tk0130.github.io/Open-914/#armend) · [Outer bracket](https://tk0130.github.io/Open-914/#armbracket)
+
+**Image reference CAD.** The [paired assembly](TrailingArms.FCStd) combines 34 new components with the existing 20 carrier and retainer parts. [FreeCAD](Arms.FCStd) and [STEP](Arms.step) contain the 34 additions. All dimensions below are in mm. The [console overlay](PivotComparison.FCStd) and [rail overlay](ArmRail.FCStd) deliberately preserve conflicts. Both sides are static studies outside the active vehicle assembly.
+
+![Right pivot section and the outer bracket pattern overlaid on the current console](arms.png)
+
+### Evidence for the model
+
+* [US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) lists the arms with bearings as 914 331 057 03 left and 914 331 058 03 right. The component labels use the parent number. [Group 5 workshop data](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) specifies M14 × 1.5 pivot nuts, M10 × 55 body bolts and M18 × 1.5 lower damper nuts. The pivot ends show major-diameter envelopes and reliefs. The lower sleeve uses a trial 19.3 bore. The nuts and washers remain open.
+* [Original arm photographs](https://www.ebay.com/itm/364911247744) show the seam, flared central barrel, scalloped brace, open axle throat, smaller pass-through, shock eye and folded line stays. The donor is identified as 1970–71. The mirrored stays, sheet gauge of 2.4, outer draws of radius 7, sleeve locations and gusset depth are estimates for review. The inner and outer skins close on the seam. The previous bearing carrier stays on its wheel datum, X 1940, Z 150. The 97 throat continues through the arm.
+* [914Rubber describes the factory hollow shaft and welded ends](https://914rubber.com/solid-stainless-steel-trailing-arm-pivot-shaft-set). The model includes a hollow tube, separate shouldered end plugs and two bushings on each arm. [Elephant Racing installation photos](https://www.design911.co.uk/uploads/pdfs/2290002_Trailing-Arm-Rubber-Bushing-Instructions.pdf#page=3) show the flange orientation. [Bushing photos](https://914rubber.com/rear-trailing-arm-bushing-for-porsche-914) inform the bevel, lip and shoulder. Internal pilots, tube wall and elastomer section need measurement. Weld penetration, compressive fit and stiffness are unverified.
+* The [Prekom comparison shaft](https://www.prekom-usa.com/wp-content/uploads/2021/11/PR98025P.jpg) is an aftermarket part. [Scale calculation](arm_scale.py) uses the dominant thread period in two end crops with the documented 1.5 pitch. The [two estimates](arm-scale.json) give 306–326 between shoulders and 26.3–28.1 across the journal. The 316 span and 28 journal are trial values. A nominal 14 crest checks at 12.92–13.79. Foreshortening, pixel resolution and the different part prevent a tolerance claim. The projected bushing body is about 38.3 at this scale. The trial uses 38 body, 52 flange and 28.24 bore.
+* PET items 5 and 6 are the outer carriers 914 331 051 01 / 052 01 and clamping plates 914 331 515 01 / 516 01. The [exploded drawing](https://www.autoatlanta.com/pages/914-70-76-parts/501-00) supports a dropped pivot cheek, three slots and a stepped plate. [Installed carrier photographs](https://patrickmotorsports.com/products/sus914331052rtkwcbpms) show modified toe hardware. Only the general carrier form is used here. The three centres follow A, B and C of the [camber shim study](#rear-alignment-hardware). The pattern choice, slot direction, bracket depth and joggles require confirmation on original parts.
+
+### What fits and what conflicts
+
+[Console in 3D](https://tk0130.github.io/Open-914/#armfit) · [Rail in 3D](https://tk0130.github.io/Open-914/#armrail) · [Registration results](arms-registration.json) · [Internal checks](arms-fit.json)
+
+The first box occupied absolute Y 548–620 and crossed the wheel and tire. The trial moves the box and brace 38 inboard to Y 510–582 at the side faces and lengthens the throat. This is a packaging assumption. At zero camber the revised outer pressing clears the wheel by 29.5 and the tire by 27.0. The brace clears the tire by 14.51. The CV outer race and cap each have 1.5 radial clearance to the sleeve. No common volume above 0.001 mm³ was found in the internal pairs or against the tested wheel-end parts and example shim.
+
+| Comparison | CAD result and implication |
+|---|---|
+| Inner attachment | Axis X 1540, Z 74 shared by construction. The inboard shoulder sits at absolute Y 420. The trial 21 stud ends flush with the modeled boss, leaving no thread for the nut. Check boss depth and stud projection. |
+| Outer pilot spacing | The widest slot centres are 85.90 apart. The largest console span is 58.14. A nominal 10 bolt can move at most 5 along and 1 across each 20 × 12 slot. Even allowing both centres to move by √26, at least **17.57** remains. No in-plane rotation or translation resolves that discrepancy on this three-hole hypothesis. |
+| Vertical registration | With the 3 shim example the bracket stack reaches Z 122 against a Z 97 console land. The tube, bracket and pressure plate intersect the console. The required shim stack is unknown. |
+| Longitudinal member | Each shell half overlaps the current rail by about 1,572 mm³ per side. The arm has no validated installed angle. The shock eye is a trial feature and has not been registered to a damper. |
+
+**Measurements needed.** On an identified 1974 arm, record shoulder span and threaded projections, pivot-to-hub and pivot-to-shock-eye centres, and the perpendicular offset from the hub mounting face to the arm sides. On the body record the three M10 centres and their mounting plane relative to the inner pivot axis. Photograph the original bracket with the pressure plate and shim removed. These checks come before suspension travel or exhaust clearance work.
+
+Run [arms.py](arms.py), [arm_check.py](arm_check.py) and [arm_case.py](arm_case.py) in FreeCAD Python after building the wheel ends, shims, registered body and master. Run [arm_sheet.py](arm_sheet.py) and `cooler_web.publish('arms')` in project Python. To reproduce the scale comparison, pass the original 800 × 533 PR98025P.jpg to [arm_scale.py](arm_scale.py).
+
+## Rear bearing carriers
+
+[Left end](https://tk0130.github.io/Open-914/#wheelends) · [Right end](https://tk0130.github.io/Open-914/#endright) · [Retainer](https://tk0130.github.io/Open-914/#endplate) · [Screw and ring](https://tk0130.github.io/Open-914/#endbolt) · [Hub assembly](https://tk0130.github.io/Open-914/#endstack) · [With disc](https://tk0130.github.io/Open-914/#enddisc)
+
+**Image reference CAD.** [FreeCAD](WheelEnds.FCStd) and [STEP](WheelEnds.step) contain 20 solids. The [assembled left corner](RearCorner.FCStd) includes the existing hub, stub axle, double-row bearing and 72.5 mm rotor. These are upright static comparisons at the existing wheel datum. The [trailing arm study](#trailing-arms) includes the arm box, pivot tube and outer pivot bracket. Toe adjustment remains open. Keep these studies separate from the installed master until the suspension datums can be checked.
+
+![Section through the right wheel end, showing the outer-ring shoulder, retainer and threaded fastening](wheelends.png)
+
+### Catalog and dimensions
+
+The [US PET illustration and list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) and [501-00 cross-check](https://www.autoatlanta.com/pages/914-70-76-parts/501-00) identify the parts. Dimensions below are in mm.
+
+| Item | Porsche number | Evidence and limits |
+|---|---|---|
+| 1 | 914 331 057 03 L / 058 03 R | Partial wishbones. The [stripped 1970–71 arm](https://www.ebay.com/itm/364911247744) shows the sleeve, four projecting bosses and relieved brake ears. That earlier part only supports a shape comparison. The [replacement bearing](https://www.mecatechnic.com/en-GB/p/rear-wheel-bearing-for-porsche-914_RS90515) sets the 42 × 75 × 37 envelope. [PMB](https://pmbperformance.com/products/930-erx-brake-calipers-for-porsche-911-912-914-65-89) gives 3 inches (76.2) between rear caliper bolts. The 12.8 clearance holes use the M12 fastener on PET 603-00, row P258-17, as a guide. The 92 offset ahead of the axle, 12 ear thickness, shoulder depths, web contour, bore relief and cast transitions are provisional. |
+| 11 | 914 331 213 00 | Two pressed housings. [Three views of an original retainer](https://www.ebay.co.uk/itm/364922266276) inform the curved perimeter, central return and rim. Model choices include a 98 maximum span, 62 aperture, four 9 holes, 2 sheet, 8.2 overall height and 6.5 central return. Gauge, installed orientation and radii need confirmation. |
+| 12 | 900 075 078 03 | Eight M8 × 15 screws. [Hex-head comparison](https://lz-engineering.com/engineering-center/iso-4017/) for 13 across flats and 5.3 head height. [Metric thread profile](https://chipatlas.net/drawings-and-tolerances/iso-metric-threads/) for a 1.25 lead with rounded root and an end chamfer. Blind receiver holes show the thread envelope at 8.06 with an entry bevel and drill point. No female thread, strength class or engagement claim. |
+| 13 | 900 027 015 03 | Eight [B8 spring rings](https://www.mavment.com/en/washers-spare-parts-porsche-356/2359-spring-ring-b-8-90002701503.html). The [comparison table](https://www.tme.eu/Document/69f44140e7a46d9df29a67012be0b475/BN585.pdf#page=1) informs the 8.3 bore, 14.5 outside and 2 section. The split and compressed state are assumptions. Both -03 selections are provisional. The alternative -02 lines remain open. |
+
+### Scale and fit checks
+
+[Photo picks and calculation](bearing_photo.py) · [Scale results](bearing-photo.json) · [Internal intersections](wheelends-fit.json) · [Wheel-end checks](bearing-check.json)
+
+The four fixing centres define a square in each photograph. Rectifying each plane separately and fitting the known 75 bearing OD gives a 65.37 pitch estimate. The independent inner edge comes out at 42.95 against 42 nominal. That difference and about 0.66 radial RMS at the outer ring show why this is unsuitable as a machining template. The second photo suggests a 61.91 aperture and 8.69 fixing hole. The raised aperture lies above the plane of the screw holes, so the projection also includes parallax. The CAD uses 65 square pitch on both sides.
+
+At X 1940 and Z 150 the outer ring spans absolute Y 661.25 to 698.25. The [face intersections](bearing-lands.json) on each side give a continuous 3.5 wide annulus at the shoulder (768.6 mm²) and a 2.4 wide annulus under the retainer (535.3 mm²). These areas describe geometric contact only. The closest modeled gap to the stub is 1.14. The plate clears the outboard seal by 1.08 and the hub by 3.38. The first screw clears the hub by 5.62. The 72.5 and 79.5 rotor options leave 9 and 2 respectively at the carrier. Neither value establishes which disc belongs on a particular car. The mounting pad location is inferred and the caliper is absent.
+
+The internal check uses the actual 20 solids. The external check compares the new parts with the bearing, half-shaft joint, hub, stub, wheel, tire, fasteners and both rotor alternatives. It uses enclosing cylinders for screw interference against those external parts. Distances use the original BReps. The screw witness line at radius 3.6 confirms 1.25 pitch through the full turns after STEP import. There is no bearing press fit, fastener preload, motion or service clearance validation.
+
+**For review**, measure both hole pitches and the diagonal on a 1974 arm, then measure from the bearing abutment to the retainer face and caliper mounting face. Include the arm casting identification and a square-on photograph with a scale at the machined face. A side-on photo of the removed plate with its gauge and both return heights would resolve the draw depth.
+
+Rebuild with [bearing_photo.py](bearing_photo.py) in project Python, then [bearing_seats.py](bearing_seats.py), [bearing_check.py](bearing_check.py), [bearing_lands.py](bearing_lands.py) and [bearing_corner.py](bearing_corner.py) in FreeCAD Python. Run [bearing_sheet.py](bearing_sheet.py) and `cooler_web.publish('wheelends')` in project Python from this directory.
+
+## Rear alignment hardware
+
+[Kit in 3D](https://tk0130.github.io/Open-914/#shimkit) · [Shims](https://tk0130.github.io/Open-914/#camshims) · [Bolt and washer](https://tk0130.github.io/Open-914/#cambolt) · [Stopper](https://tk0130.github.io/Open-914/#camplug) · [FreeCAD](ShimKit.FCStd) · [STEP](ShimKit.step)
+
+**Image reference CAD.** This bench study covers six previously unmodeled lines on [US PET plate 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241). The 21 solids represent six sets of hardware plus one sample of each available shim thickness. The two rows of screws correspond to opposite sides of the car. Their display positions carry no chassis coordinates. The [factory explanation of rear alignment](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=94) places shims between the outer bearing and the chassis. The required stack varies with the vehicle.
+
+![Plate cutting profile, longitudinal bolt section and related hardware](shimkit.png)
+
+| PET item | Part number | What the model represents |
+|---|---|---|
+| 2 | 900 074 192 01 | Six M10 × 55 hex bolts. The [DIN 931 comparison part](https://eshop.wuerth.de/Hexagon-bolt-with-shank-DIN-931-steel-88-plain-SCR-HEX-DIN931-88-WS17-M10X55/005110%2055.sku/en/US/EUR/) provides 17 across flats, 6.4 head height and a nominal 26 mm threaded end. The model uses a [coarse 1.5 mm pitch](https://chipatlas.net/drawings-and-tolerances/iso-metric-threads/), 60° flanks, rounded roots and a chamfered end. The lead termination, under-head fillet, finish and original fastener class are unverified. |
+| 3 | N 015 375 1 | Six M10 lock washers. The [replacement kit](https://914rubber.com/914-trailing-arm-shim-hw-kit) shows split washers. A [DIN 127 comparison table](https://www.wasi.de/fileadmin/wasi/pdf/Kataloge/Kataloge/WASI_NORM-Katalog_2105_DE.pdf#page=47) informs the 3.5 × 2.2 section and 4.4 free height. The trial bore is 10.3. Gap angle and edge rounds are estimates. |
+| 4 | PCG 331 520 00 | Six plugs. The [parts diagram](https://www.autoatlanta.com/pages/914-70-76-parts/501-00) and kit photograph support the count and visible cap. A roughly 14.6 mm lip follows the image. The reverse cavity, taper and retention bead are illustrative. |
+| 9 | 914 331 533 03 / 04 / 05 | [PMB photos and thickness mapping](https://pmbperformance.com/products/camber-shims) agree with the 2, 3 and 4 mm PET options. The two forked ends, two unequal bores, elbow radius and long opening follow the [914Rubber kit photo](https://zmedia.zoeysite.com/zcom-media/sites/a0iE000000GY4ZFIA1/media/catalog/product/9/1/914tashwk_2.jpg). The vendor's additional 5 mm option has no matching line here. |
+
+**Pattern check.** The [measured feature table](shim-check.json) stores the picks from the uppermost plate in the 1500 × 1500 vendor photograph. The lower round hole is the origin. The lower edge slope is about 0.02, and the adjacent nominal M10 shank is about 60 pixels across. The trial scale of 6.05 pixels/mm gives a blank about 106 × 89 mm. Length along the photographed 55 mm screw suggests a different scale, about 6.3 pixels/mm. Perspective, lighting and possible differences between the replacement and original parts limit this trace. Only the stock thicknesses have catalog support.
+
+The [earlier console](https://tk0130.github.io/Open-914/#consolefit) has a three-pilot triangle with sides 26, 52 and 58.14 mm. Comparing sorted side lengths against every triple of A–D in the drawing gives a smallest worst-side difference of 13.62 mm. That comparison uses the two open slot roots and the two round centers. It excludes travel along the open slots and the long window. It cannot establish whether the parts assemble. The console and its [factory gauge](ConsoleGauge.FCStd) remain unchanged.
+
+**Useful measurements** include a flat scan with a ruler, identification of which three openings take the bolts, distances between the threaded bosses, and a side view of the stopper with dimensions. Please include the side and model year in a [measurement report](https://github.com/TK0130/Open-914/issues/new).
+
+**Rebuild and checks.** Run [shim_kit.py](shim_kit.py) and [shim_check.py](shim_check.py) in FreeCAD Python. Then run [shim_plate.py](shim_plate.py) and `cooler_web.publish('shimkit')` from this directory in the project Python environment. The [intersection report](shimkit-fit.json) covers the six bolt and washer pairs in their free state. The saved bolt and STEP reimport both show 1.50 mm pitch on a line at radius 4.52 through the threaded end. The contour and thickness checks use the native solids. There is no installed suspension or load case.
+
+## Body registration
+
+[Inspect the revised exterior](https://tk0130.github.io/Open-914/#corrected) · [286-part FreeCAD assembly](BodyFit.FCStd) · [Pillars and doors](https://tk0130.github.io/Open-914/#doorstations) · [Measured stations](body-fit.json)
+
+**Provisional geometry.** The 1974 guard length and two pillar measurements agree with published dimensions. The front and rear split, absolute door location and suspension pivot are estimates. This separate exterior and rear structure study keeps both axle centers fixed. The complete car, drive and cabin files remain available at their earlier positions. Substituting these parts into those assemblies without reconciling the adjoining panels will create mismatches.
+
+![Side elevation projected from the revised parts with overhangs and fixed-hub clearance readings](body-fit.png)
+
+### What controls the fit
+
+| Check in mm | Reference | Reopened study |
+|---|---|---|
+| Guard to guard | [1974 owner's manual](https://p914.org/p914_dim_74.htm) and [US technical data, p. 4](https://xr793.com/wp-content/uploads/2020/07/1974-Porsche-914-V2.pdf#page=4) give 4095 overall and 2450 wheelbase | X −1337 to +2758. The original guards spanned 4395.87. |
+| Axles and tracks | [Factory technical table](https://www.thesamba.com/vw/archives/lit/1974_75_914_tech_german/1974_75%20914%20Technical%20German.pdf#page=3) gives 1343 front and 1383 rear on 5½J rims | Wheel centers retained at (−510, ±671.5, 150) and (1940, ±691.5, 150). X increases aft. |
+| Door opening h | [Group 8 body dimensions](https://documents.cdn.ifixit.com/aAOKKbQxSVbGeMVx.pdf#page=130) and [Auer, h and i](https://www.auer-automobile.de/914-service-und-information/karosseriema%C3%9Fe/) specify 1039 ±1 between the switch bulge and lock-plate recess | X 4.4 to 1043.4 on both sides, probed at absolute Y 710 and Z 386. The formed switch land follows the existing recess depth. Its diameter and draw are estimates. |
+| Hinge pillars i | 1503 transversely between corresponding bores | Both levels at Y ±751.5, measured on cylindrical surfaces. The study retains the existing hole sizes and vertical pitch. |
+
+**How the split was chosen.** The [raw projections](body-stations.json) use the manual side elevation and the [US brochure photograph](https://xr793.com/wp-content/uploads/2020/07/1974-Porsche-914-V2.pdf#page=1). Their unconstrained lengths differ from the printed value by +81 and −127 mm. Their estimates of front minus rear overhang are +39 and −21 mm. Giving those differences equal weight and imposing a sum of 1645 gives 827 front and 818 rear, rounded to whole millimetres. The guard shifts are +103.87 and −197 respectively. The projection spread rules out a tolerance claim.
+
+**Door placement.** Fit the two lower skin corners in both images with the existing 1031 mm pressing. The four leading-edge estimates are −5.17, −26.52, +8.27 and −1.90 mm. Rounding their mean to a 20 mm station gives X 0. The door and glass package moves forward 104 mm. The revised wing and quarter edges are at X −4 and 1035. The 4 mm shut lines are modelling allowances. See [hinge pillar repair photographs](https://zyyz.com/motorsport/project_914_03_04.htm).
+
+**Surfaces.** [Skins.step](Skins.step) contains the hinge posts, four flanks and both outer lid skins. The [station generator](stations_fit.py) moves the interpolation nets, retains the traced wheel lips and lamp lands, and reopens the lamp cuts. The front and rear lids are external lofts only. The grids, hems and luggage openings need separate registration. In particular, the front outer skin now spans about 867 mm in X. Group 8 dimension d measures 1074 from the cowl edge to the inner seal-bed flange. Those reference edges still need locating. The rear floor and tail flange check q (778), continuous gutter width r (1359) and diagonal s (1588) also remain open. The earlier width and height discrepancies remain. Do not use a skin bounding box as a substitute for any of these checks.
+
+### Rear structure and console gauge
+
+[Wheelhouse](https://tk0130.github.io/Open-914/#archfit) · [Console](https://tk0130.github.io/Open-914/#consolefit) · [Arches.step](Arches.step) · [Returns.step](Returns.step) · [Factory gauge reference](ConsoleGauge.FCStd)
+
+* The [PP331](https://www.restoration-design.com/store/product/PP331) and [PP351](https://www.restoration-design.com/store/product/PP351) repair sections and [shell repair photographs](https://zyyz.com/motorsport/project_914_03_02.htm) inform the rail and inner wing construction. Both 372 mm beaded crowns and their cheek openings now share wheel X 1940, Z 150. The engine and luggage panels use 344 mm lower reliefs with shortened draws. The rail keeps its console land at absolute Y 608, then tapers to 598 across the wheel. Both open aft ends follow the rear guard correction. The shock pocket narrows at the foot while retaining the Ø30 upper opening, upper seat and mount contact. The two profile radii and the amount of relief are trial choices.
+* The [outer console photo](https://www.restoration-design.com/store/product/PP318) informs the folded bracket and three raised bosses. The model retains Ø8.5 pilot holes for nominal M10 hardware and the Ø15.2 inner pivot bore. The fore/aft and lateral pilot pitches of 52 and 26 are estimates. Both consoles move together from X 1616 to 1540. The controlling inequality is X + 62 + 8 ≤ 1940 − 323, rounded down to a 10 mm station. The terms are the bracket reach, a trial margin and the radius of a [representative 165 SR15 tire](https://www.longstonetyres.co.uk/classic-car-tyres/peugeot/403/165sr15-michelin-xzx.html). This locates the bracket for static packaging only. There is no surveyed pivot axis or installed arm angle.
+* [Group 8, sheet 18.1-3/1, dimension c](https://documents.cdn.ifixit.com/aAOKKbQxSVbGeMVx.pdf#page=137) measures 846 from the form bead to the center of a test bolt head. The [gauge](console_gauge.py) selects the rear outboard pilot from the actual cylinders, finds the seat by two section cuts and projects the M10 axis 182 mm downwards. The resulting head centers are (1566, ±680.1, −85). The wires represent inspection datums. The bead coordinates and [residuals](console-gauge.json) remain blank. To compare a surveyed bead in the same frame run `console_gauge.py R X Y Z` with numeric coordinates using FreeCAD Python. Repeat on the other side with `L`. The 846 mm length alone cannot establish the console position.
+
+### Static clearance checks
+
+[Wheel and structure](https://tk0130.github.io/Open-914/#revisedwheel) · [Rail probe](https://tk0130.github.io/Open-914/#newrail) · [Earlier interference](https://tk0130.github.io/Open-914/#wheelcheck)
+
+The [Group 5 tables](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) for 1973 and 1975 agree on −30′ ±20′ rear camber. Each test rotates the wheel about its own center with zero toe. The [full solid checks](static-wheels.json) include both rear rims and tires against 16 nearby parts per side, including the cabin study luggage floor, battery support and tray as additional context. At each setting 30 of 64 possible pairs require an exact intersection after the bounding-box test. All 120 candidate pairs across four settings had zero reported common volume.
+
+| Camber | Old section gap | New section gap |
+|---|---:|---:|
+| 0 | 1.00 | 11.00 |
+| −10′ | 0.27 | 10.27 |
+| −30′ | −1.18 | 8.82 |
+| −50′ | −2.65 | 7.35 |
+
+These are lateral readings at X 1940 and Z 400 on the right side. They do not establish minimum clearance elsewhere, under suspension movement, tire deflection, toe or load. See [mount and rail measurements](returns-joints.json), [selected right-side seams and lamps](body-contacts.json) and the [rigid placement list](body-pose.json). Separate internal pair reports cover the [arches](arches-fit.json), [rear structure](returns-fit.json) and [outer panels](skins-fit.json). The 286-part assembly has no blanket interference certification. Exhaust routing and installed suspension travel remain on hold.
+
+**Rebuild.** With the master and cabin inputs in place, run `returns_fit.py`, `arches_fit.py`, `stations_fit.py`, `body_fit.py`, `console_gauge.py`, `body_contacts.py`, `returns_check.py` and `static_wheels.py` with FreeCAD Python. Run `skin_mass.py` with the same OCP environment as the [rear body](../rear/README.md). Compare [adaptive STEP integration and edge samples](skins-exchange.json) after conventional quadrature flagged the four flanks. Run `body_review.py` and `cooler_web.py` with the project Python runtime. These comparisons test file fidelity.
+
+## Rear wheel validation
+
+The following results apply to the earlier cabin and body combination. See [Body registration](#body-registration) for the revised study.
+
+[Rear tire interference](https://tk0130.github.io/Open-914/#wheelcheck) · [Rail gap](https://tk0130.github.io/Open-914/#railcheck) · [FreeCAD interference assembly](RearWheelCheck.FCStd) · [Wheel audit](wheel-audit.json) · [Section probes](rear-sections.json) · [Body stations](body-stations.json)
+
+**The registered rear wheel does not clear the surrounding model.** The prior 1 mm result describes only an upright tire beside the revised rail. The wider check finds four other conflicts per side even with the wheels upright. At the reference camber of −30′ (−0.5°), the tire also crosses each rail. The [previous 64-pair comparison](#cabin-registration) covered different pairs and a different pose.
+
+### Body to axle measurements
+
+![Side projection from the exterior CAD with axle stations and two independent image traces](body-stations.png)
+
+The [1974 owner's manual diagram](https://p914.org/p914_dim_74.htm) and the [1974 US brochure, p. 4](https://xr793.com/wp-content/uploads/2020/07/1974-Porsche-914-V2.pdf#page=4) establish the overall dimensions. The manual also gives the axle spacing and tracks on 5½ J rims. Distances are in mm. The CAD coordinate system uses X aft, Y right and Z up.
+
+| Check | Published | CAD | Assessment |
+|---|---:|---:|---|
+| Wheelbase | 2450 | 2450 | Wheel centers at X −510 and +1940. This validates their separation only. |
+| Front and rear track | 1343 / 1383 | 1343 / 1383 | Upright wheel midplanes. The ET40 rear wheel face is at absolute Y 731.5. |
+| Overall length | 4095 | 4395.87 | **300.87 too long** across guards B03 and B07. Even the two bumper faces span 4209.61. |
+| Combined overhang | 1645 derived | 1945.87 | CAD front 930.87 and rear 1015.00. The absolute split needs a body fixture reference. |
+| Overall width | 1650 | 1658.48 at rear quarter skins alone | A section already exceeds the overall width. The skins remain provisional. |
+| Empty height | 1230 | 1274.5 using a 323 radius | Conditional estimate from roof Z 1101.5 and hub Z 150. The loaded tire radius and hub-to-floor height remain unknown. |
+
+[Trace calculation](body_stations.py) uses the 724 × 500 manual illustration and a separate [US brochure cover photograph](https://xr793.com/wp-content/uploads/2020/07/1974-Porsche-914-V2.pdf#page=1) rendered at 1800 × 1272. For each, X = −510 + 2450 × (column − front wheel column) / (rear wheel column − front wheel column). The photograph faces the opposite way. No length correction was applied. Their projected lengths differ from the printed length by +81 and −127. Both place the lower door corners roughly 100 mm ahead of the CAD. Perspective, scale and drawn edges prevent a precise adjustment. Keep the axle, door, guards and rear hard points fixed until measured. The upper mount is currently 135 aft of the axle and the inboard arm pivot 324 forward. Neither offset is confirmed.
+
+### Rear tire and wheel
+
+![Right rear wheel and longitudinal sections with camber sensitivity](wheel-section.png)
+
+The [Porsche workshop manual, Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) gives −30′ ±20′ at curb weight and 0° to 15′ toe-in per wheel in the 1973 and 1975 tables. Those adjacent years agree. We use them as an alignment reference for 1974. We did not apply the 1975 full-load track or wheelbase. The [wheel study](../fitments/README.md#wheels-and-brakes) uses a representative 165 × 646 casing. Check the particular tire, rim and mounted width.
+
+The viewer rotates the right wheel around its fixed center, with zero toe. FreeCAD opens the seven comparison solids at −30′ and ten upper mounting parts. The wheel view STEP link supplies the standalone wheel set. The camber control samples a line at X 1940 and Z 400. The right rail outer skin lies at Y 608. A negative difference means the inside tire surface is inboard of the rail face. The readout comes from the native CAD. The screen mesh is for inspection.
+
+| Camber | Signed gap at probe | Additional result |
+|---|---:|---|
+| 0° | +1.00 | Upright comparison |
+| −10′ | +0.27 | Probe only |
+| −30′ | −1.18 | Rail penetration on both sides |
+| −50′ | −2.65 | Probe only |
+
+The [solid check](wheel_audit.py) tests each rim and tire against the revised longitudinal, consoles, shelves, tower, closing panels, luggage floor, battery stand and tray, rear wheelhouses, quarter and rocker. It retains the cabin trial and excludes superseded rails. At 0° and −30′ there are 32 candidate pairs per pose after bounding box rejection. Both rims clear the tested panels. Both tires intersect R08 (outer console pad), R12 (tower), R13 (luggage wall) and R14 (engine closing panel) in both poses. At −30′ add TubR06 on both sides. [Intersection regions and common volumes](wheel-audit.json) identify where to inspect. Volume is sensitive to tread cuts and is not the distance a panel must move.
+
+Changing camber around the wheel center is a sensitivity test. Track at ground level, loaded radius, bushing deflection, toe, travel and CV articulation are outside it. The exposed error could come from the wheel, the body, or both. No panel has been cut to the tire envelope. For a useful [measurement report](https://github.com/TK0130/Open-914/issues/new), record tire model, inflation, vehicle load and alignment, measure hub center to floor and tower, then measure the inner sidewall to the rail and the hub to each bumper guard. Include a side photograph with a scale in the same plane.
+
+### Rear spring and mounts
+
+[Spring and plates](https://tk0130.github.io/Open-914/#strut) · [Upper bearing stack](https://tk0130.github.io/Open-914/#struthead) · [Right tower](https://tk0130.github.io/Open-914/#strutbearing) · [12 parts in FreeCAD](Strut.FCStd) · [STEP](Strut.step)
+
+![Unloaded rear spring with upper mounting parts and two seats](strut.png)
+
+[PET 502-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=244) supplies the part order and the four-cylinder spring set 914 333 901 00. This assembly shows one spring from that pair. The [Group 5 tables](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) agree on 471 free length, 95 mean coil diameter, 9.6 wire diameter, 11.5 total turns and 10 active. The pitch transitions, end grinding and handedness are estimated. The [lower ring](https://914rubber.com/rear-shock-mounting-bushing-articulated-ring), [upper ring](https://914rubber.com/rear-upper-shock-mounting-bushing-articulated-ring-upper) and [buffer and cover photos](https://old.stoddard.com/914/rear-suspension/rear-shocks-and-components.html) inform the shapes. The lower seat follows the Boge branch. The sleeve and locking nut use M12 × 1.5 envelopes. The four-cylinder nut has no confirmed number in this PET row.
+
+The [reopened spring](rear-sections.json) spans 471 with both ground lands touching their seats. The two articulated rings bear on opposite faces of the provisional right tower at Z 578.8 and 581.0. The ten upper parts clear the tower in the static test. The unloaded coil and bottom seat are excluded from that tower fit. No installed spring length, preload, spring rate, damper or trailing arm is implied. [17 internal checks](strut-fit.json) pass the 0.001 mm³ limit. Standard STEP quadrature flagged the helix. [Edge sampling and adaptive integration](strut-exchange.json) reduce the measured differences to under 0.009 mm³ in volume and 0.000005 mm at the centroid. These checks establish file consistency. Spring and suspension fit still require physical verification.
+
+## Cabin registration
+
+[813-part assembly](https://tk0130.github.io/Open-914/#tubfit) · [Complete comparison car](https://tk0130.github.io/Open-914/#tubcar) · [FreeCAD assembly](CabinDrive.FCStd) · [11 revised parts in STEP](Tub.step) · [FreeCAD parts](Tub.FCStd) · [Previous interference view](https://tk0130.github.io/Open-914/#datumwall)
+
+**Image reference CAD.** This alternative keeps the GA, gearbox, carrier pockets, rear hangers, wheel centers and consoles at their [revised coordinates](#mounting-datums). All 64 previously reported intersections clear at this one static setting. The axle-to-body relationship, seat position and shape of the longitudinal returns still need a survey of a 1974 shell. The baseline car stays available in [Service](https://tk0130.github.io/Open-914/#service).
+
+[![Cabin and GA drivetrain with rail stations and the two seat support assemblies](tub.png)](https://tk0130.github.io/Open-914/#tubfit)
+
+### What constrains the fit
+
+X increases aft, Y to the passenger side, Z up. All distances are in mm. The flat pan top is Z 0. The front and rear axles remain at X −510 and 1940. The [1974 dimensions sheet](https://p914.org/p914_dim_74.htm) supports the 2450 wheelbase. Its 405–560 seat indication does not locate hinge bolts or establish the runner stroke.
+
+| Interface | Evidence and construction | What is still assumed |
+|---|---|---|
+| [Floor and beam](https://tk0130.github.io/Open-914/#tubpan) | The [factory underbody checks](../README.md) retain a 1228 inner span. The 1184 and 1272 locating spans and 1760 diagonal imply a 1260.80 projected separation for level, centered recesses. [PP344](https://www.restoration-design.com/store/product/PP344), [PP345](https://www.restoration-design.com/store/product/PP345) and the [floor installation](https://restoration-design.com/blog/how-to-914-complete-floor-pan-installation/) inform ledges, rib fields, access rings and reinforcement lanes. | That projection cannot establish absolute floor ends. The former rear cut at 1340.8 ran through the new wall. Hold the pedal notch at the front, set the repair split to X 415 and re-space the pressings around the new beam and risers. The new straight rear edge is at 1058.8. Do not transfer this cut to a car. |
+| [Seat frame](https://tk0130.github.io/Open-914/#tubseat) | The [installation sequence](https://restoration-design.com/blog/how-to-914-seat-frame-install/) locates the risers from the hinged frame squared to the beam. The [rail photograph and PET 808-00](../controls/README.md) and [support parts](../detail.md) guide the nested channels, leaves and reinforcements. | Move both complete seats, frames, hinges and floor reinforcements forward 135 as one trial group. This leaves room for the bare wall while keeping the forward edge of the offset beam bridge behind the fixed shifter housing. The bridge starts at 401 and the housing ends at 398. The frame position is a packaging choice. Check upholstery, back pad, full adjustment and pedal reach separately. |
+| [Firewall and tunnel](https://tk0130.github.io/Open-914/#tubports) | The [factory heating view, p. 108](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=108) supplies the approximate wall station and rake. Compare the [1973–76 outer wall](https://www.restoration-design.com/store/product/PP326) with the [early pressing](https://www.restoration-design.com/store/product/PP326A) used in the preceding study. The [tunnel photos](../controls/README.md) inform the conduit arrangement. | The exact two-stage draw and late port pattern remain uncertain. Trim the pan and tunnel to the inside of the pressing. Retain the front cover, three gearshift holes and existing selector. Move the rear inspection cover and last cable stay forward 282. Shorten the conduits and pierce the sheet on the three existing axes. The resulting 1 radial allowance around each conduit and 2.5 around the selector exclude boots and bushings. The inner firewall, seam sealer and weld flanges remain incomplete. |
+| [Longitudinal members](https://tk0130.github.io/Open-914/#tubsides) | [PP352L](https://www.restoration-design.com/store/product/PP352L), [PP351](https://www.restoration-design.com/store/product/PP351), [PP331](https://www.restoration-design.com/store/product/PP331) and [repair photographs](https://zyyz.com/motorsport/project_914_03_02.htm) show the sill, stepped rail and separate consoles. | The inner section ends at 1100. The transition turns inboard below the door post and reaches the pocket plane by 1320. The passenger oval moves ahead of the beam foot. Recessing the ribs into the wheel-side web keeps the outer land at Y ±608. Confirm rib direction, web depth, heater passages, jack reinforcement and structural continuity physically. |
+
+### Verification and limits
+
+* [Mounting checks](tub-datums.json) intersect the cylindrical axes of all four tracks at Y ±220 and ±455. The front holes at X 417 and 447 and rear holes at 825.5 and 845.5 coincide with the beam and moving leaves. All four hinge axes are at X 860, Z 17.6. Five line probes meet the wall, including X 1079.8 at the pan center and 1069.8 at the tunnel crown.
+* [Clearances](tub-space.json) include 38.96 from each fiberglass shell to the upper sheet, 48.80 to the lower sheet and 204.24 from the inlet to the tunnel. The model retains small gaps at the seat interfaces, including 1.64 from shell to inner slider and 0.20 from beam to outer lower runner. Fasteners, shims and load-bearing contact need inspection.
+* **The upright tire has a 1.0 mm lateral margin at the rail only.** The [camber check](#rear-wheel-validation) finds interference. The rim has 3.5 mm. These are lateral envelope separations across X 1500–2400 in the static model. Tire flex, suspension motion and body tolerances could consume them. No road clearance or structural safety is established.
+* The [previous 64 contacts](datums-space.json) each have a [replacement pair](tub-datums.json). Fifteen have disjoint exact bounds and 49 pass a solid intersection check. The [11 revised solids](tub-fit.json) pass 24 internal candidate pairs. Another 342 candidate pairs involving the changes or [62 moved occurrences](tub-placement.json) pass at 0.001 mm³. The comparison uses 1511 occurrences, excludes superseded geometry and skips unchanged pairs within the rigid seat group. It does not certify the whole car.
+* The [813-part assembly](tub-assembly.json) was reopened and checked by name, solid count, volume and centroid. All 11 STEP parts reopened as valid solids. Standard quadrature flagged the tunnel at the compound trim. [Bidirectional edge sampling and adaptive integration](tub-exchange.json) compare 349 edges per solid and give differences below 0.001 mm³ and 0.000001 mm in centroid. These comparisons test the file exchange only.
+
+**Most useful measurements** are the rear axle center to the firewall foot, the height and X of the four seat pivots, the front frame hole positions and a transverse section through each rear tire and rail. Please [report the year, side, seat setting and measurement method](https://github.com/TK0130/Open-914/issues/new). Exhaust and external shift linkage remain on hold.
+
+## Mounting datums
+
+[705-part assembly](https://tk0130.github.io/Open-914/#mounted) · [Carrier comparison](https://tk0130.github.io/Open-914/#mountcompare) · [Right mount](https://tk0130.github.io/Open-914/#casepads) · [Support locations](https://tk0130.github.io/Open-914/#datumbody) · [Cabin conflicts](https://tk0130.github.io/Open-914/#datumwall)
+
+[Complete comparison in FreeCAD](MountedDrive.FCStd) · [43 revised occurrences in STEP](Datums.step) · [Revised parts in FreeCAD](Datums.FCStd) · [Drawing comparison](datum-chain.json) · [Vehicle check](datums-space.json)
+
+**The revised assembly closes the 123 mm plate error while preserving CV alignment. The installation remains unverified.** This is one possible registration of the existing components. The factory illustrations help check proportions, but the sources below do not dimension the carrier from the rear axle. The installed master is unchanged. Do not use these coordinates to fabricate, drill or weld mounts.
+
+[![Longitudinal sections through the revised assembly](datums.svg)](datums.svg)
+
+### Reconstructing the stations
+
+Keep the 2,450 mm wheelbase from the [1974 factory owner's manual diagram reproduced at P914](https://p914.org/p914_dim_74.htm). Use the existing front and rear wheel centers at X −510 and +1940. Positive X runs aft. Set the differential output at the rear axle for this static pose. The catalog and factory drawings do not specify zero CV angle in normal use.
+
+| Dimension in mm | Scaled drawing estimate | Native CAD | Basis |
+|---|---:|---:|---|
+| Bell face forward of differential | 199.3 | 196 | Factory section in plan |
+| Input above differential | 66.7 | 66 | Independent side section ratio applied to the plan estimate |
+| Fork bolt aft of differential | 323.6 | 324 | Factory section in plan |
+| Fork spacing across car | 393.7 | 394 | Corrected for the crop aspect ratio |
+| Approximate fan front X | 1260 | 1277 at pulley | Side illustration, different visible edges |
+| Port midpoint X | 1555 | 1538 and 1578 at the two cylinder banks | Approximate cross-check only |
+
+1. The early [factory service information, PDF page 75](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=75) gives the [plan section](#what-sets-the-geometry). Use 335 pixels to the bell face, 544 to the fork and 599 across the forks. A 158 pixel flange image is scaled using a nominal 94 mm CV, which may differ from the depicted flange. Varying this reference from 92 to 96 mm changes the bell estimate from 195.1 to 203.5 mm and the fork setback from 316.8 to 330.5 mm. These are sensitivity checks, not tolerance limits. The [output width discrepancy](../drive/README.md#datums-and-evidence) remains open.
+2. On [page 85](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=85), take the upper manual section. Render at 1415 × 2000, crop at (201, 270) to 1130 × 670 and scale uniformly to 80%. The input and output axes lie around rows 257 and 347. The differential and bell lie near columns 598 and 867. Their ratio gives a height difference of about 90/269 of the bell setback. Retain the current clutch, pilot and bearing stations. The [late gearbox photographs](https://356-5speed.com/wp-content/uploads/2018/07/wevo-356-5-speed-manual_180426.pdf#page=6) guide the forward-facing fork shape.
+3. Use the four-cylinder upper illustration on [page 108](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=108) as a separate side check. At the same render size, crop from (92, 435) to 1160 × 485. Take the wheel centers near columns 251 and 907, approximate fan edge at 725 and port midpoint at 804. The projection is −510 + (column − 251) × 2450 / 656. This is a heating diagram. A five-pixel landmark difference alone is 18.7 mm. The early car and the GA differ, and a line on this view may represent adjacent sheet metal.
+4. With the bell at X 1744, the saved front case lands lie at 1392. Retain the 22 mm bracket offset estimated in the [carrier study](#engine-support). Subtracting it puts the carrier at 1370. The **894 mm** projected span to X 2264 follows from these assumptions. Moving the original carrier, plates and pockets forward 123 mm follows the case. Moving the whole drivetrain aft instead disengages the rear hangers and separates the outputs from the CVs. The [slider](https://tk0130.github.io/Open-914/#mountcompare) moves only the revised carrier components back to the previous station.
+
+### Changes and remaining conflicts
+
+[![Drivetrain, revised bar, right plate and mount stations](datums.png)](https://tk0130.github.io/Open-914/#mounted)
+
+The crankcase now has four blind M8 clearance envelopes. The study revises the right mounting land, bracket toes and gussets to clear the fan housing and filter pad. The cast section follows the [side-shift bar photograph](https://forums.pelicanparts.com/uploads7/914%2BShift%2BLinkage1140904600.jpg) at the eyes, window and central bosses. A local 20 mm forward sweep on the filter side preserves the OC 28 envelope. That sweep is an inferred clearance solution. Neither its curvature nor the bore depth, heights or bracket offset is confirmed on a production part.
+
+The trial interprets the lower vertical line near column 671 as the bulkhead, giving X 1059 rounded to 1060. The upper wall follows the approximate rake between (671, 283) and (721, 95). The forward rail rise moves with the lower wall. The rear console, axle and trunk stations stay fixed. The [factory floor check distances](../README.md#coordinates-and-evidence) constrain the floor locally. They do not fix the floor or the rail transition relative to either axle. The existing cabin still uses its old origin.
+
+* The [local check](datums-fit.json) covers 106 candidate pairs. The [external check](datums-space.json) covers 375 candidate pairs against the retained drivetrain, cooling and rear support parts. Neither check found overlap above 0.001 mm³. Four plate samples have zero axial offset. Both seats contact the rails. The filter clears the bar by 3.57 mm and the brackets clear the scroll by 1.71 mm in CAD. No rubber displacement or torque reaction is simulated.
+* The complete-car comparison found **61 intersections** between the revised structure and retained car parts, including the seats, floor, sills and rear wheels. Another three involve the cooling assembly against C03 and C12. The distinct [cabin view](https://tk0130.github.io/Open-914/#datumwall) shows a subset. The main master remains the baseline for these parts. This trial cannot establish a production firewall shape, floor length or body fit.
+* The 705-part file combines 43 revised items, 363 retained GA parts, 209 retained drivetrain parts, 56 cooling items, the 32-piece rear support study, R02 and R05. The [STEP subset](Datums.step) contains just the 43 revised items. These alternatives reuse 22 existing BOM rows. The original case halves and TailCase are excluded from the combined file.
+
+**Next measurement.** Project the engine carrier M10 axes and rear hanger M12 axes onto a common horizontal reference, then measure the fore-aft difference on both sides. Compare with 894 mm. Record the rear hub and gearbox output centers separately, the four floor locating recesses, the firewall step and the case-to-carrier offset in the same frame. Include height, side, gearbox stamping and uncertainty in a [fit report](../../CONTRIBUTING.md). Resolve those references before laying out the exhaust or shift rod.
+
+## Engine support
+
+[Carrier in 3D](https://tk0130.github.io/Open-914/#carrier) · [Drivetrain position](https://tk0130.github.io/Open-914/#mountfit) · [Fan clearance](https://tk0130.github.io/Open-914/#wallfit) · [FreeCAD](Carrier.FCStd) · [STEP](Carrier.step) · [38 occurrences](carrier.json)
+
+**The two original mounting references disagree by 123 mm.** The [revised mounting study](#mounting-datums) closes the plate error and documents the remaining body conflicts. With the carrier registered to both chassis pockets, its support plates reach X 1515. The existing engine case face lies at X 1392. The bar position, bracket depth, case length and gearbox stations are all provisional. Neither the current layout nor the translated trial establishes the position of a real drivetrain. The installed master has not moved.
+
+[![Side-shift carrier and pockets, support plates, isolators, hardware and firewall](carrier.png)](https://tk0130.github.io/Open-914/#carrier)
+
+### Compare the two positions
+
+Use **Move aft** in the two trial views. The engine, cooling assembly, clutch and transaxle move as one unit. The body, carrier and half-shafts stay fixed. The files contain 35 support components and three alternative panels. Load them at the existing origin with C05, R09L and R09R hidden. The slider is a diagnostic comparison. It does not model suspension travel or CV articulation.
+
+| Model check | Existing axle alignment | Case against trial plates |
+|---|---:|---:|
+| Drivetrain translation | 0 mm | +123 mm |
+| Gearbox output axis X | 1,940 mm | 2,063 mm |
+| Fan rim gap at Y ±110, Z 216 | −68 mm | +55 mm |
+| Lower tie gap at Y 0, Z 108 | −79 mm | +44 mm |
+| Support and firewall intersections with moving unit | 31 | 8 |
+
+The [solid comparisons and seven probes](carrier-space.json) use 457 moving parts. Four case samples agree on the same offset. All seven probes show positive gaps at full travel, while the gearbox case intersects 18 inner CV components and the tail housing crosses heat shield R05. Of the eight support conflicts at this end, four are bolts entering undrilled case material. The other four involve the oil filter and bar, both brackets against the fan casting, and the right bracket against the case. The [84 internal comparisons](carrier-fit.json) found no common volume above 0.001 mm³. Nine further candidate pairs with the retained stationary structure also cleared. Only the two endpoints were checked for intersections.
+
+[![B-rep sections through the right support and right pocket](carrier.svg)](carrier.svg)
+
+### Sources and open dimensions
+
+* [Porsche USA plate 119-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=131) distinguishes carrier 914 375 161 05 and plates 039 199 221 and 222 from the early straight bar. The [loose side-shift assembly](https://forums.pelicanparts.com/uploads7/914%2BShift%2BLinkage1140904600.jpg) shows the flanges, two bosses, cored web and raised linkage opening. The eye centers at image columns 73 and 747 map to the model’s 900 mm pocket span. A roughly 88 pixel pitch between rubber mounts gives about 118 mm, rounded to 120 mm in the trial. This is a perspective estimate. Confirm the span, section thickness, aperture profile and loaded height on an original bar.
+* [Inboard isolators](https://tk0130.github.io/Open-914/#isolators) use the [AASE photos of 039 199 231](https://www.aasesales.com/collections/porsche-914/products/h2c-u64-10i-101138) for unequal stud lengths and body proportions. The 44 × 30 mm body is estimated using M8 as a scale reference. The [side-shift mount description](https://forums.pelicanparts.com/12407565-post2.html) confirms the rubber inboard and solid outboard arrangement. Bracket gussets, 22 mm face offset, two bolt heights and the unloaded isolator shape require a sample. No threaded engagement, rubber compliance, strength or fatigue calculation is implied.
+* [Right pocket](https://tk0130.github.io/Open-914/#outermount) follows [plate 801-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=293) and the [painted shell](https://images.squarespace-cdn.com/content/v1/61f95edf3a460c6aed398fb5/ec52e70b-5174-4001-b9b9-f7fa6c7fe72c/914-engine-bay-paint.jpeg). The trial keeps the 52 mm center opening and 70 mm screw spacing. The installed 7 mm holes cannot pass the catalog M8 × 20 fasteners, so only the comparison copies use 8.7 mm clearance. The offset base, retainer relief, washer variant and M10 × 85 bolt seating need inspection. The BOM uses one row per fastener position where the catalog lists alternatives.
+* [Lower firewall](https://tk0130.github.io/Open-914/#lowerwall) retains the [floor reference network](../README.md#coordinates-and-evidence) and 1,228 mm span. The [repair panel](https://www.design911.co.uk/uploads/products/af5ab04d-3a71-4965-8a1a-a01f62da7d58/91450111910_1-3.jpeg) shows a shoulder across the tunnel pressing and two raised port seats. The inner step is about four-fifths of the outer width. The 11 and 21 mm draws and 1.2 mm sheet are estimates. This changes the lower probe by 4.6 mm and leaves the two rim probes unchanged. Check the panel suffix against the original car.
+
+**Most useful measurements** — On a level, identified side-shift car, record the carrier through-bolt centers relative to the rear axle, the bar-to-case offset and the bell face to differential axis. Include the engine and gearbox codes, the loaded mount height, and a ruler across the two steps in the firewall. [Submit a fit report](../../CONTRIBUTING.md) before using these studies for fabrication or repair.
+
+## Rear transmission mounts
+
+[Assembly](https://tk0130.github.io/Open-914/#transmount) · [Right hanger](https://tk0130.github.io/Open-914/#transend) · [Bonded mount](https://tk0130.github.io/Open-914/#transcore) · [Fork casting](https://tk0130.github.io/Open-914/#fork) · [Contact trial](https://tk0130.github.io/Open-914/#tailfit) · [Trunk clearance](https://tk0130.github.io/Open-914/#tailfloor)
+
+[FreeCAD](Transmission.FCStd) · [STEP](Transmission.step) · [32 occurrences](transmission.json) · [Contact by millimeter](transmission-contact.json) · [Vehicle check](transmission-space.json)
+
+**Image reference CAD.** This study replaces the existing TailCase only in the rear support views. The installed master and the earlier engine support trial keep the old cover. The fork position sets the hanger position in this study. A clean fit here cannot independently locate the powertrain on an original body.
+
+![Rear cover, trunk reinforcement, bonded insert and mounting hardware](transmission.png)
+
+### What sets the geometry
+
+* [US PET 302-05, pages 183–185](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=183) shows the paired mounts, upper base, dished lower washer and bolt head washer. Each side uses one M12 × 1.5 × 125 bolt from below and two M8 × 20 screws from above. The model follows the four-cylinder mount 914 375 025 00. It uses the first catalog choice at positions 38 and 42. Check the actual markings before ordering. Threads, lock inserts and rubber compression are omitted.
+* The [factory manual gearbox section, page 75](https://bowlsby.net/914/Classic/zMan_1970-71_ServiceInformation.pdf#page=75) and [late side-shift photos, page 6](https://356-5speed.com/wp-content/uploads/2018/07/wevo-356-5-speed-manual_180426.pdf#page=6) show slots opening toward the engine. The original CAD opens them outboard. In the [same 1130 × 835 crop used for the differential](../drive/README.md#datums-and-evidence), the output axis is near (434, 410) and the fork marks are near (978, 108) and (979, 707). A 94 mm reference across 158 pixels gives about 324 mm aft. Correcting for the horizontal and vertical crop scales (0.764 and 0.844 source pixels per crop pixel) gives about 394 mm between mounts. This is an early gearbox drawing and the 94 mm reference is an assumption. The trial uses X 2264 and Y ±197, compared with X 2278 and Y ±191 on the previous model. The 13.6 slot width, 48 pad height, webs and radii remain provisional.
+* [AASE](https://www.aasesales.com/products/noloc-s54-u64-691250) and [CIP1](https://www2.cip1.com/p-914-375-025-00/) show the flattened ends, rolled rim, sleeve and four rubber reliefs. In the AASE view the two holes span roughly 400 pixels against a projected center bore of about 60 pixels. An assumed 12.6 mm bore gives a pitch in the mid-80s. The model uses 86 mm, a 42 mm sleeve and an estimated internal bond. The three colored details on each side belong to one catalog mount. [WEVO](https://www.wevo.com/Products/ChassisProducts/WevoChassisProducts-914SSTransMounts.htm) distinguishes the hanging 914 design from the 911 substitute.
+* [PET 801-10, item 10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=293) and [rear mounting photographs on the stripped shell](https://ollies914.blogspot.com/2014/01/and-onto-rotisserie-finally.html) show the transverse reinforcement and paired projections below the pressed floor. The steel rotisserie in the foreground is excluded. The channel and pockets are trial details tracked under R02, 914 507 015 10. No independent Porsche number is established for them. The 952 mm span, 2 and 3 mm sheet, access holes, fold radii, open ends and weld lands need confirmation. The rear lip ends at X 2336 to clear the bend on the modeled floor. The first trial at X 2346 overlapped R02 by about 3,014 mm³.
+
+### What the fit check establishes
+
+![Right hanger section and contact area over the first 45 millimeters](transmission.svg)
+
+The [solid check](transmission-fit.json) found no overlap over 0.001 mm³ among 94 candidate pairs. The [exchange audit](transmission-exchange.json) checks the cover separately because standard volume integration differed by 27.60 mm³ after STEP export. Adaptive integration reduced that difference to 0.0004 mm³. The [vehicle test](transmission_check.py) removes the previous cover, retains the other 1,388 installed shapes and checks the new parts at both endpoints. It does not qualify the rest of the car.
+
+| Modeled check | Aligned with axle | Moved aft to engine carrier |
+|---|---:|---:|
+| Output X relative to CV center | 0 mm | +123 mm |
+| Right fork contact on bolt head washer | 437.4 mm² | 0 mm² |
+| Minimum gap between that washer and the cover | 0 mm | 84.7 mm |
+| Revised cover overlap with heat shield R05 | 0 mm³ | 3,081 mm³ |
+| Channel overlap with R02 if the channel also moves | 0 mm³ | 2,867 mm³ |
+
+The viewer keeps the hangers fixed. Its first zero contact sample is at +37 mm. The last row is a separate check of moving the entire reinforcement with the gearbox. Neither test supports translating the entire drivetrain by 123 mm. Contact area measures the CAD faces at each whole millimeter, without deformation or load. It cannot establish safe travel.
+
+**Measurements needed.** With the car supported safely, record both rear M8 hole pairs relative to the rear wheel centerline and to the forward engine bar bolts, including the vertical step. Measure each slot center from the output axis and record both mounting pad heights and the compressed stack. Include an overhead photo with a scale, model year, transmission stamping and measurement uncertainty. These dimensions can distinguish body location error from gearbox or engine length error.
+
+## Design evidence
+
+| Source | Application and limits |
+|---|---|
+| [1974 Porsche US brochure, technical data](https://dev.stuttcars.com/wp-content/uploads/2021/05/Porsche_US-914_1974.pdf#page=4) | GA study uses 94 mm bore and 71 mm stroke. The [saved-model measurements](stations.json) give 1,970.897 cm³ swept volume. The chamber and dished crown have not been adjusted to reproduce the published compression ratio. The 93 × 66 mm EC is a separate variant. |
+| Porsche US catalog [111-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=76), [112-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=82), [112-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=86), [113-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=88) and [198-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139) | Exploded views and [catalog lines](../../bom/1.jsonl) establish the split, bearing sequence, shell counts, 70/50 mm saddle families, five M12 × 1.5 × 25 bolts and upper/lower M10/M12 studs at 172.5/221.5 mm. Threads use clearance envelopes. P077-08 gives no verified case number. |
+| [Type 4 main and rod journals](https://rodpenroseracing.com.au/blog/technical-articles/case-crank-and-conrod-bearings-sizing-information), [914 workshop reference](https://www.scribd.com/document/968307588/Porsche-914-Owners-Workshop-Manual), [SCAT catalog](https://scatvw.com/wp-content/uploads/2016/06/10313-16scatvw_cat_vol48_ed3-80pg%2BCover.compressed.pdf#page=22) and [rod discussion](https://shoptalkforums.com/viewtopic.php?t=103841) | Nominal 60 mm mains, 40 mm nose, 50 mm crankpins, 131 mm centres and 24 mm pins. The crank webs, rod sections, bearing widths and axial stations are reconstructed. Rod and cap are a single solid. |
+| [BBT cylinder kit](https://shop.bbt4vw.com/catalogue/5-motor/2-motorblok/zuiger-en-cilindersets/zuiger-en-cilinderset-t4-914-2000cc-94-mm/), [AA replacement kit](https://aapistons.com/collections/aa-performance-products/products/vw-porsche-2-0-94mm-piston-cylinder-kit-914-type-4), [Type 4 case measurement](https://www.thesamba.com/vw/forum/viewtopic.php?p=9081119) | 100 mm case and 105 mm head barrel ODs. The 35.2 mm pin-to-crown height comes from a replacement flat-top kit. Dish, ring pack, fins and skirt are estimates. The provisional 124 mm pitch is from another Type 4 case. Verify on a GA. |
+| [AA 039 101 351 E head photographs](https://aapistons.com/products/aa-2-0l-porsche-914-912e-aircooled-cylinder-head-3-stud) | Both faces inform the rounded casting, three intake stud holes, paired chambers and rocker opening. The head has paired insert recesses, guide bores and raised spring platforms. Simplified intersecting passages, fins and plug holes need sections or a scan. |
+| [914-4 flywheel comparison](https://www.ddk-online.com/phpBB2/viewtopic.php?p=101343&sid=7f14329485fe7097fa35757c170ae58b) and [clutch construction](../drive/clutch.py) | Provisional 130-tooth rim with straight facets. The pilot, friction and cover planes follow the existing gearbox and 215 mm clutch. Tooth form, balance, bolt circle and starter engagement need measurements. |
+
+The [94 installed register lines](../../BOM.html) include parent sets. The project uses 039 198 075 for the piston study and PCG 198 175 for the ring set. The US fitment split against 039 198 075 A remains unresolved. The rod and pin selections use the overlapping catalog range GA0 006 766 through GA0 016 000. Verify markings and serial number before applying those entries to a car.
+
+## Checks and open work
+
+The model places the main axis at Y 0, Z 216. The provisional crank midpoint is X 1558 and the bell face is X 1744. At outer dead centre the pin is 166.5 mm from the axis, the crown is at 201.7 and the barrel ends at 203.1. The 40 mm bank stagger, case width, barrel base at 110 mm, cover planes and 1.4 mm deck gap are layout assumptions. The [fan trial](#air-cooling) now shows where these assumptions conflict with the body.
+
+* [Static check](interference.json) covers all 1,340 overlapping bounding-box pairs involving the engine in the active master. No pair exceeded 0.001 mm³ common volume. [18 separations](dimensions.json) include 0.10 mm at the clutch lining, 0.08 mm at the pilot and 0.20 mm at the bell. These are intentional CAD gaps. No clamping loads or running fits are represented.
+* [Motion samples](motion.json) check five solid pairs at nine angles on the forward right throw. The rod, crank, piston, case and barrel use the same slider-crank dimensions as the viewer. The bush and pin centres must coincide. This excludes continuous sweep, other throws, tolerances, oil films, flex, balance and valve timing.
+* [Mesh audit](checks.json) and [STEP audit](exchange.json) check reproduction of the model. The exchange audit compares both sets of trimmed boundaries and independently integrates volume and centroid where the initial STEP comparison exceeds tolerance.
+* On the four intake rocker sockets, the CAD kernel reports different integrals across the seam of the same spherical cap. The [socket audit](socket_mass.py) reads the sphere and circular trim independently in each file, integrates the remaining faces with a disk over the opening and subtracts the exact cap volume and first moment. It also checks the result against the native solid's original integral. The report preserves the raw discrepancies alongside the corrected values. These are export checks only.
+* The pushrod tube retaining wires, complete oil circuit, fasteners beyond the illustrated subset, remaining cooling ducts, injection, exhaust, confirmed support positions, internal transmission gears and EC engine remain open. Please contribute scaled photos of the case split and head faces, cylinder-base to deck measurements, crank journal station widths and bell-to-fan dimensions through [a fit report](../../CONTRIBUTING.md).
+
+## Rebuild
+
+From the root, use the [master environment](../master/README.md#rebuild-and-check). Run the following before the master export.
+
+```powershell
+& $fc cad/ga/assembly.py
+& $fc cad/ga/section.py
+& $fc cad/ga/pair.py
+& $fc cad/ga/valve_drive.py
+& $fc cad/ga/oil_export.py
+& $fc cad/ga/oil_check.py
+python cad/ga/oil_plate.py
+& $fc cad/ga/cooler.py
+& $fc cad/ga/cooling.py
+python cad/fitments/exchange.py Cooling
+& $fc cad/ga/carrier.py
+& $fc cad/ga/transmission.py
+python cad/fitments/exchange.py Transmission
+& $fc cad/ga/carrier_sections.py
+& $fc cad/ga/axis_check.py
+python cad/ga/pushrod_plate.py
+& $fc cad/ga/valve_sections.py
+python cad/ga/valve_plate.py
+& $fc cad/ga/motion.py
+python cad/ga/drawing.py
+```
+
+After the master export, rebuild the two pose checks, carrier sections and detached browser entries in this order.
+
+```powershell
+& $fc cad/ga/carrier_check.py
+python cad/ga/carrier_plate.py
+& $fc cad/ga/transmission_check.py
+& $fc cad/ga/transmission_sections.py
+python cad/ga/transmission_plate.py
+& $fc cad/ga/datums.py
+& $fc cad/ga/mounted_drive.py
+& $fc cad/ga/datums_check.py
+& $fc cad/ga/datum_sections.py
+python cad/ga/datums_plate.py
+& $fc cad/ga/tub.py
+python cad/fitments/exchange.py Tub
+& $fc cad/ga/tub_assembly.py
+& $fc cad/ga/tub_check.py
+& $fc cad/ga/tub_datums.py
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAtub GApans GAhinges GAports
+python cad/ga/tub_plate.py
+& $fc cad/ga/wheel_audit.py
+& $fc cad/ga/strut.py
+python cad/fitments/exchange.py Strut
+& $fc cad/ga/rear_sections.py
+& $fc cad/ga/wheel_case.py
+python cad/ga/body_stations.py
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAstrut GAstack GAcup GAhat
+python cad/ga/rear_plates.py
+python cad/ga/cooler_web.py
+# After tessellating the master, render the inspection plates.
+blender --background --factory-startup --python-exit-code 1 --python cad/cabin/studio.py -- GAfull GAbare GAhalf GAhead GArocker GAcylinder GAvalves GAseats GAexhaust GAkeepers GAcomponents GATrain GArock GAcam GAbridge GAtube GAoil GApump GArotors GApumpopen GAcup GAfilter GAplate GAcontrol GAcooler GAcoolface GAair GAfanSplit GAimpeller GAairFlaps GAstat GAtins GAcarrier GAend GAendOpen GAplatePair GAmount GAwall GAtransmount GAtransfork GAtranscore GAtransend GAtranssplit GAregister GAregisterBar GAregisterPad GAregisterBay
+python cad/ga/board.py
+```
+
+Also run `& $fc cad/ga/check.py`, `& $fc cad/ga/cooler_space.py`, `& $fc cad/ga/cooling_space.py` and `python cad/ga/cooling_plate.py`, then `python cad/fitments/exchange.py GA20 ValveDrive Lubrication Open914` with OCP. The master guide covers tessellation, preview generation and viewer checks.

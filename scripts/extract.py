@@ -73,6 +73,10 @@ def classify(plate, r):
         engines.add("GA")
     if not engines and (re.search(r"914-(?:6|4|1,7|1,8V)|901/|SPM", model) or model in ("914.300/01","914.300/11")):
         return "outside", "model"
+    # PET USA p.93 position 16 covers two consecutive GA ranges under
+    # the same part number. The earlier upper bound applies only to the first.
+    if r["id"]=="P093-56" and r["number"]=="039 109 601 G" and "GA0 006 050>> M >>GA0 016 000" in detail:
+        return "GA", "engine range"
     limits = re.findall(r"\bM\s*(>>)?\s*([A-Z]{1,2})[0O]\s*(\d{3})\s*(\d{3})\s*(>>)?", detail)
     if limits:
         candidates = engines or {"EC","GA"}

@@ -1,0 +1,195 @@
+{
+  "samples": [
+    {
+      "side": "L",
+      "y": -54,
+      "z": 92,
+      "case_x": 1392.0,
+      "plate_x": 1515.0,
+      "offset": 123.0
+    },
+    {
+      "side": "L",
+      "y": -54,
+      "z": 121,
+      "case_x": 1392.0,
+      "plate_x": 1515.0,
+      "offset": 123.0
+    },
+    {
+      "side": "R",
+      "y": 54,
+      "z": 92,
+      "case_x": 1392.0,
+      "plate_x": 1515.0,
+      "offset": 123.0
+    },
+    {
+      "side": "R",
+      "y": 54,
+      "z": 121,
+      "case_x": 1392.0,
+      "plate_x": 1515.0,
+      "offset": 123.0
+    }
+  ],
+  "trial_shift_x": 123.0,
+  "master_count": 1389,
+  "moving_count": 457,
+  "replaced": [
+    "C05",
+    "R09L",
+    "R09R"
+  ],
+  "seats": {
+    "L": {
+      "original_diameter": 7,
+      "trial_diameter": 8.7,
+      "bolt_diameter": 8
+    },
+    "R": {
+      "original_diameter": 7,
+      "trial_diameter": 8.7,
+      "bolt_diameter": 8
+    }
+  },
+  "probes": [
+    {
+      "y": 0,
+      "z": 216.0,
+      "panel": "MountWall",
+      "original_gap": 12.6003,
+      "revised_gap": 12.6003,
+      "shifted_gap": 135.6003
+    },
+    {
+      "y": 110,
+      "z": 216.0,
+      "panel": "MountWall",
+      "original_gap": -67.9997,
+      "revised_gap": -67.9997,
+      "shifted_gap": 55.0003
+    },
+    {
+      "y": -110,
+      "z": 216.0,
+      "panel": "MountWall",
+      "original_gap": -67.9997,
+      "revised_gap": -67.9997,
+      "shifted_gap": 55.0003
+    },
+    {
+      "y": 0,
+      "z": 108.0,
+      "panel": "MountWall",
+      "original_gap": -83.5804,
+      "revised_gap": -78.9997,
+      "shifted_gap": 44.0003
+    },
+    {
+      "y": 0,
+      "z": 324.0,
+      "panel": "R01",
+      "original_gap": -78.6,
+      "revised_gap": -78.6,
+      "shifted_gap": 44.4
+    },
+    {
+      "y": -220,
+      "z": 333.0,
+      "panel": "R01",
+      "original_gap": -70.6,
+      "revised_gap": -70.6,
+      "shifted_gap": 52.4
+    },
+    {
+      "y": 210,
+      "z": 306.0,
+      "panel": "R01",
+      "original_gap": -61.9941,
+      "revised_gap": -61.9941,
+      "shifted_gap": 61.0059
+    }
+  ],
+  "body": {
+    "candidate_pairs": 9,
+    "intersections_mm3": {}
+  },
+  "current": {
+    "candidate_pairs": 66,
+    "intersections_mm3": {
+      "MountWall GAFanWheel": 5810.38904,
+      "MountWall GAFanRivet1": 43.9862,
+      "MountWall GAFanRivet3": 48.10624,
+      "MountWall GAFanBolt1": 60.31858,
+      "MountWall GAFanBolt2": 60.31858,
+      "MountWall GAFanBolt3": 60.31858,
+      "MountWall GAAirOutlet": 3149.49491,
+      "MountRubberL GACaseL": 880.42875,
+      "MountBracketL GACaseL": 9517.40368,
+      "MountBracketL GATappetIBL": 959.80476,
+      "MountBracketL GATubeIBL": 76.96794,
+      "MountBracketL GASealInnerIBL": 54.10323,
+      "MountSpringL GACaseL": 228.9496,
+      "MountUpperL GACaseL": 595.02508,
+      "MountCaseBolt1L GACaseL": 777.59655,
+      "MountCaseBolt2L GACaseL": 265.54347,
+      "MountCaseBolt2L GATappetIBL": 223.66943,
+      "MountCaseBolt2L GAPushIBL": 460.68261,
+      "MountRubberR GACaseR": 969.79644,
+      "MountRubberR GASumpDrain": 5.22683,
+      "MountBracketR GACaseR": 9256.14772,
+      "MountBracketR GATappetIAR": 959.80235,
+      "MountBracketR GAPushIAR": 161.30191,
+      "MountBracketR GATubeIAR": 133.1177,
+      "MountBracketR GASealInnerIAR": 131.96947,
+      "MountSpringR GACaseR": 228.9496,
+      "MountUpperR GACaseR": 595.02508,
+      "MountCaseBolt1R GACaseR": 777.59655,
+      "MountCaseBolt2R GACaseR": 265.54347,
+      "MountCaseBolt2R GATappetIAR": 223.66947,
+      "MountCaseBolt2R GAPushIAR": 460.07189
+    }
+  },
+  "seat_trial": {
+    "candidate_pairs": 32,
+    "intersections_mm3": {
+      "MountBar GAFilterCan": 702.3649,
+      "MountBracketL GAAirOutlet": 43.69515,
+      "MountCaseBolt1L GACaseL": 747.35544,
+      "MountCaseBolt2L GACaseL": 747.35544,
+      "MountBracketR GAAirOutlet": 43.69515,
+      "MountBracketR GACaseR": 1233.5641,
+      "MountCaseBolt1R GACaseR": 747.35544,
+      "MountCaseBolt2R GACaseR": 1039.20723
+    }
+  },
+  "trial_vehicle": {
+    "candidate_pairs": 58,
+    "intersections_mm3": {
+      "GearCase CVRaceInL": 8309.57314,
+      "GearCase CVRaceInR": 8311.33197,
+      "GearCase CVStarInL": 134.25367,
+      "GearCase CVStarInR": 134.25366,
+      "GearCase CVCageInL": 761.15962,
+      "GearCase CVCageInR": 761.16025,
+      "GearCase CVBall3InL": 309.19948,
+      "GearCase CVBall4InR": 309.20062,
+      "GearCase CVClipInL": 1.16662,
+      "GearCase CVClipInR": 1.16662,
+      "GearCase CVSealInL": 145.60929,
+      "GearCase CVSealInR": 148.99593,
+      "GearCase CVDowel2InL": 168.18638,
+      "GearCase CVDowel2InR": 168.18671,
+      "GearCase CVScrew1InL": 184.14443,
+      "GearCase CVScrew2InL": 300.02723,
+      "GearCase CVScrew3InR": 300.02832,
+      "GearCase CVScrew4InR": 391.337,
+      "TailCase R05": 7934.96776
+    }
+  },
+  "output_axis_x": [
+    1940,
+    2063.0
+  ]
+}

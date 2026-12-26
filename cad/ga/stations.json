@@ -1,0 +1,29 @@
+{
+  "L": {
+    "bore_mm": [
+      94.0,
+      94.0
+    ],
+    "stroke_mm": 71.0,
+    "pitch_mm": 124.0,
+    "pin_axis_x_mm": [
+      1516.0,
+      1640.0
+    ],
+    "deck_at_tdc_mm": 1.4
+  },
+  "R": {
+    "bore_mm": [
+      94.0,
+      94.0
+    ],
+    "stroke_mm": 71.0,
+    "pitch_mm": 124.0,
+    "pin_axis_x_mm": [
+      1476.0,
+      1600.0
+    ],
+    "deck_at_tdc_mm": 1.4
+  },
+  "displacement_cc": 1970.897
+}

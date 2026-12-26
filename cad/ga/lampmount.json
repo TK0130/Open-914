@@ -1,0 +1,497 @@
+{
+  "LiftWellR": [
+    "Headlamp casing with pivot lands R",
+    "P297-27",
+    "#bd4936",
+    [
+      0.0,
+      122.0,
+      0.0
+    ],
+    "Lamp mounting panels"
+  ],
+  "LiftWellL": [
+    "Headlamp casing with pivot lands L",
+    "P297-24",
+    "#bd4936",
+    [
+      0.0,
+      -122.0,
+      0.0
+    ],
+    "Lamp mounting panels"
+  ],
+  "LiftInnerScrew1R": [
+    "Inner pivot screw 1 R",
+    "P444-44",
+    "#929ea5",
+    [
+      -0.0,
+      -94.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerScrew1L": [
+    "Inner pivot screw 1 L",
+    "P444-44",
+    "#929ea5",
+    [
+      -0.0,
+      94.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerWasher1R": [
+    "Inner pivot washer 1 R",
+    "P444-48",
+    "#bcaa73",
+    [
+      -0.0,
+      -68.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerWasher1L": [
+    "Inner pivot washer 1 L",
+    "P444-48",
+    "#bcaa73",
+    [
+      -0.0,
+      68.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerScrew2R": [
+    "Inner pivot screw 2 R",
+    "P444-44",
+    "#929ea5",
+    [
+      -0.0,
+      -94.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerScrew2L": [
+    "Inner pivot screw 2 L",
+    "P444-44",
+    "#929ea5",
+    [
+      -0.0,
+      94.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerWasher2R": [
+    "Inner pivot washer 2 R",
+    "P444-48",
+    "#bcaa73",
+    [
+      -0.0,
+      -68.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerWasher2L": [
+    "Inner pivot washer 2 L",
+    "P444-48",
+    "#bcaa73",
+    [
+      -0.0,
+      68.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerScrew3R": [
+    "Inner pivot screw 3 R",
+    "P444-44",
+    "#929ea5",
+    [
+      -0.0,
+      -94.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerScrew3L": [
+    "Inner pivot screw 3 L",
+    "P444-44",
+    "#929ea5",
+    [
+      -0.0,
+      94.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerWasher3R": [
+    "Inner pivot washer 3 R",
+    "P444-48",
+    "#bcaa73",
+    [
+      -0.0,
+      -68.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerWasher3L": [
+    "Inner pivot washer 3 L",
+    "P444-48",
+    "#bcaa73",
+    [
+      -0.0,
+      68.0,
+      -0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftInnerPlateR": [
+    "Inner pivot backing plate R",
+    "P444-42",
+    "#bcaa73",
+    [
+      -0.0,
+      -39.0,
+      -0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftInnerPlateL": [
+    "Inner pivot backing plate L",
+    "P444-42",
+    "#bcaa73",
+    [
+      -0.0,
+      39.0,
+      -0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftInnerPinR": [
+    "Inner pivot bracket and journal R",
+    "P444-38",
+    "#929ea5",
+    [
+      0.0,
+      36.0,
+      0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftInnerPinL": [
+    "Inner pivot bracket and journal L",
+    "P444-38",
+    "#929ea5",
+    [
+      0.0,
+      -36.0,
+      0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftInnerBushR": [
+    "Inner pivot bushing R",
+    "P444-38",
+    "#e2d4af",
+    [
+      0.0,
+      69.0,
+      0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftInnerBushL": [
+    "Inner pivot bushing L",
+    "P444-38",
+    "#e2d4af",
+    [
+      0.0,
+      -69.0,
+      0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftOuterScrew1R": [
+    "Outer pivot screw 1 R",
+    "P444-44",
+    "#929ea5",
+    [
+      0.0,
+      94.0,
+      0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftOuterScrew1L": [
+    "Outer pivot screw 1 L",
+    "P444-44",
+    "#929ea5",
+    [
+      0.0,
+      -94.0,
+      0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftOuterWasher1R": [
+    "Outer pivot washer 1 R",
+    "P444-48",
+    "#bcaa73",
+    [
+      0.0,
+      68.0,
+      0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftOuterWasher1L": [
+    "Outer pivot washer 1 L",
+    "P444-48",
+    "#bcaa73",
+    [
+      0.0,
+      -68.0,
+      0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftOuterScrew2R": [
+    "Outer pivot screw 2 R",
+    "P444-44",
+    "#929ea5",
+    [
+      0.0,
+      94.0,
+      0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftOuterScrew2L": [
+    "Outer pivot screw 2 L",
+    "P444-44",
+    "#929ea5",
+    [
+      0.0,
+      -94.0,
+      0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftOuterWasher2R": [
+    "Outer pivot washer 2 R",
+    "P444-48",
+    "#bcaa73",
+    [
+      0.0,
+      68.0,
+      0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftOuterWasher2L": [
+    "Outer pivot washer 2 L",
+    "P444-48",
+    "#bcaa73",
+    [
+      0.0,
+      -68.0,
+      0.0
+    ],
+    "Lamp pivot hardware"
+  ],
+  "LiftOuterPlateR": [
+    "Outer pivot backing plate R",
+    "P444-40",
+    "#bcaa73",
+    [
+      0.0,
+      39.0,
+      0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftOuterPlateL": [
+    "Outer pivot backing plate L",
+    "P444-40",
+    "#bcaa73",
+    [
+      0.0,
+      -39.0,
+      0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftOuterPinR": [
+    "Outer pivot bracket and journal R",
+    "P444-34",
+    "#929ea5",
+    [
+      -0.0,
+      -36.0,
+      -0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftOuterPinL": [
+    "Outer pivot bracket and journal L",
+    "P444-34",
+    "#929ea5",
+    [
+      -0.0,
+      36.0,
+      -0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftOuterBushR": [
+    "Outer pivot bushing R",
+    "P444-34",
+    "#e2d4af",
+    [
+      -0.0,
+      -69.0,
+      -0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftOuterBushL": [
+    "Outer pivot bushing L",
+    "P444-34",
+    "#e2d4af",
+    [
+      -0.0,
+      69.0,
+      -0.0
+    ],
+    "Lamp pivots"
+  ],
+  "LiftL01R": [
+    "US sealed beam R",
+    "P444-58",
+    "#c2dee3",
+    [
+      -95.0,
+      -0.0,
+      -0.0
+    ],
+    "Moving headlamps"
+  ],
+  "LiftL01L": [
+    "US sealed beam L",
+    "P444-58",
+    "#c2dee3",
+    [
+      -95.0,
+      0.0,
+      -0.0
+    ],
+    "Moving headlamps"
+  ],
+  "LiftL02R": [
+    "Sealed beam retaining ring R",
+    "P445-13",
+    "#b6bfc1",
+    [
+      -140.0,
+      -0.0,
+      -0.0
+    ],
+    "Moving headlamps"
+  ],
+  "LiftL02L": [
+    "Sealed beam retaining ring L",
+    "P445-13",
+    "#b6bfc1",
+    [
+      -140.0,
+      0.0,
+      -0.0
+    ],
+    "Moving headlamps"
+  ],
+  "LiftL03R": [
+    "Pierced aiming bucket R",
+    "P444-18",
+    "#89a5b1",
+    [
+      -40.0,
+      -0.0,
+      -0.0
+    ],
+    "Moving headlamps"
+  ],
+  "LiftL03L": [
+    "Pierced aiming bucket L",
+    "P444-16",
+    "#89a5b1",
+    [
+      -40.0,
+      0.0,
+      -0.0
+    ],
+    "Moving headlamps"
+  ],
+  "LiftL05R": [
+    "Shortened lamp carrier and reamed tube R",
+    "P444-26",
+    "#bcaa73",
+    [
+      0.0,
+      0.0,
+      80.0
+    ],
+    "Moving headlamps"
+  ],
+  "LiftL05L": [
+    "Shortened lamp carrier and reamed tube L",
+    "P444-24",
+    "#bcaa73",
+    [
+      0.0,
+      -0.0,
+      80.0
+    ],
+    "Moving headlamps"
+  ],
+  "LiftL04R": [
+    "Black headlamp surround with vented cheeks R",
+    "P445-20",
+    "#323739",
+    [
+      -180.0,
+      -0.0,
+      -0.0
+    ],
+    "Moving headlamps"
+  ],
+  "LiftL04L": [
+    "Black headlamp surround with vented cheeks L",
+    "P445-19",
+    "#323739",
+    [
+      -180.0,
+      0.0,
+      -0.0
+    ],
+    "Moving headlamps"
+  ],
+  "LiftNose": [
+    "Front panel with formed lamp reliefs",
+    "P297-07",
+    "#bd4936",
+    [
+      -95.0,
+      -0.0,
+      -0.0
+    ],
+    "Lamp mounting panels"
+  ]
+}

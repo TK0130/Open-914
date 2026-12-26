@@ -3,7 +3,9 @@ from layout import *
 master=dest.parent/'master'
 meta=json.loads((master/'parts.json').read_text())
 doc=App.openDocument(str(master/'Open914.FCStd'))
-car={r['key']:doc.getObject(r['native']).Shape for r in meta if r['base']}
+# The GA audit owns the engine-to-drivetrain pairs, including the pilot and clutch.
+car={r['key']:doc.getObject(r['native']).Shape for r in meta
+     if r['base'] and r['evidence']!='cad/ga/README.md'}
 standalone=App.openDocument(str(dest/'Drivetrain.FCStd'))
 driven=set(json.loads((dest/'parts.json').read_text()))
 assert driven=={o.Name for o in standalone.Objects}

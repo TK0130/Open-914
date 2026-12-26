@@ -1,0 +1,18 @@
+{
+  "SupportBar SupportLowerL": 0,
+  "SupportBar SupportCoreL": 0,
+  "SupportBar SupportUpperL": 0,
+  "SupportBar SupportLowerR": 0,
+  "SupportBar SupportCoreR": 0,
+  "SupportBar SupportUpperR": 0,
+  "SupportLowerL SupportCoreL": 0,
+  "SupportCoreL SupportUpperL": 0,
+  "SupportHousingL SupportInsertL": 0,
+  "SupportHousingL SupportSleeveL": 0,
+  "SupportInsertL SupportSleeveL": 0,
+  "SupportLowerR SupportCoreR": 0,
+  "SupportCoreR SupportUpperR": 0,
+  "SupportHousingR SupportInsertR": 0,
+  "SupportHousingR SupportSleeveR": 0,
+  "SupportInsertR SupportSleeveR": 0
+}

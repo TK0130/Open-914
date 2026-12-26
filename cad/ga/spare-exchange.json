@@ -1,0 +1,15 @@
+{
+  "SpareFit-StowRim": {
+    "faces": 336,
+    "edges": [
+      950,
+      950
+    ],
+    "boundary_mm": 1.0871222957126187e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 10.141721449792385,
+    "centroid_delta_mm": 6.223203058538885e-10,
+    "volume_mm3": 1371671.3211358744,
+    "adaptive_delta_mm3": 1.2492062523961067e-05
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "CoolTube1": [
+    "Flattened oil passage 1",
+    "P102-03",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFin1": [
+    "Corrugated cooling sheet 1",
+    "P102-03",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolTube2": [
+    "Flattened oil passage 2",
+    "P102-03",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFin2": [
+    "Corrugated cooling sheet 2",
+    "P102-03",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolTube3": [
+    "Flattened oil passage 3",
+    "P102-03",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFin3": [
+    "Corrugated cooling sheet 3",
+    "P102-03",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolTube4": [
+    "Flattened oil passage 4",
+    "P102-03",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFin4": [
+    "Corrugated cooling sheet 4",
+    "P102-03",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolTube5": [
+    "Flattened oil passage 5",
+    "P102-03",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFin5": [
+    "Corrugated cooling sheet 5",
+    "P102-03",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolTube6": [
+    "Flattened oil passage 6",
+    "P102-03",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFin6": [
+    "Corrugated cooling sheet 6",
+    "P102-03",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolTube7": [
+    "Flattened oil passage 7",
+    "P102-03",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFin7": [
+    "Corrugated cooling sheet 7",
+    "P102-03",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolTube8": [
+    "Flattened oil passage 8",
+    "P102-03",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFin8": [
+    "Corrugated cooling sheet 8",
+    "P102-03",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolTube9": [
+    "Flattened oil passage 9",
+    "P102-03",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFoot": [
+    "Port plate and short stud ear",
+    "P102-03",
+    "#b0aea3",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolBack": [
+    "Opposite header plate",
+    "P102-03",
+    "#b0aea3",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolWrap": [
+    "Formed outer shroud",
+    "P102-03",
+    "#99988c",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolSeal1": [
+    "Stepped oil cooler seal 1",
+    "P102-04",
+    "#25282c",
+    [
+      16.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolSeal2": [
+    "Stepped oil cooler seal 2",
+    "P102-04",
+    "#25282c",
+    [
+      16.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFoam1": [
+    "Air sealing strip 1",
+    "P102-03",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ],
+  "CoolFoam2": [
+    "Air sealing strip 2",
+    "P102-03",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA cooler"
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "axis": [
+    -200.0179204214651,
+    0.0,
+    598.8715416669373
+  ],
+  "moving": [
+    "FitE05",
+    "HoodWeb",
+    "HingeArmR",
+    "HingeArmL",
+    "HoodDoubler",
+    "HoodCatch",
+    "HoodCrosspin",
+    "HoodPawl",
+    "HoodRivet",
+    "HoodCoil",
+    "HoodScrewR",
+    "HoodFlatR",
+    "HoodLockR",
+    "HoodScrewL",
+    "HoodFlatL",
+    "HoodLockL"
+  ],
+  "fixed": [
+    "TroughNose",
+    "TroughBucketR",
+    "TroughBucketL",
+    "TroughStepR",
+    "TroughStepL",
+    "TroughSideR",
+    "TroughSideL",
+    "FitE01R",
+    "FitE01L",
+    "U01",
+    "E07R",
+    "E07L",
+    "F04",
+    "HingeBaseR",
+    "HingeBaseL",
+    "G01",
+    "U03"
+  ],
+  "poses": [
+    {
+      "angle": 0,
+      "top": 642.908,
+      "tested_mm3": {
+        "FitE05 TroughNose": 0,
+        "FitE05 TroughBucketR": 0,
+        "FitE05 TroughBucketL": 0,
+        "FitE05 TroughStepR": 0,
+        "FitE05 TroughStepL": 0,
+        "FitE05 TroughSideR": 0,
+        "FitE05 TroughSideL": 0,
+        "FitE05 U01": 0,
+        "FitE05 E07R": 0,
+        "FitE05 E07L": 0,
+        "FitE05 F04": 0,
+        "HoodWeb TroughNose": 0,
+        "HoodWeb TroughBucketR": 0,
+        "HoodWeb TroughBucketL": 0,
+        "HoodWeb TroughStepR": 0,
+        "HoodWeb TroughStepL": 0,
+        "HoodWeb TroughSideR": 0,
+        "HoodWeb TroughSideL": 0,
+        "HoodWeb U01": 0,
+        "HoodWeb E07R": 0,
+        "HoodWeb E07L": 0,
+        "HoodWeb F04": 0,
+        "HingeArmR U01": 0,
+        "HingeArmL U01": 0
+      }
+    },
+    {
+      "angle": 2,
+      "top": 644.416,
+      "tested_mm3": {
+        "FitE05 TroughBucketR": 0,
+        "FitE05 TroughBucketL": 0,
+        "FitE05 TroughStepR": 0,
+        "FitE05 TroughStepL": 0,
+        "FitE05 TroughSideR": 0,
+        "FitE05 TroughSideL": 0,
+        "FitE05 U01": 0,
+        "FitE05 E07R": 0,
+        "FitE05 E07L": 0,
+        "FitE05 F04": 0,
+        "HoodWeb TroughBucketR": 0,
+        "HoodWeb TroughBucketL": 0,
+        "HoodWeb TroughStepR": 0,
+        "HoodWeb TroughStepL": 0,
+        "HoodWeb TroughSideR": 0,
+        "HoodWeb TroughSideL": 0,
+        "HoodWeb U01": 0,
+        "HoodWeb E07R": 0,
+        "HoodWeb E07L": 0,
+        "HoodWeb F04": 0,
+        "HingeArmR U01": 0,
+        "HingeArmL U01": 0
+      }
+    },
+    {
+      "angle": 5,
+      "top": 647.027,
+      "tested_mm3": {
+        "FitE05 TroughBucketR": 0,
+        "FitE05 TroughBucketL": 0,
+        "FitE05 TroughStepR": 0,
+        "FitE05 TroughStepL": 0,
+        "FitE05 TroughSideR": 0,
+        "FitE05 TroughSideL": 0,
+        "FitE05 U01": 0,
+        "FitE05 E07R": 0,
+        "FitE05 E07L": 0,
+        "FitE05 F04": 0,
+        "HoodWeb TroughBucketR": 0,
+        "HoodWeb TroughBucketL": 0,
+        "HoodWeb TroughStepR": 0,
+        "HoodWeb TroughStepL": 0,
+        "HoodWeb TroughSideR": 0,
+        "HoodWeb TroughSideL": 0,
+        "HoodWeb U01": 0,
+        "HoodWeb E07R": 0,
+        "HoodWeb E07L": 0,
+        "HoodWeb F04": 0,
+        "HingeArmR U01": 0,
+        "HingeArmL U01": 0
+      }
+    },
+    {
+      "angle": 10,
+      "top": 660.354,
+      "tested_mm3": {
+        "FitE05 TroughSideR": 0,
+        "FitE05 TroughSideL": 0,
+        "FitE05 U01": 0,
+        "FitE05 F04": 0,
+        "HoodWeb TroughSideR": 0,
+        "HoodWeb TroughSideL": 0,
+        "HoodWeb U01": 0,
+        "HoodWeb F04": 0,
+        "HingeArmR U01": 0,
+        "HingeArmL U01": 0
+      }
+    },
+    {
+      "angle": 15,
+      "top": 682.726,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 0,
+        "HingeArmL U01": 0
+      }
+    },
+    {
+      "angle": 20,
+      "top": 724.593,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 0,
+        "HingeArmL U01": 0
+      }
+    },
+    {
+      "angle": 30,
+      "top": 881.727,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 0,
+        "HingeArmL U01": 0
+      }
+    },
+    {
+      "angle": 40,
+      "top": 1031.76,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 0,
+        "HingeArmL U01": 0
+      }
+    },
+    {
+      "angle": 50,
+      "top": 1168.64,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 0,
+        "HingeArmL U01": 0
+      }
+    },
+    {
+      "angle": 60,
+      "top": 1288.207,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 0,
+        "HingeArmL U01": 0
+      }
+    },
+    {
+      "angle": 62,
+      "top": 1309.713,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 15.05859,
+        "HingeArmL U01": 15.05859
+      }
+    },
+    {
+      "angle": 64,
+      "top": 1330.353,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 58.42373,
+        "HingeArmL U01": 58.42373
+      }
+    },
+    {
+      "angle": 66,
+      "top": 1350.101,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 75.19752,
+        "HingeArmL U01": 75.19752
+      }
+    },
+    {
+      "angle": 68,
+      "top": 1368.935,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 100.60623,
+        "HingeArmL U01": 100.60623
+      }
+    },
+    {
+      "angle": 70,
+      "top": 1386.83,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 95.6789,
+        "HingeArmL U01": 95.6789
+      }
+    },
+    {
+      "angle": 72,
+      "top": 1403.765,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 89.08545,
+        "HingeArmL U01": 89.08545
+      }
+    },
+    {
+      "angle": 74,
+      "top": 1419.719,
+      "tested_mm3": {
+        "FitE05 U01": 0,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 106.91479,
+        "HingeArmL U01": 106.91479
+      }
+    },
+    {
+      "angle": 76,
+      "top": 1434.674,
+      "tested_mm3": {
+        "FitE05 U01": 210.90512,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 124.47872,
+        "HingeArmL U01": 124.47872
+      }
+    },
+    {
+      "angle": 78,
+      "top": 1448.61,
+      "tested_mm3": {
+        "FitE05 U01": 915.36073,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 142.94736,
+        "HingeArmL U01": 142.94736
+      }
+    },
+    {
+      "angle": 80,
+      "top": 1461.51,
+      "tested_mm3": {
+        "FitE05 U01": 1126.93419,
+        "HoodWeb U01": 0,
+        "HingeArmR U01": 159.23867,
+        "HingeArmL U01": 159.23867
+      }
+    }
+  ]
+}

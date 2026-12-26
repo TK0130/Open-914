@@ -1,6 +1,6 @@
 """Cabin-to-engine-bay lower rear wall. Local X across car, Y up."""
 from pans import *
-def firewall():
+def firewall(two_stage=False):
     # Scaled landmarks of PP326 / 326A in the engine-side view. Keep central cable cluster asymmetric.
     p=[(-614,0),(-614,66),(-545,66),(-528,96),(-501,105),(-491,208),(-421,229),
        (-163,229),(-154,241),(154,241),(163,229),(421,229),(491,208),(501,105),
@@ -9,12 +9,25 @@ def firewall():
     # Pressed tunnel recess at bottom. The cut edge exposes the cross section of the pressing.
     boss=drawn(221,207,191,176,0,21,17)
     void=drawn(219.8,205.8,189.8,174.8,-1.2,19.8,15.8)
+    if two_stage:
+        # PP326A views 1 and 2 show a second, narrower step below the
+        # shoulder. Register to the same perimeter and tunnel center.
+        def pressing(i):
+            levels=[(221,207,17,0,16),(198,187,13,11,16),
+                    (184,149,11,11,-23),(164,135,8,21,-23)]
+            return loft([(w-1.2*i,h-1.2*i,r-1.2*i,z-1.2*i,0,y-16)
+                         for w,h,r,z,y in levels])
+        boss=pressing(0)
+        void=pressing(1)
     wall=wall.fuse(moved(boss,Y*16)).cut(moved(void,Y*16)).cut(box(-118,-120,-4,236,74,30))
     # Trim bottom edge at the rising transition into the sheet.
     wall=wall.cut(box(-92,-78,-3,184,38,32))
     features=[(-216,52,14,4,5,0,0)]
     for k in (-1,1):
         features.extend([(k*275,108,13,7,5,189,0),(k*347,174,38,13,18,0,0)])
+    if two_stage:
+        # Raised seats around the offset harness aperture and end fixing.
+        features.extend([(-76,201,23,3.2,5,0,0),(-560,37,15,3,5,0,0)])
     wall=emboss(wall,features,1.2)
     for k in [-1,1]:
         cutter=cyl(k*466,160,-5,24.5,12)

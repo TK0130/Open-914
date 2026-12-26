@@ -2,11 +2,13 @@
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#drivetrain) · [FreeCAD](Drivetrain.FCStd) · [STEP](Drivetrain.step) · [210 occurrences](parts.json) · [Modeling progress](../../bom/README.md)
 
-**Image reference CAD.** This study covers the manual clutch, external side-shift gearbox, open differential carrier, output flanges, both half-shafts and wheel ends. It uses a common four-cylinder layout for the US 1.8 and 2.0. No engine variant has been selected. The engine and flywheel, fork and cable actuation, gearbox internals, ring and pinion, differential gears and bearings, trailing arms and vehicle mounts still need work. These solids do not transmit torque or simulate suspension travel.
+**Image reference CAD.** This study covers the manual clutch, external side-shift gearbox, open differential carrier, output flanges, both half-shafts and wheel ends. It uses a common four-cylinder layout for the US 1.8 and 2.0. The master pairs this assembly with a separate [GA 2.0 engine and flywheel](../ga/). The fork and cable actuation, gearbox internals, ring and pinion, differential gears and bearings, trailing arms and vehicle mounts still need work. The [arm study](../ga/README.md#trailing-arms) records outstanding console and rail conflicts. A [separate rear carrier study](../ga/README.md#rear-bearing-carriers) adds the bearing seats, retainer plates and hardware. These solids do not transmit torque or simulate suspension travel.
 
 **Fit issue to resolve first.** The estimated output width from an earlier factory section is roughly 11 mm greater than this model’s 236 mm between metal faces. Check the actual gearbox and installed axle lengths before using the assembly for any fit decision.
 
 ![Drivetrain with gearbox, clutch, half-shaft and wheel-end detail](review.png)
+
+The [mounted drivetrain study](../ga/README.md#mounting-datums) retains the bell face at X 1744 and output at X 1940. It revises the carrier and rail locations and uses the later fork study. [Review the assembly](https://tk0130.github.io/Open-914/#mounted) or [download the 705-piece comparison](../ga/MountedDrive.FCStd). Body fit remains open.
 
 ## Axial section
 
@@ -28,6 +30,8 @@ Coordinates are mm in the master frame. X increases aft, Y points toward the pas
 | Rear bearing | [Published envelope](https://www.mecatechnic.com/en-GB/p/rear-wheel-bearing-for-porsche-914_RS90515) of 42 bore, 75 OD and 37 width. PET lists alternatives for item 10. The study tracks 999 053 034 00 and does not resolve production substitutions. Groove profiles, 14 balls per row, seals, spacing and the turned fits are estimates. Bearing cages and the trailing-arm retaining plates are absent. |
 
 ## Gearbox and clutch
+
+The separate [rear mounting study](../ga/README.md#rear-transmission-mounts) revises the fork direction and spacing. Use [the trial cover](https://tk0130.github.io/Open-914/#fork) for review of the mounting slots. The installed TailCase still has the earlier outboard-facing slots.
 
 [Case](https://tk0130.github.io/Open-914/#transaxle) · [Output flanges and carrier](https://tk0130.github.io/Open-914/#diff) · [Clutch stack](https://tk0130.github.io/Open-914/#clutch)
 

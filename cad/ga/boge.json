@@ -1,0 +1,178 @@
+{
+  "BogeTubeR": [
+    "Boge damper tube with pan supports R",
+    "P245-12",
+    "#40474b",
+    [
+      0.0,
+      0.0,
+      12.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeTubeL": [
+    "Boge damper tube with pan supports L",
+    "P245-12",
+    "#40474b",
+    [
+      0.0,
+      0.0,
+      12.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeEyeR": [
+    "Lower rolled eye R",
+    "P245-12",
+    "#40474b",
+    [
+      -0.0,
+      -0.0,
+      -35.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeEyeL": [
+    "Lower rolled eye L",
+    "P245-12",
+    "#40474b",
+    [
+      -0.0,
+      -0.0,
+      -35.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeBushR": [
+    "Bonded rubber eye bushing R",
+    "P245-12",
+    "#24272b",
+    [
+      50.0,
+      0.0,
+      -35.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeBushL": [
+    "Bonded rubber eye bushing L",
+    "P245-12",
+    "#24272b",
+    [
+      50.0,
+      0.0,
+      -35.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeSleeveR": [
+    "Lower eye inner sleeve R",
+    "P245-12",
+    "#adb5b8",
+    [
+      90.0,
+      0.0,
+      -35.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeSleeveL": [
+    "Lower eye inner sleeve L",
+    "P245-12",
+    "#adb5b8",
+    [
+      90.0,
+      0.0,
+      -35.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeGuideR": [
+    "Crimped damper head R",
+    "P245-12",
+    "#61686c",
+    [
+      0.0,
+      0.0,
+      41.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeGuideL": [
+    "Crimped damper head L",
+    "P245-12",
+    "#61686c",
+    [
+      0.0,
+      0.0,
+      41.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeWiperR": [
+    "Piston rod scraper R",
+    "P245-12",
+    "#212327",
+    [
+      0.0,
+      0.0,
+      59.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeWiperL": [
+    "Piston rod scraper L",
+    "P245-12",
+    "#212327",
+    [
+      0.0,
+      0.0,
+      59.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeRodR": [
+    "Piston rod and M12 x 1.5 stud R",
+    "P245-12",
+    "#c6d0d7",
+    [
+      0.0,
+      0.0,
+      83.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeRodL": [
+    "Piston rod and M12 x 1.5 stud L",
+    "P245-12",
+    "#c6d0d7",
+    [
+      0.0,
+      0.0,
+      83.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeCapR": [
+    "Stepped Boge stop cap R",
+    "P245-31",
+    "#949994",
+    [
+      0.0,
+      0.0,
+      118.0
+    ],
+    "Boge dampers"
+  ],
+  "BogeCapL": [
+    "Stepped Boge stop cap L",
+    "P245-31",
+    "#949994",
+    [
+      0.0,
+      0.0,
+      118.0
+    ],
+    "Boge dampers"
+  ]
+}

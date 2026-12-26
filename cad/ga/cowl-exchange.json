@@ -1,0 +1,15 @@
+{
+  "CowlServices-AirScroll": {
+    "faces": 29,
+    "edges": [
+      65,
+      65
+    ],
+    "boundary_mm": 8.785071796169094e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.6813936740654754,
+    "centroid_delta_mm": 1.10390582744425e-08,
+    "volume_mm3": 76271.07234324014,
+    "adaptive_delta_mm3": 2.7873407816514373e-05
+  }
+}

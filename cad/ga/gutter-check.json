@@ -1,0 +1,131 @@
+{
+  "panels_mm3": {
+    "TroughNose FitE05": 0,
+    "SealNose FitE05": 0,
+    "TroughBucketR FitE05": 0,
+    "TroughBucketL FitE05": 0,
+    "SealBucketR FitE05": 0,
+    "SealBucketL FitE05": 0,
+    "TroughStepR FitE05": 0,
+    "TroughStepL FitE05": 0,
+    "SealStepR FitE05": 0,
+    "SealStepL FitE05": 0,
+    "TroughSideR FitE05": 0,
+    "TroughSideL FitE05": 0,
+    "SealSideR FitE05": 0,
+    "SealSideL FitE05": 0,
+    "SealCowl FitE05": 0,
+    "SealCowl U01": 0,
+    "TankDivider FitE05": 0
+  },
+  "sections": {
+    "SealNose": {
+      "x": -1103.1266,
+      "y": 0,
+      "seal": [
+        382.9664,
+        399.3131,
+        397.115,
+        390.4195
+      ],
+      "skin": [
+        402.6221,
+        401.6221
+      ],
+      "vertical_gap": 2.309
+    },
+    "SealBucketR": {
+      "x": -950,
+      "y": 371,
+      "seal": [
+        435.2392,
+        451.5866,
+        449.3885,
+        442.6928
+      ],
+      "skin": [
+        454.8955,
+        453.8955
+      ],
+      "vertical_gap": 2.309
+    },
+    "SealStepR": {
+      "x": -841.1266,
+      "y": 500,
+      "seal": [
+        467.3935,
+        483.732,
+        481.5344,
+        474.8418
+      ],
+      "skin": [
+        487.0411,
+        486.0411
+      ],
+      "vertical_gap": 2.309
+    },
+    "SealSideR": {
+      "x": -560,
+      "y": 663,
+      "seal": [
+        556.0824,
+        572.4277,
+        570.2296,
+        563.5347
+      ],
+      "skin": [
+        575.7367,
+        574.7367
+      ],
+      "vertical_gap": 2.309
+    },
+    "SealCowl": {
+      "x": -249,
+      "y": 0,
+      "seal": [
+        625.5141,
+        638.8624,
+        637.1143,
+        631.7512
+      ],
+      "skin": [
+        642.565,
+        641.565
+      ],
+      "vertical_gap": 2.703
+    },
+    "TankDivider": {
+      "x": -477,
+      "y": 0,
+      "seal": [
+        561.7623,
+        557.0833,
+        552.5,
+        545.1748
+      ],
+      "skin": [
+        610.8137,
+        609.8137
+      ],
+      "vertical_gap": 48.051
+    },
+    "bulkhead": {
+      "steel": [
+        537.5409,
+        545.4926,
+        548.0971,
+        536.2346,
+        390.8616,
+        396.3841
+      ],
+      "seal": [
+        556.75,
+        539.0,
+        542.6893,
+        549.0
+      ],
+      "common_mm3": 0
+    }
+  },
+  "divider_span": 1312.0
+}

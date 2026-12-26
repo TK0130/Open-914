@@ -1,0 +1,222 @@
+{
+  "NoseSeat": [
+    "Drawn lower lock saddle with three captive bosses",
+    "P297-07",
+    "#b83d30",
+    [
+      -36.0,
+      -0.0,
+      -0.0
+    ],
+    "Lock saddle"
+  ],
+  "NoseFlatL": [
+    "6.4 mm plain washer L",
+    "P314-46",
+    "#989a96",
+    [
+      57.0,
+      0.0,
+      0.0
+    ],
+    "Lock screws"
+  ],
+  "NoseRingL": [
+    "A6 split lock ring L",
+    "P314-42",
+    "#989a96",
+    [
+      83.0,
+      0.0,
+      0.0
+    ],
+    "Lock screws"
+  ],
+  "NoseBoltL": [
+    "M6 x 12 lower lock screw L",
+    "P314-40",
+    "#ad995f",
+    [
+      115.0,
+      0.0,
+      0.0
+    ],
+    "Lock screws"
+  ],
+  "NoseFlatR": [
+    "6.4 mm plain washer R",
+    "P314-46",
+    "#989a96",
+    [
+      57.0,
+      0.0,
+      0.0
+    ],
+    "Lock screws"
+  ],
+  "NoseRingR": [
+    "A6 split lock ring R",
+    "P314-42",
+    "#989a96",
+    [
+      83.0,
+      0.0,
+      0.0
+    ],
+    "Lock screws"
+  ],
+  "NoseBoltR": [
+    "M6 x 12 lower lock screw R",
+    "P314-40",
+    "#ad995f",
+    [
+      115.0,
+      0.0,
+      0.0
+    ],
+    "Lock screws"
+  ],
+  "NoseFlatFoot": [
+    "6.4 mm plain washer Foot",
+    "P314-46",
+    "#989a96",
+    [
+      57.0,
+      0.0,
+      0.0
+    ],
+    "Lock screws"
+  ],
+  "NoseRingFoot": [
+    "A6 split lock ring Foot",
+    "P314-42",
+    "#989a96",
+    [
+      83.0,
+      0.0,
+      0.0
+    ],
+    "Lock screws"
+  ],
+  "NoseBoltFoot": [
+    "M6 x 12 lower lock screw Foot",
+    "P314-40",
+    "#ad995f",
+    [
+      115.0,
+      0.0,
+      0.0
+    ],
+    "Lock screws"
+  ],
+  "NosePanel": [
+    "Front cross panel with nine drawn ports",
+    "P297-07",
+    "#b83d30",
+    [
+      -82.0,
+      -0.0,
+      -0.0
+    ],
+    "Nose pressing"
+  ],
+  "NoseCap1": [
+    "Oil cooler aperture plug 1",
+    "P298-61",
+    "#393b3b",
+    [
+      -152.0,
+      -0.0,
+      -0.0
+    ],
+    "Nose plugs"
+  ],
+  "NoseCap2": [
+    "Oil cooler aperture plug 2",
+    "P298-61",
+    "#393b3b",
+    [
+      -152.0,
+      -0.0,
+      -0.0
+    ],
+    "Nose plugs"
+  ],
+  "NoseCap3": [
+    "Oil cooler aperture plug 3",
+    "P298-61",
+    "#393b3b",
+    [
+      -152.0,
+      -0.0,
+      -0.0
+    ],
+    "Nose plugs"
+  ],
+  "NoseCap4": [
+    "Oil cooler aperture plug 4",
+    "P298-61",
+    "#393b3b",
+    [
+      -152.0,
+      -0.0,
+      -0.0
+    ],
+    "Nose plugs"
+  ],
+  "NoseCap5": [
+    "Oil cooler aperture plug 5",
+    "P298-61",
+    "#393b3b",
+    [
+      -152.0,
+      -0.0,
+      -0.0
+    ],
+    "Nose plugs"
+  ],
+  "NoseCap6": [
+    "Oil cooler aperture plug 6",
+    "P298-61",
+    "#393b3b",
+    [
+      -152.0,
+      -0.0,
+      -0.0
+    ],
+    "Nose plugs"
+  ],
+  "NoseCap7": [
+    "Oil cooler aperture plug 7",
+    "P298-61",
+    "#393b3b",
+    [
+      -152.0,
+      -0.0,
+      -0.0
+    ],
+    "Nose plugs"
+  ],
+  "NoseCap8": [
+    "Oil cooler aperture plug 8",
+    "P298-61",
+    "#393b3b",
+    [
+      -152.0,
+      -0.0,
+      -0.0
+    ],
+    "Nose plugs"
+  ],
+  "NoseCap9": [
+    "Oil cooler aperture plug 9",
+    "P298-61",
+    "#393b3b",
+    [
+      -152.0,
+      -0.0,
+      -0.0
+    ],
+    "Nose plugs"
+  ]
+}

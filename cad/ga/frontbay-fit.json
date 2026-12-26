@@ -1,0 +1,22 @@
+{
+  "BayTube BayWire": 0,
+  "BayTube BayPocketL": 0,
+  "BayTube BayRailL": 0,
+  "BayWire BayPocketL": 0,
+  "BayWire BayRailL": 0,
+  "BayPocketR BayRailR": 0,
+  "BayPocketR BayDrainInnerR": 0,
+  "BayPocketR BayDrainOuterR": 0,
+  "BayPocketR BayBraceR": 0,
+  "BayPocketR BayPan": 0,
+  "BayDrainInnerR BayPan": 0,
+  "BayPocketL BayRailL": 0,
+  "BayPocketL BayDrainInnerL": 0,
+  "BayPocketL BayDrainOuterL": 0,
+  "BayPocketL BayBraceL": 0,
+  "BayPocketL BayPan": 0,
+  "BayDrainInnerL BayPan": 0,
+  "BayPan BayF02": 0,
+  "BayPan BayF02N": 0,
+  "BayF02 BayF02N": 0
+}

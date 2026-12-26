@@ -1,0 +1,354 @@
+{
+  "ForkCover": [
+    "Rear cover with forward-opening mounting slots",
+    "P184-07",
+    "#928e83",
+    [
+      -172.0,
+      -0.0,
+      -0.0
+    ],
+    "Gearbox fork"
+  ],
+  "HangShellL": [
+    "Rolled rim and mounting flange L",
+    "P185-11",
+    "#43484b",
+    [
+      0.0,
+      0.0,
+      48.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangTubeL": [
+    "Isolator crush sleeve L",
+    "P185-11",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      81.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangRubberL": [
+    "Bonded core with four reliefs L",
+    "P185-11",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangCupL": [
+    "Dished lower seat L",
+    "P185-12",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -49.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangBaseL": [
+    "Upper stop plate with edge relief L",
+    "P185-08",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      116.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangNutL": [
+    "M12 x 1.5 lock nut L",
+    "P185-19",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      150.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangWasherL": [
+    "Washer under through bolt head L",
+    "P185-18",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -83.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangBoltL": [
+    "M12 x 1.5 x 125 through bolt L",
+    "P185-14",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -211.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangFrontScrewL": [
+    "Front M8 x 20 flange screw L",
+    "P185-21",
+    "#b9a16c",
+    [
+      -28.0,
+      0.0,
+      89.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangFrontRingL": [
+    "Front 8.4 flange washer L",
+    "P185-23",
+    "#a2a9aa",
+    [
+      -28.0,
+      -0.0,
+      -32.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangFrontLockL": [
+    "Front Flange lock nut L",
+    "P185-27",
+    "#b9a16c",
+    [
+      -28.0,
+      -0.0,
+      -59.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangBackScrewL": [
+    "Back M8 x 20 flange screw L",
+    "P185-21",
+    "#b9a16c",
+    [
+      28.0,
+      0.0,
+      89.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangBackRingL": [
+    "Back 8.4 flange washer L",
+    "P185-23",
+    "#a2a9aa",
+    [
+      28.0,
+      0.0,
+      -32.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangBackLockL": [
+    "Back Flange lock nut L",
+    "P185-27",
+    "#b9a16c",
+    [
+      28.0,
+      0.0,
+      -59.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangSaddleL": [
+    "Folded hanger pocket under luggage floor L",
+    "P294-49",
+    "#69979d",
+    [
+      0.0,
+      0.0,
+      187.0
+    ],
+    "Rear floor support"
+  ],
+  "HangShellR": [
+    "Rolled rim and mounting flange R",
+    "P185-11",
+    "#43484b",
+    [
+      0.0,
+      0.0,
+      48.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangTubeR": [
+    "Isolator crush sleeve R",
+    "P185-11",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      81.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangRubberR": [
+    "Bonded core with four reliefs R",
+    "P185-11",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangCupR": [
+    "Dished lower seat R",
+    "P185-12",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -49.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangBaseR": [
+    "Upper stop plate with edge relief R",
+    "P185-08",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      116.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangNutR": [
+    "M12 x 1.5 lock nut R",
+    "P185-19",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      150.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangWasherR": [
+    "Washer under through bolt head R",
+    "P185-18",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -83.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangBoltR": [
+    "M12 x 1.5 x 125 through bolt R",
+    "P185-14",
+    "#b9a16c",
+    [
+      -0.0,
+      -0.0,
+      -211.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangFrontScrewR": [
+    "Front M8 x 20 flange screw R",
+    "P185-21",
+    "#b9a16c",
+    [
+      -28.0,
+      0.0,
+      89.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangFrontRingR": [
+    "Front 8.4 flange washer R",
+    "P185-23",
+    "#a2a9aa",
+    [
+      -28.0,
+      -0.0,
+      -32.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangFrontLockR": [
+    "Front Flange lock nut R",
+    "P185-27",
+    "#b9a16c",
+    [
+      -28.0,
+      -0.0,
+      -59.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangBackScrewR": [
+    "Back M8 x 20 flange screw R",
+    "P185-21",
+    "#b9a16c",
+    [
+      28.0,
+      0.0,
+      89.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangBackRingR": [
+    "Back 8.4 flange washer R",
+    "P185-23",
+    "#a2a9aa",
+    [
+      28.0,
+      0.0,
+      -32.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangBackLockR": [
+    "Back Flange lock nut R",
+    "P185-27",
+    "#b9a16c",
+    [
+      28.0,
+      0.0,
+      -59.0
+    ],
+    "Transmission mounts"
+  ],
+  "HangSaddleR": [
+    "Folded hanger pocket under luggage floor R",
+    "P294-49",
+    "#69979d",
+    [
+      0.0,
+      0.0,
+      187.0
+    ],
+    "Rear floor support"
+  ],
+  "HangChannel": [
+    "Rear floor transverse pressing",
+    "P294-49",
+    "#89a5b1",
+    [
+      0.0,
+      0.0,
+      262.0
+    ],
+    "Rear floor support"
+  ]
+}

@@ -53,6 +53,10 @@ viewer/ignition.js binary
 viewer/plugleads.js binary
 viewer/vacuumunits.js binary
 viewer/vacuumlines.js binary
+viewer/plugseats.js binary
+viewer/sparkplugs.js binary
+viewer/oilfiller.js binary
+viewer/vaporcontrol.js binary
 viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary

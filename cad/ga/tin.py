@@ -1,7 +1,7 @@
 """Handed cooling tins. Section stations refer to the crank axis."""
 from common import *
 
-def covers():
+def covers(plug_tools=None):
     for s,key,row in [(1,'R','P107-06'),(-1,'L','P107-28')]:
         mid=-20*s
         end=mid+157
@@ -23,8 +23,8 @@ def covers():
         # as one scalloped aperture. Match the modeled three-stud heads.
         cutouts=[slab(151,44,13,62,100,mid,245*s),cyl(mid,259*s,62,17,100)]
         for i in (-1,1):
-            cutouts.extend([cyl(mid+40*i,247*s,62,26,100),
-                            cyl(mid+85*i,204*s,60,14,100)])
+            cutouts.append(cyl(mid+40*i,247*s,62,26,100))
+            if plug_tools is None:cutouts.append(cyl(mid+85*i,204*s,60,14,100))
         for x in (-157,mid+120):
             for y in (100,287):
                 cutouts.append(cyl(x,y*s,60,3.35,110))
@@ -37,4 +37,6 @@ def covers():
             b=roll(slab(76,9,4,130,18.1,-124,0),2,2,148.1)
             def place(a):return moved(spun(a,Y,math.degrees(math.atan2(25,82)),V(-163,0,146)),s*y*Y)
             q=q.fuse(place(a)).cut(place(b)).removeSplitter()
+        # The distributor aperture also crosses the first formed bead.
+        if plug_tools is not None:q=trim(q,plug_tools(s))
         put('Tin'+key,'Upper cylinder air cover '+key,row,q,vinyl,V(0,120*s,220),'GA cylinder tins')

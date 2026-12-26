@@ -1512,7 +1512,7 @@
   "P089-46": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates."
+    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car."
   },
   "P090-53": {
     "state": "Study",
@@ -2027,12 +2027,12 @@
   "P107-06": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GATinR. GA air cooling study. Geometry and installation unverified."
+    "note": "GATinR. GA air cooling study. Geometry and installation unverified. See cad/ga/PlugSeats.step for GASeatTinR. Inclined plug comparison in PlugReview.FCStd. Verify on car."
   },
   "P107-28": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GATinL. Early GA through GA0 016 000. Pressing and plug centers unverified."
+    "note": "GATinL. Early GA through GA0 016 000. Pressing and plug centers unverified. See cad/ga/PlugSeats.step for GASeatTinL. Inclined plug comparison in PlugReview.FCStd. Verify on car."
   },
   "P132-19": {
     "state": "Study",
@@ -3222,7 +3222,7 @@
   "P153-43": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "RouteRegulator. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 820 mm. See cad/ga/FuelLoop.step for GasReturn. Revised pose in InductionDrive.FCStd. Check on car."
+    "note": "RouteRegulator. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 820 mm. See cad/ga/FuelLoop.step for GasReturn. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/PlugSeats.step for GASeatReturn. Inclined plug comparison in PlugReview.FCStd. Verify on car."
   },
   "P169-56": {
     "state": "Study",
@@ -3537,22 +3537,22 @@
   "P397-15": {
     "state": "Study",
     "path": "cad/ga/PlugLeads.step",
-    "note": "HTPlug1, HTPlug3. 62 mm connectors at cylinders 1 and 3. Verify plug axes and insertion."
+    "note": "HTPlug1, HTPlug3. 62 mm connectors at cylinders 1 and 3. Verify plug axes and insertion. See cad/ga/SparkPlugs.step for FireEnd1, FireEnd3. Inclined plug comparison in PlugReview.FCStd. Verify on car."
   },
   "P397-12": {
     "state": "Study",
     "path": "cad/ga/PlugLeads.step",
-    "note": "HTSeal1, HTSeal4, HTSeal3, HTSeal2. Water caps at the cooling tin holes. Seat profiles await measurement."
+    "note": "HTSeal1, HTSeal4, HTSeal3, HTSeal2. Water caps at the cooling tin holes. Seat profiles await measurement. See cad/ga/SparkPlugs.step for FireSeal1, FireSeal2, FireSeal3, FireSeal4. Inclined plug comparison in PlugReview.FCStd. Verify on car."
   },
   "P396-59": {
     "state": "Study",
     "path": "cad/ga/PlugLeads.step",
-    "note": "HTCable1, HTCable4, HTCable3, HTCable2, HTCable0. Five leads in trial 7 mm stock. Do not use routed lengths to cut cable."
+    "note": "HTCable1, HTCable4, HTCable3, HTCable2, HTCable0. Five leads in trial 7 mm stock. Do not use routed lengths to cut cable. See cad/ga/SparkPlugs.step for FireWire1, FireWire2, FireWire3, FireWire4. Inclined plug comparison in PlugReview.FCStd. Verify on car."
   },
   "P397-19": {
     "state": "Study",
     "path": "cad/ga/PlugLeads.step",
-    "note": "HTPlug4, HTPlug2. Unnumbered connector option shown at 2 and 4. Confirm length and application."
+    "note": "HTPlug4, HTPlug2. Unnumbered connector option shown at 2 and 4. Confirm length and application. See cad/ga/SparkPlugs.step for FireEnd2, FireEnd4. Inclined plug comparison in PlugReview.FCStd. Verify on car."
   },
   "P397-06": {
     "state": "Study",
@@ -3578,5 +3578,95 @@
     "state": "Study",
     "path": "cad/ga/VacuumLines.step",
     "note": "VacLine12. 7 x 2.5 mm hose stock reference for the 24 inch sensor line. Verify stock and application."
+  },
+  "P396-56": {
+    "state": "Study",
+    "path": "cad/ga/SparkPlugs.step",
+    "note": "FireShell1, FireWasher1, FireInsulator1, FireCenter1, FireGround1, FireTerminal1, FireShell2, FireWasher2, FireInsulator2, FireCenter2, FireGround2, FireTerminal2, FireShell3, FireWasher3, FireInsulator3, FireCenter3, FireGround3, FireTerminal3, FireShell4, FireWasher4, FireInsulator4, FireCenter4, FireGround4, FireTerminal4. Four GA plug sections. M14 x 1.25 nominal, 19 mm reach, 20.8 hex. Verify plug type, terminal, bore axes and installed gap."
+  },
+  "P099-41": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentCork. 105 x 62 x 3 mm cork. Both halves contact the ring. Verify compressed section and inside cutout."
+  },
+  "P099-26": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentBox, VentBaffle. GA to 016000 breather box. Intake overlap in FillerFit. Baffle is illustrative."
+  },
+  "P099-44": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentBail. Retaining wire. Verify pivot holes, bends and preload."
+  },
+  "P099-13": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentNeck. Upper oil inlet 021 115 317 A. Replacement envelope only. Intersects existing throttle and plenum."
+  },
+  "P099-04": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentRing. Inlet sealing ring. Verify section and groove."
+  },
+  "P099-15": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentWasher. M6 lug washer. Check OD and gauge."
+  },
+  "P099-17": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentLock. Split spring washer B6. Flattened trial."
+  },
+  "P099-19": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentNut. M6 securing nut. Smooth bore."
+  },
+  "P099-05": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentCap, VentSeat. Cap and sealing insert on the replacement filler study. Verify ribs, retention and liner. Intersects existing throttle and plenum."
+  },
+  "P099-47": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentPCV, VentPoppet, VentSpring. PCV shell, plunger and spring share the valve reference. Uncalibrated. Intake overlap."
+  },
+  "P099-35": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentGasket. Sealing ring at the PCV shoulder. Verify installed stack."
+  },
+  "P099-52": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentRetainer. Knurled PCV collar. Thread omitted."
+  },
+  "P099-63": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentHose. 10 inch PCV run, schematic intake end. Verify both port locations. Intake conflict."
+  },
+  "P149-62": {
+    "state": "Study",
+    "path": "cad/ga/VaporControl.step",
+    "note": "VaporDrum, VaporBase, VaporLid, VaporPadIn, VaporPadOut, VaporBed. Replacement canister section. Verify original 1974 canister, bracket and port orientation."
+  },
+  "P117-08": {
+    "state": "Study",
+    "path": "cad/ga/VaporControl.step",
+    "note": "VaporLine1, VaporLine2, VaporLine4, VaporLine5, VaporLine6. 12 x 3.3 mm stock reference. Late 1974 vacuum diagram runs 1, 2 and 4-6. Free-end layout only."
+  },
+  "P150-09": {
+    "state": "Study",
+    "path": "cad/ga/VaporControl.step",
+    "note": "VaporLine3. 4 x 2.5 mm stock reference. 4 inch local vapor line from the late 1974 chart. Reconcile with PET hose lengths."
+  },
+  "P116-45": {
+    "state": "Study",
+    "path": "cad/ga/VaporControl.step",
+    "note": "FlashBase, FlashMesh, FlashTop. Three-way head breather junction on plate 116-05. Perforations represent the internal screen. Confirm original part."
   }
 }

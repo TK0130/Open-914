@@ -159,6 +159,64 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA inclined spark plugs
+
+[132-piece fit review](https://tk0130.github.io/Open-914/#plugreview) · [Cylinder 4](https://tk0130.github.io/Open-914/#plugbank) · [Plug detail](https://tk0130.github.io/Open-914/#sparkplug) · [Heads and covers](https://tk0130.github.io/Open-914/#plugtin) · [FreeCAD comparison](PlugReview.FCStd)
+
+[![Cylinder head, spark plug and oil filler](plug-review.png)](https://tk0130.github.io/Open-914/#plugbank)
+
+**Image reference CAD.** This second trial supersedes the vertical plug layout for fit review. The [earlier comparison](SparkFit.FCStd) remains available to reproduce its nine overlaps. The installed car retains the original engine until the head and induction datums are verified.
+
+* [PlugSeats STEP](PlugSeats.step) and [FreeCAD](PlugSeats.FCStd) contain two alternate heads, two formed covers and a new path for the 820 mm fuel return. [PET 115-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=106) and the [description of the GA tin openings](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/873423-starter-solenoid-help.html) support putting the holes at the bend. The right-hand distributor opening passes through the formed bead. Its 32 mm diameter is a clearance trial.
+* [SparkPlugs STEP](SparkPlugs.step) and [FreeCAD](SparkPlugs.FCStd) contain four six-piece plugs, revised connectors, oblique water caps and [four routed leads](spark-lengths.json). [PET 901-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=396) lists N 017 812 16. The [GA replacement specifications](https://www.auto-doc.ie/car-parts/spark-plug-10251/porsche/914/914-1969/122014-2-0) inform the M14 × 1.25 envelope, 19 mm reach and 20.8 mm hex. The thread is smooth. The electrode gap is a 0.7 mm modeling assumption. Confirm plug and terminal type before service.
+* A [rebuild of a European 914 2.0 head](https://shoptalkforums.com/viewtopic.php?t=151469) reports approximate 9° and 45° readings from a threaded rod. The trial interprets those as fore/aft splay and an equal vertical/outboard inclination. Neither the angular convention nor the GA bore centers are factory measurements. The initial center is 70 mm fore or aft of the bank center, 210 mm outboard and 28 mm above the crank. Check the head stud offsets, chamber exposure, washer lands, socket clearance and plug removal path on an original head.
+
+The [recheck](plug-check.json) found no shared volume above 0.001 mm³ in 166 comparison pairs and 157 external candidates. All four washers contact the model over 148.69 mm² each. Nominal static gaps are 2.55 mm at the distributor body, 12.66 mm at the cap clip and 47.10 mm between the cylinder 4 connector and the air guide. These are CAD results. The test checks the new plug assemblies, revised fuel return and material added at the former vertical holes against the surrounding vehicle. The head revisions only remove material. The [exchange audit](plug-exchange.json) records independent integration for the three STEP solids that exceeded the direct volume threshold.
+
+## GA oil filler and breather
+
+[Oil tower](https://tk0130.github.io/Open-914/#oilfiller) · [PCV valve](https://tk0130.github.io/Open-914/#pcv) · [Case and intake conflict](https://tk0130.github.io/Open-914/#fillerfit) · [OilFiller STEP](OilFiller.step) · [FreeCAD](OilFiller.FCStd) · [Fit comparison](FillerFit.FCStd)
+
+[PET 114-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=98) separates the GA filler, lid, M6 lug hardware, breather, cork seal, bail and metering valve. [Volkswagen Classic Parts](https://www.volkswagen-classic-parts.com/catalog/en_global/part/021115487) gives 105 × 62 × 3 mm for gasket 021 115 487. The [021 115 317 A replacement photo and dimensions](https://www.coolairvw.co.uk/product/021115317a-type4-upper-oil-filler-pipe-includes-cap-and-clip/) supply the 65 × 130 × 65 mm envelope. The clip bends, inner cutout, baffle, valve internals, cap liner and lug locations are estimates. Hose 9 has a nominal 12 mm bore and 254 mm developed length. Its manifold end remains open.
+
+**The oil tower conflicts with the intake.** The [47-pair check](filler-check.json) finds 929.51 mm² of gasket support on each case half and 13 intersections with the intake plenum, throttle housing and gasket. The tower uses the current pad center at vehicle XYZ (1586, 0, 356) mm. Confirm the pad relative to the fan face and crank axis, neck inclination and throttle position before changing either casting. The bail ends stop at the case faces pending pivot measurements.
+
+## GA ventilation hoses
+
+[Air and vapor lines](https://tk0130.github.io/Open-914/#vaporlines) · [Canister](https://tk0130.github.io/Open-914/#canister) · [Flashback arrestor](https://tk0130.github.io/Open-914/#flashback) · [VaporControl STEP](VaporControl.step) · [FreeCAD](VaporControl.FCStd)
+
+[![Canister, head vent junction and PCV valve](vapor-review.png)](https://tk0130.github.io/Open-914/#flashback)
+
+The two bench groups use independent local positions. [PET 201-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=147) shows alternatives. This study uses the [1H0 201 801 C service canister](https://www.heritagepartscentre.com/us/1h0201801c-activated-charcoal-canister.html) with a twin inlet end and transverse outlet. The [1974 changeover](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/67296-charcoal-canister-question.html) and [engine compartment installation](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/3863-charcoal-canister-correct-location.html) need vehicle-specific confirmation. The bed and pad volumes are illustrative. [PET 116-05 item 16](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=114) and a [description of the screened junction](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/526-flashback-valve.html) inform the head breather. The perforated disc represents a screen only.
+
+The [late 1974 drawing](https://bowlsby.net/914/Classic/zTN_FI_Hose_Vac_2.0L_Late1974_A.jpg) and [length table](https://bowlsby.net/914/Classic/zTN_FI_Hose_Vac_2.0L_Late1974_B.jpg) control the [hose centerlines](vapor-lengths.json). Free ends and bends show stock length. Actual routing needs the canister bracket, fan takeoff, head vents and vapor tunnel line.
+
+| Run | Service | ID × length, mm |
+| --- | --- | --- |
+| 1 | Fan to canister | 12 × 889 |
+| 2 | Canister to cleaner | 12 × 635 |
+| 3 | Fuel vapor coupling | 4 × 101.6 |
+| 4 | Arrestor to cleaner | 12 × 355.6 |
+| 5 | Left head vent | 12 × 457.2 |
+| 6 | Right head vent | 12 × 762 |
+
+Hose numbers identify stock sizes. The four-inch coupling does not establish the full tank-to-engine line. The chart and PET list different hose lengths. Match to the actual car before cutting. The tracker restores six ventilation rows whose printed 2.0 application was previously excluded by the adjacent W/EA 1.7 serial ranges.
+
+### Rebuilding these trials
+
+Start from the saved induction and ignition comparisons. Run the following with FreeCAD Python from the repository root.
+
+```sh
+python cad/ga/plug_seats.py
+python cad/ga/spark_plugs.py
+python cad/ga/plug_check.py
+python cad/ga/oil_filler.py
+python cad/ga/filler_check.py
+python cad/ga/vapor_control.py
+```
+
+Use the OCP environment for `python cad/fitments/exchange.py PlugSeats`. Repack the four mesh sets with `cad/ga/cooler_web.py`, regenerate the tracker and run the verification and browser checks.
+
 ## GA ignition and vacuum
 
 [Fit review](https://tk0130.github.io/Open-914/#sparkfit) · [Ignition](https://tk0130.github.io/Open-914/#ignition) · [Vacuum routing](https://tk0130.github.io/Open-914/#vacuum) · [108-part FreeCAD comparison](SparkFit.FCStd) · [Interference report](spark-check.json)
@@ -193,13 +251,13 @@ The [routing drawing](https://bowlsby.net/914/Classic/zTN_FI_Hose_Vac_2.0L_Late1
 | 14 | Valve axial outlet to manifold | 9 × 431.8 |
 | 15 | Manifold to valve control nipple | 4.5 × 457.2 |
 
-Only this comparison substitutes VacPlenum and VacNeck for AuxGADistributor and TBHousing. The nipple diameters follow the hose chart. Port centers, hose wall sections, bends, insertion lengths, sensor and valve positions are provisional. Rows for hoses 11 and 13–15 identify the associated unit, so the viewer leaves the hose number blank. Items 7 and 8 are in [the auxiliary air study](AirControls.step). Evaporative, anti-flashback and crankcase plumbing (1–6 and 9) remain open.
+Only this comparison substitutes VacPlenum and VacNeck for AuxGADistributor and TBHousing. The nipple diameters follow the hose chart. Port centers, hose wall sections, bends, insertion lengths, sensor and valve positions are provisional. Rows for hoses 11 and 13–15 identify the associated unit, so the viewer leaves the hose number blank. Items 7 and 8 are in [the auxiliary air study](AirControls.step). Items 1–6 and 9 now have [bench studies](#ga-ventilation-hoses). Their installation remains open.
 
 ### Fit and reproduction
 
 The four studies passed 176 internal and 164 cross-study solid intersection checks at the 0.001 mm³ reporting threshold. The [registered comparison](spark-check.json) records 243 candidate pairs against the car. Repositioning the sensor 42 mm aft cleared the hose around the battery support in this trial. All six vacuum runs and five ignition cables clear the screened geometry. The long path for cylinder 1 skirts the air cleaner pending evidence for the original clips.
 
-**Nine overlaps remain** across four interfaces. The right cooling tin intersects the distributor housing, ring and shaft. The forward cap clip intersects the fuel return. The cylinder 4 connector intersects the flap guide. All four water caps overlap the sloping tin. Confirm the distributor bore, formed tin apertures, cap clocking, plug axes and rubber profiles on an original engine before changing these parts. No material was removed from the registered car. This is a static check with incomplete mounts and no allowance for vibration, heat or hose movement.
+**The first comparison records nine overlaps** across four interfaces. The [inclined trial](#ga-inclined-spark-plugs) clears these pairs. The right cooling tin intersects the distributor housing, ring and shaft. The forward cap clip intersects the fuel return. The cylinder 4 connector intersects the flap guide. All four water caps overlap the sloping tin. Confirm the distributor bore, formed tin apertures, cap clocking, plug axes and rubber profiles on an original engine before changing these parts. No material was removed from the registered car. This is a static check with incomplete mounts and no allowance for vibration, heat or hose movement.
 
 Start with the registered [induction assembly](InductionDrive.FCStd) and the master meshes. Run the following with FreeCAD Python from the repository root.
 

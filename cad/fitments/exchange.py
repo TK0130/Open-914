@@ -103,7 +103,7 @@ if __name__=='__main__':
     tail='Hatch' in sys.argv or 'Bumper' in sys.argv
     axle='FrontAxle' in sys.argv
     drive='Drivetrain' in sys.argv
-    ga=any(k in sys.argv for k in ('VacuumLines','AirControls','Throttle','Induction','HeaterFlow','HungExhaust','GAExhaust','EngineServices','GA20','Cooling','Transmission','Tub','Strut','RearHardware','RearSway','Boge','HoodDetail','Release','SpareFit','FuelTank','CowlServices'))
+    ga=any(k in sys.argv for k in ('PlugSeats','VacuumLines','AirControls','Throttle','Induction','HeaterFlow','HungExhaust','GAExhaust','EngineServices','GA20','Cooling','Transmission','Tub','Strut','RearHardware','RearSway','Boge','HoodDetail','Release','SpareFit','FuelTank','CowlServices'))
     pattern='-*.ga' if ga else '-*.drive' if drive else '-*.axle' if axle else '-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
     for name in sys.argv[1:]:
         for src in sorted(build.glob(name+pattern)):
@@ -136,6 +136,9 @@ if __name__=='__main__':
             row.update(volume_mm3=a,adaptive_delta_mm3=abs(a-b),centroid_delta_mm=x.Distance(y))
             if ga or drive:assert row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001,tag
             print(tag,row,flush=True);report[tag]=row
+    if sys.argv[1:]==['PlugSeats']:
+        assert set(report)=={'PlugSeats-GASeat'+k for k in ('TinL','TinR','HeadR')}
+        (here.parent/'ga/plug-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
     if sys.argv[1:]==['VacuumLines']:
         assert set(report)=={'VacuumLines-VacPlenum','VacuumLines-VacNeck'}
         (here.parent/'ga/vacuum-exchange.json').write_text(json.dumps(report,indent=2)+'\n')

@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -759,7 +759,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -784,6 +784,29 @@ vacuum=read(ga_folder/'vacuum-exchange.json')
 assert set(vacuum)=={'VacuumLines-VacNeck','VacuumLines-VacPlenum'}
 for row in vacuum.values():
     assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
+# The second trial replaces the two blind heads, their covers and the
+# 820 mm return. No vertical boot or lead may survive the substitution.
+trial=read(ga_folder/'plug-check.json')
+drop={'GAHeadL','GAHeadR','GATinL','GATinR','GasReturn'}|{'HT'+k+str(i) for k in ['Cable','Seal','Plug'] for i in range(1,5)}
+assert set(trial['omitted'])==drop
+updated=((spark_keys|set(spark['context']))-drop)|set(read(ga_folder/'plugseats.json'))|set(read(ga_folder/'sparkplugs.json'))
+assert len(updated)==132 and features(ga_folder/'PlugReview.FCStd')=={k:'Part::Feature' for k in updated}
+assert not trial['conflicts_mm3'] and len(trial['trial_mm3'])==166 and len(trial['external_mm3'])==157
+assert max([*trial['trial_mm3'].values(),*trial['external_mm3'].values()])<.001
+assert min(trial['seats_mm2'].values())>148 and len(trial['seats_mm2'])==4
+assert min(trial['gap_mm'].values())>0 and all(trial['gap_mm'][str(i)]==.7 for i in range(1,5))
+assert set(read(ga_folder/'spark-lengths.json'))==set('1234')
+seat_audit=read(ga_folder/'plug-exchange.json')
+assert set(seat_audit)=={'PlugSeats-GASeat'+k for k in ['TinL','TinR','HeadR']}
+for row in seat_audit.values():
+    assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
+tower=read(ga_folder/'filler-check.json')
+assert len(tower['external_mm3'])==47 and min(tower['support_mm2'].values())>929
+assert tower['conflicts_mm3']=={k:v for k,v in tower['external_mm3'].items() if v>.001}
+assert len(tower['conflicts_mm3'])==13 and {k.split()[1] for k in tower['conflicts_mm3']}=={'AuxGADistributor','TBHousing','TBSeal'}
+filler=set(read(ga_folder/'oilfiller.json'))|{'RegCaseL','RegCaseR','AuxGADistributor','TBHousing','TBSeal'}
+assert features(ga_folder/'FillerFit.FCStd')=={k:'Part::Feature' for k in filler}
+assert read(ga_folder/'vapor-lengths.json')==dict(zip('123456',[889,635,101.6,355.6,457.2,762]))
 flow=read(ga_folder/'heater-flow-check.json')
 assert len(flow['common_mm3'])==142 and max(flow['common_mm3'].values())<.001
 assert len(flow['travel'])==15 and min(min(p['clearance_mm'].values()) for p in flow['travel'])>6

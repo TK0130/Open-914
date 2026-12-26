@@ -127,6 +127,8 @@ def publish(title):
         check='hanger-check' if title=='hungexhaust' else 'pump-fitting-check'
         mapping=json.loads((here/(check+'.json')).read_text())['replacements']
         script+='const '+title+'Originals='+compact(list(mapping.values()))+';\n'
+    if title=='induction':
+        script+='const jetPose='+compact(json.loads((here/'intake-check.json').read_text())['poses'])+';\n'
     if title=='heatguides':
         fit=json.loads((here/'branch-check.json').read_text())
         script+='const guidePose='+compact({h:d['shift_mm'] for h,d in fit.items()})+';\n'
@@ -185,5 +187,8 @@ if __name__=='__main__':
     publish('fuelrails')
     publish('injection')
     publish('heatguides')
+    publish('heaterflow')
+    publish('induction')
+    publish('throttle')
     publish('hingetrace')
     publish('boge')

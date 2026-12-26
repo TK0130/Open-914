@@ -141,6 +141,58 @@ The [reopened solids](dash-glass.json) show 0.16 mm to U04, 0.22 mm to the pad, 
 
 After rebuilding the master, run `dash_seal.py` followed by `dash_seal_check.py` with the FreeCAD Python interpreter from the repository root under `cad/ga/`. Run `python cad/ga/cooler_web.py` after all the browser studies are built.
 
+## Heater air path
+
+[Connections in place](https://tk0130.github.io/Open-914/#flowfit) · [Explode the heater parts](https://tk0130.github.io/Open-914/#heaterflow) · [22-part comparison](FlowFit.FCStd) · [983-part drivetrain](FlowDrive.FCStd) · [FreeCAD parts](HeaterFlow.FCStd) · [STEP](HeaterFlow.step)
+
+The [earlier trial](https://tk0130.github.io/Open-914/#branchfit) showed how a level duct fouled the carrier and terminated against a closed end plate. The [new sections](heater_flow.py) rise over the bar and turn inboard toward the fan. The engine, carrier, exhaust elbows and upper blower connections retain their previous positions. [PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166), the [1973–74 heater layout and branch photos](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/80853-heater-hoses.html) and [fan casting photos](https://www.thesamba.com/vw/classifieds/detail.php?id=2695892) inform the connection order, seams, lower ports and J-pipe arrangement. The photographed VW casting is a shape reference. The GA housing number remains unconfirmed.
+
+| CAD check | Left | Right |
+|---|---:|---:|
+| Branch to carrier | 6.76 mm | 18.86 mm |
+| Branch to exhaust elbow | 11.40 mm | 10.98 mm |
+| J-pipe engagement / radial play | 13 / 0.25 mm | 13 / 0.25 mm |
+| Fan seat contact | 2,009 mm² | 2,009 mm² |
+| Exchanger rim contact | 194 mm² | 194 mm² |
+
+The [fit audit](heater-flow-check.json) checks both ends of each duct and three local passage probes per side. The [16 solids](heaterflow-fit.json) pass the internal check, and 142 candidate pairs against the car show no solid overlap at the 0.001 mm³ threshold. The closest rod clearance to the left branch hardware was 6.19 mm across 15 sampled positions. The [registered assembly](flow_assembly.py) replaces the previous fan halves, end plates and J-pipes. The first trial remains available for comparison.
+
+**Image reference CAD.** The port locations, 49.8 × 39.8 mm end windows, right casting relief, joint fits, duct sections and 1.1 mm wall are estimates. Check the lower port centres, clocking, engine number and tin clearances on a car. The probes do not establish flow rate, gas tightness, thermal clearance or clearance throughout continuous motion.
+
+## GA induction
+
+[Mounted comparison](https://tk0130.github.io/Open-914/#intakefit) · [Manifold pair](https://tk0130.github.io/Open-914/#induction) · [Injector retainers](https://tk0130.github.io/Open-914/#retainer) · [Throttle](https://tk0130.github.io/Open-914/#throttle) · [60-part FreeCAD study](IntakeFit.FCStd) · [Inlet STEP](Induction.step) · [Throttle STEP](Throttle.step)
+
+**Separate fit study.** [PET 117-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=120) identifies the paired 039 133 201 B runners, four 039 133 241 sleeves and four injector retainers with B6 washers and M6 nuts. [PET 117-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=126) lists 039 133 055 D and 039 133 062 B together for GA 006766 through 016000. Verify the engine number before choosing a variant.
+
+* [Intake model](Induction.FCStd) and [generator](induction.py). The three mounting holes and 80 mm port pitch follow the existing head model. The [gasket outline](https://914rubber.com/20-l-intake-manifold-gasket), [runner measurements](https://shoptalkforums.com/viewtopic.php?p=739483) and [replacement sleeve dimensions](https://www2.cip1.com/vwc-039-133-241-set/) inform the port lands, 39.7 mm outside diameter and 39.84 mm sleeve bore. Reported bores differ. The model uses 36 mm. The 61 mm bend radius, inclined injector pockets, plenum seam and retainer ear offsets need measurement.
+* [Throttle model](Throttle.FCStd) and [generator](throttle.py). A [2.0 comparison](https://shoptalkforums.com/viewtopic.php?t=143072) supports a flat mount and nominal 45 mm throttle. The [rebuild photographs and measurements](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/1036101-throttle-valve-housing-rebuild-replace.html) show a different 022 133 067 A unit. They inform the bell, switch, lever and spring proportions only. The trial uses a 44.9 mm disc and a 45.1 mm throat. The spindle and blade clear the housing in ten sampled positions from 0° to 90°. The external stops, return spring ends, idle circuit, switch internals and gasket thickness remain unverified.
+* [Fit results](intake-check.json). Each injector is moved as a seven-piece unit from the [fuel bench](InjectionFit.FCStd). All four inner seats bear on their pockets and all four retainers bear on their cushions. Both head gaskets clear the cylinder tins. There are **three remaining overlaps** with the existing 820 mm regulator hose, at the left runner, left aft sleeve and distributor. Keep the intake off the complete car until the regulator, hose and fuel distributors can be registered together. The bench rail pitch is provisional.
+
+### Rebuild these studies
+
+Start from the existing HangerDrive, HeatGuides and Injection models and staged meshes. Use the environments from the [master guide](../master/README.md). Run the first block with FreeCAD Python and the second with the OCP and viewer dependencies.
+
+```text
+python cad/ga/heater_flow.py
+python cad/ga/flow_check.py
+python cad/ga/flow_assembly.py
+python cad/ga/induction.py
+python cad/ga/throttle.py
+python cad/ga/intake_check.py
+```
+
+```text
+python cad/fitments/exchange.py HeaterFlow
+python cad/fitments/exchange.py Induction
+python cad/fitments/exchange.py Throttle
+python cad/ga/cooler_web.py
+python scripts/tracker.py
+python scripts/verify.py
+```
+
+The [fan](flow-exchange.json), [inlet](induction-exchange.json) and [throttle](throttle-exchange.json) audits retain the raw STEP mass differences and independent adaptive integration results. These checks establish file consistency only.
+
 ## GA injectors and regulator
 
 [Fuel bench](https://tk0130.github.io/Open-914/#injection) · [One injector](https://tk0130.github.io/Open-914/#injector) · [Regulator](https://tk0130.github.io/Open-914/#fuelreg) · [40-piece FreeCAD comparison](InjectionFit.FCStd) · [36 new solids](Injection.FCStd) · [STEP](Injection.step)
@@ -159,7 +211,7 @@ The [bench check](injection-check.json) compares the actual STEP source solids a
 
 [Left side](https://tk0130.github.io/Open-914/#guideleft) · [Right side](https://tk0130.github.io/Open-914/#guideright) · [Interface comparison](https://tk0130.github.io/Open-914/#branchfit) · [19-piece FreeCAD comparison](BranchFit.FCStd) · [Bench FreeCAD](HeatGuides.FCStd) · [STEP](HeatGuides.step)
 
-**Fit unresolved.** [PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) and the [heater flow illustration](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/236738-q-about-heater-system.html) show separate J-pipes and a pair of lower branches between the fan housing and heat exchangers. The [guide study](heat_guides.py) includes a flattened hollow passage, offset seams, a beaded J-pipe socket, fan aperture, service opening, formed lid, separate gasket and two AM6 × 12 oval screws per side. The 1.1 mm wall, 71 mm screw pitch, flange shape and duct stations are estimates. Each socket allows 0.25 mm radial clearance on the modeled pipe when coaxial.
+**Earlier trial.** See the [revised connections](#heater-air-path) for the current car. [PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) and the [heater flow illustration](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/236738-q-about-heater-system.html) show separate J-pipes and a pair of lower branches between the fan housing and heat exchangers. The [guide study](heat_guides.py) includes a flattened hollow passage, offset seams, a beaded J-pipe socket, fan aperture, service opening, formed lid, separate gasket and two AM6 × 12 oval screws per side. The 1.1 mm wall, 71 mm screw pitch, flange shape and duct stations are estimates. Each socket allows 0.25 mm radial clearance on the modeled pipe when coaxial.
 
 The [87 × 43 × 15 mm VW listing](https://www.volkswagen-classic-parts.com/catalog/en_de/part/021256321D?ct=2&epis=034&f=type-4&g=vw-411-412), [cover photo](https://www.coolairvw.co.uk/product/021256321d-type4-heat-exchanger-air-inlet-cover-plate/) and [gasket reference](https://www.paruzzi.com/en/heat-exchanger-air-duct-inspection-cover-gasket-left/41086) constrain the pressing and two captive nuts. VW calls 021 256 321 D left. This model follows [Porsche PET page 168](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=168) for vehicle sides, using 321 D on the right and a mirrored estimate for 322 B on the left. The numbered lids apply through GA 012220. The later unnumbered alternatives remain open. The assembled cover and gasket orientation needs confirmation on a real branch. [Internal pair checks](heatguides-fit.json) report no solid overlap.
 
@@ -172,7 +224,7 @@ The [comparison](branch-check.json) fixes each exit at the inboard land of the e
 | Left | 208.00 mm | +6, −1, +58 mm | 1,158.57 mm³ | 8.17 mm³ |
 | Right | 88.23 mm | −37, +77, +108 mm | 1,032.23 mm³ | 76.12 mm³ |
 
-A 32 × 20 mm probe at each outlet intersects all 1.5 mm of the exchanger closing plate. The modeled fan housing also lacks the required lower apertures. No holes have been cut or guides added to the installed car. Survey both fan outlet footprints relative to the crank axis, the guide exit openings relative to the exhaust studs, and the two J-pipe directions before revising those castings and pressings.
+A 32 × 20 mm probe at each outlet intersects all 1.5 mm of the exchanger closing plate. The modeled fan housing also lacks the required lower apertures. The [revised assembly](FlowDrive.FCStd) keeps this comparison separate and opens both plates. Survey both fan outlet footprints relative to the crank axis, the guide exit openings relative to the exhaust studs, and the two J-pipe directions to verify those castings and pressings.
 
 ### Rebuild these service studies
 
@@ -238,7 +290,7 @@ The [hardware list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=154) 
 
 The [clearance report](hanger-clearance.json) replays all 15 trial positions against both revised left primary pipes. The minimum of the 60 rod and head measurements is **27.27 mm**, from the rod to the inner primary at X travel −10 mm and axial offset −4 mm. The earlier 11.40 mm rod-to-jacket check concerns a different surface. Neither includes heat growth, movement on the isolators or a calibrated shift pattern.
 
-[PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) identifies separate left and right guides 022 256 501 A and 022 256 502 A (items 24 and 25). See the [bench models and unresolved fit](#lower-heater-branches). The following are minimum straight-line distances from each open J-pipe end face to nearby surfaces. They are unsuitable as hose lengths.
+[PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) identifies separate left and right guides 022 256 501 A and 022 256 502 A (items 24 and 25). See the [bench models](#lower-heater-branches) and [revised connections](#heater-air-path). The following are earlier minimum straight-line distances from each open J-pipe end face to nearby surfaces. They are unsuitable as hose lengths.
 
 | Side | Open end in vehicle XYZ, mm | Fan outlet casting, mm | Heater elbow, mm |
 | --- | --- | ---: | ---: |

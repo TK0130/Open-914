@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -748,7 +748,7 @@ for title,count in study_counts.items():
     assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
     for a,blob in zip(objects,chunks):
         supplement=title in ('FrontBay','SpareFit') and a['row']=='S24'
-        assert a['number']==('' if supplement else (kit_pet if title=='Boge' else study_pet)[a['row']]['number'])
+        assert a['number']==('' if supplement or a['row']=='P104-47' else (kit_pet if title=='Boge' else study_pet)[a['row']]['number'])
         assert not a['base'] and a['category']=='image reference CAD'
         assert [a[k] for k in ('name','row','color','offset','group')]==detail[a['key']]
         if supplement:
@@ -759,7 +759,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -767,6 +767,29 @@ for title,count in study_counts.items():
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
     aux.update(detail)
+flow=read(ga_folder/'heater-flow-check.json')
+assert len(flow['common_mm3'])==142 and max(flow['common_mm3'].values())<.001
+assert len(flow['travel'])==15 and min(min(p['clearance_mm'].values()) for p in flow['travel'])>6
+for h in 'LR':
+    side=flow['sides'][h]
+    assert min(side['port_contacts_mm2'])>0 and side['blocked_mm3']==[0,0,0]
+    assert side['clearance_mm']['carrier']>6 and side['clearance_mm']['socket']==.25
+flow_parts=set(read(ga_folder/'heaterflow.json'))
+flow_refs=set('SupportBar HXElbowL HXElbowR LinkRod AuxHose AuxCap'.split())
+assert features(ga_folder/'FlowFit.FCStd')=={k:'Part::Feature' for k in flow_parts|flow_refs}
+intake=read(ga_folder/'intake-check.json')
+assert min(intake['contacts_mm2'].values())>0 and len(intake['contacts_mm2'])==14
+assert max(intake['common_mm3'].values())<.001
+assert {k for k,v in intake['external_mm3'].items() if v>.001}=={k+' RouteRegulator' for k in ['InRunnerL','InBootAL','InPlenum']}
+assert intake['poses']==json.loads((root/'viewer/induction.js').read_text().split('const jetPose=')[1].strip()[:-1])
+jets={k for k in read(ga_folder/'injection.json') if k.startswith('Jet')}
+fitted=set(read(ga_folder/'induction.json'))|jets|set(read(ga_folder/'throttle.json'))|{'GAHeadL','GAHeadR'}
+assert len(fitted)==60 and features(ga_folder/'IntakeFit.FCStd')=={k:'Part::Feature' for k in fitted}
+for title,keys in [('flow',['HeaterFlow-FlowReturn']),('induction',['Induction-InRunnerL','Induction-InRunnerR','Induction-InPlenum']),('throttle',['Throttle-TBHousing'])]:
+    audit=read(ga_folder/(title+'-exchange.json'))
+    assert set(audit)==set(keys)
+    for a in audit.values():
+        assert a['adaptive_delta_mm3']<.1 and a['centroid_delta_mm']<.001 and a['boundary_mm']<.001
 jet_fit=read(ga_folder/'injection-check.json')
 assert set(jet_fit['open_inlet_gaps_mm'])=={'LF','LA','RF','RA'}
 assert set(jet_fit['open_inlet_gaps_mm'].values())=={24.7}
@@ -1151,6 +1174,9 @@ for study,report,old,contacts,pairs in [('hungexhaust','hanger-check',33,27,83),
     assert json.loads(js.split('const '+study+'Originals=')[1].split(';')[0])==list(replaced.values())
 assert updated=={k for k,v in features(ga_folder/'HangerDrive.FCStd').items() if v=='Part::Feature'}
 assert len(updated)==973 and 'BraceTrial' not in updated
+old_flow=set('GAAirInlet GAAirOutlet HXFrontL HXFrontR AuxPipeL AuxPipeR'.split())
+assert old_flow<=updated
+assert (updated-old_flow)|flow_parts=={k for k,v in features(ga_folder/'FlowDrive.FCStd').items() if v=='Part::Feature'}
 hanger=read(ga_folder/'hanger-check.json')
 gaps=hanger['gaps_mm']
 assert abs(gaps['inside_studs']-19.25*25.4)<.001 and min(gaps.values())>1

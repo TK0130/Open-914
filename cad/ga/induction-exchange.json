@@ -1,0 +1,41 @@
+{
+  "Induction-InPlenum": {
+    "faces": 102,
+    "edges": [
+      265,
+      265
+    ],
+    "boundary_mm": 2.5411936865115492e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.3908880644303281,
+    "centroid_delta_mm": 4.488008548300239e-09,
+    "volume_mm3": 163347.4377054819,
+    "adaptive_delta_mm3": 3.119680332019925e-05
+  },
+  "Induction-InRunnerL": {
+    "faces": 99,
+    "edges": [
+      269,
+      269
+    ],
+    "boundary_mm": 2.845227475444423e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.10076592504628934,
+    "centroid_delta_mm": 1.807338828531545e-08,
+    "volume_mm3": 173160.30561692303,
+    "adaptive_delta_mm3": 7.215444929897785e-05
+  },
+  "Induction-InRunnerR": {
+    "faces": 99,
+    "edges": [
+      269,
+      269
+    ],
+    "boundary_mm": 2.845227475444423e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.10076592501718551,
+    "centroid_delta_mm": 1.8073564321121764e-08,
+    "volume_mm3": 173160.30561692305,
+    "adaptive_delta_mm3": 7.215450750663877e-05
+  }
+}

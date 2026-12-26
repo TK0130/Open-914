@@ -4,12 +4,12 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,596 working lines** cover 2,526 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,848 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,849 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,838 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,841 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [0 · Tools & labels](0.jsonl) | 0 | 2 | 9 | 12 | 23 | **23** | 125 |
-| [1 · Engine](1.jsonl) | 99 | 108 | 40 | 509 | 756 | **606** | 1052 |
+| [1 · Engine](1.jsonl) | 99 | 108 | 40 | 509 | 756 | **596** | 1052 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | **145** | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **279** | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **138** | 114 |
@@ -18,7 +18,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **161** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **705** | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **622** | 400 |
-| **Total** | **162** | **242** | **482** | **2710** | **3596** | **2848** | **3111** |
+| **Total** | **162** | **242** | **482** | **2710** | **3596** | **2838** | **3111** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -125,7 +125,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P104-26 | N 010 246 4 | [GAFanBolt1 / GAFanBolt2 / GAFanBolt3. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P104-33 | N 012 241 11 | [GAFanLock1 / GAFanLock2 / GAFanLock3. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P104-43 | 021 119 131 | [GAFanPlate. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
-| P104-47 | 021 119 199 D | [GAAirInlet / GAAirOutlet. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed.](../cad/ga/Cooling.step) | Study |
+| P104-47 | 021 119 199 D | [GAAirInlet / GAAirOutlet. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed. See cad/ga/HeaterFlow.step for FlowReturn, FlowHousing. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/Cooling.step) | Study |
 | P105-01 | N 012 226 5 | [GAAirLock1 / GAAirLock2 / GAAirLock3 / GAAirLock4 / GAAirLock5 / GAAirLock6 / GAAirLock7 / GAAirLock8. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P105-03 | N 010 719 2 | [GAAirScrew1 / GAAirScrew2 / GAAirScrew3 / GAAirScrew4 / GAAirScrew5 / GAAirScrew6 / GAAirScrew7 / GAAirScrew8. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P105-05 | 021 119 233 A | [GAAirLid. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
@@ -147,15 +147,25 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P111-47 | 021 119 769 A | [GAStatWheel. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P111-48 | 271 821 767 | [GAStatBolt. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P111-50 | 021 119 955 | [GAStatSeal. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P121-08 | 039 129 707 | [InFlangeL, InFlangeR. Three-stud gasket on the existing GA head. Outline and 5 mm section provisional.](../cad/ga/Induction.step) | Study |
 | P121-42 | PCG 133 030 A | [DRegCup, DRegCap, DRegTail, DRegInlet, DRegAdjust, DRegLock. Pressure regulator, external pressing, ports and adjuster. Proportioned from a DS 11194 replacement. No pressure calibration.](../cad/ga/Injection.step) | Study |
+| P122-12 | 039 133 073 | [TBSeal. Trial base gasket. Confirm outline and thickness on a GA part.](../cad/ga/Throttle.step) | Study |
+| P122-29 | 039 133 201 B | [InRunnerL, InRunnerR. GA paired runners. Nominal 39.7 mm OD and trial 36 mm bore. Check the port pitch, bend and injector angles.](../cad/ga/Induction.step) | Study |
+| P122-31 | 039 133 241 | [InBootAL, InBootFL, InBootFR, InBootAR. Four inlet sleeves. Trial 39.84 mm ID. Engagement and clamp locations need measurement.](../cad/ga/Induction.step) | Study |
 | P122-35 | 311 133 261 A | [JetSeatLF, JetSeatLA, JetSeatRF, JetSeatRA. Inner seat, nominal 8.5 x 13.6 x 5.1 mm from a replacement listing. Compression unknown.](../cad/ga/Injection.step) | Study |
 | P122-44 | 311 133 263 | [JetCushionLF, JetCushionLA, JetCushionRF, JetCushionRA. Outer cushion, 32 x 8 mm envelope from VW Classic Parts. ID and section estimated.](../cad/ga/Injection.step) | Study |
+| P122-46 | 022 133 271 | [InPlateAL, InPlateFL, InPlateFR, InPlateAR. Four injector retainers. Ear offset and curled flange estimated.](../cad/ga/Induction.step) | Study |
+| P122-49 | N 012 226 5 | [InLockAL, InLockFL, InLockFR, InLockAR. B6 spring washers. Split section simplified.](../cad/ga/Induction.step) | Study |
+| P122-51 | 900 076 010 02 | [InNutAL, InNutFL, InNutFR, InNutAR. M6 injector nuts. Smooth bore, threads omitted.](../cad/ga/Induction.step) | Study |
 | P122-58 | 311 133 307 | [DRegNut. Axial stem retaining nut. Thread and wrench size are estimates.](../cad/ga/Injection.step) | Study |
 | P122-60 | 311 133 309 | [DRegInsulator. Insulator under the regulator. Profile and thickness need a sample.](../cad/ga/Injection.step) | Study |
 | P122-62 | 022 133 315 B | [DJetRailL. Left distributor with test port, two injector branches and raised end. Bench study only. Pitch, bend and bore dimensions provisional.](../cad/ga/FuelRails.step) | Study |
 | P123-01 | N 090 196 1 | [DJetPlug and DJetSeal. M4 x 8 test port plug and separate sealing ring. Thread envelope only. Ring dimensions unverified.](../cad/ga/FuelRails.step) | Study |
 | P123-05 | 022 133 321 B | [DJetRailR. Right two-branch distributor without a pressure port. Bench study only. Pitch, bend and bore dimensions provisional.](../cad/ga/FuelRails.step) | Study |
 | P123-16 | 039 906 031 | [JetCanLF, JetSocketLF, JetInletLF, JetPin1LF, JetPin2LF, JetCanLA, JetSocketLA, JetInletLA, JetPin1LA, JetPin2LA, JetCanRF, JetSocketRF, JetInletRF, JetPin1RF, JetPin2RF, JetCanRA, JetSocketRA, JetInletRA, JetPin1RA, JetPin2RA. Four GA green-top injectors. External case, connector, terminals and inlet share the injector number. No metering internals.](../cad/ga/Injection.step) | Study |
+| P124-16 | 039 906 111 A | [TBSwitch. GA throttle switch. External outline and socket only.](../cad/ga/Throttle.step) | Study |
+| P126-19 | 039 133 055 D | [InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. Regulator hose conflict. Verify engine number.](../cad/ga/Induction.step) | Study |
+| P126-38 | 039 133 062 B | [TBHousing, TBScrewL, TBScrewR, TBDisc, TBSpindle, TBLever, TBCoil. GA 006766 to 016000 throttle assembly. Nominal 45 mm butterfly. Components share the assembly number. Verify casting and engine number.](../cad/ga/Throttle.step) | Study |
 | P132-02 | 039 199 221 | [MountBracketL. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketL. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
 | P132-04 | 039 199 222 | [MountBracketR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketR. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
 | P132-06 | 039 199 231 | [MountRubberL / MountRubberR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegRubberL / RegRubberR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. SupportLowerL, SupportCoreL, SupportUpperL, SupportLowerR, SupportCoreR, SupportUpperR. Updated detail in cad/ga/SupportDetails.step. Both support sets in cad/ga/PowerSupports.step. Image reference CAD.](../cad/ga/Carrier.step) | Study |
@@ -236,23 +246,23 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P161-41 | 000 071 347 | [SilencerTip. Image reference CAD. Trial tip based on 48 mm Dansk outlet. Verify accessory fit.](../cad/ga/GAExhaust.step) | Study |
 | P161-42 | N 014 463 2 | [JointStudL1, JointStudL2, JointStudL3, JointStudR1, JointStudR2, JointStudR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/HungExhaust.step includes HungJointStudL1, HungJointStudL2, HungJointStudL3, HungJointStudR1, HungJointStudR2, HungJointStudR3. Image reference CAD. Revised GA flange registration. Check X position and hook clearance.](../cad/ga/GAExhaust.step) | Study |
 | P162-47 | 039 251 261 | [HXGasketL, HXGasketR. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/HungExhaust.step includes HungHXGasketL, HungHXGasketR. Image reference CAD. Revised GA flange registration. Check X position and hook clearance.](../cad/ga/GAExhaust.step) | Study |
-| P167-20 | 039 256 091 | [HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAL, HungHXPipeBL, HungHXRearL. Image reference CAD. Revised GA flange registration. Check X position and hook clearance.](../cad/ga/GAExhaust.step) | Study |
-| P167-30 | 039 256 092 | [HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAR, HungHXPipeBR, HungHXRearR. Image reference CAD. Revised GA flange registration. Check X position and hook clearance.](../cad/ga/GAExhaust.step) | Study |
+| P167-20 | 039 256 091 | [HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAL, HungHXPipeBL, HungHXRearL. Image reference CAD. Revised GA flange registration. Check X position and hook clearance. See cad/ga/HeaterFlow.step for FlowPlateL. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/GAExhaust.step) | Study |
+| P167-30 | 039 256 092 | [HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAR, HungHXPipeBR, HungHXRearR. Image reference CAD. Revised GA flange registration. Check X position and hook clearance. See cad/ga/HeaterFlow.step for FlowPlateR. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/GAExhaust.step) | Study |
 | P167-43 | 022 256 121 | [HXElbowL, HXElbowR. Image reference CAD. Trial outlet covers to control boxes. Check elbow position and flange fit.](../cad/ga/GAExhaust.step) | Study |
 | P167-50 | 022 256 205 B | [HeatBoxL, HeatCapL, HeatVaneL. Image reference CAD. Check neck axes, flap travel and connections to the body.](../cad/ga/EngineServices.step) | Study |
 | P167-51 | 022 256 206 B | [HeatBoxR, HeatCapR, HeatVaneR. Image reference CAD. Check neck axes, flap travel and connections to the body.](../cad/ga/EngineServices.step) | Study |
 | P168-08 | 039 256 251 | [HXSealAL, HXSealBL, HXSealAR, HXSealBR. Image reference CAD. Sealing rings fitted to the CAD head counterbores. Verify production dimensions.](../cad/ga/GAExhaust.step) | Study |
-| P168-26 | 021 256 321 D | [GuideLidR. Numbered right inspection lid through GA 012220. VW 87 x 43 x 15 mm envelope. Porsche orientation per PET.](../cad/ga/HeatGuides.step) | Study |
-| P168-36 | 021 256 322 B | [GuideLidL. Numbered left inspection lid through GA 012220. Mirrored estimate from the opposite VW cover. Check engine number.](../cad/ga/HeatGuides.step) | Study |
-| P168-46 | 021 256 325 A | [GuideSealR. Right inspection gasket. Flange holes and section estimated.](../cad/ga/HeatGuides.step) | Study |
-| P168-49 | 021 256 326 A | [GuideSealL. Left inspection gasket. Flange holes and section estimated.](../cad/ga/HeatGuides.step) | Study |
-| P168-52 | N 014 139 5 | [GuideScrew1L, GuideScrew2L, GuideScrew1R, GuideScrew2R. Four AM6 x 12 oval screws. Smooth shanks and estimated countersinks.](../cad/ga/HeatGuides.step) | Study |
-| P168-54 | 022 256 331 | [AuxPipeL. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry.](../cad/ga/RearConnections.step) | Study |
+| P168-26 | 021 256 321 D | [GuideLidR. Numbered right inspection lid through GA 012220. VW 87 x 43 x 15 mm envelope. Porsche orientation per PET. See cad/ga/HeaterFlow.step for FlowLidR. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/HeatGuides.step) | Study |
+| P168-36 | 021 256 322 B | [GuideLidL. Numbered left inspection lid through GA 012220. Mirrored estimate from the opposite VW cover. Check engine number. See cad/ga/HeaterFlow.step for FlowLidL. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/HeatGuides.step) | Study |
+| P168-46 | 021 256 325 A | [GuideSealR. Right inspection gasket. Flange holes and section estimated. See cad/ga/HeaterFlow.step for FlowSealR. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/HeatGuides.step) | Study |
+| P168-49 | 021 256 326 A | [GuideSealL. Left inspection gasket. Flange holes and section estimated. See cad/ga/HeaterFlow.step for FlowSealL. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/HeatGuides.step) | Study |
+| P168-52 | N 014 139 5 | [GuideScrew1L, GuideScrew2L, GuideScrew1R, GuideScrew2R. Four AM6 x 12 oval screws. Smooth shanks and estimated countersinks. See cad/ga/HeaterFlow.step for FlowScrew1L, FlowScrew2L, FlowScrew1R, FlowScrew2R. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/HeatGuides.step) | Study |
+| P168-54 | 022 256 331 | [AuxPipeL. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. See cad/ga/HeaterFlow.step for FlowPipeL. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/RearConnections.step) | Study |
 | P168-61 | 914 572 153 10 | [HeatDuctL. Image reference CAD. Check neck axes, flap travel and connections to the body.](../cad/ga/EngineServices.step) | Study |
-| P168-63 | 022 256 332 | [AuxPipeR, AuxCap. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. Cap grouped with the pipe pending identification.](../cad/ga/RearConnections.step) | Study |
+| P168-63 | 022 256 332 | [AuxPipeR, AuxCap. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. Cap grouped with the pipe pending identification. See cad/ga/HeaterFlow.step for FlowPipeR. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/RearConnections.step) | Study |
 | P169-07 | 930 211 622 01 | [HeatDuctR. Image reference CAD. Check neck axes, flap travel and connections to the body.](../cad/ga/EngineServices.step) | Study |
-| P169-14 | 022 256 501 A | [GuideDuctL. Left lower air guide. Bench study. See BranchFit.FCStd for unresolved fan, J-pipe, elbow and bar conflicts.](../cad/ga/HeatGuides.step) | Study |
-| P169-15 | 022 256 502 A | [GuideDuctR. Right lower air guide. Bench study. See BranchFit.FCStd for unresolved fan, J-pipe, elbow and bar conflicts.](../cad/ga/HeatGuides.step) | Study |
+| P169-14 | 022 256 501 A | [GuideDuctL. Left lower air guide. Bench study. BranchFit.FCStd records the earlier conflicts. See cad/ga/HeaterFlow.step for FlowBranchL. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/HeatGuides.step) | Study |
+| P169-15 | 022 256 502 A | [GuideDuctR. Right lower air guide. Bench study. BranchFit.FCStd records the earlier conflicts. See cad/ga/HeaterFlow.step for FlowBranchR. Revised heater path in FlowDrive.FCStd. Verify on car.](../cad/ga/HeatGuides.step) | Study |
 | P169-56 | 914 572 011 10 | [AuxScroll, AuxMotor, AuxRotor, AuxSpout. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry.](../cad/ga/RearConnections.step) | Study |
 | P169-57 | 914 572 273 10 | [AuxPad. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry.](../cad/ga/RearConnections.step) | Study |
 | P169-58 | 999 512 207 02 | [AuxStrap. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry.](../cad/ga/RearConnections.step) | Study |

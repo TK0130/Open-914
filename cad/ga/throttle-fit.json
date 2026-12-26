@@ -1,0 +1,16 @@
+{
+  "TBSeal TBHousing": 0,
+  "TBHousing TBScrewL": 0,
+  "TBHousing TBScrewR": 0,
+  "TBHousing TBDisc": 0,
+  "TBHousing TBSpindle": 0,
+  "TBHousing TBSwitch": 0,
+  "TBScrewL TBDisc": 0,
+  "TBScrewL TBSpindle": 1.7e-05,
+  "TBScrewR TBDisc": 0,
+  "TBScrewR TBSpindle": 1.7e-05,
+  "TBDisc TBSpindle": 0,
+  "TBSpindle TBLever": 0,
+  "TBSpindle TBCoil": 0,
+  "TBSpindle TBSwitch": 0
+}

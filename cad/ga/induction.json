@@ -1,0 +1,233 @@
+{
+  "InRunnerL": [
+    "Paired intake runners L",
+    "P122-29",
+    "#999b90",
+    [
+      -0.0,
+      -0.0,
+      90.0
+    ],
+    "GA inlet L"
+  ],
+  "InFlangeL": [
+    "Three-stud port gasket L",
+    "P121-08",
+    "#825137",
+    [
+      -0.0,
+      -0.0,
+      28.0
+    ],
+    "GA inlet L"
+  ],
+  "InBootAL": [
+    "Runner sleeve A L",
+    "P122-31",
+    "#25282c",
+    [
+      -0.0,
+      48.0,
+      84.0
+    ],
+    "GA inlet L"
+  ],
+  "InPlateAL": [
+    "Injector retainer A L",
+    "P122-46",
+    "#a2a9aa",
+    [
+      -0.0,
+      -44.0,
+      123.0
+    ],
+    "GA inlet L"
+  ],
+  "InLockAL": [
+    "B6 split washer A L",
+    "P122-49",
+    "#666b6c",
+    [
+      -0.0,
+      -62.400000000000006,
+      136.8
+    ],
+    "GA inlet L"
+  ],
+  "InNutAL": [
+    "M6 injector nut A L",
+    "P122-51",
+    "#b9a16c",
+    [
+      -0.0,
+      -80.0,
+      150.0
+    ],
+    "GA inlet L"
+  ],
+  "InBootFL": [
+    "Runner sleeve F L",
+    "P122-31",
+    "#25282c",
+    [
+      -0.0,
+      48.0,
+      84.0
+    ],
+    "GA inlet L"
+  ],
+  "InPlateFL": [
+    "Injector retainer F L",
+    "P122-46",
+    "#a2a9aa",
+    [
+      -0.0,
+      -44.0,
+      123.0
+    ],
+    "GA inlet L"
+  ],
+  "InLockFL": [
+    "B6 split washer F L",
+    "P122-49",
+    "#666b6c",
+    [
+      -0.0,
+      -62.400000000000006,
+      136.8
+    ],
+    "GA inlet L"
+  ],
+  "InNutFL": [
+    "M6 injector nut F L",
+    "P122-51",
+    "#b9a16c",
+    [
+      -0.0,
+      -80.0,
+      150.0
+    ],
+    "GA inlet L"
+  ],
+  "InRunnerR": [
+    "Paired intake runners R",
+    "P122-29",
+    "#999b90",
+    [
+      0.0,
+      0.0,
+      90.0
+    ],
+    "GA inlet R"
+  ],
+  "InFlangeR": [
+    "Three-stud port gasket R",
+    "P121-08",
+    "#825137",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "GA inlet R"
+  ],
+  "InBootFR": [
+    "Runner sleeve F R",
+    "P122-31",
+    "#25282c",
+    [
+      0.0,
+      -48.0,
+      84.0
+    ],
+    "GA inlet R"
+  ],
+  "InPlateFR": [
+    "Injector retainer F R",
+    "P122-46",
+    "#a2a9aa",
+    [
+      0.0,
+      44.0,
+      123.0
+    ],
+    "GA inlet R"
+  ],
+  "InLockFR": [
+    "B6 split washer F R",
+    "P122-49",
+    "#666b6c",
+    [
+      0.0,
+      62.400000000000006,
+      136.8
+    ],
+    "GA inlet R"
+  ],
+  "InNutFR": [
+    "M6 injector nut F R",
+    "P122-51",
+    "#b9a16c",
+    [
+      0.0,
+      80.0,
+      150.0
+    ],
+    "GA inlet R"
+  ],
+  "InBootAR": [
+    "Runner sleeve A R",
+    "P122-31",
+    "#25282c",
+    [
+      0.0,
+      -48.0,
+      84.0
+    ],
+    "GA inlet R"
+  ],
+  "InPlateAR": [
+    "Injector retainer A R",
+    "P122-46",
+    "#a2a9aa",
+    [
+      0.0,
+      44.0,
+      123.0
+    ],
+    "GA inlet R"
+  ],
+  "InLockAR": [
+    "B6 split washer A R",
+    "P122-49",
+    "#666b6c",
+    [
+      0.0,
+      62.400000000000006,
+      136.8
+    ],
+    "GA inlet R"
+  ],
+  "InNutAR": [
+    "M6 injector nut A R",
+    "P122-51",
+    "#b9a16c",
+    [
+      0.0,
+      80.0,
+      150.0
+    ],
+    "GA inlet R"
+  ],
+  "InPlenum": [
+    "GA air distributor",
+    "P126-19",
+    "#424748",
+    [
+      0.0,
+      0.0,
+      90.0
+    ],
+    "GA air distributor"
+  ]
+}

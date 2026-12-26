@@ -1,0 +1,15 @@
+{
+  "HeaterFlow-FlowReturn": {
+    "faces": 267,
+    "edges": [
+      780,
+      780
+    ],
+    "boundary_mm": 6.026280413401645e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.09204120200593024,
+    "centroid_delta_mm": 5.7275813099431135e-06,
+    "volume_mm3": 578341.7400021118,
+    "adaptive_delta_mm3": 0.015723909833468497
+  }
+}

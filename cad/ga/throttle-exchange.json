@@ -1,0 +1,15 @@
+{
+  "Throttle-TBHousing": {
+    "faces": 93,
+    "edges": [
+      248,
+      248
+    ],
+    "boundary_mm": 1.9352501488199796e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.13540377256867941,
+    "centroid_delta_mm": 3.1824653473362855e-09,
+    "volume_mm3": 64604.91752352383,
+    "adaptive_delta_mm3": 2.0843515812885016e-05
+  }
+}

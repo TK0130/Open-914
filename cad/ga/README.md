@@ -159,13 +159,56 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA head passages
+
+[Complete car with head trial](https://tk0130.github.io/Open-914/#portcar) · [Turn the engine](https://tk0130.github.io/Open-914/#portfit) · [Cylinder head](https://tk0130.github.io/Open-914/#porthead) · [Valve guides](https://tk0130.github.io/Open-914/#portguides) · [Withdraw tubes](https://tk0130.github.io/Open-914/#portpull) · [Shaft sets](https://tk0130.github.io/Open-914/#shaftbench) · [Stud conflict](https://tk0130.github.io/Open-914/#shaftclash)
+
+[![Revised head and guide fit, partial tube withdrawal and rocker stud comparison](port-review.png)](https://tk0130.github.io/Open-914/#portpull)
+
+**Image reference CAD.** The new bores address the close outer pushrod approach. The remaining problem is the relative position of the lower head hardware and rocker supports. On both banks, straight withdrawal of each exhaust tube intersects a head nut. The proposed rocker studs also intersect the washers and nuts. These are conflicts in the model. Do not use the current dimensions to drill a head.
+
+[PortHeads.step](PortHeads.step) contains the two heads and eight guides. [PortFit.FCStd](PortFit.FCStd) incorporates them in the 582-part engine at cylinder 1 overlap. The browser places the same variants in the [parked car](https://tk0130.github.io/Open-914/#portcar). It retains the previous rocker mounts. The conflicting [ShaftBench.step](ShaftBench.step) and [ShaftBench.FCStd](ShaftBench.FCStd) are separate 36-piece inspection sets. The [earlier engine](https://tk0130.github.io/Open-914/#boxfit) provides a direct comparison.
+
+### Tube passages and seal support
+
+The [three-stud 914 replacement head photograph](https://aapistons.com/cdn/shop/products/039101351E_1.jpg?v=1756334488&width=870) shows four broad openings breaking into the lower gallery edge. The [Type 4 service discussion](https://forums.pelicanparts.com/home/forum/porsche-forums/porsche-914-914-6-technical-forum/385673-914-4-adjustable-collapsible-pushrod-tubes) describes sliding the tubes through the head. The previous 19.6 mm neck trapped even the 28.2 mm formed tube lip. [Port heads](port_heads.py) continue the existing 31.3 mm socket along each independent tube axis. This trial diameter follows the existing seal envelope. Verify the bore on an original casting.
+
+* [Bare casting checks](port-fit.json) sweep a 31.02 mm diameter cylinder along the path of the uncompressed outer ring. Each passage clears the gauge by 0.14 mm radially. The opening takes some material from the gasket seat. Each head now backs about 5,482 mm² of cork. A 3 mm continuous band from 1 to 4 mm inside the perimeter is supported. Confirm actual contact width with a gasket impression.
+* [Withdrawal checks](port-pull.json) translate the actual tubes with both seals by 0, 65 and 75 mm. At 65 mm the two exhaust tubes on each bank intersect the modeled nuts by 0.86 and 4.11 mm³. The inlets clear the tested fasteners at all three positions. The viewer uses these exact offsets and highlights the affected tubes in red. This discrete check omits seal distortion, tilting and the rest of the removal path.
+* [Cycle measurements](port-motion.json) cover all eight motions under the [previous timing assumptions](#ga-valve-motion). The 264 sampled positions bound 128 intervals across the eight rocker strokes. The smallest conservative gap bound is 0.062 mm. The sampled minima are 0.550 mm to the head, 2.914 mm to the cover and 2.716 mm to the cork. [Nearest points](port-witness.json) distinguish the rocker from the rod. [Rod-only measurements](port-rods.json) put both outer exhaust rods 5.822 mm from their heads at peak lift, up from 0.065 mm. This measures the rod alone. The closest part of the whole moving group is now a rocker. [Contact checks](port-check.json) include the revised guide ends, valve lift and piston approaches.
+
+### Guide selection
+
+The [US catalog, plate 113-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) selects 021 101 403 A for inlet through GA0 016 000 and 039 101 421 for 914 2.0 exhaust. These rows describe service guides. Confirm the actual casting and previous repairs.
+
+| Guide | OD × nominal stem × length | Source and interpretation |
+|---|---|---|
+| Inlet | 12.11 × 8 × 58 mm | [Cool Air VW first oversize listing](https://www.coolairvw.co.uk/product/021101403a11-exhaust-valve-guide-1st-oversize-type-4-engines-1211mm/) specifies all three dimensions. |
+| Exhaust | 15.11 × 9 × 55 mm | [CSP's 914 2.0 listing](https://www.csp-shop.com/en/csp/valve-guides-exhaust-101-417-039-16213a.html) supplies the OD and stem. [FVD](https://www.fvd.net/en/shop/valve-guide-outlet-039101421eq-039101421~p270395) supplies the length. CSP labels its size STD. PET calls the service row first oversize. Verify the actual fit class. |
+
+The new shoulders seat on the spring platforms. Chamfers, reliefs, parallel axes and 18.5 mm projection above the platforms are provisional. The CAD leaves 0.05 mm radial display clearance at the register and 0.045 mm at the stem. Neither gap is an installation tolerance.
+
+### Shaft spacing and the lower head fasteners
+
+The [photographic calculation](shaft_position.py) uses four collinear stud roots at (284,596), (493,533), (570,509) and (748,456) pixels in the 870-pixel reference above. For equal shaft pairs spaced one 124.5 mm cylinder pitch apart, the stud pitch is 124.5 × √(AB × CD / (AC × BD)), using image distances along the row. This cross ratio removes perspective along one line. The estimate is 88.83 mm. Moving each coordinate by ±2 pixels gives 86.64–91.05 mm across the corner cases. That sensitivity excludes lens distortion, casting differences and errors in the assumed cylinder pitch.
+
+[Photographs of a used pair identified as 039 101 371 A](https://forums.pelicanparts.com/porsche-914-used-parts-sale-wanted/1007541-2-0-heads-complete-pair-039101371a.html) provide a separate check. The [rocker side](https://uploads.tapatalk-cdn.com/20180911/ffbd6ffbf220cc2e48db4358af5a4e73.jpg) shows four through openings adjacent to the lower gasket edge. On the right casting the approximate projecting stud centers (595,337), (720,338), (769,338) and (897,339) give about 90 mm with the same ratio. The view is oblique and the studs may differ in projection. On the [combustion side](https://uploads.tapatalk-cdn.com/20180911/b64034d008961bd3bec768ef94139de6.jpg), a separate row of head bolt centers on the left casting at (139,460), (269,383), (306,361) and (424,290) gives about 96 mm. Both images are 992 × 744 pixels. These observations support keeping the 96 mm head bolt pitch distinct from the trial rocker pitch. They do not locate either row vertically or establish the recess depth.
+
+[ShaftBench](shaft_bench.py) uses 89 mm between holes, centers the pairs on the cylinder stations and keeps the 19.96 mm journals, oil cross-drillings and previous shaft height. [The NOS stud photograph](https://www.ge-ma-classics.de/Stehbolzen-Kipphebelwelle-Typ4-Motor-VW-Bus-T2-T3-411-412-NOS) shows the relieved shank and unequal ends. [Dream Machine](https://www.dream-machine.fr/en/goujon-pour-fixation-de-la-rampe-de-culbuteurs-sur-culasse-moteur-type-4-1700-1800-2000-53-mm.html) gives 53 mm overall, M10 in the head and M7 at the nut. [Folkevogn](https://www.folkevogn.no/unknowncategory/bolt-vippeverk-t4-172000-021101397) lists 54 mm. The trial uses 53 mm and smooth thread envelopes. Thread lengths, bearing width, shaft ends and the pad height need measurement.
+
+[The shaft comparison](shaft-position.json) finds 16 overlaps in 156 candidate pairs. All eight proposed studs meet one lower washer and nut each. The comparison deliberately omits the old casting pedestals because those are drilled on the previous 78 mm pattern. Before changing the crankcase or head bolt grid, measure the two rows from a common deck and register datum on an identified original GA head. Record the nut seat depth, tube bore centers at both ends, rocker stud spacing, shaft height and guide projection.
+
+### Reproduction
+
+From the [stamped cover configuration](#ga-stamped-rocker-boxes), run `port_heads.py`, `shaft_bench.py`, `shaft_position.py`, `port_pull.py`, `port_fit.py`, `port_motion.py`, `port_rods.py` and `port_assembly.py` in the FreeCAD environment. Run `cad/fitments/exchange.py PortHeads` with the project OCP installation for the [independent STEP check](port-exchange.json). Publish `portheads` and `shaftbench` with [cooler_web.py](cooler_web.py).
+
 ## GA stamped rocker boxes
 
 [Complete car with revised engine](https://tk0130.github.io/Open-914/#boxcar) · [Turn the crank through 720°](https://tk0130.github.io/Open-914/#boxfit) · [Cylinder 1](https://tk0130.github.io/Open-914/#boxstroke) · [Covers and bails](https://tk0130.github.io/Open-914/#boxpress) · [Gasket seats](https://tk0130.github.io/Open-914/#boxseat) · [Rocker cups](https://tk0130.github.io/Open-914/#boxarms)
 
 [![Pressed covers and cork, offset rocker cups and assembled valve gear](box-review.png)](https://tk0130.github.io/Open-914/#boxstroke)
 
-**Image reference CAD.** The revised cups clear the covers and cork through the modeled cycle. **Only 0.065 mm separates each outer exhaust pushrod from its head at peak lift.** Verify the outer exhaust pushrod passages, the shaft-to-gasket offset and the installed valve lift on a GA head before using this geometry to make parts. The clearance estimate excludes elastic deflection, heat, wear, production variation and gasket compression.
+**Image reference CAD.** The revised cups clear the covers and cork through the modeled cycle. **In this earlier version, only 0.065 mm separates each outer exhaust pushrod from its head at peak lift.** See the [subsequent head trial](#ga-head-passages) for the through bores. Verify the outer exhaust pushrod passages, the shaft-to-gasket offset and the installed valve lift on a GA head before using this geometry to make parts. The clearance estimate excludes elastic deflection, heat, wear, production variation and gasket compression.
 
 Open [BoxFit.FCStd](BoxFit.FCStd) for the 582-piece engine study at cylinder 1 overlap. [BoxDrive.FCStd](BoxDrive.FCStd) registers the engine in the 1,220-piece drivetrain and surrounding structure at cylinder 4 firing TDC. The [1,918-part car](https://tk0130.github.io/Open-914/#boxcar) adds the remaining vehicle parts in the browser. The [previous car](https://tk0130.github.io/Open-914/#service) and [earlier interference study](https://tk0130.github.io/Open-914/#covertravel) remain available for comparison. These variants share BOM rows and do not increase the number of parts required to build the car.
 

@@ -69,6 +69,8 @@ viewer/bankrods.js binary
 viewer/bankleads.js binary
 viewer/bankfuel.js binary
 viewer/cyclecam.js binary
+viewer/portheads.js binary
+viewer/shaftbench.js binary
 viewer/pressedbox.js binary
 viewer/cuparms.js binary
 viewer/rimheads.js binary

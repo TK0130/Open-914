@@ -1512,7 +1512,7 @@
   "P089-46": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankHeads.step for GAOffsetHeadL, GAOffsetHeadR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. See cad/ga/RimHeads.step for GAFormHeadL, GAFormHeadR. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts."
+    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankHeads.step for GAOffsetHeadL, GAOffsetHeadR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. See cad/ga/RimHeads.step for GAFormHeadL, GAFormHeadR. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/PortHeads.step includes GAPortHeadR, GAPortHeadL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions."
   },
   "P090-53": {
     "state": "Study",
@@ -1537,7 +1537,7 @@
   "P090-34": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAGuideIAR / GAGuideIAL / GAGuideIBR / GAGuideIBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates."
+    "note": "GAGuideIAR / GAGuideIAL / GAGuideIBR / GAGuideIBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates. cad/ga/PortHeads.step includes GAPortGuideIAR, GAPortGuideIAL, GAPortGuideIBR, GAPortGuideIBL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions."
   },
   "P094-05": {
     "state": "Study",
@@ -1562,7 +1562,7 @@
   "P090-49": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAGuideEAR / GAGuideEAL / GAGuideEBR / GAGuideEBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates."
+    "note": "GAGuideEAR / GAGuideEAL / GAGuideEBR / GAGuideEBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates. cad/ga/PortHeads.step includes GAPortGuideEAR, GAPortGuideEAL, GAPortGuideEBR, GAPortGuideEBL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions."
   },
   "P092-15": {
     "state": "Study",
@@ -1622,7 +1622,7 @@
   "P093-12": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GARockerShaftAR / GARockerShaftAL / GARockerShaftBR / GARockerShaftBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GARockerShaftAR / GARockerShaftAL / GARockerShaftBR / GARockerShaftBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/ShaftBench.step includes GABenchShaftAR, GABenchShaftAL, GABenchShaftBR, GABenchShaftBL. Photographic rocker shaft spacing trial. The stepped studs intersect the lower head fasteners. Separate bench study only."
   },
   "P093-13": {
     "state": "Study",
@@ -1637,22 +1637,22 @@
   "P093-16": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GABearingBlockA1R / GABearingBlockA1L / GABearingBlockA2R / GABearingBlockA2L / GABearingBlockB1R / GABearingBlockB1L / GABearingBlockB2R / GABearingBlockB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GABearingBlockA1R / GABearingBlockA1L / GABearingBlockA2R / GABearingBlockA2L / GABearingBlockB1R / GABearingBlockB1L / GABearingBlockB2R / GABearingBlockB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/ShaftBench.step includes GABenchBlockA1R, GABenchBlockA1L, GABenchBlockA2R, GABenchBlockA2L, GABenchBlockB1R, GABenchBlockB1L, GABenchBlockB2R, GABenchBlockB2L. Photographic rocker shaft spacing trial. The stepped studs intersect the lower head fasteners. Separate bench study only."
   },
   "P090-15": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GARockerStudA1R / GARockerStudA1L / GARockerStudA2R / GARockerStudA2L / GARockerStudB1R / GARockerStudB1L / GARockerStudB2R / GARockerStudB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GARockerStudA1R / GARockerStudA1L / GARockerStudA2R / GARockerStudA2L / GARockerStudB1R / GARockerStudB1L / GARockerStudB2R / GARockerStudB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/ShaftBench.step includes GABenchStudA1R, GABenchStudA1L, GABenchStudA2R, GABenchStudA2L, GABenchStudB1R, GABenchStudB1L, GABenchStudB2R, GABenchStudB2L. Photographic rocker shaft spacing trial. The stepped studs intersect the lower head fasteners. Separate bench study only."
   },
   "P090-18": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GARockerRingA1R / GARockerRingA1L / GARockerRingA2R / GARockerRingA2L / GARockerRingB1R / GARockerRingB1L / GARockerRingB2R / GARockerRingB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GARockerRingA1R / GARockerRingA1L / GARockerRingA2R / GARockerRingA2L / GARockerRingB1R / GARockerRingB1L / GARockerRingB2R / GARockerRingB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/ShaftBench.step includes GABenchRingA1R, GABenchRingA1L, GABenchRingA2R, GABenchRingA2L, GABenchRingB1R, GABenchRingB1L, GABenchRingB2R, GABenchRingB2L. Photographic rocker shaft spacing trial. The stepped studs intersect the lower head fasteners. Separate bench study only."
   },
   "P090-20": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GARockerNutA1R / GARockerNutA1L / GARockerNutA2R / GARockerNutA2L / GARockerNutB1R / GARockerNutB1L / GARockerNutB2R / GARockerNutB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GARockerNutA1R / GARockerNutA1L / GARockerNutA2R / GARockerNutA2L / GARockerNutB1R / GARockerNutB1L / GARockerNutB2R / GARockerNutB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/ShaftBench.step includes GABenchNutA1R, GABenchNutA1L, GABenchNutA2R, GABenchNutA2L, GABenchNutB1R, GABenchNutB1L, GABenchNutB2R, GABenchNutB2L. Photographic rocker shaft spacing trial. The stepped studs intersect the lower head fasteners. Separate bench study only."
   },
   "P093-22": {
     "state": "Study",

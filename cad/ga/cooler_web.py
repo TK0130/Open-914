@@ -103,6 +103,8 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='portheads':
+        script+='const tubePull='+compact(json.loads((here/'port-pull.json').read_text()))+';\n'
     if title=='boxcable':
         omitted=json.loads((here/'box-context.json').read_text())['replaced']
         script+='const priorBankParts='+compact(omitted)+';\n'
@@ -223,6 +225,8 @@ if __name__=='__main__':
     publish('bankintake')
     publish('bankexhaust')
     publish('bankcylinders')
+    publish('portheads')
+    publish('shaftbench')
     publish('pressedbox')
     publish('cuparms')
     publish('rimheads')

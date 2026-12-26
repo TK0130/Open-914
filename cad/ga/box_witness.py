@@ -1,9 +1,9 @@
 """Identify the actual moving piece and nearest point at each sampled minimum."""
 from box_fit import *
 
-def inspect():
-    kit_parts=kit()
-    motion=data(dest/'box-motion.json')
+def inspect(kit_parts=None,prefix='box'):
+    if kit_parts is None:kit_parts=kit()
+    motion=data(dest/(prefix+'-motion.json'))
     parts=read_set(dest/'BankService.FCStd',{'GA'+stem+t for t in motion for stem in ('Adjust','Locknut','PathPush')})
     out={}
     for tag,r in motion.items():
@@ -28,5 +28,5 @@ def inspect():
                         moving_xyz_mm=list(a-datum),fixed_xyz_mm=list(b-datum))
         out[tag]={key:closest(key) for key in ('Cover','Cork','Head')}
         print(tag,[(v['moving'],v['gap_mm']) for v in out[tag].values()],flush=True)
-    (dest/'box-witness.json').write_text(json.dumps(out,indent=2)+'\n')
+    (dest/(prefix+'-witness.json')).write_text(json.dumps(out,indent=2)+'\n')
 if __name__=='__main__':inspect()

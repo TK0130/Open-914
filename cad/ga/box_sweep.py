@@ -1,7 +1,7 @@
 """Bound each full rocker stroke against the box, gasket, bail and revised head."""
 from box_fit import *
-def audit():
-    metal=kit()
+def audit(metal=None,prefix='box'):
+    if metal is None:metal=kit()
     active=read_set(dest/'BankService.FCStd',{prefix+kind+st for prefix in ('GAAdjust','GALocknut','GAPathPush') for kind in 'IE' for st in cy.order})
     events=data(dest/'cycle-events.json')
     out={}
@@ -50,6 +50,6 @@ def audit():
                 samples=[dict(angle_rad=a,gap_mm=d) for a,d in sorted(samples.items())],
                 lower_mm=min((r[-1] for r in intervals),default=0))
             print('bounded',tag,len(samples),out[tag]['lower_mm'],flush=True)
-    (dest/'box-motion.json').write_text(json.dumps(out,indent=2)+'\n')
+    (dest/(prefix+'-motion.json')).write_text(json.dumps(out,indent=2)+'\n')
     assert min(r['lower_mm'] for r in out.values())>.001
 if __name__=='__main__':audit()

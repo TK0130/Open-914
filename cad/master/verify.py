@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4,'PortHeads':10,'ShaftBench':36}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -759,7 +759,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable','PortHeads','ShaftBench'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -983,6 +983,54 @@ assert parked['crank_deg']==180 and parked['gaps_mm']['GAOffsetBarrelLF']>1.2
 assert parked['unphased_mm3']==read(ga_folder/'box-drive-check.json')['conflicts_mm3']
 assert set(parked['unphased_mm3'])=={'GACycleCam GAPumpDrive'} and min(parked['pump_clearances_mm'].values())>=.13
 assert not parked['conflicts_mm3'] and len(parked['pairs_mm3'])==67 and max(parked['pairs_mm3'].values())<.001
+port_parts=set(read(ga_folder/'portheads.json'))
+port_keys=(box_keys-{k.replace('PortHead','FormHead').replace('PortGuide','Guide') for k in port_parts})|port_parts
+assert len(port_keys)==582 and features(ga_folder/'PortFit.FCStd')==dict.fromkeys(port_keys,'Part::Feature')
+port_exchange=read(ga_folder/'port-exchange.json')
+assert set(port_exchange)=={'PortHeads-GAPortHead'+s for s in 'LR'}
+for r in port_exchange.values():
+    assert r['adaptive_delta_mm3']<.1 and r['centroid_delta_mm']<.001 and r['boundary_mm']<.001
+port_fit=read(ga_folder/'port-fit.json')
+assert len(port_fit['pairs_mm3'])==214 and max(port_fit['pairs_mm3'].values())<.001
+assert all(v['contact_mm2']>5481 and not v['unbacked_band_mm2'] for v in port_fit['seats'].values())
+port_pull=read(ga_folder/'port-pull.json')
+assert (root/'viewer/portheads.js').read_text().splitlines()[2]=='const tubePull='+json.dumps(port_pull,separators=(',',':'))+';'
+port_motion=read(ga_folder/'port-motion.json')
+port_witness=read(ga_folder/'port-witness.json')
+port_rods=read(ga_folder/'port-rods.json')
+port_check=read(ga_folder/'port-check.json')
+assert set(port_fit['gauges'])==set(port_pull)==set(port_motion)==set(port_witness)==set(port_check)==set(port_rods)==set(contacts)
+for tag,r in port_motion.items():
+    g=port_fit['gauges'][tag]
+    assert g['gap_mm']>.139 and g['old_mm3']>1600 and g['new_mm3']<.001
+    assert bool(g['installed_obstructions_mm3'])==(tag[0]=='E')
+    a=port_pull[tag]
+    assert abs(sum(t*t for t in a['axis'])-1)<1.e-8 and a['axis'][1]*(1 if tag[2]=='R' else -1)>.97
+    assert not a['conflicts_mm3']['0']
+    for delta in ['65','75']:
+        hits=a['conflicts_mm3'][delta]
+        assert len(hits)==int(tag[0]=='E')
+        if hits:assert next(iter(hits))=='GAPathTube'+tag+' GANut'+('1' if tag[1]=='A' else '7')+tag[2]
+    assert port_check[tag]['piston_valve_mm']==box_check[tag]['piston_valve_mm']
+    assert port_check[tag]['retainer_guide_mm']>9.5
+    if tag.startswith('EB'):assert abs(port_rods[tag]['peak']['gap_mm']-5.82221)<.0001
+    assert r['max_rad']==motion[tag]['max_rad'] and r['lower_mm']>.001
+    samples={v['angle_rad']:v['gap_mm'] for v in r['samples']}
+    prev=0
+    for lo,hi,mid,d,lower in r['intervals']:
+        assert prev==lo and mid==(lo+hi)/2 and d==min(samples[mid].values())
+        assert abs(lower-(d-r['speed_bound']*(hi-lo)/2))<1.e-8 and lower>.001
+        prev=hi
+    assert prev==r['max_rad'] and r['lower_mm']==min(row[-1] for row in r['intervals'])
+    for name,threshold in [('Head',.5),('Cover',2.9),('Cork',2.7)]:
+        d=min(v[name] for v in samples.values())
+        assert d>threshold and abs(port_witness[tag][name]['gap_mm']-d)<1.e-6
+shaft_trial=read(ga_folder/'shaft-position.json')
+assert shaft_trial['trial_pitch_mm']==round(shaft_trial['estimated_pitch_mm'])==89
+assert shaft_trial['two_px_range_mm'][0]>86 and shaft_trial['two_px_range_mm'][1]<92
+assert len(shaft_trial['pairs_mm3'])==156 and len(shaft_trial['conflicts_mm3'])==16
+assert {k:v for k,v in shaft_trial['pairs_mm3'].items() if v>.001}==shaft_trial['conflicts_mm3']
+assert all(re.fullmatch(r'GABenchStud[AB][12][LR] GA(Nut|Washer)[1357][LR]',k) for k in shaft_trial['conflicts_mm3'])
 breather=read(ga_folder/'breather-check.json')
 revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))
 assert len(revised)==192 and not set(breather['replaced']).intersection(revised)

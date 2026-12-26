@@ -1517,12 +1517,12 @@
   "P090-53": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACorkR / GACorkL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GACorkR / GACorkL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/cycle-cover.json for predicted rocker interference with the gasket near the lower edge."
   },
   "P090-52": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACoverR / GACoverL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GACoverR / GACoverL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/CycleCover.FCStd and cad/ga/cycle-cover.json. Both modeled lower lips intersect the rocker cups at peak lift. Verify the pressed profile."
   },
   "P090-54": {
     "state": "Study",
@@ -1532,7 +1532,7 @@
   "P093-56": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAValveIAR / GAValveIAL / GAValveIBR / GAValveIBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+    "note": "GAValveIAR / GAValveIAL / GAValveIBR / GAValveIBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. See cad/ga/cycle-check.json for inlet lift and piston clearance in the trial cycle."
   },
   "P090-34": {
     "state": "Study",
@@ -1557,7 +1557,7 @@
   "P094-03": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAValveEAR / GAValveEAL / GAValveEBR / GAValveEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+    "note": "GAValveEAR / GAValveEAL / GAValveEBR / GAValveEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. See cad/ga/cycle-check.json for exhaust lift and piston clearance in the trial cycle."
   },
   "P090-49": {
     "state": "Study",
@@ -1567,7 +1567,7 @@
   "P092-15": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACam / GACamGear / GACamFast1 / GACamFast2 / GACamFast3 / GACamFast4 / GACamFast5. GA 2.0 static valve drive study. Parent cam assembly. Gear grade and lobe timing unverified. See cad/ga for sources and limitations."
+    "note": "GACam / GACamGear / GACamFast1 / GACamFast2 / GACamFast3 / GACamFast4 / GACamFast5. GA 2.0 static valve drive study. Parent cam assembly. Gear grade and lobe timing unverified. See cad/ga for sources and limitations. See cad/ga/CycleCam.step for GACycleCam and cad/ga/ValveCycle.FCStd for the 720 degree motion study at overlap. Timing derived from manual data, lift shape estimated."
   },
   "P083-08": {
     "state": "Study",
@@ -1657,7 +1657,7 @@
   "P093-22": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverIAR, GAPathLeverIAL, GAPathLeverIBR, GAPathLeverIBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
+    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverIAR, GAPathLeverIAL, GAPathLeverIBR, GAPathLeverIBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial inlet rocker contacts the cover before peak lift."
   },
   "P093-38": {
     "state": "Study",
@@ -1672,7 +1672,7 @@
   "P093-29": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverEAR, GAPathLeverEAL, GAPathLeverEBR, GAPathLeverEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
+    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverEAR, GAPathLeverEAL, GAPathLeverEBR, GAPathLeverEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial exhaust rocker contacts the cover before peak lift."
   },
   "P096-05": {
     "state": "Study",

@@ -65,7 +65,7 @@ def gear_blank(n,pitch,phase):
                 pts.append(V(x,r*sin(a),r*cos(a)))
         return Part.makePolygon(pts+[pts[0]])
     return Part.makeLoft([end(-142.6),end(-134.4)],True,True)
-def camshaft():
+def camshaft(envelope=None):
     def emit(k,label,q,c,d,row='P092-15'):
         put(k,label,row,moved(q,cam_z*Z),c,d,'GA camshaft')
     spine=turn([(0,-142),(10,-142),(10,-133.8),(26,-133.8),(26,-131),
@@ -75,6 +75,9 @@ def camshaft():
     # No claim of stock duration, timing or simultaneous operating phase.
     lobes=[]
     for xc in (-86,-38,38,86):
+        if envelope is not None:
+            lobes.append(envelope(xc))
+            continue
         # Tangents from base circle to a round nose, with 7.5 mm radial rise.
         b=14.5;tip=7.3;ecc=22-tip
         a=(b-tip)/ecc;t=sqrt(1-a*a)
@@ -85,7 +88,7 @@ def camshaft():
         lobes.append(roll(roll(cam,.55,0,xc-10),.55,0,xc+10))
     shaft=joined(spine,lobes)
     holes=[axle(-146,19*cos(i*2*pi/5),19*sin(i*2*pi/5),3.13,16) for i in range(5)]
-    shaft=trim(shaft,holes+[box(-144,-2,-12,8,4,24)]+[cyl(x,0,-14,1.55,28) for x in (-119,0,121)])
+    shaft=trim(shaft,holes+[box(-144,-2,-12,8,4,24)]+[cyl(x,0,-14,1.55,28) for x in ((-119,0,121) if envelope is None else (-119,0))])
     emit('Cam','Four-lobe camshaft',shaft,iron,V(0,0,-138))
     wheel=gear_blank(56,98*2/3,0)
     wheel=trim(wheel,[axle(-145,0,0,10.18,15),axle(-145,0,0,54,4).cut(axle(-146,0,0,27,6)),

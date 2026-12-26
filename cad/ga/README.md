@@ -159,6 +159,49 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA valve motion
+
+[720° engine cycle](https://tk0130.github.io/Open-914/#valvecycle) · [Cylinder 1](https://tk0130.github.io/Open-914/#valveone) · [Timing gears and followers](https://tk0130.github.io/Open-914/#camphase) · [Rocker and cover](https://tk0130.github.io/Open-914/#covertravel)
+
+[![Cam lobes, piston at closest intake approach and rocker cup crossing the cover lip](cycle-review.png)](https://tk0130.github.io/Open-914/#covertravel)
+
+**Image reference CAD.** The test predicts clearance between the piston crowns and all eight valves. It also predicts interference between **all eight rocker cups and the lower cover lips** at peak lift. The full car and [static service assembly](#ga-bank-cooling-and-services) remain unchanged. Use this trial to plan measurements. The lobe shape, installed valve depth, spring geometry, rocker contact and piston dish need physical verification before machining or assembly.
+
+Open [ValveCycle.FCStd](ValveCycle.FCStd) for the 200-piece mechanism at cylinder 1 overlap, [CycleCover.FCStd](CycleCover.FCStd) for the nine-piece interference check at peak inlet lift, or [CycleCam.step](CycleCam.step) for the trial cam alone. In the browser, use the crank slider or jump to an event. **Firing TDC** sets the reference for the compression stroke at 0° and **Overlap** is one crank turn later. Values always refer to the assembled positions, even when parts are exploded.
+
+### Timing evidence and assumptions
+
+* The [914 workshop manual, chapter 1](https://www.scribd.com/document/968307588/Porsche-914-Owners-Workshop-Manual) gives the 1–4–3–2 firing order, flat tappets, 2.0 valve head diameters of 42 and 36 mm, 0.15 and 0.20 mm cold gaps, and the timing events below. The [Porsche 912E technical data, page 9](https://www.lonestar912.org/912%20Tech%20Data/912E%20Workshop%20Manual%20Screen%20Optimized.pdf#page=9) explicitly gives the matching events at 1 mm checking clearance. Applying that checking method to this GA is an assumption. The 1 mm setting replaces the running gap for the timing check only.
+* [Web Cam 00-142 replacement listing](https://germansupply.com/web-cam-stock-camshaft-for-type-4-solid-lifters.html) supplies 0.393 and 0.368 inch valve lifts. These set the estimated gross peaks. The [discussion of replacement cam differences](https://www.thesamba.com/vw/forum/viewtopic.php?postorder=desc&t=757976) is one reason to keep those figures separate from original GA data. No catalog duration or original ramp profile is assumed.
+* Cylinder 1 is left aft, 4 right forward, 3 right aft and 2 left forward. The firing phases are 0°, 180°, 360° and 540°. The [crank model](#ga-cylinder-bank-registration) starts with the forward pistons at TDC, so this study adds a half-turn. The crank and cam turn in opposite directions at 2:1. Gear tooth profiles and backlash are still approximate.
+
+### Results in the current geometry
+
+| Quantity | Inlet | Exhaust |
+|---|---:|---:|
+| Target opening at checking clearance | 12° before TDC | 43° before BDC |
+| Target closing at checking clearance | 42° after BDC | 4° after TDC |
+| Peak after firing TDC | 465° | 250.5° |
+| Follower rise | 7.83 mm | 7.19 mm |
+| Maximum rocker travel | 16.27° | 15.01–15.05° |
+| Peak lift with cold clearance | 9.82–9.83 mm | 9.13–9.15 mm |
+| Closest piston approach across four cylinders | 6.49 mm | 7.38 mm |
+| Location relative to overlap TDC | about 8° after | about 7° before |
+
+The [timing report](cycle-events.json) separates checking events from cold operation. All checking events fall within 0.13° of the **input targets**. This measures how well the reconstruction matches its constraints. It does not establish factory accuracy.
+
+[Cycle calculations](cycle.py) sweep 0–720° at 0.25° intervals per distinct rocker geometry and refine each minimum. The 71 mm stroke, 131 mm connecting rod, 35.2 mm pin height and 210.5 mm valve face station come from the existing model. The annular crown sits under part of each valve face. [FreeCAD checks](cycle-check.json) independently measure the saved solids at the predicted minima for all eight pairs. They also test the cam, flat follower, 260 mm ball-center rod, rocker cup and adjuster at both checking events and peak lift. The 0.13 mm radial socket gaps are intentional modeling allowances. Minimum pushrod-to-tube clearance at peak is only 0.51 mm.
+
+The [cam generator](cycle_cam.py) builds each lobe from the envelope of flat tappet planes. The support distance above the modeled 14.65 mm base is proportional to (1 − u²)³(1 + u²) within the fitted half-width and zero outside. Both opposing followers share a lobe. The symmetric rise and return fit the mean of the two rocker layouts. Contact stays within 10.32 mm of the follower axis in the sampled profile. The [browser traces](cycle-traces.json) interpolate one-degree samples. The largest lift difference between the slider and the continuous model at half-degree positions is 0.0037 mm or less. FreeCAD rewinds each compressed spring with fixed end pitches. The browser shortens its active span visually.
+
+### Cover interference and next measurements
+
+[Solid checks](cycle-fit.json) found no overlap above 0.001 mm³ in 370 candidate pairs in the uncovered overlap snapshot. The separate [cover checks](cycle-cover.json) bracket first contact on the opening flank for every rocker. At maximum lift, predicted overlap with the covers ranges from 14.99 to 40.38 mm³. Four cups also touch the gasket. On cylinder 1, exhaust contact begins around 166.3° and inlet contact around 377.7° after firing TDC. The viewer marks these intervals in red using the symmetric return assumption. The warning is disabled while exploded.
+
+Measure lower-lip depth relative to the rocker shaft, gasket cutout positions and the outside radius of each cup. Record actual lift at the retainer and lobe rise with a degree wheel and dial indicator, including both sides of overlap. Check cold deck height and installed valve depth before drawing any conclusion about running clearance. The comparison omits thermal growth, elastic deflection, valve float, wear and oil-film behavior.
+
+To regenerate, run `cycle.py`, then use the project FreeCAD environment for `cycle_cam.py`, `cycle_check.py snapshot`, `cycle_check.py`, `cycle_fit.py` and `cycle_cover.py`. Publish `cyclecam` with [cooler_web.py](cooler_web.py) after the checks finish.
+
 ## GA bank cooling and services
 
 [582-part FreeCAD assembly](BankService.FCStd) · [Inspect in the browser](https://tk0130.github.io/Open-914/#bankservice) · [Clearances and contact areas](bank-service-check.json) · [Pair checks](bank-service-fit.json)

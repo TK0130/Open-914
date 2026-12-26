@@ -733,13 +733,13 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
     assert len(detail)==count and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
     pairs=read(ga_folder/(tag+'-fit.json'))
-    assert (pairs or title in ('HingeTrace','DashSeal','BankHeads','BankIntake','BankCylinders')) and max(pairs.values(),default=0)<.001
+    assert (pairs or title in ('HingeTrace','DashSeal','BankHeads','BankIntake','BankCylinders','CycleCam')) and max(pairs.values(),default=0)<.001
     # FreeCAD writes a single product directly, with no assembly wrapper.
     expected=[] if count==1 else [title.encode()]
     expected.extend((k+'  '+v[0]).encode() for k,v in detail.items())
@@ -759,7 +759,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -855,6 +855,65 @@ exchange=read(ga_folder/'bank-service-exchange.json')
 assert set(exchange)=={'BankCooling-GAPathTinR'}
 for row in exchange.values():
     assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
+# Motion inputs and the two different FreeCAD inspection poses.
+import runpy
+cycle_math=runpy.run_path(str(ga_folder/'cycle.py'))
+cycle_keys=read(ga_folder/'cycle-keys.json')
+assert len(set(cycle_keys))==200 and set(cycle_keys)-service_keys=={'GACycleCam'} and 'GACam' not in cycle_keys
+assert features(ga_folder/'ValveCycle.FCStd')==dict.fromkeys(cycle_keys,'Part::Feature')
+cover_keys={k for k in service_keys if re.fullmatch(r'GA((PathLever|Adjust|Locknut)[IE]AL|RockerShaftAL|CoverL|CorkL)',k)}
+assert len(cover_keys)==9 and features(ga_folder/'CycleCover.FCStd')==dict.fromkeys(cover_keys,'Part::Feature')
+curves=read(ga_folder/'cycle-traces.json')
+events=read(ga_folder/'cycle-events.json')
+contacts=read(ga_folder/'cycle-check.json')
+cover_hits=read(ga_folder/'cycle-cover.json')
+motion_lines=(root/'viewer/cyclecam.js').read_text().splitlines()[2:]
+assert len(motion_lines)==3
+for line,(var,value) in zip(motion_lines,[('cycleKeys',cycle_keys),('cycleTraces',curves),('cycleCover',cover_hits)]):
+    assert json.loads(line.removeprefix('const '+var+'=').removesuffix(';'))==value
+assert set(curves)==set(events)=={'IA','IB','EA','EB'}
+assert set(contacts)==set(cover_hits)=={k+hand for k in events for hand in 'LR'}
+for tag,evt in events.items():
+    intake=tag[0]=='I'
+    trace=curves[tag]
+    assert len(trace)==721 and trace[0]==trace[-1]==[0]*4
+    limits=(348,582) if intake else (137,364)
+    assert max(abs(a-b) for a,b in zip(limits,evt['check_deg']))<.14
+    assert evt['cold_deg'][0]<limits[0]<evt['peak_deg']<limits[1]<evt['cold_deg'][1]
+    assert 0<evt['max_contact_offset_mm']<11.6 and evt['min_curvature_radius_mm']>3
+    assert abs(max(v[3] for v in trace)-evt['lift_mm'])<.002
+    assert 15<evt['rocker_deg']<16.3 and evt['spring_height_mm']>29
+    assert 6.48<evt['gap_mm']<7.42
+for tag,row in contacts.items():
+    # Check the actual slider grid against the independent continuous
+    # evaluation, including cylinder phase, the wrap and both lash ramps.
+    _,phase,number=cycle_math['order'][tag[1:]]
+    assert row['cylinder']==number
+    trace=curves[tag[:2]]
+    for deg in range(720):
+        i=(deg-phase)%720
+        exact=cycle_math['lift'](tag,deg+.5)
+        interp=[(a+b)/2 for a,b in zip(trace[i],trace[i+1])]
+        for a,b,tol in zip(exact,interp,(.0003,.00002,.000001,.004)):
+            assert abs(a-b)<tol,(tag,deg,a,b)
+    mirror=contacts[tag[:2]+('L' if tag[-1]=='R' else 'R')]
+    assert abs(row['rocker_spring_mm']-mirror['rocker_spring_mm'])<.001
+    assert abs(events[tag[:2]]['gap_mm']-row['piston_valve_mm'])<.001
+    assert row['cold_lash_mm']==(.15 if tag[0]=='I' else .20)
+    assert row['retainer_guide_mm']>9 and row['tube_rod_mm']>.5 and row['rocker_spring_mm']>6
+    for step in ('opening','maximum','closing'):
+        m=row[step]
+        assert max(m['adjuster_mm'],m['cam_face_mm'],m['adjuster_overlap_mm3'],m['cam_overlap_mm3'])<.001
+        assert abs(m['cup_ball_mm']-.13)<.001 and abs(m['tappet_ball_mm']-.13)<.001
+    hit=cover_hits[tag]
+    assert hit['cylinder']==row['cylinder'] and hit['peak_overlap_mm3']>14
+    lo,hi=hit['first_contact_deg']
+    assert 0<hi-lo<.04 and hi<events[tag[:2]]['peak_deg']
+fit=read(ga_folder/'cycle-fit.json')
+assert len(fit['overlap'])==370 and max(fit['overlap'].values())<.001
+for tag in ('IAL','IBL','EAL','EBL'):
+    clashes={k:v for k,v in fit[tag].items() if v>.001}
+    assert len(clashes)==1 and abs(clashes['GAPathLever'+tag+' GACoverL']-cover_hits[tag]['peak_overlap_mm3'])<.001
 breather=read(ga_folder/'breather-check.json')
 revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))
 assert len(revised)==192 and not set(breather['replaced']).intersection(revised)

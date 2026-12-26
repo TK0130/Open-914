@@ -103,6 +103,9 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='cyclecam':
+        for k,file in [('cycleKeys','keys'),('cycleTraces','traces'),('cycleCover','cover')]:
+            script+='const '+k+'='+compact(json.loads((here/('cycle-'+file+'.json')).read_text()))+';\n'
     if title=='bankcooling':
         offsets=json.loads((here/'bank-service-offsets.json').read_text())
         script+='const serviceOffsets='+compact(offsets)+';\n'
@@ -217,6 +220,7 @@ if __name__=='__main__':
     publish('bankintake')
     publish('bankexhaust')
     publish('bankcylinders')
+    publish('cyclecam')
     publish('bankcooling')
     publish('bankrods')
     publish('bankleads')

@@ -67,7 +67,7 @@ def publish(title):
             dx=(low[0]+span[0]/2+37.5)*1.3
             if k.startswith('CoolSeal'):dx=125
             offset=[dx,0,40 if 'Foam' in k else 0]
-        number='' if row in ('P104-09','P104-47','S24','S25','S26') else catalog[row]
+        number='' if k=='AuxGAStand' or row in ('P104-09','P104-47','S24','S25','S26') else catalog[row]
         rows.append(dict(key=k,name=name,row=row,number=number,color=col,offset=offset,
                          group=group,base=False,scan=False,category='image reference CAD',evidence='cad/ga/README.md',
                          size=span.round(1).tolist(),lo=low.tolist(),span=span.tolist(),faces=len(f),count=len(v),wide=wide))
@@ -127,6 +127,9 @@ def publish(title):
         check='hanger-check' if title=='hungexhaust' else 'pump-fitting-check'
         mapping=json.loads((here/(check+'.json')).read_text())['replacements']
         script+='const '+title+'Originals='+compact(list(mapping.values()))+';\n'
+    if title=='fuelloop':
+        report=json.loads((here/'loop-check.json').read_text())
+        script+='const fuelPose='+compact({k:report[k] for k in ['removed','regulator']})+';\n'
     if title=='induction':
         script+='const jetPose='+compact(json.loads((here/'intake-check.json').read_text())['poses'])+';\n'
     if title=='heatguides':
@@ -190,5 +193,8 @@ if __name__=='__main__':
     publish('heaterflow')
     publish('induction')
     publish('throttle')
+    publish('fuelloop')
+    publish('airbox')
+    publish('aircontrols')
     publish('hingetrace')
     publish('boge')

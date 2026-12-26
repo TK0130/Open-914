@@ -2,7 +2,7 @@
 from common import *
 import numpy as np
 
-def save_study(title,tol=.018,check=None):
+def save_study(title,tol=.018,check=None,angles=None):
     doc=App.newDocument(title)
     meta={}
     for k,(q,row) in parts.items():
@@ -13,7 +13,7 @@ def save_study(title,tol=.018,check=None):
                               EvidencePath='cad/ga/README.md').items():
             o.addProperty('App::PropertyString',key,'Open914')
             setattr(o,key,value)
-        mesh=MeshPart.meshFromShape(Shape=q,LinearDeflection=tol,AngularDeflection=.12,Relative=False)
+        mesh=MeshPart.meshFromShape(Shape=q,LinearDeflection=tol,AngularDeflection=(angles or {}).get(k,.12),Relative=False)
         assert mesh.isSolid(),k
         v,f=mesh.Topology
         np.savez(stage/(k+'.npz'),v=np.asarray(v),f=np.array(f,dtype=np.int32))

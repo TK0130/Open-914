@@ -1,0 +1,189 @@
+{
+  "AuxGADistributor": [
+    "Distributor with bypass and valve seat",
+    "P126-19",
+    "#424748",
+    [
+      0.0,
+      0.0,
+      90.0
+    ],
+    "GA cold start"
+  ],
+  "AuxGAValve": [
+    "Cold start valve and flange",
+    "P124-23",
+    "#a2a9aa",
+    [
+      48.0,
+      0.0,
+      0.0
+    ],
+    "GA cold start"
+  ],
+  "AuxGAPlug": [
+    "Cold start valve connector",
+    "P124-23",
+    "#405774",
+    [
+      71.0,
+      0.0,
+      0.0
+    ],
+    "GA cold start"
+  ],
+  "GasStart": [
+    "17 inch cold start feed",
+    "P124-50",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      97.0
+    ],
+    "GA cold start"
+  ],
+  "AuxGACup": [
+    "Heater cup and twin mounting ears",
+    "P123-48",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "GA idle bypass"
+  ],
+  "AuxGAUpper": [
+    "Auxiliary air valve head",
+    "P123-48",
+    "#b0aea3",
+    [
+      0.0,
+      0.0,
+      23.0
+    ],
+    "GA idle bypass"
+  ],
+  "AuxGASlide": [
+    "Slotted rotary shutter and shaft",
+    "P123-48",
+    "#c5ac75",
+    [
+      0.0,
+      0.0,
+      41.0
+    ],
+    "GA idle bypass"
+  ],
+  "AuxGABend": [
+    "Auxiliary air inlet elbow",
+    "P123-48",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "GA idle bypass"
+  ],
+  "AuxGAAirIn": [
+    "10 inch cleaner to auxiliary valve",
+    "P124-54",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      70.0
+    ],
+    "GA idle bypass"
+  ],
+  "AuxGAAirOut": [
+    "12 inch auxiliary valve to plenum",
+    "P124-54",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      70.0
+    ],
+    "GA idle bypass"
+  ],
+  "AuxGAPin": [
+    "Accelerator cable trunnion",
+    "P121-30",
+    "#c5ac75",
+    [
+      32.0,
+      0.0,
+      0.0
+    ],
+    "GA throttle linkage"
+  ],
+  "AuxGAStand": [
+    "Throttle cable support study",
+    "P281-39",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      41.0
+    ],
+    "GA throttle linkage"
+  ],
+  "AuxGAWire": [
+    "Accelerator wire at lever",
+    "P281-39",
+    "#666b6c",
+    [
+      0.0,
+      34.0,
+      0.0
+    ],
+    "GA throttle linkage"
+  ],
+  "AuxGAStop": [
+    "Adjuster and cable stop",
+    "P281-39",
+    "#c5ac75",
+    [
+      0.0,
+      59.0,
+      0.0
+    ],
+    "GA throttle linkage"
+  ],
+  "AuxGASpring": [
+    "102 mm return spring winding",
+    "P121-17",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "GA throttle linkage"
+  ],
+  "AuxGAHookF": [
+    "Return spring hook F",
+    "P121-17",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "GA throttle linkage"
+  ],
+  "AuxGAHookA": [
+    "Return spring hook A",
+    "P121-17",
+    "#b9a16c",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "GA throttle linkage"
+  ]
+}

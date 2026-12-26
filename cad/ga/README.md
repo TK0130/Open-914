@@ -141,6 +141,51 @@ The [reopened solids](dash-glass.json) show 0.16 mm to U04, 0.22 mm to the pad, 
 
 After rebuilding the master, run `dash_seal.py` followed by `dash_seal_check.py` with the FreeCAD Python interpreter from the repository root under `cad/ga/`. Run `python cad/ga/cooler_web.py` after all the browser studies are built.
 
+## GA fuel loop
+
+[Fuel path](https://tk0130.github.io/Open-914/#fuelpath) · [Intake and fuel](https://tk0130.github.io/Open-914/#loopfit) · [Explode the new parts](https://tk0130.github.io/Open-914/#fuelloop) · [82-part FreeCAD comparison](LoopFit.FCStd) · [FreeCAD parts](FuelLoop.FCStd) · [STEP](FuelLoop.step)
+
+The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_1973-74.jpg) shows the pump feeding the right distributor, a front crossover, a separate feed for the cold-start valve and a regulator after the left distributor. The [Porsche parts list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153) gives 210 mm and 820 mm for the two engine connections. The [generator](fuel_loop.py) retains the shelf holes, lower pipe and pump-end connection. Only the upper pressure pipe and its clip move to meet the short supply hose. The clip centre moves from (1391, 351, 387) to (1550, 375, 387) mm in vehicle coordinates.
+
+| Feature | Basis | CAD choice |
+|---|---|---|
+| Injector drops | Four 3 inch legs and 90° elbows on the diagram | Four 76.2 mm swept elbows. The rail drop pitch follows the 80 mm modeled port spacing. The earlier 124 mm bench pitch was provisional. |
+| Crossover | 34 inches | 863.6 mm along tangent arcs and straight sections |
+| Short regulator feed | 4 to 6 inches | 140.93 mm from the left distributor |
+| Cold start | 17 inches | 431.8 mm on the left rail takeoff. The earlier pressure-test plug remains on the bench only. |
+| Fuel tube section | [PET 117-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124) | 7 × 2.5 mm hose with local socket relief over the rolled ends |
+
+[Hose lengths](fuel-lengths.json) include engagement. The [loop check](loop-check.json) records 28 local and 27 external candidate pairs with zero reported solid overlap. The 820 mm return now clears the left runner by 41.15 mm, the left aft sleeve by 64.15 mm and the distributor by 80.08 mm in this comparison. [LoopFit](LoopFit.FCStd) retains the previous air distributor for that comparison. [BreathingFit](BreathingFit.FCStd) includes the revised ports and cold-start connection.
+
+**Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
+
+## GA air cleaner and controls
+
+[Complete intake](https://tk0130.github.io/Open-914/#breathing) · [Air cleaner](https://tk0130.github.io/Open-914/#airbox) · [Idle bypass](https://tk0130.github.io/Open-914/#idleair) · [Cold start](https://tk0130.github.io/Open-914/#coldstart) · [Linkage](https://tk0130.github.io/Open-914/#linkage) · [109-part comparison](BreathingFit.FCStd) · [Installed study](InductionDrive.FCStd)
+
+The [air cleaner](AirBox.step) uses the [GA listing through 016000](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=115), [housing photos from three directions](https://www.ebay.com/itm/115535436529) and the [216 × 215 × 46 mm MANN C 2290 replacement](https://www.autohausaz.com/pn/039129620A). The cover has a tapered neck, open return, formed ribs and three hose nipples. The removable cartridge uses a separate frame and 44 folded pleats. The lower tray, inlet, latches, metal thickness, filter folds and clamps are provisional. The [40 mm coupling](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116) registers the cover to the throttle.
+
+[Rain tray comparison](induction-fit-check.json) records the initial overlap at the cover and both aft clips. Turning the cleaner −10° about the vertical throttle axis clears the closed rain tray by 10.37 mm at the cover. This is a packaging trial. Confirm the orientation and support feet on a car with its rain tray fitted.
+
+The [control parts](AirControls.step) follow the [late 1974 vacuum diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Vac_2.0L_Late1974_A.jpg) and its [hose table](https://bowlsby.net/914/Classic/zTN_FI_Hose_Vac_2.0L_Late1974_B.jpg). The early layout differs. The [auxiliary valve section](https://members.rennlist.com/pbanders/AAR.jpg) and [operation notes](https://members.rennlist.com/pbanders/DJetParts.htm) inform the rolled heater cup, elbow, side port and slotted shutter. The 12 × 3.3 mm hoses run 254 and 304.8 mm along their centrelines. The [cold-start valve](https://www.fuelinjectionproducts.com/products/porsche-vw-cold-start-valve-bosch-0280170015-914-vw-type-3) is an external study with a trial mounting pad and nozzle opening. No solenoid, calibrated heater or bimetal mechanism is represented. Remaining vent, deceleration, ignition and manifold pressure lines are open work.
+
+The [102 mm return spring and pivot pin](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121) use the holes on the earlier throttle lever. Wire gauge, coil count, hooks, trunnion and adjuster are estimates. The hooks are separate solids with small gaps at the winding ends. The unnumbered cable support is indexed with the partial accelerator cable for review. Confirm the cable version, actual bracket and spring attachment before establishing pedal travel or preload.
+
+### Regeneration
+
+Start with FlowDrive, IntakeFit, Injection, PumpHardware and the staged meshes. Use the environments in the [master guide](../master/README.md). Run these with FreeCAD Python from the repository root.
+
+```text
+python cad/ga/fuel_loop.py
+python cad/ga/loop_check.py
+python cad/ga/air_box.py
+python cad/ga/air_controls.py
+python cad/ga/induction_fit.py
+python cad/ga/induction_assembly.py
+```
+
+Use the OCP environment for `python cad/fitments/exchange.py AirControls`. The [exchange audit](controls-exchange.json) retains the direct and independent mass comparisons. Repack the three browser studies with [cooler_web.py](cooler_web.py) and run the tracker, repository verifier and browser checks. The [1,084-part native assembly](InductionDrive.FCStd) replaces six earlier pipe, hose and clamp solids, reuses the two existing heads and adds 107 parts. The browser adds the body and other car references.
+
 ## Heater air path
 
 [Connections in place](https://tk0130.github.io/Open-914/#flowfit) · [Explode the heater parts](https://tk0130.github.io/Open-914/#heaterflow) · [22-part comparison](FlowFit.FCStd) · [983-part drivetrain](FlowDrive.FCStd) · [FreeCAD parts](HeaterFlow.FCStd) · [STEP](HeaterFlow.step)
@@ -167,7 +212,7 @@ The [fit audit](heater-flow-check.json) checks both ends of each duct and three 
 
 * [Intake model](Induction.FCStd) and [generator](induction.py). The three mounting holes and 80 mm port pitch follow the existing head model. The [gasket outline](https://914rubber.com/20-l-intake-manifold-gasket), [runner measurements](https://shoptalkforums.com/viewtopic.php?p=739483) and [replacement sleeve dimensions](https://www2.cip1.com/vwc-039-133-241-set/) inform the port lands, 39.7 mm outside diameter and 39.84 mm sleeve bore. Reported bores differ. The model uses 36 mm. The 61 mm bend radius, inclined injector pockets, plenum seam and retainer ear offsets need measurement.
 * [Throttle model](Throttle.FCStd) and [generator](throttle.py). A [2.0 comparison](https://shoptalkforums.com/viewtopic.php?t=143072) supports a flat mount and nominal 45 mm throttle. The [rebuild photographs and measurements](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/1036101-throttle-valve-housing-rebuild-replace.html) show a different 022 133 067 A unit. They inform the bell, switch, lever and spring proportions only. The trial uses a 44.9 mm disc and a 45.1 mm throat. The spindle and blade clear the housing in ten sampled positions from 0° to 90°. The external stops, return spring ends, idle circuit, switch internals and gasket thickness remain unverified.
-* [Fit results](intake-check.json). Each injector is moved as a seven-piece unit from the [fuel bench](InjectionFit.FCStd). All four inner seats bear on their pockets and all four retainers bear on their cushions. Both head gaskets clear the cylinder tins. There are **three remaining overlaps** with the existing 820 mm regulator hose, at the left runner, left aft sleeve and distributor. Keep the intake off the complete car until the regulator, hose and fuel distributors can be registered together. The bench rail pitch is provisional.
+* [Fit results](intake-check.json). Each injector is moved as a seven-piece unit from the [fuel bench](InjectionFit.FCStd). All four inner seats bear on their pockets and all four retainers bear on their cushions. Both head gaskets clear the cylinder tins. This earlier trial showed **three overlaps** with the original 820 mm regulator hose, at the left runner, left aft sleeve and distributor. The [revised fuel loop](#ga-fuel-loop) resolves those overlaps and uses separate distributor models. The bench rail pitch is provisional.
 
 ### Rebuild these studies
 
@@ -247,7 +292,7 @@ The [factory injection illustration](../../Stock%20parts/KAT570_USA_914_76_KATAL
 
 The study sweeps hollow tubes through tangent bends, opens the branch bores into the main passage and models the rolled mouths. The script tests for residual solids in the bores before export. All three candidate pairs have zero reported common volume. Run `cad/ga/fuel_rails.py` with FreeCAD Python before repacking the browser.
 
-**Bench study only.** The 124 mm trial pitch comes from the engine model. The actual injection takeoff pitch may differ. The 8 mm OD, 6 mm bore, 19 mm bend radius, end clocking, boss and seal dimensions are estimates. The bench separation does not represent engine connections. Measure both rails, injector axes and regulator position before routing hoses. No pressure or sealing performance is inferred.
+**Bench study only.** The 124 mm trial pitch comes from the engine model. The actual injection takeoff pitch may differ. The 8 mm OD, 6 mm bore, 19 mm bend radius, end clocking, boss and seal dimensions are estimates. The bench separation does not represent engine connections. Measure both rails, injector axes and regulator position before routing hoses. No pressure or sealing performance is inferred. See the [later installation study](#ga-fuel-loop) for revised rails.
 
 ## GA hanger and pump hardware
 

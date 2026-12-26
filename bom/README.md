@@ -4,21 +4,21 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,596 working lines** cover 2,526 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,838 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,841 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,828 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,831 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [0 · Tools & labels](0.jsonl) | 0 | 2 | 9 | 12 | 23 | **23** | 125 |
-| [1 · Engine](1.jsonl) | 99 | 108 | 40 | 509 | 756 | **596** | 1052 |
+| [1 · Engine](1.jsonl) | 99 | 108 | 40 | 509 | 756 | **587** | 1052 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | **145** | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **279** | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **138** | 114 |
 | [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **12** | 17 |
 | [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **157** | 137 |
-| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **161** | 209 |
+| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **160** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **705** | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **622** | 400 |
-| **Total** | **162** | **242** | **482** | **2710** | **3596** | **2838** | **3111** |
+| **Total** | **162** | **242** | **482** | **2710** | **3596** | **2828** | **3111** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -147,7 +147,12 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P111-47 | 021 119 769 A | [GAStatWheel. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P111-48 | 271 821 767 | [GAStatBolt. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
 | P111-50 | 021 119 955 | [GAStatSeal. GA air cooling study. Geometry and installation unverified.](../cad/ga/Cooling.step) | Study |
+| P115-44 | 039 129 607 A | [BoxCover, BoxPan, BoxBand1, BoxBand2, BoxClipFI, BoxClipFO, BoxClipAI, BoxClipAO. GA housing through GA 016000. Stamped cover profile from photos. Lower tray, clips, bands and inlet estimated. Trial 10 degree rotation.](../cad/ga/AirBox.step) | Study |
+| P115-60 | 039 129 620 A | [BoxSeal, BoxPaper. C 2290 replacement envelope 216 x 215 x 46 mm. Pleat count and frame section estimated.](../cad/ga/AirBox.step) | Study |
+| P116-43 | 039 129 691 | [BoxBoot. 40 mm throttle coupling. Shoulder and diameters provisional.](../cad/ga/AirBox.step) | Study |
 | P121-08 | 039 129 707 | [InFlangeL, InFlangeR. Three-stud gasket on the existing GA head. Outline and 5 mm section provisional.](../cad/ga/Induction.step) | Study |
+| P121-17 | 039 129 881 A | [AuxGASpring, AuxGAHookF, AuxGAHookA. 102 mm catalog spring. Wire section, hook form, pitch, eye spacing and load unverified.](../cad/ga/AirControls.step) | Study |
+| P121-30 | 111 129 921 | [AuxGAPin. Lever trunnion. Check bore and attachment.](../cad/ga/AirControls.step) | Study |
 | P121-42 | PCG 133 030 A | [DRegCup, DRegCap, DRegTail, DRegInlet, DRegAdjust, DRegLock. Pressure regulator, external pressing, ports and adjuster. Proportioned from a DS 11194 replacement. No pressure calibration.](../cad/ga/Injection.step) | Study |
 | P122-12 | 039 133 073 | [TBSeal. Trial base gasket. Confirm outline and thickness on a GA part.](../cad/ga/Throttle.step) | Study |
 | P122-29 | 039 133 201 B | [InRunnerL, InRunnerR. GA paired runners. Nominal 39.7 mm OD and trial 36 mm bore. Check the port pitch, bend and injector angles.](../cad/ga/Induction.step) | Study |
@@ -159,12 +164,16 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P122-51 | 900 076 010 02 | [InNutAL, InNutFL, InNutFR, InNutAR. M6 injector nuts. Smooth bore, threads omitted.](../cad/ga/Induction.step) | Study |
 | P122-58 | 311 133 307 | [DRegNut. Axial stem retaining nut. Thread and wrench size are estimates.](../cad/ga/Injection.step) | Study |
 | P122-60 | 311 133 309 | [DRegInsulator. Insulator under the regulator. Profile and thickness need a sample.](../cad/ga/Injection.step) | Study |
-| P122-62 | 022 133 315 B | [DJetRailL. Left distributor with test port, two injector branches and raised end. Bench study only. Pitch, bend and bore dimensions provisional.](../cad/ga/FuelRails.step) | Study |
+| P122-62 | 022 133 315 B | [DJetRailL. Left distributor with test port, two injector branches and raised end. Bench study only. Pitch, bend and bore dimensions provisional. See cad/ga/FuelLoop.step for GasRailL. Revised pose in InductionDrive.FCStd. Check on car.](../cad/ga/FuelRails.step) | Study |
 | P123-01 | N 090 196 1 | [DJetPlug and DJetSeal. M4 x 8 test port plug and separate sealing ring. Thread envelope only. Ring dimensions unverified.](../cad/ga/FuelRails.step) | Study |
-| P123-05 | 022 133 321 B | [DJetRailR. Right two-branch distributor without a pressure port. Bench study only. Pitch, bend and bore dimensions provisional.](../cad/ga/FuelRails.step) | Study |
+| P123-05 | 022 133 321 B | [DJetRailR. Right two-branch distributor without a pressure port. Bench study only. Pitch, bend and bore dimensions provisional. See cad/ga/FuelLoop.step for GasRailR. Revised pose in InductionDrive.FCStd. Check on car.](../cad/ga/FuelRails.step) | Study |
 | P123-16 | 039 906 031 | [JetCanLF, JetSocketLF, JetInletLF, JetPin1LF, JetPin2LF, JetCanLA, JetSocketLA, JetInletLA, JetPin1LA, JetPin2LA, JetCanRF, JetSocketRF, JetInletRF, JetPin1RF, JetPin2RF, JetCanRA, JetSocketRA, JetInletRA, JetPin1RA, JetPin2RA. Four GA green-top injectors. External case, connector, terminals and inlet share the injector number. No metering internals.](../cad/ga/Injection.step) | Study |
+| P123-48 | 022 906 045 | [AuxGACup, AuxGAUpper, AuxGASlide, AuxGABend. Auxiliary regulator from D-Jet sectional drawing. No thermal or electrical calibration.](../cad/ga/AirControls.step) | Study |
 | P124-16 | 039 906 111 A | [TBSwitch. GA throttle switch. External outline and socket only.](../cad/ga/Throttle.step) | Study |
-| P126-19 | 039 133 055 D | [InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. Regulator hose conflict. Verify engine number.](../cad/ga/Induction.step) | Study |
+| P124-23 | PCG 906 171 B | [AuxGAValve, AuxGAPlug. External cold start valve, estimated flange, plug and nozzle. No metering internals.](../cad/ga/AirControls.step) | Study |
+| P124-50 | N 020 281 1 | [GasElbowLF, GasElbowLA, GasElbowRF, GasElbowRA, GasBridge, GasToReg. 7 x 2.5 fuel hose. Four 76.2 mm injector elbows, 863.6 mm crossover, estimated regulator connection and separate cold-start feed. See cad/ga/AirControls.step for GasStart. Revised pose in InductionDrive.FCStd. Check on car.](../cad/ga/FuelLoop.step) | Study |
+| P124-54 | N 020 290 1 | [AuxGAAirIn, AuxGAAirOut. Late 1974 trial. 12 x 3.3 hoses at 254 and 304.8 mm including engagement.](../cad/ga/AirControls.step) | Study |
+| P126-19 | 039 133 055 D | [InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car.](../cad/ga/Induction.step) | Study |
 | P126-38 | 039 133 062 B | [TBHousing, TBScrewL, TBScrewR, TBDisc, TBSpindle, TBLever, TBCoil. GA 006766 to 016000 throttle assembly. Nominal 45 mm butterfly. Components share the assembly number. Verify casting and engine number.](../cad/ga/Throttle.step) | Study |
 | P132-02 | 039 199 221 | [MountBracketL. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketL. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
 | P132-04 | 039 199 222 | [MountBracketR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketR. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
@@ -222,12 +231,12 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P152-61 | 022 133 525 A | [FuelRearTee. Image reference CAD. Return tee with open ends for future engine and return pipes.](../cad/ga/GAExhaust.step) | Study |
 | P153-06 |  | [FuelRearBypass. Image reference CAD. PET hose cut length in the installed trial. Verify connections.](../cad/ga/GAExhaust.step) | Study |
 | P153-13 | 311 906 091 D | [PumpCan, PumpPortS, PumpPortD, PumpPortR, PumpHead, PumpPlug. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation.](../cad/ga/EngineServices.step) | Study |
-| P153-19 |  | [RoutePressure. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints.](../cad/ga/RearConnections.step) | Study |
-| P153-31 |  | [RouteRail. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 210 mm.](../cad/ga/RearConnections.step) | Study |
+| P153-19 |  | [RoutePressure. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. See cad/ga/FuelLoop.step for GasPressure. Revised pose in InductionDrive.FCStd. Check on car.](../cad/ga/RearConnections.step) | Study |
+| P153-31 |  | [RouteRail. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 210 mm. See cad/ga/FuelLoop.step for GasDelivery. Revised pose in InductionDrive.FCStd. Check on car.](../cad/ga/RearConnections.step) | Study |
 | P153-35 | 914 356 528 01 | [RouteReturn. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints.](../cad/ga/RearConnections.step) | Study |
-| P153-43 |  | [RouteRegulator. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 820 mm.](../cad/ga/RearConnections.step) | Study |
+| P153-43 |  | [RouteRegulator. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 820 mm. See cad/ga/FuelLoop.step for GasReturn. Revised pose in InductionDrive.FCStd. Check on car.](../cad/ga/RearConnections.step) | Study |
 | P153-46 |  | [RouteBootPressure, RouteBootReturn. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints.](../cad/ga/RearConnections.step) | Study |
-| P153-53 | 999 512 055 02 | [ClipDBand, ClipDScrew, ClipDPlate, ClipRBand, ClipRScrew, ClipRPlate, ClipRailBand, ClipRailScrew, ClipRailPlate, ClipRegBand, ClipRegScrew, ClipRegPlate. Image reference CAD. Four S12/9 clips with slotted screws and plates. Fitting locations provisional.](../cad/ga/PumpHardware.step) | Study |
+| P153-53 | 999 512 055 02 | [ClipDBand, ClipDScrew, ClipDPlate, ClipRBand, ClipRScrew, ClipRPlate, ClipRailBand, ClipRailScrew, ClipRailPlate, ClipRegBand, ClipRegScrew, ClipRegPlate. Image reference CAD. Four S12/9 clips with slotted screws and plates. Fitting locations provisional. See cad/ga/FuelLoop.step for GasBand, GasPlate, GasScrew. Revised pose in InductionDrive.FCStd. Check on car.](../cad/ga/PumpHardware.step) | Study |
 | P153-61 | 914 356 201 00 | [SleeveReturn. Photo-based rear firewall sleeve for 8 mm return. GA trial only. Verify hole, barrel, flange and application.](../cad/ga/FrontCircuits.step) | Study |
 | P153-62 | 914 356 202 00 | [SleeveFeed. Photo-based rear firewall sleeve for 10 mm feed. GA trial only. Verify hole, barrel, flange and application.](../cad/ga/FrontCircuits.step) | Study |
 | P154-32 |  | [PumpBand1, PumpBand2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation.](../cad/ga/EngineServices.step) | Study |
@@ -462,6 +471,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P279-30 | 311 129 777 | [HeatPinL, HeatPinR. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length.](../cad/ga/EngineServices.step) | Study |
 | P281-05 | 901 423 010 01 | [GasPedal / GasFoot / GasPin. Accelerator with longitudinal tread and hinge eye. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P281-32 | 914 423 227 01 | [ThrottleLink. Accelerator push rod. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P281-39 | 914 423 067 00 | [AuxGAStand, AuxGAWire, AuxGAStop. GA throttle end only. The trial support has no confirmed part number and is indexed here for context. Pedal run, sheath and adjustment travel outstanding.](../cad/ga/AirControls.step) | Study |
 | P282-24 | 911 423 065 02 | [PedalCradle. Bent bearing bracket with two bored webs. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P282-53 | 911 423 341 01 | [CradleBush1 / CradleBush2. Outer cross-shaft bushing 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P282-54 | 901 423 320 01 | [PedalShaft. Clutch cross shaft. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |

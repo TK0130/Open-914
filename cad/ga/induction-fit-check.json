@@ -1,0 +1,79 @@
+{
+  "clock_deg": -10,
+  "tray": {
+    "BoxCover": {
+      "straight_mm3": 3844.4892,
+      "clearance_mm": 10.3679
+    },
+    "BoxClipAI": {
+      "straight_mm3": 40.76862,
+      "clearance_mm": 11.3023
+    },
+    "BoxClipAO": {
+      "straight_mm3": 40.76862,
+      "clearance_mm": 31.8549
+    },
+    "BoxPan": {
+      "straight_mm3": 0,
+      "clearance_mm": 14.3588
+    }
+  },
+  "contact_mm2": {
+    "BoxSeal BoxPan": 1932.609,
+    "BoxSeal BoxCover": 6847.8999,
+    "AuxGAValve AuxGADistributor": 1040.4409,
+    "AuxGAStand TBHousing": 133.8082
+  },
+  "local_mm3": {
+    "AuxGADistributor InBootAL": 0,
+    "AuxGADistributor InBootFL": 0,
+    "AuxGADistributor InBootFR": 0,
+    "AuxGADistributor InBootAR": 0,
+    "AuxGADistributor TBSeal": 0,
+    "AuxGADistributor GasBridge": 0,
+    "AuxGADistributor GasReturn": 0,
+    "AuxGAValve GasReturn": 0,
+    "GasStart InRunnerL": 0,
+    "GasStart InBootAL": 0,
+    "GasStart TBSeal": 0,
+    "GasStart TBHousing": 0,
+    "GasStart GasRailL": 0,
+    "GasStart GasElbowLA": 0,
+    "GasStart GasToReg": 0,
+    "GasStart GasReturn": 0,
+    "GasStart DRegCup": 0,
+    "GasStart DRegCap": 0,
+    "AuxGACup GasReturn": 0,
+    "AuxGACup BoxSeal": 0,
+    "AuxGACup BoxPan": 0,
+    "AuxGAUpper BoxCover": 0,
+    "AuxGAUpper BoxSeal": 0,
+    "AuxGAUpper BoxPan": 0,
+    "AuxGASlide BoxCover": 0,
+    "AuxGABend BoxCover": 0,
+    "AuxGAAirIn BoxCover": 0,
+    "AuxGAAirOut GasBridge": 0,
+    "AuxGAAirOut GasReturn": 0,
+    "AuxGAAirOut BoxCover": 0,
+    "AuxGAPin TBLever": 0,
+    "AuxGAPin GasReturn": 0,
+    "AuxGAStand TBHousing": 0,
+    "AuxGAStand GasReturn": 0,
+    "AuxGAWire GasReturn": 0,
+    "AuxGAStop GasReturn": 0,
+    "AuxGAHookF TBLever": 0,
+    "BoxPan GasToReg": 0,
+    "BoxPan GasReturn": 0,
+    "BoxBoot TBHousing": 0,
+    "BoxBand1 TBHousing": 0
+  },
+  "external_mm3": {
+    "BoxCover B19": 0,
+    "BoxPan AuxHose": 0,
+    "BoxPan B19": 0,
+    "BoxClipAI B19": 0,
+    "AuxGADistributor RegCaseL": 0,
+    "AuxGADistributor RegCaseR": 0,
+    "GasStart AuxHose": 0
+  }
+}

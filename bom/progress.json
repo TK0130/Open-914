@@ -3202,7 +3202,7 @@
   "P153-19": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "RoutePressure. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints."
+    "note": "RoutePressure. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. See cad/ga/FuelLoop.step for GasPressure. Revised pose in InductionDrive.FCStd. Check on car."
   },
   "P153-46": {
     "state": "Study",
@@ -3217,12 +3217,12 @@
   "P153-31": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "RouteRail. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 210 mm."
+    "note": "RouteRail. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 210 mm. See cad/ga/FuelLoop.step for GasDelivery. Revised pose in InductionDrive.FCStd. Check on car."
   },
   "P153-43": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "RouteRegulator. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 820 mm."
+    "note": "RouteRegulator. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 820 mm. See cad/ga/FuelLoop.step for GasReturn. Revised pose in InductionDrive.FCStd. Check on car."
   },
   "P169-56": {
     "state": "Study",
@@ -3267,7 +3267,7 @@
   "P153-53": {
     "state": "Study",
     "path": "cad/ga/PumpHardware.step",
-    "note": "ClipDBand, ClipDScrew, ClipDPlate, ClipRBand, ClipRScrew, ClipRPlate, ClipRailBand, ClipRailScrew, ClipRailPlate, ClipRegBand, ClipRegScrew, ClipRegPlate. Image reference CAD. Four S12/9 clips with slotted screws and plates. Fitting locations provisional."
+    "note": "ClipDBand, ClipDScrew, ClipDPlate, ClipRBand, ClipRScrew, ClipRPlate, ClipRailBand, ClipRailScrew, ClipRailPlate, ClipRegBand, ClipRegScrew, ClipRegPlate. Image reference CAD. Four S12/9 clips with slotted screws and plates. Fitting locations provisional. See cad/ga/FuelLoop.step for GasBand, GasPlate, GasScrew. Revised pose in InductionDrive.FCStd. Check on car."
   },
   "P154-33": {
     "state": "Study",
@@ -3297,7 +3297,7 @@
   "P122-62": {
     "state": "Study",
     "path": "cad/ga/FuelRails.step",
-    "note": "DJetRailL. Left distributor with test port, two injector branches and raised end. Bench study only. Pitch, bend and bore dimensions provisional."
+    "note": "DJetRailL. Left distributor with test port, two injector branches and raised end. Bench study only. Pitch, bend and bore dimensions provisional. See cad/ga/FuelLoop.step for GasRailL. Revised pose in InductionDrive.FCStd. Check on car."
   },
   "P123-01": {
     "state": "Study",
@@ -3307,7 +3307,7 @@
   "P123-05": {
     "state": "Study",
     "path": "cad/ga/FuelRails.step",
-    "note": "DJetRailR. Right two-branch distributor without a pressure port. Bench study only. Pitch, bend and bore dimensions provisional."
+    "note": "DJetRailR. Right two-branch distributor without a pressure port. Bench study only. Pitch, bend and bore dimensions provisional. See cad/ga/FuelLoop.step for GasRailR. Revised pose in InductionDrive.FCStd. Check on car."
   },
   "P123-16": {
     "state": "Study",
@@ -3407,7 +3407,7 @@
   "P126-19": {
     "state": "Study",
     "path": "cad/ga/Induction.step",
-    "note": "InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. Regulator hose conflict. Verify engine number."
+    "note": "InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car."
   },
   "P122-12": {
     "state": "Study",
@@ -3423,5 +3423,55 @@
     "state": "Study",
     "path": "cad/ga/Throttle.step",
     "note": "TBSwitch. GA throttle switch. External outline and socket only."
+  },
+  "P124-50": {
+    "state": "Study",
+    "path": "cad/ga/FuelLoop.step",
+    "note": "GasElbowLF, GasElbowLA, GasElbowRF, GasElbowRA, GasBridge, GasToReg. 7 x 2.5 fuel hose. Four 76.2 mm injector elbows, 863.6 mm crossover, estimated regulator connection and separate cold-start feed. See cad/ga/AirControls.step for GasStart. Revised pose in InductionDrive.FCStd. Check on car."
+  },
+  "P115-44": {
+    "state": "Study",
+    "path": "cad/ga/AirBox.step",
+    "note": "BoxCover, BoxPan, BoxBand1, BoxBand2, BoxClipFI, BoxClipFO, BoxClipAI, BoxClipAO. GA housing through GA 016000. Stamped cover profile from photos. Lower tray, clips, bands and inlet estimated. Trial 10 degree rotation."
+  },
+  "P115-60": {
+    "state": "Study",
+    "path": "cad/ga/AirBox.step",
+    "note": "BoxSeal, BoxPaper. C 2290 replacement envelope 216 x 215 x 46 mm. Pleat count and frame section estimated."
+  },
+  "P116-43": {
+    "state": "Study",
+    "path": "cad/ga/AirBox.step",
+    "note": "BoxBoot. 40 mm throttle coupling. Shoulder and diameters provisional."
+  },
+  "P124-23": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGAValve, AuxGAPlug. External cold start valve, estimated flange, plug and nozzle. No metering internals."
+  },
+  "P123-48": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGACup, AuxGAUpper, AuxGASlide, AuxGABend. Auxiliary regulator from D-Jet sectional drawing. No thermal or electrical calibration."
+  },
+  "P124-54": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGAAirIn, AuxGAAirOut. Late 1974 trial. 12 x 3.3 hoses at 254 and 304.8 mm including engagement."
+  },
+  "P121-30": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGAPin. Lever trunnion. Check bore and attachment."
+  },
+  "P281-39": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGAStand, AuxGAWire, AuxGAStop. GA throttle end only. The trial support has no confirmed part number and is indexed here for context. Pedal run, sheath and adjustment travel outstanding."
+  },
+  "P121-17": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGASpring, AuxGAHookF, AuxGAHookA. 102 mm catalog spring. Wire section, hook form, pitch, eye spacing and load unverified."
   }
 }

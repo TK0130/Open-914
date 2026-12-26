@@ -46,6 +46,9 @@ viewer/heatguides.js binary
 viewer/heaterflow.js binary
 viewer/induction.js binary
 viewer/throttle.js binary
+viewer/fuelloop.js binary
+viewer/airbox.js binary
+viewer/aircontrols.js binary
 viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary

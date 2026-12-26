@@ -1,0 +1,41 @@
+{
+  "AirControls-AuxGADistributor": {
+    "faces": 133,
+    "edges": [
+      346,
+      346
+    ],
+    "boundary_mm": 4.2652866676037137e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.42547870471025817,
+    "centroid_delta_mm": 7.530092104016033e-09,
+    "volume_mm3": 170962.46663882482,
+    "adaptive_delta_mm3": 3.613080480135977e-05
+  },
+  "AirControls-AuxGAPin": {
+    "faces": 16,
+    "edges": [
+      28,
+      28
+    ],
+    "boundary_mm": 3.5538560784468727e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.016617358202552168,
+    "centroid_delta_mm": 7.386646246102983e-09,
+    "volume_mm3": 606.1538678067747,
+    "adaptive_delta_mm3": 3.9197927890199935e-06
+  },
+  "AirControls-AuxGASpring": {
+    "faces": 9,
+    "edges": [
+      15,
+      15
+    ],
+    "boundary_mm": 8.373558479579648e-13,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.3210410543251783e-10,
+    "centroid_delta_mm": 1.2024037548731687e-11,
+    "volume_mm3": 1371.3757113419701,
+    "adaptive_delta_mm3": 8.633378456579521e-10
+  }
+}

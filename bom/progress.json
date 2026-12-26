@@ -3407,7 +3407,7 @@
   "P126-19": {
     "state": "Study",
     "path": "cad/ga/Induction.step",
-    "note": "InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car."
+    "note": "InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/VacuumLines.step for VacPlenum. Alternate late 1974 vacuum routing. Verify hose stock and port locations."
   },
   "P122-12": {
     "state": "Study",
@@ -3417,7 +3417,7 @@
   "P126-38": {
     "state": "Study",
     "path": "cad/ga/Throttle.step",
-    "note": "TBHousing, TBScrewL, TBScrewR, TBDisc, TBSpindle, TBLever, TBCoil. GA 006766 to 016000 throttle assembly. Nominal 45 mm butterfly. Components share the assembly number. Verify casting and engine number."
+    "note": "TBHousing, TBScrewL, TBScrewR, TBDisc, TBSpindle, TBLever, TBCoil. GA 006766 to 016000 throttle assembly. Nominal 45 mm butterfly. Components share the assembly number. Verify casting and engine number. See cad/ga/VacuumLines.step for VacNeck. Alternate late 1974 vacuum routing. Verify hose stock and port locations."
   },
   "P124-16": {
     "state": "Study",
@@ -3473,5 +3473,110 @@
     "state": "Study",
     "path": "cad/ga/AirControls.step",
     "note": "AuxGASpring, AuxGAHookF, AuxGAHookA. 102 mm catalog spring. Wire section, hook form, pitch, eye spacing and load unverified."
+  },
+  "P394-60": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistBody, DistShaft, DistPlate, DistCam, DistRotor, DistStrip. GA 039 905 205 A. Housing, dog, shaft and rotor share the parent reference. Stem intersects the current RH tin. Verify drive axis and timing."
+  },
+  "P395-49": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistSeal. Trial sealing ring and groove. Verify cross section."
+  },
+  "P395-47": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistClamp. Split clamp with adjustment slot. Verify pivot location and angle."
+  },
+  "P396-34": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistTrigger, DistContact1, DistContact2, DistContact3. D-Jet sender outline and three contacts. Verify connector and cam clearance."
+  },
+  "P396-13": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistCell. Advance and retard ports on the dual unit. Check clocking and linkage. See cad/ga/VacuumLines.step for VacLine11. Alternate late 1974 vacuum routing. Verify hose stock and port locations."
+  },
+  "P396-19": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistCondenser. Trial condenser can and insulator. Verify the mounting tab and wire."
+  },
+  "P395-12": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistTower1, DistTower4, DistTower3, DistTower2, DistTower0, DistCap, DistBrush. Five towers on an estimated 65 mm cap. Check socket depth and rotor gap."
+  },
+  "P396-38": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistClipF, DistClipA. Formed cap clips. Check front clip against the fuel return."
+  },
+  "P394-05": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "SparkCan, SparkHead, SparkHT, SparkStud1, SparkNut1, SparkTab1, SparkStud15, SparkNut15, SparkTab15. GA 12 V coil study. Trial 55 mm can. Verify production range and bracket."
+  },
+  "P394-17": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "SparkBand. Split steel coil strap. Verify ear spacing and mounting face."
+  },
+  "P397-09": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTCap1, HTCap4, HTCap3, HTCap2, HTCap0. Distributor boot set. PET number blank. Verify the lip and cable grip."
+  },
+  "P397-02": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTPin1, HTPin4, HTPin3, HTPin2, HTPin0, HTEnd0. Six trial cable terminals. Confirm suppression type and crimp."
+  },
+  "P397-15": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTPlug1, HTPlug3. 62 mm connectors at cylinders 1 and 3. Verify plug axes and insertion."
+  },
+  "P397-12": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTSeal1, HTSeal4, HTSeal3, HTSeal2. Water caps at the cooling tin holes. Seat profiles await measurement."
+  },
+  "P396-59": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTCable1, HTCable4, HTCable3, HTCable2, HTCable0. Five leads in trial 7 mm stock. Do not use routed lengths to cut cable."
+  },
+  "P397-19": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTPlug4, HTPlug2. Unnumbered connector option shown at 2 and 4. Confirm length and application."
+  },
+  "P397-06": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTBoot0. Coil boot. Trial section on the high tension tower."
+  },
+  "P387-24": {
+    "state": "Study",
+    "path": "cad/ga/VacuumUnits.step",
+    "note": "MapBody, MapSocket, MapPin1, MapPin2, MapPin3, MapPin4, MapBobbin, MapWinding1, MapWinding2, MapCore, MapCell1, MapCell2, MapCover, MapPlate, MapDiaphragm, MapStop, MapRivet1, MapRivet2, MapRivet3, MapRivet4. Bosch 043 sensor. Internal assembly based on published cutaway. Mount location provisional."
+  },
+  "P127-08": {
+    "state": "Study",
+    "path": "cad/ga/VacuumUnits.step",
+    "note": "OverInlet, OverEnd, OverSeat, OverGuide, OverMembrane, OverPerch, OverSpring, OverWasher, OverCan, OverStem, OverLock. Three-port GA overrun valve. Spring, adjuster, diaphragm and poppet are illustrative. See cad/ga/VacuumLines.step for VacLine13, VacLine14, VacLine15. Alternate late 1974 vacuum routing. Verify hose stock and port locations."
+  },
+  "P127-21": {
+    "state": "Study",
+    "path": "cad/ga/VacuumLines.step",
+    "note": "VacLine10. 3.5 mm advance vent. Open end follows the late 1974 chart."
+  },
+  "P117-04": {
+    "state": "Study",
+    "path": "cad/ga/VacuumLines.step",
+    "note": "VacLine12. 7 x 2.5 mm hose stock reference for the 24 inch sensor line. Verify stock and application."
   }
 }

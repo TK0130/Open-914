@@ -1,0 +1,277 @@
+{
+  "HTCap1": [
+    "Tower boot to 1",
+    "P397-09",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      45.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTPin1": [
+    "Cable terminal to 1",
+    "P397-02",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      29.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTPlug1": [
+    "Plug connector 1",
+    "P397-15",
+    "#443534",
+    [
+      -0.0,
+      -58.0,
+      -0.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTSeal1": [
+    "Cooling cover water cap 1",
+    "P397-12",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTCable1": [
+    "HT lead 1",
+    "P396-59",
+    "#292d31",
+    [
+      0.0,
+      0.0,
+      95.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTCap4": [
+    "Tower boot to 4",
+    "P397-09",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      45.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTPin4": [
+    "Cable terminal to 4",
+    "P397-02",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      29.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTPlug4": [
+    "Plug connector 4",
+    "P397-19",
+    "#443534",
+    [
+      0.0,
+      58.0,
+      0.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTSeal4": [
+    "Cooling cover water cap 4",
+    "P397-12",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTCable4": [
+    "HT lead 4",
+    "P396-59",
+    "#292d31",
+    [
+      0.0,
+      0.0,
+      152.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTCap3": [
+    "Tower boot to 3",
+    "P397-09",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      45.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTPin3": [
+    "Cable terminal to 3",
+    "P397-02",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      29.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTPlug3": [
+    "Plug connector 3",
+    "P397-15",
+    "#443534",
+    [
+      0.0,
+      58.0,
+      0.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTSeal3": [
+    "Cooling cover water cap 3",
+    "P397-12",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTCable3": [
+    "HT lead 3",
+    "P396-59",
+    "#292d31",
+    [
+      0.0,
+      0.0,
+      133.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTCap2": [
+    "Tower boot to 2",
+    "P397-09",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      45.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTPin2": [
+    "Cable terminal to 2",
+    "P397-02",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      29.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTPlug2": [
+    "Plug connector 2",
+    "P397-19",
+    "#443534",
+    [
+      -0.0,
+      -58.0,
+      -0.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTSeal2": [
+    "Cooling cover water cap 2",
+    "P397-12",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      34.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTCable2": [
+    "HT lead 2",
+    "P396-59",
+    "#292d31",
+    [
+      0.0,
+      0.0,
+      114.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTCap0": [
+    "Tower boot to coil",
+    "P397-09",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      45.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTPin0": [
+    "Cable terminal to coil",
+    "P397-02",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      29.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTBoot0": [
+    "Coil tower boot",
+    "P397-06",
+    "#25282c",
+    [
+      0.0,
+      42.0,
+      0.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTEnd0": [
+    "Coil cable terminal",
+    "P397-02",
+    "#c49a5d",
+    [
+      0.0,
+      21.0,
+      0.0
+    ],
+    "GA ignition leads"
+  ],
+  "HTCable0": [
+    "HT lead coil",
+    "P396-59",
+    "#292d31",
+    [
+      0.0,
+      0.0,
+      76.0
+    ],
+    "GA ignition leads"
+  ]
+}

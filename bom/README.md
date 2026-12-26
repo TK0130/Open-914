@@ -4,12 +4,12 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,596 working lines** cover 2,526 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,828 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,831 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,807 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,813 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [0 · Tools & labels](0.jsonl) | 0 | 2 | 9 | 12 | 23 | **23** | 125 |
-| [1 · Engine](1.jsonl) | 99 | 108 | 40 | 509 | 756 | **587** | 1052 |
+| [1 · Engine](1.jsonl) | 99 | 108 | 40 | 509 | 756 | **584** | 1052 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | **145** | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **279** | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **138** | 114 |
@@ -17,8 +17,8 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **157** | 137 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **160** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **705** | 403 |
-| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **622** | 400 |
-| **Total** | **162** | **242** | **482** | **2710** | **3596** | **2828** | **3111** |
+| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **604** | 400 |
+| **Total** | **162** | **242** | **482** | **2710** | **3596** | **2807** | **3111** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -150,6 +150,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P115-44 | 039 129 607 A | [BoxCover, BoxPan, BoxBand1, BoxBand2, BoxClipFI, BoxClipFO, BoxClipAI, BoxClipAO. GA housing through GA 016000. Stamped cover profile from photos. Lower tray, clips, bands and inlet estimated. Trial 10 degree rotation.](../cad/ga/AirBox.step) | Study |
 | P115-60 | 039 129 620 A | [BoxSeal, BoxPaper. C 2290 replacement envelope 216 x 215 x 46 mm. Pleat count and frame section estimated.](../cad/ga/AirBox.step) | Study |
 | P116-43 | 039 129 691 | [BoxBoot. 40 mm throttle coupling. Shoulder and diameters provisional.](../cad/ga/AirBox.step) | Study |
+| P117-04 | N 020 281 1 | [VacLine12. 7 x 2.5 mm hose stock reference for the 24 inch sensor line. Verify stock and application.](../cad/ga/VacuumLines.step) | Study |
 | P121-08 | 039 129 707 | [InFlangeL, InFlangeR. Three-stud gasket on the existing GA head. Outline and 5 mm section provisional.](../cad/ga/Induction.step) | Study |
 | P121-17 | 039 129 881 A | [AuxGASpring, AuxGAHookF, AuxGAHookA. 102 mm catalog spring. Wire section, hook form, pitch, eye spacing and load unverified.](../cad/ga/AirControls.step) | Study |
 | P121-30 | 111 129 921 | [AuxGAPin. Lever trunnion. Check bore and attachment.](../cad/ga/AirControls.step) | Study |
@@ -173,8 +174,10 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P124-23 | PCG 906 171 B | [AuxGAValve, AuxGAPlug. External cold start valve, estimated flange, plug and nozzle. No metering internals.](../cad/ga/AirControls.step) | Study |
 | P124-50 | N 020 281 1 | [GasElbowLF, GasElbowLA, GasElbowRF, GasElbowRA, GasBridge, GasToReg. 7 x 2.5 fuel hose. Four 76.2 mm injector elbows, 863.6 mm crossover, estimated regulator connection and separate cold-start feed. See cad/ga/AirControls.step for GasStart. Revised pose in InductionDrive.FCStd. Check on car.](../cad/ga/FuelLoop.step) | Study |
 | P124-54 | N 020 290 1 | [AuxGAAirIn, AuxGAAirOut. Late 1974 trial. 12 x 3.3 hoses at 254 and 304.8 mm including engagement.](../cad/ga/AirControls.step) | Study |
-| P126-19 | 039 133 055 D | [InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car.](../cad/ga/Induction.step) | Study |
-| P126-38 | 039 133 062 B | [TBHousing, TBScrewL, TBScrewR, TBDisc, TBSpindle, TBLever, TBCoil. GA 006766 to 016000 throttle assembly. Nominal 45 mm butterfly. Components share the assembly number. Verify casting and engine number.](../cad/ga/Throttle.step) | Study |
+| P126-19 | 039 133 055 D | [InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/VacuumLines.step for VacPlenum. Alternate late 1974 vacuum routing. Verify hose stock and port locations.](../cad/ga/Induction.step) | Study |
+| P126-38 | 039 133 062 B | [TBHousing, TBScrewL, TBScrewR, TBDisc, TBSpindle, TBLever, TBCoil. GA 006766 to 016000 throttle assembly. Nominal 45 mm butterfly. Components share the assembly number. Verify casting and engine number. See cad/ga/VacuumLines.step for VacNeck. Alternate late 1974 vacuum routing. Verify hose stock and port locations.](../cad/ga/Throttle.step) | Study |
+| P127-08 | 039 133 551 | [OverInlet, OverEnd, OverSeat, OverGuide, OverMembrane, OverPerch, OverSpring, OverWasher, OverCan, OverStem, OverLock. Three-port GA overrun valve. Spring, adjuster, diaphragm and poppet are illustrative. See cad/ga/VacuumLines.step for VacLine13, VacLine14, VacLine15. Alternate late 1974 vacuum routing. Verify hose stock and port locations.](../cad/ga/VacuumUnits.step) | Study |
+| P127-21 | N 020 353 5 | [VacLine10. 3.5 mm advance vent. Open end follows the late 1974 chart.](../cad/ga/VacuumLines.step) | Study |
 | P132-02 | 039 199 221 | [MountBracketL. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketL. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
 | P132-04 | 039 199 222 | [MountBracketR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegBracketR. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
 | P132-06 | 039 199 231 | [MountRubberL / MountRubberR. Side-shift engine support. Image reference only. Case position and fit unresolved. RegRubberL / RegRubberR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. SupportLowerL, SupportCoreL, SupportUpperL, SupportLowerR, SupportCoreR, SupportUpperR. Updated detail in cad/ga/SupportDetails.step. Both support sets in cad/ga/PowerSupports.step. Image reference CAD.](../cad/ga/Carrier.step) | Study |
@@ -727,6 +730,24 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P379-06 | 914 572 045 11 | [DemistL. Windscreen demister outlet lip L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P379-07 | 914 572 046 11 | [DemistR. Windscreen demister outlet lip R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P379-14 | 914 572 039 11 | [OutletL / VanesL / OutletR / VanesR. End air nozzle housing L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
+| P387-24 | 039 906 051 | [MapBody, MapSocket, MapPin1, MapPin2, MapPin3, MapPin4, MapBobbin, MapWinding1, MapWinding2, MapCore, MapCell1, MapCell2, MapCover, MapPlate, MapDiaphragm, MapStop, MapRivet1, MapRivet2, MapRivet3, MapRivet4. Bosch 043 sensor. Internal assembly based on published cutaway. Mount location provisional.](../cad/ga/VacuumUnits.step) | Study |
+| P394-05 | 022 905 115 A | [SparkCan, SparkHead, SparkHT, SparkStud1, SparkNut1, SparkTab1, SparkStud15, SparkNut15, SparkTab15. GA 12 V coil study. Trial 55 mm can. Verify production range and bracket.](../cad/ga/Ignition.step) | Study |
+| P394-17 | 021 905 119 | [SparkBand. Split steel coil strap. Verify ear spacing and mounting face.](../cad/ga/Ignition.step) | Study |
+| P394-60 | 039 905 205 A | [DistBody, DistShaft, DistPlate, DistCam, DistRotor, DistStrip. GA 039 905 205 A. Housing, dog, shaft and rotor share the parent reference. Stem intersects the current RH tin. Verify drive axis and timing.](../cad/ga/Ignition.step) | Study |
+| P395-12 | 113 905 207 C | [DistTower1, DistTower4, DistTower3, DistTower2, DistTower0, DistCap, DistBrush. Five towers on an estimated 65 mm cap. Check socket depth and rotor gap.](../cad/ga/Ignition.step) | Study |
+| P395-47 | 021 905 250 | [DistClamp. Split clamp with adjustment slot. Verify pivot location and angle.](../cad/ga/Ignition.step) | Study |
+| P395-49 | 111 905 261 | [DistSeal. Trial sealing ring and groove. Verify cross section.](../cad/ga/Ignition.step) | Study |
+| P396-13 | 039 905 271 | [DistCell. Advance and retard ports on the dual unit. Check clocking and linkage. See cad/ga/VacuumLines.step for VacLine11. Alternate late 1974 vacuum routing. Verify hose stock and port locations.](../cad/ga/Ignition.step) | Study |
+| P396-19 | 311 905 295 C | [DistCondenser. Trial condenser can and insulator. Verify the mounting tab and wire.](../cad/ga/Ignition.step) | Study |
+| P396-34 | 311 905 301 | [DistTrigger, DistContact1, DistContact2, DistContact3. D-Jet sender outline and three contacts. Verify connector and cam clearance.](../cad/ga/Ignition.step) | Study |
+| P396-38 | 111 905 265 | [DistClipF, DistClipA. Formed cap clips. Check front clip against the fuel return.](../cad/ga/Ignition.step) | Study |
+| P396-59 | 900 612 001 00 | [HTCable1, HTCable4, HTCable3, HTCable2, HTCable0. Five leads in trial 7 mm stock. Do not use routed lengths to cut cable.](../cad/ga/PlugLeads.step) | Study |
+| P397-02 | 111 905 427 | [HTPin1, HTPin4, HTPin3, HTPin2, HTPin0, HTEnd0. Six trial cable terminals. Confirm suppression type and crimp.](../cad/ga/PlugLeads.step) | Study |
+| P397-06 | 311 905 429 A | [HTBoot0. Coil boot. Trial section on the high tension tower.](../cad/ga/PlugLeads.step) | Study |
+| P397-09 |  | [HTCap1, HTCap4, HTCap3, HTCap2, HTCap0. Distributor boot set. PET number blank. Verify the lip and cable grip.](../cad/ga/PlugLeads.step) | Study |
+| P397-12 | 311 905 443 | [HTSeal1, HTSeal4, HTSeal3, HTSeal2. Water caps at the cooling tin holes. Seat profiles await measurement.](../cad/ga/PlugLeads.step) | Study |
+| P397-15 | 113 035 255 A | [HTPlug1, HTPlug3. 62 mm connectors at cylinders 1 and 3. Verify plug axes and insertion.](../cad/ga/PlugLeads.step) | Study |
+| P397-19 |  | [HTPlug4, HTPlug2. Unnumbered connector option shown at 2 and 4. Confirm length and application.](../cad/ga/PlugLeads.step) | Study |
 | P416-35 | 914 613 414 15 | [LightNut / LightPull / LightInsert. Headlamps switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P416-52 | 411 953 245 A | [HazardNut / HazardPull / HazardInsert. Hazard switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P417-15 | 111 953 245 E | [AuxNut / AuxPull / AuxInsert. Auxiliary switch switch ferrule. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |

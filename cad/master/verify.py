@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -748,7 +748,7 @@ for title,count in study_counts.items():
     assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
     for a,blob in zip(objects,chunks):
         supplement=title in ('FrontBay','SpareFit') and a['row']=='S24'
-        assert a['number']==('' if supplement or a['key']=='AuxGAStand' or a['row']=='P104-47' else (kit_pet if title=='Boge' else study_pet)[a['row']]['number'])
+        assert a['number']==('' if supplement or a['key'] in ('AuxGAStand','VacLine11','VacLine13','VacLine14','VacLine15') or a['row']=='P104-47' else (kit_pet if title=='Boge' else study_pet)[a['row']]['number'])
         assert not a['base'] and a['category']=='image reference CAD'
         assert [a[k] for k in ('name','row','color','offset','group')]==detail[a['key']]
         if supplement:
@@ -759,7 +759,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -767,6 +767,23 @@ for title,count in study_counts.items():
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
     aux.update(detail)
+spark=read(ga_folder/'spark-check.json')
+spark_keys=set().union(*(read(ga_folder/(k+'.json')) for k in ('ignition','plugleads','vacuumunits','vacuumlines')))
+assert len(spark_keys)==97 and len(spark['context'])==11
+assert features(ga_folder/'SparkFit.FCStd')=={k:'Part::Feature' for k in spark_keys|set(spark['context'])}
+assert set(spark['replaced'])=={'TBHousing','AuxGADistributor'}
+assert max(spark['cross_mm3'].values())<.001
+assert spark['conflicts_mm3']=={k:v for k,v in spark['vehicle_mm3'].items() if v>.001}
+assert len(spark['vehicle_mm3'])==243
+assert set(spark['conflicts_mm3'])=={'DistBody GATinR','DistSeal GATinR','DistShaft GATinR','DistClipF GasReturn',
+                                      'HTPlug4 GAFlapGuide','HTSeal1 GATinL','HTSeal2 GATinL','HTSeal3 GATinR','HTSeal4 GATinR'}
+assert read(ga_folder/'vacuum-lengths.json')==dict(zip(map(str,range(10,16)),[203.2,609.6,609.6,533.4,431.8,457.2]))
+cables=read(ga_folder/'cable-lengths.json')
+assert set(cables)=={'coil','1','2','3','4'} and min(cables.values())>0
+vacuum=read(ga_folder/'vacuum-exchange.json')
+assert set(vacuum)=={'VacuumLines-VacNeck','VacuumLines-VacPlenum'}
+for row in vacuum.values():
+    assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
 flow=read(ga_folder/'heater-flow-check.json')
 assert len(flow['common_mm3'])==142 and max(flow['common_mm3'].values())<.001
 assert len(flow['travel'])==15 and min(min(p['clearance_mm'].values()) for p in flow['travel'])>6

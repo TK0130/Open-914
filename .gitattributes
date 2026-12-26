@@ -49,6 +49,10 @@ viewer/throttle.js binary
 viewer/fuelloop.js binary
 viewer/airbox.js binary
 viewer/aircontrols.js binary
+viewer/ignition.js binary
+viewer/plugleads.js binary
+viewer/vacuumunits.js binary
+viewer/vacuumlines.js binary
 viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary

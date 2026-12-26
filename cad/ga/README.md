@@ -159,6 +159,60 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA ignition and vacuum
+
+[Fit review](https://tk0130.github.io/Open-914/#sparkfit) · [Ignition](https://tk0130.github.io/Open-914/#ignition) · [Vacuum routing](https://tk0130.github.io/Open-914/#vacuum) · [108-part FreeCAD comparison](SparkFit.FCStd) · [Interference report](spark-check.json)
+
+[![Exploded GA ignition distributor, pressure sensor and deceleration valve](ignition-review.png)](https://tk0130.github.io/Open-914/#distributor)
+
+These **image reference CAD** studies cover the US 1974 GA 2.0 with D-Jetronic. The comparison overlays 97 new solids and 11 surrounding parts. Select a row below to inspect a smaller assembly. The complete car retains the previous induction geometry.
+
+| Inspect | FreeCAD | STEP | Scope |
+| --- | --- | --- | --- |
+| [Distributor](https://tk0130.github.io/Open-914/#distributor) and [coil](https://tk0130.github.io/Open-914/#igncoil) | [Ignition](Ignition.FCStd) | [33 solids](Ignition.step) | Drive dog, clamp, sender, vacuum cell, rotor, cap, coil and terminal hardware |
+| [High tension leads](https://tk0130.github.io/Open-914/#plugleads) | [PlugLeads](PlugLeads.FCStd) | [25 solids](PlugLeads.step) | Five cables, six terminal inserts and boots, four connectors and water caps |
+| [Pressure sensor](https://tk0130.github.io/Open-914/#mps) and [deceleration valve](https://tk0130.github.io/Open-914/#decel) | [VacuumUnits](VacuumUnits.FCStd) | [31 solids](VacuumUnits.step) | Section studies including the sensor cells and valve diaphragm |
+| [Vacuum lines](https://tk0130.github.io/Open-914/#vacuum) | [VacuumLines](VacuumLines.FCStd) | [8 solids](VacuumLines.step) | Six open-bore hoses and alternate intake castings with drilled ports |
+
+### Identification and scale
+
+* [PET 901-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=393) and the [D-Jet cross-reference](https://members.rennlist.com/pbanders/DJetParts.htm) identify distributor 039 905 205 A (Bosch 0 231 174 011) with dual unit 039 905 271. The [distributor description](https://members.rennlist.com/pbanders/distributor.htm) informs the separate injection sender and ignition levels. A [65 mm replacement cap](https://en.hoffmann-speedster.com/distributor-cap-standard-oe65mm) and [comparable 55 mm Bosch coil](https://www.autoelectricsupplies.co.uk/p/bosch-0221119027-12v-coil) give scale only. Check the original cap, coil 022 905 115 A, mount spacing and engine serial. The internal advance weights, points, wiring and coil windings remain incomplete.
+* [PET page 397](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=397) calls out 62 mm for 113 035 255 A on cylinders 1 and 3. The 68 mm study for 2 and 4 uses the unnumbered alternate. [Cap order](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/122945-plug-wires-distributor-cap-wrong.html) and [cylinder orientation](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/822774-new-porsche-guy-need-plug-wire-help.html) inform the 1–4–3–2 routing to the tin openings. Actual plug axes, seat depths, cable stock, clips and the [five swept lengths](cable-lengths.json) need measurement.
+* [PET 901-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=385) and the [Bosch sensor cutaway and photographs](https://members.rennlist.com/pbanders/manifold_pressure_sensor.htm) inform the 039 906 051 (0 280 100 043) housing, armature, paired aneroid cells, coil envelopes and diaphragm. [PET 117-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=125), the [overrun valve section](https://members.rennlist.com/pbanders/Decel%20Valve%20Diagram.jpg) and [exterior photograph](https://members.rennlist.com/pbanders/Decel.jpg) inform 039 133 551. The internal sections illustrate construction only. Neither calibration nor spring preload can be inferred from them.
+
+### Late 1974 routing trial
+
+The [routing drawing](https://bowlsby.net/914/Classic/zTN_FI_Hose_Vac_2.0L_Late1974_A.jpg) and [hose table](https://bowlsby.net/914/Classic/zTN_FI_Hose_Vac_2.0L_Late1974_B.jpg) set the [developed centerline lengths](vacuum-lengths.json) including engagement. The three valve connections follow the [D-Jet valve description](https://members.rennlist.com/pbanders/DJetParts.htm). Verify the two large ports against the fitted valve before service.
+
+| Item | Connection | ID × length, mm |
+| --- | --- | --- |
+| 10 | Advance nipple to open vent under intake | 3.5 × 203.2 |
+| 11 | Throttle retard port to vacuum cell | 4.5 × 609.6 |
+| 12 | Manifold to pressure sensor | 7 × 609.6 |
+| 13 | Above throttle plate to valve side inlet | 9 × 533.4 |
+| 14 | Valve axial outlet to manifold | 9 × 431.8 |
+| 15 | Manifold to valve control nipple | 4.5 × 457.2 |
+
+Only this comparison substitutes VacPlenum and VacNeck for AuxGADistributor and TBHousing. The nipple diameters follow the hose chart. Port centers, hose wall sections, bends, insertion lengths, sensor and valve positions are provisional. Rows for hoses 11 and 13–15 identify the associated unit, so the viewer leaves the hose number blank. Items 7 and 8 are in [the auxiliary air study](AirControls.step). Evaporative, anti-flashback and crankcase plumbing (1–6 and 9) remain open.
+
+### Fit and reproduction
+
+The four studies passed 176 internal and 164 cross-study solid intersection checks at the 0.001 mm³ reporting threshold. The [registered comparison](spark-check.json) records 243 candidate pairs against the car. Repositioning the sensor 42 mm aft cleared the hose around the battery support in this trial. All six vacuum runs and five ignition cables clear the screened geometry. The long path for cylinder 1 skirts the air cleaner pending evidence for the original clips.
+
+**Nine overlaps remain** across four interfaces. The right cooling tin intersects the distributor housing, ring and shaft. The forward cap clip intersects the fuel return. The cylinder 4 connector intersects the flap guide. All four water caps overlap the sloping tin. Confirm the distributor bore, formed tin apertures, cap clocking, plug axes and rubber profiles on an original engine before changing these parts. No material was removed from the registered car. This is a static check with incomplete mounts and no allowance for vibration, heat or hose movement.
+
+Start with the registered [induction assembly](InductionDrive.FCStd) and the master meshes. Run the following with FreeCAD Python from the repository root.
+
+```sh
+python cad/ga/ignition.py
+python cad/ga/plug_leads.py
+python cad/ga/vacuum_units.py
+python cad/ga/vacuum_lines.py
+python cad/ga/spark_check.py
+```
+
+Run `python cad/fitments/exchange.py VacuumLines` in the OCP environment for the [independent volume and centroid check](vacuum-exchange.json). Pack the browser studies with `cad/ga/cooler_web.py`, then regenerate the tracker and run the repository and browser checks.
+
 ## GA air cleaner and controls
 
 [Complete intake](https://tk0130.github.io/Open-914/#breathing) · [Air cleaner](https://tk0130.github.io/Open-914/#airbox) · [Idle bypass](https://tk0130.github.io/Open-914/#idleair) · [Cold start](https://tk0130.github.io/Open-914/#coldstart) · [Linkage](https://tk0130.github.io/Open-914/#linkage) · [109-part comparison](BreathingFit.FCStd) · [Installed study](InductionDrive.FCStd)

@@ -1,0 +1,28 @@
+{
+  "VacuumLines-VacNeck": {
+    "faces": 97,
+    "edges": [
+      263,
+      263
+    ],
+    "boundary_mm": 4.3610279754230106e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.13530165881820722,
+    "centroid_delta_mm": 2.236105198851803e-09,
+    "volume_mm3": 64997.90951014673,
+    "adaptive_delta_mm3": 1.431482087355107e-05
+  },
+  "VacuumLines-VacPlenum": {
+    "faces": 148,
+    "edges": [
+      385,
+      385
+    ],
+    "boundary_mm": 4.6544259140601333e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.43308176353457384,
+    "centroid_delta_mm": 6.7090950398710415e-09,
+    "volume_mm3": 172206.99623243886,
+    "adaptive_delta_mm3": 3.409478813409805e-05
+  }
+}

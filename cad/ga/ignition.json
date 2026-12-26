@@ -1,0 +1,365 @@
+{
+  "DistBody": [
+    "Distributor housing and grooved stem",
+    "P394-60",
+    "#b0aea3",
+    [
+      -0.0,
+      -0.0,
+      -26.0
+    ],
+    "GA distributor"
+  ],
+  "DistSeal": [
+    "Distributor sealing ring",
+    "P395-49",
+    "#25282c",
+    [
+      -0.0,
+      -0.0,
+      -65.0
+    ],
+    "GA distributor"
+  ],
+  "DistShaft": [
+    "Drive shaft and offset dog",
+    "P394-60",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -88.0
+    ],
+    "GA distributor"
+  ],
+  "DistClamp": [
+    "Slotted clamp plate",
+    "P395-47",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -51.0
+    ],
+    "GA distributor"
+  ],
+  "DistTrigger": [
+    "D-Jet pulse sender and socket",
+    "P396-34",
+    "#433f39",
+    [
+      -0.0,
+      -48.0,
+      -0.0
+    ],
+    "GA distributor"
+  ],
+  "DistContact1": [
+    "Trigger blade 1",
+    "P396-34",
+    "#c49a5d",
+    [
+      -0.0,
+      -66.0,
+      -0.0
+    ],
+    "GA distributor"
+  ],
+  "DistContact2": [
+    "Trigger blade 2",
+    "P396-34",
+    "#c49a5d",
+    [
+      -0.0,
+      -66.0,
+      -0.0
+    ],
+    "GA distributor"
+  ],
+  "DistContact3": [
+    "Trigger blade 3",
+    "P396-34",
+    "#c49a5d",
+    [
+      -0.0,
+      -66.0,
+      -0.0
+    ],
+    "GA distributor"
+  ],
+  "DistPlate": [
+    "Breaker carrier plate",
+    "P394-60",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "GA distributor"
+  ],
+  "DistCam": [
+    "Breaker cam and rotor drive",
+    "P394-60",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "GA distributor"
+  ],
+  "DistCell": [
+    "Dual vacuum unit with advance and retard ports",
+    "P396-13",
+    "#b2a67c",
+    [
+      0.0,
+      56.0,
+      0.0
+    ],
+    "GA distributor"
+  ],
+  "DistCondenser": [
+    "Condenser and insulator",
+    "P396-19",
+    "#a2a9aa",
+    [
+      48.0,
+      0.0,
+      0.0
+    ],
+    "GA distributor"
+  ],
+  "DistRotor": [
+    "Rotor moulding",
+    "P394-60",
+    "#9c4c32",
+    [
+      0.0,
+      0.0,
+      64.0
+    ],
+    "GA distributor"
+  ],
+  "DistStrip": [
+    "Rotor contact strip",
+    "P394-60",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      78.0
+    ],
+    "GA distributor"
+  ],
+  "DistTower1": [
+    "HT socket 1",
+    "P395-12",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      130.0
+    ],
+    "GA distributor"
+  ],
+  "DistTower4": [
+    "HT socket 4",
+    "P395-12",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      130.0
+    ],
+    "GA distributor"
+  ],
+  "DistTower3": [
+    "HT socket 3",
+    "P395-12",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      130.0
+    ],
+    "GA distributor"
+  ],
+  "DistTower2": [
+    "HT socket 2",
+    "P395-12",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      130.0
+    ],
+    "GA distributor"
+  ],
+  "DistTower0": [
+    "HT socket coil",
+    "P395-12",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      130.0
+    ],
+    "GA distributor"
+  ],
+  "DistCap": [
+    "Five-tower distributor cap",
+    "P395-12",
+    "#794431",
+    [
+      0.0,
+      0.0,
+      102.0
+    ],
+    "GA distributor"
+  ],
+  "DistBrush": [
+    "Centre carbon brush",
+    "P395-12",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      91.0
+    ],
+    "GA distributor"
+  ],
+  "DistClipF": [
+    "Cap retaining spring F",
+    "P396-38",
+    "#666b6c",
+    [
+      -50.0,
+      -0.0,
+      -0.0
+    ],
+    "GA distributor"
+  ],
+  "DistClipA": [
+    "Cap retaining spring A",
+    "P396-38",
+    "#666b6c",
+    [
+      50.0,
+      0.0,
+      0.0
+    ],
+    "GA distributor"
+  ],
+  "SparkCan": [
+    "12 V coil can and lip",
+    "P394-05",
+    "#464a4e",
+    [
+      -0.0,
+      -56.0,
+      1.2434497875801753e-14
+    ],
+    "GA ignition coil"
+  ],
+  "SparkHead": [
+    "Insulating head and high tension tower",
+    "P394-05",
+    "#272926",
+    [
+      0.0,
+      36.0,
+      -7.993605777301127e-15
+    ],
+    "GA ignition coil"
+  ],
+  "SparkHT": [
+    "Coil secondary socket",
+    "P394-05",
+    "#c49a5d",
+    [
+      0.0,
+      54.0,
+      -1.199040866595169e-14
+    ],
+    "GA ignition coil"
+  ],
+  "SparkStud1": [
+    "Primary post 1",
+    "P394-05",
+    "#c49a5d",
+    [
+      0.0,
+      48.0,
+      -1.0658141036401503e-14
+    ],
+    "GA ignition coil"
+  ],
+  "SparkNut1": [
+    "Primary nut 1",
+    "P394-05",
+    "#a2a9aa",
+    [
+      0.0,
+      64.0,
+      -1.4210854715202004e-14
+    ],
+    "GA ignition coil"
+  ],
+  "SparkTab1": [
+    "Primary blade 1",
+    "P394-05",
+    "#c49a5d",
+    [
+      0.0,
+      42.0,
+      -9.325873406851315e-15
+    ],
+    "GA ignition coil"
+  ],
+  "SparkStud15": [
+    "Primary post 15",
+    "P394-05",
+    "#c49a5d",
+    [
+      0.0,
+      48.0,
+      -1.0658141036401503e-14
+    ],
+    "GA ignition coil"
+  ],
+  "SparkNut15": [
+    "Primary nut 15",
+    "P394-05",
+    "#a2a9aa",
+    [
+      0.0,
+      64.0,
+      -1.4210854715202004e-14
+    ],
+    "GA ignition coil"
+  ],
+  "SparkTab15": [
+    "Primary blade 15",
+    "P394-05",
+    "#c49a5d",
+    [
+      0.0,
+      42.0,
+      -9.325873406851315e-15
+    ],
+    "GA ignition coil"
+  ],
+  "SparkBand": [
+    "Restraining strap with pierced feet",
+    "P394-17",
+    "#a2a9aa",
+    [
+      0.0,
+      -1.1546319456101628e-14,
+      -52.0
+    ],
+    "GA ignition coil"
+  ]
+}

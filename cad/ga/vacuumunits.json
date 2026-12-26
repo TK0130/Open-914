@@ -1,0 +1,343 @@
+{
+  "MapBody": [
+    "Sensor casting and 8 mm sensing port",
+    "P387-24",
+    "#999b96",
+    [
+      -52.000000000000014,
+      -0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapSocket": [
+    "Keyed four-way socket",
+    "P387-24",
+    "#25282c",
+    [
+      -52.000000000000014,
+      -0.0,
+      30.000000000000007
+    ],
+    "GA pressure sensor"
+  ],
+  "MapPin1": [
+    "Sensor blade 1",
+    "P387-24",
+    "#c49a5d",
+    [
+      -52.000000000000014,
+      -0.0,
+      46.00000000000001
+    ],
+    "GA pressure sensor"
+  ],
+  "MapPin2": [
+    "Sensor blade 2",
+    "P387-24",
+    "#c49a5d",
+    [
+      -52.000000000000014,
+      -0.0,
+      46.00000000000001
+    ],
+    "GA pressure sensor"
+  ],
+  "MapPin3": [
+    "Sensor blade 3",
+    "P387-24",
+    "#c49a5d",
+    [
+      -52.000000000000014,
+      -0.0,
+      46.00000000000001
+    ],
+    "GA pressure sensor"
+  ],
+  "MapPin4": [
+    "Sensor blade 4",
+    "P387-24",
+    "#c49a5d",
+    [
+      -52.000000000000014,
+      -0.0,
+      46.00000000000001
+    ],
+    "GA pressure sensor"
+  ],
+  "MapBobbin": [
+    "Transformer bobbin",
+    "P387-24",
+    "#25282c",
+    [
+      -28.000000000000007,
+      -0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapWinding1": [
+    "Winding envelope 1",
+    "P387-24",
+    "#b27645",
+    [
+      -17.000000000000004,
+      -0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapWinding2": [
+    "Winding envelope 2",
+    "P387-24",
+    "#8a522f",
+    [
+      -10.000000000000002,
+      -0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapCore": [
+    "Sliding armature",
+    "P387-24",
+    "#444b50",
+    [
+      -6.000000000000002,
+      -0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapCell1": [
+    "Aneroid capsule 1",
+    "P387-24",
+    "#b6a477",
+    [
+      16.000000000000004,
+      0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapCell2": [
+    "Aneroid capsule 2",
+    "P387-24",
+    "#b6a477",
+    [
+      28.000000000000007,
+      0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapCover": [
+    "Vented end cover",
+    "P387-24",
+    "#858b89",
+    [
+      104.00000000000003,
+      0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapPlate": [
+    "Part-load stop plate",
+    "P387-24",
+    "#a2a9aa",
+    [
+      40.00000000000001,
+      0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapDiaphragm": [
+    "Corrugated full-load diaphragm",
+    "P387-24",
+    "#b27645",
+    [
+      58.000000000000014,
+      0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapStop": [
+    "Concentric adjuster and stop",
+    "P387-24",
+    "#c49a5d",
+    [
+      78.00000000000001,
+      0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapRivet1": [
+    "Housing rivet 1",
+    "P387-24",
+    "#a2a9aa",
+    [
+      134.00000000000003,
+      0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapRivet2": [
+    "Housing rivet 2",
+    "P387-24",
+    "#a2a9aa",
+    [
+      138.00000000000003,
+      0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapRivet3": [
+    "Housing rivet 3",
+    "P387-24",
+    "#a2a9aa",
+    [
+      142.00000000000003,
+      0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "MapRivet4": [
+    "Housing rivet 4",
+    "P387-24",
+    "#a2a9aa",
+    [
+      146.00000000000003,
+      0.0,
+      0.0
+    ],
+    "GA pressure sensor"
+  ],
+  "OverInlet": [
+    "Air-side pressing and radial port",
+    "P127-08",
+    "#b6a477",
+    [
+      -56.000000000000014,
+      -0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ],
+  "OverEnd": [
+    "Manifold end tube",
+    "P127-08",
+    "#a2a9aa",
+    [
+      -74.00000000000001,
+      -0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ],
+  "OverSeat": [
+    "Poppet and pushrod",
+    "P127-08",
+    "#4b4b4c",
+    [
+      -30.000000000000007,
+      -0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ],
+  "OverGuide": [
+    "Pushrod guide",
+    "P127-08",
+    "#c49a5d",
+    [
+      -15.000000000000004,
+      -0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ],
+  "OverMembrane": [
+    "Regulating diaphragm",
+    "P127-08",
+    "#25282c",
+    [
+      10.000000000000002,
+      0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ],
+  "OverPerch": [
+    "Diaphragm backing plate",
+    "P127-08",
+    "#a2a9aa",
+    [
+      22.000000000000004,
+      0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ],
+  "OverSpring": [
+    "Regulator spring",
+    "P127-08",
+    "#666b6c",
+    [
+      39.00000000000001,
+      0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ],
+  "OverWasher": [
+    "Upper spring perch",
+    "P127-08",
+    "#a2a9aa",
+    [
+      52.000000000000014,
+      0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ],
+  "OverCan": [
+    "Control chamber pressing",
+    "P127-08",
+    "#ab9e7d",
+    [
+      68.00000000000001,
+      0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ],
+  "OverStem": [
+    "Vacuum signal and hollow adjuster",
+    "P127-08",
+    "#a2a9aa",
+    [
+      88.00000000000001,
+      0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ],
+  "OverLock": [
+    "Adjuster locknut",
+    "P127-08",
+    "#c49a5d",
+    [
+      107.00000000000003,
+      0.0,
+      0.0
+    ],
+    "GA deceleration valve"
+  ]
+}

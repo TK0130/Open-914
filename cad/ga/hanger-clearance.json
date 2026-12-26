@@ -1,0 +1,182 @@
+{
+  "heater": {
+    "L": {
+      "open_end_mm": [
+        1397.0,
+        -253.0,
+        150.0
+      ],
+      "end_gaps_mm": {
+        "GAAirInlet": 104.3008,
+        "GAAirOutlet": 88.0585,
+        "HXElbowL": 39.7161,
+        "HXUpperL": 73.2473
+      }
+    },
+    "R": {
+      "open_end_mm": [
+        1354.0,
+        329.0,
+        200.0
+      ],
+      "end_gaps_mm": {
+        "GAAirInlet": 21.4163,
+        "GAAirOutlet": 9.4858,
+        "HXElbowR": 14.2,
+        "HXUpperR": 137.6944
+      }
+    }
+  },
+  "travel": [
+    {
+      "dx": -10,
+      "dy": -4,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 37.6152,
+        "LinkRod HungHXPipeBL": 27.2679,
+        "LinkHead HungHXPipeAL": 120.3203,
+        "LinkHead HungHXPipeBL": 58.3671
+      }
+    },
+    {
+      "dx": -5,
+      "dy": -4,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 38.424,
+        "LinkRod HungHXPipeBL": 27.2875,
+        "LinkHead HungHXPipeAL": 120.4239,
+        "LinkHead HungHXPipeBL": 58.5596
+      }
+    },
+    {
+      "dx": 0,
+      "dy": -4,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 39.5269,
+        "LinkRod HungHXPipeBL": 27.3133,
+        "LinkHead HungHXPipeAL": 120.4588,
+        "LinkHead HungHXPipeBL": 58.6461
+      }
+    },
+    {
+      "dx": 5,
+      "dy": -4,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 40.8956,
+        "LinkRod HungHXPipeBL": 27.3448,
+        "LinkHead HungHXPipeAL": 120.5115,
+        "LinkHead HungHXPipeBL": 58.7984
+      }
+    },
+    {
+      "dx": 10,
+      "dy": -4,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 42.5095,
+        "LinkRod HungHXPipeBL": 27.3821,
+        "LinkHead HungHXPipeAL": 120.6405,
+        "LinkHead HungHXPipeBL": 59.05
+      }
+    },
+    {
+      "dx": -10,
+      "dy": 0,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 36.0165,
+        "LinkRod HungHXPipeBL": 28.2,
+        "LinkHead HungHXPipeAL": 121.8631,
+        "LinkHead HungHXPipeBL": 60.0816
+      }
+    },
+    {
+      "dx": -5,
+      "dy": 0,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 36.893,
+        "LinkRod HungHXPipeBL": 28.2,
+        "LinkHead HungHXPipeAL": 122.0082,
+        "LinkHead HungHXPipeBL": 60.3226
+      }
+    },
+    {
+      "dx": 0,
+      "dy": 0,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 38.0368,
+        "LinkRod HungHXPipeBL": 28.2,
+        "LinkHead HungHXPipeAL": 122.0569,
+        "LinkHead HungHXPipeBL": 60.419
+      }
+    },
+    {
+      "dx": 5,
+      "dy": 0,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 39.4213,
+        "LinkRod HungHXPipeBL": 28.2,
+        "LinkHead HungHXPipeAL": 122.0867,
+        "LinkHead HungHXPipeBL": 60.538
+      }
+    },
+    {
+      "dx": 10,
+      "dy": 0,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 41.0248,
+        "LinkRod HungHXPipeBL": 28.2,
+        "LinkHead HungHXPipeAL": 122.1648,
+        "LinkHead HungHXPipeBL": 60.7226
+      }
+    },
+    {
+      "dx": -10,
+      "dy": 4,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 34.6764,
+        "LinkRod HungHXPipeBL": 29.229,
+        "LinkHead HungHXPipeAL": 123.4314,
+        "LinkHead HungHXPipeBL": 61.8556
+      }
+    },
+    {
+      "dx": -5,
+      "dy": 4,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 35.6177,
+        "LinkRod HungHXPipeBL": 29.2072,
+        "LinkHead HungHXPipeAL": 123.6223,
+        "LinkHead HungHXPipeBL": 62.149
+      }
+    },
+    {
+      "dx": 0,
+      "dy": 4,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 36.8006,
+        "LinkRod HungHXPipeBL": 29.1794,
+        "LinkHead HungHXPipeAL": 123.6887,
+        "LinkHead HungHXPipeBL": 62.2593
+      }
+    },
+    {
+      "dx": 5,
+      "dy": 4,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 38.2009,
+        "LinkRod HungHXPipeBL": 29.1457,
+        "LinkHead HungHXPipeAL": 123.6953,
+        "LinkHead HungHXPipeBL": 62.3448
+      }
+    },
+    {
+      "dx": 10,
+      "dy": 4,
+      "gaps_mm": {
+        "LinkRod HungHXPipeAL": 39.7967,
+        "LinkRod HungHXPipeBL": 29.1059,
+        "LinkHead HungHXPipeAL": 123.7209,
+        "LinkHead HungHXPipeBL": 62.4616
+      }
+    }
+  ]
+}

@@ -131,6 +131,64 @@ The [internal comparison](cooling-fit.json) found no shared solid volume above 0
 
 **Measurements needed** — Please [report](../../CONTRIBUTING.md) the engine number, fan diameter, hub face to pulley lip, crankcase bell face to pulley lip and pulley-to-wall gap at the crank height on both sides. Include a side view with scale and the position of the engine support relative to the rear axle. These measurements will help distinguish body shape errors from drivetrain placement errors.
 
+## GA hanger and pump hardware
+
+[Hanger and flanges](https://tk0130.github.io/Open-914/#gahanger) · [Cover studs](https://tk0130.github.io/Open-914/#coverposts) · [Revised exhaust](https://tk0130.github.io/Open-914/#newexhaust) · [Pump straps](https://tk0130.github.io/Open-914/#pumpmount) · [Hose clip](https://tk0130.github.io/Open-914/#clipdetail) · [973-part FreeCAD assembly](HangerDrive.FCStd)
+
+**Image reference CAD.** These parts fit each other in one static model. Vehicle fit, retention, temperature limits and clearances during motion remain unverified. The assembly replaces 37 older occurrences with 64 solids covering 17 BOM rows. Six of those rows were previously unmodelled.
+
+[![Hanger at mid-thickness, right mounting stud and pump delivery clamp](hanger.svg)](hanger.svg)
+
+### What changed at the gearbox
+
+The [annotated hanger comparison](https://bowlsby.net/914/Classic/zTN_Exh_MufflerHangerID.jpg) identifies bracket **B** for the 1973–74 2.0 L. Its 19¼-inch dimension runs between the **inside edges** of the muffler bolts. [PET 202-05](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=160) identifies bracket 039 251 067 and six M8 × 31 studs. This is the GA layout. The comparison photo shows a different hanger for the US 1.8.
+
+| Feature | Earlier study | Revised model | Basis |
+| --- | ---: | ---: | --- |
+| Inside span of inner bolts | 568 mm | 488.95 mm | 19.25 × 25.4 |
+| Stud centre spacing | 576 mm | 496.95 mm | Inside span plus one M8 diameter |
+| Midpoint of each twin inlet, absolute Y | 334 mm | 294.475 mm | Keep the existing 46 mm inboard hole offset |
+| Upper stud pitch | 148 mm | 130 mm | Photo estimate |
+| Upper stud height, Z | 133 mm | 181 mm | Photo estimate with existing lower stud height |
+| Front face of hanger, X | 2309 mm | 2339 mm | Trial plane 5 mm behind the existing end cover envelope |
+
+The bracket B photo gives about 375 pixels between lower slot centres, 94 pixels between upper holes and 111 pixels of rise. Scaling the image directly gives about 125 mm upper pitch and 147 mm rise. The deck boards converge and the upper holes on the three brackets appear at different widths. The model uses 130 mm and 149 mm as estimates. No tolerance follows from the decimal places in the inch conversion. The [replacement bracket photo](https://sierramadrecollection.com/products/porsche-muffler-bracket-914-4-2-0-73-75-039-251-067) shows the return under the bridge and two pressed stiffeners. The 2 mm gauge and 6 mm bead depth need a sample.
+
+The [side-shift housing photos](https://www.bott-parts.de/getriebe/gehaeuseteile/110/getriebedeckel-hinten-porsche-914-ab-1972-seitenschalter-wie-914.301.032.00) show the paired raised bosses and gussets. The earlier cover lacked these seats. The model keeps the fork mounting lands and uses [PET 302-05 item 11](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=183) BM 8 × 16 studs with an assumed 12 mm embedded length. Threads are represented by nominal cylinders. The transmission cover is still approximate, particularly around the speedometer drive.
+
+The [40-solid exhaust study](HungExhaust.FCStd) ([STEP](HungExhaust.step)) moves both flange stacks aft 30 mm and inward 39.525 mm each. This is one candidate mounting plane. Each primary retains the cylinder head and jacket exit locations. Four curved inlet tubes preserve the existing muffler penetrations and tailpipe location. The original [cover conflict](https://tk0130.github.io/Open-914/#hangerfit) remains available for comparison.
+
+**Measure before accepting this registration.** On a GA car, record the plane of both upper seats relative to the gearbox cover joint, their centre spacing and vertical drop to the two lower bolts. Photograph the inside span with a scale. The closest [model gaps](hanger-check.json) are 1.01 mm from either hook to its inner primary and 2.20 mm between inlet tubes. Neither establishes a safe hot clearance.
+
+### Rear pump hardware
+
+[24 solids in FreeCAD](PumpHardware.FCStd) · [STEP](PumpHardware.step) · [Pump connections](https://tk0130.github.io/Open-914/#pumpclips) · [Rear fuel circuit](https://tk0130.github.io/Open-914/#rearplumbing)
+
+[PET 201-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=151) lists four S12/9 clips. The [999 512 055 02 photo](https://sierramadrecollection.com/products/porsche-hose-clamp-9-5mm-12mm-999-512-055-02) shows the narrow band, folded ends and slotted fastener. Each modeled clip has a 9 mm band, screw and retaining plate on a 12 mm hose. All three shapes share the clamp number. The two pump and two engine hose positions, screw dimensions and clocking are estimates. Other line supports and connections remain incomplete.
+
+The [hardware list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=154) calls for two 2.0 L straps but lists one M5 × 35 screw and one M5 square nut. The trial uses a pair of fasteners on each strap. The BOM keeps the printed quantities. Adding a 6.4 mm washer and B6 ring moves each lower M6 nut down 3.1 mm. A 2.5 mm extension of the lower rubber-mount stud leaves 0.8 mm below the modeled nut. Verify actual thread projection and the hardware count.
+
+### Shift travel and remaining heater connections
+
+The [clearance report](hanger-clearance.json) replays all 15 trial positions against both revised left primary pipes. The minimum of the 60 rod and head measurements is **27.27 mm**, from the rod to the inner primary at X travel −10 mm and axial offset −4 mm. The earlier 11.40 mm rod-to-jacket check concerns a different surface. Neither includes heat growth, movement on the isolators or a calibrated shift pattern.
+
+[PET 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) identifies separate left and right guides 022 256 501 A and 022 256 502 A (items 24 and 25). They remain unmodelled. The following are minimum straight-line distances from each open J-pipe end face to nearby surfaces. They are unsuitable as hose lengths.
+
+| Side | Open end in vehicle XYZ, mm | Fan outlet casting, mm | Heater elbow, mm |
+| --- | --- | ---: | ---: |
+| Left | 1397, −253, 150 | 88.06 | 39.72 |
+| Right | 1354, 329, 200 | 9.49 | 14.20 |
+
+Locate the two fan housing openings and measure the pressed guide flanges and J-pipe socket axes before closing these routes. Check the GA engine number against the lid variants listed on [PET page 168](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=168).
+
+### Reproduce the fit checks
+
+Start with the registered cabin, master meshes and [ConnectedDrive](ConnectedDrive.FCStd) from the previous study. Run `hung_exhaust.py` and `pump_hardware.py` with FreeCAD Python. Use the independent OCP installation for `python cad/fitments/exchange.py HungExhaust`. Run `hanger_check.py`, `pump_fitting_check.py`, `hanger_assembly.py`, `hanger_clearance.py` and `hanger_plate.py` with FreeCAD Python, then publish `hungexhaust` and `pumphardware` using `cooler_web.py`.
+
+* The [exhaust](hungexhaust-fit.json) and [pump](pumphardware-fit.json) studies check 121 and 24 internal candidate pairs. The [housing STEP audit](hanger-exchange.json) compares trimmed boundaries and independently integrates both shapes. Adaptive volume difference is under 0.001 mm³.
+* Mesh bounds shortlist nearby parts for native solid comparison. The [exhaust audit](hanger-check.json) checks 83 surrounding pairs and 27 contacts. The [pump audit](pump-fitting-check.json) checks 38 surrounding pairs and 26 contacts. No overlap above 0.001 mm³ was found in the tested pairs. This screen excludes retired alternatives and does not check every pair in the full car.
+* The saved assembly is reopened to verify solid counts, volumes and centroids. The [section sheet](hanger.svg) is cut directly from the two saved studies.
+
 ## Rear connections and shift travel
 
 [Blower](https://tk0130.github.io/Open-914/#blower) · [Fuel circuit](https://tk0130.github.io/Open-914/#fuelplumbing) · [Hanger conflict](https://tk0130.github.io/Open-914/#hangerfit) · [Shift travel](https://tk0130.github.io/Open-914/#shifttravel) · [Original socket](https://tk0130.github.io/Open-914/#shiftoriginal)

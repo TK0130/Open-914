@@ -1,0 +1,16 @@
+{
+  "HungExhaust-HungCover": {
+    "faces": 278,
+    "edges": [
+      861,
+      857
+    ],
+    "boundary_mm": 7.720938952801502e-07,
+    "face_probes": 48,
+    "volume_delta_mm3": 27.297764553455636,
+    "centroid_delta_mm": 4.648181760899787e-08,
+    "original_centroid_delta_mm": 0.0005655984705392495,
+    "volume_mm3": 1486061.1216238434,
+    "adaptive_delta_mm3": 0.0001897274050861597
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "HungBrace": [
+    "Two-litre stamped hanger with open hooks",
+    "P161-08",
+    "#34383e",
+    [
+      84.0,
+      0.0,
+      0.0
+    ],
+    "GA hanger and mounts"
+  ],
+  "HungPostL": [
+    "BM 8 x 16 cover stud L",
+    "P184-24",
+    "#444b50",
+    [
+      42.0,
+      0.0,
+      0.0
+    ],
+    "GA hanger and mounts"
+  ],
+  "HungRingL": [
+    "8.4 mm hanger washer L",
+    "P161-13",
+    "#a2a9aa",
+    [
+      118.0,
+      0.0,
+      0.0
+    ],
+    "GA hanger and mounts"
+  ],
+  "HungLockL": [
+    "M8 hanger lock nut L",
+    "P161-15",
+    "#c49a5d",
+    [
+      149.0,
+      0.0,
+      0.0
+    ],
+    "GA hanger and mounts"
+  ],
+  "HungPostR": [
+    "BM 8 x 16 cover stud R",
+    "P184-24",
+    "#444b50",
+    [
+      42.0,
+      0.0,
+      0.0
+    ],
+    "GA hanger and mounts"
+  ],
+  "HungRingR": [
+    "8.4 mm hanger washer R",
+    "P161-13",
+    "#a2a9aa",
+    [
+      118.0,
+      0.0,
+      0.0
+    ],
+    "GA hanger and mounts"
+  ],
+  "HungLockR": [
+    "M8 hanger lock nut R",
+    "P161-15",
+    "#c49a5d",
+    [
+      149.0,
+      0.0,
+      0.0
+    ],
+    "GA hanger and mounts"
+  ],
+  "HungCover": [
+    "Side-shift cover with two ribbed hanger bosses",
+    "P184-07",
+    "#928e83",
+    [
+      -100.0,
+      -0.0,
+      -0.0
+    ],
+    "GA end cover"
+  ],
+  "HungHXPipeAL": [
+    "Formed exhaust primary A L",
+    "P167-20",
+    "#928575",
+    [
+      0.0,
+      -75.0,
+      -95.0
+    ],
+    "Registered Heat exchanger L"
+  ],
+  "HungHXPipeBL": [
+    "Formed exhaust primary B L",
+    "P167-20",
+    "#928575",
+    [
+      0.0,
+      60.0,
+      -95.0
+    ],
+    "Registered Heat exchanger L"
+  ],
+  "HungHXRearL": [
+    "Twin port three-bolt flange L",
+    "P167-20",
+    "#666b6c",
+    [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "Registered Heat exchanger L"
+  ],
+  "HungHXGasketL": [
+    "GA silencer gasket L",
+    "P162-47",
+    "#766d64",
+    [
+      87.0,
+      0.0,
+      0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungSilencerFlangeL": [
+    "GA silencer inlet flange L",
+    "P161-29",
+    "#666b6c",
+    [
+      105.0,
+      0.0,
+      0.0
+    ],
+    "Registered GA muffler"
+  ],
+  "HungSilencerPortL1": [
+    "Inlet neck L1",
+    "P161-29",
+    "#928575",
+    [
+      100.0,
+      0.0,
+      -65.0
+    ],
+    "Registered GA muffler"
+  ],
+  "HungSilencerPortL2": [
+    "Inlet neck L2",
+    "P161-29",
+    "#928575",
+    [
+      100.0,
+      0.0,
+      65.0
+    ],
+    "Registered GA muffler"
+  ],
+  "HungJointStudL1": [
+    "M8 x 31 silencer stud L1",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointWasherL1": [
+    "8.4 mm flange washer L1",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointNutL1": [
+    "M8 self-locking flange nut L1",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointStudL2": [
+    "M8 x 31 silencer stud L2",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointWasherL2": [
+    "8.4 mm flange washer L2",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointNutL2": [
+    "M8 self-locking flange nut L2",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointStudL3": [
+    "M8 x 31 silencer stud L3",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointWasherL3": [
+    "8.4 mm flange washer L3",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointNutL3": [
+    "M8 self-locking flange nut L3",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungHXPipeAR": [
+    "Formed exhaust primary A R",
+    "P167-30",
+    "#928575",
+    [
+      0.0,
+      75.0,
+      -95.0
+    ],
+    "Registered Heat exchanger R"
+  ],
+  "HungHXPipeBR": [
+    "Formed exhaust primary B R",
+    "P167-30",
+    "#928575",
+    [
+      0.0,
+      -60.0,
+      -95.0
+    ],
+    "Registered Heat exchanger R"
+  ],
+  "HungHXRearR": [
+    "Twin port three-bolt flange R",
+    "P167-30",
+    "#666b6c",
+    [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "Registered Heat exchanger R"
+  ],
+  "HungHXGasketR": [
+    "GA silencer gasket R",
+    "P162-47",
+    "#766d64",
+    [
+      87.0,
+      0.0,
+      0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungSilencerFlangeR": [
+    "GA silencer inlet flange R",
+    "P161-29",
+    "#666b6c",
+    [
+      105.0,
+      0.0,
+      0.0
+    ],
+    "Registered GA muffler"
+  ],
+  "HungSilencerPortR1": [
+    "Inlet neck R1",
+    "P161-29",
+    "#928575",
+    [
+      100.0,
+      0.0,
+      -65.0
+    ],
+    "Registered GA muffler"
+  ],
+  "HungSilencerPortR2": [
+    "Inlet neck R2",
+    "P161-29",
+    "#928575",
+    [
+      100.0,
+      0.0,
+      65.0
+    ],
+    "Registered GA muffler"
+  ],
+  "HungJointStudR1": [
+    "M8 x 31 silencer stud R1",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointWasherR1": [
+    "8.4 mm flange washer R1",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointNutR1": [
+    "M8 self-locking flange nut R1",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointStudR2": [
+    "M8 x 31 silencer stud R2",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointWasherR2": [
+    "8.4 mm flange washer R2",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointNutR2": [
+    "M8 self-locking flange nut R2",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointStudR3": [
+    "M8 x 31 silencer stud R3",
+    "P161-42",
+    "#444b50",
+    [
+      -80.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointWasherR3": [
+    "8.4 mm flange washer R3",
+    "P161-13",
+    "#a2a9aa",
+    [
+      -118.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ],
+  "HungJointNutR3": [
+    "M8 self-locking flange nut R3",
+    "P161-15",
+    "#c49a5d",
+    [
+      -155.0,
+      -0.0,
+      -0.0
+    ],
+    "Registered Exhaust joints"
+  ]
+}

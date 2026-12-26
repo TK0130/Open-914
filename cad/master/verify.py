@@ -733,7 +733,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -756,7 +756,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -1112,6 +1112,39 @@ for p in poses:
     assert set(p['overlap_mm3'])==({'LinkCup ShiftBall'} if p['dy'] or p['dx'] else set())
     assert p['gap_mm']['TrialSocket ShiftBall']>=.119 and p['gap_mm']['LinkRod SupportBar']>13.7
     assert min(p['gap_mm']['LinkRod HX'+s+'L'] for s in ('Upper','Lower'))>11.39
+
+# The later hanger and pump hardware supersede only the occurrences named by the audits.
+updated=set(installed_connections)
+for study,report,old,contacts,pairs in [('hungexhaust','hanger-check',33,27,83),
+                                        ('pumphardware','pump-fitting-check',4,26,38)]:
+    fields=read(ga_folder/(study+'.json'))
+    fit=read(ga_folder/(report+'.json'))
+    replaced=fit['replacements']
+    assert len(set(replaced.values()))==old and set(replaced)<=set(fields)
+    assert set(replaced.values())<=updated and not updated.intersection(fields)
+    updated.difference_update(replaced.values())
+    updated.update(fields)
+    assert len(fit['contacts_mm2'])==contacts and min(fit['contacts_mm2'].values())>0
+    assert len(fit['tested_mm3'])>=pairs and max(fit['tested_mm3'].values())<.001
+    js=(root/'viewer'/(study+'.js')).read_text()
+    assert json.loads(js.split('const '+study+'Originals=')[1].split(';')[0])==list(replaced.values())
+assert updated=={k for k,v in features(ga_folder/'HangerDrive.FCStd').items() if v=='Part::Feature'}
+assert len(updated)==973 and 'BraceTrial' not in updated
+hanger=read(ga_folder/'hanger-check.json')
+gaps=hanger['gaps_mm']
+assert abs(gaps['inside_studs']-19.25*25.4)<.001 and min(gaps.values())>1
+assert abs(2*hanger['inner_bolt_centres_y'][1]-8-gaps['inside_studs'])<.001
+assert abs(gaps['upper_studs']+8-2*hanger['boss_x_y_z'][1])<.001
+for side in 'LR':
+    assert gaps['hook_to_pipe_'+side]>1 and gaps['pipe_to_pipe_'+side]>2
+sweep=read(ga_folder/'hanger-clearance.json')
+assert [(p['dx'],p['dy']) for p in sweep['travel']]==[(p['dx'],p['dy']) for p in poses]
+assert all(len(p['gaps_mm'])==4 and min(p['gaps_mm'].values())>27 for p in sweep['travel'])
+assert set(sweep['heater'])=={'L','R'}
+assert all(min(h['end_gaps_mm'].values())>0 for h in sweep['heater'].values())
+assert (ga_folder/'hanger.svg').is_file()
+case_check=read(ga_folder/'hanger-exchange.json')['HungExhaust-HungCover']
+assert case_check['adaptive_delta_mm3']<.1 and case_check['centroid_delta_mm']<.001 and case_check['boundary_mm']<.001
 
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')

@@ -1257,7 +1257,7 @@
   "P184-07": {
     "state": "Study",
     "path": "cad/drive/Drivetrain.step",
-    "note": "TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits. ForkCover. See cad/ga/Transmission.step for the alternate forward-opening fork."
+    "note": "TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits. ForkCover. See cad/ga/Transmission.step for the alternate forward-opening fork. cad/ga/HungExhaust.step includes HungCover. Image reference CAD. Revised cover with cast seats for the muffler hanger. Boss locations estimated from photos."
   },
   "P194-30": {
     "state": "Study",
@@ -3042,12 +3042,12 @@
   "P154-37": {
     "state": "Study",
     "path": "cad/ga/EngineServices.step",
-    "note": "PumpBuffer1, PumpBuffer2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+    "note": "PumpBuffer1, PumpBuffer2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation. cad/ga/PumpHardware.step includes StrapBuffer1, StrapBuffer2. Image reference CAD. Stud length revised for the washer and lock. Verify lower projection."
   },
   "P154-38": {
     "state": "Study",
     "path": "cad/ga/EngineServices.step",
-    "note": "PumpNut1, PumpNut2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+    "note": "PumpNut1, PumpNut2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation. cad/ga/PumpHardware.step includes StrapNut1, StrapNut2. Image reference CAD. Lower nut position revised for lock and washer stack."
   },
   "P154-58": {
     "state": "Study",
@@ -3107,7 +3107,7 @@
   "P167-20": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger."
+    "note": "HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAL, HungHXPipeBL, HungHXRearL. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P168-08": {
     "state": "Study",
@@ -3117,7 +3117,7 @@
   "P162-47": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "HXGasketL, HXGasketR. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+    "note": "HXGasketL, HXGasketR. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/HungExhaust.step includes HungHXGasketL, HungHXGasketR. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P167-43": {
     "state": "Study",
@@ -3127,27 +3127,27 @@
   "P167-30": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger."
+    "note": "HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAR, HungHXPipeBR, HungHXRearR. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P161-29": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "SilencerFlangeL, SilencerPortL1, SilencerPortL2, SilencerFlangeR, SilencerPortR1, SilencerPortR2, SilencerCan, SilencerLip, SilencerBend. Image reference CAD. GA transverse exterior and inlet tubes. No internal baffles or hanger."
+    "note": "SilencerFlangeL, SilencerPortL1, SilencerPortL2, SilencerFlangeR, SilencerPortR1, SilencerPortR2, SilencerCan, SilencerLip, SilencerBend. Image reference CAD. GA transverse exterior and inlet tubes. No internal baffles or hanger. cad/ga/HungExhaust.step includes HungSilencerFlangeL, HungSilencerPortL1, HungSilencerPortL2, HungSilencerFlangeR, HungSilencerPortR1, HungSilencerPortR2. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P161-42": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "JointStudL1, JointStudL2, JointStudL3, JointStudR1, JointStudR2, JointStudR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+    "note": "JointStudL1, JointStudL2, JointStudL3, JointStudR1, JointStudR2, JointStudR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/HungExhaust.step includes HungJointStudL1, HungJointStudL2, HungJointStudL3, HungJointStudR1, HungJointStudR2, HungJointStudR3. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P161-13": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "JointWasherL1, JointWasherL2, JointWasherL3, JointWasherR1, JointWasherR2, JointWasherR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/RearConnections.step includes BraceWasherL3, BraceWasherR1. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
+    "note": "JointWasherL1, JointWasherL2, JointWasherL3, JointWasherR1, JointWasherR2, JointWasherR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/RearConnections.step includes BraceWasherL3, BraceWasherR1. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive. cad/ga/HungExhaust.step includes HungRingL, HungRingR, HungJointWasherL1, HungJointWasherL2, HungJointWasherL3, HungJointWasherR1, HungJointWasherR2, HungJointWasherR3. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P161-15": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "JointNutL1, JointNutL2, JointNutL3, JointNutR1, JointNutR2, JointNutR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/RearConnections.step includes BraceNutL3, BraceNutR1. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
+    "note": "JointNutL1, JointNutL2, JointNutL3, JointNutR1, JointNutR2, JointNutR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/RearConnections.step includes BraceNutL3, BraceNutR1. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive. cad/ga/HungExhaust.step includes HungLockL, HungLockR, HungJointNutL1, HungJointNutL2, HungJointNutL3, HungJointNutR1, HungJointNutR2, HungJointNutR3. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P161-41": {
     "state": "Study",
@@ -3186,8 +3186,8 @@
   },
   "P161-08": {
     "state": "Study",
-    "path": "cad/ga/RearConnections.step",
-    "note": "BraceTrial. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
+    "path": "cad/ga/HungExhaust.step",
+    "note": "HungBrace. Image reference CAD. Bracket B. Inside span 488.95 mm at M8 studs. Verify upper pitch, rib and axial station. Prior comparison in cad/ga/RearConnections.step includes BraceTrial. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
   },
   "P152-37": {
     "state": "Study",
@@ -3258,5 +3258,35 @@
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
     "note": "AuxPipeR, AuxCap. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. Cap grouped with the pipe pending identification."
+  },
+  "P184-24": {
+    "state": "Study",
+    "path": "cad/ga/HungExhaust.step",
+    "note": "HungPostL, HungPostR. Image reference CAD. PET 302-05 item 11, M8 x 16. Provisional 12 mm engagement and 130 mm pitch."
+  },
+  "P153-53": {
+    "state": "Study",
+    "path": "cad/ga/PumpHardware.step",
+    "note": "ClipDBand, ClipDScrew, ClipDPlate, ClipRBand, ClipRScrew, ClipRPlate, ClipRailBand, ClipRailScrew, ClipRailPlate, ClipRegBand, ClipRegScrew, ClipRegPlate. Image reference CAD. Four S12/9 clips with slotted screws and plates. Fitting locations provisional."
+  },
+  "P154-33": {
+    "state": "Study",
+    "path": "cad/ga/PumpHardware.step",
+    "note": "StrapScrew1, StrapScrew2. Image reference CAD. M5 x 35, one per model strap. PET lists one screw, verify the two-strap installation."
+  },
+  "P154-35": {
+    "state": "Study",
+    "path": "cad/ga/PumpHardware.step",
+    "note": "StrapSquare1, StrapSquare2. Image reference CAD. M5 square nut per strap. PET lists one nut, verify the count on the car."
+  },
+  "P154-42": {
+    "state": "Study",
+    "path": "cad/ga/PumpHardware.step",
+    "note": "StrapLock1, StrapLock2. Image reference CAD. B6 split rings on lower pump hangers. Thickness estimated."
+  },
+  "P154-48": {
+    "state": "Study",
+    "path": "cad/ga/PumpHardware.step",
+    "note": "StrapWasher1, StrapWasher2. Image reference CAD. 6.4 mm bore on lower pump hangers. Check OD and thickness."
   }
 }

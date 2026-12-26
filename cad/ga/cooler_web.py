@@ -122,6 +122,10 @@ def publish(title):
         trial=json.loads((here/'carrier-space.json').read_text())
         rim=next(p for p in trial['probes'] if p['y']==110)
         script+='const carrierTravel='+compact(dict(dx=trial['trial_shift_x'],gap=rim['revised_gap']))+';\n'
+    if title in ('hungexhaust','pumphardware'):
+        check='hanger-check' if title=='hungexhaust' else 'pump-fitting-check'
+        mapping=json.loads((here/(check+'.json')).read_text())['replacements']
+        script+='const '+title+'Originals='+compact(list(mapping.values()))+';\n'
     if title=='rearconnections':
         script+='const shiftMotion='+compact(json.loads((here/'shift-motion.json').read_text()))+';\n'
     if title=='supportdetails':
@@ -171,5 +175,7 @@ if __name__=='__main__':
     publish('engineservices')
     publish('gaexhaust')
     publish('rearconnections')
+    publish('hungexhaust')
+    publish('pumphardware')
     publish('hingetrace')
     publish('boge')

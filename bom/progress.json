@@ -1407,12 +1407,12 @@
   "P077-08": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. See cad/ga/BreatherPad.step for GAPadCaseR, GAPadCaseL. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. See cad/ga/BreatherPad.step for GAPadCaseR, GAPadCaseL. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine. See cad/ga/BankCore.step for GAOffsetCaseR, GAOffsetCaseL. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
   },
   "P083-04": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACrank. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GACrank. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/BankCore.step for GAOffsetCrank. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
   },
   "P084-10": {
     "state": "Study",
@@ -1487,7 +1487,7 @@
   "P139-57": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/BankCylinders.step for GAOffsetBarrelLF, GAOffsetBarrelRF, GAOffsetBarrelLA, GAOffsetBarrelRA. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
   },
   "P079-47": {
     "state": "Study",
@@ -1512,7 +1512,7 @@
   "P089-46": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car."
+    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankHeads.step for GAOffsetHeadL, GAOffsetHeadR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
   },
   "P090-53": {
     "state": "Study",
@@ -3107,7 +3107,7 @@
   "P167-20": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAL, HungHXPipeBL, HungHXRearL. Image reference CAD. Revised GA flange registration. Check X position and hook clearance. See cad/ga/HeaterFlow.step for FlowPlateL. Revised heater path in FlowDrive.FCStd. Verify on car."
+    "note": "HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAL, HungHXPipeBL, HungHXRearL. Image reference CAD. Revised GA flange registration. Check X position and hook clearance. See cad/ga/HeaterFlow.step for FlowPlateL. Revised heater path in FlowDrive.FCStd. Verify on car. See cad/ga/BankExhaust.step for GAOffsetHXPipeAL, GAOffsetHXPipeBL, GAOffsetHXUpperL. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
   },
   "P168-08": {
     "state": "Study",
@@ -3127,7 +3127,7 @@
   "P167-30": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAR, HungHXPipeBR, HungHXRearR. Image reference CAD. Revised GA flange registration. Check X position and hook clearance. See cad/ga/HeaterFlow.step for FlowPlateR. Revised heater path in FlowDrive.FCStd. Verify on car."
+    "note": "HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAR, HungHXPipeBR, HungHXRearR. Image reference CAD. Revised GA flange registration. Check X position and hook clearance. See cad/ga/HeaterFlow.step for FlowPlateR. Revised heater path in FlowDrive.FCStd. Verify on car. See cad/ga/BankExhaust.step for GAOffsetHXPipeAR, GAOffsetHXPipeBR, GAOffsetHXUpperR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
   },
   "P161-29": {
     "state": "Study",
@@ -3407,7 +3407,7 @@
   "P126-19": {
     "state": "Study",
     "path": "cad/ga/Induction.step",
-    "note": "InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/VacuumLines.step for VacPlenum. Alternate late 1974 vacuum routing. Verify hose stock and port locations. See cad/ga/BreatherIntake.step for GABreatheBox. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+    "note": "InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/VacuumLines.step for VacPlenum. Alternate late 1974 vacuum routing. Verify hose stock and port locations. See cad/ga/BreatherIntake.step for GABreatheBox. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine. See cad/ga/BankIntake.step for GAOffsetBox. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
   },
   "P122-12": {
     "state": "Study",

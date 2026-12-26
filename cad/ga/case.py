@@ -6,7 +6,7 @@ from pressure import pressure_pad
 from filtration import filter_pad
 from sump import sump_pad
 
-def crankcase(breather=None):
+def crankcase(breather=None,bank_x=-20,half_pitch=62):
     # Keep the original study reproducible. An alternate pad supplies
     # the cast features and aperture together, before splitting the case.
     if breather is None:
@@ -24,9 +24,9 @@ def crankcase(breather=None):
     for x in (-149,-119,-71,0,71,119,142):
         webs.append(panel(x-2,0,-20,184,244,35,4))
     for s in [-1,1]:
-        face=card(72,-20*s,0,247,119,25,38)
+        face=card(72,bank_x*s,0,247+2*(half_pitch-62),119,25,38)
         webs.append(face if s==1 else moved(face,-182*Y))
-        for p,n in axes(s):
+        for p,n in axes(s,bank_x):
             webs.extend([bore(p.x,33 if s==1 else -94,cam_z,17.4,61),tunnel(p,n,16,30,17)])
     # Cut the common crank bay, oil return spaces and cam tunnel before
     # restoring the bearing partitions. Leave a full flywheel-end bulkhead.
@@ -42,13 +42,13 @@ def crankcase(breather=None):
             axle(132,0,0,41,27),axle(-172,0,cam_z,13.8,310),axle(-145,0,cam_z,68.5,14.48),axle(-146,0,cam_z,25,17),
             axle(-173,0,0,31,11),axle(-174,0,cam_z,26,18)]
     for s in (-1,1):
-        drills.extend([bore(x,72 if s==1 else -122,0,50.13,50) for x in (-62-20*s,62-20*s)])
-        drills.extend([bore(x-20*s,81 if s==1 else -116,z,6.07,35) for x,z in studs])
+        drills.extend([bore(x,72 if s==1 else -122,0,50.13,50) for x in (bank_x*s-half_pitch,bank_x*s+half_pitch)])
+        drills.extend([bore(x+bank_x*s,81 if s==1 else -116,z,6.07,35) for x,z in stud_grid(half_pitch)])
     for x in (-119,0,121):
         for z in [-63,63]:
             drills.append(bore(x,-113,z,5.25,226))
     for s in (-1,1):
-        for p,n in axes(s):
+        for p,n in axes(s,bank_x):
             drills.extend([bore(p.x,0 if s==1 else -77,cam_z,12.06,77),tunnel(p,n,22.6,40,13.75)])
     for a in [34,144,220,320]:
         drills.append(axle(146,154*cos(a*pi/180),154*sin(a*pi/180),5.6,46))

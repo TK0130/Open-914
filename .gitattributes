@@ -59,6 +59,11 @@ viewer/oilfiller.js binary
 viewer/vaporcontrol.js binary
 viewer/breatherpad.js binary
 viewer/breatherintake.js binary
+viewer/bankcore.js binary
+viewer/bankheads.js binary
+viewer/bankintake.js binary
+viewer/bankexhaust.js binary
+viewer/bankcylinders.js binary
 viewer/hingetrace.js binary
 viewer/boge.js binary
 cad/master/*.step binary

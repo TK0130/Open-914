@@ -8,11 +8,11 @@ ball=5.
 palm=50.
 stud_x=(23,101)
 # Half of a bank, paired intake and exhaust. The four lobes serve both banks.
-def ways():
+def ways(bank_x=-20):
     for s,letter in [(-1,'A'),(1,'B')]:
         for kind,cam,head,end in [('I',38,40,34),('E',86,84,102)]:
-            # bank() locates the right head at X -20 and rotates the left.
-            x=s*cam+20
+            # Cam lobes stay in the case frame as the head moves.
+            x=s*cam-bank_x
             p=V(x,palm,cam_z)
             dx=s*end-x
             dz=cup_z-cam_z
@@ -24,9 +24,9 @@ def align(q,p,n):
     return b
 def tunnel(p,n,start,length,r):return Part.makeCylinder(r,length,p+n*start,n)
 def on_y(p,n,y):return p+n*((y-p.y)/n.y)
-def axes(s):
-    for k,x,p,n in ways():
-        pt=p-20*X
+def axes(s,bank_x=-20):
+    for k,x,p,n in ways(bank_x):
+        pt=p+bank_x*X
         yield V(s*pt.x,s*pt.y,pt.z),V(s*n.x,s*n.y,n.z)
 def follower_train():
     # Both pushrod ends share a 5 mm spherical radius. Drill the entire

@@ -733,13 +733,13 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
     assert len(detail)==count and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
     pairs=read(ga_folder/(tag+'-fit.json'))
-    assert (pairs or title in ('HingeTrace','DashSeal')) and max(pairs.values(),default=0)<.001
+    assert (pairs or title in ('HingeTrace','DashSeal','BankHeads','BankIntake','BankCylinders')) and max(pairs.values(),default=0)<.001
     # FreeCAD writes a single product directly, with no assembly wrapper.
     expected=[] if count==1 else [title.encode()]
     expected.extend((k+'  '+v[0]).encode() for k,v in detail.items())
@@ -759,7 +759,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -807,6 +807,30 @@ assert len(tower['conflicts_mm3'])==13 and {k.split()[1] for k in tower['conflic
 filler=set(read(ga_folder/'oilfiller.json'))|{'RegCaseL','RegCaseR','AuxGADistributor','TBHousing','TBSeal'}
 assert features(ga_folder/'FillerFit.FCStd')=={k:'Part::Feature' for k in filler}
 assert read(ga_folder/'vapor-lengths.json')==dict(zip('123456',[889,635,101.6,355.6,457.2,762]))
+bank_keys=set().union(*(read(ga_folder/(t+'.json')) for t in ('bankcore','bankheads','bankcylinders','bankintake','bankexhaust')))
+offsets=read(ga_folder/'bank-offsets.json')
+assert len(bank_keys)==16 and len(offsets)==207 and not bank_keys.intersection(offsets)
+assert features(ga_folder/'BankFit.FCStd')=={k:'Part::Feature' for k in bank_keys|set(offsets)}
+assert offsets['InRunnerL']==-45 and offsets['InRunnerR']==45
+bank_script=(root/'viewer/bankcore.js').read_text().splitlines()[2]
+assert json.loads(bank_script.removeprefix('const bankOffsets=').removesuffix(';'))==offsets
+pairs=read(ga_folder/'bank-fit.json')
+assert len(pairs)==629 and max(pairs.values())<.001
+assert all(set(k.split())<=bank_keys|set(offsets) for k in pairs)
+integration=read(ga_folder/'bank-context.json')
+assert len(integration['external_mm3'])==94
+assert integration['overlaps_mm3']=={p:v for p,v in integration['external_mm3'].items() if v>.001}
+assert len(integration['overlaps_mm3'])==7 and {p.split()[1] for p in integration['overlaps_mm3']}=={'GASeatTinL','GASeatTinR','FlowBranchL'}
+bank=read(ga_folder/'bank-check.json')
+for k,x in [('LF',1470.75),('RF',1520.75),('LA',1595.25),('RA',1645.25)]:
+    assert bank['cylinder_axes_mm'][k]==dict.fromkeys(('pin','case','piston','barrel','head'),x)
+    assert bank['runner_axes_mm'][k]==[x+(22.25 if k[-1]=='F' else -22.25)]*4
+assert len(bank['seats_mm2'])==14 and min(bank['seats_mm2'].values())>189
+assert len(bank['obstruction_mm3'])==11 and not any(bank['obstruction_mm3'].values())
+exch=read(ga_folder/'bank-exchange.json')
+assert len(exch)==9
+for row in exch.values():
+    assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
 breather=read(ga_folder/'breather-check.json')
 revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))
 assert len(revised)==192 and not set(breather['replaced']).intersection(revised)

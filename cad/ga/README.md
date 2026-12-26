@@ -159,6 +159,46 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA cylinder bank registration
+
+[223-part FreeCAD study](BankFit.FCStd) · [Assembled view](https://tk0130.github.io/Open-914/#bankfit) · [Overhead view](https://tk0130.github.io/Open-914/#banklayout) · [Crank rotation](https://tk0130.github.io/Open-914/#bankcrank) · [Cylinder](https://tk0130.github.io/Open-914/#bankbarrel) · [Induction](https://tk0130.github.io/Open-914/#bankinlet) · [Exhaust](https://tk0130.github.io/Open-914/#bankout)
+
+[![Bank positions, stepped cylinder and intake assembly](bank-review.png)](https://tk0130.github.io/Open-914/#banklayout)
+
+**Image reference CAD.** This trial puts the left (US driver’s) bank toward the fan and the right bank toward the flywheel. The earlier engine remains in the complete car. Seven overlaps with the existing cooling covers and heater duct prevent direct substitution. This assembly tests registration at one crank position. It cannot establish running clearances or machining dimensions.
+
+### Evidence for bank order and spacing
+
+The factory [case drawing](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=76) identifies the flywheel flange and two case halves. The [crank plate](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=82) identifies the flywheel and fan ends. Neither gives an axial center table. In the [overhead injection photo](https://i.servimg.com/u/f57/18/60/65/10/im000217.jpg) the fan is at the top and the left runner pair is closer to it. The [GB engine view](https://i.servimg.com/u/f91/18/60/65/10/914_m10.jpg) shows the same ordering after rotation. The [bare casting](https://www.kleinanzeigen.de/s-anzeige/vw-typ4-porsche-914-motorenrevision-basispaket-sportmotorupgrade/1556307859-280-5524) shows the bore pair toward the fan relative to the center through-bolt. These are orientation checks.
+
+A [Type 4 spacing discussion](https://bugfans.de/Forum/viewtopic.php?t=13825) reports **124.5 mm** between adjacent cylinders, compared with the [earlier 124 mm estimate](https://www.thesamba.com/vw/forum/viewtopic.php?p=9081119). The study uses 124.5 mm. This is the pitch along one bank.
+
+The **50 mm stagger between banks** is a separate estimate. The [71 mm replacement crank](https://www.ahnendorp.com/VW-Type-4---Porsche-914-engineparts-and-machining/Case--Crankshafts--Rods-58/Crankshaft-VW-Type-4-NEW-with-counterweights-71mm-stroke.html?language=en) has two pairs of journals at equal phase. If pitch is P and stagger is S, the outer journal span is P + S and the inner span is P − S. Assuming a common projected scale, S ≈ P × (outer − inner) / (outer + inner). The [pixel picks and results](bank-check.json) use image coordinates from the upper left.
+
+| Reference width | Outer span | Inner span | Estimated stagger |
+| --- | ---: | ---: | ---: |
+| [View A, 860 px](https://www.ahnendorp.com/images/product_images/popup_images/img_5733.jpg) | 402.10 px | 165.10 px | 52.02 mm |
+| [View B, 600 px](https://www.ahnendorp.com/images/product_images/original_images/img_5729.jpg) | 265.00 px | 114.35 px | 49.44 mm |
+
+Both views show an aftermarket counterweighted crank. Perspective, obscured edges and journal depth can bias both results. The difference is not a tolerance interval. Verify pitch and stagger on a GA case by recording all four cylinder center distances from a common machined end face. Also record the center bearing plane. This trial holds that plane at vehicle X = 1558 mm.
+
+### Rebuilt interfaces
+
+| In vehicle coordinates, mm | Left forward | Left aft | Right forward | Right aft |
+| --- | ---: | ---: | ---: | ---: |
+| Earlier bore X | 1516 | 1640 | 1476 | 1600 |
+| Trial bore and crankpin X | 1470.75 | 1595.25 | 1520.75 | 1645.25 |
+| Intake runner X | 1493 | 1573 | 1543 | 1623 |
+| Exhaust seat X | 1472.58 | 1605.72 | 1510.28 | 1643.42 |
+
+* [Case halves and crank](BankCore.step) retain the fan-end oil tower, main bearings and flywheel datum. The rod journals, cheeks, stud pattern, barrel registers and pushrod passages follow the new stations. [Heads](BankHeads.step) retain the angled plug counterbores. The pushrod passages start at the original cam stations, so the exhaust exits move about 34 mm while the head centers move 45 mm.
+* [Cylinders](BankCylinders.step) use 94 mm bores with nominal 100 and 105 mm registers. The [94 mm kit](https://aapistons.com/products/vw-94mm-type-4-cylinder-kit) and [replacement photo](https://www.aircooledlegend.com/cdn/shop/products/VW9400T4L.jpg?v=1631182357) inform the stepped fins, flats, stud channels and skirt scallops. The old 123.2 mm fin envelope intersected the flywheel housing by 0.85 mm axially. The trial uses 120 mm across the flats, 18 fins and a relieved underside. Those dimensions and the fin count need physical confirmation.
+* [Air distributor](BankIntake.step) has new shoulders and four outlets. Both runners, 28 injector components, feed elbows and rails move with the heads. The [exhaust set](BankExhaust.step) reforms four primaries and both upper heater jackets. The rear flanges retain the existing hanger coordinates.
+* [Measured checks](bank-check.json) recover the crankpin, piston, barrel, case and head centers from cylindrical faces. They agree at all four stations. The runner, boot and plenum axes also agree. Eleven intake probes pass and 14 planar seat checks show contact. The [static audit](bank-fit.json) found no intersection over 0.001 mm³ among 629 bounding-box candidates. The [STEP audit](bank-exchange.json) records independent integration for nine solids that exceeded the initial numerical comparison threshold.
+* [Integration checks](bank-context.json) found seven overlaps in 94 candidates against earlier components. Six involve spark plug terminals, runners or gaskets at the old cooling tin. The left head also intersects the heater branch by 41.88 mm³. Resolve those interfaces, then refit pushrods, the interbank fuel hoses and plug leads. The animation illustrates the slider-crank geometry only.
+
+Rebuild with [bank_core.py](bank_core.py), [bank_heads.py](bank_heads.py), [bank_cylinders.py](bank_cylinders.py), [bank_intake.py](bank_intake.py) and [bank_exhaust.py](bank_exhaust.py). Then run [bank_check.py](bank_check.py), [bank_measure.py](bank_measure.py) and [bank_context.py](bank_context.py). The assembly uses InductionDrive and BreatherFit as sources. Its [207 reused placements](bank-offsets.json) are X translations from those registered studies, including zero for stationary parts. The browser uses the same offsets.
+
 ## GA breather and intake fit
 
 [192-part FreeCAD assembly](BreatherFit.FCStd) · [Browser assembly](https://tk0130.github.io/Open-914/#breatherfit) · [Filler and throttle](https://tk0130.github.io/Open-914/#oilpath) · [Crankcase](https://tk0130.github.io/Open-914/#towercase) · [Air distributor](https://tk0130.github.io/Open-914/#freshplenum) · [Bypass](https://tk0130.github.io/Open-914/#revisedair)
@@ -181,7 +221,7 @@ In the [uncovered injection system](https://i.servimg.com/u/f57/18/60/65/10/im00
 
 Pixels are approximate, measured from the upper left. Camera angle, different heights and unknown lens distortion limit the comparison. The 141 mm fore-aft separation is a fit estimate. The new gasket center is (1417, −14, 356) mm, relative to a crank datum at (1558, 0, 216) mm with positive X toward the gearbox. Its long edge runs across the engine. The [105 × 62 × 3 mm gasket](https://www.volkswagen-classic-parts.com/catalog/en_global/part/021115487) and [65 × 130 × 65 mm replacement filler envelope](https://www.coolairvw.co.uk/product/021115317a-type4-upper-oil-filler-pipe-includes-cap-and-clip/) constrain the stack. Verify the casting, compressed gasket, bail bores and cap retention on a GA case.
 
-**Runner offset still needs verification.** With the fan at the top of the uncovered photo, the two boots at image left appear closer to the fan than the two at image right. The GB view suggests the same ordering after rotation. In the existing model, the negative-Y pair is centered at X = 1578 mm and the positive-Y pair at X = 1538 mm, which gives the opposite ordering. The new plenum retains the installed boot centers so that the runner, injector and head studies still assemble. Before moving them, measure the distance from the fan face to each runner axis and cylinder center on an identified GA engine. A clear fit in this trial does not validate the bank offset.
+**Runner offset in the first breather trial.** The [bank registration study](#ga-cylinder-bank-registration) reverses this ordering. With the fan at the top of the uncovered photo, the two boots at image left appear closer to the fan than the two at image right. The GB view suggests the same ordering after rotation. In the existing model, the negative-Y pair is centered at X = 1578 mm and the positive-Y pair at X = 1538 mm, which gives the opposite ordering. The new plenum retains the installed boot centers so that the runner, injector and head studies still assemble. Before moving them, measure the distance from the fan face to each runner axis and cylinder center on an identified GA engine. A clear fit in this trial does not validate the bank offset.
 
 ### Interfaces and checks
 

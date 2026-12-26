@@ -13,45 +13,49 @@ air='GA plenum trial'
 reg='GA forward idle air'
 lines='GA linked breather'
 lengths={}
-def skin(t,z,h):
+def skin(t,z,h,revised=False):
     # Two diagonal shoulders between the offset runner pairs, traced in plan.
-    v=[V(x,y,z) for x,y in [(-94,-11),(-35,-71),(94,-71),(94,21),(42,71),(-94,71)]]
+    corners=[(-94,-11),(-35,-71),(94,-71),(94,21),(42,71),(-94,71)]
+    if revised:corners=[(-94,-71),(52,-71),(94,-41),(94,71),(-48,71),(-94,34)]
+    v=[V(x,y,z) for x,y in corners]
     pts=[]
     for i,p in enumerate(v):
         u,w=unit(v[i-1]-p),unit(v[(i+1)%len(v)]-p)
         # Projection of the bisector sum onto either edge normal is sin(theta).
         pts.append(p+t*(u+w)/u.cross(w).Length)
     return profile(pts,19-t,h*Z)
-def box_skin(t):
-    q=skin(t,380+t,90-2*t)
+def box_skin(t,revised=False):
+    q=skin(t,380+t,90-2*t,revised)
     for z in (380+t,470-t):q=roll(q,15-t,2,z)
     return q
 
-def distributor():
+def distributor(bank_x=-20):
+    revised=bank_x>0
     # The upper and lower swages share a rolled peripheral flange.
     wall=1.35
-    seam=skin(-3.5,423,3)
+    seam=skin(-3.5,423,3,revised)
     for z in [423,426]:seam=roll(seam,.9,2,z)
-    q=joined(box_skin(0),[seam,slab(72,94,12,464,9)])
-    tools=[box_skin(wall),cyl(0,0,460,23,20)]
+    q=joined(box_skin(0,revised),[seam,slab(72,94,12,464,9)])
+    tools=[box_skin(wall,revised),cyl(0,0,460,23,20)]
     for y in [-38,38]:tools.append(cyl(0,y,458,4.25,24))
     for s in [-1,1]:
         for t in [-1,1]:
-            x=s*(-20+40*t)
+            x=s*(bank_x+40*t)
             q=q.fuse(Part.makeCylinder(runner_r,51,V(x,s*52,zport),s*Y))
             tools.append(Part.makeCylinder(bore_r,60,V(x,s*48,zport),s*Y))
     # Pressed raised lands along the slanting shoulders. Repeat the
     # corresponding inner impression to retain shell thickness.
-    for x,y,a in [(-49,-33,-44),(54,32,-44)]:
+    ribs=[(-52,33,39),(55,-34,36)] if revised else [(-49,-33,-44),(54,32,-44)]
+    for x,y,a in ribs:
         def rib(t):
             m=slab(49-2*t,9-2*t,4.4-t,464,9-t)
             return moved(spun(roll(m,3.4-t,2,473-t),Z,a),V(x,y,0))
         q=q.fuse(rib(0))
         tools.append(rib(wall))
     q=moved(trim(q,tools),1558*X)
-    q=joined(q,[panel(1650,-12,425,59,29,11,7),axle(1446,40,438,6.5,22),
+    q=joined(q,[panel(1650,-12,425,59,29,11,7),axle(1446,40,438,6.5,40 if revised else 22),
         axle(1447,40,438,7,2),cyl(1487,-5,466,6.5,26),cyl(1487,-5,488,7,2)])
-    tools=[axle(1646,-12,425,8.6,15),axle(1442,40,438,5.2,32),cyl(1487,-5,462,5.25,34)]
+    tools=[axle(1646,-12,425,8.6,15),axle(1442,40,438,5.2,55 if revised else 32),cyl(1487,-5,462,5.25,34)]
     tools.extend(axle(1647,y,425,3.25,15) for y in [-33,9])
     for x,y,r in [(1496,40,4),(1516,46,5),(1631,22,2.5)]:
         q=q.fuse(cyl(x,y,467,r,23))

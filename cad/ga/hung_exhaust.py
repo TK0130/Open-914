@@ -62,6 +62,19 @@ def case():
         fix('Lock','M8 hanger lock nut','P161-15',nut(13,4,3.6,6.5),brass,149)
     add('HungCover','Side-shift cover with two ribbed hanger bosses','P184-07',gear,cast,-100*X,cover_group)
 
+def primary(x,s,i):
+    # Preserve both head ends and the direction through the existing jacket exit.
+    c=305-i*63
+    target=flange_y+23-46*i
+    y=242*s
+    pts=[V(x,y,118),V(x,y,52)]
+    if not i:pts.append(V(x+79,c*s,52))
+    y0=c+35
+    exit_y=y0+(357-i*46-y0)*(2210-2090)/150
+    pts.extend([V(1715,c*s,52),V(1880,(c+57)*s,52),V(1960,(c+57)*s,52),
+                V(2090,s*y0,52),V(2210,s*exit_y,52),V(2304,s*target,52),V(2320+dx,s*target,52)])
+    return run(pts,30,14.9,16.8)
+
 def joints():
     base=zipfile.ZipFile(dest/'GAExhaust.FCStd')
     for s,h in [(-1,'L'),(1,'R')]:
@@ -71,17 +84,7 @@ def joints():
             if q is None:q=moved(unpack(base,k),V(dx+adjust,dy,0))
             add('Hung'+k,name,row,q,col,V(*delta),'Registered '+group)
         for i,(x,id) in enumerate(zip(ports(s),'AB')):
-            # Preserve both head ends and the direction through the existing jacket exit.
-            c=305-i*63
-            target=flange_y+23-46*i
-            y=242*s
-            pts=[V(x,y,118),V(x,y,52)]
-            if not i:pts.append(V(x+79,c*s,52))
-            y0=c+35
-            exit_y=y0+(357-i*46-y0)*(2210-2090)/150
-            pts.extend([V(1715,c*s,52),V(1880,(c+57)*s,52),V(1960,(c+57)*s,52),
-                        V(2090,s*y0,52),V(2210,s*exit_y,52),V(2304,s*target,52),V(2320+dx,s*target,52)])
-            item('HXPipe'+id+h,run(pts,30,14.9,16.8))
+            item('HXPipe'+id+h,primary(x,s,i))
         for prefix in ['HXRear','HXGasket','SilencerFlange']:item(prefix+h)
         for i in (1,2):
             # Keep the original can penetrations. Re-form both necks between flange and can.

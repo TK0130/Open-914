@@ -27,16 +27,17 @@ def barrels():
         nut=hexagon(17,end-12.4,10).cut(cyl(0,0,end-14,5.1,14))
         fix('Nut','M10 cylinder head nut','P090-30',along(nut),turned,520)
 
-def heads():
+def heads(bank_x=-20,half_pitch=62):
+    studs=stud_grid(half_pitch)
     # Working from the two-register face toward the rocker gasket plane.
     head=card(194,0,0,304,154,36,13)
     bosses=[card(204,0,-4,265,112,24,64),card(260,0,-9,272,119,32,48)]
-    for x in (-62,62):
+    for x in (-half_pitch,half_pitch):
         bosses.append(bore(x,205,0,54,62))
     for x,z in studs:
         bosses.append(bore(x,204,z,13,37 if z>0 else 86))
     # The pushrod tube entrances are below the rocker gallery.
-    runs=list(ways())
+    runs=list(ways(bank_x))
     for key,x,p,n in runs:bosses.append(tunnel(p,n,149,92,18))
     for i in range(8):
         bosses.append(card(210+i*6.5,0,-1,303-i*2,154-i*2,36,2.65))
@@ -48,7 +49,7 @@ def heads():
                        slab(62,80,18,-102,8,exit_x,242)])
         # Valve bowls overlap the kidney-shaped pocket, then meet the
         # separate vertical inlet and underside exhaust drillings.
-        x=62*s
+        x=half_pitch*s
         tools.extend([bore(x,190,0,52.65,13.2),card(203,x,0,88,64,31,9.4),
                       cyl(40*s,246,0,17.5,93),cyl(84*s,247,-43,15,49),cyl(exit_x,242,-104,14,80),
                       cyl(exit_x,242,-105,17,9),bore(x,210,-19,7,66),

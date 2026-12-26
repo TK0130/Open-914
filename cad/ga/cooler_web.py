@@ -103,6 +103,9 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='bankcore':
+        offsets=json.loads((here/'bank-offsets.json').read_text())
+        script+='const bankOffsets='+compact(offsets)+';\n'
     if title=='skins':
         pose=json.loads((here/'body-pose.json').read_text())
         probes=json.loads((here/'returns-joints.json').read_text())['sections']
@@ -206,5 +209,10 @@ if __name__=='__main__':
     publish('vaporcontrol')
     publish('breatherpad')
     publish('breatherintake')
+    publish('bankcore')
+    publish('bankheads')
+    publish('bankintake')
+    publish('bankexhaust')
+    publish('bankcylinders')
     publish('hingetrace')
     publish('boge')

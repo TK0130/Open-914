@@ -1,0 +1,46 @@
+{
+  "GAOffsetBarrelLF": [
+    "94 mm finned cylinder LF",
+    "P139-57",
+    "#666b6c",
+    [
+      -34.9,
+      -320.0,
+      0.0
+    ],
+    "GA bank cylinders"
+  ],
+  "GAOffsetBarrelRF": [
+    "94 mm finned cylinder RF",
+    "P139-57",
+    "#666b6c",
+    [
+      -14.9,
+      320.0,
+      0.0
+    ],
+    "GA bank cylinders"
+  ],
+  "GAOffsetBarrelLA": [
+    "94 mm finned cylinder LA",
+    "P139-57",
+    "#666b6c",
+    [
+      14.9,
+      -320.0,
+      0.0
+    ],
+    "GA bank cylinders"
+  ],
+  "GAOffsetBarrelRA": [
+    "94 mm finned cylinder RA",
+    "P139-57",
+    "#666b6c",
+    [
+      34.9,
+      320.0,
+      0.0
+    ],
+    "GA bank cylinders"
+  ]
+}

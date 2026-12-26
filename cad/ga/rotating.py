@@ -1,7 +1,7 @@
 """Forging, split bearings, piston group and 215 mm clutch interface."""
 from common import *
 
-def crankshaft():
+def crankshaft(stations=stations):
     def crank(k,name,row,q,c,d):put(k,name,row,q,c,d,'GA crankshaft')
     # Four offset pins between three mains. The outermost journal carries
     # the fan end. Each web overlaps both adjacent journals axially.
@@ -11,8 +11,14 @@ def crankshaft():
     for x,s,key in stations:
         y=s*throw*(1 if x<0 else -1)
         pieces.append(axle(x-13,y,0,25,26))
-    for x0,x1,y0,y1 in [(-106,-94,0,35.5),(-70,-54,35.5,-35.5),(-30,-15,-35.5,0),
-                        (15,30,0,-35.5),(54,70,-35.5,35.5),(94,106,35.5,0)]:
+    # Carry each cheek 1 mm onto the pin and 2 mm onto the main.
+    journals=[(-132,-104,0),(-17,17,0),(104,139,0)]
+    for x,s,key in stations:
+        journals.append((x-13,x+13,s*throw*(1 if x<0 else -1)))
+    journals.sort()
+    for (_,a,y0),(b,_,y1) in zip(journals,journals[1:]):
+        x0=a-(1 if y0 else 2)
+        x1=b+(1 if y1 else 2)
         lo,hi=min(y0,y1),max(y0,y1)
         web=yz(x0,[(lo-29,-15),(lo-13,-31),(hi+11,-31),(hi+29,-14),
                    (hi+29,14),(hi+11,31),(lo-13,31),(lo-29,15)],12,x1-x0)

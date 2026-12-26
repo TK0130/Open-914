@@ -1,0 +1,68 @@
+{
+  "GAFormCorkR": [
+    "Continuous cork gasket R",
+    "P090-53",
+    "#bc8952",
+    [
+      0.0,
+      115.0,
+      0.0
+    ],
+    "GA stamped covers"
+  ],
+  "GAFormCorkL": [
+    "Continuous cork gasket L",
+    "P090-53",
+    "#bc8952",
+    [
+      -0.0,
+      -115.0,
+      0.0
+    ],
+    "GA stamped covers"
+  ],
+  "GAFormCoverR": [
+    "Stamped steel valve cover R",
+    "P090-52",
+    "#44494d",
+    [
+      0.0,
+      196.0,
+      0.0
+    ],
+    "GA stamped covers"
+  ],
+  "GAFormCoverL": [
+    "Stamped steel valve cover L",
+    "P090-52",
+    "#44494d",
+    [
+      -0.0,
+      -196.0,
+      0.0
+    ],
+    "GA stamped covers"
+  ],
+  "GAFormBailR": [
+    "Formed cover retaining wire R",
+    "P090-54",
+    "#a2a9aa",
+    [
+      0.0,
+      272.0,
+      0.0
+    ],
+    "GA stamped covers"
+  ],
+  "GAFormBailL": [
+    "Formed cover retaining wire L",
+    "P090-54",
+    "#a2a9aa",
+    [
+      -0.0,
+      -272.0,
+      0.0
+    ],
+    "GA stamped covers"
+  ]
+}

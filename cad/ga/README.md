@@ -159,13 +159,54 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA stamped rocker boxes
+
+[Complete car with revised engine](https://tk0130.github.io/Open-914/#boxcar) · [Turn the crank through 720°](https://tk0130.github.io/Open-914/#boxfit) · [Cylinder 1](https://tk0130.github.io/Open-914/#boxstroke) · [Covers and bails](https://tk0130.github.io/Open-914/#boxpress) · [Gasket seats](https://tk0130.github.io/Open-914/#boxseat) · [Rocker cups](https://tk0130.github.io/Open-914/#boxarms)
+
+[![Pressed covers and cork, offset rocker cups and assembled valve gear](box-review.png)](https://tk0130.github.io/Open-914/#boxstroke)
+
+**Image reference CAD.** The revised cups clear the covers and cork through the modeled cycle. **Only 0.065 mm separates each outer exhaust pushrod from its head at peak lift.** Verify the outer exhaust pushrod passages, the shaft-to-gasket offset and the installed valve lift on a GA head before using this geometry to make parts. The clearance estimate excludes elastic deflection, heat, wear, production variation and gasket compression.
+
+Open [BoxFit.FCStd](BoxFit.FCStd) for the 582-piece engine study at cylinder 1 overlap. [BoxDrive.FCStd](BoxDrive.FCStd) registers the engine in the 1,220-piece drivetrain and surrounding structure at cylinder 4 firing TDC. The [1,918-part car](https://tk0130.github.io/Open-914/#boxcar) adds the remaining vehicle parts in the browser. The [previous car](https://tk0130.github.io/Open-914/#service) and [earlier interference study](https://tk0130.github.io/Open-914/#covertravel) remain available for comparison. These variants share BOM rows and do not increase the number of parts required to build the car.
+
+### Reference geometry
+
+* [Porsche PET 113-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) identifies the 021 101 471 cover, 021 101 481 gasket and 021 101 487 clamp. In the [refinished original cover](https://www.ge-ma-classics.de/Ventildeckel-fuer-Typ4-original-pulverbeschichtet) the two raised lands are about 49% of the face width apart. The [photograph](https://www.ge-ma-classics.de/media/image/product/13109/lg/ventildeckel-fuer-typ4-original-pulverbeschichtet.jpg) gives about 555 pixels between centers over a 1,131-pixel flange span. [PressedBox.step](PressedBox.step) uses 138 mm spacing, hollow lands with transverse wire grooves, a rolled outer return and a formed wire bail for each bank. The 1.15 mm sheet, draw depth and bend radii are estimates. The bail is shown without spring loading.
+* [AJUSA 11045800](https://spareto.com/products/ajusa-gasket-cylinder-head-cover/11045800) lists 280 × 110 × 4 mm. [Volkswagen Classic Parts](https://www.volkswagen-classic-parts.com/catalog/en_de/part/021101481?c=62063&ct=2&epis=034&f=type-4&g=vw-411-412) lists 275 × 130 × 4 mm for a CU/CV application. The AJUSA aspect ratio better matches the pictured outline. The model uses those nominal external dimensions with an estimated 8 mm continuous cork band and diagonally opposite R20 and R39 corners. Neither listing establishes a tolerance for the GA head.
+* The [three-stud replacement head](https://aapistons.com/products/aa-2-0l-porsche-914-912e-aircooled-cylinder-head-3-stud) shows the spring row, shaft posts and lower pushrod entries. [RimHeads.step](RimHeads.step) blends the existing casting to the revised seal face, centered 22 mm below the crank axis in this trial. Both banks support a continuous 6 mm wide band on both faces of the uncompressed cork. Per bank, the head supports 5,634 mm² and the cover supports 5,498 mm².
+* The [NOS VW inlet rocker](https://www.coolairvw.co.uk/product/022109443-type4-rocker-arm-inlet/) and [used 10 mm adjuster set](https://germansupply.com/rocker-arm-set-type-4-engine-10mm-adjusters-early-style.html) guide the offset web, short tapered cup, shoulder and projecting rim in [CupArms.step](CupArms.step). The 260 mm pushrod centers, 19.96 mm shaft and modeled 10 mm adjusters carry over. The R5.13 socket around an R5 tip leaves a deliberate 0.13 mm radial gap. The web sections, reliefs and oil drilling are estimates. The reference rocker's VW number is not assigned to the PET rows.
+
+### Clearance checks
+
+The [kinematics](#ga-valve-motion) retain the previous timing and lift assumptions. [Solid contact checks](box-check.json) repeat the eight closest piston approaches and the opening, peak and closing contacts. [At overlap](box-fit.json) none of the 588 candidate pairs involving a revised part exceeded 0.001 mm³ of overlap. [Additional checks](box-train.json) compare the forged arms with the valve, keepers, retainer, locknut and adjuster at rest, on the flank and at peak.
+
+| Interface | Smallest sampled gap |
+|---|---:|
+| Outer exhaust rocker to cover | 2.914 mm |
+| Outer exhaust rocker to cork | 2.716 mm |
+| Outer exhaust pushrod to head | 0.065 mm |
+| Inlet valve to piston | 6.489 mm |
+| Exhaust valve to piston | 7.381 mm |
+
+The closest head points at peak exhaust lift lie about 11.4 mm inboard of the gasket face. Relative to the crank datum, the right point is (123.0, 296.6, −67.2) mm and the left point is (−123.0, −296.6, −67.2) mm. Check the lower edge of each passage here. The 0.065 mm result is smaller than the uncertainty in the photo reconstruction.
+
+[Box motion](box-motion.json) includes 288 positions for the eight rocker, adjuster, nut and pushrod groups. For each interval, the test subtracts the maximum estimated travel from the midpoint gap. It subdivides until the lower bound exceeds 0.001 mm. The 140 accepted intervals cover zero to full lift. The modeled closing path retraces the opening path. The smallest bound across the tested box interfaces is 0.021 mm. [Moving valves and retainers](box-valves.json) have a separate 64-interval check. [Closest points](box-witness.json) identify the moving part at each minimum and give XYZ relative to the crank datum. These checks describe rigid bodies with the stated speed bounds. They do not certify a running engine.
+
+### Vehicle registration and reproduction
+
+The [first installation](box-context.json) exposed five flywheel bolts out of phase with the crank and the thermostat wire crossing the forward left barrel. Parking at 180° aligns the flywheel. The [installed thermostat photograph](https://www.ratwell.com/dotmac/Pictures/AVP/82-Thermostat.jpg) and [installation notes](https://www.ratwell.com/technical/Thermostats.html) guide the [alternate pulley and cable](BoxCable.step). The trial moves the pulley from X −122 to −137.25 mm relative to the crank datum, routes the 469 mm cable tangentially to the other side of the pinch screw and leaves 1.213 mm to the barrel. Verify the pulley boss and full thermostat travel on a real engine.
+
+The [intermediate check](box-drive-check.json) caught the pump tang crossing the cam slot. Rotating the driver with the cam and the idler in the opposite direction gives 0.130 mm at the slot and 0.141 mm between pump wheels. The [67 parked interface checks](box-installed.json) found no overlap above 0.001 mm³. This is a static installation check. The full-cycle tests apply to the valve gear.
+
+Starting with the [bank and timing studies](#ga-valve-motion), run `pressed_box.py`, `cup_arms.py`, `rim_heads.py`, `box_fit.py`, `box_check.py`, `box_sweep.py`, `box_witness.py` and `box_valves.py` in the project FreeCAD environment. Then run `box_context.py`, `box_cable.py`, `box_interface.py`, `box_phase.py` and `box_drive.py` in order. Publish the four part groups with [cooler_web.py](cooler_web.py). The [right head STEP audit](box-exchange.json) records the adaptive volume and boundary comparison.
+
 ## GA valve motion
 
 [720° engine cycle](https://tk0130.github.io/Open-914/#valvecycle) · [Cylinder 1](https://tk0130.github.io/Open-914/#valveone) · [Timing gears and followers](https://tk0130.github.io/Open-914/#camphase) · [Rocker and cover](https://tk0130.github.io/Open-914/#covertravel)
 
 [![Cam lobes, piston at closest intake approach and rocker cup crossing the cover lip](cycle-review.png)](https://tk0130.github.io/Open-914/#covertravel)
 
-**Image reference CAD.** The test predicts clearance between the piston crowns and all eight valves. It also predicts interference between **all eight rocker cups and the lower cover lips** at peak lift. The full car and [static service assembly](#ga-bank-cooling-and-services) remain unchanged. Use this trial to plan measurements. The lobe shape, installed valve depth, spring geometry, rocker contact and piston dish need physical verification before machining or assembly.
+**Earlier configuration.** See the [revised rocker boxes](#ga-stamped-rocker-boxes) for the new covers and clearance checks. The original test predicts clearance between the piston crowns and all eight valves. It also predicts interference between **all eight rocker cups and the lower cover lips** at peak lift. The full car and [static service assembly](#ga-bank-cooling-and-services) remain unchanged. Use this trial to plan measurements. The lobe shape, installed valve depth, spring geometry, rocker contact and piston dish need physical verification before machining or assembly.
 
 Open [ValveCycle.FCStd](ValveCycle.FCStd) for the 200-piece mechanism at cylinder 1 overlap, [CycleCover.FCStd](CycleCover.FCStd) for the nine-piece interference check at peak inlet lift, or [CycleCam.step](CycleCam.step) for the trial cam alone. In the browser, use the crank slider or jump to an event. **Firing TDC** sets the reference for the compression stroke at 0° and **Overlap** is one crank turn later. Values always refer to the assembled positions, even when parts are exploded.
 

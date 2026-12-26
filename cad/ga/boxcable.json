@@ -1,0 +1,46 @@
+{
+  "GAFormStatWire": [
+    "469 mm thermostat cable for revised left bank",
+    "P111-42",
+    "#a2a9aa",
+    [
+      -9.0,
+      -110.0,
+      -34.0
+    ],
+    "GA cable trial"
+  ],
+  "GAFormStatWheel": [
+    "Grooved cable roller for revised left bank",
+    "P111-47",
+    "#25282c",
+    [
+      -49.0,
+      -110.0,
+      -34.0
+    ],
+    "GA cable trial"
+  ],
+  "GAFormStatBolt": [
+    "M6 roller fastener for revised left bank",
+    "P111-48",
+    "#a2a9aa",
+    [
+      -68.0,
+      -110.0,
+      -34.0
+    ],
+    "GA cable trial"
+  ],
+  "GAFormStatSeal": [
+    "Roller sealing washer for revised left bank",
+    "P111-50",
+    "#c3caca",
+    [
+      -16.0,
+      -110.0,
+      -34.0
+    ],
+    "GA cable trial"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "GAFormHeadL": [
+    "Three-stud head with continuous gasket land L",
+    "P089-46",
+    "#b0aea3",
+    [
+      -0.0,
+      -395.0,
+      0.0
+    ],
+    "GA rocker box heads"
+  ],
+  "GAFormHeadR": [
+    "Three-stud head with continuous gasket land R",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      395.0,
+      0.0
+    ],
+    "GA rocker box heads"
+  ]
+}

@@ -1512,22 +1512,22 @@
   "P089-46": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankHeads.step for GAOffsetHeadL, GAOffsetHeadR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
+    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankHeads.step for GAOffsetHeadL, GAOffsetHeadR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. See cad/ga/RimHeads.step for GAFormHeadL, GAFormHeadR. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts."
   },
   "P090-53": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACorkR / GACorkL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/cycle-cover.json for predicted rocker interference with the gasket near the lower edge."
+    "note": "GACorkR / GACorkL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/cycle-cover.json for predicted rocker interference with the gasket near the lower edge. See cad/ga/PressedBox.step for GAFormCorkR, GAFormCorkL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts."
   },
   "P090-52": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACoverR / GACoverL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/CycleCover.FCStd and cad/ga/cycle-cover.json. Both modeled lower lips intersect the rocker cups at peak lift. Verify the pressed profile."
+    "note": "GACoverR / GACoverL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/CycleCover.FCStd and cad/ga/cycle-cover.json. Both modeled lower lips intersect the rocker cups at peak lift. Verify the pressed profile. See cad/ga/PressedBox.step for GAFormCoverR, GAFormCoverL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts."
   },
   "P090-54": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GABailR / GABailL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GABailR / GABailL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/PressedBox.step for GAFormBailR, GAFormBailL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts."
   },
   "P093-56": {
     "state": "Study",
@@ -1657,7 +1657,7 @@
   "P093-22": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverIAR, GAPathLeverIAL, GAPathLeverIBR, GAPathLeverIBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial inlet rocker contacts the cover before peak lift."
+    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverIAR, GAPathLeverIAL, GAPathLeverIBR, GAPathLeverIBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial inlet rocker contacts the cover before peak lift. See cad/ga/CupArms.step for GAFormLeverIAR, GAFormLeverIAL, GAFormLeverIBR, GAFormLeverIBL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts."
   },
   "P093-38": {
     "state": "Study",
@@ -1672,7 +1672,7 @@
   "P093-29": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverEAR, GAPathLeverEAL, GAPathLeverEBR, GAPathLeverEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial exhaust rocker contacts the cover before peak lift."
+    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverEAR, GAPathLeverEAL, GAPathLeverEBR, GAPathLeverEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial exhaust rocker contacts the cover before peak lift. See cad/ga/CupArms.step for GAFormLeverEAR, GAFormLeverEAL, GAFormLeverEBR, GAFormLeverEBL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts."
   },
   "P096-05": {
     "state": "Study",
@@ -2007,22 +2007,22 @@
   "P111-47": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GAStatWheel. GA air cooling study. Geometry and installation unverified."
+    "note": "GAStatWheel. GA air cooling study. Geometry and installation unverified. See cad/ga/BoxCable.step for GAFormStatWheel. Pulley location is provisional. Confirm on an original GA case."
   },
   "P111-48": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GAStatBolt. GA air cooling study. Geometry and installation unverified."
+    "note": "GAStatBolt. GA air cooling study. Geometry and installation unverified. See cad/ga/BoxCable.step for GAFormStatBolt. Pulley location is provisional. Confirm on an original GA case."
   },
   "P111-50": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GAStatSeal. GA air cooling study. Geometry and installation unverified."
+    "note": "GAStatSeal. GA air cooling study. Geometry and installation unverified. See cad/ga/BoxCable.step for GAFormStatSeal. Pulley location is provisional. Confirm on an original GA case."
   },
   "P111-42": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GAStatWire. GA air cooling study. Geometry and installation unverified."
+    "note": "GAStatWire. GA air cooling study. Geometry and installation unverified. See cad/ga/BoxCable.step for GAFormStatWire. Pulley location is provisional. Confirm on an original GA case."
   },
   "P107-06": {
     "state": "Study",

@@ -1,0 +1,578 @@
+{
+  "IAL base Valve": [
+    2.252068,
+    0.0
+  ],
+  "IAL base Retainer": [
+    2.060328,
+    0.0
+  ],
+  "IAL base Adjust": [
+    0.07,
+    0.0
+  ],
+  "IAL base Locknut": [
+    0.1,
+    0.0
+  ],
+  "IAL base Lock1": [
+    3.842325,
+    0.0
+  ],
+  "IAL base Lock2": [
+    3.842325,
+    0.0
+  ],
+  "IAL flank Valve": [
+    2.565358,
+    0.0
+  ],
+  "IAL flank Retainer": [
+    3.538016,
+    0.0
+  ],
+  "IAL flank Adjust": [
+    0.07,
+    0.0
+  ],
+  "IAL flank Locknut": [
+    0.1,
+    0.0
+  ],
+  "IAL flank Lock1": [
+    4.634592,
+    0.0
+  ],
+  "IAL flank Lock2": [
+    4.634592,
+    0.0
+  ],
+  "IAL peak Valve": [
+    2.778686,
+    0.0
+  ],
+  "IAL peak Retainer": [
+    4.899244,
+    0.0
+  ],
+  "IAL peak Adjust": [
+    0.07,
+    0.0
+  ],
+  "IAL peak Locknut": [
+    0.1,
+    0.0
+  ],
+  "IAL peak Lock1": [
+    4.100904,
+    0.0
+  ],
+  "IAL peak Lock2": [
+    4.100904,
+    0.0
+  ],
+  "EAL base Valve": [
+    1.968442,
+    0.0
+  ],
+  "EAL base Retainer": [
+    2.060328,
+    0.0
+  ],
+  "EAL base Adjust": [
+    0.07,
+    0.0
+  ],
+  "EAL base Locknut": [
+    0.1,
+    0.0
+  ],
+  "EAL base Lock1": [
+    3.842325,
+    0.0
+  ],
+  "EAL base Lock2": [
+    3.842325,
+    0.0
+  ],
+  "EAL flank Valve": [
+    2.288997,
+    0.0
+  ],
+  "EAL flank Retainer": [
+    3.286978,
+    0.0
+  ],
+  "EAL flank Adjust": [
+    0.07,
+    0.0
+  ],
+  "EAL flank Locknut": [
+    0.1,
+    0.0
+  ],
+  "EAL flank Lock1": [
+    4.767177,
+    0.0
+  ],
+  "EAL flank Lock2": [
+    4.767177,
+    0.0
+  ],
+  "EAL peak Valve": [
+    2.478998,
+    0.0
+  ],
+  "EAL peak Retainer": [
+    4.886141,
+    0.0
+  ],
+  "EAL peak Adjust": [
+    0.07,
+    0.0
+  ],
+  "EAL peak Locknut": [
+    0.1,
+    0.0
+  ],
+  "EAL peak Lock1": [
+    4.299693,
+    0.0
+  ],
+  "EAL peak Lock2": [
+    4.299693,
+    0.0
+  ],
+  "IAR base Valve": [
+    2.252068,
+    0.0
+  ],
+  "IAR base Retainer": [
+    2.060328,
+    0.0
+  ],
+  "IAR base Adjust": [
+    0.07,
+    0.0
+  ],
+  "IAR base Locknut": [
+    0.1,
+    0.0
+  ],
+  "IAR base Lock1": [
+    3.842325,
+    0.0
+  ],
+  "IAR base Lock2": [
+    3.842325,
+    0.0
+  ],
+  "IAR flank Valve": [
+    2.565358,
+    0.0
+  ],
+  "IAR flank Retainer": [
+    3.538016,
+    0.0
+  ],
+  "IAR flank Adjust": [
+    0.07,
+    0.0
+  ],
+  "IAR flank Locknut": [
+    0.1,
+    0.0
+  ],
+  "IAR flank Lock1": [
+    4.634592,
+    0.0
+  ],
+  "IAR flank Lock2": [
+    4.634592,
+    0.0
+  ],
+  "IAR peak Valve": [
+    2.778686,
+    0.0
+  ],
+  "IAR peak Retainer": [
+    4.899244,
+    0.0
+  ],
+  "IAR peak Adjust": [
+    0.07,
+    0.0
+  ],
+  "IAR peak Locknut": [
+    0.1,
+    0.0
+  ],
+  "IAR peak Lock1": [
+    4.100904,
+    0.0
+  ],
+  "IAR peak Lock2": [
+    4.100904,
+    0.0
+  ],
+  "EAR base Valve": [
+    1.968442,
+    0.0
+  ],
+  "EAR base Retainer": [
+    2.060328,
+    0.0
+  ],
+  "EAR base Adjust": [
+    0.07,
+    0.0
+  ],
+  "EAR base Locknut": [
+    0.1,
+    0.0
+  ],
+  "EAR base Lock1": [
+    3.842325,
+    0.0
+  ],
+  "EAR base Lock2": [
+    3.842325,
+    0.0
+  ],
+  "EAR flank Valve": [
+    2.288997,
+    0.0
+  ],
+  "EAR flank Retainer": [
+    3.286978,
+    0.0
+  ],
+  "EAR flank Adjust": [
+    0.07,
+    0.0
+  ],
+  "EAR flank Locknut": [
+    0.1,
+    0.0
+  ],
+  "EAR flank Lock1": [
+    4.767177,
+    0.0
+  ],
+  "EAR flank Lock2": [
+    4.767177,
+    0.0
+  ],
+  "EAR peak Valve": [
+    2.478998,
+    0.0
+  ],
+  "EAR peak Retainer": [
+    4.886141,
+    0.0
+  ],
+  "EAR peak Adjust": [
+    0.07,
+    0.0
+  ],
+  "EAR peak Locknut": [
+    0.1,
+    0.0
+  ],
+  "EAR peak Lock1": [
+    4.299693,
+    0.0
+  ],
+  "EAR peak Lock2": [
+    4.299693,
+    0.0
+  ],
+  "IBR base Valve": [
+    2.252068,
+    0.0
+  ],
+  "IBR base Retainer": [
+    2.060328,
+    0.0
+  ],
+  "IBR base Adjust": [
+    0.07,
+    0.0
+  ],
+  "IBR base Locknut": [
+    0.1,
+    0.0
+  ],
+  "IBR base Lock1": [
+    3.842325,
+    0.0
+  ],
+  "IBR base Lock2": [
+    3.842325,
+    0.0
+  ],
+  "IBR flank Valve": [
+    2.564489,
+    0.0
+  ],
+  "IBR flank Retainer": [
+    3.532944,
+    0.0
+  ],
+  "IBR flank Adjust": [
+    0.07,
+    0.0
+  ],
+  "IBR flank Locknut": [
+    0.1,
+    0.0
+  ],
+  "IBR flank Lock1": [
+    4.636448,
+    0.0
+  ],
+  "IBR flank Lock2": [
+    4.636448,
+    0.0
+  ],
+  "IBR peak Valve": [
+    2.778495,
+    0.0
+  ],
+  "IBR peak Retainer": [
+    4.899863,
+    0.0
+  ],
+  "IBR peak Adjust": [
+    0.07,
+    0.0
+  ],
+  "IBR peak Locknut": [
+    0.1,
+    0.0
+  ],
+  "IBR peak Lock1": [
+    4.101511,
+    0.0
+  ],
+  "IBR peak Lock2": [
+    4.101511,
+    0.0
+  ],
+  "EBR base Valve": [
+    1.968442,
+    0.0
+  ],
+  "EBR base Retainer": [
+    2.060328,
+    0.0
+  ],
+  "EBR base Adjust": [
+    0.07,
+    0.0
+  ],
+  "EBR base Locknut": [
+    0.1,
+    0.0
+  ],
+  "EBR base Lock1": [
+    3.842325,
+    0.0
+  ],
+  "EBR base Lock2": [
+    3.842325,
+    0.0
+  ],
+  "EBR flank Valve": [
+    2.292539,
+    0.0
+  ],
+  "EBR flank Retainer": [
+    3.306871,
+    0.0
+  ],
+  "EBR flank Adjust": [
+    0.07,
+    0.0
+  ],
+  "EBR flank Locknut": [
+    0.1,
+    0.0
+  ],
+  "EBR flank Lock1": [
+    4.760202,
+    0.0
+  ],
+  "EBR flank Lock2": [
+    4.760202,
+    0.0
+  ],
+  "EBR peak Valve": [
+    2.480045,
+    0.0
+  ],
+  "EBR peak Retainer": [
+    4.900723,
+    0.0
+  ],
+  "EBR peak Adjust": [
+    0.07,
+    0.0
+  ],
+  "EBR peak Locknut": [
+    0.1,
+    0.0
+  ],
+  "EBR peak Lock1": [
+    4.296037,
+    0.0
+  ],
+  "EBR peak Lock2": [
+    4.296037,
+    0.0
+  ],
+  "IBL base Valve": [
+    2.252068,
+    0.0
+  ],
+  "IBL base Retainer": [
+    2.060328,
+    0.0
+  ],
+  "IBL base Adjust": [
+    0.07,
+    0.0
+  ],
+  "IBL base Locknut": [
+    0.1,
+    0.0
+  ],
+  "IBL base Lock1": [
+    3.842325,
+    0.0
+  ],
+  "IBL base Lock2": [
+    3.842325,
+    0.0
+  ],
+  "IBL flank Valve": [
+    2.564489,
+    0.0
+  ],
+  "IBL flank Retainer": [
+    3.532944,
+    0.0
+  ],
+  "IBL flank Adjust": [
+    0.07,
+    0.0
+  ],
+  "IBL flank Locknut": [
+    0.1,
+    0.0
+  ],
+  "IBL flank Lock1": [
+    4.636448,
+    0.0
+  ],
+  "IBL flank Lock2": [
+    4.636448,
+    0.0
+  ],
+  "IBL peak Valve": [
+    2.778495,
+    0.0
+  ],
+  "IBL peak Retainer": [
+    4.899863,
+    0.0
+  ],
+  "IBL peak Adjust": [
+    0.07,
+    0.0
+  ],
+  "IBL peak Locknut": [
+    0.1,
+    0.0
+  ],
+  "IBL peak Lock1": [
+    4.101511,
+    0.0
+  ],
+  "IBL peak Lock2": [
+    4.101511,
+    0.0
+  ],
+  "EBL base Valve": [
+    1.968442,
+    0.0
+  ],
+  "EBL base Retainer": [
+    2.060328,
+    0.0
+  ],
+  "EBL base Adjust": [
+    0.07,
+    0.0
+  ],
+  "EBL base Locknut": [
+    0.1,
+    0.0
+  ],
+  "EBL base Lock1": [
+    3.842325,
+    0.0
+  ],
+  "EBL base Lock2": [
+    3.842325,
+    0.0
+  ],
+  "EBL flank Valve": [
+    2.292539,
+    0.0
+  ],
+  "EBL flank Retainer": [
+    3.306871,
+    0.0
+  ],
+  "EBL flank Adjust": [
+    0.07,
+    0.0
+  ],
+  "EBL flank Locknut": [
+    0.1,
+    0.0
+  ],
+  "EBL flank Lock1": [
+    4.760202,
+    0.0
+  ],
+  "EBL flank Lock2": [
+    4.760202,
+    0.0
+  ],
+  "EBL peak Valve": [
+    2.480045,
+    0.0
+  ],
+  "EBL peak Retainer": [
+    4.900723,
+    0.0
+  ],
+  "EBL peak Adjust": [
+    0.07,
+    0.0
+  ],
+  "EBL peak Locknut": [
+    0.1,
+    0.0
+  ],
+  "EBL peak Lock1": [
+    4.296037,
+    0.0
+  ],
+  "EBL peak Lock2": [
+    4.296037,
+    0.0
+  ]
+}

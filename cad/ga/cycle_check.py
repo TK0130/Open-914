@@ -39,7 +39,7 @@ def pose(k,q,t):
         return moved(coil if s>0 else spun(coil,Z,180),V(x,0,219))
     return q
 
-def validate(model,items):
+def validate(model,items,report_file='cycle-check.json'):
     events=data(dest/'cycle-events.json')
     report={}
     for station,(p,phase,num) in cy.order.items():
@@ -72,7 +72,7 @@ def validate(model,items):
                     cam_face_mm=gap(cam,tappet),cam_overlap_mm3=round(volume(cam,tappet),6))
                 print(tag,label,r[label],flush=True)
             report[tag]=r
-    (dest/'cycle-check.json').write_text(json.dumps(report,indent=2)+'\n')
+    (dest/report_file).write_text(json.dumps(report,indent=2)+'\n')
 
 if __name__=='__main__':
     model,items=inputs()

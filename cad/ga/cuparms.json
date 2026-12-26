@@ -1,0 +1,90 @@
+{
+  "GAFormLeverIAR": [
+    "Inlet rocker with drilled cup IA R",
+    "P093-22",
+    "#928e83",
+    [
+      -37.0,
+      110.0,
+      0.0
+    ],
+    "GA forged rockers"
+  ],
+  "GAFormLeverIAL": [
+    "Inlet rocker with drilled cup IA L",
+    "P093-22",
+    "#928e83",
+    [
+      37.0,
+      -110.0,
+      0.0
+    ],
+    "GA forged rockers"
+  ],
+  "GAFormLeverEAR": [
+    "Exhaust rocker with drilled cup EA R",
+    "P093-29",
+    "#928e83",
+    [
+      -37.0,
+      110.0,
+      0.0
+    ],
+    "GA forged rockers"
+  ],
+  "GAFormLeverEAL": [
+    "Exhaust rocker with drilled cup EA L",
+    "P093-29",
+    "#928e83",
+    [
+      37.0,
+      -110.0,
+      0.0
+    ],
+    "GA forged rockers"
+  ],
+  "GAFormLeverIBR": [
+    "Inlet rocker with drilled cup IB R",
+    "P093-22",
+    "#928e83",
+    [
+      37.0,
+      110.0,
+      0.0
+    ],
+    "GA forged rockers"
+  ],
+  "GAFormLeverIBL": [
+    "Inlet rocker with drilled cup IB L",
+    "P093-22",
+    "#928e83",
+    [
+      -37.0,
+      -110.0,
+      0.0
+    ],
+    "GA forged rockers"
+  ],
+  "GAFormLeverEBR": [
+    "Exhaust rocker with drilled cup EB R",
+    "P093-29",
+    "#928e83",
+    [
+      37.0,
+      110.0,
+      0.0
+    ],
+    "GA forged rockers"
+  ],
+  "GAFormLeverEBL": [
+    "Exhaust rocker with drilled cup EB L",
+    "P093-29",
+    "#928e83",
+    [
+      -37.0,
+      -110.0,
+      0.0
+    ],
+    "GA forged rockers"
+  ]
+}

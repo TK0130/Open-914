@@ -733,13 +733,13 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
     assert len(detail)==count and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
     pairs=read(ga_folder/(tag+'-fit.json'))
-    assert (pairs or title in ('HingeTrace','DashSeal','BankHeads','BankIntake','BankCylinders','CycleCam')) and max(pairs.values(),default=0)<.001
+    assert (pairs or title in ('HingeTrace','DashSeal','BankHeads','BankIntake','BankCylinders','CycleCam','RimHeads','CupArms')) and max(pairs.values(),default=0)<.001
     # FreeCAD writes a single product directly, with no assembly wrapper.
     expected=[] if count==1 else [title.encode()]
     expected.extend((k+'  '+v[0]).encode() for k,v in detail.items())
@@ -759,7 +759,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -914,6 +914,75 @@ assert len(fit['overlap'])==370 and max(fit['overlap'].values())<.001
 for tag in ('IAL','IBL','EAL','EBL'):
     clashes={k:v for k,v in fit[tag].items() if v>.001}
     assert len(clashes)==1 and abs(clashes['GAPathLever'+tag+' GACoverL']-cover_hits[tag]['peak_overlap_mm3'])<.001
+box_parts=set().union(*(read(ga_folder/(t+'.json')) for t in ('pressedbox','cuparms','rimheads')))
+def replaced_box(k):
+    return k.replace('FormLever','PathLever').replace('FormHead','OffsetHead').replace('Form','')
+stock_box={replaced_box(k) for k in box_parts}
+assert len(box_parts)==16 and stock_box<=service_keys
+box_keys=service_keys-stock_box-{'GACam'}|box_parts|{'GACycleCam'}
+assert len(box_keys)==582 and features(ga_folder/'BoxFit.FCStd')==dict.fromkeys(box_keys,'Part::Feature')
+seating=read(ga_folder/'box-fit.json')
+assert len(seating['pairs_mm3'])==588 and max(seating['pairs_mm3'].values())<.001
+for hand in 'LR':
+    area=seating['contact_mm2']
+    assert abs(area['Head'+hand]-area['land'+hand])<.001 and area['Cover'+hand]>5497
+    assert area['Head'+hand+'_unsupported']==area['Cover'+hand+'_unsupported']==0
+for table in ['box-valves','box-motion']:
+    limits=read(ga_folder/(table+'.json'))
+    assert set(limits)==set(contacts)
+    for tag,m in limits.items():
+        assert abs(m['max_rad']*180/3.14159265359-events[tag[:2]]['rocker_deg'])<.00001
+        last=0
+        for a,b,mid,gap,low in m['intervals']:
+            assert a==last and b>a and mid==(a+b)/2
+            assert abs(low-(gap-m['speed_bound']*(b-a)/2))<1.e-8 and low>.001
+            last=b
+        assert last==m['max_rad'] and min(r[-1] for r in m['intervals'])==m['lower_mm']
+        if table=='box-motion':
+            samples={row['angle_rad']:row['gap_mm'] for row in m['samples']}
+            assert min(samples[0.]['Head'],samples[last]['Head'])>.06
+            for _,_,mid,gap,_ in m['intervals']:
+                assert min(samples[mid].values())==gap
+            assert min(g['Cover'] for g in samples.values())>2.9 and min(g['Cork'] for g in samples.values())>2.7
+witness=read(ga_folder/'box-witness.json')
+motion=read(ga_folder/'box-motion.json')
+assert set(witness)==set(motion)
+for tag,distances in witness.items():
+    assert set(distances)=={'Cover','Cork','Head'}
+    for key,w in distances.items():
+        near=min(motion[tag]['samples'],key=lambda row:row['gap_mm'][key])
+        assert w['angle_rad']==near['angle_rad'] and abs(w['gap_mm']-near['gap_mm'][key])<1e-6
+        assert w['moving'].endswith(tag) and len(w['moving_xyz_mm'])==len(w['fixed_xyz_mm'])==3
+        assert abs(sum((x-y)**2 for x,y in zip(w['moving_xyz_mm'],w['fixed_xyz_mm']))**.5-w['gap_mm'])<1e-6
+    if tag.startswith('EB'):
+        assert distances['Head']['moving']=='GAPathPush'+tag
+        assert all(distances[k]['moving']=='GAFormLever'+tag for k in ('Cover','Cork'))
+box_check=read(ga_folder/'box-check.json')
+assert set(box_check)==set(contacts)
+for tag,d in box_check.items():
+    assert d['piston_valve_mm']==contacts[tag]['piston_valve_mm'] and d['tube_rod_mm']>.5
+    for mark in ('opening','maximum','closing'):
+        rec=d[mark]
+        assert abs(rec['cup_ball_mm']-.13)<.001 and max(rec['cam_face_mm'],rec['adjuster_mm'],rec['adjuster_overlap_mm3'],rec['cam_overlap_mm3'])<.001
+checks=read(ga_folder/'box-train.json')
+assert len(checks)==144 and min(v[0] for v in checks.values())>.069 and not any(v[1] for v in checks.values())
+rim_step=read(ga_folder/'box-exchange.json')
+assert set(rim_step)=={'RimHeads-GAFormHeadR'}
+for audit in rim_step.values():
+    assert audit['adaptive_delta_mm3']<.1 and audit['centroid_delta_mm']<.001 and audit['boundary_mm']<.001
+context=read(ga_folder/'box-context.json')
+assert len(context['replaced'])==72 and len(context['pairs_mm3'])==242 and len(context['conflicts_mm3'])==6
+prior_line=(root/'viewer/boxcable.js').read_text().splitlines()[2]
+assert prior_line=='const priorBankParts='+json.dumps(context['replaced'],separators=(',',':'))+';'
+discard=service_keys|set(context['replaced'])|{'GAStatWire','GAStatWheel','GAStatBolt','GAStatSeal'}
+retained=set(features(ga_folder/'InductionDrive.FCStd'))-discard
+installed=retained|box_keys|set(read(ga_folder/'boxcable.json'))
+assert len(retained)==634 and len(installed)==1220 and features(ga_folder/'BoxDrive.FCStd')==dict.fromkeys(installed,'Part::Feature')
+parked=read(ga_folder/'box-installed.json')
+assert parked['crank_deg']==180 and parked['gaps_mm']['GAOffsetBarrelLF']>1.2
+assert parked['unphased_mm3']==read(ga_folder/'box-drive-check.json')['conflicts_mm3']
+assert set(parked['unphased_mm3'])=={'GACycleCam GAPumpDrive'} and min(parked['pump_clearances_mm'].values())>=.13
+assert not parked['conflicts_mm3'] and len(parked['pairs_mm3'])==67 and max(parked['pairs_mm3'].values())<.001
 breather=read(ga_folder/'breather-check.json')
 revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))
 assert len(revised)==192 and not set(breather['replaced']).intersection(revised)

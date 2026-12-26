@@ -27,7 +27,7 @@ def barrels():
         nut=hexagon(17,end-12.4,10).cut(cyl(0,0,end-14,5.1,14))
         fix('Nut','M10 cylinder head nut','P090-30',along(nut),turned,520)
 
-def heads(bank_x=-20,half_pitch=62):
+def heads(bank_x=-20,half_pitch=62,rail=None):
     studs=stud_grid(half_pitch)
     # Working from the two-register face toward the rocker gasket plane.
     head=card(194,0,0,304,154,36,13)
@@ -55,13 +55,22 @@ def heads(bank_x=-20,half_pitch=62):
                       cyl(exit_x,242,-105,17,9),bore(x,210,-19,7,66),
                       cyl(exit_x,215,-104,4.15,21),cyl(exit_x,269,-104,4.15,21)])
     tools.extend([cyl(x,y,56,4.15,36) for x,y in [(-65,238),(0,264),(65,238)]])
-    head=joined(head,bosses).cut(card(268,0,-9,258,105,27,50))
+    if rail is None:
+        head=joined(head,bosses).cut(card(268,0,-9,258,105,27,50))
+    else:
+        bosses[1],gallery=rail()
+        head=joined(head,bosses).cut(gallery)
     head=joined(head,[bore(x,267,z,12,23) for x,z in studs if z<0])
     # Counterbored upper row is accessible through the fin stack.
     tools.extend([bore(x,189,z,5.55,118) for x,z in studs])
-    tools.extend([bore(x,241 if z>0 else 290,z,11.4,78) for x,z in studs])
+    # The upper studs end at 255.5. Limit the counterbore before the
+    # offset rim, and stop tube clearance beyond the 232 mm tube end.
+    tools.extend([bore(x,241 if z>0 else 290,z,11.4,47 if rail and z>0 else 78) for x,z in studs])
     for key,x,p,n in runs:
-        tools.append(tunnel(p,n,134,148,15.65))
+        tools.append(tunnel(p,n,134,108 if rail else 148,15.65))
+        if rail:
+            # Beyond the tube socket only the moving rod needs a passage.
+            tools.append(tunnel(p,n,239,41,9.8))
     head=joined(head,[axle(-141,282,-9,8.5,10),axle(131,282,-9,8.5,10)])
     head=head.cut(tuple(tools+[axle(-144,282,-9,2.65,18),axle(126,282,-9,2.65,18)]))
     head=head_mounts(seats_and_bores(head))

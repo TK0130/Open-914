@@ -1,5 +1,7 @@
 # 914 service parts by number
 
+[December 27 review and measurements still needed](review-2026-12-27.md)
+
 [Review each number and its PET pages](index.md) · [Hex bolts](https://tk0130.github.io/Open-914/#pethexbolts) · [Washers](https://tk0130.github.io/Open-914/#petwashers) · [O-rings](https://tk0130.github.io/Open-914/#petorings) · [Flat seals](https://tk0130.github.io/Open-914/#petsealrings)
 
 ![Three review trays of hardware and seals](review.png)
@@ -9,6 +11,21 @@
 ## Evidence
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
+
+### Valve adjuster, generator and M10 nuts
+
+[Inspect four numbers](https://tk0130.github.io/Open-914/#petdrivenuts) · [STEP and native file](index.md#drivetrain-and-lamp-nuts) · [Eight adjuster checks](adjuster-check.json) · [Interference section](adjuster-section.svg)
+
+![M8 valve adjuster nut, M10 nut and M14 generator nut](drivenut-review.png)
+
+**Do not interchange the two adjuster sizes.** The [US PET page 93](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=93) lists 900 078 011 00 as M8 × 1 alongside the M10 × 1 alternative 028 109 453. [Cool Air](https://www.coolairvw.co.uk/product/nutm810013-8mm-valve-adjusting-screw-nut/) gives 13 across flats for the M8 type. A 6.5 high section is provisional. [The geometric check](adjuster_check.py) reopens BankService and measures all eight screw diameters at 10 and the old smooth nut bores at 10.12. At every original nut center a 6.4 long annulus of radii 4.40 and 4.95 lies entirely inside both the alternate nut material and the original screw. This establishes at least **103.39 mm³ interference per station**. Verify engine number, rocker tapping and screw before selecting an alternative. Leave 039 109 451 open until its length, tip and slot can be established.
+
+| PET reference | Dimensions and confidence |
+| --- | --- |
+| N 101 552 10 and N 011 010 6 · pages 182 and 448 | [Eurospares](https://www.eurospares.co.uk/parts/n10155210/porsche) identifies the former as M10 DIN 934. The [period dimensions](https://andrewsfasteners.uk/standards/din-934-hexagon-nuts-basic-dimensions/) give pitch 1.5, flats 17 and height 8. Both PET positions list the other M10 number as well. Reuse of that envelope is an estimate. Check finish, height and thread on the original. |
+| 900 078 005 01 · page 402 | [Generator position 5](https://www.design911.co.uk/diagrams/d/49479/022903023A) gives M14 × 1.5. [Würth](https://eshop.wuerth.com.mt/hexagon-nut-with-fine-thread-5) and [Dresselhaus](https://eshop.dresselhaus.de/de/Alle-Produkte/Normteile%3A-DIN-931-988/DIN-934-ISO-4032-Sechskantmuttern/Sechskantmuttern-Feingewinde-Kl.10/MU-6KT-DIN934-ST10-00001-M14X1-5-a10005754/) support a DIN 934 trial at 11 high with 22 flats. |
+
+All four STEP bores passed a total of 113 helical root and crest probe pairs. FreeCAD reported five C0 continuity flags on each generated M8 and M10 thread profile. The builder accepts only this specific sweep continuity diagnostic after topology validation. Thread class, locking performance and installed engagement remain unverified.
 
 ### Rubber service parts and damping stock
 
@@ -477,6 +494,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py), [locating_check.py](locating_check.py), [plain_check.py](plain_check.py), [piston_check.py](piston_check.py), [fork_check.py](fork_check.py), [key_check.py](key_check.py), [hose_check.py](hose_check.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py), [adjuster_check.py](adjuster_check.py), [adjuster_section.py](adjuster_section.py), [locating_check.py](locating_check.py), [plain_check.py](plain_check.py), [piston_check.py](piston_check.py), [fork_check.py](fork_check.py), [key_check.py](key_check.py), [hose_check.py](hose_check.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

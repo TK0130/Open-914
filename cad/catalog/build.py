@@ -677,7 +677,7 @@ def shape(item):
         return q,spec['usage']+f' section {a:g} ID x {b:g} OD',color
     if title=='Pins':return pin_shape(**spec)
     if title=='ShaftSeals':return shaft_seal(**spec)
-    if title=='HexNuts':return nut_shape(**spec)
+    if title in ('HexNuts','DriveNuts'):return nut_shape(**spec)
     if title=='HexBolts':
         q=bolt_shape(**spec)
         d,l,p,k=map(spec.get,('diameter','length','pitch','height'))
@@ -715,7 +715,7 @@ def layout(items):
     packed=[]
     cache={}
     for key,item in items:
-        if item['group'] in ('PanelScrews','TrimScrews','MachineScrews','ToothedWashers','EngineStuds','RepairStuds','ClevisForks'):
+        if item['group'] in ('DriveNuts','PanelScrews','TrimScrews','MachineScrews','ToothedWashers','EngineStuds','RepairStuds','ClevisForks'):
             signature=json.dumps(item['dimensions'])
             if signature not in cache:cache[signature]=shape(item)
             q,name,color=cache[signature]
@@ -767,7 +767,7 @@ def build(title,items):
     native=here/(title+'.FCStd')
     doc.saveAs(str(native))
     def compare(path,key,a,b,dv,dc):
-        if title=='HexNuts':
+        if title in ('HexNuts','DriveNuts'):
             spec=result[key]['dimensions']
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
         if title in ('MainJournals','RodShells'):

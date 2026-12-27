@@ -7298,5 +7298,35 @@
     "state": "Study",
     "path": "cad/catalog/RadialSeals.step",
     "note": "PETPCG20130100. Sportomatic G seal 12 x 18 x 3. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert. Only the G section omits the spring. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P402-41": {
+    "state": "Study",
+    "path": "cad/catalog/DriveNuts.step",
+    "note": "PET90007800501. Hex nut M14 x 1.5, AF 22, height 11. Dimensions in mm. Loose part only. M8 x 1 valve adjuster, two M10 alternatives and an M14 x 1.5 generator nut. Basic DIN sections. The M8 nut is incompatible with the GA study using M10 adjusters. See cad/catalog/README.md."
+  },
+  "P182-54": {
+    "state": "Study",
+    "path": "cad/catalog/DriveNuts.step",
+    "note": "PETN0110106. Hex nut M10 x 1.5, AF 17, height 8. Dimensions in mm. Loose part only. M8 x 1 valve adjuster, two M10 alternatives and an M14 x 1.5 generator nut. Basic DIN sections. The M8 nut is incompatible with the GA study using M10 adjusters. See cad/catalog/README.md."
+  },
+  "P448-28": {
+    "state": "Study",
+    "path": "cad/catalog/DriveNuts.step",
+    "note": "PETN0110106. Hex nut M10 x 1.5, AF 17, height 8. Dimensions in mm. Loose part only. M8 x 1 valve adjuster, two M10 alternatives and an M14 x 1.5 generator nut. Basic DIN sections. The M8 nut is incompatible with the GA study using M10 adjusters. See cad/catalog/README.md."
+  },
+  "P182-57": {
+    "state": "Study",
+    "path": "cad/catalog/DriveNuts.step",
+    "note": "PETN10155210. Hex nut M10 x 1.5, AF 17, height 8. Dimensions in mm. Loose part only. M8 x 1 valve adjuster, two M10 alternatives and an M14 x 1.5 generator nut. Basic DIN sections. The M8 nut is incompatible with the GA study using M10 adjusters. See cad/catalog/README.md."
+  },
+  "P448-30": {
+    "state": "Study",
+    "path": "cad/catalog/DriveNuts.step",
+    "note": "PETN10155210. Hex nut M10 x 1.5, AF 17, height 8. Dimensions in mm. Loose part only. M8 x 1 valve adjuster, two M10 alternatives and an M14 x 1.5 generator nut. Basic DIN sections. The M8 nut is incompatible with the GA study using M10 adjusters. See cad/catalog/README.md."
+  },
+  "P093-45": {
+    "state": "Study",
+    "path": "cad/catalog/DriveNuts.step",
+    "note": "PET90007801100. Hex nut M8 x 1, AF 13, height 6.5. Dimensions in mm. Loose part only. M8 x 1 valve adjuster, two M10 alternatives and an M14 x 1.5 generator nut. Basic DIN sections. The M8 nut is incompatible with the GA study using M10 adjusters. See cad/catalog/README.md."
   }
 }

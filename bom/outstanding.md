@@ -2,22 +2,22 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,426 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,422 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,069 open rows, 1,633 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,063 open rows, 1,627 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 229 | 291 |
+| [1 · Engine](#group-1) | 228 | 290 |
 | [2 · Fuel, exhaust & heat](#group-2) | 38 | 49 |
-| [3 · Clutch & transaxle](#group-3) | 154 | 176 |
+| [3 · Clutch & transaxle](#group-3) | 152 | 172 |
 | [4 · Front axle & steering](#group-4) | 78 | 80 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
 | [6 · Wheels & brakes](#group-6) | 96 | 109 |
 | [7 · Controls & pedals](#group-7) | 81 | 97 |
 | [8 · Body, trim & ventilation](#group-8) | 374 | 421 |
-| [9 · Electrical & accessories](#group-9) | 348 | 378 |
+| [9 · Electrical & accessories](#group-9) | 347 | 377 |
 
 ## Group 0
 
@@ -135,7 +135,6 @@ Engine
 | 021 109 027 M | 1 | 113-05 · Camshaft · with Wheel + 3 · [P092-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=92) |
 | 022 109 443 | 1 | 113-05 · Rocker arm · Intake · [P093-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=93) |
 | 039 109 451 | 1 | 113-05 · Adjusting screw · Valve · [P093-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=93) |
-| 900 078 011 00 | 1 | 113-05 · Hexagon nut · M 8 X 1 · [P093-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=93) |
 | 022 109 601 | 1 | 113-05 · Intake valve · $ 41 MM · [P093-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=93) |
 | 022 109 612 A | 1 | 113-05 · Exhaust valve · $ 34 MM · [P094-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=94) |
 | 021 115 421 C | 1 | 114-00 · Compression spring · for Relief valve · [P096-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=96) |
@@ -342,8 +341,6 @@ Clutch & transaxle
 | 901 301 191 23 | 2 | 302-00 · Gasket · for Transmission case 0,2 MM · [P181-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181)<br>398-00 · Gasket · for Transmission case 0,2 MM · [P220-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 914 613 491 00 | 2 | 302-00 · Protection cap · [P181-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181)<br>604-00 · Protection cap · [P262-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=262) |
 | 113 301 185 A | 2 | 302-00 · O-ring · for Transmission cover Lateral · [P182-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=182)<br>398-00 · O-ring · for Transmission cover Lateral · [P220-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
-| N 011 010 6 | 2 | 302-00 · Hexagon nut · M 10 · [P182-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=182)<br>905-00 · Hexagon nut · M 10 · [P448-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=448) |
-| N 101 552 10 | 2 | 302-00 · Hexagon nut · M 10 · [P182-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=182)<br>905-00 · Hexagon nut · M 10 · [P448-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=448) |
 | 901 301 392 12 | 2 | 302-05 · Gasket · for Transmission cover · [P185-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=185)<br>398-00 · Gasket · for Transmission cover Front · [P220-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 999 611 919 20 | 2 | 302-05 · Ground strap · [P185-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=185)<br>902-10 · Ground strap · Transmission suspension · [P408-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=408) |
 | 901 302 901 02 | 2 | 303-00 · Ring gear and pinion shaft · 7:31 · [P187-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=187)<br>305-00 · Ring gear and pinion shaft · Drive shaft And Seat 7 : 31 · [P197-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197) |
@@ -1283,7 +1280,6 @@ Electrical & accessories
 | 021 903 109 A | 1 | 902-05 · V-belt pulley · M &gt;&gt; W0 250 000 M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;EC0 037 551 M &gt;&gt;GA0 016 000 · [P402-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
 | 068 903 137 D | 1 | 902-05 · V-belt · [P402-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
 | N 011 565 3 | 1 | 902-05 · Washer · 15 · [P402-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
-| 900 078 005 01 | 1 | 902-05 · Hexagon nut · M 14 X 1,5 · [P402-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
 | 021 903 203 | 1 | 902-05 · Gasket · for Generator M &gt;&gt; W0 250 000 M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;EC0 037 551 M &gt;&gt;GA0 016 000 · [P402-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
 | 021 903 209 | 1 | 902-05 · Gasket · [P402-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
 | 022 903 213 | 1 | 902-05 · Claw-pole rotor · [P402-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |

@@ -353,6 +353,19 @@ Compare the 8.5 mm oil seal, radio washer and pump bracket pad. Edge radii and t
 | 000 043 129 00 | Headlamp washer pump pad 25 x 20 x 2 | [P442-20](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=442) |
 | 999 025 106 50 | Radio rubber washer 10 x 3.8 x 4 | [P459-38](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=459) |
 
+## Drivetrain and lamp nuts
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petdrivenuts) · [STEP](DriveNuts.step) · [FreeCAD](DriveNuts.FCStd) · [Dimensions and exchange checks](DriveNuts.json)
+
+M8 x 1 valve adjuster, two M10 alternatives and an M14 x 1.5 generator nut. Basic DIN sections. The M8 nut is incompatible with the GA study using M10 adjusters.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 078 005 01 | Hex nut M14 x 1.5, AF 22, height 11 | [P402-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=402) |
+| N 011 010 6 | Hex nut M10 x 1.5, AF 17, height 8 | [P182-54](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=182) · [P448-28](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=448) |
+| N 101 552 10 | Hex nut M10 x 1.5, AF 17, height 8 | [P182-57](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=182) · [P448-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=448) |
+| 900 078 011 00 | Hex nut M8 x 1, AF 13, height 6.5 | [P093-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=93) |
+
 ## Dowels, sleeve and rivet
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petlocatingpins) · [STEP](LocatingPins.step) · [FreeCAD](LocatingPins.FCStd) · [Dimensions and exchange checks](LocatingPins.json)

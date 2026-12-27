@@ -26,6 +26,7 @@ titles={
     'EndFloat':('Flywheel shims','Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies.'),
     'MatStock':('Damping sheet stock','One uncut PET blank shared by twelve lines. All trimming remains open. A Porsche Classic catalog gives a second thickness of 2.3 mm. Verify stock before cutting.'),
     'ServiceRubber':('Rubber service parts','Compare the 8.5 mm oil seal, radio washer and pump bracket pad. Edge radii and the bolt opening in the pad are estimates. No installed compression.'),
+    'DriveNuts':('Drivetrain and lamp nuts','M8 x 1 valve adjuster, two M10 alternatives and an M14 x 1.5 generator nut. Basic DIN sections. The M8 nut is incompatible with the GA study using M10 adjusters.'),
     'LocatingPins':('Dowels, sleeve and rivet','Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation.'),
     'MainSets':('Main bearing sets','Four alternatives for a standard case. Explode to separate the center shells. Bearing sizes refer to nominal crank journals. Widths and drillings need verification.'),
     'MainJournals':('Undersize main bearings','Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison.'),

@@ -156,6 +156,17 @@ def crankseal(r):
 
 nut_numbers="""9000760100B 90007602502 90007606402 90007602702 90007600401
 90007600402 N0110046 N011004G"""
+drive_nuts={
+    'N0110106':('M 10',10,1.5,17,8),
+    'N10155210':('M 10',10,1.5,17,8),
+    '90007801100':('M 8 X 1',8,1,13,6.5),
+    '90007800501':('M 14 X 1,5',14,1.5,22,11)}
+
+def drive_nut(r):
+    call,d,pitch,flat,height=drive_nuts[compact(r)]
+    assert r['name']=='Hexagon nut' and r['detail']==call
+    return dict(diameter=d,pitch=pitch,flats=flat,height=height,minor=d-5*3**.5*pitch/8)
+
 def nut(r):
     assert r['name'] in ('Nut','Hexagon nut')
     if r['id']=='P116-17' or not r['detail']:return
@@ -693,6 +704,7 @@ def register():
             **family('TrimScrews',trim_numbers,trim_tap),
             **family('PanelScrews',pan_taps,tapping),
             **family('SplitRings',split_numbers,spring),**family('WaveRings',wave_numbers,spring),
+            **family('DriveNuts',' '.join(drive_nuts),drive_nut),
             **family('HexNuts',nut_numbers,nut),**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),
             **family('SocketHeads',sockets,socket),**family('Pins',pins,pin),
             **family('EndFloat',shim_numbers,flyshim),**family('ShaftSeals','021105247A 029105245B',crankseal),

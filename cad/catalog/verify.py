@@ -345,7 +345,7 @@ for o,blob in zip(meta,data):
         else:
             assert d['standard'] in ('DIN84','DIN85') and 0<d['depth']<d['height']
         extent=[d['head'],d['length']+d['height']-sag,d['head']]
-    elif o['tray']=='HexNuts':
+    elif o['tray'] in ('HexNuts','DriveNuts'):
         f=d['flats']
         extent=[2*f/sqrt(3),f,d['height']]
         assert isclose(d['minor'],d['diameter']-1.082531755*d['pitch'],abs_tol=1e-8)
@@ -384,6 +384,12 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+adjusters=read(here/'adjuster-check.json')
+assert set(adjusters)=={i+j+k for i in 'IE' for j in 'AB' for k in 'RL'}
+for tag,t in adjusters.items():
+    assert t['adjuster']==10 and t['oldBore']==10.12 and t['center'][2]==219
+    assert t['center'][1]==(345.7 if tag[-1]=='R' else -345.7)
+    assert isclose(t['minimumOverlap'],pi*(4.95**2-4.4**2)*6.4,abs_tol=.00001)
 loc=read(here/'locating-check.json')
 assert loc['plate']['landOverhang']==12.7 and loc['plate']['thickness']==37.3
 assert min(abs(d-10) for d in loc['plate']['axialDiameters'])>1

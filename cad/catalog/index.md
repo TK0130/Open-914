@@ -2,6 +2,22 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Signal and interior lamps
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petsignallamps) · [STEP](SignalLamps.step) · [FreeCAD](SignalLamps.FCStd) · [Dimensions and exchange checks](SignalLamps.json)
+
+Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 631 127 90 | Lamp 12 V P21W, BA15s, 26.5 x 52.5 | [P450-06](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) · [P450-35](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) · [P450-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) |
+| 900 631 128 90 | Lamp 12 V P21/5W, BAY15d, 26.5 x 52.5 | [P450-08](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) · [P450-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) |
+| 999 631 115 90 | Lamp 12 V 32/3 CP, BAY15d, 26.5 x 50.8 | [P450-10](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) · [P450-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) |
+| 900 631 106 90 | Lamp 12 V 10W, SV8.5-8, 11 x 41 | [P451-34](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=451) |
+| 900 631 104 90 | Lamp 12 V R5W, BA15s, 16 x 37.5 | [P450-12](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) |
+| 900 631 103 90 | Lamp 12 V T4W, BA9s, 8.8 x 27.4 | [P450-53](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) · [P451-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=451) · [P451-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=451) |
+| 900 631 129 90 | Lamp 12 V 1.2W, W2x4.6d, 5 x 19.1 | [P377-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=377) · [P416-54](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=416) · [P451-62](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=451) · [P452-04](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=452) |
+
 ## Split cotter pins
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petcotters) · [STEP](Cotters.step) · [FreeCAD](Cotters.FCStd) · [Dimensions and exchange checks](Cotters.json)

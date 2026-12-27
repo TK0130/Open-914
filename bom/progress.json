@@ -5703,5 +5703,85 @@
     "state": "Study",
     "path": "cad/catalog/Cotters.step",
     "note": "PET90002100202. Split cotter 1.5 x 10, closed width 1.35 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md."
+  },
+  "P450-06": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063112790. Lamp 12 V P21W, BA15s, 26.5 x 52.5 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P450-35": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063112790. Lamp 12 V P21W, BA15s, 26.5 x 52.5 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P450-47": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063112790. Lamp 12 V P21W, BA15s, 26.5 x 52.5 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P450-08": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063112890. Lamp 12 V P21/5W, BAY15d, 26.5 x 52.5 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P450-39": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063112890. Lamp 12 V P21/5W, BAY15d, 26.5 x 52.5 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P451-34": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063110690. Lamp 12 V 10W, SV8.5-8, 11 x 41 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P450-12": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063110490. Lamp 12 V R5W, BA15s, 16 x 37.5 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P450-53": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063110390. Lamp 12 V T4W, BA9s, 8.8 x 27.4 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P451-30": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063110390. Lamp 12 V T4W, BA9s, 8.8 x 27.4 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P451-44": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063110390. Lamp 12 V T4W, BA9s, 8.8 x 27.4 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P377-27": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063112990. Lamp 12 V 1.2W, W2x4.6d, 5 x 19.1 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P416-54": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063112990. Lamp 12 V 1.2W, W2x4.6d, 5 x 19.1 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P451-62": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063112990. Lamp 12 V 1.2W, W2x4.6d, 5 x 19.1 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P452-04": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET90063112990. Lamp 12 V 1.2W, W2x4.6d, 5 x 19.1 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P450-10": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET99963111590. Lamp 12 V 32/3 CP, BAY15d, 26.5 x 50.8 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P450-41": {
+    "state": "Study",
+    "path": "cad/catalog/SignalLamps.step",
+    "note": "PET99963111590. Lamp 12 V 32/3 CP, BAY15d, 26.5 x 50.8 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
   }
 }

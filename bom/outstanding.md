@@ -2,9 +2,9 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,618 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,611 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,388 open rows, 1,945 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,372 open rows, 1,929 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
@@ -16,8 +16,8 @@ Of 2,388 open rows, 1,945 belong to these numbers, 296 [share a number with exis
 | [5 · Rear axle](#group-5) | 7 | 7 |
 | [6 · Wheels & brakes](#group-6) | 99 | 116 |
 | [7 · Controls & pedals](#group-7) | 87 | 106 |
-| [8 · Body, trim & ventilation](#group-8) | 401 | 473 |
-| [9 · Electrical & accessories](#group-9) | 372 | 414 |
+| [8 · Body, trim & ventilation](#group-8) | 400 | 469 |
+| [9 · Electrical & accessories](#group-9) | 366 | 402 |
 
 ## Group 0
 
@@ -929,7 +929,6 @@ Body, trim & ventilation
 | PCG 556 902 00 | 12 | 807-10 · Damping mat · 1000X500X2,6 It is necessary to rework · [P347-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347) |
 | N 042 121 3 | 5 | 807-00 · Shake-proof washer · A 6,4 · [P339-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339)<br>808-00 · Shake-proof washer · A 6,4 · [P354-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=354), [P354-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=354)<br>811-00 · Shake-proof washer · A 6,4 · [P368-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=368)<br>902-00 · Shake-proof washer · A 6,4 · [P399-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=399) |
 | 900 027 004 03 | 4 | 803-00 · Lock ring · A 6 · [P314-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=314)<br>803-10 · Lock ring · A 6 · [P320-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320), [P320-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320)<br>905-00 · Lock ring · A 6 · [P446-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |
-| 900 631 129 90 | 4 | 813-00 · Bulb · 12 V 1,2 W for Picture 32 · [P377-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=377)<br>903-00 · Bulb · W 2 X 4,6 D - 12 V 1,2 W · [P416-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=416)<br>905-05 · Bulb · W 2 X 4,6 D 12 V - 1,2 W · [P451-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451), [P452-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=452) |
 | 900 151 008 02 | 3 | 802-00 · Washer · B 8,4 · [P305-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=305), [P306-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=306)<br>803-10 · Washer · B 8,4 · [P322-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=322) |
 | 999 703 036 50 | 3 | 803-00 · Rubber stop · [P314-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=314)<br>803-05 · Rubber stop · [P317-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=317)<br>803-10 · Rubber stop · [P321-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321) |
 | 900 027 003 01 | 3 | 803-00 · Lock ring · A 5 · [P315-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=315)<br>810-00 · Lock ring · A 5 · [P364-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364)<br>813-00 · Lock ring · B 5 · [P376-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=376) |
@@ -1337,8 +1336,6 @@ Electrical & accessories
 | N 042 121 1 | 4 | 904-05 · Shake-proof washer · J 6,4 · [P436-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=436)<br>905-05 · Shake-proof washer · J 6,4 · [P450-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450), [P450-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450), [P451-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451) |
 | 036 035 281 | 3 | 901-15 · Suppression connector · for ignition cable · [P397-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=397)<br>901-15 · Suppression connector · [P397-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=397)<br>998-00 · Suppression connector · [P460-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460) |
 | N 017 498 A | 3 | 905-00 · Flat plug · 7,7 X 1 CuZn · [P445-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445)<br>998-00 · Flat plug · 7,7 X 1 CuZn · [P460-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460), [P460-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460) |
-| 900 631 127 90 | 3 | 905-05 · Bulb · RL 12 V - 21 W · [P450-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450)<br>905-05 · Bulb · RL 12 V, 21 W · [P450-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450)<br>905-05 · Bulb · RL 12 V, 21 W Not for (F) · [P450-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) |
-| 900 631 103 90 | 3 | 905-05 · Bulb · HL 12 V, 4 W · [P450-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450), [P451-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451), [P451-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451) |
 | 022 903 023 | 2 | 901-00 · Generator · [P383-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383)<br>902-05 · Generator · 12 V 50 A M &gt;&gt; W0 250 000 M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;EC0 037 551 M &gt;&gt;GA0 016 000 · [P402-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
 | 039 911 023 | 2 | 901-00 · Starter · [P384-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=384), [P384-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=384) |
 | 999 659 006 50 | 2 | 901-00 · Protection cap · [P384-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=384), [P384-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=384) |
@@ -1365,8 +1362,6 @@ Electrical & accessories
 | 914 631 974 00 | 2 | 905-00 · Retaining ring · with Screw · [P447-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=447), [P448-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=448) |
 | 481 941 713 | 2 | 905-00 · Retaining ring · with Screw · [P447-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=447), [P448-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=448) |
 | 481 941 715 | 2 | 905-00 · Gasket · [P447-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=447), [P448-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=448) |
-| 900 631 128 90 | 2 | 905-05 · Bulb · SL 12 V - 21 W / 5 W · [P450-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450)<br>905-05 · Bulb · SL 12 V, 21 / 5 W · [P450-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) |
-| 999 631 115 90 | 2 | 905-05 · Bulb · 12 V, 32/3 CP · [P450-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450)<br>905-05 · Bulb · 12 V, 32 / 3 CP · [P450-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) |
 | 900 045 005 02 | 2 | 905-05 · Hexagon nut · M 6 · [P450-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450), [P450-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) |
 | 999 631 104 91 | 2 | 905-05 · Bulb · 12 V, 2 CP · [P450-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450), [P450-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) |
 | 900 631 102 90 | 2 | 906-00 · Light · 12 V - 2 W · [P454-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=454)<br>906-00 · Light · for Speedometer · [P455-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=455) |
@@ -1647,7 +1642,6 @@ Electrical & accessories
 | 914 631 186 00 | 1 | 905-00 · Retaining bar · [P448-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=448) |
 | 914 631 195 00 | 1 | 905-00 · Eccentric bolt · [P448-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=448) |
 | 914 631 958 10 | 1 | 905-05 · Oval-head screw · [P450-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) |
-| 900 631 104 90 | 1 | 905-05 · Bulb · G 12 V, 5 W · [P450-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) |
 | 914 631 215 10 | 1 | 905-05 · Retaining bow · [P450-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) |
 | 914 631 217 10 | 1 | 905-05 · Grommet · [P450-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) |
 | 914 631 910 00 | 1 | 905-05 · Rubber washer · 3,5 · [P450-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=450) |
@@ -1664,7 +1658,6 @@ Electrical & accessories
 | 999 702 011 50 | 1 | 905-05 · Rubber sleeve · [P451-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451) |
 | 914 631 601 00 | 1 | 905-05 · License plate light · Complete · [P451-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451) |
 | 111 947 111 D | 1 | 905-05 · Interior light · [P451-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451) |
-| 900 631 106 90 | 1 | 905-05 · Linolite lamp · K 12 V, 10 W · [P451-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451) |
 | 901 631 601 00 | 1 | 905-05 · License plate light · with Desk pad · [P451-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451) |
 | 901 631 601 01 | 1 | 905-05 · License plate light · Delivered Desk pad Bulb · [P451-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451) |
 | 901 631 605 00 | 1 | 905-05 · Desk pad · [P451-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451) |

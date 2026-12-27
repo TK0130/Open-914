@@ -1,0 +1,136 @@
+{
+  "L": [
+    {
+      "key": "PET90063112790",
+      "center": [
+        2690.5,
+        -461.0,
+        526.0
+      ],
+      "aperture": 26.0,
+      "caseGap": 4.7144,
+      "lensGap": 26.5,
+      "insertionRadial": -0.25,
+      "insertionOverlap": 50.52869
+    },
+    {
+      "key": "PET90063110390",
+      "center": [
+        2690.5,
+        -551.0,
+        536.0
+      ],
+      "aperture": 14.0,
+      "caseGap": 1.64,
+      "lensGap": 50.0,
+      "insertionRadial": 2.6,
+      "insertionOverlap": 0.0
+    },
+    {
+      "key": "PET90063112890",
+      "center": [
+        2690.5,
+        -609.0,
+        532.0
+      ],
+      "aperture": 26.0,
+      "caseGap": 4.7144,
+      "lensGap": 26.5,
+      "insertionRadial": -0.25,
+      "insertionOverlap": 50.52876
+    },
+    {
+      "key": "PET99963111590",
+      "center": [
+        2690.5,
+        -609.0,
+        532.0
+      ],
+      "aperture": 26.0,
+      "caseGap": 4.6201,
+      "lensGap": 28.2,
+      "insertionRadial": -0.25,
+      "insertionOverlap": 49.21367
+    },
+    {
+      "key": "PET90063112790",
+      "center": [
+        2684.5,
+        -771.0,
+        534.5
+      ],
+      "aperture": 26.0,
+      "caseGap": 4.7144,
+      "lensGap": 27.1153,
+      "insertionRadial": -0.25,
+      "insertionOverlap": 50.52875
+    }
+  ],
+  "R": [
+    {
+      "key": "PET90063112790",
+      "center": [
+        2690.5,
+        461.0,
+        526.0
+      ],
+      "aperture": 26.0,
+      "caseGap": 4.7144,
+      "lensGap": 26.5,
+      "insertionRadial": -0.25,
+      "insertionOverlap": 50.52869
+    },
+    {
+      "key": "PET90063110390",
+      "center": [
+        2690.5,
+        551.0,
+        536.0
+      ],
+      "aperture": 14.0,
+      "caseGap": 1.64,
+      "lensGap": 50.0,
+      "insertionRadial": 2.6,
+      "insertionOverlap": 0.0
+    },
+    {
+      "key": "PET90063112890",
+      "center": [
+        2690.5,
+        609.0,
+        532.0
+      ],
+      "aperture": 26.0,
+      "caseGap": 4.7144,
+      "lensGap": 26.5,
+      "insertionRadial": -0.25,
+      "insertionOverlap": 50.52874
+    },
+    {
+      "key": "PET99963111590",
+      "center": [
+        2690.5,
+        609.0,
+        532.0
+      ],
+      "aperture": 26.0,
+      "caseGap": 4.6201,
+      "lensGap": 28.2,
+      "insertionRadial": -0.25,
+      "insertionOverlap": 49.21369
+    },
+    {
+      "key": "PET90063112790",
+      "center": [
+        2684.5,
+        771.0,
+        534.5
+      ],
+      "aperture": 26.0,
+      "caseGap": 4.7144,
+      "lensGap": 27.1153,
+      "insertionRadial": -0.25,
+      "insertionOverlap": 50.52871
+    }
+  ]
+}

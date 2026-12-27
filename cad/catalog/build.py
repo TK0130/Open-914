@@ -5,6 +5,7 @@ import itertools, sys
 sys.path.insert(0,str(here.parent))
 from body_tools import App, Part, v, X, Y, Z, cyl, prism, export_checked
 import MeshPart
+from lamps import lamp_shape,check_lamp
 import numpy as np
 stage=root/'build/catalog'
 stage.mkdir(exist_ok=True,parents=True)
@@ -459,6 +460,7 @@ def shape(item):
     spec=item['dimensions']
     title=item['group']
     if title in ('SplitRings','WaveRings'):return spring_shape(**spec)
+    if title=='SignalLamps':return lamp_shape(spec)
     if title=='Cotters':return cotter_shape(spec)
     if title=='Retainers':return e_clip_shape(spec)
     if title=='PanelScrews':return tapping_shape(spec)
@@ -545,6 +547,7 @@ def build(title,items):
         if title=='HexNuts':
             spec=result[key]['dimensions']
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
+        if title=='SignalLamps':check_lamp(b,result[key]['dimensions'])
         if title=='PanelScrews':
             result[key]['leadSamples']=check_tapping(b,result[key]['dimensions'])
         result[key]['exchange']=[dv,dc]

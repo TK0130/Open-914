@@ -10,6 +10,36 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Signal and interior lamps
+
+[Inspect the lamps](https://tk0130.github.io/Open-914/#petsignallamps) · [PET positions and downloads](index.md#signal-and-interior-lamps) · [Rear housing trial](lamp-check.json)
+
+![Dual-contact and single-contact lamps and 6411 festoon](lamp-review.png)
+
+![2721 wedge with folded leads and two sizes of bayonet lamp](small-lamp-review.png)
+
+Each service lamp is one selectable, closed solid with an enclosed air space. The viewer separates the glass, contacts, cap and internal wires for shading. Lengths below are overall dimensions of replacement designs. Glass diameter excludes the cap and projecting pins. The nominal light center is measured from the reference plane on the glass side of the locating pin, not from the solder button.
+
+| PET number | Cross-reference and engineering drawing | Glass Ø × overall | Interface | Light center |
+| --- | --- | --- | --- | --- |
+| 900 631 127 90 | [21 W cross-reference](https://www.europaparts.com/bulb-n0177322.html) · [OSRAM 7506](https://www.osram.com/ecat/Lamps%20with%20metal%20bases-Signal%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057060/ZMP_1285824/) · [CEC 7506](https://cecindustries.com/attachments/miniature/7506.pdf) | 26.5 × 52.5 | BA15s | 31.8 |
+| 900 631 128 90 | [21/5 W cross-reference](https://www2.autohausaz.com/pn/7528) · [OSRAM 7528](https://www.osram.com/ecat/Lamps%20with%20metal%20bases-Signal%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057060/ZMP_1285850/) · [CEC 7528](https://cecindustries.com/attachments/miniature/7528.pdf) | 26.5 × 52.5 | BAY15d | 31.8 primary |
+| 999 631 115 90 | [US 1157 cross-reference](https://www.finditparts.com/products/1607969/wagner-1157) · [CEC 32/3 CP](https://cecindustries.com/products/miniatures/mindetails.php?SentPartNum=1157) · [1157 drawing](https://cecindustries.com/attachments/miniature/1157.pdf) | 26.5 × 50.8 | BAY15d | 31.75 primary |
+| 900 631 104 90 | [5 W cross-reference](https://www.autodoc.parts/car-parts/oem/90063110490) · [OSRAM 5007](https://www.osram.com/ecat/Lamps%20with%20metal%20bases-Signal%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057060/ZMP_1285783/) · [CEC 5007](https://cecindustries.com/attachments/miniature/5007.pdf) | 16 × 37.5 | BA15s | 19 |
+| 900 631 103 90 | [4 W cross-reference](https://www.design911.co.uk/p/side-light-bulb-12v---4w-ba9s_2-2/) · [OSRAM 3893](https://www.osram.com/ecat/Lamps%20with%20metal%20bases-Signal%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057060/ZMP_1285781/) · [CEC 3893](https://cecindustries.com/attachments/miniature/3893.pdf) | 8.8 × 27.4 | BA9s | 15 |
+| 900 631 106 90 | [10 W cross-reference](https://944shop.com/collections/all-944-base-parts/products/light-bulb-interior-luggage-compartment-light-6411-12v-10w-900-631-106-90) · [OSRAM 6411](https://www.osram.com/ecat/ORIGINAL%20-%20FESTOON-Signal%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057062/ZMP_60849/) · [CEC 6411](https://cecindustries.com/attachments/miniature/6411.pdf) | 11 × 41 | SV8.5-8 | axial |
+| 900 631 129 90 | [Porsche wedge callout](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=416) · [CEC 2721](https://cecindustries.com/attachments/miniature/2721.pdf) | 5 × 19.1 | W2×4.6d | 10.2 from the 4.3 gauge station |
+
+For the four European bayonet lamps the principal filament positions, bearing planes and cap types follow [UN R37 Rev 5, pages 115, 118–120, 138 and 144](https://digitallibrary.un.org/record/640039/files/E_ECE_324_Rev.1_Add.36_Rev.5_E_ECE_TRANS_505_Rev.1_Add.36_Rev.5-EN.pdf#page=115). [Tungsram pages 6, 7 and 9](https://www.lamptech.co.uk/Documents/Components/Tungsram%20-%20Lamp%20Components%20-%20Caps%20-%20199x%20HU.pdf#page=6) give the pin diameters, projection and shell lips. The 19 and 13.1 cap options, 7.5 and 5.9 contact-to-plane dimensions, 3.2 BAY15d stagger and 7 pitch between contacts are working selections from the cap series and [IEC 60061-1 sheets 7004-11A, 11B and 14](https://www.elec.ru/files/2019/06/14/gost_IEC_60061-1-2014.pdf#page=43). CEC shows 2.8 transverse and axial separation for the second 7528 filament. Coil outlines, support bends, stem, glass wall and transitions remain estimates. The solid is unsuitable for electrical, optical, mass or thermal analysis.
+
+The 7506 and 7528 use the OSRAM 52.5 length. CEC shows a shorter 50.8 maximum. The glass diameter for 5007 is 16 on OSRAM and up to 19 in the CEC drawing. The wedge uses the more detailed CEC drawing with a 4.6 wide press and 0.30 folded leads, 2 across leads. [OSRAM 2721](https://www.osram.com/ecat/Lamps%20with%20glass%20wedge%20bases-Signal%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057061/ZMP_61004/) instead gives 20 overall. The 1157 uses the 15.24 shell limit, 4.75 contact diameter and 7.5 contact pitch on the US drawing. Its 32/3 candlepower rating is distinct from the 21/5 watt designation. The 18 W festoon, 2 CP marker and unnumbered 32 CP options stay open. Do not infer a North American substitution from a matching lamp cap.
+
+![US 1157 replacement compared with P21/5W and P21W at separate magnifications](lamp-us-review.png)
+
+**The modeled rear lights need a service-clearance check.** [FreeCAD](lamp_check.py) extracted four bore centers per side from the existing housings. The study assigns P21W at |Y| 461 and 771, T4W at 551 and either P21/5W or 1157 at 609. The shorter 1157 increases the trial axial clearance to the lens from 26.5 to 28.2. With each pin reference plane temporarily centered on the rear wall, the smallest case gap is 1.64 and smallest lens gap 26.5. These are trial stations. The actual sockets and installed depths have not been established.
+
+Moving the widest glass section to the wall gives a different result. All six 26 apertures interfere with 26.5 glass by 0.25 radially. The 14 openings clear 8.8 glass by 2.6 radially. The T4W cap including pins spans 10.6. Verify the original glass, removable socket, openings and direction of service before resizing holes. The lamp envelopes are replacement references and the housing remains a placeholder. The check makes no claim about interference in a real car.
+
 ### Split cotter pins
 
 [Inspect straight pins in 3D](https://tk0130.github.io/Open-914/#petcotters) · [Numbers and PET pages](index.md#split-cotter-pins)
@@ -130,6 +160,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

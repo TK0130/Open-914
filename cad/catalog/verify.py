@@ -12,6 +12,18 @@ trays=json.loads(lines[0].removeprefix('const petTrays=')[:-1])
 meta,data=[json.loads(l.split('push(...')[1][:-2]) for l in lines[1:]]
 assert len(meta)==len(data)==len(expected)==len({r['number'] for r in meta})
 index=(here/'index.md').read_text(encoding='utf8')
+lamp_test=read(here/'lamp-check.json')
+assert set(lamp_test)=={'L','R'}
+for hand,entries in lamp_test.items():
+    assert [abs(t['center'][1]) for t in entries]==[461,551,609,609,771]
+    assert [t['key'] for t in entries]==['PET90063112790','PET90063110390','PET90063112890','PET99963111590','PET90063112790']
+    for t in entries:
+        s=expected[t['key']]['dimensions']
+        assert (hand=='L')==(t['center'][1]<0)
+        assert t['caseGap']>0 and t['lensGap']>0
+        assert isclose(t['insertionRadial'],(t['aperture']-s['diameter'])/2)
+        assert (t['insertionOverlap']>0)==(t['insertionRadial']<0)
+    assert sum(t['insertionOverlap']>0 for t in entries)==4
 clip_test=read(here/'clip-check.json')
 clips=clip_test['grooves'].copy()
 assert set(clip_test['headlampAlternatives'])=={k for k,t in expected.items() if t['dimensions'].get('groove')==8}
@@ -59,6 +71,21 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='SignalLamps':
+        zones=o['lampFaces']
+        assert len(zones)==4 and sum(zones)==o['faces'] and min(zones[0],zones[2],zones[3])>0
+        if d['base']=='W2x4.6d':
+            assert d['wire']==.3 and d['pressWidth']==4.6 and d['pressThickness']<2 and d['cec']=='2721'
+            extent=[5,19.1,5]
+        elif d['base']=='SV8.5-8':
+            assert d['length']==41 and d['capDiameter']==8.5
+            extent=[d['diameter'],d['length'],d['diameter']]
+        else:
+            assert zones[1]>0 and (d['contacts']==2)==(d['stagger']>0)==bool(d['secondary'])
+            assert d['length']-d['reference']=={'P21W':45,'P21/5W':45,'32/3 CP':43.3,'T4W':21.5,'R5W':30}[d['series']]
+            assert d['capLength']+d['solder']<d['reference']+d['lightCenter']<d['length']-d['wall']
+            w=max(d['diameter'],d['lipDiameter'])
+            extent=[max(w,d['capDiameter']+2*d['pinProjection']),d['length'],w]
     elif o['tray']=='Cotters':
         c,b,g,l,a=[d[k] for k in ('eyeWidth','eyeLength','gap','length','extension')]
         wire=(d['shank']-g)/2

@@ -6,6 +6,7 @@ sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
 
 titles={
+    'SignalLamps':('Signal and interior lamps','Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement.'),
     'Cotters':('Split cotter pins','Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use.'),
     'Retainers':('Radial retaining clips','Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware.'),
     'PanelScrews':('Panel tapping screws','B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use.'),
@@ -21,6 +22,36 @@ titles={
     'SealRings':('Flat sealing rings','Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application.'),
     'Washers':('Flat washers','Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish.')
 }
+def lamp_regions(verts,faces,s):
+    # Keep one clickable mesh. Sort triangles into metal, dielectric,
+    # internal supports and transparent glass for both WebGL contexts.
+    mid=(verts.min(axis=0)+verts.max(axis=0))/2
+    mid[1]=verts[:,1].min()
+    tri=(verts-mid)[faces]
+    u=tri[:,:,1].mean(axis=1)
+    r=np.hypot(tri[:,:,0],tri[:,:,2]).max(axis=1)
+    region=np.zeros(len(faces),dtype=int)
+    h=s['capLength']
+    if s['base']=='W2x4.6d':
+        glass=np.ones(len(faces),dtype=bool)
+        # Opposite wire returns alongside the glass press.
+        glass[(u<h-.3)&(np.abs(tri[:,:,2]).max(axis=1)>.741)
+              &(np.abs(tri[:,:,0]).max(axis=1)<1.65)]=False
+        internals=(u>h+.85)&(u<s['reference']+s['lightCenter']+2.3)&(r<1.56)
+    elif s['base']=='SV8.5-8':
+        glass=(u>h+.0001)&(u<s['length']-h-.0001)
+        internals=glass&(r<2)
+    else:
+        h+=s['solder']
+        region[(u>s['solder']-.0001)&(u<s['solder']+1.25-.0001)]=1
+        glass=u>h+.0001
+        internals=glass&(r<(2.9 if s['base']=='BA9s' else 5.1))&(u<s['reference']+s['lightCenter']+3.2)
+    region[glass]=3
+    region[internals]=2
+    counts=np.bincount(region,minlength=4).tolist()
+    assert min(counts[0],counts[2],counts[3])>0
+    return faces[region.argsort(kind='stable')],counts
+
 def js(data):
     return json.dumps(data,separators=(',',':'),ensure_ascii=False)
 def publish():
@@ -49,6 +80,9 @@ def publish():
                 progress[rid]=dict(state='Study',path=path,note=f'{k}. {name} mm. Loose part only. {hint} See cad/catalog/README.md.')
             with np.load(root/'build/catalog'/(k+'.npz')) as mesh:
                 verts,faces=split_creases(mesh['v'],mesh['f'])
+            appearance={}
+            if title=='SignalLamps':
+                faces,appearance['lampFaces']=lamp_regions(verts,faces,item['dimensions'])
             lo=verts.min(axis=0)
             span=np.ptp(verts,axis=0)
             offset=(lo+span/2-center)*.5
@@ -56,7 +90,7 @@ def publish():
             raw=np.rint((verts-lo)*65535/span).astype('<u2').tobytes()+faces.astype('<u4' if wide else '<u2').tobytes()
             chunks.append(base64.b64encode(zlib.compress(raw,6)).decode())
             catalog.append(dict(key=k,name=name,row=ids[0],occurrences=ids,number=item['number'],
-                 color=item['color'],offset=offset.tolist(),group=group,base=False,scan=False,
+                 **appearance,color=item['color'],offset=offset.tolist(),group=group,base=False,scan=False,
                  category='image reference CAD',evidence='cad/catalog/README.md',tray=title,
                  size=span.round(2).tolist(),lo=lo.tolist(),span=span.tolist(),
                  faces=len(faces),count=len(verts),wide=wide))

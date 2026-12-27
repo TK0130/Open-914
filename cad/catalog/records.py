@@ -234,8 +234,44 @@ def cotter(r):
     return dict(hole=d,length=l,shank=shank,eyeWidth=width,eyeLength=eye,
                 extension=offset,gap=.02)
 
+# 12 V catalog codes, OSRAM substitutes and R37 cap reference planes.
+# Overall, glass diameter, cap length before solder, seat to contact,
+# seat to principal filament, transverse filament span, offset key height.
+signal_bulbs={
+    '90063112990':None,'99963111590':None,
+    '90063112790':('RL','P21W','7506','BA15s',52.5,26.5,19,7.5,31.8,6.,0),
+    '90063112890':('SL','P21/5W','7528','BAY15d',52.5,26.5,19,7.5,31.8,7.,3.2),
+    '90063110490':('G','R5W','5007','BA15s',37.5,16.,19,7.5,19.,4.,0),
+    '90063110390':('HL','T4W','3893','BA9s',27.4,8.8,13.1,5.9,15.,3.6,0),
+    '90063110690':('K','10W','6411','SV8.5-8',41.,11.,8.,None,None,None,None)}
+def signal_lamp(r):
+    if compact(r)=='99963111590':
+        assert r['name']=='Bulb' and r['detail'].replace(' ','')=='12V,32/3CP'
+        return dict(series='32/3 CP',cec='1157',volts=12,base='BAY15d',diameter=26.5,length=50.8,
+                    capDiameter=15.24,lipDiameter=16.25,capLength=19.,pinDiameter=2.,
+                    pinProjection=.7,stagger=3.2,reference=7.5,lightCenter=31.75,span=7.,
+                    solder=1.5,contacts=2,contactPitch=7.5,button=4.75,secondary=[2.8,2.8],wall=.65)
+    if compact(r)=='90063112990':
+        assert r['name']=='Bulb' and '12 V' in r['detail'] and '1,2 W' in r['detail']
+        assert 'W 2 X 4,6 D' in r['detail'] or r['id']=='P377-27'
+        return dict(series='1.2W',osram=None,cec='2721',volts=12,base='W2x4.6d',
+                    diameter=5.,length=19.1,reference=4.3,lightCenter=10.2,wire=.30,
+                    pressWidth=4.6,pressThickness=1.48,capLength=5.95,wall=.32)
+    code,series,model,cap,total,d,h,ref,focus,width,stagger=signal_bulbs[compact(r)]
+    data=r['detail'].split(' Not for')[0].replace(',','').replace('-','').replace(' ','').replace('W/','/')
+    assert r['name'] in ('Bulb','Linolite lamp') and data==code+'12V'+series.lstrip('PRT'),r
+    s=dict(series=series,osram=model,volts=12,base=cap,length=total,diameter=d,capLength=h,
+           wall=.45 if d<12 else .65)
+    if cap=='SV8.5-8':return dict(**s,capDiameter=8.5,tipAngle=82.5)
+    small=cap=='BA9s'
+    return dict(**s,capDiameter=9.2 if small else 15.05,lipDiameter=9.5 if small else 16.25,
+                pinDiameter=1.6 if small else 2.,pinProjection=.7,stagger=stagger,
+                reference=ref,lightCenter=focus,span=width,solder=1.6 if small else 1.5,
+                contacts=2 if stagger else 1,secondary=[2.8,2.8] if stagger else None)
+
 def register():
-    return {**family('Cotters',cotters,cotter),**family('Retainers',clip_numbers,e_clip),
+    return {**family('SignalLamps',' '.join(signal_bulbs),signal_lamp),
+            **family('Cotters',cotters,cotter),**family('Retainers',clip_numbers,e_clip),
             **family('PanelScrews',pan_taps,tapping),
             **family('SplitRings',split_numbers,spring),**family('WaveRings',wave_numbers,spring),
             **family('HexNuts',nut_numbers,nut),**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),

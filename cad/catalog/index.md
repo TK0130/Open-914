@@ -58,13 +58,52 @@ The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nomina
 | Number | Study | Catalog occurrences |
 | --- | --- | --- |
 | 900 309 001 00 | Slotted spring pin 6 x 32, free OD 6.55 | [P194-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=194) |
+| 900 095 019 01 | Slotted spring pin 5 x 30, free OD 5.5 | [P184-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=184) |
 | 900 309 002 00 | Coiled pedal pin 6 x 28, free OD 6.29 | [P281-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=281) · [P282-59](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=282) |
 | 113 101 111 | Dowel 8 x 25 | [P079-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=79) |
+| 900 095 010 01 | Slotted spring pin 3.5 x 24, free OD 3.9 | [P356-15](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=356) |
 | 900 309 003 00 | Slotted spring pin 5 x 24, free OD 5.5 | [P194-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=194) |
 | 900 309 008 00 | Slotted spring pin 6 x 24, free OD 6.55 | [P194-38](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=194) |
 | 900 309 004 00 | Slotted spring pin 3 x 18, free OD 3.4 | [P189-54](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=189) |
 | N 013 197 1 | Dowel 6 x 18 | [P083-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+| N 013 309 1 | Slotted spring pin 4.5 x 16, free OD 5 | [P083-05](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 | N 025 667 2 | Detent ball 9 diameter | [P195-02](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=195) |
+
+## Wave washers
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petwaverings) · [STEP](WaveRings.step) · [FreeCAD](WaveRings.FCStd) · [Dimensions and exchange checks](WaveRings.json)
+
+Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 028 026 01 | Wave washer M14, 15 x 28, free H 4.5 | [P372-60](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=372) |
+| N 012 230 1 | Wave washer M10, 10.5 x 21, free H 3.15 | [P460-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=460) |
+| N 012 242 1 | Wave washer M10, 10.5 x 18, free H 3.15 | [P182-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=182) |
+| N 012 242 3 | Wave washer M10, 10.5 x 18, free H 3.15 | [P384-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=384) · [P384-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=384) |
+| N 012 241 1 | Wave washer M8, 8.4 x 15, free H 2.25 | [P194-26](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=194) · [P240-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=240) · [P317-46](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=317) · [P447-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=447) · [P460-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=460) |
+| 900 028 008 01 | Wave washer M6, 6.4 x 12, free H 1.95 | [P377-34](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=377) · [P436-05](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=436) |
+| 900 028 007 02 | Wave washer M5, 5.3 x 11, free H 1.65 | [P123-59](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=123) · [P404-23](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=404) |
+| N 012 225 2 | Wave washer M5, 5.3 x 11, free H 1.65 | [P361-62](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=361) · [P459-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=459) |
+| N 012 224 1 | Wave washer M4, 4.3 x 9, free H 1.5 | [P403-51](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=403) · [P403-57](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=403) |
+| N 012 224 3 | Wave washer M4, 4.3 x 9, free H 1.5 | [P359-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=359) · [P442-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=442) |
+
+## Split lock washers
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petsplitrings) · [STEP](SplitRings.step) · [FreeCAD](SplitRings.FCStd) · [Dimensions and exchange checks](SplitRings.json)
+
+Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 027 017 02 | Split lock washer M12, 12.2 x 20.2, free H 5.45 | [P223-07](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=223) |
+| 900 027 016 02 | Split lock washer M10, 10.2 x 17.2, free H 4.8 | [P223-18](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=223) · [P223-53](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=223) · [P230-04](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=230) · [P448-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=448) |
+| 900 027 016 03 | Split lock washer M10, 10.2 x 17.2, free H 4.8 | [P223-20](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=223) · [P223-55](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=223) · [P230-06](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=230) · [P448-42](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=448) |
+| N 012 027 1 | Split lock washer M8, 8.1 x 14.1, free H 4.35 | [P230-63](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=230) |
+| 900 027 014 02 | Split lock washer M6, 6.4 x 11.4, free H 3.5 | [P148-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=148) · [P149-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) · [P154-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=154) · [P154-54](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=154) · [P178-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=178) · [P279-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=279) · [P314-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=314) · [P318-28](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=318) · [P321-60](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=321) · [P324-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=324) · [P325-35](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=325) · [P331-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=331) · [P389-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=389) |
+| N 012 006 4 | Split lock washer M6, 6.4 x 11.4, free H 3.5 | [P127-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=127) · [P148-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=148) · [P149-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) · [P150-07](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=150) · [P154-46](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=154) · [P154-56](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=154) · [P178-11](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=178) · [P279-15](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=279) · [P304-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=304) · [P314-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=314) · [P318-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=318) · [P321-62](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=321) · [P324-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=324) · [P325-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=325) · [P331-18](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=331) · [P386-60](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=386) · [P389-50](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=389) · [P403-61](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=403) · [P442-14](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=442) |
+| N 012 005 3 | Split lock washer M5, 5.1 x 8.7, free H 2.6 | [P292-14](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=292) · [P305-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=305) · [P365-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=365) · [P387-12](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=387) · [P389-34](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=389) · [P404-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=404) |
+| N 012 004 2 | Split lock washer M4, 4.1 x 7.1, free H 1.95 | [P396-46](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=396) |
 
 ## Threaded nuts
 

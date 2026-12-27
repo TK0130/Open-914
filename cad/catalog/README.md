@@ -25,7 +25,7 @@ The [Type 4 shim listing](https://shopping.flat4.co.jp/html/products/detail/1171
 
 ### Pins and detent ball
 
-[Inspect the eight parts](https://tk0130.github.io/Open-914/#petpins)
+[Inspect the eleven parts](https://tk0130.github.io/Open-914/#petpins)
 
 ![Cross section of the coiled pedal pin, slotted gearbox pin and recessed drive](pin-review.png)
 
@@ -33,13 +33,25 @@ The [Type 4 shim listing](https://shopping.flat4.co.jp/html/products/detail/1171
 
 The model follows the [2¼-turn SPIROL section](https://www.spirol.com/product/roll-pins/). [SPIROL 47824](https://shop.spirol.com/item/coiled-spring-pins/heavy-duty-coiled-spring-pins-metric/47824) specifies a 6.18–6.40 free OD, 5.85 maximum entry diameter and 1.5 lead. The study uses the midpoint 6.29, a 0.62 strip and a 0.03 space between turns. The last two are estimates. Two smooth rising quadrants link concentric sections. The entry scales the section uniformly. Confirm the original strip gauge, end treatment, material, hardness and duty class. The comparison does not qualify a replacement pin for service.
 
-For the other four roll pins the catalog gives nominal bore and length. Compare [the 5 × 24 shift rod pin](https://www.stoddard.com/en/parts-porsche-914-1971-eu-914-6-manual-gearbox-5-speed/clutch-gearbox-parts-115/gearbox-support-134/90030900300-90030900300-roll-pin-for-shift-rod-911-65-89-914-70-76-5-x-24-mm-135-3478-3171). The slotted form is provisional. The free OD midpoint, wall and entry length follow [DIN 1481](https://www.fasteners.eu/standards/DIN/1481/). A 30° taper and a slot allowing the nominal circumference change plus 8% of the hole diameter are modeled estimates. Verify slotted versus coiled construction on the originals. No press load or compressed geometry is implied.
+For four gearbox roll pins and three tensioning sleeves the catalog gives nominal bore and length. The [seat bellcrank sleeve](https://914rubber.com/seat-bellcrank-tensioning-sleeve/) is listed at 3.5 × 24 and the [crankshaft sleeve](https://oemdiagrams.com/p/VW/N0133091) as a spring pin. Compare [the 5 × 24 shift rod pin](https://www.stoddard.com/en/parts-porsche-914-1971-eu-914-6-manual-gearbox-5-speed/clutch-gearbox-parts-115/gearbox-support-134/90030900300-90030900300-roll-pin-for-shift-rod-911-65-89-914-70-76-5-x-24-mm-135-3478-3171). The slotted form is provisional. The free OD midpoint, wall and entry length follow [DIN 1481](https://www.fasteners.eu/standards/DIN/1481/). A 30° taper and a slot allowing the nominal circumference change plus 8% of the hole diameter are modeled estimates. Verify slotted versus coiled construction on the originals. No press load or compressed geometry is implied.
 
 The two dowels use PET dimensions, [DIN 7](https://www.fasteners.eu/standards/DIN/7/) end radii and chamfer lengths with an assumed 15° lead. Compare [the 8 × 25 crankcase pin](https://www.jbugs.com/product/113101111.html) and [the 9 mm detent ball](https://www.mavment.com/en/gearbox-small-appliances-spare-parts-porsche-356/6132-ball-9-mm-parking-lock-n0256672.html).
 
 ### Socket head screws
 
 [Inspect twelve part numbers](https://tk0130.github.io/Open-914/#petsocketheads). The 900 067 series uses the hex socket pattern shown by the [M6 × 15 reference](https://www.aasesales.com/products/f7d-s53-3t-b52-i-110435), [M8 × 20 listing](https://www.sandelplan-356.com/Allen-screwt-M8x20-356B-T6-356C) and [900 067 102 02](https://wwspares.com/en/products/90006710202). The second source supplies the missing size on P238-30. Confirm the drive and any head variants on each original. The [DIN 912 / ISO 4762 table](https://www.fasteners.eu/standards/DIN/912/) sets maximum smooth head diameter and height, nominal key width, minimum socket depth, root radius and coarse pitch. The recess has a conical entry and blind drill point. Their angles, the rolled top edge and the thread lead are inferred. The model uses the major diameter without helical flanks.
+
+### Spring washers
+
+[Inspect the split rings](https://tk0130.github.io/Open-914/#petsplitrings) · [Wave washers](https://tk0130.github.io/Open-914/#petwaverings)
+
+![Uncompressed M6 split lock washer, M8 wave washer and the seat adjuster roll pin](spring-review.png)
+
+The [M6 split ring](https://www.heritagepartscentre.com/uk/n0120064-spring-washer-m6.html) and [M5 example](https://www.buslab.com/product-p/n0120053.htm) identify the open helical pattern. For eight B-series numbers the [DIN 127 B table](https://www.fasteners.eu/standards/DIN/127-B/) supplies minimum bore, nominal radial width, material thickness and the range of free heights. The models take the midpoint of the height range, square edges and a provisional 6° gap. Form A hardware and the blank P428-16 entry remain separate.
+
+Ten other numbers use a closed wavy section. Compare the [B5 application](https://www.mavment.com/en/washers-spare-parts-porsche-356/5088-spring-washer-b5-n0122252.html) and [DIN 137 B](https://www.fasteners.eu/standards/DIN/137-B/). Three waves are an assumption from the [spring supplier diagrams](https://internationalsprings.ca/en/downloads/Wave-Washers-DIN-137B.pdf). The table gives the bore, thickness, free height range and default OD. Where printed, the PET OD controls. N 012 242 1 and N 012 242 3 use 18 instead of the generic 21. N 012 241 1 uses 15 per the Porsche table, although a [replacement listing](https://www.aasesales.com/products/da8d-b52-070i-117208) says 14. Confirm bore, diameter and wave count on an original.
+
+The radial sections maintain constant axial thickness. Each model has 12 probes through the stock and 12 outside it. The volume check uses the annular sector area times the thickness. The geometry represents an unloaded part with no elastic deformation or locking performance prediction.
 
 ### Threaded nuts
 

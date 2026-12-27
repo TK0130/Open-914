@@ -5108,5 +5108,365 @@
     "state": "Study",
     "path": "cad/catalog/Washers.step",
     "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P184-16": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PET90009501901. Slotted spring pin 5 x 30, free OD 5.5 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P356-15": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PET90009501001. Slotted spring pin 3.5 x 24, free OD 3.9 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P083-05": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PETN0133091. Slotted spring pin 4.5 x 16, free OD 5 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P372-60": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PET90002802601. Wave washer M14, 15 x 28, free H 4.5 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P460-33": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122301. Wave washer M10, 10.5 x 21, free H 3.15 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P182-33": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122421. Wave washer M10, 10.5 x 18, free H 3.15 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P384-17": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122423. Wave washer M10, 10.5 x 18, free H 3.15 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P384-40": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122423. Wave washer M10, 10.5 x 18, free H 3.15 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P194-26": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122411. Wave washer M8, 8.4 x 15, free H 2.25 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P240-13": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122411. Wave washer M8, 8.4 x 15, free H 2.25 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P317-46": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122411. Wave washer M8, 8.4 x 15, free H 2.25 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P447-37": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122411. Wave washer M8, 8.4 x 15, free H 2.25 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P460-29": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122411. Wave washer M8, 8.4 x 15, free H 2.25 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P377-34": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PET90002800801. Wave washer M6, 6.4 x 12, free H 1.95 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P436-05": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PET90002800801. Wave washer M6, 6.4 x 12, free H 1.95 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P123-59": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PET90002800702. Wave washer M5, 5.3 x 11, free H 1.65 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P404-23": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PET90002800702. Wave washer M5, 5.3 x 11, free H 1.65 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P361-62": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122252. Wave washer M5, 5.3 x 11, free H 1.65 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P459-44": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122252. Wave washer M5, 5.3 x 11, free H 1.65 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P403-51": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122241. Wave washer M4, 4.3 x 9, free H 1.5 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P403-57": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122241. Wave washer M4, 4.3 x 9, free H 1.5 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P359-29": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122243. Wave washer M4, 4.3 x 9, free H 1.5 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P442-44": {
+    "state": "Study",
+    "path": "cad/catalog/WaveRings.step",
+    "note": "PETN0122243. Wave washer M4, 4.3 x 9, free H 1.5 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md."
+  },
+  "P223-07": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701702. Split lock washer M12, 12.2 x 20.2, free H 5.45 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P223-18": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701602. Split lock washer M10, 10.2 x 17.2, free H 4.8 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P223-53": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701602. Split lock washer M10, 10.2 x 17.2, free H 4.8 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P230-04": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701602. Split lock washer M10, 10.2 x 17.2, free H 4.8 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P448-40": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701602. Split lock washer M10, 10.2 x 17.2, free H 4.8 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P223-20": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701603. Split lock washer M10, 10.2 x 17.2, free H 4.8 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P223-55": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701603. Split lock washer M10, 10.2 x 17.2, free H 4.8 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P230-06": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701603. Split lock washer M10, 10.2 x 17.2, free H 4.8 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P448-42": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701603. Split lock washer M10, 10.2 x 17.2, free H 4.8 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P230-63": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120271. Split lock washer M8, 8.1 x 14.1, free H 4.35 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P148-17": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P149-29": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P154-44": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P154-54": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P178-09": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P279-13": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P314-30": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P318-28": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P321-60": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P324-29": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P325-35": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P331-16": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P389-48": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P127-09": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P148-19": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P149-32": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P150-07": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P154-46": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P154-56": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P178-11": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P279-15": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P304-40": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P314-32": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P318-30": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P321-62": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P324-31": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P325-37": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P331-18": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P386-60": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P389-50": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P403-61": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P442-14": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P292-14": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120053. Split lock washer M5, 5.1 x 8.7, free H 2.6 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P305-31": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120053. Split lock washer M5, 5.1 x 8.7, free H 2.6 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P365-47": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120053. Split lock washer M5, 5.1 x 8.7, free H 2.6 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P387-12": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120053. Split lock washer M5, 5.1 x 8.7, free H 2.6 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P389-34": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120053. Split lock washer M5, 5.1 x 8.7, free H 2.6 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P404-13": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120053. Split lock washer M5, 5.1 x 8.7, free H 2.6 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P396-46": {
+    "state": "Study",
+    "path": "cad/catalog/SplitRings.step",
+    "note": "PETN0120042. Split lock washer M4, 4.1 x 7.1, free H 1.95 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
   }
 }

@@ -120,7 +120,7 @@ def socket(r):
     return dict(diameter=d,length=l,head=od,flats=af,depth=depth,rootRadius=radius,pitch=pitch)
 
 pins="""90030900400 90030900300 90030900800 90030900100 90030900200
-113101111 N0131971 N0256672"""
+113101111 N0131971 N0256672 90009501001 90009501901 N0133091"""
 def pin(r):
     if compact(r)=='90030900200':
         assert r['detail']=='S 6 X 28' or r['id']=='P281-13'
@@ -129,14 +129,15 @@ def pin(r):
     if r['name']=='Ball':
         assert r['detail']=='9 MM'
         return dict(form='ball',diameter=9)
-    match=re.fullmatch(r'(?:S )?(\d+) X (\d+)',r['detail'])
+    match=re.fullmatch(r'(?:S )?(\d+(?:,5)?) X (\d+)',r['detail'])
     assert match,r
-    d,l=map(int,match.groups())
+    d,l=float(match[1].replace(',','.')),int(match[2])
+    if d.is_integer():d=int(d)
     if r['name']=='Straight pin':
         return dict(form='dowel',diameter=d,length=l,chamfer={6:.9,8:1.2}[d])
-    assert r['name']=='Roll pin'
+    assert r['name'] in ('Roll pin','Tensioning sleeve')
     # DIN 1481. Midpoint of the free OD limits, before compression into the bore.
-    od,wall,lead={3:(3.4,.6,.5),5:(5.5,1,.9),6:(6.55,1.25,1.2)}[d]
+    od,wall,lead={3:(3.4,.6,.5),3.5:(3.9,.75,.6),4.5:(5,1,.8),5:(5.5,1,.9),6:(6.55,1.25,1.2)}[d]
     return dict(form='split',diameter=d,length=l,outside=od,wall=wall,lead=lead)
 
 shim_numbers='021105281 021105283 021105285 021105287 021105289 021105291'
@@ -164,8 +165,26 @@ def nut(r):
     pitch,flat,height={4:(.7,7,3.2),5:(.8,8,4),6:(1,10,5),8:(1.25,13,6.5)}[d]
     return dict(diameter=d,pitch=pitch,flats=flat,height=height,minor=d-5*3**.5*pitch/8)
 
+split_numbers="""N0120042 N0120053 N0120064 90002701402 N0120271 90002701602 90002701603 90002701702"""
+wave_numbers="""N0122243 N0122241 N0122252 90002800702 90002800801 N0122411 N0122421 N0122423 N0122301 90002802601"""
+def spring(r):
+    assert r['name'] in ('Spring washer','Lock ring'),r
+    if not r['detail']:return
+    m=re.match(r'(?:B )?(\d+)(?:,4)?(?: X (\d+))?(?: |$)',r['detail'])
+    assert m,r
+    d=int(m[1])
+    if compact(r) in split_numbers.split():
+        bore,width,t,h={4:(4.1,1.5,.9,1.95),5:(5.1,1.8,1.2,2.6),6:(6.4,2.5,1.6,3.5),
+           8:(8.1,3,2,4.35),10:(10.2,3.5,2.2,4.8),12:(12.2,4,2.5,5.45)}[d]
+        return dict(nominal=d,bore=bore,outside=bore+2*width,thickness=t,height=h,gapDegrees=6)
+    bore,od,t,h={4:(4.3,9,.5,1.5),5:(5.3,11,.5,1.65),6:(6.4,12,.5,1.95),
+      8:(8.4,15,.8,2.25),10:(10.5,21,1,3.15),14:(15,28,1.6,4.5)}[d]
+    if m[2]:od=int(m[2])
+    return dict(nominal=d,bore=bore,outside=od,thickness=t,height=h,waves=3)
+
 def register():
-    return {**family('HexNuts',nut_numbers,nut),**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),
+    return {**family('SplitRings',split_numbers,spring),**family('WaveRings',wave_numbers,spring),
+            **family('HexNuts',nut_numbers,nut),**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),
             **family('SocketHeads',sockets,socket),**family('Pins',pins,pin),
             **family('EndFloat',shim_numbers,flyshim),**family('ShaftSeals','021105247A 029105245B',crankseal),
             **family('ORings',o_rings,torus),**family('SealRings',' '.join(flat_sizes),flat)}

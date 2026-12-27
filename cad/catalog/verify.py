@@ -44,6 +44,11 @@ for o,blob in zip(meta,data):
     if o['tray']=='HexBolts':
         f=d['flats']
         extent=[2*f/sqrt(3),d['height']+d['length'],f]
+    elif o['tray'] in ('SplitRings','WaveRings'):
+        extent=[d['outside']]*2+[d['height']]
+        angle=1-d.get('gapDegrees',0)/360
+        assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
+        assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
     elif o['tray']=='HexNuts':
         f=d['flats']
         extent=[2*f/sqrt(3),f,d['height']]

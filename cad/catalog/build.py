@@ -190,9 +190,52 @@ def nut_shape(diameter,pitch,flats,height,minor):
         print('C0 flags',d,len(issues),flush=True)
     return q,f'Hex nut M{d} x {p:g}, AF {f}, height {h:g}',steel
 
+def spring_shape(nominal,bore,outside,thickness,height,gapDegrees=None,waves=None):
+    # Preserve nominal height, wall and bore at every radial section.
+    # Tangency at the seam of the closed washer follows the analytic path.
+    a,b=bore/2,outside/2
+    rise=height-thickness
+    sweep=2*pi if waves else (360-gapDegrees)*pi/180
+    count=96
+    angles=[sweep*i/count for i in range(count+1)]
+    def at(t):
+        return rise*(1-cos(t*waves))/2 if waves else rise*t/sweep
+    curves=[]
+    for rad,base in [(a,0),(b,0),(b,thickness),(a,thickness)]:
+        points=[v(rad*cos(t),rad*sin(t),base+at(t)) for t in angles]
+        def tangent(t):return v(-rad*sin(t),rad*cos(t),0 if waves else rise/sweep)
+        curve=Part.BSplineCurve()
+        curve.interpolate(Points=points,Parameters=angles,InitialTangent=tangent(0),
+                          FinalTangent=tangent(sweep),Scale=False)
+        curves.append(curve)
+    faces=[]
+    for i,c in enumerate(curves):
+        surface=Part.BSplineSurface()
+        surface.buildFromPolesMultsKnots([c.getPoles(),curves[(i+1)%4].getPoles()],
+            [2,2],c.getMultiplicities(),[0.,1.],c.getKnots(),False,False,1,c.Degree)
+        faces.append(surface.toShape())
+    if not waves:
+        for t in (0,sweep):
+            points=[c.value(t) for c in curves]
+            faces.append(Part.Face(Part.makePolygon(points+[points[0]])))
+    skin=Part.makeCompound(faces)
+    skin.sewShape()
+    assert len(skin.Shells)==1 and skin.Shells[0].isClosed()
+    q=Part.makeSolid(skin.Shells[0])
+    if q.Volume<0:q.reverse()
+    q.check(True)
+    assert abs(q.Volume/(sweep*(b*b-a*a)*thickness/2)-1)<.0001
+    for i in range(12):
+        t=sweep*(i+.5)/12
+        c=v((a+b)*cos(t)/2,(a+b)*sin(t)/2,at(t)+thickness/2)
+        assert q.isInside(c,1.e-6,False) and not q.isInside(c+thickness*Z,1.e-6,False)
+    name='Wave washer' if waves else 'Split lock washer'
+    return q,f'{name} M{nominal}, {bore:g} x {outside:g}, free H {height:g}',steel
+
 def shape(item):
     spec=item['dimensions']
     title=item['group']
+    if title in ('SplitRings','WaveRings'):return spring_shape(**spec)
     if title=='SocketHeads':return socket_shape(**spec)
     if title=='Pins':return pin_shape(**spec)
     if title=='ShaftSeals':return shaft_seal(**spec)

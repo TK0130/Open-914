@@ -1,8 +1,8 @@
 """Bound the rotating rocker group across every angle between base and peak lift."""
 from link_check import *
 from math import hypot
-def inspect():
-    base={**get('InclinedFit'),**get('LinkGear')}
+def inspect(base=None,report='link-sweep.json'):
+    if base is None:base={**get('InclinedFit'),**get('LinkGear')}
     result={}
     for h,s in [('R',1),('L',-1)]:
         for code,x,p,n in tracks(bank_x):
@@ -33,5 +33,5 @@ def inspect():
                 samples=[[a,*v] for a,v in sorted(samples.items())],bounds=intervals,
                 lower_mm=min(r[-1] for r in intervals))
             print(tag,len(samples),result[tag]['lower_mm'],min(samples.values()),flush=True)
-    (dest/'link-sweep.json').write_text(json.dumps(result,indent=2)+'\n')
+    (dest/report).write_text(json.dumps(result,indent=2)+'\n')
 if __name__=='__main__':inspect()

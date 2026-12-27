@@ -159,6 +159,41 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA rocker housing
+
+[Left bank at outer exhaust peak](https://tk0130.github.io/Open-914/#railhead) · [Explode the cover](https://tk0130.github.io/Open-914/#railbox) · [Inspect the cup](https://tk0130.github.io/Open-914/#railarm) · [Turn cylinder 1](https://tk0130.github.io/Open-914/#railcycle) · [All 220 parts](https://tk0130.github.io/Open-914/#railfit)
+
+[![Left rocker gallery, forged exhaust arm and exploded head, cork and cover](rail-review.png)](https://tk0130.github.io/Open-914/#railhead)
+
+**Image reference CAD.** The new cups clear the revised housing in the model. The smallest sampled gap is **0.317 mm**, less than the uncertainty in locating these parts from photographs. The [previous contact study](#ga-rocker-linkage) and the installed engine are unchanged. The 9 mm vertical offset is a fit estimate. It cannot establish production tolerances, sealing performance or running clearance.
+
+[RailFit.FCStd](RailFit.FCStd) contains the assembled study at zero cam rise. [RailBox.step](RailBox.step) and [RailBox.FCStd](RailBox.FCStd) contain the two heads, seals and covers. [RailArms.step](RailArms.step) and [RailArms.FCStd](RailArms.FCStd) contain eight revised rockers. These 14 occurrences replace earlier studies on five existing catalog rows. [US catalog plate 113-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) identifies cover 021 101 471 and seal 021 101 481. The retaining wires are omitted until their anchor and preload positions can be measured.
+
+### What the photographs establish
+
+* **Sealing face.** The [gasket photograph](https://www.ge-ma-classics.de/media/image/product/12289/lg/ventildeckeldichtung-fuer-vw-bus-t2-t3-411-typ4-tuning.jpg) spans 1,499 by 592 pixels. Scaling the long axis to the [AJUSA 11045800 listing](https://spareto.com/products/ajusa-gasket-cylinder-head-cover/11045800) gives 110.58 mm on the short axis. The CAD uses the listed 280 × 110 × 4 mm dimensions. Across 90 band measurements, the median width is 7.85 mm and the 10th to 90th percentile range is 7.66–8.41 mm. The [outline fit](rail-trace.json) gives opposing corner pairs of 25.3–25.5 and 44.2–45.2 mm. Straightening the relaxed long edges for the clamped model gives R25.5 and R44.5 tangent bends. The rail, cork and sheet return share these centers.
+* **Rocker socket.** The [NOS inlet arm](https://www.coolairvw.co.uk/product/022109443-type4-rocker-arm-inlet/) shows a short cylindrical boss with a distinct lip and rounded heel. The [front rim](https://images.ca.khaos-cdn.net/022109443.png) spans roughly 1.6 times the dark mouth along their major axes. The modeled lip and bore are 15.50 and 10.34 mm in diameter, with a 16.04 mm barrel behind the chamfer. This shape replaces the earlier taper. The exhaust profile, internal R5.13 socket, web blend and drilling remain estimates. The ball centers and valve contact law are unchanged.
+* **Shaft position.** On the [AA head](https://aapistons.com/cdn/shop/products/039101351E_1.jpg?v=1756334488&width=870) and [AMC casting](https://aapistons.com/cdn/shop/products/039101351E-AMC_1.jpg?v=1756334437&width=825), fit lines to the stud roots and both outside edges, then normalize five central sections to 110 mm. The stud row appears 1.77 and 3.07 mm below center. Those points lie on different depth planes. These are replacement heads photographed obliquely. An [original 039 101 371 A pair](https://forums.pelicanparts.com/porsche-914-used-parts-sale-wanted/1007541-2-0-heads-complete-pair-039101371a.html) confirms orientation but cannot resolve this offset.
+* **Rejected position.** Using the rounded 2.5 mm image estimate directly puts 233.53 mm³ of cork and 90.63 mm³ of pressed steel into the closed right forward intake spring. The [earlier 12 mm offset](link-sweep.json) placed the opposite wall in the path of the cups. The current trial retains the section-derived shaft at Z = −64 mm and places the entire rail at Z = −55 mm. It blends the gallery into that face over Y = 286–307 mm. The casting supports 7.60 mm of the band. The cover opening starts 7.65 mm from the outside edge.
+* **Depth.** The [refinished original cover](https://www.ge-ma-classics.de/Ventildeckel-fuer-Typ4-original-pulverbeschichtet) guides the two bail lands. The 1.15 mm sheet, 46.45 mm internal depth at the flat crown and shoulder radii remain estimates. The screw and nut reach 38.31 mm from the seating plane at most across 12 poses, with at least 8.14 mm to the cover. The closest cup point instead faces the lower wall just 1.76 mm beyond the cover seating plane. See the [closest points in crank coordinates](rail-detail.json).
+
+### Independent checks
+
+| Check | Result |
+|---|---|
+| [Closed assembly](rail-fit.json) | All 442 candidate pairs against the revised parts have zero shared volume. Per bank, 5,290 of 5,458 mm² of cork bear on the casting and 5,323 mm² on the pressing. A continuous 7.25 mm test strip has full support on both faces of the right gasket. |
+| [Rocker travel](rail-sweep.json) | Across all eight arms, the smallest sampled separation is 0.317 mm at EB peak on either bank. Each interval subtracts the furthest point's maximum travel from the midpoint separation. The lowest conservative bound is 0.047 mm. These cover all modeled rocker angles between base and peak in the 720° cycle. |
+| [Spring and retainer](rail-limits.json) | A coaxial R17.1 envelope extending from 0.1 mm above the seat to the closed tip clears the cork by 0.244 mm and the pressing by 1.305 mm. The 0.1 mm start excludes intended seating. This check omits spring bow. |
+| [Rod, valve and piston](rail-check.json) | Rechecked at the original operating phases. The 0.13 mm radial ball allowance and the earlier dished piston results are unchanged. |
+| [Tube access](https://tk0130.github.io/Open-914/#railpull) | In the [nine trials](rail-service.json), 19 mm pull at 1° now clears. At 22 mm and 5° the relaxed outer ring still intersects the casting. Later clear poses do not demonstrate continuous withdrawal. |
+| [STEP exchange](rail-exchange.json) | Standard integration reported a 2.47 mm³ difference per head. Independent integration across spline spans reduced this to 0.00038 mm³ or less. Sampled edge deviations are below 0.001 mm. |
+
+**Measurements needed.** With a shaft installed on a known GA casting, record its centerline relative to the top and bottom of the machined seal land, the depth of each pedestal below that plane, and the inside cover section near the outer exhaust socket. Include the cup outside diameter, ball center to shaft distance and compressed gasket thickness. These values would directly test the two narrow margins.
+
+### Rebuild
+
+Run [rail_trace.py](rail_trace.py) on the linked 1600 × 1200 gasket image. The head picks use a crop origin of (115, 300) at the linked resolutions. After the [linkage build](#ga-rocker-linkage), use FreeCAD Python to run [rail_box.py](rail_box.py) once with no argument and once with `arms`, then [rail_fit.py](rail_fit.py), [rail_limits.py](rail_limits.py) and [rail_detail.py](rail_detail.py). Run [rail_motion.py](rail_motion.py) separately with no argument, `sweep` and `service`. The motion code aliases the replacement keys in memory to reuse the same checks. Run `python cad/fitments/exchange.py RailBox RailArms` with OCP, then publish both mesh sets through [cooler_web.py](cooler_web.py).
+
 ## GA rocker linkage
 
 [Turn cylinder 1 through 720°](https://tk0130.github.io/Open-914/#linkcycle) · [Left head](https://tk0130.github.io/Open-914/#linkhead) · [Explode 220 parts](https://tk0130.github.io/Open-914/#linkfit) · [Tube trials](https://tk0130.github.io/Open-914/#linkpull)

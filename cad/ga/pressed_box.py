@@ -17,12 +17,12 @@ def pad(y,inset,depth):
 def cork():
     return pad(308,0,4).cut(pad(307,8,6))
 
-def skin(inner=False):
+def skin(inner=False,profile=pad,wall=6.65):
     # Paired draws describe the two skins, including the hollow bail lands.
     t=1.15 if inner else 0
     face=359.6-t
     start=310 if inner else 312
-    q=pad(start,6.65+t,face-start)
+    q=profile(start,wall+t,face-start)
     q=roll(q,16.5-t,1,face)
     lands=[]
     for x in [-69,69]:
@@ -33,12 +33,12 @@ def skin(inner=False):
         lands.append(cap)
     return joined(q,lands)
 
-def cover():
+def cover(profile=pad,wall=6.65):
     # The flat flange overlaps the draw and folds back around the cork.
-    flange=pad(312,-2.3,1.15)
-    skirt=pad(308.85,-2.3,3.4).cut(pad(308,-1.15,5))
-    out=joined(skin(),[flange,skirt])
-    q=out.cut(skin(True)).removeSplitter()
+    flange=profile(312,-2.3,1.15)
+    skirt=profile(308.85,-2.3,3.4).cut(profile(308,-1.15,5))
+    out=joined(skin(False,profile,wall),[flange,skirt])
+    q=out.cut(skin(True,profile,wall)).removeSplitter()
     return roll(roll(q,.85,1,313.15),.36,1,308.85)
 
 def bail():

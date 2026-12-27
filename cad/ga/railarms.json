@@ -1,0 +1,90 @@
+{
+  "GARailArmIAR": [
+    "Barrel socket rocker IA R",
+    "P093-22",
+    "#928e83",
+    [
+      -40.0,
+      110.0,
+      0.0
+    ],
+    "GA barrel rockers"
+  ],
+  "GARailArmIAL": [
+    "Barrel socket rocker IA L",
+    "P093-22",
+    "#928e83",
+    [
+      40.0,
+      -110.0,
+      0.0
+    ],
+    "GA barrel rockers"
+  ],
+  "GARailArmEAR": [
+    "Barrel socket rocker EA R",
+    "P093-29",
+    "#928e83",
+    [
+      -40.0,
+      110.0,
+      0.0
+    ],
+    "GA barrel rockers"
+  ],
+  "GARailArmEAL": [
+    "Barrel socket rocker EA L",
+    "P093-29",
+    "#928e83",
+    [
+      40.0,
+      -110.0,
+      0.0
+    ],
+    "GA barrel rockers"
+  ],
+  "GARailArmIBR": [
+    "Barrel socket rocker IB R",
+    "P093-22",
+    "#928e83",
+    [
+      40.0,
+      110.0,
+      0.0
+    ],
+    "GA barrel rockers"
+  ],
+  "GARailArmIBL": [
+    "Barrel socket rocker IB L",
+    "P093-22",
+    "#928e83",
+    [
+      -40.0,
+      -110.0,
+      0.0
+    ],
+    "GA barrel rockers"
+  ],
+  "GARailArmEBR": [
+    "Barrel socket rocker EB R",
+    "P093-29",
+    "#928e83",
+    [
+      40.0,
+      110.0,
+      0.0
+    ],
+    "GA barrel rockers"
+  ],
+  "GARailArmEBL": [
+    "Barrel socket rocker EB L",
+    "P093-29",
+    "#928e83",
+    [
+      -40.0,
+      -110.0,
+      0.0
+    ],
+    "GA barrel rockers"
+  ]
+}

@@ -15,17 +15,17 @@ from port_heads import guides
 from valves import types,spring_base
 from pressed_box import rim
 
-def landing():
+def landing(profile_at=rim,shift=rail_shift,band=8,station=301):
     # Preserve the 280 x 110 gasket and corner radii. The lower return
     # rises behind the seal. Do not run a cutter across the sealing face.
     def form(inner):
         def profile(y,z,width,height,r):
             return outline([V(x*width,y,z+h*height) for x,h in
                            [(-1,-1),(1,-1),(1,1),(-1,1)]],r)
-        d=8 if inner else 0
+        d=band if inner else 0
         start=268 if inner else 260
         wires=[profile(y,-48,136-d,70-d,27-d) for y in (start,286)]
-        wires.extend(moved(rim(y,d),Z*rail_shift) for y in (301,313 if inner else 308))
+        wires.extend(moved(profile_at(y,d),Z*shift) for y in (station,313 if inner else 308))
         return Part.makeLoft(wires,True,True)
     return form(False),form(True)
 

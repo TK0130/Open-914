@@ -103,6 +103,8 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='railbox':
+        script+='const railPull='+compact(json.loads((here/'rail-service.json').read_text()))+';\n'
     if title=='linkgear':
         for var,name in [('linkTraces','traces'),('linkPull','service'),('linkContact','contact')]:
             script+='const '+var+'='+compact(json.loads((here/('link-'+name+'.json')).read_text()))+';\n'
@@ -236,6 +238,8 @@ if __name__=='__main__':
     publish('bankintake')
     publish('bankexhaust')
     publish('bankcylinders')
+    publish('railbox')
+    publish('railarms')
     publish('linkgear')
     for k in ('inclinedcase','inclinedgear','inclinedtubes','inclinedheads'):publish(k)
     for k in ('gridcase','gridbarrels','gridheads','headfix'):publish(k)

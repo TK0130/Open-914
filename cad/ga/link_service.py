@@ -4,8 +4,8 @@ from math import radians
 # Distance along tube, rotation about engine X, pivot station along the original line.
 trials=[(0,0,0),(15,.7,42),(19,1,40),(22,5,182),(26,7,188.5),
         (30,7,188.5),(40,7,188.5),(70,5,190),(104,4,190)]
-def examine():
-    base=get('InclinedFit')
+def examine(base=None,report='link-service.json'):
+    if base is None:base=get('InclinedFit')
     code,x,p,n=next(row for row in tracks(bank_x) if row[0]=='IA')
     origin=datum+bank_x*X+p
     out=[]
@@ -29,5 +29,5 @@ def examine():
         print(d,row['hits'],min(row['checks'].values()),flush=True)
         out.append(row)
         (stage/'link-poses.json').write_text(json.dumps(out,indent=2))
-    (dest/'link-service.json').write_text(json.dumps(out,indent=2)+'\n')
+    (dest/report).write_text(json.dumps(out,indent=2)+'\n')
 if __name__=='__main__':examine()

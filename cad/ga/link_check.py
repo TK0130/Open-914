@@ -11,8 +11,8 @@ def mechanism(tag,base,angle):
     def valve(stem):return moved(base['GASlope'+stem+tag],-lift*axis)
     rod=moved(spun(base['GASlopePush'+tag],X,side*degrees(b),datum+V(0,side*50,cam_z)),side*h*Y)
     return rock('Arm'),rock('Screw'),rock('Nut'),rod,valve('Valve'),valve('Retainer')
-def inspect():
-    base={**get('InclinedFit'),**get('LinkGear')}
+def inspect(base=None,report_name='link-check.json'):
+    if base is None:base={**get('InclinedFit'),**get('LinkGear')}
     pistons=read_set(dest/'BankService.FCStd',{'GAPiston'+v[0] for v in kin.order.values()})
     report={}
     for st,(p,phase,num) in kin.order.items():
@@ -44,5 +44,5 @@ def inspect():
                 row[label]=dict(contact=test(screw,valve),cup=test(rod,arm),tube=test(rod,base['GASlopeTube'+tag]),
                     retainer=test(cap,arm),guide=test(cap,base['GASlopePortGuide'+tag]))
             print(tag,round(row['piston_gap_mm'],4),row['peak'],flush=True)
-    (dest/'link-check.json').write_text(json.dumps(report,indent=2)+'\n')
+    (dest/report_name).write_text(json.dumps(report,indent=2)+'\n')
 if __name__=='__main__':inspect()

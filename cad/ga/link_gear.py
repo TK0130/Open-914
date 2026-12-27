@@ -5,7 +5,7 @@ from rockers import spacer
 import link_motion as kin
 from math import sin,cos,degrees
 
-def forging(code,x,end,n):
+def forging(code,x,end,n,cup=None):
     pivot=V(x,kin.pivot_y,kin.pivot_z)
     N=V(0,cos(kin.tilt),-sin(kin.tilt))
     T=V(0,sin(kin.tilt),cos(kin.tilt))
@@ -27,11 +27,12 @@ def forging(code,x,end,n):
     outside=lathe([(0,-2.4),(6.15,-2.4),(6.8,-1.75),(7.15,1.85),
                    (6.88,4.8),(5.15,6.95),(2.8,7.7),(0,7.7)],
                   [0,.23,.45,.65,.69,.85,.54,0])
+    if cup is not None:outside=cup[0]
     # Spot-face the web normal to the screw before finishing the threaded boss.
     web=web.cut(tunnel(apex,m,16.2,12,9.2))
     q=joined(hub,[web,eye,arm,align(outside,end,n)])
     cuts=[axle(x-10,kin.pivot_y,kin.pivot_z,10.035,20),tunnel(apex,m,-2,26,5.07),
-          Part.makeSphere(5.13,end,n),tunnel(end,n,-14,13.5,5.82),
+          Part.makeSphere(5.13,end,n),tunnel(end,n,-14,13.5,5.82) if cup is None else align(cup[1],end,n),
           tunnel(end,unit(pivot-end),0,32,1.02)]
     for u in (-6.1,4.1):
         cuts.append(plate(u,[(3,11),(7,22),(13.3,23),(11.6,14),(7,8)],2,2))

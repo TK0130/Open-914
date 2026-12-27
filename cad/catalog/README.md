@@ -10,6 +10,24 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Pins and detent ball
+
+[Inspect the eight parts](https://tk0130.github.io/Open-914/#petpins)
+
+![Cross section of the coiled pedal pin, slotted gearbox pin and recessed drive](pin-review.png)
+
+**900 309 002 00 requires particular care.** The [914 clutch pedal discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/797603-possible-new-room-needed-shed-3.html) identifies a spiral construction and describes failures with split replacements. The [pedal diagram](https://www.design911.co.uk/diagrams/d/49445/90030900200) and Porsche page 282 identify the 6 × 28 application. Both supported occurrences have the same number on plate 702-00.
+
+The model follows the [2¼-turn SPIROL section](https://www.spirol.com/product/roll-pins/). [SPIROL 47824](https://shop.spirol.com/item/coiled-spring-pins/heavy-duty-coiled-spring-pins-metric/47824) specifies a 6.18–6.40 free OD, 5.85 maximum entry diameter and 1.5 lead. The study uses the midpoint 6.29, a 0.62 strip and a 0.03 space between turns. The last two are estimates. Two smooth rising quadrants link concentric sections. The entry scales the section uniformly. Confirm the original strip gauge, end treatment, material, hardness and duty class. The comparison does not qualify a replacement pin for service.
+
+For the other four roll pins the catalog gives nominal bore and length. Compare [the 5 × 24 shift rod pin](https://www.stoddard.com/en/parts-porsche-914-1971-eu-914-6-manual-gearbox-5-speed/clutch-gearbox-parts-115/gearbox-support-134/90030900300-90030900300-roll-pin-for-shift-rod-911-65-89-914-70-76-5-x-24-mm-135-3478-3171). The slotted form is provisional. The free OD midpoint, wall and entry length follow [DIN 1481](https://www.fasteners.eu/standards/DIN/1481/). A 30° taper and a slot allowing the nominal circumference change plus 8% of the hole diameter are modeled estimates. Verify slotted versus coiled construction on the originals. No press load or compressed geometry is implied.
+
+The two dowels use PET dimensions, [DIN 7](https://www.fasteners.eu/standards/DIN/7/) end radii and chamfer lengths with an assumed 15° lead. Compare [the 8 × 25 crankcase pin](https://www.jbugs.com/product/113101111.html) and [the 9 mm detent ball](https://www.mavment.com/en/gearbox-small-appliances-spare-parts-porsche-356/6132-ball-9-mm-parking-lock-n0256672.html).
+
+### Socket head screws
+
+[Inspect twelve part numbers](https://tk0130.github.io/Open-914/#petsocketheads). The 900 067 series uses the hex socket pattern shown by the [M6 × 15 reference](https://www.aasesales.com/products/f7d-s53-3t-b52-i-110435), [M8 × 20 listing](https://www.sandelplan-356.com/Allen-screwt-M8x20-356B-T6-356C) and [900 067 102 02](https://wwspares.com/en/products/90006710202). The second source supplies the missing size on P238-30. Confirm the drive and any head variants on each original. The [DIN 912 / ISO 4762 table](https://www.fasteners.eu/standards/DIN/912/) sets maximum smooth head diameter and height, nominal key width, minimum socket depth, root radius and coarse pitch. The recess has a conical entry and blind drill point. Their angles, the rolled top edge and the thread lead are inferred. The model uses the major diameter without helical flanks.
+
 ### Hex bolts
 
 Porsche supplies diameter and underhead length. The catalog also gives 1.5 pitch on two M12 parts and a 22 long thread on N 010 345 5. Other head heights, conventional coarse pitches, wrench sizes and underhead radii follow the historical [DIN 931 dimensional table](https://www.fasteners.eu/standards/DIN/931/). Compare [DIN 933](https://www.fasteners.eu/standards/DIN/933/) for the fully threaded pattern. M5 pitch is 0.8 per the 931 table. The model retains 17 and 19 flats for M10 and M12 pending checks on originals. The assumed 0.3 bearing pad, conical corner chamfer and tip lead are visible in [the generator](build.py).

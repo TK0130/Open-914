@@ -2,6 +2,44 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Socket head screws
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petsocketheads) · [STEP](SocketHeads.step) · [FreeCAD](SocketHeads.FCStd) · [Dimensions and exchange checks](SocketHeads.json)
+
+Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 067 081 02 | Socket head M8 x 1.25, 35 long, key 6 | [P403-23](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=403) |
+| 900 067 102 02 | Socket head M8 x 1.25, 35 long, key 6 | [P403-25](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=403) |
+| 900 067 063 02 | Socket head M10 x 1.5, 20 long, key 8 | [P223-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=223) · [P226-42](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=226) |
+| 900 067 057 02 | Socket head M8 x 1.25, 20 long, key 6 | [P238-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=238) |
+| 900 067 057 03 | Socket head M8 x 1.25, 20 long, key 6 | [P238-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=238) |
+| 900 067 111 01 | Socket head M5 x 0.8, 18 long, key 4 | [P343-05](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=343) · [P343-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=343) |
+| 900 067 111 02 | Socket head M5 x 0.8, 18 long, key 4 | [P343-03](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=343) · [P343-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=343) |
+| 900 067 009 02 | Socket head M6 x 1, 15 long, key 5 | [P178-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=178) · [P339-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=339) |
+| 900 067 429 01 | Socket head M6 x 1, 15 long, key 5 | [P178-18](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=178) · [P339-21](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=339) |
+| 900 067 008 02 | Socket head M6 x 1, 12 long, key 5 | [P445-56](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=445) |
+| 900 067 008 03 | Socket head M6 x 1, 12 long, key 5 | [P445-58](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=445) |
+| 900 067 051 02 | Socket head M5 x 0.8, 10 long, key 4 | [P315-01](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=315) |
+
+## Pins and detent ball
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petpins) · [STEP](Pins.step) · [FreeCAD](Pins.FCStd) · [Dimensions and exchange checks](Pins.json)
+
+The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 309 001 00 | Slotted spring pin 6 x 32, free OD 6.55 | [P194-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=194) |
+| 900 309 002 00 | Coiled pedal pin 6 x 28, free OD 6.29 | [P281-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=281) · [P282-59](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=282) |
+| 113 101 111 | Dowel 8 x 25 | [P079-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=79) |
+| 900 309 003 00 | Slotted spring pin 5 x 24, free OD 5.5 | [P194-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=194) |
+| 900 309 008 00 | Slotted spring pin 6 x 24, free OD 6.55 | [P194-38](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=194) |
+| 900 309 004 00 | Slotted spring pin 3 x 18, free OD 3.4 | [P189-54](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=189) |
+| N 013 197 1 | Dowel 6 x 18 | [P083-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+| N 025 667 2 | Detent ball 9 diameter | [P195-02](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=195) |
+
 ## Hex bolts
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#pethexbolts) · [STEP](HexBolts.step) · [FreeCAD](HexBolts.FCStd) · [Dimensions and exchange checks](HexBolts.json)

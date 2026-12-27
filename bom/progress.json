@@ -4563,5 +4563,135 @@
     "state": "Study",
     "path": "cad/catalog/Washers.step",
     "note": "PET90002500203. Washer 4.3 x 9 x 0.8 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P403-23": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006708102. Socket head M8 x 1.25, 35 long, key 6 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P403-25": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006710202. Socket head M8 x 1.25, 35 long, key 6 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P223-48": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006706302. Socket head M10 x 1.5, 20 long, key 8 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P226-42": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006706302. Socket head M10 x 1.5, 20 long, key 8 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P238-30": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006705702. Socket head M8 x 1.25, 20 long, key 6 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P238-31": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006705703. Socket head M8 x 1.25, 20 long, key 6 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P343-05": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006711101. Socket head M5 x 0.8, 18 long, key 4 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P343-29": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006711101. Socket head M5 x 0.8, 18 long, key 4 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P343-03": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006711102. Socket head M5 x 0.8, 18 long, key 4 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P343-27": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006711102. Socket head M5 x 0.8, 18 long, key 4 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P178-16": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006700902. Socket head M6 x 1, 15 long, key 5 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P339-19": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006700902. Socket head M6 x 1, 15 long, key 5 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P178-18": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006742901. Socket head M6 x 1, 15 long, key 5 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P339-21": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006742901. Socket head M6 x 1, 15 long, key 5 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P445-56": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006700802. Socket head M6 x 1, 12 long, key 5 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P445-58": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006700803. Socket head M6 x 1, 12 long, key 5 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P315-01": {
+    "state": "Study",
+    "path": "cad/catalog/SocketHeads.step",
+    "note": "PET90006705102. Socket head M5 x 0.8, 10 long, key 4 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md."
+  },
+  "P194-43": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PET90030900100. Slotted spring pin 6 x 32, free OD 6.55 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P282-59": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PET90030900200. Coiled pedal pin 6 x 28, free OD 6.29 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P079-31": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PET113101111. Dowel 8 x 25 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P194-17": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PET90030900300. Slotted spring pin 5 x 24, free OD 5.5 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P194-38": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PET90030900800. Slotted spring pin 6 x 24, free OD 6.55 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P189-54": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PET90030900400. Slotted spring pin 3 x 18, free OD 3.4 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P083-32": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PETN0131971. Dowel 6 x 18 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P195-02": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PETN0256672. Detent ball 9 diameter mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P281-13": {
+    "state": "Study",
+    "path": "cad/catalog/Pins.step",
+    "note": "PET90030900200. Coiled pedal pin 6 x 28, free OD 6.29 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
   }
 }

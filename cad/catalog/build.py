@@ -22,7 +22,7 @@ def bolt_shape(diameter,length,pitch,flats,height,rootRadius,threadLength):
     # put a separate cylindrical face on the nominal threaded portion.
     lead=.55*p
     run=threadLength or l
-    neck=cyl(0,0,-run+lead if run==l else -l+lead,d/2,run-lead)
+    neck=cyl(0,0,-l+lead,d/2,run-lead)
     if run<l:neck=neck.fuse(cyl(0,0,-l+run,d/2,l-run))
     q=head.fuse(neck).fuse(Part.makeCone(d/2-lead,d/2,lead,-l*Z,Z))
     edge=[e for e in q.Edges if e.BoundBox.ZLength<1.e-5 and abs(e.CenterOfMass.z)<1.e-5 and abs(e.Length-pi*d)<1.e-5]
@@ -31,9 +31,92 @@ def bolt_shape(diameter,length,pitch,flats,height,rootRadius,threadLength):
     q.rotate(v(),X,90)
     return q
 
+def socket_shape(diameter,length,head,flats,depth,rootRadius,pitch):
+    d,l,h=diameter,length,diameter
+    lead=.55*pitch
+    q=cyl(0,0,0,head/2,h).fuse(cyl(0,0,-l+lead,d/2,l-lead))
+    q=q.fuse(Part.makeCone(d/2-lead,d/2,lead,-l*Z,Z))
+    for z,r in ((h,head*.035),(0,rootRadius)):
+        edge=[e for e in q.Edges if e.BoundBox.ZLength<1.e-5 and abs(e.CenterOfMass.z-z)<1.e-5
+              and abs(e.Length-pi*(head if z else d))<1.e-5]
+        assert len(edge)==1
+        q=q.makeFillet(r,edge)
+    a=flats/sqrt(3)
+    socket=prism([(a*cos(i*pi/3),a*sin(i*pi/3),h-depth) for i in range(6)],(depth+1)*Z)
+    # Blind drill point below the key and a conical lead-in at the mouth.
+    drill=Part.makeCone(flats*.485,0,flats*.28,Z*(h-depth),-Z)
+    mouth=Part.makeCone(a+.02,0,(a+.02)/sqrt(3),Z*h,-Z)
+    q=q.cut(socket).cut(drill).cut(mouth)
+    assert not q.isInside(Z*(h-depth/2),.0001,False) and q.isInside(Z*.25,.0001,False)
+    q.rotate(v(),X,90)
+    return q,f'Socket head M{d} x {pitch:g}, {l} long, key {flats}',steel
+
+def coiled_pin(od,l,wall,lead):
+    # Strip with 2 1/4 turns. A rising quadrant joins the circular arcs at
+    # each change in layer. Retain separation so the strip is one open coil.
+    def section(z,diameter):
+        scale=diameter/od
+        def at(i,r):
+            return v(scale*r*cos(i*pi/2),scale*r*sin(i*pi/2),z)
+        def strip(offset):
+            radius=od/2-2*(wall+.03)-offset
+            edges=[]
+            for i in range(9):
+                a=at(i,radius)
+                if i in (1,5):
+                    b=at(i+1,radius+wall+.03)
+                    curve=Part.BezierCurve()
+                    curve.setPoles([a,a+.552285*at(i+1,radius+wall*.5)-.552285*z*Z,
+                                    b+.552285*at(i,radius+wall*.5)-.552285*z*Z,b])
+                    edges.append(curve.toShape())
+                    radius+=wall+.03
+                else:
+                    edges.append(Part.Arc(a,at(i+.5,radius),at(i+1,radius)).toShape())
+            return edges
+        outer,inner=strip(0),strip(wall)
+        start=Part.makeLine(inner[0].Vertexes[0].Point,outer[0].Vertexes[0].Point)
+        end=Part.makeLine(outer[-1].Vertexes[-1].Point,inner[-1].Vertexes[-1].Point)
+        for edge in inner:edge.reverse()
+        return Part.Wire(outer+[end]+inner[::-1]+[start])
+    return Part.makeLoft([section(z,d) for z,d in [(0,5.85),(lead,od),(l-lead,od),(l,5.85)]],True,True)
+
+def pin_shape(form,diameter,length=None,chamfer=None,outside=None,wall=None,lead=None):
+    d,l=diameter,length
+    if form=='ball':
+        q=Part.makeSphere(d/2)
+        assert abs(q.Volume-pi*d**3/6)<1.e-6
+        return q,f'Detent ball {d} diameter',steel
+    if form=='coil':
+        q=coiled_pin(outside,l,wall,lead)
+        q.check(True)
+        name='Coiled pedal pin 6 x 28, free OD 6.29'
+    elif form=='dowel':
+        # Spherical end radius d, opposite entry chamfer 15 degrees to the axis.
+        sag=d*(1-sqrt(.75))
+        cap=Part.makeSphere(d,v(0,0,l-d)).common(Part.makeBox(3*d,3*d,d,v(-1.5*d,-1.5*d,l-sag)))
+        q=cyl(0,0,chamfer,d/2,l-sag-chamfer).fuse(cap)
+        q=q.fuse(Part.makeCone(d/2-chamfer*(2-sqrt(3)),d/2,chamfer))
+        name=f'Dowel {d} x {l}'
+    else:
+        # Open longitudinal slit. The gap provides room for the free OD to contract.
+        r=outside/2
+        gap=pi*(outside-d)+.08*d
+        q=cyl(0,0,lead,r,l-2*lead)
+        tip=r-lead/sqrt(3)
+        q=q.fuse(Part.makeCone(tip,r,lead)).fuse(Part.makeCone(tip,r,lead,Z*l,-Z))
+        q=q.cut(cyl(0,0,-1,r-wall,l+2))
+        slit=Part.makeBox(gap,r+1,l+2,v(-gap/2,0,-1))
+        q=q.cut(slit).removeSplitter()
+        assert tip>r-wall and 2*tip<d and gap<2*(r-wall)
+        name=f'Slotted spring pin {d} x {l}, free OD {outside:g}'
+    q.rotate(v(),X,90)
+    return q,name,'#757e82'
+
 def shape(item):
     spec=item['dimensions']
     title=item['group']
+    if title=='SocketHeads':return socket_shape(**spec)
+    if title=='Pins':return pin_shape(**spec)
     if title=='HexBolts':
         q=bolt_shape(**spec)
         d,l,p,k=map(spec.get,('diameter','length','pitch','height'))

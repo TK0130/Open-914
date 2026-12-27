@@ -44,6 +44,23 @@ for o,blob in zip(meta,data):
     if o['tray']=='HexBolts':
         f=d['flats']
         extent=[2*f/sqrt(3),d['height']+d['length'],f]
+    elif o['tray']=='SocketHeads':
+        extent=[d['head'],d['diameter']+d['length'],d['head']]
+        assert d['depth']+d['flats']*.28<d['diameter']
+    elif o['tray']=='Pins':
+        dia=d['diameter']
+        if d['form']=='ball':
+            extent=[dia]*3
+            assert isclose(r['volume'],pi*dia**3/6)
+        elif d['form']=='coil':
+            extent=[d['outside'],d['length'],d['outside']]
+            assert k=='PET90030900200' and 6.18<=d['outside']<=6.4
+        elif d['form']=='split':
+            od=d['outside']
+            gap=pi*(od-dia)+.08*dia
+            extent=[od,d['length'],(od+sqrt(od*od-gap*gap))/2]
+            assert od-2*d['wall']<dia<od
+        else:extent=[dia,d['length'],dia]
     elif o['tray']=='ORings':
         t=d['section']
         extent=[d['bore']+2*t]*2+[t]

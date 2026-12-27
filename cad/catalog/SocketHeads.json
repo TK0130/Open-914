@@ -1,0 +1,403 @@
+{
+  "PET90006708102": {
+    "number": "900 067 081 02",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 8,
+      "length": 35,
+      "head": 13,
+      "flats": 6,
+      "depth": 4,
+      "rootRadius": 0.4,
+      "pitch": 1.25
+    },
+    "rows": [
+      "P403-23"
+    ],
+    "name": "Socket head M8 x 1.25, 35 long, key 6",
+    "color": "#a3a8a9",
+    "volume": 2674.274520198774,
+    "lo": [
+      2.804313271330991e-16,
+      -43.0,
+      -6.5000001
+    ],
+    "hi": [
+      13.000000100000001,
+      3.677613769070831e-16,
+      6.5
+    ],
+    "exchange": [
+      7.371477295237128e-07,
+      4.463318410959955e-09
+    ]
+  },
+  "PET90006710202": {
+    "number": "900 067 102 02",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 8,
+      "length": 35,
+      "head": 13,
+      "flats": 6,
+      "depth": 4,
+      "rootRadius": 0.4,
+      "pitch": 1.25
+    },
+    "rows": [
+      "P403-25"
+    ],
+    "name": "Socket head M8 x 1.25, 35 long, key 6",
+    "color": "#a3a8a9",
+    "volume": 2674.274520198774,
+    "lo": [
+      19.000000300000004,
+      -43.0,
+      -6.5
+    ],
+    "hi": [
+      32.0000003,
+      3.677613769070831e-16,
+      6.5000001
+    ],
+    "exchange": [
+      7.371481842710637e-07,
+      4.463321817049186e-09
+    ]
+  },
+  "PET90006706302": {
+    "number": "900 067 063 02",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 10,
+      "length": 20,
+      "head": 16,
+      "flats": 8,
+      "depth": 5,
+      "rootRadius": 0.4,
+      "pitch": 1.5
+    },
+    "rows": [
+      "P223-48",
+      "P226-42"
+    ],
+    "name": "Socket head M10 x 1.5, 20 long, key 8",
+    "color": "#a3a8a9",
+    "volume": 3254.868002782199,
+    "lo": [
+      38.000000400000005,
+      -30.0,
+      -8.00000005
+    ],
+    "hi": [
+      54.000000500000006,
+      4.635181127810028e-16,
+      8.00000005
+    ],
+    "exchange": [
+      9.50085450313054e-07,
+      3.0719535843620325e-09
+    ]
+  },
+  "PET90006705702": {
+    "number": "900 067 057 02",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 8,
+      "length": 20,
+      "head": 13,
+      "flats": 6,
+      "depth": 4,
+      "rootRadius": 0.4,
+      "pitch": 1.25
+    },
+    "rows": [
+      "P238-30"
+    ],
+    "name": "Socket head M8 x 1.25, 20 long, key 6",
+    "color": "#a3a8a9",
+    "volume": 1920.2922833273633,
+    "lo": [
+      60.0000005,
+      -28.0,
+      -6.5
+    ],
+    "hi": [
+      73.0000005,
+      3.677613769070831e-16,
+      6.5
+    ],
+    "exchange": [
+      5.084868917037966e-07,
+      2.5993073583261657e-09
+    ]
+  },
+  "PET90006705703": {
+    "number": "900 067 057 03",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 8,
+      "length": 20,
+      "head": 13,
+      "flats": 6,
+      "depth": 4,
+      "rootRadius": 0.4,
+      "pitch": 1.25
+    },
+    "rows": [
+      "P238-31"
+    ],
+    "name": "Socket head M8 x 1.25, 20 long, key 6",
+    "color": "#a3a8a9",
+    "volume": 1920.2922833273633,
+    "lo": [
+      79.0000006,
+      -28.0,
+      -6.5
+    ],
+    "hi": [
+      92.0000007,
+      3.677613769070831e-16,
+      6.5
+    ],
+    "exchange": [
+      5.084864369564457e-07,
+      2.5993073583262307e-09
+    ]
+  },
+  "PET90006711101": {
+    "number": "900 067 111 01",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 5,
+      "length": 18,
+      "head": 8.5,
+      "flats": 4,
+      "depth": 2.5,
+      "rootRadius": 0.2,
+      "pitch": 0.8
+    },
+    "rows": [
+      "P343-05",
+      "P343-29"
+    ],
+    "name": "Socket head M5 x 0.8, 18 long, key 4",
+    "color": "#a3a8a9",
+    "volume": 596.0663612086491,
+    "lo": [
+      0.0,
+      -72.0,
+      -4.25
+    ],
+    "hi": [
+      8.5,
+      -49.0,
+      4.25
+    ],
+    "exchange": [
+      1.729340510792099e-07,
+      2.3795389486023132e-09
+    ]
+  },
+  "PET90006711102": {
+    "number": "900 067 111 02",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 5,
+      "length": 18,
+      "head": 8.5,
+      "flats": 4,
+      "depth": 2.5,
+      "rootRadius": 0.2,
+      "pitch": 0.8
+    },
+    "rows": [
+      "P343-03",
+      "P343-27"
+    ],
+    "name": "Socket head M5 x 0.8, 18 long, key 4",
+    "color": "#a3a8a9",
+    "volume": 596.0663612086491,
+    "lo": [
+      14.5,
+      -72.0,
+      -4.25
+    ],
+    "hi": [
+      23.0,
+      -49.0,
+      4.25
+    ],
+    "exchange": [
+      1.729340510792099e-07,
+      2.3795459287035275e-09
+    ]
+  },
+  "PET90006700902": {
+    "number": "900 067 009 02",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 6,
+      "length": 15,
+      "head": 10,
+      "flats": 5,
+      "depth": 3,
+      "rootRadius": 0.25,
+      "pitch": 1
+    },
+    "rows": [
+      "P178-16",
+      "P339-19"
+    ],
+    "name": "Socket head M6 x 1, 15 long, key 5",
+    "color": "#a3a8a9",
+    "volume": 818.0951057397514,
+    "lo": [
+      28.9999999,
+      -70.0,
+      -5.0000001
+    ],
+    "hi": [
+      39.0,
+      -49.0,
+      5.0000001
+    ],
+    "exchange": [
+      2.4731980374781415e-07,
+      2.207602812449527e-09
+    ]
+  },
+  "PET90006742901": {
+    "number": "900 067 429 01",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 6,
+      "length": 15,
+      "head": 10,
+      "flats": 5,
+      "depth": 3,
+      "rootRadius": 0.25,
+      "pitch": 1
+    },
+    "rows": [
+      "P178-18",
+      "P339-21"
+    ],
+    "name": "Socket head M6 x 1, 15 long, key 5",
+    "color": "#a3a8a9",
+    "volume": 818.0951057397516,
+    "lo": [
+      45.0,
+      -70.0,
+      -5.000000000000001
+    ],
+    "hi": [
+      55.0,
+      -49.0,
+      5.0
+    ],
+    "exchange": [
+      2.473195763741387e-07,
+      2.207602812449547e-09
+    ]
+  },
+  "PET90006700802": {
+    "number": "900 067 008 02",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 6,
+      "length": 12,
+      "head": 10,
+      "flats": 5,
+      "depth": 3,
+      "rootRadius": 0.25,
+      "pitch": 1
+    },
+    "rows": [
+      "P445-56"
+    ],
+    "name": "Socket head M6 x 1, 12 long, key 5",
+    "color": "#a3a8a9",
+    "volume": 733.2721040914712,
+    "lo": [
+      61.0,
+      -67.0,
+      -5.0000001
+    ],
+    "hi": [
+      71.0,
+      -49.0,
+      5.0000001
+    ],
+    "exchange": [
+      2.1554728846240323e-07,
+      1.799961737169512e-09
+    ]
+  },
+  "PET90006700803": {
+    "number": "900 067 008 03",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 6,
+      "length": 12,
+      "head": 10,
+      "flats": 5,
+      "depth": 3,
+      "rootRadius": 0.25,
+      "pitch": 1
+    },
+    "rows": [
+      "P445-58"
+    ],
+    "name": "Socket head M6 x 1, 12 long, key 5",
+    "color": "#a3a8a9",
+    "volume": 733.2721040914713,
+    "lo": [
+      77.0,
+      -67.0,
+      -5.0000001
+    ],
+    "hi": [
+      87.0,
+      -49.0,
+      5.0000001
+    ],
+    "exchange": [
+      2.155471747755655e-07,
+      1.7999546574657515e-09
+    ]
+  },
+  "PET90006705102": {
+    "number": "900 067 051 02",
+    "group": "SocketHeads",
+    "dimensions": {
+      "diameter": 5,
+      "length": 10,
+      "head": 8.5,
+      "flats": 4,
+      "depth": 2.5,
+      "rootRadius": 0.2,
+      "pitch": 0.8
+    },
+    "rows": [
+      "P315-01"
+    ],
+    "name": "Socket head M5 x 0.8, 10 long, key 4",
+    "color": "#a3a8a9",
+    "volume": 438.98672852689435,
+    "lo": [
+      92.9999999,
+      -64.0,
+      -4.25
+    ],
+    "hi": [
+      101.5,
+      -49.0,
+      4.25
+    ],
+    "exchange": [
+      1.1866086424561217e-07,
+      1.3475576213074313e-09
+    ]
+  }
+}

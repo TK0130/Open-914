@@ -6,6 +6,8 @@ sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
 
 titles={
+    'SocketHeads':('Socket head screws','Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter.'),
+    'Pins':('Pins and detent ball','The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering.'),
     'HexBolts':('Hex bolts','Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade.'),
     'ORings':('O-rings','Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use.'),
     'SealRings':('Flat sealing rings','Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application.'),

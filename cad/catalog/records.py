@@ -94,8 +94,46 @@ def family(title,numbers,parser):
     assert {k[3:] for k in result}==set(numbers.split()),set(numbers.split())-{k[3:] for k in result}
     return result
 
+
+sockets="""90006700902 90006742901 90006706302 90006705702 90006705703
+90006705102 90006711102 90006711101 90006708102 90006710202 90006700802 90006700803"""
+def socket(r):
+    assert r['name']=='Pan-head screw'
+    if r['id']=='P238-30':
+        # Repeated without size on this sheet. Sandelplan identifies this exact number.
+        assert compact(r)=='90006705702' and not r['detail']
+        d,l=8,20
+    else:
+        m=re.fullmatch(r'M (\d+) X (\d+)',r['detail'])
+        assert m,r
+        d,l=map(int,m.groups())
+    od,af,depth,radius,pitch={5:(8.5,4,2.5,.2,.8),6:(10,5,3,.25,1),
+        8:(13,6,4,.4,1.25),10:(16,8,5,.4,1.5)}[d]
+    return dict(diameter=d,length=l,head=od,flats=af,depth=depth,rootRadius=radius,pitch=pitch)
+
+pins="""90030900400 90030900300 90030900800 90030900100 90030900200
+113101111 N0131971 N0256672"""
+def pin(r):
+    if compact(r)=='90030900200':
+        assert r['detail']=='S 6 X 28' or r['id']=='P281-13'
+        return dict(form='coil',diameter=6,length=28,outside=6.29,wall=.62,lead=1.5)
+    if not r['detail']:return
+    if r['name']=='Ball':
+        assert r['detail']=='9 MM'
+        return dict(form='ball',diameter=9)
+    match=re.fullmatch(r'(?:S )?(\d+) X (\d+)',r['detail'])
+    assert match,r
+    d,l=map(int,match.groups())
+    if r['name']=='Straight pin':
+        return dict(form='dowel',diameter=d,length=l,chamfer={6:.9,8:1.2}[d])
+    assert r['name']=='Roll pin'
+    # DIN 1481. Midpoint of the free OD limits, before compression into the bore.
+    od,wall,lead={3:(3.4,.6,.5),5:(5.5,1,.9),6:(6.55,1.25,1.2)}[d]
+    return dict(form='split',diameter=d,length=l,outside=od,wall=wall,lead=lead)
+
 def register():
     return {**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),
+            **family('SocketHeads',sockets,socket),**family('Pins',pins,pin),
             **family('ORings',o_rings,torus),**family('SealRings',' '.join(flat_sizes),flat)}
 if __name__=='__main__':
     d=register()

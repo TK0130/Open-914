@@ -1,0 +1,37 @@
+# 914 service parts by number
+
+[Review each number and its PET pages](index.md) · [Hex bolts](https://tk0130.github.io/Open-914/#pethexbolts) · [Washers](https://tk0130.github.io/Open-914/#petwashers) · [O-rings](https://tk0130.github.io/Open-914/#petorings) · [Flat seals](https://tk0130.github.io/Open-914/#petsealrings)
+
+![Three review trays of hardware and seals](review.png)
+
+**Image reference CAD.** These are individual nominal geometry studies. Each tray has one solid per distinct part number with its PET occurrences recorded in FreeCAD and searchable in the browser. Positions in the tray have no vehicle meaning. Some kit lists span several engines including the 914-6. A matching callout does not establish applicability, material, finish, tolerance, grade, supersession, vehicle quantity or interchangeability. The vehicle master does not include these trays.
+
+## Evidence
+
+On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
+
+### Hex bolts
+
+Porsche supplies diameter and underhead length. The catalog also gives 1.5 pitch on two M12 parts and a 22 long thread on N 010 345 5. Other head heights, conventional coarse pitches, wrench sizes and underhead radii follow the historical [DIN 931 dimensional table](https://www.fasteners.eu/standards/DIN/931/). Compare [DIN 933](https://www.fasteners.eu/standards/DIN/933/) for the fully threaded pattern. M5 pitch is 0.8 per the 931 table. The model retains 17 and 19 flats for M10 and M12 pending checks on originals. The assumed 0.3 bearing pad, conical corner chamfer and tip lead are visible in [the generator](build.py).
+
+The smooth major diameter is for envelope review. Only the explicitly specified thread length gets a face split. These solids omit helical flanks, stamps and coatings. Do not use the nominal shank to calculate mass, grip, torque or engagement. Confirm the head and shank on any safety-critical application. N 010 264 4 is modeled at M5 × 20 for three matching entries. [Page 304](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=304) prints 22 instead. That occurrence remains open.
+
+### Flat washers
+
+Bores follow PET. Normal-series outer diameters and nominal thicknesses use [DIN 125 A](https://www.fasteners.eu/standards/din/125-A/), taking the midpoint of the thickness limits. The 8.4 × 20 × 2 part uses all three printed dimensions. The [900 025 007 03 listing](https://sierramadrecollection.com/products/porsche-flat-washer-8mm-x-16mm-900-025-007-03) supports a 16 outside diameter. [N 011 524 27](https://www.fvd.net/en-us/shop/washer-m6-4-n01152427~p250521) supports 6.4. The conflicting 5.3 entry and B form rows stay open. The 900 151 series also stays open because an [additional Porsche listing](https://www.boutiqueporschepoitiers.fr/pieces/911-classic/993/1994/304-005/) gives a wider washer than a normal series assumption would predict.
+
+### O-rings
+
+The two dimensions denote free bore and round section, following [Trelleborg's metric sizing convention](https://www.trelleborg.com/seals/-/media/tss-media-repository/tss_website/pdf-and-other-literature/catalogs/o_ring_gb_en.pdf?rev=b94317a6373546488a1ce8275f394180#page=79). The three-value callout for 999 701 124 40 checks independently as 67.5 + 2 × 4 = 75.5. [The thermostat ring](https://www.aasesales.com/collections/porsche-914-engine-transmission/products/f7q-i61-1i-s54-174i-111446) confirms 39.2 × 3 and illustrates the six-cylinder kit issue. For 999 701 084 50, [the gearbox listing](https://www.mavment.com/en/gearbox-hardware-spare-parts-porsche-911-65-73/1776-o-ring-253-24-99970108450.html) agrees with PET pages 184 and 220 on 25.3 × 2.4. Page 221 prints 25.3 × 24.4. That occurrence and one without dimensions remain open. No squeeze or thermal expansion is simulated.
+
+### Flat seals
+
+* PET pages 89 and 172 supply three dimensions for the cylinder rings and thin 10 × 14 shims. For 021 101 343 G the 93 × 104 × 1.2 callout takes precedence over the rounded 105 × 105 × 1 envelope on [VW Classic Parts](https://www.volkswagen-classic-parts.com/catalog/en_uk/part/021101343G). Confirm the profile and compressed thickness. The annulus simplifies any original folds or laminations.
+* The 12 × 15.5, 12 × 16, 14 × 20, 18 × 22 and 22 × 27 seals use PET nominal diameters with 1.5 thickness from the [KIPP K2078 Form A drawing and table](https://www.kipp.si/doc/si/en/did.282684/K2078_Datasheet_31087_Sealing_washers_DIN_7603_copper_or_aluminium--en.pdf). The table's manufacturing diameters differ slightly from the size designation. See also [900 123 005 00](https://www.rmeuropean.com/porsche-copper-washer-fischer-plath-90012300500).
+* [900 123 066 30](https://www.pcarpartsguys.com/product/637501/aluminum-washer-timing-chain-guide-rail-bolt-10-x-16-x-1-mm-90012306630) gives 10 × 16 × 1. The [IMS catalog](https://exhibitorsearch.messefrankfurt.com/images/original/mics/10000007202401/0011027071/1662649855279_IMS_CamperKatalog_2022_EN_low.pdf#page=98) gives 16 × 22 × 1.5 for N 013 848 1. The 1 mm small-ring thickness follows the [8 × 12 substitute](https://www.ic24.uk/products/b087ea-seal-ring-el104000) and [6 × 10 listing](https://intercars.pl/produkty/b087e5-uszczelniacz-el101508). These are replacement references. Display colors distinguish the groups and do not specify material.
+
+## Reproduction and review
+
+Run [build.py](build.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+
+Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

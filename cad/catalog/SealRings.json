@@ -1,0 +1,426 @@
+{
+  "PET021101343E": {
+    "number": "021 101 343 E",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 93,
+      "outside": 104,
+      "height": 1,
+      "bevel": 0
+    },
+    "rows": [
+      "P089-21"
+    ],
+    "name": "Seal 93 x 104 x 1",
+    "color": "#a3a8a9",
+    "volume": 1701.9578200822707,
+    "lo": [
+      0.0,
+      -104.0,
+      -0.5
+    ],
+    "hi": [
+      104.0,
+      0.0,
+      0.5
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET021101343G": {
+    "number": "021 101 343 G",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 93,
+      "outside": 104,
+      "height": 1.2,
+      "bevel": 0
+    },
+    "rows": [
+      "P089-25"
+    ],
+    "name": "Seal 93 x 104 x 1.2",
+    "color": "#a3a8a9",
+    "volume": 2042.3493840987212,
+    "lo": [
+      110.0,
+      -104.0,
+      -0.6000000000000001
+    ],
+    "hi": [
+      214.0,
+      0.0,
+      0.6000000000000001
+    ],
+    "exchange": [
+      1.8189894035458565e-12,
+      2.9299793175153404e-14
+    ]
+  },
+  "PET90012301130": {
+    "number": "900 123 011 30",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 22,
+      "outside": 27,
+      "height": 1.5,
+      "bevel": 0
+    },
+    "rows": [
+      "P134-20"
+    ],
+    "name": "Seal 22 x 27 x 1.5",
+    "color": "#bd8864",
+    "volume": 288.63382504856213,
+    "lo": [
+      0.0,
+      -137.0,
+      -0.75
+    ],
+    "hi": [
+      27.0,
+      -110.0,
+      0.75
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET90012304430": {
+    "number": "900 123 044 30",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 18,
+      "outside": 22,
+      "height": 1.5,
+      "bevel": 0
+    },
+    "rows": [
+      "P135-30"
+    ],
+    "name": "Seal 18 x 22 x 1.5",
+    "color": "#bd8864",
+    "volume": 188.4955592153875,
+    "lo": [
+      33.0,
+      -132.0,
+      -0.75
+    ],
+    "hi": [
+      55.0,
+      -110.0,
+      0.75
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0138481": {
+    "number": "N 013 848 1",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 16,
+      "outside": 22,
+      "height": 1.5,
+      "bevel": 0
+    },
+    "rows": [
+      "P220-59"
+    ],
+    "name": "Seal 16 x 22 x 1.5",
+    "color": "#bd8864",
+    "volume": 268.60617188192725,
+    "lo": [
+      61.0,
+      -132.0,
+      -0.75
+    ],
+    "hi": [
+      83.0,
+      -110.0,
+      0.75
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET90012300830": {
+    "number": "900 123 008 30",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 14,
+      "outside": 20,
+      "height": 1.5,
+      "bevel": 0
+    },
+    "rows": [
+      "P135-26",
+      "P136-20"
+    ],
+    "name": "Seal 14 x 20 x 1.5",
+    "color": "#bd8864",
+    "volume": 240.33183799961915,
+    "lo": [
+      89.0,
+      -130.0,
+      -0.75
+    ],
+    "hi": [
+      109.0,
+      -110.0,
+      0.75
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET90012300500": {
+    "number": "900 123 005 00",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 12,
+      "outside": 16,
+      "height": 1.5,
+      "bevel": 0
+    },
+    "rows": [
+      "P135-28"
+    ],
+    "name": "Seal 12 x 16 x 1.5",
+    "color": "#bd8864",
+    "volume": 131.94689145077135,
+    "lo": [
+      115.0,
+      -126.0,
+      -0.75
+    ],
+    "hi": [
+      131.0,
+      -110.0,
+      0.75
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET90012306630": {
+    "number": "900 123 066 30",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 10,
+      "outside": 16,
+      "height": 1,
+      "bevel": 0
+    },
+    "rows": [
+      "P135-32"
+    ],
+    "name": "Seal 10 x 16 x 1",
+    "color": "#bd8864",
+    "volume": 122.522113490002,
+    "lo": [
+      137.0,
+      -126.0,
+      -0.5
+    ],
+    "hi": [
+      153.0,
+      -110.0,
+      0.5
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET90012304330": {
+    "number": "900 123 043 30",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 12,
+      "outside": 15.5,
+      "height": 1.5,
+      "bevel": 0
+    },
+    "rows": [
+      "P135-56"
+    ],
+    "name": "Seal 12 x 15.5 x 1.5",
+    "color": "#bd8864",
+    "volume": 113.39185984050658,
+    "lo": [
+      159.0,
+      -125.5,
+      -0.75
+    ],
+    "hi": [
+      174.5,
+      -110.0,
+      0.75
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET90110099001": {
+    "number": "901 100 990 01",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 10,
+      "outside": 14,
+      "height": 1,
+      "bevel": 0
+    },
+    "rows": [
+      "P172-29"
+    ],
+    "name": "Seal 10 x 14 x 1",
+    "color": "#bd8864",
+    "volume": 75.39822368615506,
+    "lo": [
+      180.5,
+      -124.0,
+      -0.5
+    ],
+    "hi": [
+      194.5,
+      -110.0,
+      0.5
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET90110099500": {
+    "number": "901 100 995 00",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 10,
+      "outside": 14,
+      "height": 0.25,
+      "bevel": 0
+    },
+    "rows": [
+      "P172-31"
+    ],
+    "name": "Seal 10 x 14 x 0.25",
+    "color": "#bd8864",
+    "volume": 18.849555921538766,
+    "lo": [
+      200.5,
+      -124.0,
+      -0.125
+    ],
+    "hi": [
+      214.5,
+      -110.0,
+      0.125
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET90110099600": {
+    "number": "901 100 996 00",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 10,
+      "outside": 14,
+      "height": 0.5,
+      "bevel": 0
+    },
+    "rows": [
+      "P172-33"
+    ],
+    "name": "Seal 10 x 14 x 0.5",
+    "color": "#bd8864",
+    "volume": 37.6991118430775,
+    "lo": [
+      0.0,
+      -157.0,
+      -0.25
+    ],
+    "hi": [
+      14.0,
+      -143.0,
+      0.25
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0138302": {
+    "number": "N 013 830 2",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 8,
+      "outside": 12,
+      "height": 1,
+      "bevel": 0
+    },
+    "rows": [
+      "P124-07",
+      "P163-18"
+    ],
+    "name": "Seal 8 x 12 x 1",
+    "color": "#bd8864",
+    "volume": 62.831853071795926,
+    "lo": [
+      20.0,
+      -155.0,
+      -0.5
+    ],
+    "hi": [
+      32.0,
+      -143.0,
+      0.5
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0138042": {
+    "number": "N 013 804 2",
+    "group": "SealRings",
+    "dimensions": {
+      "bore": 6,
+      "outside": 10,
+      "height": 1,
+      "bevel": 0
+    },
+    "rows": [
+      "P135-38",
+      "P136-62",
+      "P220-57"
+    ],
+    "name": "Seal 6 x 10 x 1",
+    "color": "#bd8864",
+    "volume": 50.265482457436676,
+    "lo": [
+      38.0,
+      -153.0,
+      -0.5
+    ],
+    "hi": [
+      48.0,
+      -143.0,
+      0.5
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  }
+}

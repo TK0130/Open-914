@@ -3673,5 +3673,895 @@
     "state": "Study",
     "path": "cad/ga/ClipSet.step",
     "note": "GAClipSpringR, GAClipSpringL. One formed spring per bank. Four fingers seat on the tube rims. Wire diameter and preload need measurement."
+  },
+  "P185-16": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90008211801. Hex bolt M12 x 1.5, 125 long, AF 19 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P182-30": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0105003. Hex bolt M10 x 1.5, 115 long, AF 17 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P384-25": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0105003. Hex bolt M10 x 1.5, 115 long, AF 17 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P384-48": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0105003. Hex bolt M10 x 1.5, 115 long, AF 17 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P077-22": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103901. Hex bolt M8 x 1.25, 95 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P077-16": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103872. Hex bolt M8 x 1.25, 88 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P132-38": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007437501. Hex bolt M10 x 1.5, 85 long, AF 17 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P223-05": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90008202002. Hex bolt M12 x 1.5, 80 long, AF 19 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P077-14": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103732. Hex bolt M8 x 1.25, 72 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P077-20": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01036113. Hex bolt M8 x 1.25, 65 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P077-18": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103614. Hex bolt M8 x 1.25, 65 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P224-27": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007413502. Hex bolt M8 x 1.25, 62 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P224-23": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103771. Hex bolt M8 x 1.25, 62 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P224-25": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103776. Hex bolt M8 x 1.25, 62 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P121-50": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103512. Hex bolt M8 x 1.25, 52 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P447-35": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007413402. Hex bolt M8 x 1.25, 45 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P460-27": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007413402. Hex bolt M8 x 1.25, 45 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P077-51": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103455. Hex bolt M8 x 1.25, 45 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P077-24": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007412902. Hex bolt M8 x 1.25, 42 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P230-53": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007412902. Hex bolt M8 x 1.25, 42 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P305-20": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103404. Hex bolt M8 x 1.25, 40 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P306-09": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103404. Hex bolt M8 x 1.25, 40 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P224-37": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103406. Hex bolt M8 x 1.25, 40 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P230-10": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102754. Hex bolt M10 x 1.5, 35 long, AF 17 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P231-29": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007503203. Hex bolt M8 x 1.25, 35 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P274-21": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007503203. Hex bolt M8 x 1.25, 35 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P399-13": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01024718. Hex bolt M8 x 1.25, 35 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P399-11": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102477. Hex bolt M8 x 1.25, 35 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P162-56": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102478. Hex bolt M8 x 1.25, 35 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P167-35": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102478. Hex bolt M8 x 1.25, 35 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P231-27": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103355. Hex bolt M8 x 1.25, 35 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P274-19": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103355. Hex bolt M8 x 1.25, 35 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P321-18": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103475. Hex bolt M6 x 1, 35 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P223-51": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007504202. Hex bolt M10 x 1.5, 30 long, AF 17 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P104-60": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01024411. Hex bolt M8 x 1.25, 30 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P104-62": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01024425. Hex bolt M8 x 1.25, 30 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P317-37": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007401502. Hex bolt M6 x 1, 30 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P317-39": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007401503. Hex bolt M6 x 1, 30 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P379-19": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102203. Hex bolt M6 x 1, 30 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P105-31": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0103465. Hex bolt M6 x 1, 30 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P162-54": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007513603. Hex bolt M8 x 1.25, 28 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P162-52": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102336. Hex bolt M8 x 1.25, 28 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P115-12": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007508302. Hex bolt M8 x 1.25, 25 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P169-12": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007508302. Hex bolt M8 x 1.25, 25 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P194-28": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007508302. Hex bolt M8 x 1.25, 25 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P224-15": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007508302. Hex bolt M8 x 1.25, 25 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P122-08": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102412. Hex bolt M8 x 1.25, 25 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P274-31": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007507902. Hex bolt M8 x 1.25, 22 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P223-14": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007504002. Hex bolt M10 x 1.5, 20 long, AF 17 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P223-16": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007551701. Hex bolt M10 x 1.5, 20 long, AF 17 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P376-16": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90037803009. Hex bolt M6 x 1, 20 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P377-32": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90037803009. Hex bolt M6 x 1, 20 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P305-28": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102644. Hex bolt M5 x 0.8, 20 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P305-51": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102644. Hex bolt M5 x 0.8, 20 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P365-27": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102644. Hex bolt M5 x 0.8, 20 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P168-18": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01023911. Hex bolt M8 x 1.25, 18 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P176-13": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01023911. Hex bolt M8 x 1.25, 18 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P240-09": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01023911. Hex bolt M8 x 1.25, 18 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P321-41": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01023911. Hex bolt M8 x 1.25, 18 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P168-20": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01023930. Hex bolt M8 x 1.25, 18 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P176-15": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01023930. Hex bolt M8 x 1.25, 18 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P240-11": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01023930. Hex bolt M8 x 1.25, 18 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P321-43": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01023930. Hex bolt M8 x 1.25, 18 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P162-61": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007501402. Hex bolt M6 x 1, 18 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P386-62": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007501402. Hex bolt M6 x 1, 18 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P162-63": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007501403. Hex bolt M6 x 1, 18 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P387-01": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007501403. Hex bolt M6 x 1, 18 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P115-53": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102167. Hex bolt M6 x 1, 18 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P460-31": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007503502. Hex bolt M10 x 1.5, 15 long, AF 17 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P246-07": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007508702. Hex bolt M8 x 1.25, 16 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P149-23": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007505703. Hex bolt M6 x 1, 16 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P281-23": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007505703. Hex bolt M6 x 1, 16 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P281-27": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007505703. Hex bolt M6 x 1, 16 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P318-34": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007505703. Hex bolt M6 x 1, 16 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P359-05": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007505703. Hex bolt M6 x 1, 16 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P354-29": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007519308. Hex bolt M6 x 1, 15 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P451-17": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PET90007515902. Hex bolt M6 x 1, 12 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P292-18": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01020717. Hex bolt M5 x 0.8, 12 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P365-31": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01020717. Hex bolt M5 x 0.8, 12 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P421-17": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN01020717. Hex bolt M5 x 0.8, 12 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P121-31": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102056. Hex bolt M5 x 0.8, 10 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P279-31": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102056. Hex bolt M5 x 0.8, 10 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P282-15": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102056. Hex bolt M5 x 0.8, 10 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P376-40": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102056. Hex bolt M5 x 0.8, 10 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P459-40": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102056. Hex bolt M5 x 0.8, 10 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P223-30": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102311. Hex bolt M8 x 1.25, 8 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P240-52": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0102311. Hex bolt M8 x 1.25, 8 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P329-10": {
+    "state": "Study",
+    "path": "cad/catalog/HexBolts.step",
+    "note": "PETN0143391. Hex bolt M6 x 1, 8 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md."
+  },
+  "P221-30": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970128640. O-ring 160 ID x 3 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P134-35": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970112440. O-ring 67.5 ID x 4 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P135-47": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970105350. O-ring 39.2 ID x 3 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P194-45": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970135940. O-ring 40 ID x 1.5 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P220-39": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970135940. O-ring 40 ID x 1.5 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P221-33": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970135940. O-ring 40 ID x 1.5 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P184-50": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970108450. O-ring 25.3 ID x 2.4 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P220-23": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970108450. O-ring 25.3 ID x 2.4 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P135-36": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970159840. O-ring 20.3 ID x 2.4 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P136-58": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970159840. O-ring 20.3 ID x 2.4 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P135-51": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970113550. O-ring 15 ID x 2.5 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P262-02": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970134340. O-ring 12.42 ID x 1.78 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P240-44": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970135240. O-ring 12 ID x 1.7 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P135-34": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970159640. O-ring 8.3 ID x 2.4 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P136-56": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970159640. O-ring 8.3 ID x 2.4 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P136-46": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970129840. O-ring 10 ID x 1 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P089-21": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET021101343E. Seal 93 x 104 x 1 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P089-25": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET021101343G. Seal 93 x 104 x 1.2 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P134-20": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET90012301130. Seal 22 x 27 x 1.5 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P135-30": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET90012304430. Seal 18 x 22 x 1.5 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P220-59": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PETN0138481. Seal 16 x 22 x 1.5 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P135-26": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET90012300830. Seal 14 x 20 x 1.5 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P136-20": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET90012300830. Seal 14 x 20 x 1.5 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P135-28": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET90012300500. Seal 12 x 16 x 1.5 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P135-32": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET90012306630. Seal 10 x 16 x 1 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P135-56": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET90012304330. Seal 12 x 15.5 x 1.5 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P172-29": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET90110099001. Seal 10 x 14 x 1 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P172-31": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET90110099500. Seal 10 x 14 x 0.25 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P172-33": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PET90110099600. Seal 10 x 14 x 0.5 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P124-07": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PETN0138302. Seal 8 x 12 x 1 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P163-18": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PETN0138302. Seal 8 x 12 x 1 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P135-38": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PETN0138042. Seal 6 x 10 x 1 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P136-62": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PETN0138042. Seal 6 x 10 x 1 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P220-57": {
+    "state": "Study",
+    "path": "cad/catalog/SealRings.step",
+    "note": "PETN0138042. Seal 6 x 10 x 1 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md."
+  },
+  "P090-28": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500804. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P132-46": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500804. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P223-28": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500804. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P223-59": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500804. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P281-63": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500804. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P448-38": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500804. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P090-26": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500809. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P132-44": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500809. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P223-26": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500809. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P223-57": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500809. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P281-61": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500809. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P448-36": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500809. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P185-06": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET99915102202. Washer 8.4 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P090-24": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0115274. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P132-42": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0115274. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P223-24": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0115274. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P281-59": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0115274. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P448-34": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0115274. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P102-34": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P121-15": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P121-56": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P167-39": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P168-24": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P180-41": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P181-49": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P185-25": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P274-50": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P283-44": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P305-43": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P306-31": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P317-50": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P321-51": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P331-23": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P359-44": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P327-06": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002503402. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P111-45": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0115332. Washer 7.4 x 14 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P331-12": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002502802. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P078-27": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P102-09": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P154-50": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P281-47": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P302-39": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P314-48": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P320-24": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P320-40": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P321-22": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P324-25": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P325-45": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P358-61": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P377-38": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P379-17": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P387-42": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P389-44": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P111-32": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500203. Washer 4.3 x 9 x 0.8 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P302-32": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500203. Washer 4.3 x 9 x 0.8 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P459-36": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PET90002500203. Washer 4.3 x 9 x 0.8 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
   }
 }

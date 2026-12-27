@@ -1,0 +1,62 @@
+"""Audit every published catalog study without requiring FreeCAD or a network."""
+from records import *
+from xml.etree import ElementTree
+from itertools import combinations
+from math import pi, isclose, sqrt
+import zipfile, zlib, base64
+
+expected=register()
+progress=read(root/'bom/progress.json')
+lines=(root/'viewer/pet.js').read_text(encoding='utf8').splitlines()
+trays=json.loads(lines[0].removeprefix('const petTrays=')[:-1])
+meta,data=[json.loads(l.split('push(...')[1][:-2]) for l in lines[1:]]
+assert len(meta)==len(data)==len(expected)==len({r['number'] for r in meta})
+index=(here/'index.md').read_text(encoding='utf8')
+members={}
+occurrences=set()
+for title in trays:
+    details=read(here/(title+'.json'))
+    assert set(details)=={k for k,r in expected.items() if r['group']==title}
+    with zipfile.ZipFile(here/(title+'.FCStd')) as doc:
+        assert doc.testzip() is None
+        nodes=ElementTree.fromstring(doc.read('Document.xml')).findall('./Objects/Object')
+        assert {node.get('name') for node in nodes if node.get('type')=='Part::Feature'}==set(details)
+    products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(here/(title+'.step')).read_bytes())
+    assert products==([title.encode()] if len(details)>1 else [])+[(k+'  '+r['name']).encode() for k,r in details.items()]
+    for a,b in combinations(details.values(),2):
+        assert any(min(ah, bh)+5.99<max(al, bl) for al,ah,bl,bh in zip(a['lo'],a['hi'],b['lo'],b['hi']))
+    members.update(details)
+for o,blob in zip(meta,data):
+    k=o['key']
+    r=members.pop(k)
+    assert all(r[n]==val for n,val in expected[k].items())
+    assert r['group']==o['tray'] and o['group']==trays[o['tray']][0]
+    assert o['category']=='image reference CAD' and not o['base'] and o['name']==r['name']
+    assert r['number']==o['number'] and o['row']==r['rows'][0] and o['occurrences']==r['rows']
+    assert r['volume']>0 and 0<=r['exchange'][0]<.001 and 0<=r['exchange'][1]<.00001
+    for rid in r['rows']:
+        assert rid not in occurrences and rows[rid]['number']==o['number']
+        occurrences.add(rid)
+        p=progress[rid]
+        assert p['state']=='Study' and k in p['note'] and p['path']=='cad/catalog/'+o['tray']+'.step'
+        assert f'[{rid}]({pet}#page={int(rid[1:4])})' in index
+    d=r['dimensions']
+    if o['tray']=='HexBolts':
+        f=d['flats']
+        extent=[2*f/sqrt(3),d['height']+d['length'],f]
+    elif o['tray']=='ORings':
+        t=d['section']
+        extent=[d['bore']+2*t]*2+[t]
+        assert isclose(r['volume'],pi**2*(d['bore']+t)*t*t/4)
+    elif o['tray'] in ('SealRings','Washers'):
+        extent=[d['outside']]*2+[d['height']]
+        assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['height']/4)
+    else:raise ValueError(o['tray'])
+    for i,length in enumerate(extent):
+        assert abs(r['hi'][i]-r['lo'][i]-length)<1e-5
+        assert abs(o['span'][i]-length)<.05 and abs(o['lo'][i]-r['lo'][i])<.025
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
+    assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+assert not members and occurrences=={rid for rid,item in progress.items() if item['path'].startswith('cad/catalog/')}
+print(f'Catalog checked {len(meta)} distinct solids, {len(occurrences)} PET positions and {len(trays)} review groups.')

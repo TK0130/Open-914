@@ -159,6 +159,35 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA rocker linkage
+
+[Turn cylinder 1 through 720°](https://tk0130.github.io/Open-914/#linkcycle) · [Left head](https://tk0130.github.io/Open-914/#linkhead) · [Explode 220 parts](https://tk0130.github.io/Open-914/#linkfit) · [Tube trials](https://tk0130.github.io/Open-914/#linkpull)
+
+[![Left bank with cover removed, cylinder 1 at peak inlet lift and the right inlet tube interference](link-review.png)](https://tk0130.github.io/Open-914/#linkcycle)
+
+**Image reference CAD. The moving cups strike the cover.** The installed vehicle retains its previous engine. In the two motion views, red marks a rocker whose nearest sampled angle has a recorded interference with the cork or cover. Set Explode to zero. Compare 465° with the base circle at 0°. The cylinder 1 view adds two followers for motion and hides the casting, tubes and cover.
+
+* [LinkFit.FCStd](LinkFit.FCStd) combines the [inclined assembly](#ga-inclined-valves) with [four rocker sets](https://tk0130.github.io/Open-914/#linkarms) at zero rise. The bails are omitted. [LinkGear.step](LinkGear.step) and [LinkGear.FCStd](LinkGear.FCStd) contain the 36 new occurrences alone. Six existing [catalog rows](../../BOM.html) cover the arms, screws, locknuts, thrust washers and spacing springs.
+* The [NOS inlet](https://www.coolairvw.co.uk/product/022109443-type4-rocker-arm-inlet/) and [assembled set](https://germansupply.com/rocker-arm-set-type-4-engine-10mm-adjusters-early-style.html) inform the relieved web, pivot boss, offset cup and washer order. For the selected GA range through GA0 016 000, see [US catalog page 93](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=93). Rows P093-22 and P093-29 have no dedicated number in the register.
+* Volkswagen Classic Parts lists [022 109 451](https://www.volkswagen-classic-parts.com/catalog/en_de/part/022109451) at M10 × 1 and 25 mm long and [028 109 453](https://www.volkswagen-classic-parts.com/catalog/de_de/part/028109453?c=61795&ct=2&epis=029&f=bulli&g=t2&sc=61800) at 16 × 16 × 4 mm overall. The 14 mm flats, R12 screw tip, spot face, oil passage and forging sections are estimates. Threads use plain envelopes.
+* The [half-lift alignment discussion](https://shoptalkforums.com/viewtopic.php?t=3532) motivates aiming each screw parallel to its valve at half the calculated net lift. This is a modeling assumption. The 12.5° valve axes, shaft at |Y| = 318 and Z = −64 mm, cup at Z = −91 mm, 260 mm ball spacing and [common cam law](cycle.py) remain provisional. The ball and socket share centers with 0.13 mm radial allowance. The solver omits loaded offsets, oil films, spring bow and deflection.
+
+### Contact and clearance
+
+1. [Static fit](link-fit.json) found no shared volume in 170 additional bounding-box pairs after spot-facing the adjuster bosses. The [STEP reimport](link-exchange.json) returned 36 valid solids. The largest absolute change in calculated volume was 0.00272 mm³.
+2. The [motion solver](link_motion.py) evaluates 2,881 crank positions per station at 0.25° spacing. The [events](link-events.json) use 0.15 mm inlet and 0.20 mm exhaust cold lash. Peak lifts are 10.078–10.112 mm inlet and 9.151–9.263 mm exhaust. The largest computed contact displacement on the stem is 1.73 mm. The viewer interpolates [one-degree samples](link-traces.json).
+3. The [disc envelope](link-stroke.json) extends to 10.25 mm because the new inlet lift exceeds the previous 10 mm check. It clears the barrels and castings. At the refined minimum crown-plane angles, the [dished piston checks](link-check.json) give at least 2.20 mm inlet and 3.86 mm exhaust. At rest, opening, peak and closing, the smallest sampled rod-to-tube and retainer-to-guide gaps are 1.89 and 9.33 mm. These are model results without safety factors.
+4. The [housing sweep](link-sweep.json) checks both banks from zero to peak rocker rotation. It subdivides intervals using the maximum point speed and stops refining an interval when contact is found. Negative bounds are inconclusive clearance bounds, not penetration depths. [Seventeen angles per right-hand arm](link-contact.json) separate gasket, cover and casting contact. The viewer uses mirrored results for the other bank. Peak cover overlaps are 1.755 mm³ (IA), 0.337 mm³ (IB), 0.00041 mm³ (EA, near numerical tolerance) and **10.066 mm³ (EB)**. The EB cup also overlaps the cork by 2.854 mm³ at 11/16 of peak rotation.
+5. [Lowering the cover and cork](link-rail.json) by 1 mm gives 0.182 mm minimum clearance across 12 right-bank poses at zero, 11/16 and full rotation. Gasket support on the unchanged head falls from 100% to 90.34%. Lowering them 2 or 3 mm reduces support to 80.69% or 71.03%. These offsets are sensitivity tests only. Measure the shaft, cup, gasket opening and inside cover depth from the same casting before moving the sealing land.
+
+### Tube access
+
+The [208 mm tube](https://www.coolairvw.co.uk/product/021109335c-type4-pushrod-tube/) and [914 service discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/298994-how-replacing-pushrod-tube-seals.html) inform the [nine independent poses](link-service.json) of the forward right inlet tube. With the rod and rocker hardware removed, translate along the original axis, then rotate about engine X at the recorded station. The test checks the rigid tube and relaxed seals against the case, head, barrels and head fasteners, skipping disjoint boxes. At 15 mm and 0.7° they clear. The metal contacts the head at the 19 mm sample. At 30 mm and 7° the tube and outer seal overlap the casting by 16.41 and 28.28 mm³. Both 70 mm at 5° and 104 mm at 4° clear in isolation. A continuous path remains unproven. No seal deformation, surrounding vehicle or tool access is included.
+
+### Reproduce the study
+
+Build the [inclined assembly](#ga-inclined-valves) first. Run [link_motion.py](link_motion.py), then use the project's FreeCAD Python for [link_gear.py](link_gear.py), [link_fit.py](link_fit.py), [link_exchange.py](link_exchange.py), [link_check.py](link_check.py), [link_stroke.py](link_stroke.py), [link_sweep.py](link_sweep.py), [link_contact.py](link_contact.py), [link_rail.py](link_rail.py) and [link_service.py](link_service.py). Run [cooler_web.py](cooler_web.py) with the generated meshes available. The complete viewer and BOM checks are in [master](../master/README.md).
+
 ## GA inclined valves
 
 [Inspect the assembly](https://tk0130.github.io/Open-914/#slopefit) · [Turn cylinder 1 through 720°](https://tk0130.github.io/Open-914/#slopecycle) · [Check the tube ledge](https://tk0130.github.io/Open-914/#slopepull) · [Download 184 parts in FreeCAD](InclinedFit.FCStd)
@@ -194,7 +223,7 @@ The model uses **12.5° downward** as a trial value. [Machinists discussing VW h
 4. [Piston checks](inclined-piston.json) compare the innermost point of each inclined valve with the crown plane every 0.25° through 720°. After local refinement, the smallest plane gaps are **2.13 mm inlet** and **3.65 mm exhaust**. At those angles the dished piston solids give 2.14 and 3.76 mm respectively. The sampled angles are estimates of the limiting poses. No mechanical safety factor is implied.
 5. [Tube checks](inclined-service.json) show that the 31.02 mm envelope clears the fasteners by at least 27.73 mm with the rocker sets removed. A straight through-bore would cut the gasket seat. With the land preserved, all eight metal lips intersect the lower return in the sampled 28.4–31.6 mm pulls. The relaxed seals also intersect at 31.0–34.1 mm. A [914 service discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/298994-how-replacing-pushrod-tube-seals.html) describes partially withdrawing and tilting the tubes. An angled path has yet to be demonstrated in this model.
 
-**Measurements needed next.** On one identified GA casting, record a guide mandrel relative to the cylinder register, the valve-face centers, both pedestal faces and the installed shaft centerline from the same datum. Record the tube socket and gasket edge in that section. These measurements would distinguish a position error from a service maneuver before rebuilding the rocker arms.
+**Measurements needed next.** On one identified GA casting, record a guide mandrel relative to the cylinder register, the valve-face centers, both pedestal faces and the installed shaft centerline from the same datum. Record the tube socket and gasket edge in that section. The [rocker linkage study](#ga-rocker-linkage) tests these positions and an angled pull.
 
 ### Rebuild and check
 

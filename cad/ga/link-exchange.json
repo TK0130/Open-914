@@ -1,0 +1,182 @@
+{
+  "GALinkArmIAR": {
+    "volume_delta_mm3": 0.0013976249156257836,
+    "centroid_delta_mm": 2.2179692361088585e-06,
+    "valid": true
+  },
+  "GALinkArmIAL": {
+    "volume_delta_mm3": 0.0013976249229017412,
+    "centroid_delta_mm": 2.2179695509835802e-06,
+    "valid": true
+  },
+  "GALinkScrewIAR": {
+    "volume_delta_mm3": 2.8694557840935886e-10,
+    "centroid_delta_mm": 9.564908165689411e-12,
+    "valid": true
+  },
+  "GALinkScrewIAL": {
+    "volume_delta_mm3": 2.88082446786575e-10,
+    "centroid_delta_mm": 3.330239745757915e-11,
+    "valid": true
+  },
+  "GALinkNutIAR": {
+    "volume_delta_mm3": 9.825730444390501e-06,
+    "centroid_delta_mm": 1.769570436943405e-10,
+    "valid": true
+  },
+  "GALinkNutIAL": {
+    "volume_delta_mm3": 9.825728909618192e-06,
+    "centroid_delta_mm": 1.8009156193954502e-10,
+    "valid": true
+  },
+  "GALinkThrustIAR": {
+    "volume_delta_mm3": 5.684341886080802e-14,
+    "centroid_delta_mm": 0.0,
+    "valid": true
+  },
+  "GALinkThrustIAL": {
+    "volume_delta_mm3": 5.684341886080802e-14,
+    "centroid_delta_mm": 0.0,
+    "valid": true
+  },
+  "GALinkArmEAR": {
+    "volume_delta_mm3": 0.002211863791671931,
+    "centroid_delta_mm": 8.133348442725307e-06,
+    "valid": true
+  },
+  "GALinkArmEAL": {
+    "volume_delta_mm3": 0.0022118637862149626,
+    "centroid_delta_mm": 8.133348297909643e-06,
+    "valid": true
+  },
+  "GALinkScrewEAR": {
+    "volume_delta_mm3": 2.8762769943568856e-10,
+    "centroid_delta_mm": 6.973288273796473e-12,
+    "valid": true
+  },
+  "GALinkScrewEAL": {
+    "volume_delta_mm3": 2.8762769943568856e-10,
+    "centroid_delta_mm": 5.466934094254873e-11,
+    "valid": true
+  },
+  "GALinkNutEAR": {
+    "volume_delta_mm3": 9.825729136991868e-06,
+    "centroid_delta_mm": 1.7682036305279808e-10,
+    "valid": true
+  },
+  "GALinkNutEAL": {
+    "volume_delta_mm3": 9.825729307522124e-06,
+    "centroid_delta_mm": 1.8529894589068394e-10,
+    "valid": true
+  },
+  "GALinkThrustEAR": {
+    "volume_delta_mm3": 5.684341886080802e-14,
+    "centroid_delta_mm": 0.0,
+    "valid": true
+  },
+  "GALinkThrustEAL": {
+    "volume_delta_mm3": 0.0,
+    "centroid_delta_mm": 2.2737367544323206e-13,
+    "valid": true
+  },
+  "GALinkArmIBR": {
+    "volume_delta_mm3": 0.001523094906588085,
+    "centroid_delta_mm": 1.6847380964552523e-06,
+    "valid": true
+  },
+  "GALinkArmIBL": {
+    "volume_delta_mm3": 0.0015230949029501062,
+    "centroid_delta_mm": 1.6847384312184965e-06,
+    "valid": true
+  },
+  "GALinkScrewIBR": {
+    "volume_delta_mm3": 2.8535396268125623e-10,
+    "centroid_delta_mm": 9.604519465907783e-12,
+    "valid": true
+  },
+  "GALinkScrewIBL": {
+    "volume_delta_mm3": 2.8603608370758593e-10,
+    "centroid_delta_mm": 7.832695169352996e-11,
+    "valid": true
+  },
+  "GALinkNutIBR": {
+    "volume_delta_mm3": 9.82573101282469e-06,
+    "centroid_delta_mm": 1.770646584754807e-10,
+    "valid": true
+  },
+  "GALinkNutIBL": {
+    "volume_delta_mm3": 9.825731240198365e-06,
+    "centroid_delta_mm": 1.9411779733703907e-10,
+    "valid": true
+  },
+  "GALinkThrustIBR": {
+    "volume_delta_mm3": 0.0,
+    "centroid_delta_mm": 0.0,
+    "valid": true
+  },
+  "GALinkThrustIBL": {
+    "volume_delta_mm3": 5.684341886080802e-14,
+    "centroid_delta_mm": 2.2737367544323206e-13,
+    "valid": true
+  },
+  "GALinkArmEBR": {
+    "volume_delta_mm3": 0.00271885276742978,
+    "centroid_delta_mm": 8.567467039340588e-06,
+    "valid": true
+  },
+  "GALinkArmEBL": {
+    "volume_delta_mm3": 0.002718852758334833,
+    "centroid_delta_mm": 8.567466910695743e-06,
+    "valid": true
+  },
+  "GALinkScrewEBR": {
+    "volume_delta_mm3": 2.878550731111318e-10,
+    "centroid_delta_mm": 9.553922853501903e-12,
+    "valid": true
+  },
+  "GALinkScrewEBL": {
+    "volume_delta_mm3": 2.88082446786575e-10,
+    "centroid_delta_mm": 3.828133115583617e-11,
+    "valid": true
+  },
+  "GALinkNutEBR": {
+    "volume_delta_mm3": 9.825731353885203e-06,
+    "centroid_delta_mm": 1.7710899691427326e-10,
+    "valid": true
+  },
+  "GALinkNutEBL": {
+    "volume_delta_mm3": 9.825730614920758e-06,
+    "centroid_delta_mm": 1.8133232372073176e-10,
+    "valid": true
+  },
+  "GALinkThrustEBR": {
+    "volume_delta_mm3": 1.1368683772161603e-13,
+    "centroid_delta_mm": 0.0,
+    "valid": true
+  },
+  "GALinkThrustEBL": {
+    "volume_delta_mm3": 5.684341886080802e-14,
+    "centroid_delta_mm": 0.0,
+    "valid": true
+  },
+  "GALinkSpreadAR": {
+    "volume_delta_mm3": 1.1300471669528633e-10,
+    "centroid_delta_mm": 2.7185480212775063e-12,
+    "valid": true
+  },
+  "GALinkSpreadAL": {
+    "volume_delta_mm3": 1.1254996934439987e-10,
+    "centroid_delta_mm": 2.7438360089370624e-12,
+    "valid": true
+  },
+  "GALinkSpreadBR": {
+    "volume_delta_mm3": 1.1323209037072957e-10,
+    "centroid_delta_mm": 2.7185480212775063e-12,
+    "valid": true
+  },
+  "GALinkSpreadBL": {
+    "volume_delta_mm3": 1.1254996934439987e-10,
+    "centroid_delta_mm": 2.7438360089370624e-12,
+    "valid": true
+  }
+}

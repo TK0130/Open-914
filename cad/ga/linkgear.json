@@ -1,0 +1,398 @@
+{
+  "GALinkArmIAR": [
+    "Inlet rocker with drilled cup IA R",
+    "P093-22",
+    "#928e83",
+    [
+      -40.0,
+      110.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkArmIAL": [
+    "Inlet rocker with drilled cup IA L",
+    "P093-22",
+    "#928e83",
+    [
+      40.0,
+      -110.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkScrewIAR": [
+    "25 mm M10 x 1 crowned adjuster IA R",
+    "P093-38",
+    "#a2a9aa",
+    [
+      -40.0,
+      178.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkScrewIAL": [
+    "25 mm M10 x 1 crowned adjuster IA L",
+    "P093-38",
+    "#a2a9aa",
+    [
+      40.0,
+      -178.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkNutIAR": [
+    "M10 x 1 thin locknut IA R",
+    "P093-47",
+    "#444b50",
+    [
+      -40.0,
+      226.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkNutIAL": [
+    "M10 x 1 thin locknut IA L",
+    "P093-47",
+    "#444b50",
+    [
+      40.0,
+      -226.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkThrustIAR": [
+    "Rocker thrust washer IA R",
+    "P093-19",
+    "#c3caca",
+    [
+      -22.0,
+      60.50000000000001,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkThrustIAL": [
+    "Rocker thrust washer IA L",
+    "P093-19",
+    "#c3caca",
+    [
+      22.0,
+      -60.50000000000001,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkArmEAR": [
+    "Exhaust rocker with drilled cup EA R",
+    "P093-29",
+    "#928e83",
+    [
+      -40.0,
+      110.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkArmEAL": [
+    "Exhaust rocker with drilled cup EA L",
+    "P093-29",
+    "#928e83",
+    [
+      40.0,
+      -110.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkScrewEAR": [
+    "25 mm M10 x 1 crowned adjuster EA R",
+    "P093-38",
+    "#a2a9aa",
+    [
+      -40.0,
+      178.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkScrewEAL": [
+    "25 mm M10 x 1 crowned adjuster EA L",
+    "P093-38",
+    "#a2a9aa",
+    [
+      40.0,
+      -178.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkNutEAR": [
+    "M10 x 1 thin locknut EA R",
+    "P093-47",
+    "#444b50",
+    [
+      -40.0,
+      226.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkNutEAL": [
+    "M10 x 1 thin locknut EA L",
+    "P093-47",
+    "#444b50",
+    [
+      40.0,
+      -226.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkThrustEAR": [
+    "Rocker thrust washer EA R",
+    "P093-19",
+    "#c3caca",
+    [
+      -22.0,
+      60.50000000000001,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkThrustEAL": [
+    "Rocker thrust washer EA L",
+    "P093-19",
+    "#c3caca",
+    [
+      22.0,
+      -60.50000000000001,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkArmIBR": [
+    "Inlet rocker with drilled cup IB R",
+    "P093-22",
+    "#928e83",
+    [
+      40.0,
+      110.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkArmIBL": [
+    "Inlet rocker with drilled cup IB L",
+    "P093-22",
+    "#928e83",
+    [
+      -40.0,
+      -110.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkScrewIBR": [
+    "25 mm M10 x 1 crowned adjuster IB R",
+    "P093-38",
+    "#a2a9aa",
+    [
+      40.0,
+      178.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkScrewIBL": [
+    "25 mm M10 x 1 crowned adjuster IB L",
+    "P093-38",
+    "#a2a9aa",
+    [
+      -40.0,
+      -178.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkNutIBR": [
+    "M10 x 1 thin locknut IB R",
+    "P093-47",
+    "#444b50",
+    [
+      40.0,
+      226.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkNutIBL": [
+    "M10 x 1 thin locknut IB L",
+    "P093-47",
+    "#444b50",
+    [
+      -40.0,
+      -226.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkThrustIBR": [
+    "Rocker thrust washer IB R",
+    "P093-19",
+    "#c3caca",
+    [
+      22.0,
+      60.50000000000001,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkThrustIBL": [
+    "Rocker thrust washer IB L",
+    "P093-19",
+    "#c3caca",
+    [
+      -22.0,
+      -60.50000000000001,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkArmEBR": [
+    "Exhaust rocker with drilled cup EB R",
+    "P093-29",
+    "#928e83",
+    [
+      40.0,
+      110.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkArmEBL": [
+    "Exhaust rocker with drilled cup EB L",
+    "P093-29",
+    "#928e83",
+    [
+      -40.0,
+      -110.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkScrewEBR": [
+    "25 mm M10 x 1 crowned adjuster EB R",
+    "P093-38",
+    "#a2a9aa",
+    [
+      40.0,
+      178.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkScrewEBL": [
+    "25 mm M10 x 1 crowned adjuster EB L",
+    "P093-38",
+    "#a2a9aa",
+    [
+      -40.0,
+      -178.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkNutEBR": [
+    "M10 x 1 thin locknut EB R",
+    "P093-47",
+    "#444b50",
+    [
+      40.0,
+      226.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkNutEBL": [
+    "M10 x 1 thin locknut EB L",
+    "P093-47",
+    "#444b50",
+    [
+      -40.0,
+      -226.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkThrustEBR": [
+    "Rocker thrust washer EB R",
+    "P093-19",
+    "#c3caca",
+    [
+      22.0,
+      60.50000000000001,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkThrustEBL": [
+    "Rocker thrust washer EB L",
+    "P093-19",
+    "#c3caca",
+    [
+      -22.0,
+      -60.50000000000001,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkSpreadAR": [
+    "Rocker spacing spring A R",
+    "P093-13",
+    "#666b6c",
+    [
+      0.0,
+      65.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkSpreadAL": [
+    "Rocker spacing spring A L",
+    "P093-13",
+    "#666b6c",
+    [
+      -0.0,
+      -65.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkSpreadBR": [
+    "Rocker spacing spring B R",
+    "P093-13",
+    "#666b6c",
+    [
+      0.0,
+      65.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ],
+  "GALinkSpreadBL": [
+    "Rocker spacing spring B L",
+    "P093-13",
+    "#666b6c",
+    [
+      -0.0,
+      -65.0,
+      0.0
+    ],
+    "GA inclined rockers"
+  ]
+}

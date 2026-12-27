@@ -1627,12 +1627,12 @@
   "P093-13": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASpreadAR / GASpreadAL / GASpreadBR / GASpreadBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GASpreadAR / GASpreadAL / GASpreadBR / GASpreadBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/LinkGear.step GALinkSpreadAR, GALinkSpreadAL, GALinkSpreadBR, GALinkSpreadBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions."
   },
   "P093-19": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASideWasherA1R / GASideWasherA1L / GASideWasherA2R / GASideWasherA2L / GASideWasherB1R / GASideWasherB1L / GASideWasherB2R / GASideWasherB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GASideWasherA1R / GASideWasherA1L / GASideWasherA2R / GASideWasherA2L / GASideWasherB1R / GASideWasherB1L / GASideWasherB2R / GASideWasherB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/LinkGear.step GALinkThrustIAR, GALinkThrustIAL, GALinkThrustEAR, GALinkThrustEAL, GALinkThrustIBR, GALinkThrustIBL, GALinkThrustEBR, GALinkThrustEBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions."
   },
   "P093-16": {
     "state": "Study",
@@ -1657,22 +1657,22 @@
   "P093-22": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverIAR, GAPathLeverIAL, GAPathLeverIBR, GAPathLeverIBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial inlet rocker contacts the cover before peak lift. See cad/ga/CupArms.step for GAFormLeverIAR, GAFormLeverIAL, GAFormLeverIBR, GAFormLeverIBL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts."
+    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverIAR, GAPathLeverIAL, GAPathLeverIBR, GAPathLeverIBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial inlet rocker contacts the cover before peak lift. See cad/ga/CupArms.step for GAFormLeverIAR, GAFormLeverIAL, GAFormLeverIBR, GAFormLeverIBL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/LinkGear.step GALinkArmIAR, GALinkArmIAL, GALinkArmIBR, GALinkArmIBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions."
   },
   "P093-38": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAAdjustIAR / GAAdjustIAL / GAAdjustEAR / GAAdjustEAL / GAAdjustIBR / GAAdjustIBL / GAAdjustEBR / GAAdjustEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GAAdjustIAR / GAAdjustIAL / GAAdjustEAR / GAAdjustEAL / GAAdjustIBR / GAAdjustIBL / GAAdjustEBR / GAAdjustEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/LinkGear.step GALinkScrewIAR, GALinkScrewIAL, GALinkScrewEAR, GALinkScrewEAL, GALinkScrewIBR, GALinkScrewIBL, GALinkScrewEBR, GALinkScrewEBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions."
   },
   "P093-47": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALocknutIAR / GALocknutIAL / GALocknutEAR / GALocknutEAL / GALocknutIBR / GALocknutIBL / GALocknutEBR / GALocknutEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GALocknutIAR / GALocknutIAL / GALocknutEAR / GALocknutEAL / GALocknutIBR / GALocknutIBL / GALocknutEBR / GALocknutEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/LinkGear.step GALinkNutIAR, GALinkNutIAL, GALinkNutEAR, GALinkNutEAL, GALinkNutIBR, GALinkNutIBL, GALinkNutEBR, GALinkNutEBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions."
   },
   "P093-29": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverEAR, GAPathLeverEAL, GAPathLeverEBR, GAPathLeverEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial exhaust rocker contacts the cover before peak lift. See cad/ga/CupArms.step for GAFormLeverEAR, GAFormLeverEAL, GAFormLeverEBR, GAFormLeverEBL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts."
+    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverEAR, GAPathLeverEAL, GAPathLeverEBR, GAPathLeverEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial exhaust rocker contacts the cover before peak lift. See cad/ga/CupArms.step for GAFormLeverEAR, GAFormLeverEAL, GAFormLeverEBR, GAFormLeverEBL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/LinkGear.step GALinkArmEAR, GALinkArmEAL, GALinkArmEBR, GALinkArmEBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions."
   },
   "P096-05": {
     "state": "Study",

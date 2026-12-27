@@ -103,6 +103,9 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='linkgear':
+        for var,name in [('linkTraces','traces'),('linkPull','service'),('linkContact','contact')]:
+            script+='const '+var+'='+compact(json.loads((here/('link-'+name+'.json')).read_text()))+';\n'
     if title=='inclinedheads':
         fit=json.loads((here/'inclined-fit.json').read_text())
         dims={k:fit[k] for k in ('shaft_shift_mm','rail_shift_mm','angle_deg','face_z_mm')}
@@ -233,6 +236,7 @@ if __name__=='__main__':
     publish('bankintake')
     publish('bankexhaust')
     publish('bankcylinders')
+    publish('linkgear')
     for k in ('inclinedcase','inclinedgear','inclinedtubes','inclinedheads'):publish(k)
     for k in ('gridcase','gridbarrels','gridheads','headfix'):publish(k)
     publish('portheads')

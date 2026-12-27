@@ -1,0 +1,310 @@
+[
+  {
+    "mm": 0,
+    "deg": 0,
+    "station": 0,
+    "shift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint": [
+      1.0,
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "checks": {
+      "GASlopeTubeIAR / GASlopeCaseR": [
+        1.4,
+        0.0
+      ],
+      "GASlopeTubeIAR / GASlopeHeadR": [
+        2.398393,
+        0.0
+      ],
+      "GASlopeSealOuterIAR / GASlopeHeadR": [
+        2.586443,
+        0.0
+      ],
+      "GASlopeSealInnerIAR / GASlopeCaseR": [
+        0.14,
+        0.0
+      ]
+    },
+    "hits": []
+  },
+  {
+    "mm": 15,
+    "deg": 0.7,
+    "station": 42,
+    "shift": [
+      1.6730769230769231,
+      14.900930235844038,
+      0.40384615384615385
+    ],
+    "joint": [
+      0.999925369660452,
+      0.012217000835247169,
+      -1.1826520343693436,
+      -0.945789983369088
+    ],
+    "checks": {
+      "GASlopeTubeIAR / GASlopeCaseR": [
+        1.715509,
+        0.0
+      ],
+      "GASlopeTubeIAR / GASlopeHeadR": [
+        0.808155,
+        0.0
+      ],
+      "GASlopeSealOuterIAR / GASlopeHeadR": [
+        1.610381,
+        0.0
+      ],
+      "GASlopeSealInnerIAR / GASlopeCaseR": [
+        0.139589,
+        0.0
+      ]
+    },
+    "hits": []
+  },
+  {
+    "mm": 19,
+    "deg": 1,
+    "station": 40,
+    "shift": [
+      2.1192307692307693,
+      18.874511632069115,
+      0.5115384615384616
+    ],
+    "joint": [
+      0.9998476951563913,
+      0.01745240643728351,
+      -1.6896759891833952,
+      -1.2515400127997862
+    ],
+    "checks": {
+      "GASlopeTubeIAR / GASlopeCaseR": [
+        1.681713,
+        0.0
+      ],
+      "GASlopeTubeIAR / GASlopeHeadR": [
+        0.0,
+        1.72488
+      ],
+      "GASlopeSealOuterIAR / GASlopeHeadR": [
+        0.25409,
+        0.0
+      ],
+      "GASlopeSealInnerIAR / GASlopeCaseR": [
+        0.039502,
+        0.0
+      ]
+    },
+    "hits": [
+      "GASlopeTubeIAR"
+    ]
+  },
+  {
+    "mm": 22,
+    "deg": 5,
+    "station": 182,
+    "shift": [
+      2.453846153846154,
+      21.854697679237923,
+      0.5923076923076923
+    ],
+    "joint": [
+      0.9961946980917455,
+      0.08715574274765817,
+      -7.370730496466093,
+      -18.56713217288414
+    ],
+    "checks": {
+      "GASlopeTubeIAR / GASlopeCaseR": [
+        0.178297,
+        0.0
+      ],
+      "GASlopeTubeIAR / GASlopeHeadR": [
+        0.0,
+        0.20306
+      ],
+      "GASlopeSealOuterIAR / GASlopeHeadR": [
+        0.0,
+        0.23512
+      ],
+      "GASlopeSealInnerIAR / GASlopeCaseR": [
+        1.589002,
+        0.0
+      ]
+    },
+    "hits": [
+      "GASlopeTubeIAR",
+      "GASlopeSealOuterIAR"
+    ]
+  },
+  {
+    "mm": 26,
+    "deg": 7,
+    "station": 188.5,
+    "shift": [
+      2.9000000000000004,
+      25.828279075463,
+      0.7000000000000001
+    ],
+    "joint": [
+      0.992546151641322,
+      0.12186934340514748,
+      -9.834074385909796,
+      -26.464305049161013
+    ],
+    "checks": {
+      "GASlopeTubeIAR / GASlopeCaseR": [
+        4.156094,
+        0.0
+      ],
+      "GASlopeTubeIAR / GASlopeHeadR": [
+        0.0,
+        5.98907
+      ],
+      "GASlopeSealOuterIAR / GASlopeHeadR": [
+        0.0,
+        16.79126
+      ],
+      "GASlopeSealInnerIAR / GASlopeCaseR": [
+        5.567705,
+        0.0
+      ]
+    },
+    "hits": [
+      "GASlopeTubeIAR",
+      "GASlopeSealOuterIAR"
+    ]
+  },
+  {
+    "mm": 30,
+    "deg": 7,
+    "station": 188.5,
+    "shift": [
+      3.3461538461538463,
+      29.801860471688077,
+      0.8076923076923077
+    ],
+    "joint": [
+      0.992546151641322,
+      0.12186934340514748,
+      -9.876817249906368,
+      -25.980850015567086
+    ],
+    "checks": {
+      "GASlopeTubeIAR / GASlopeCaseR": [
+        8.141093,
+        0.0
+      ],
+      "GASlopeTubeIAR / GASlopeHeadR": [
+        0.0,
+        16.40793
+      ],
+      "GASlopeSealOuterIAR / GASlopeHeadR": [
+        0.0,
+        28.2845
+      ],
+      "GASlopeSealInnerIAR / GASlopeCaseR": [
+        9.551235,
+        0.0
+      ]
+    },
+    "hits": [
+      "GASlopeTubeIAR",
+      "GASlopeSealOuterIAR"
+    ]
+  },
+  {
+    "mm": 40,
+    "deg": 7,
+    "station": 188.5,
+    "shift": [
+      4.461538461538462,
+      39.735813962250774,
+      1.076923076923077
+    ],
+    "joint": [
+      0.992546151641322,
+      0.12186934340514748,
+      -9.9836744098978,
+      -24.772212431582275
+    ],
+    "checks": {
+      "GASlopeTubeIAR / GASlopeCaseR": [
+        18.099394,
+        0.0
+      ],
+      "GASlopeTubeIAR / GASlopeHeadR": [
+        0.0,
+        0.01778
+      ],
+      "GASlopeSealInnerIAR / GASlopeCaseR": [
+        19.505353,
+        0.0
+      ]
+    },
+    "hits": [
+      "GASlopeTubeIAR"
+    ]
+  },
+  {
+    "mm": 70,
+    "deg": 5,
+    "station": 190,
+    "shift": [
+      7.807692307692308,
+      69.53767443393885,
+      1.8846153846153848
+    ],
+    "joint": [
+      0.9961946980917455,
+      0.08715574274765817,
+      -7.615797295814015,
+      -15.108025810761061
+    ],
+    "checks": {
+      "GASlopeTubeIAR / GASlopeCaseR": [
+        45.952735,
+        0.0
+      ],
+      "GASlopeTubeIAR / GASlopeHeadR": [
+        1.590058,
+        0.0
+      ],
+      "GASlopeSealInnerIAR / GASlopeCaseR": [
+        46.164732,
+        0.0
+      ]
+    },
+    "hits": []
+  },
+  {
+    "mm": 104,
+    "deg": 4,
+    "station": 190,
+    "shift": [
+      11.600000000000001,
+      103.313116301852,
+      2.8000000000000003
+    ],
+    "joint": [
+      0.9975640502598242,
+      0.0697564737441253,
+      -6.34471581553627,
+      -9.680341667413506
+    ],
+    "checks": {
+      "GASlopeTubeIAR / GASlopeHeadR": [
+        1.660287,
+        0.0
+      ]
+    },
+    "hits": []
+  }
+]

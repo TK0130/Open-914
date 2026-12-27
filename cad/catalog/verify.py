@@ -73,6 +73,17 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='RadialSeals':
+        extent=[d['outside']]*2+[d['height']]
+        assert r['components']==['Lip','Insert','Spring']
+        assert len(o['bearingFaces'])==3 and min(o['bearingFaces'])>0
+        assert r['bearingFaces']==o['bearingFaces'] and sum(o['bearingFaces'])==o['faces']
+        chk=r['stepCheck']
+        assert chk['dust']==(d['profile']=='AS')==(k=='PET477405641')
+        pairs=chk['pairs']
+        assert len(pairs)==6 and max(abs(t[1]) for t in pairs)<1.e-5
+        assert max(t[0] for t in pairs[:3])<1.e-5 and min(t[0] for t in pairs[3:])>.1
+        assert isclose(pairs[4][0],(r['audit']['springPitchDiameter']-r['audit']['springOD']-d['bore'])/2,abs_tol=1.e-5)
     elif o['tray']=='GeneratorBearings':
         n=d['count']
         assert r['components']==['Inner','Outer','Front','Back','Upper','Lower']+[
@@ -255,7 +266,7 @@ for o,blob in zip(meta,data):
             extent=[od,d['length'],(od+sqrt(od*od-gap*gap))/2]
             assert od-2*d['wall']<dia<od
         else:extent=[dia,d['length'],dia]
-    elif o['tray']=='ORings':
+    elif o['tray'] in ('ORings','KitRings'):
         t=d['section']
         extent=[d['bore']+2*t]*2+[t]
         assert isclose(r['volume'],pi**2*(d['bore']+t)*t*t/4)

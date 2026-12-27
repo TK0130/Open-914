@@ -471,9 +471,37 @@ def cylinder_seal(r):
     return dict(bore=di,outside=od,height=h,catalog=[a,b],
                 location='base' if compact(r)=='021101341A' else 'head')
 
+# Nominal journal, housing and width. Section codes describe the trial topology.
+radials={
+    '99911305752':(65,85,10,'A','Crank flywheel'),
+    '99911304952':(30,50,10,'A','Crank pulley'),
+    '99911303650':(10,18,6,'A','Speedometer drive'),
+    '90011202950':(14,24,7,'A','Selector shaft'),
+    '99911305850':(45,65,10,'A','Output kit'),
+    '477405641':(45,62,10,'AS','Six front hub'),
+    'PCG11307150':(25,35,6,'A','Gearbox kit'),
+    '99911328640':(22,35,7,'A','Gearbox kit'),
+    '99911318940':(45,60,7,'A','Sportomatic freewheel')}
+def radial(r):
+    a,b,h,style,application=radials[compact(r)]
+    assert r['name'] in ('Radial sealing ring','Radial shaft seal','Shaft sealing ring')
+    assert not r['detail'] or r['detail'].removeprefix('BA ')==f'{a} X {b} X {h}'
+    return dict(bore=a,outside=b,height=h,profile=style,application=application,
+                sectionEstimated=True)
+
+def kit_ring(r):
+    assert r['name']=='Sealing ring'
+    if compact(r)=='021109349':
+        assert '23,5 MM' in r['detail'] and 'Red' in r['detail']
+        return dict(bore=23.5,section=3.5)
+    assert r['detail']=='A 50 X 4'
+    return dict(bore=50,section=4)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('RepairStuds',' '.join(repair_studs),repair_stud),
+            **family('RadialSeals',' '.join(radials),radial),
+            **family('KitRings','021109349 90017404140 90017406840',kit_ring),
             **family('CylinderRings',' '.join(cylinder_sizes),cylinder_seal),
             **family('EngineStuds',' '.join(ordinary_studs),ordinary_stud),
             **family('GeneratorBearings','021903221 021903221A',alternator_bearing),

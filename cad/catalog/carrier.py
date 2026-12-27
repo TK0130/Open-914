@@ -1,4 +1,4 @@
-"""Export bearing assemblies as named solids with one browser entry per service number."""
+"""Export service assemblies as named solids with one browser entry per service number."""
 from records import here,root,save,json
 from body_tools import v,App,Part,export_checked
 import MeshPart,sys
@@ -14,7 +14,12 @@ def export_bearings(title,items):
     for i,(key,item) in enumerate(items):
         p=item['dimensions']
         deep=title=='GeneratorBearings'
-        if deep:
+        radial=title=='RadialSeals'
+        if radial:
+            from radial import make_seal,audit_seal
+            bodies,audit=make_seal(p)
+            name=p['application']+' seal %d x %d x %d'%(p['bore'],p['outside'],p['height'])
+        elif deep:
             bodies=deep_groove(p)
             name='Generator bearing '+p['series']+' sealed reference'
             audit=dict(ballDiameter=p['ball'],pitchDiameter=p['pitch'],raceRadius=p['ball']*p['osculation'])
@@ -25,7 +30,7 @@ def export_bearings(title,items):
         labels=[]
         for role,s,color,_ in bodies:
             label=key+'  '+role
-            s.translate(v(i*48,0,0) if deep else v(i*90,0,-8.75))
+            s.translate(v(i*94,0,0) if radial else v(i*48,0,0) if deep else v(i*90,0,-8.75))
             obj=doc.addObject('Part::Feature',key+role)
             obj.Label=label
             obj.Shape=s
@@ -35,7 +40,8 @@ def export_bearings(title,items):
                               EvidencePath='cad/catalog/README.md',DimensionsMM=json.dumps(p)).items():
                 obj.addProperty('App::PropertyString',k,'Open914')
                 setattr(obj,k,val)
-            m=MeshPart.meshFromShape(Shape=s,LinearDeflection=.015,AngularDeflection=.16,Relative=False)
+            linear,angular=(.035,.35) if radial else (.015,.16)
+            m=MeshPart.meshFromShape(Shape=s,LinearDeflection=linear,AngularDeflection=angular,Relative=False)
             assert m.isSolid()
             vs,fs=m.Topology
             faces.append(np.asarray(fs,dtype=np.int32)+sum(map(len,vertices)))
@@ -45,11 +51,12 @@ def export_bearings(title,items):
             mapped[obj.Name]=(key,role)
         bb=Part.makeCompound(shapes).optimalBoundingBox(False)
         counts=list(map(len,faces))
-        if deep:
+        if radial:zones=counts
+        elif deep:
             n=p['count']
             zones=counts[:6]+[sum(counts[6:6+n]),sum(counts[6+n:])]
         else:zones=counts[:3]+[sum(counts[3:])]
-        result[key]=dict(**item,name=name,color='#a7b5c1',volume=sum(s.Volume for s in shapes),
+        result[key]=dict(**item,name=name,color=bodies[0][2] if radial else '#a7b5c1',volume=sum(s.Volume for s in shapes),
                          lo=[bb.XMin,bb.YMin,bb.ZMin],hi=[bb.XMax,bb.YMax,bb.ZMax],
                          components=labels,bearingFaces=zones,
                          audit=audit,exchange=[0,0])
@@ -73,6 +80,10 @@ def export_bearings(title,items):
     App.closeDocument(doc.Name)
     for key,parts in imported.items():
         assert set(parts)==set(result[key]['components'])
+        if title=='RadialSeals':
+            result[key]['stepCheck']=audit_seal(parts,result[key]['dimensions'])
+            print(key,result[key]['stepCheck'],flush=True)
+            continue
         if title=='GeneratorBearings':
             result[key]['stepCheck']=audit_deep(parts,result[key]['dimensions'])
             print(key,result[key]['stepCheck'],flush=True)

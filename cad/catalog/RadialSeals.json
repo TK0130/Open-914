@@ -1,0 +1,698 @@
+{
+  "PET99911305752": {
+    "number": "999 113 057 52",
+    "group": "RadialSeals",
+    "dimensions": {
+      "bore": 65,
+      "outside": 85,
+      "height": 10,
+      "profile": "A",
+      "application": "Crank flywheel",
+      "sectionEstimated": true
+    },
+    "rows": [
+      "P134-09"
+    ],
+    "name": "Crank flywheel seal 65 x 85 x 10",
+    "color": "#914838",
+    "volume": 11660.03043172007,
+    "lo": [
+      -42.5,
+      -42.5,
+      0.0
+    ],
+    "hi": [
+      42.5,
+      42.5,
+      10.0
+    ],
+    "components": [
+      "Lip",
+      "Insert",
+      "Spring"
+    ],
+    "bearingFaces": [
+      36300,
+      13914,
+      7272
+    ],
+    "audit": {
+      "springOD": 1.88,
+      "springPitchDiameter": 70.02,
+      "insertRadialStock": 0.96,
+      "insertFaceStock": 0.94
+    },
+    "exchange": [
+      1.6507328837178648e-09,
+      1.8087646050430432e-12
+    ],
+    "stepCheck": {
+      "pairs": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          7.960204194457796e-15,
+          0.0
+        ],
+        [
+          2.6999999999999984,
+          0.0
+        ],
+        [
+          1.5700000000000003,
+          0.0
+        ],
+        [
+          3.927373040311395,
+          0.0
+        ]
+      ],
+      "dust": false
+    }
+  },
+  "PET99911304952": {
+    "number": "999 113 049 52",
+    "group": "RadialSeals",
+    "dimensions": {
+      "bore": 30,
+      "outside": 50,
+      "height": 10,
+      "profile": "A",
+      "application": "Crank pulley",
+      "sectionEstimated": true
+    },
+    "rows": [
+      "P134-11"
+    ],
+    "name": "Crank pulley seal 30 x 50 x 10",
+    "color": "#914838",
+    "volume": 6307.762300925897,
+    "lo": [
+      69.0,
+      -25.0,
+      0.0
+    ],
+    "hi": [
+      119.0,
+      25.0,
+      10.0
+    ],
+    "components": [
+      "Lip",
+      "Insert",
+      "Spring"
+    ],
+    "bearingFaces": [
+      26900,
+      10218,
+      5256
+    ],
+    "audit": {
+      "springOD": 1.88,
+      "springPitchDiameter": 35.019999999999996,
+      "insertRadialStock": 0.96,
+      "insertFaceStock": 0.94
+    },
+    "exchange": [
+      4.210960469208658e-10,
+      7.646205913407255e-13
+    ],
+    "stepCheck": {
+      "pairs": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          3.673940397442061e-15,
+          0.0
+        ],
+        [
+          2.6999999999999913,
+          0.0
+        ],
+        [
+          1.5700000000000016,
+          0.0
+        ],
+        [
+          3.9273730403113936,
+          0.0
+        ]
+      ],
+      "dust": false
+    }
+  },
+  "PET99911303650": {
+    "number": "999 113 036 50",
+    "group": "RadialSeals",
+    "dimensions": {
+      "bore": 10,
+      "outside": 18,
+      "height": 6,
+      "profile": "A",
+      "application": "Speedometer drive",
+      "sectionEstimated": true
+    },
+    "rows": [
+      "P184-48",
+      "P220-43",
+      "P221-18"
+    ],
+    "name": "Speedometer drive seal 10 x 18 x 6",
+    "color": "#3e494f",
+    "volume": 527.8439722460768,
+    "lo": [
+      179.0,
+      -9.0,
+      0.0
+    ],
+    "hi": [
+      197.0,
+      9.0,
+      6.0
+    ],
+    "components": [
+      "Lip",
+      "Insert",
+      "Spring"
+    ],
+    "bearingFaces": [
+      15852,
+      6136,
+      3096
+    ],
+    "audit": {
+      "springOD": 0.752,
+      "springPitchDiameter": 12.008,
+      "insertRadialStock": 0.384,
+      "insertFaceStock": 0.5640000000000001
+    },
+    "exchange": [
+      1.4154011296341196e-11,
+      1.1380157754619726e-13
+    ],
+    "stepCheck": {
+      "pairs": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          4.440892098500626e-16,
+          0.0
+        ],
+        [
+          8.527392252206712e-14,
+          0.0
+        ],
+        [
+          1.079999999999888,
+          0.0
+        ],
+        [
+          0.6279999999998968,
+          0.0
+        ],
+        [
+          1.9159999999999968,
+          0.0
+        ]
+      ],
+      "dust": false
+    }
+  },
+  "PET90011202950": {
+    "number": "900 112 029 50",
+    "group": "RadialSeals",
+    "dimensions": {
+      "bore": 14,
+      "outside": 24,
+      "height": 7,
+      "profile": "A",
+      "application": "Selector shaft",
+      "sectionEstimated": true
+    },
+    "rows": [
+      "P220-09",
+      "P221-10"
+    ],
+    "name": "Selector shaft seal 14 x 24 x 7",
+    "color": "#3e494f",
+    "volume": 1042.9691941281305,
+    "lo": [
+      270.0,
+      -12.0,
+      -9.999999958366636e-08
+    ],
+    "hi": [
+      294.0,
+      12.0,
+      7.0
+    ],
+    "components": [
+      "Lip",
+      "Insert",
+      "Spring"
+    ],
+    "bearingFaces": [
+      18556,
+      7050,
+      3600
+    ],
+    "audit": {
+      "springOD": 0.94,
+      "springPitchDiameter": 16.509999999999998,
+      "insertRadialStock": 0.48,
+      "insertFaceStock": 0.658
+    },
+    "exchange": [
+      5.9117155615240335e-12,
+      2.4442994526784686e-13
+    ],
+    "stepCheck": {
+      "pairs": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.273801394443636e-13,
+          0.0
+        ],
+        [
+          1.349999999999733,
+          0.0
+        ],
+        [
+          0.7849999999997408,
+          0.0
+        ],
+        [
+          2.394999999999982,
+          0.0
+        ]
+      ],
+      "dust": false
+    }
+  },
+  "PETPCG11307150": {
+    "number": "PCG 113 071 50",
+    "group": "RadialSeals",
+    "dimensions": {
+      "bore": 25,
+      "outside": 35,
+      "height": 6,
+      "profile": "A",
+      "application": "Gearbox kit",
+      "sectionEstimated": true
+    },
+    "rows": [
+      "P220-48"
+    ],
+    "name": "Gearbox kit seal 25 x 35 x 6",
+    "color": "#3e494f",
+    "volume": 1398.8641409017573,
+    "lo": [
+      358.5,
+      -17.5,
+      -5.551115123125783e-17
+    ],
+    "hi": [
+      393.5,
+      17.5,
+      6.0
+    ],
+    "components": [
+      "Lip",
+      "Insert",
+      "Spring"
+    ],
+    "bearingFaces": [
+      22400,
+      8822,
+      4608
+    ],
+    "audit": {
+      "springOD": 0.94,
+      "springPitchDiameter": 27.509999999999998,
+      "insertRadialStock": 0.48,
+      "insertFaceStock": 0.5640000000000001
+    },
+    "exchange": [
+      1.0061285138363019e-10,
+      3.3059287134602623e-13
+    ],
+    "stepCheck": {
+      "pairs": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          3.0616169978683913e-15,
+          0.0
+        ],
+        [
+          1.3499999999999648,
+          0.0
+        ],
+        [
+          0.7849999999999682,
+          0.0
+        ],
+        [
+          2.394999999999982,
+          0.0
+        ]
+      ],
+      "dust": false
+    }
+  },
+  "PET99911328640": {
+    "number": "999 113 286 40",
+    "group": "RadialSeals",
+    "dimensions": {
+      "bore": 22,
+      "outside": 35,
+      "height": 7,
+      "profile": "A",
+      "application": "Gearbox kit",
+      "sectionEstimated": true
+    },
+    "rows": [
+      "P220-51"
+    ],
+    "name": "Gearbox kit seal 22 x 35 x 7",
+    "color": "#3e494f",
+    "volume": 2035.8215451110568,
+    "lo": [
+      452.5,
+      -17.5,
+      0.0
+    ],
+    "hi": [
+      487.5,
+      17.5,
+      7.0
+    ],
+    "components": [
+      "Lip",
+      "Insert",
+      "Spring"
+    ],
+    "bearingFaces": [
+      22950,
+      8888,
+      4464
+    ],
+    "audit": {
+      "springOD": 1.222,
+      "springPitchDiameter": 25.262999999999998,
+      "insertRadialStock": 0.624,
+      "insertFaceStock": 0.658
+    },
+    "exchange": [
+      1.8530954548623413e-10,
+      1.5953683326034553e-13
+    ],
+    "stepCheck": {
+      "pairs": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.1371875794471703e-13,
+          0.0
+        ],
+        [
+          1.7549999999998622,
+          0.0
+        ],
+        [
+          1.0204999999999131,
+          0.0
+        ],
+        [
+          2.795455760885195,
+          0.0
+        ]
+      ],
+      "dust": false
+    }
+  },
+  "PET99911318940": {
+    "number": "999 113 189 40",
+    "group": "RadialSeals",
+    "dimensions": {
+      "bore": 45,
+      "outside": 60,
+      "height": 7,
+      "profile": "A",
+      "application": "Sportomatic freewheel",
+      "sectionEstimated": true
+    },
+    "rows": [
+      "P220-52"
+    ],
+    "name": "Sportomatic freewheel seal 45 x 60 x 7",
+    "color": "#3e494f",
+    "volume": 4282.490184099004,
+    "lo": [
+      534.0,
+      -30.0,
+      0.0
+    ],
+    "hi": [
+      594.0,
+      30.0,
+      7.0
+    ],
+    "components": [
+      "Lip",
+      "Insert",
+      "Spring"
+    ],
+    "bearingFaces": [
+      30544,
+      11736,
+      6120
+    ],
+    "audit": {
+      "springOD": 1.316,
+      "springPitchDiameter": 48.765,
+      "insertRadialStock": 0.72,
+      "insertFaceStock": 0.658
+    },
+    "exchange": [
+      3.2105162972584367e-10,
+      5.439278715769205e-13
+    ],
+    "stepCheck": {
+      "pairs": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          4.440892098500626e-16,
+          0.0
+        ],
+        [
+          5.510910596163082e-15,
+          0.0
+        ],
+        [
+          2.024999999999964,
+          0.0
+        ],
+        [
+          1.2245000000000346,
+          0.0
+        ],
+        [
+          2.7496925744066836,
+          0.0
+        ]
+      ],
+      "dust": false
+    }
+  },
+  "PET99911305850": {
+    "number": "999 113 058 50",
+    "group": "RadialSeals",
+    "dimensions": {
+      "bore": 45,
+      "outside": 65,
+      "height": 10,
+      "profile": "A",
+      "application": "Output kit",
+      "sectionEstimated": true
+    },
+    "rows": [
+      "P220-55"
+    ],
+    "name": "Output kit seal 45 x 65 x 10",
+    "color": "#3e494f",
+    "volume": 8601.591499837688,
+    "lo": [
+      625.5,
+      -32.5,
+      0.0
+    ],
+    "hi": [
+      690.5,
+      32.5,
+      10.0
+    ],
+    "components": [
+      "Lip",
+      "Insert",
+      "Spring"
+    ],
+    "bearingFaces": [
+      31520,
+      12078,
+      6192
+    ],
+    "audit": {
+      "springOD": 1.88,
+      "springPitchDiameter": 50.019999999999996,
+      "insertRadialStock": 0.96,
+      "insertFaceStock": 0.94
+    },
+    "exchange": [
+      8.49468051455915e-10,
+      1.2950724237465252e-12
+    ],
+    "stepCheck": {
+      "pairs": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          5.510910596163082e-15,
+          0.0
+        ],
+        [
+          2.699999999999943,
+          0.0
+        ],
+        [
+          1.5699999999999363,
+          0.0
+        ],
+        [
+          3.9273730403113927,
+          0.0
+        ]
+      ],
+      "dust": false
+    }
+  },
+  "PET477405641": {
+    "number": "477 405 641",
+    "group": "RadialSeals",
+    "dimensions": {
+      "bore": 45,
+      "outside": 62,
+      "height": 10,
+      "profile": "AS",
+      "application": "Six front hub",
+      "sectionEstimated": true
+    },
+    "rows": [
+      "P227-61"
+    ],
+    "name": "Six front hub seal 45 x 62 x 10",
+    "color": "#3e494f",
+    "volume": 7273.336805904777,
+    "lo": [
+      721.0,
+      -31.0,
+      0.0
+    ],
+    "hi": [
+      783.0,
+      31.0,
+      10.0
+    ],
+    "components": [
+      "Lip",
+      "Insert",
+      "Spring"
+    ],
+    "bearingFaces": [
+      32358,
+      11822,
+      6120
+    ],
+    "audit": {
+      "springOD": 1.598,
+      "springPitchDiameter": 49.267,
+      "insertRadialStock": 0.8160000000000001,
+      "insertFaceStock": 0.94
+    },
+    "exchange": [
+      6.630216375924647e-10,
+      6.301234032070797e-13
+    ],
+    "stepCheck": {
+      "pairs": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.2744218448007474e-13,
+          0.0
+        ],
+        [
+          2.2949999999997144,
+          0.0
+        ],
+        [
+          1.3344999999998208,
+          0.0
+        ],
+        [
+          4.066341083890312,
+          0.0
+        ]
+      ],
+      "dust": true
+    }
+  }
+}

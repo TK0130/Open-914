@@ -6578,5 +6578,80 @@
     "state": "Study",
     "path": "cad/catalog/CylinderRings.step",
     "note": "PET021101343. Cylinder head seal 90.4 x 99.6 x 0.7. Dimensions in mm. Loose part only. Loose service rings by actual reference dimensions. The GA study has no base space and only 0.10 mm at the head. Verify engine-specific sealing practice and deck height. See cad/catalog/README.md."
+  },
+  "P134-09": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET99911305752. Crank flywheel seal 65 x 85 x 10. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P134-11": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET99911304952. Crank pulley seal 30 x 50 x 10. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P184-48": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET99911303650. Speedometer drive seal 10 x 18 x 6. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P220-43": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET99911303650. Speedometer drive seal 10 x 18 x 6. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P221-18": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET99911303650. Speedometer drive seal 10 x 18 x 6. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P220-09": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET90011202950. Selector shaft seal 14 x 24 x 7. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P221-10": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET90011202950. Selector shaft seal 14 x 24 x 7. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P220-48": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PETPCG11307150. Gearbox kit seal 25 x 35 x 6. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P220-51": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET99911328640. Gearbox kit seal 22 x 35 x 7. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P220-52": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET99911318940. Sportomatic freewheel seal 45 x 60 x 7. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P220-55": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET99911305850. Output kit seal 45 x 65 x 10. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P227-61": {
+    "state": "Study",
+    "path": "cad/catalog/RadialSeals.step",
+    "note": "PET477405641. Six front hub seal 45 x 62 x 10. Dimensions in mm. Loose part only. Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant. See cad/catalog/README.md."
+  },
+  "P134-13": {
+    "state": "Study",
+    "path": "cad/catalog/KitRings.step",
+    "note": "PET90017404140. O-ring 50 ID x 4 section. Dimensions in mm. Loose part only. The two 50 x 4 rings share a service cross-reference. The red pushrod ring is an early option. Verify engine serial and actual tube ends. See cad/catalog/README.md."
+  },
+  "P134-15": {
+    "state": "Study",
+    "path": "cad/catalog/KitRings.step",
+    "note": "PET90017406840. O-ring 50 ID x 4 section. Dimensions in mm. Loose part only. The two 50 x 4 rings share a service cross-reference. The red pushrod ring is an early option. Verify engine serial and actual tube ends. See cad/catalog/README.md."
+  },
+  "P137-40": {
+    "state": "Study",
+    "path": "cad/catalog/KitRings.step",
+    "note": "PET021109349. O-ring 23.5 ID x 3.5 section. Dimensions in mm. Loose part only. The two 50 x 4 rings share a service cross-reference. The red pushrod ring is an early option. Verify engine serial and actual tube ends. See cad/catalog/README.md."
   }
 }

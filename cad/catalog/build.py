@@ -564,12 +564,12 @@ def shape(item):
         assert abs(q.optimalBoundingBox(False).YLength-l-k)<1.e-5
         return q,name,steel
     bore=spec['bore']
-    if title=='ORings':
+    if title in ('ORings','KitRings'):
         c=spec['section']
         q=Part.makeTorus((bore+c)/2,c/2)
         ideal=pi**2*(bore+c)*c*c/4
         name=f'O-ring {bore:g} ID x {c:g} section'
-        color='#4a4743'
+        color='#a33e31' if title=='KitRings' and bore==23.5 else '#4a4743'
     else:
         d,h=spec['outside'],spec['height']
         q=cyl(0,0,0,d/2,h).cut(cyl(0,0,-1,bore/2,h+2))
@@ -618,7 +618,7 @@ def layout(items):
         yield key,item,q,name,color
 
 def build(title,items):
-    if title in ('GeneratorBearings','CarrierBearings'):
+    if title in ('GeneratorBearings','CarrierBearings','RadialSeals'):
         from carrier import export_bearings
         return export_bearings(title,items)
     doc=App.newDocument(title)

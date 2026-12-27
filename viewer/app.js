@@ -1386,11 +1386,11 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:(hitsCover(o)||(witness&&o.key.startsWith('GASlope'+witness))||(touched?touched.has(o.key):pull>0&&o.key.startsWith('GAPathTubeE'))||(G.value==='gridlimit'&&!secondary&&!+range.value&&o.key==='GABenchShaftBR')||(G.value==='shaftclash'&&!secondary&&!+range.value&&o.key.startsWith('GABenchStud')))?[.94,.12,.04]:(!secondary&&wheelTest())&&/^R(08|12|13|14)R$/.test(o.key)?[.86,.32,.2]:o.rgb);
  if(mesh.bearingFaces){
    // One selectable service number. Matching offsets in the visible and ID passes.
-   const deep=mesh.tray==='GeneratorBearings';
+   const deep=mesh.tray==='GeneratorBearings',radial=mesh.tray==='RadialSeals';
    const seal=[.18,.21,.24],cage=[.73,.53,.30],bright=[.84,.89,.93];
-   const shades=deep?[o.rgb,[.55,.61,.67],seal,seal,cage,cage,[.50,.55,.60],bright]:
+   const shades=radial?[o.rgb,[.66,.71,.76],bright]:deep?[o.rgb,[.55,.61,.67],seal,seal,cage,cage,[.50,.55,.60],bright]:
                    [o.rgb,[.55,.61,.67],cage,bright];
-   const dz=(deep?[.63,-.63,1,-1,.30,-.30,0,0]:[1,-1,0,0]);
+   const dz=(radial?[0,-1,1]:deep?[.63,-.63,1,-1,.30,-.30,0,0]:[1,-1,0,0]);
    let offset=0;
    mesh.bearingFaces.forEach((count,i)=>{
      const split=dz[i]*range.value*.28;

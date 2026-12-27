@@ -24,6 +24,8 @@ titles={
     'PanelScrews':('Panel tapping screws','B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use.'),
     'SocketHeads':('Socket head screws','Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter.'),
     'EndFloat':('Flywheel shims','Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies.'),
+    'RadialSeals':('Radial shaft seals','Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant.'),
+    'KitRings':('Engine kit O-rings','The two 50 x 4 rings share a service cross-reference. The red pushrod ring is an early option. Verify engine serial and actual tube ends.'),
     'ShaftSeals':('Crankshaft seals','Oil side up. The fan seal has a dust lip. Internal sections are estimates. Spring and stiffener are omitted.'),
     'Pins':('Pins and detent ball','The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering.'),
     'WaveRings':('Wave washers','Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection.'),

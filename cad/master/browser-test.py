@@ -52,14 +52,14 @@ test = """<script>
   G.value=key;change();await wait();
   check(active.length>0&&active.every(o=>!o.base&&o.group===group&&viewFor(o)===key&&partReference(o).includes(o.number)),key+' loose parts');
   check($('native').href.endsWith('/'+tray+'.FCStd')&&$('step').href.endsWith('/'+tray+'.step')&&$('guide').href.includes('catalog/index.md#'),key+' downloads');
-  if(tray==='CarrierBearings'||tray==='GeneratorBearings'){
-    check(active.length===2&&active.every(o=>o.bearingFaces.reduce((a,b)=>a+b)===o.faces),'bearing material ranges');
+  if(['CarrierBearings','GeneratorBearings','RadialSeals'].includes(tray)){
+    check(active.length===(tray==='RadialSeals'?9:2)&&active.every(o=>o.bearingFaces.reduce((a,b)=>a+b)===o.faces),tray+' material ranges');
     await selectPart(active[0]);await detailReady(1);
-    check(!$('detailRange').disabled&&detail.active[0].key===active[0].key,'single bearing explosion');
+    check(!$('detailRange').disabled&&detail.active[0].key===active[0].key,tray+' single assembly explosion');
     $('detailRange').value=200;$('detailRange').oninput();
-    check(+$('range').value===0&&detail.gl.getError()===0,'independent bearing explosion');
+    check(+$('range').value===0&&detail.gl.getError()===0,tray+' independent explosion');
     $('range').value=190;draw();
-    check(gl.getError()===0,'exploded bearing');
+    check(gl.getError()===0,tray+' exploded');
   }
   if(tray==='SignalLamps'){
     check(active.length===7&&active.every(o=>o.lampFaces.reduce((a,b)=>a+b)===o.faces),'lamp material ranges');

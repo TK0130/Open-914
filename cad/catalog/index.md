@@ -331,6 +331,36 @@ Six separate thickness options. The 58.6 bore intersects the 60 journal at the t
 | 021 105 289 | End float shim 58.6 x 75.4 x 0.38 | [P083-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 | 021 105 291 | End float shim 58.6 x 75.4 x 0.24 | [P083-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 
+## Radial shaft seals
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petradialseals) · [STEP](RadialSeals.step) · [FreeCAD](RadialSeals.FCStd) · [Dimensions and exchange checks](RadialSeals.json)
+
+Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 999 113 057 52 | Crank flywheel seal 65 x 85 x 10 | [P134-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=134) |
+| 999 113 049 52 | Crank pulley seal 30 x 50 x 10 | [P134-11](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=134) |
+| 999 113 036 50 | Speedometer drive seal 10 x 18 x 6 | [P184-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=184) · [P220-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) · [P221-18](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=221) |
+| 900 112 029 50 | Selector shaft seal 14 x 24 x 7 | [P220-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) · [P221-10](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=221) |
+| PCG 113 071 50 | Gearbox kit seal 25 x 35 x 6 | [P220-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) |
+| 999 113 286 40 | Gearbox kit seal 22 x 35 x 7 | [P220-51](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) |
+| 999 113 189 40 | Sportomatic freewheel seal 45 x 60 x 7 | [P220-52](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) |
+| 999 113 058 50 | Output kit seal 45 x 65 x 10 | [P220-55](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) |
+| 477 405 641 | Six front hub seal 45 x 62 x 10 | [P227-61](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=227) |
+
+## Engine kit O-rings
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petkitrings) · [STEP](KitRings.step) · [FreeCAD](KitRings.FCStd) · [Dimensions and exchange checks](KitRings.json)
+
+The two 50 x 4 rings share a service cross-reference. The red pushrod ring is an early option. Verify engine serial and actual tube ends.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 174 041 40 | O-ring 50 ID x 4 section | [P134-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=134) |
+| 900 174 068 40 | O-ring 50 ID x 4 section | [P134-15](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=134) |
+| 021 109 349 | O-ring 23.5 ID x 3.5 section | [P137-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=137) |
+
 ## Crankshaft seals
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petshaftseals) · [STEP](ShaftSeals.step) · [FreeCAD](ShaftSeals.FCStd) · [Dimensions and exchange checks](ShaftSeals.json)

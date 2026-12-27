@@ -10,6 +10,36 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Radial shaft seals
+
+[Inspect nine seals in 3D](https://tk0130.github.io/Open-914/#petradialseals) · [STEP, FreeCAD and PET positions](index.md#radial-shaft-seals) · [Section generator](radial.py) · [Contact checks](RadialSeals.json)
+
+![Oil-side views with the front hub seal separated for inspection](seal-review.png)
+
+Dimensions are nominal shaft × housing × width. The rubber lip, folded insert and spring envelope can be separated using the detail viewer. This illustrates the structure of a bonded seal. The insert cannot be removed like this in service.
+
+| Number | mm | Dimension and section evidence |
+| --- | --- | --- |
+| 999 113 057 52 | 65 × 85 × 10 | PET 134 and [Elring 494.500](https://www.kmotorshop.com/en/article-detail/view/76120/shaft-seal-crankshaft-494-500-elring-999-113-057-50-999-113-057-51-999-113-057-52), single lip. Six-cylinder kit. |
+| 999 113 049 52 | 30 × 50 × 10 | PET 134 and [Elring 347.922](https://eeuroparts.com/product/elring-347922-engine-crankshaft-seal-front), single lip. Keep separate from the GA fan end. |
+| 999 113 036 50 | 10 × 18 × 6 | PET 184 specifies BA. [Speedometer drive](https://www.fcpeuro.com/products/porsche-gasket-oem-supplier-99911303650) agrees with both kit entries. |
+| 900 112 029 50 | 14 × 24 × 7 | PET 220–221 and [Elring 029.106](https://www.kmotorshop.com/de/article-detail/view/149353/dichtring-029-106-elring-01160488-11037140-90011202950), single lip. |
+| 999 113 058 50 | 45 × 65 × 10 | PET 220 and [Elring 370.703](https://eeuroparts.com/product/elring-370703-axle-differential-seal), single lip. |
+| 477 405 641 | 45 × 62 × 10 | [Six-cylinder front hub application](https://www.fcpeuro.com/products/porsche-wheel-seal-front-por-477405641) and [Elring 043.451](https://eeuroparts.com/product/elring-043451-wheel-seal) with dust lip. |
+| PCG 113 071 50 | 25 × 35 × 6 | [Partworks lists both 999 and PCG prefixes](https://partworks.de/Wellendichtring-Getriebe-fuer-PORSCHE-911-914-6-99911307150). Section A assumed. |
+| 999 113 286 40 | 22 × 35 × 7 | [Partworks cross-reference to 286 41](https://partworks.de/Gearbox-shaft-seal-for-PORSCHE-911-F-G-99911328641). Section A assumed. |
+| 999 113 189 40 | 45 × 60 × 7 | [Sportomatic freewheel](https://d911api.datadial.net/p/porsche-911-914-sportomatic-gearbox-shaft-sealing-ring-99911318940/), section A assumed. |
+
+The [Dichta A and AS section illustrations, page 6](https://hlgroup.fi/wp-content/uploads/Dichta-tuoteluettelo.pdf#page=6) guide the chamfers, web, insert bend, lip angles and spring pocket. These proportions are estimates scaled independently in radius and depth. The spring uses a circular envelope. Actual insert stock, free lip undersize, OD press fit, pumping ribs, compound and preload need original specimens. Colors aid inspection.
+
+For each imported STEP assembly, the six distance and common-volume pairs are lip to insert, spring and journal, then insert to journal, spring to journal and insert to spring. All 54 pairs gave zero overlap. The first three contacts are intentional. A cylindrical gauge tests the nominal journal only. At the [P181-02 output seal](../drive/hubs.py) the 65 mm kit OD would leave **1.5 mm radial clearance** in the 68 mm seat. The six-cylinder front seal is **5 mm larger in radius** than the [four-cylinder 52 mm mounting diameter](../front-bearings/build_parts.py). No substitution or installation follows from these checks.
+
+### Engine kit O-rings
+
+[Inspect the three rings](https://tk0130.github.io/Open-914/#petkitrings) · [Download and trace to PET](index.md#engine-kit-o-rings)
+
+P134-13 and P134-15 both give 50 × 4. [Rose Passion](https://www.rosepassion.com/en/90017406840-p11922-o-ring-bearing-n-8-r50x4-mm-P11922) cross-lists 900 174 041 40 and 900 174 068 40 for bearing 8. Both records retain their original numbers. The red 021 109 349 uses the [VW Type 4 callout of 23.5 × 3.5](https://oemwolf.com/volkswagen/usa/type_3_type_4/1969_type_4/engine/camshaft_valves.html) and the 23.5 diameter on PET 137. It is an early pushrod tube option. Verify the engine serial and tube ends before selecting a ring. All three models are free circular sections.
+
 ### Cylinder sealing rings
 
 [Four rings in 3D](https://tk0130.github.io/Open-914/#petcylinderrings) · [STEP, FreeCAD and five PET positions](index.md#cylinder-sealing-rings) · [All four GA seats](cylinder-check.json)

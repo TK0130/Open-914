@@ -2,17 +2,17 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,504 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,492 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,213 open rows, 1,770 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,198 open rows, 1,755 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 285 | 376 |
+| [1 · Engine](#group-1) | 280 | 371 |
 | [2 · Fuel, exhaust & heat](#group-2) | 43 | 69 |
-| [3 · Clutch & transaxle](#group-3) | 163 | 188 |
-| [4 · Front axle & steering](#group-4) | 79 | 81 |
+| [3 · Clutch & transaxle](#group-3) | 157 | 179 |
+| [4 · Front axle & steering](#group-4) | 78 | 80 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
 | [6 · Wheels & brakes](#group-6) | 96 | 109 |
 | [7 · Controls & pedals](#group-7) | 85 | 102 |
@@ -269,10 +269,6 @@ Engine
 | N 020 375 1 | 1 | 117-15 · Hose · 4,5 X 2,5 · [P127-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127) |
 | N 020 376 1 | 1 | 117-15 · Hose · 9 X 3 · [P127-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127) |
 | 999 704 172 50 | 1 | 198-00 · Sealing ring · [P134-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
-| 999 113 057 52 | 1 | 198-00 · Radial sealing ring · 65 X 85 X 10 · [P134-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
-| 999 113 049 52 | 1 | 198-00 · Radial sealing ring · 30 X 50 X 10 · [P134-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
-| 900 174 041 40 | 1 | 198-00 · Sealing ring · A 50 X 4 · [P134-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
-| 900 174 068 40 | 1 | 198-00 · Sealing ring · A 50 X 4 · [P134-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
 | 930 101 391 01 | 1 | 198-00 · Gasket · for Oil strainer · [P134-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
 | 901 104 191 00 | 1 | 198-00 · Cylinder base gasket · [P134-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
 | 901 104 391 01 | 1 | 198-00 · Cylinder head gasket · [P134-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
@@ -315,7 +311,6 @@ Engine
 | N 025 658 B | 1 | 198-00 · Ball · [P136-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=136) |
 | 900 152 005 00 | 1 | 198-00 · Circlip · 16 · [P136-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=136) |
 | 900 152 017 00 | 1 | 198-00 · Circlip · 28 · [P136-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=136) |
-| 021 109 349 | 1 | 198-00 · Sealing ring · $ 23,5 MM for Protective tube Valve pushrod Red · [P137-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 021 115 315 | 1 | 198-00 · Gasket · for Connection piece Oil inlet · [P138-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=138) |
 | 021 127 311 A | 1 | 198-00 · Gasket · for Intermediate flange · [P138-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=138) |
 | 021 129 707 A | 1 | 198-00 · Gasket · for Intake connection · [P138-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=138) |
@@ -397,7 +392,6 @@ Clutch & transaxle
 | --- | ---: | --- |
 | 900 031 001 02 | 5 | 302-00 · Washer · 8,4 · [P181-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181), [P182-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=182)<br>302-05 · Washer · 8,4 · [P184-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=184)<br>304-05 · Washer · 8,4 · [P194-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=194)<br>702-00 · Washer · 8,4 · [P282-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
 | 900 031 105 01 | 5 | 302-00 · Washer · 8,4 · [P181-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181), [P182-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=182)<br>302-05 · Washer · 8,4 · [P184-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=184)<br>304-05 · Washer · 8,4 · [P194-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=194)<br>702-00 · Washer · 8,4 · [P282-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
-| 999 113 036 50 | 3 | 302-05 · Radial sealing ring · BA 10 X 18 X 6 · [P184-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=184)<br>398-00 · Radial sealing ring · 10 X 18 X 6 · [P220-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220), [P221-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
 | 113 311 113 B | 2 | 302-00 · Sealing ring · [P181-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181)<br>398-00 · Sealing ring · [P220-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 901 301 191 21 | 2 | 302-00 · Gasket · for Transmission case 0,1 MM · [P181-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181)<br>398-00 · Gasket · for Transmission case 0,1 MM · [P220-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 901 301 191 22 | 2 | 302-00 · Gasket · for Transmission case 0,15 MM · [P181-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181)<br>398-00 · Gasket · for Transmission case 0,15 MM · [P220-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
@@ -410,7 +404,6 @@ Clutch & transaxle
 | 999 611 919 20 | 2 | 302-05 · Ground strap · [P185-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=185)<br>902-10 · Ground strap · Transmission suspension · [P408-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=408) |
 | 901 302 901 02 | 2 | 303-00 · Ring gear and pinion shaft · 7:31 · [P187-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=187)<br>305-00 · Ring gear and pinion shaft · Drive shaft And Seat 7 : 31 · [P197-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197) |
 | 901 303 191 01 | 2 | 398-00 · Gasket · [P220-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220), [P221-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
-| 900 112 029 50 | 2 | 398-00 · Radial sealing ring · 14 X 24 X 7 · [P220-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220), [P221-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
 | 914 301 391 00 | 2 | 398-00 · Gasket · for Transmission cover · [P220-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220)<br>398-00 · Gasket · for Lid · [P221-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
 | 914 301 391 01 | 2 | 398-00 · Gasket · for Transmission cover · [P220-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220)<br>398-00 · Gasket · for Lid · [P221-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
 | 901 116 712 00 | 1 | 301-10 · Clutch release lever · [P178-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=178) |
@@ -548,11 +541,7 @@ Clutch & transaxle
 | 900 119 002 00 | 1 | 305-05 · Pan-head screw · M 6 X 10 · [P200-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
 | 914 332 209 00 | 1 | 305-05 · Joint flange · [P200-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
 | 914 300 901 00 | 1 | 398-00 · Gasket set · Transmission Comprising: · [P220-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
-| PCG 113 071 50 | 1 | 398-00 · Radial shaft seal · [P220-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | PCG 201 301 00 | 1 | 398-00 · Shaft sealing ring · 12 X 18 X 3 · [P220-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
-| 999 113 286 40 | 1 | 398-00 · Shaft sealing ring · [P220-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
-| 999 113 189 40 | 1 | 398-00 · Radial sealing ring · [P220-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
-| 999 113 058 50 | 1 | 398-00 · Radial sealing ring · 45 X 65 X 10 · [P220-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 905 301 191 00 | 1 | 398-00 · Gasket · for Transmission case 0,1 MM · [P220-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 905 301 191 01 | 1 | 398-00 · Gasket · for Transmission case 0,15 MM · [P221-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
 | 905 301 191 02 | 1 | 398-00 · Gasket · for Transmission case 0,2 MM · [P221-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
@@ -598,7 +587,6 @@ Front axle & steering
 | 999 059 065 00 | 1 | 402-00 · Taper roller bearing · [P227-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | 999 059 098 00 | 1 | 402-00 · Taper roller bearing · [P227-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | 901 341 623 00 | 1 | 402-00 · Spacer ring · [P227-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
-| 477 405 641 | 1 | 402-00 · Radial sealing ring · [P227-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | 421 839 455 | 1 | 402-00 · Gasket · [P228-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=228) |
 | 901 347 056 02 | 1 | 403-00 · Bellow support · [P230-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
 | 911 347 056 00 | 1 | 403-00 · Bellow support · Together with with Wheels 195/65 HR 15 · [P230-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |

@@ -5468,5 +5468,195 @@
     "state": "Study",
     "path": "cad/catalog/SplitRings.step",
     "note": "PETN0120042. Split lock washer M4, 4.1 x 7.1, free H 1.95 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md."
+  },
+  "P445-35": {
+    "state": "Study",
+    "path": "cad/catalog/Retainers.step",
+    "note": "PET90011600701. E clip for 8 groove, throat 6.52, thickness 1 mm. Loose part only. Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware. See cad/catalog/README.md."
+  },
+  "P445-37": {
+    "state": "Study",
+    "path": "cad/catalog/Retainers.step",
+    "note": "PETN0124391. E clip for 8 groove, throat 6.52, thickness 1 mm. Loose part only. Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware. See cad/catalog/README.md."
+  },
+  "P445-39": {
+    "state": "Study",
+    "path": "cad/catalog/Retainers.step",
+    "note": "PETN0124392. E clip for 8 groove, throat 6.52, thickness 1 mm. Loose part only. Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware. See cad/catalog/README.md."
+  },
+  "P274-06": {
+    "state": "Study",
+    "path": "cad/catalog/Retainers.step",
+    "note": "PETN0124351. E clip for 5 groove, throat 4.11, thickness 0.7 mm. Loose part only. Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware. See cad/catalog/README.md."
+  },
+  "P167-56": {
+    "state": "Study",
+    "path": "cad/catalog/Retainers.step",
+    "note": "PET90011600302. E clip for 4 groove, throat 3.34, thickness 0.7 mm. Loose part only. Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware. See cad/catalog/README.md."
+  },
+  "P167-58": {
+    "state": "Study",
+    "path": "cad/catalog/Retainers.step",
+    "note": "PET90011600309. E clip for 4 groove, throat 3.34, thickness 0.7 mm. Loose part only. Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware. See cad/catalog/README.md."
+  },
+  "P181-32": {
+    "state": "Study",
+    "path": "cad/catalog/Retainers.step",
+    "note": "PETN0124321. E clip for 2.3 groove, throat 1.94, thickness 0.6 mm. Loose part only. Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware. See cad/catalog/README.md."
+  },
+  "P387-48": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PETN0139481. Pan tapping screw B 5.5 x 25, pitch 1.81, PH3 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P344-37": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PETN0139754. Pan tapping screw B 4.8 x 19, pitch 1.59, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P356-53": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014307302. Pan tapping screw BZ 4.2 x 19, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P387-08": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014304601. Pan tapping screw B 4.8 x 16, pitch 1.59, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P387-06": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014304602. Pan tapping screw B 4.8 x 16, pitch 1.59, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P356-25": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014302902. Pan tapping screw BZ 4.2 x 16, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P364-61": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014301601. Pan tapping screw B 3.5 x 16, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P451-28": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014301601. Pan tapping screw B 3.5 x 16, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P451-26": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014301602. Pan tapping screw B 3.5 x 16, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P364-59": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PETN0139593. Pan tapping screw B 3.5 x 16, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P405-16": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PETN0139681. Pan tapping screw B 4.8 x 13, pitch 1.59, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P261-22": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90007350701. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P359-40": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90007350701. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P399-41": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90007350701. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P446-11": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90007350701. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P261-20": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P359-38": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P399-39": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P446-09": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P359-55": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014307002. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P460-44": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014303302. Pan tapping screw B 3.5 x 13, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P369-21": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014305101. Pan tapping screw B 2.9 x 13, pitch 1.06, PH1 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P381-10": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014305802. Pan tapping screw BZ 4.8 x 9.5, pitch 1.59, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P381-21": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014305802. Pan tapping screw BZ 4.8 x 9.5, pitch 1.59, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P419-43": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PETN0139705. Pan tapping screw BZ 4.8 x 9.5, pitch 1.59, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P359-33": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PET90014306302. Pan tapping screw B 3.9 x 9.5, pitch 1.34, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P340-29": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PETN0139575. Pan tapping screw B 3.5 x 9.5, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P368-25": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PETN0139575. Pan tapping screw B 3.5 x 9.5, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P369-12": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PETN0139575. Pan tapping screw B 3.5 x 9.5, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P369-17": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PETN0139532. Pan tapping screw B 2.9 x 9.5, pitch 1.06, PH1 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P383-32": {
+    "state": "Study",
+    "path": "cad/catalog/PanelScrews.step",
+    "note": "PETN0139567. Pan tapping screw BZ 3.5 x 6.5, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
   }
 }

@@ -232,10 +232,196 @@ def spring_shape(nominal,bore,outside,thickness,height,gapDegrees=None,waves=Non
     name='Wave washer' if waves else 'Split lock washer'
     return q,f'{name} M{nominal}, {bore:g} x {outside:g}, free H {height:g}',steel
 
+def rolled_ridge(s):
+    # Four ruled faces per turn. The bottom and top runouts finish flush
+    # with the core. No coincident root cylinders or swept boolean cuts.
+    p,l,r,R,c,y=(s[k] for k in ('pitch','length','minor','major','crest','lead'))
+    r/=2
+    R/=2
+    flat=s['pilot']/2
+    w=c/2+(R-r)/sqrt(3)
+    start=.46*p
+    slope=sqrt(2)-1
+    end=l-.42*p
+    turns=(end-start)/p
+    assert turns>3 and w<.36*p
+    def at(t):
+        a=start+t*p
+        def core(z):
+            if flat:return flat+(r-flat)*min(1,max(0,(z-1.25*p)/(y-1.25*p)))
+            return min(r,.025+z*slope)
+        def pt(rad,z):
+            return v(rad*cos(t*2*pi),rad*sin(t*2*pi),z)
+        gain=min(1,(a-start)/(y-start),(end-a)/(.58*p))
+        reach=max(0,gain)*(R-r)
+        def tooth(dz):return pt(core(a+dz)+reach,a+dz)
+        def root(z):return pt(core(z),z)
+        return [root(a-w),tooth(-c/2),tooth(c/2),root(a+w),
+                root(a+p-w),pt(flat or .025,0),pt(r,l)]
+    faces=[]
+    caps=[[],[]]
+    def patch(u,b,pairs):
+        steps=ceil((b-u)*24-1.e-7)
+        params=np.linspace(u,b,steps+1).tolist()
+        curves=[]
+        for i,pts in enumerate(zip(*(at(t) for t in params))):
+            curve=Part.BSplineCurve()
+            curve.interpolate(Points=list(pts),Parameters=params)
+            curves.append(curve)
+        for i,j in pairs:
+            a,c2=curves[i],curves[j]
+            surface=Part.BSplineSurface()
+            surface.buildFromPolesMultsKnots([a.getPoles(),c2.getPoles()],[2,2],
+                a.getMultiplicities(),[0.,1.],a.getKnots(),False,False,1,a.Degree)
+            faces.append(surface.toShape())
+            if j in (5,6):caps[j-5].append(c2.toShape())
+    # Use matching independent interpolants on shared boundaries.
+    step=turns%1
+    divs=sorted({0.,.5,round(step,10),1.})
+    for n in range(ceil(turns)):
+        for left,right in zip(divs,divs[1:]):
+            u,b=n+left,n+right
+            if b>turns+1.e-8:continue
+            pairs=[(0,1),(1,2),(2,3),(3,4) if b<=turns-1+1.e-8 else (3,6)]
+            if b<=1:pairs.append((0,5))
+            patch(u,b,pairs)
+    for rim in caps:faces.append(Part.Face(Part.Wire(rim)))
+    skin=Part.makeCompound(faces)
+    skin.sewShape()
+    assert len(skin.Shells)==1 and skin.Shells[0].isClosed(),(len(faces),len(skin.Shells))
+    q=Part.makeSolid(skin.Shells[0])
+    if q.Volume<0:q.reverse()
+    assert q.isValid()
+    return q
+
+def tapping_head(s):
+    # Spherical crown and tangential shoulder roll. Bearing plane at z=length.
+    l,k,rf,od,depth,m=(s[a] for a in ('length','height','crown','head','gauge','mouth'))
+    R=od/2
+    fillet=R*.22
+    u=R-fillet
+    w=sqrt((rf-fillet)**2-u*u)
+    side=k-rf+w
+    ax=v(u,0,l+side)
+    center=(l+k-rf)*Z
+    n=(ax-center)/(rf-fillet)
+    a,b,c,d,e=Z*l,v(R,0,l),v(R,0,l+side),center+n*rf,Z*(l+k)
+    edges=[Part.makeLine(a,b),Part.makeLine(b,c),Part.Arc(c,ax+(n+X).normalize()*fillet,d).toShape(),
+           Part.Arc(d,center+(n+Z).normalize()*rf,e).toShape(),Part.makeLine(e,a)]
+    head=Part.Face(Part.Wire(edges)).revolve(v(),Z,360)
+    def cross(z,L,t):
+        pts=[]
+        for i in range(4):
+            for x,y in ((L,-t),(L,t),(1.55*t,t),(t,1.55*t)):
+                for j in range(i):x,y=-y,x
+                pts.append(v(x,y,z))
+        return Part.makePolygon(pts+[pts[0]])
+    # Depth is the nominal penetration of a gauge. Wing rake, root relief,
+    # slot width and drill bottom are estimates, not a PH driver specification.
+    rim=l+k-rf+sqrt(rf*rf-(m/2)**2)
+    base=l+k-depth
+    tool=Part.makeLoft([cross(z,m/2+(z-rim)*.62,m*.105+(z-rim)*.05)
+                        for z in (base,l+k+.12)],True,True)
+    q=head.cut(tool).cut(Part.makeCone(m*.151,0,m*.086,Z*base,-Z))
+    assert q.isValid() and len(q.Solids)==1
+    return q
+
+def check_tapping(q,s):
+    bb=q.optimalBoundingBox(False)
+    p,l,r,R,y=(s[k] for k in ('pitch','length','minor','major','lead'))
+    start=.46*p
+    zero=v(bb.Center.x,bb.YMax,bb.Center.z)
+    assert q.isInside(zero-Y*(l+.1),.00001,False)
+    assert not q.isInside(zero-Y*(l+s['height']-.4*s['gauge']),.00001,False)
+    if s['pilot']:
+        test=zero-Y*.04
+        assert q.isInside(test+X*(s['pilot']/2-.02),.00001,False)
+        assert not q.isInside(test+X*(s['pilot']/2+.02),.00001,False)
+    else:assert not q.isInside(zero-Y*.1+X*.10,.00001,False)
+    count=0
+    for step in range(1,128):
+        a=start+p*step/8
+        if not y+.05*p<=a<=l-1.05*p:continue
+        angle=pi*step/4
+        normal=X*cos(angle)+Z*sin(angle)
+        crest=zero-Y*a+normal*((r+R)/4)
+        assert q.isInside(crest,.00001,False),(s,a,'ridge')
+        assert not q.isInside(crest+.5*p*Y,.00001,False),(s,a,'valley')
+        # Check the root toward the head. The previous valley may still
+        # bridge the tapered lead even when the crest is already full.
+        if step%8==0:
+            for z,diam in ((a,R),(a+.5*p,r)):
+                pt=zero-Y*z+normal*(diam/2)
+                assert q.isInside(pt-.012*normal,.00001,False),(s,a,z,diam)
+                assert not q.isInside(pt+.012*normal,.00001,False)
+        count+=1
+    assert count>=8
+    return count
+
+def tapping_shape(s):
+    shank=rolled_ridge(s)
+    head=tapping_head(s)
+    q=head.fuse(shank)
+    q.rotate(v(),X,90)
+    assert q.isValid() and len(q.Solids)==1
+    q.check(True)
+    check_tapping(q,s)
+    name='Pan tapping screw {form} {nominal:g} x {length:g}, pitch {pitch:g}, PH{drive}'.format(**s)
+    return q,name,steel
+
+def e_clip_shape(s):
+    # Opening toward -Y. Three groove contacts and two relieved quadrants.
+    d,a,od,h=(s[k] for k in ('groove','throat','outside','thickness'))
+    r=d/2
+    R=od/2
+    reach=R*.86
+    def pt(rad,angle):
+        return v(rad*cos(angle*pi/180),rad*sin(angle*pi/180),0)
+    # Make the two jaws tangent to parallel datum planes at +/- a/2.
+    # An arc tangent to the groove circle and a flared straight entry.
+    b=.075*r
+    x=a/2+b
+    y=-sqrt((r+b)**2-x*x)
+    center=v(x,y,0)
+    jaw=center*r/(r+b)
+    flare=21
+    edge=center+pt(b,180+flare)
+    direction=pt(1,270+flare)
+    u=edge.dot(direction)
+    tip=edge+direction*(sqrt(R*R-edge.dot(edge)+u*u)-u)
+    p=[tip,edge,jaw,pt(r,6),pt(reach,9),pt(reach,73),pt(r,68)]
+    mid=[None,center-X*b,pt(r,-6),None,pt(reach,43),None]
+    edges=[]
+    mirror=lambda t:v(-t.x,t.y,0)
+    for sign in (1,-1):
+        pts=[x if sign==1 else mirror(x) for x in p]
+        for j,(u,w) in enumerate(zip(pts,pts[1:])):
+            if sign<0:u,w=w,u
+            via=mid[j]
+            if via is None:edges.append(Part.makeLine(u,w))
+            else:edges.append(Part.Arc(u,via if sign>0 else mirror(via),w).toShape())
+    edges.append(Part.Arc(p[-1],Y*r,mirror(p[-1])).toShape())
+    edges.append(Part.Arc(tip,Y*R,mirror(tip)).toShape())
+    q=Part.Face(Part.Wire(Part.sortEdges(edges)[0])).extrude(h*Z)
+    for radius,positions in ((.047*R,[tip]),(.043*R,p[3:])):
+        corners=[e for e in q.Edges if e.BoundBox.ZLength>h-.001 and
+                 any((e.CenterOfMass-h/2*Z-x).Length<.00001 for j in positions for x in (j,mirror(j)))]
+        assert len(corners)==2*len(positions)
+        q=q.makeFillet(radius,corners)
+    q.check(True)
+    assert not q.common(cyl(0,0,-1,r,h+2)).Solids
+    for side in (-1,1):
+        probe=v(side*a/2,y,h/2)
+        assert q.isInside(probe+side*X*.005,.00001,False)
+        assert not q.isInside(probe-side*X*.005,.00001,False)
+    return q,f'E clip for {d:g} groove, throat {a:g}, thickness {h:g}','#81888a'
+
 def shape(item):
     spec=item['dimensions']
     title=item['group']
     if title in ('SplitRings','WaveRings'):return spring_shape(**spec)
+    if title=='Retainers':return e_clip_shape(spec)
+    if title=='PanelScrews':return tapping_shape(spec)
     if title=='SocketHeads':return socket_shape(**spec)
     if title=='Pins':return pin_shape(**spec)
     if title=='ShaftSeals':return shaft_seal(**spec)
@@ -268,8 +454,15 @@ def shape(item):
 def layout(items):
     # Shelf packing with an explicit gap. Identical nominal parts remain separate.
     packed=[]
+    cache={}
     for key,item in items:
-        q,name,color=shape(item)
+        if item['group']=='PanelScrews':
+            signature=json.dumps(item['dimensions'])
+            if signature not in cache:cache[signature]=shape(item)
+            q,name,color=cache[signature]
+            q=q.copy()
+            print(key,name,flush=True)
+        else:q,name,color=shape(item)
         assert len(q.Solids)==1 and q.isValid() and q.Volume>0,key
         b=q.optimalBoundingBox(False)
         packed.append((key,item,q,name,color,b))
@@ -312,6 +505,8 @@ def build(title,items):
         if title=='HexNuts':
             spec=result[key]['dimensions']
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
+        if title=='PanelScrews':
+            result[key]['leadSamples']=check_tapping(b,result[key]['dimensions'])
         result[key]['exchange']=[dv,dc]
         return False
     export_checked(here/(title+'.step'),doc.Objects,compare)

@@ -12,6 +12,16 @@ trays=json.loads(lines[0].removeprefix('const petTrays=')[:-1])
 meta,data=[json.loads(l.split('push(...')[1][:-2]) for l in lines[1:]]
 assert len(meta)==len(data)==len(expected)==len({r['number'] for r in meta})
 index=(here/'index.md').read_text(encoding='utf8')
+clip_test=read(here/'clip-check.json')
+clips=clip_test['grooves'].copy()
+assert set(clip_test['headlampAlternatives'])=={k for k,t in expected.items() if t['dimensions'].get('groove')==8}
+seat=expected['PET90011600701']['dimensions']
+assert set(clip_test['headlamp'])=={'L05L','L05R','L06L','L06R'}
+for pin,t in clip_test['headlamp'].items():
+    assert t['bush']==('L09' if '05' in pin else 'L08')+pin[-1]
+    assert t['pinOD']==7.9 and t['bushBore']==8 and t['overhang']==(1.5 if '05' in pin else 1.)
+    assert isclose(t['shaftShortfall'],seat['shaftMin']-t['pinOD'])
+    assert isclose(t['landShortfallBeforeWasher'],seat['grooveWidth']+seat['endLand']-t['overhang'])
 members={}
 occurrences=set()
 for title in trays:
@@ -49,6 +59,29 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='Retainers':
+        c=clips.pop(k)
+        height=r['hi'][1]-r['lo'][1]
+        extent=[d['outside'],height,d['thickness']]
+        assert .86*d['outside']<height<.94*d['outside']
+        assert d['throat']<d['groove']<d['shaftMin']<d['shaftMax']<d['outside']
+        assert isclose(c['axialPlay'],d['grooveWidth']-d['thickness'])
+        assert isclose(c['entryInterference'],d['groove']-d['throat'])
+        assert isclose(c['massGrams'],r['volume']*.00785,abs_tol=.000001)
+        assert isclose(c['massGrams'],d['referenceGrams'],rel_tol=.03)
+    elif o['tray']=='PanelScrews':
+        # Intersect the nearest diagonal of the tapered cross with the sphere.
+        # The recess removes the pole so the actual height is smaller than k.
+        rf,m,p,l,y=d['crown'],d['mouth'],d['pitch'],d['length'],d['lead']
+        assert (d['form']=='BZ')==(0<d['pilot']<d['minor'])
+        assert d['minor']<d['major']<d['head'] and d['gauge']<d['height']
+        sag=0
+        for _ in range(6):
+            t=.105*m+.05*(rf-sqrt(rf*rf-(m/2)**2)-sag)
+            sag=rf-sqrt(rf*rf-(2.55*t)**2/2)
+        extent=[d['head'],l+d['height']-sag,d['head']]
+        assert r['leadSamples']==sum(y+.05*p<=.46*p+p*i/8<=l-1.05*p for i in range(1,128))
+        assert r['leadSamples']>=8
     elif o['tray']=='HexNuts':
         f=d['flats']
         extent=[2*f/sqrt(3),f,d['height']]
@@ -96,5 +129,5 @@ for k,pairs in fixture['trials'].items():
     overlap=pi*(60**2-d['bore']**2)*d['height']/4
     assert all(abs(pairs[key]-overlap)<.001 for key in ('GACrank','GAOffsetCrank'))
     assert pairs['GAMain1']==pairs['GAFlywheel']==0
-assert not members and occurrences=={rid for rid,item in progress.items() if item['path'].startswith('cad/catalog/')}
+assert not clips and not members and occurrences=={rid for rid,item in progress.items() if item['path'].startswith('cad/catalog/')}
 print(f'Catalog checked {len(meta)} distinct solids, {len(occurrences)} PET positions and {len(trays)} review groups.')

@@ -182,8 +182,47 @@ def spring(r):
     if m[2]:od=int(m[2])
     return dict(nominal=d,bore=bore,outside=od,thickness=t,height=h,waves=3)
 
+# July 1970 DIN 7970, pitch, major, root, pilot, crest, B and BZ leads.
+# Head dimensions in the order dk, k, rf, H-recess number, m and gauge depth.
+tapping_data={
+    2.9:(1.06,2.90,2.18,2.0,.10,2.6,2.1, 5.6,2.20,4.4,1,3.0,1.575),
+    3.5:(1.27,3.53,2.64,2.4,.10,3.2,2.5, 6.9,2.60,5.4,2,4.2,1.715),
+    3.9:(1.34,3.91,2.92,2.7,.10,3.5,2.7, 7.5,2.80,5.8,2,4.4,1.945),
+    4.2:(1.41,4.22,3.10,2.9,.10,3.7,2.8, 8.2,3.05,6.2,2,4.6,2.130),
+    4.8:(1.59,4.80,3.58,3.3,.15,4.3,3.2, 9.5,3.55,7.2,2,5.0,2.565),
+    5.5:(1.81,5.46,4.17,3.9,.15,5.0,3.6,10.8,3.95,8.2,3,6.5,2.820)}
+# Other head series, ambiguous B/BZ assignments and unspecified points stay open.
+pan_taps="""90014300702 90007350701 N0139575 N0139754 90014302902 90014307302
+90014306302 90014307002 N0139593 90014301601 N0139532 90014305101
+90014305802 N0139567 90014304602 90014304601 N0139481 N0139681 N0139705
+90014301602 90014303302"""
+def tapping(r):
+    assert r['name']=='Oval-head sheetmetal screw' or compact(r)=='90014305802',r
+    m=re.fullmatch(r'(BZ?) (\d,\d) X (\d+(?:,\d)?)(?: F .*)?',r['detail'])
+    assert m,r
+    d,l=(float(a.replace(',','.')) for a in m.groups()[1:])
+    p,major,minor,pilot,c,y1,y2,head,k,rf,ph,width,depth=tapping_data[d]
+    pointed=m[1]=='B'
+    return dict(nominal=d,length=l,form=m[1],pitch=p,major=major,minor=minor,
+                pilot=0 if pointed else pilot,crest=c,lead=y1 if pointed else y2,
+                head=head,height=k,crown=rf,drive=ph,mouth=width,gauge=depth)
+
+clip_numbers='N0124321 90011600302 90011600309 N0124351 90011600701 N0124391 N0124392'
+def e_clip(r):
+    assert r['name']=='Lock washer'
+    d=float(r['detail'].replace(',','.'))
+    a,od,h,width,end,small,large,weight={
+        2.3:(1.94,6.30,.60,.64,1.,3,4,.069),
+        4.0:(3.34,9.30,.70,.74,1.2,5,7,.158),
+        5.0:(4.11,11.30,.70,.74,1.2,6,8,.236),
+        8.0:(6.52,16.30,1.,1.05,1.8,9,12,.660)}[d]
+    return dict(groove=d,throat=a,outside=od,thickness=h,grooveWidth=width,
+                endLand=end,shaftMin=small,shaftMax=large,referenceGrams=weight)
+
 def register():
-    return {**family('SplitRings',split_numbers,spring),**family('WaveRings',wave_numbers,spring),
+    return {**family('Retainers',clip_numbers,e_clip),
+            **family('PanelScrews',pan_taps,tapping),
+            **family('SplitRings',split_numbers,spring),**family('WaveRings',wave_numbers,spring),
             **family('HexNuts',nut_numbers,nut),**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),
             **family('SocketHeads',sockets,socket),**family('Pins',pins,pin),
             **family('EndFloat',shim_numbers,flyshim),**family('ShaftSeals','021105247A 029105245B',crankseal),

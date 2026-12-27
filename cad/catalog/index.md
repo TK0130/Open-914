@@ -2,6 +2,52 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Radial retaining clips
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petretainers) · [STEP](Retainers.step) · [FreeCAD](Retainers.FCStd) · [Dimensions and exchange checks](Retainers.json)
+
+Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 116 007 01 | E clip for 8 groove, throat 6.52, thickness 1 | [P445-35](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=445) |
+| N 012 439 1 | E clip for 8 groove, throat 6.52, thickness 1 | [P445-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=445) |
+| N 012 439 2 | E clip for 8 groove, throat 6.52, thickness 1 | [P445-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=445) |
+| N 012 435 1 | E clip for 5 groove, throat 4.11, thickness 0.7 | [P274-06](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=274) |
+| 900 116 003 02 | E clip for 4 groove, throat 3.34, thickness 0.7 | [P167-56](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=167) |
+| 900 116 003 09 | E clip for 4 groove, throat 3.34, thickness 0.7 | [P167-58](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=167) |
+| N 012 432 1 | E clip for 2.3 groove, throat 1.94, thickness 0.6 | [P181-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=181) |
+
+## Panel tapping screws
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petpanelscrews) · [STEP](PanelScrews.step) · [FreeCAD](PanelScrews.FCStd) · [Dimensions and exchange checks](PanelScrews.json)
+
+B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| N 013 948 1 | Pan tapping screw B 5.5 x 25, pitch 1.81, PH3 | [P387-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=387) |
+| N 013 975 4 | Pan tapping screw B 4.8 x 19, pitch 1.59, PH2 | [P344-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=344) |
+| 900 143 073 02 | Pan tapping screw BZ 4.2 x 19, pitch 1.41, PH2 | [P356-53](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=356) |
+| 900 143 046 01 | Pan tapping screw B 4.8 x 16, pitch 1.59, PH2 | [P387-08](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=387) |
+| 900 143 046 02 | Pan tapping screw B 4.8 x 16, pitch 1.59, PH2 | [P387-06](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=387) |
+| 900 143 029 02 | Pan tapping screw BZ 4.2 x 16, pitch 1.41, PH2 | [P356-25](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=356) |
+| 900 143 016 01 | Pan tapping screw B 3.5 x 16, pitch 1.27, PH2 | [P364-61](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=364) · [P451-28](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=451) |
+| 900 143 016 02 | Pan tapping screw B 3.5 x 16, pitch 1.27, PH2 | [P451-26](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=451) |
+| N 013 959 3 | Pan tapping screw B 3.5 x 16, pitch 1.27, PH2 | [P364-59](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=364) |
+| N 013 968 1 | Pan tapping screw B 4.8 x 13, pitch 1.59, PH2 | [P405-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=405) |
+| 900 073 507 01 | Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 | [P261-22](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=261) · [P359-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=359) · [P399-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=399) · [P446-11](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=446) |
+| 900 143 007 02 | Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 | [P261-20](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=261) · [P359-38](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=359) · [P399-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=399) · [P446-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=446) |
+| 900 143 070 02 | Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 | [P359-55](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=359) |
+| 900 143 033 02 | Pan tapping screw B 3.5 x 13, pitch 1.27, PH2 | [P460-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=460) |
+| 900 143 051 01 | Pan tapping screw B 2.9 x 13, pitch 1.06, PH1 | [P369-21](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=369) |
+| 900 143 058 02 | Pan tapping screw BZ 4.8 x 9.5, pitch 1.59, PH2 | [P381-10](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=381) · [P381-21](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=381) |
+| N 013 970 5 | Pan tapping screw BZ 4.8 x 9.5, pitch 1.59, PH2 | [P419-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=419) |
+| 900 143 063 02 | Pan tapping screw B 3.9 x 9.5, pitch 1.34, PH2 | [P359-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=359) |
+| N 013 957 5 | Pan tapping screw B 3.5 x 9.5, pitch 1.27, PH2 | [P340-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=340) · [P368-25](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=368) · [P369-12](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=369) |
+| N 013 953 2 | Pan tapping screw B 2.9 x 9.5, pitch 1.06, PH1 | [P369-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=369) |
+| N 013 956 7 | Pan tapping screw BZ 3.5 x 6.5, pitch 1.27, PH2 | [P383-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=383) |
+
 ## Socket head screws
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petsocketheads) · [STEP](SocketHeads.step) · [FreeCAD](SocketHeads.FCStd) · [Dimensions and exchange checks](SocketHeads.json)

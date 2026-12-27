@@ -1,0 +1,894 @@
+{
+  "PETN0139481": {
+    "number": "N 013 948 1",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 5.5,
+      "length": 25.0,
+      "form": "B",
+      "pitch": 1.81,
+      "major": 5.46,
+      "minor": 4.17,
+      "pilot": 0,
+      "crest": 0.15,
+      "lead": 5.0,
+      "head": 10.8,
+      "height": 3.95,
+      "crown": 8.2,
+      "drive": 3,
+      "mouth": 6.5,
+      "gauge": 2.82
+    },
+    "rows": [
+      "P387-48"
+    ],
+    "name": "Pan tapping screw B 5.5 x 25, pitch 1.81, PH3",
+    "color": "#a3a8a9",
+    "volume": 590.3294448757225,
+    "lo": [
+      2.804313271330991e-16,
+      -28.849152110925935,
+      -5.400000100000001
+    ],
+    "hi": [
+      10.800000200000001,
+      0.0,
+      5.400000100000001
+    ],
+    "leadSamples": 80,
+    "exchange": [
+      4.402296190164634e-05,
+      5.136458281517759e-07
+    ]
+  },
+  "PETN0139754": {
+    "number": "N 013 975 4",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.8,
+      "length": 19.0,
+      "form": "B",
+      "pitch": 1.59,
+      "major": 4.8,
+      "minor": 3.58,
+      "pilot": 0,
+      "crest": 0.15,
+      "lead": 4.3,
+      "head": 9.5,
+      "height": 3.55,
+      "crown": 7.2,
+      "drive": 2,
+      "mouth": 5.0,
+      "gauge": 2.565
+    },
+    "rows": [
+      "P344-37"
+    ],
+    "name": "Pan tapping screw B 4.8 x 19, pitch 1.59, PH2",
+    "color": "#a3a8a9",
+    "volume": 372.98892454399305,
+    "lo": [
+      16.8000002,
+      -22.482860247409487,
+      -4.7500001
+    ],
+    "hi": [
+      26.300000400000002,
+      0.0,
+      4.7500001
+    ],
+    "leadSamples": 65,
+    "exchange": [
+      5.552515392537316e-05,
+      6.199614794721269e-07
+    ]
+  },
+  "PET90014307302": {
+    "number": "900 143 073 02",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.2,
+      "length": 19.0,
+      "form": "BZ",
+      "pitch": 1.41,
+      "major": 4.22,
+      "minor": 3.1,
+      "pilot": 2.9,
+      "crest": 0.1,
+      "lead": 2.8,
+      "head": 8.2,
+      "height": 3.05,
+      "crown": 6.2,
+      "drive": 2,
+      "mouth": 4.6,
+      "gauge": 2.13
+    },
+    "rows": [
+      "P356-53"
+    ],
+    "name": "Pan tapping screw BZ 4.2 x 19, pitch 1.41, PH2",
+    "color": "#a3a8a9",
+    "volume": 280.7269426735753,
+    "lo": [
+      32.3000004,
+      -21.98362243219353,
+      -4.1000001
+    ],
+    "hi": [
+      40.50000060000001,
+      0.0,
+      4.1000001
+    ],
+    "leadSamples": 83,
+    "exchange": [
+      0.0001033513737525027,
+      2.0355717216949984e-06
+    ]
+  },
+  "PET90014304601": {
+    "number": "900 143 046 01",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.8,
+      "length": 16.0,
+      "form": "B",
+      "pitch": 1.59,
+      "major": 4.8,
+      "minor": 3.58,
+      "pilot": 0,
+      "crest": 0.15,
+      "lead": 4.3,
+      "head": 9.5,
+      "height": 3.55,
+      "crown": 7.2,
+      "drive": 2,
+      "mouth": 5.0,
+      "gauge": 2.565
+    },
+    "rows": [
+      "P387-08"
+    ],
+    "name": "Pan tapping screw B 4.8 x 16, pitch 1.59, PH2",
+    "color": "#a3a8a9",
+    "volume": 335.44338008311047,
+    "lo": [
+      46.5000006,
+      -19.482860247409487,
+      -4.7500001
+    ],
+    "hi": [
+      56.0000008,
+      0.0,
+      4.7500001
+    ],
+    "leadSamples": 50,
+    "exchange": [
+      4.52339399430457e-05,
+      4.6781836550156745e-07
+    ]
+  },
+  "PET90014304602": {
+    "number": "900 143 046 02",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.8,
+      "length": 16.0,
+      "form": "B",
+      "pitch": 1.59,
+      "major": 4.8,
+      "minor": 3.58,
+      "pilot": 0,
+      "crest": 0.15,
+      "lead": 4.3,
+      "head": 9.5,
+      "height": 3.55,
+      "crown": 7.2,
+      "drive": 2,
+      "mouth": 5.0,
+      "gauge": 2.565
+    },
+    "rows": [
+      "P387-06"
+    ],
+    "name": "Pan tapping screw B 4.8 x 16, pitch 1.59, PH2",
+    "color": "#a3a8a9",
+    "volume": 335.4433800831106,
+    "lo": [
+      62.0000008,
+      -19.482860247409487,
+      -4.7500001
+    ],
+    "hi": [
+      71.500001,
+      0.0,
+      4.7500001
+    ],
+    "leadSamples": 50,
+    "exchange": [
+      4.523393999988912e-05,
+      4.6781836014414505e-07
+    ]
+  },
+  "PET90014302902": {
+    "number": "900 143 029 02",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.2,
+      "length": 16.0,
+      "form": "BZ",
+      "pitch": 1.41,
+      "major": 4.22,
+      "minor": 3.1,
+      "pilot": 2.9,
+      "crest": 0.1,
+      "lead": 2.8,
+      "head": 8.2,
+      "height": 3.05,
+      "crown": 6.2,
+      "drive": 2,
+      "mouth": 4.6,
+      "gauge": 2.13
+    },
+    "rows": [
+      "P356-25"
+    ],
+    "name": "Pan tapping screw BZ 4.2 x 16, pitch 1.41, PH2",
+    "color": "#a3a8a9",
+    "volume": 252.47700126149954,
+    "lo": [
+      77.50000100000001,
+      -18.98362243219353,
+      -4.1000001
+    ],
+    "hi": [
+      85.70000119999999,
+      0.0,
+      4.1000001
+    ],
+    "leadSamples": 66,
+    "exchange": [
+      9.569943566134498e-05,
+      1.6882495595735259e-06
+    ]
+  },
+  "PET90014301601": {
+    "number": "900 143 016 01",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 3.5,
+      "length": 16.0,
+      "form": "B",
+      "pitch": 1.27,
+      "major": 3.53,
+      "minor": 2.64,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 3.2,
+      "head": 6.9,
+      "height": 2.6,
+      "crown": 5.4,
+      "drive": 2,
+      "mouth": 4.2,
+      "gauge": 1.715
+    },
+    "rows": [
+      "P364-61",
+      "P451-28"
+    ],
+    "name": "Pan tapping screw B 3.5 x 16, pitch 1.27, PH2",
+    "color": "#a3a8a9",
+    "volume": 157.297940204036,
+    "lo": [
+      91.7000012,
+      -18.53618213368936,
+      -3.4500001
+    ],
+    "hi": [
+      98.6000014,
+      0.0,
+      3.4500001
+    ],
+    "leadSamples": 72,
+    "exchange": [
+      5.045849368912059e-05,
+      1.2261894269812383e-06
+    ]
+  },
+  "PET90014301602": {
+    "number": "900 143 016 02",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 3.5,
+      "length": 16.0,
+      "form": "B",
+      "pitch": 1.27,
+      "major": 3.53,
+      "minor": 2.64,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 3.2,
+      "head": 6.9,
+      "height": 2.6,
+      "crown": 5.4,
+      "drive": 2,
+      "mouth": 4.2,
+      "gauge": 1.715
+    },
+    "rows": [
+      "P451-26"
+    ],
+    "name": "Pan tapping screw B 3.5 x 16, pitch 1.27, PH2",
+    "color": "#a3a8a9",
+    "volume": 157.29794020403585,
+    "lo": [
+      -1.6365788271696354e-16,
+      -53.385334244615294,
+      -3.4500001
+    ],
+    "hi": [
+      6.9000002,
+      -34.849152110925935,
+      3.4500001
+    ],
+    "leadSamples": 72,
+    "exchange": [
+      5.045849368912059e-05,
+      1.2261834704280178e-06
+    ]
+  },
+  "PETN0139593": {
+    "number": "N 013 959 3",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 3.5,
+      "length": 16.0,
+      "form": "B",
+      "pitch": 1.27,
+      "major": 3.53,
+      "minor": 2.64,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 3.2,
+      "head": 6.9,
+      "height": 2.6,
+      "crown": 5.4,
+      "drive": 2,
+      "mouth": 4.2,
+      "gauge": 1.715
+    },
+    "rows": [
+      "P364-59"
+    ],
+    "name": "Pan tapping screw B 3.5 x 16, pitch 1.27, PH2",
+    "color": "#a3a8a9",
+    "volume": 157.29794020403594,
+    "lo": [
+      12.900000200000003,
+      -53.385334244615294,
+      -3.4500001
+    ],
+    "hi": [
+      19.800000400000002,
+      -34.849152110925935,
+      3.4500001
+    ],
+    "leadSamples": 72,
+    "exchange": [
+      5.0458493859650844e-05,
+      1.2261834562285457e-06
+    ]
+  },
+  "PETN0139681": {
+    "number": "N 013 968 1",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.8,
+      "length": 13.0,
+      "form": "B",
+      "pitch": 1.59,
+      "major": 4.8,
+      "minor": 3.58,
+      "pilot": 0,
+      "crest": 0.15,
+      "lead": 4.3,
+      "head": 9.5,
+      "height": 3.55,
+      "crown": 7.2,
+      "drive": 2,
+      "mouth": 5.0,
+      "gauge": 2.565
+    },
+    "rows": [
+      "P405-16"
+    ],
+    "name": "Pan tapping screw B 4.8 x 13, pitch 1.59, PH2",
+    "color": "#a3a8a9",
+    "volume": 297.8965185773822,
+    "lo": [
+      25.800000400000002,
+      -51.33201235833542,
+      -4.7500001
+    ],
+    "hi": [
+      35.300000600000004,
+      -34.849152110925935,
+      4.7500001
+    ],
+    "leadSamples": 35,
+    "exchange": [
+      3.66830837492671e-05,
+      3.4430991273624156e-07
+    ]
+  },
+  "PET90007350701": {
+    "number": "900 073 507 01",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.2,
+      "length": 13.0,
+      "form": "B",
+      "pitch": 1.41,
+      "major": 4.22,
+      "minor": 3.1,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 3.7,
+      "head": 8.2,
+      "height": 3.05,
+      "crown": 6.2,
+      "drive": 2,
+      "mouth": 4.6,
+      "gauge": 2.13
+    },
+    "rows": [
+      "P261-22",
+      "P359-40",
+      "P399-41",
+      "P446-11"
+    ],
+    "name": "Pan tapping screw B 4.2 x 13, pitch 1.41, PH2",
+    "color": "#a3a8a9",
+    "volume": 206.51711949204858,
+    "lo": [
+      41.300000600000004,
+      -50.83277454311946,
+      -4.1000001
+    ],
+    "hi": [
+      49.50000080000001,
+      -34.849152110925935,
+      4.1000001
+    ],
+    "leadSamples": 44,
+    "exchange": [
+      7.70275227921502e-05,
+      1.0907598101189079e-06
+    ]
+  },
+  "PET90014300702": {
+    "number": "900 143 007 02",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.2,
+      "length": 13.0,
+      "form": "B",
+      "pitch": 1.41,
+      "major": 4.22,
+      "minor": 3.1,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 3.7,
+      "head": 8.2,
+      "height": 3.05,
+      "crown": 6.2,
+      "drive": 2,
+      "mouth": 4.6,
+      "gauge": 2.13
+    },
+    "rows": [
+      "P261-20",
+      "P359-38",
+      "P399-39",
+      "P446-09"
+    ],
+    "name": "Pan tapping screw B 4.2 x 13, pitch 1.41, PH2",
+    "color": "#a3a8a9",
+    "volume": 206.51711949204872,
+    "lo": [
+      55.5000008,
+      -50.83277454311946,
+      -4.1000001
+    ],
+    "hi": [
+      63.70000100000001,
+      -34.849152110925935,
+      4.1000001
+    ],
+    "leadSamples": 44,
+    "exchange": [
+      7.702752267846336e-05,
+      1.0907598381526898e-06
+    ]
+  },
+  "PET90014307002": {
+    "number": "900 143 070 02",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.2,
+      "length": 13.0,
+      "form": "B",
+      "pitch": 1.41,
+      "major": 4.22,
+      "minor": 3.1,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 3.7,
+      "head": 8.2,
+      "height": 3.05,
+      "crown": 6.2,
+      "drive": 2,
+      "mouth": 4.6,
+      "gauge": 2.13
+    },
+    "rows": [
+      "P359-55"
+    ],
+    "name": "Pan tapping screw B 4.2 x 13, pitch 1.41, PH2",
+    "color": "#a3a8a9",
+    "volume": 206.51711949204872,
+    "lo": [
+      69.70000100000001,
+      -50.83277454311946,
+      -4.1000001
+    ],
+    "hi": [
+      77.90000119999999,
+      -34.849152110925935,
+      4.1000001
+    ],
+    "leadSamples": 44,
+    "exchange": [
+      7.702752259319823e-05,
+      1.0907598309848697e-06
+    ]
+  },
+  "PET90014303302": {
+    "number": "900 143 033 02",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 3.5,
+      "length": 13.0,
+      "form": "B",
+      "pitch": 1.27,
+      "major": 3.53,
+      "minor": 2.64,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 3.2,
+      "head": 6.9,
+      "height": 2.6,
+      "crown": 5.4,
+      "drive": 2,
+      "mouth": 4.2,
+      "gauge": 1.715
+    },
+    "rows": [
+      "P460-44"
+    ],
+    "name": "Pan tapping screw B 3.5 x 13, pitch 1.27, PH2",
+    "color": "#a3a8a9",
+    "volume": 137.36460907202112,
+    "lo": [
+      83.9000012,
+      -50.385334244615294,
+      -3.4500001
+    ],
+    "hi": [
+      90.8000014,
+      -34.849152110925935,
+      3.4500001
+    ],
+    "leadSamples": 53,
+    "exchange": [
+      3.996248346993525e-05,
+      8.842529049068708e-07
+    ]
+  },
+  "PET90014305101": {
+    "number": "900 143 051 01",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 2.9,
+      "length": 13.0,
+      "form": "B",
+      "pitch": 1.06,
+      "major": 2.9,
+      "minor": 2.18,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 2.6,
+      "head": 5.6,
+      "height": 2.2,
+      "crown": 4.4,
+      "drive": 1,
+      "mouth": 3.0,
+      "gauge": 1.575
+    },
+    "rows": [
+      "P369-21"
+    ],
+    "name": "Pan tapping screw B 2.9 x 13, pitch 1.06, PH1",
+    "color": "#a3a8a9",
+    "volume": 89.10480068469091,
+    "lo": [
+      96.80000140000003,
+      -50.00966111415634,
+      -2.8000000999999997
+    ],
+    "hi": [
+      102.40000160000001,
+      -34.849152110925935,
+      2.8000000999999997
+    ],
+    "leadSamples": 70,
+    "exchange": [
+      3.710966325343179e-07,
+      3.185081647958746e-08
+    ]
+  },
+  "PET90014305802": {
+    "number": "900 143 058 02",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.8,
+      "length": 9.5,
+      "form": "BZ",
+      "pitch": 1.59,
+      "major": 4.8,
+      "minor": 3.58,
+      "pilot": 3.3,
+      "crest": 0.15,
+      "lead": 3.2,
+      "head": 9.5,
+      "height": 3.55,
+      "crown": 7.2,
+      "drive": 2,
+      "mouth": 5.0,
+      "gauge": 2.565
+    },
+    "rows": [
+      "P381-10",
+      "P381-21"
+    ],
+    "name": "Pan tapping screw BZ 4.8 x 9.5, pitch 1.59, PH2",
+    "color": "#a3a8a9",
+    "volume": 280.9747318866038,
+    "lo": [
+      2.804313271330991e-16,
+      -72.36819449202477,
+      -4.7500001
+    ],
+    "hi": [
+      9.5000002,
+      -59.385334244615294,
+      4.7500001
+    ],
+    "leadSamples": 23,
+    "exchange": [
+      2.7468674318242847e-05,
+      2.814214460491351e-07
+    ]
+  },
+  "PETN0139705": {
+    "number": "N 013 970 5",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 4.8,
+      "length": 9.5,
+      "form": "BZ",
+      "pitch": 1.59,
+      "major": 4.8,
+      "minor": 3.58,
+      "pilot": 3.3,
+      "crest": 0.15,
+      "lead": 3.2,
+      "head": 9.5,
+      "height": 3.55,
+      "crown": 7.2,
+      "drive": 2,
+      "mouth": 5.0,
+      "gauge": 2.565
+    },
+    "rows": [
+      "P419-43"
+    ],
+    "name": "Pan tapping screw BZ 4.8 x 9.5, pitch 1.59, PH2",
+    "color": "#a3a8a9",
+    "volume": 280.97473188660393,
+    "lo": [
+      15.5000002,
+      -72.36819449202477,
+      -4.7500001
+    ],
+    "hi": [
+      25.0000004,
+      -59.385334244615294,
+      4.7500001
+    ],
+    "leadSamples": 23,
+    "exchange": [
+      2.7468674375086266e-05,
+      2.814214460875856e-07
+    ]
+  },
+  "PET90014306302": {
+    "number": "900 143 063 02",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 3.9,
+      "length": 9.5,
+      "form": "B",
+      "pitch": 1.34,
+      "major": 3.91,
+      "minor": 2.92,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 3.5,
+      "head": 7.5,
+      "height": 2.8,
+      "crown": 5.8,
+      "drive": 2,
+      "mouth": 4.4,
+      "gauge": 1.945
+    },
+    "rows": [
+      "P359-33"
+    ],
+    "name": "Pan tapping screw B 3.9 x 9.5, pitch 1.34, PH2",
+    "color": "#a3a8a9",
+    "volume": 141.07171082020653,
+    "lo": [
+      31.000000399999998,
+      -71.62028023626551,
+      -3.7500001
+    ],
+    "hi": [
+      38.5000006,
+      -59.385334244615294,
+      3.7500001
+    ],
+    "leadSamples": 27,
+    "exchange": [
+      1.8660454315977404e-05,
+      2.9383996800741565e-07
+    ]
+  },
+  "PETN0139575": {
+    "number": "N 013 957 5",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 3.5,
+      "length": 9.5,
+      "form": "B",
+      "pitch": 1.27,
+      "major": 3.53,
+      "minor": 2.64,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 3.2,
+      "head": 6.9,
+      "height": 2.6,
+      "crown": 5.4,
+      "drive": 2,
+      "mouth": 4.2,
+      "gauge": 1.715
+    },
+    "rows": [
+      "P340-29",
+      "P368-25",
+      "P369-12"
+    ],
+    "name": "Pan tapping screw B 3.5 x 9.5, pitch 1.27, PH2",
+    "color": "#a3a8a9",
+    "volume": 114.1101165963137,
+    "lo": [
+      44.50000059999999,
+      -71.42151637830464,
+      -3.4500001
+    ],
+    "hi": [
+      51.4000008,
+      -59.385334244615294,
+      3.4500001
+    ],
+    "leadSamples": 31,
+    "exchange": [
+      3.0152473954103698e-05,
+      5.717753942263732e-07
+    ]
+  },
+  "PETN0139532": {
+    "number": "N 013 953 2",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 2.9,
+      "length": 9.5,
+      "form": "B",
+      "pitch": 1.06,
+      "major": 2.9,
+      "minor": 2.18,
+      "pilot": 0,
+      "crest": 0.1,
+      "lead": 2.6,
+      "head": 5.6,
+      "height": 2.2,
+      "crown": 4.4,
+      "drive": 1,
+      "mouth": 3.0,
+      "gauge": 1.575
+    },
+    "rows": [
+      "P369-17"
+    ],
+    "name": "Pan tapping screw B 2.9 x 9.5, pitch 1.06, PH1",
+    "color": "#a3a8a9",
+    "volume": 73.21294693938405,
+    "lo": [
+      57.4000008,
+      -71.0458432478457,
+      -2.8000000999999997
+    ],
+    "hi": [
+      63.000001,
+      -59.385334244615294,
+      2.8000000999999997
+    ],
+    "leadSamples": 43,
+    "exchange": [
+      6.465988633408415e-08,
+      2.790179199386774e-08
+    ]
+  },
+  "PETN0139567": {
+    "number": "N 013 956 7",
+    "group": "PanelScrews",
+    "dimensions": {
+      "nominal": 3.5,
+      "length": 6.5,
+      "form": "BZ",
+      "pitch": 1.27,
+      "major": 3.53,
+      "minor": 2.64,
+      "pilot": 2.4,
+      "crest": 0.1,
+      "lead": 2.5,
+      "head": 6.9,
+      "height": 2.6,
+      "crown": 5.4,
+      "drive": 2,
+      "mouth": 4.2,
+      "gauge": 1.715
+    },
+    "rows": [
+      "P383-32"
+    ],
+    "name": "Pan tapping screw BZ 3.5 x 6.5, pitch 1.27, PH2",
+    "color": "#a3a8a9",
+    "volume": 104.31047722933815,
+    "lo": [
+      69.000001,
+      -68.42151637830464,
+      -3.4500001
+    ],
+    "hi": [
+      75.90000119999999,
+      -59.385334244615294,
+      3.4500001
+    ],
+    "leadSamples": 16,
+    "exchange": [
+      2.2632068720440657e-05,
+      4.372624002560193e-07
+    ]
+  }
+}

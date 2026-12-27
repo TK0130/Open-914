@@ -1,0 +1,103 @@
+{
+  "PET99970417350": {
+    "number": "999 704 173 50",
+    "group": "ServiceRubber",
+    "dimensions": {
+      "outside": 26,
+      "bore": 19.5,
+      "height": 8.5,
+      "edge": 0.42
+    },
+    "rows": [
+      "P135-40"
+    ],
+    "name": "Oil passage seal 26 x 19.5 x 8.5",
+    "color": "#966343",
+    "volume": 1963.570415520287,
+    "lo": [
+      -1e-07,
+      -26.0,
+      -4.25
+    ],
+    "hi": [
+      26.0000001,
+      0.0,
+      4.25
+    ],
+    "gauges": [
+      19.5,
+      26.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET00004312900": {
+    "number": "000 043 129 00",
+    "group": "ServiceRubber",
+    "dimensions": {
+      "length": 25,
+      "width": 20,
+      "height": 2,
+      "bore": 6.4
+    },
+    "rows": [
+      "P442-20"
+    ],
+    "name": "Headlamp washer pump pad 25 x 20 x 2",
+    "color": "#41494d",
+    "volume": 935.6601824544808,
+    "lo": [
+      32.0,
+      -20.0,
+      -1.0
+    ],
+    "hi": [
+      57.0,
+      0.0,
+      1.0
+    ],
+    "gauges": [
+      6.4
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET99902510650": {
+    "number": "999 025 106 50",
+    "group": "ServiceRubber",
+    "dimensions": {
+      "outside": 10,
+      "bore": 3.8,
+      "height": 4,
+      "edge": 0.12
+    },
+    "rows": [
+      "P459-38"
+    ],
+    "name": "Radio rubber washer 10 x 3.8 x 4",
+    "color": "#485056",
+    "volume": 268.5267167501922,
+    "lo": [
+      1.0000000028043132e-07,
+      -42.0,
+      -2.0
+    ],
+    "hi": [
+      10.0000002,
+      -32.0,
+      2.0
+    ],
+    "gauges": [
+      3.8,
+      10.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  }
+}

@@ -2,22 +2,22 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,431 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,426 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,085 open rows, 1,649 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,069 open rows, 1,633 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 230 | 292 |
+| [1 · Engine](#group-1) | 229 | 291 |
 | [2 · Fuel, exhaust & heat](#group-2) | 38 | 49 |
-| [3 · Clutch & transaxle](#group-3) | 155 | 177 |
+| [3 · Clutch & transaxle](#group-3) | 154 | 176 |
 | [4 · Front axle & steering](#group-4) | 78 | 80 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
 | [6 · Wheels & brakes](#group-6) | 96 | 109 |
 | [7 · Controls & pedals](#group-7) | 81 | 97 |
-| [8 · Body, trim & ventilation](#group-8) | 375 | 433 |
-| [9 · Electrical & accessories](#group-9) | 350 | 380 |
+| [8 · Body, trim & ventilation](#group-8) | 374 | 421 |
+| [9 · Electrical & accessories](#group-9) | 348 | 378 |
 
 ## Group 0
 
@@ -250,7 +250,6 @@ Engine
 | 930 105 195 07 | 1 | 198-00 · Gasket · for Camshaft housing Lower · [P135-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=135) |
 | 900 031 014 30 | 1 | 198-00 · Washer · 8,4 for Camshaft housing Lower · [P135-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=135) |
 | 930 105 198 01 | 1 | 198-00 · Gasket · for Cover · [P135-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=135) |
-| 999 704 173 50 | 1 | 198-00 · Sealing ring · 26 X 19,5 X 8,5 · [P135-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=135) |
 | 999 701 100 50 | 1 | 198-00 · O-ring · [P135-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=135) |
 | 900 123 071 30 | 1 | 198-00 · Sealing ring · A 18 X 24 · [P135-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=135) |
 | 999 707 112 40 | 1 | 198-00 · Round seal · [P135-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=135) |
@@ -484,7 +483,6 @@ Clutch & transaxle
 | 900 119 002 00 | 1 | 305-05 · Pan-head screw · M 6 X 10 · [P200-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
 | 914 332 209 00 | 1 | 305-05 · Joint flange · [P200-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
 | 914 300 901 00 | 1 | 398-00 · Gasket set · Transmission Comprising: · [P220-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
-| PCG 201 301 00 | 1 | 398-00 · Shaft sealing ring · 12 X 18 X 3 · [P220-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 905 301 191 00 | 1 | 398-00 · Gasket · for Transmission case 0,1 MM · [P220-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 905 301 191 01 | 1 | 398-00 · Gasket · for Transmission case 0,15 MM · [P221-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
 | 905 301 191 02 | 1 | 398-00 · Gasket · for Transmission case 0,2 MM · [P221-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
@@ -787,7 +785,6 @@ Body, trim & ventilation
 
 | Number | Open rows | Plate, description and source |
 | --- | ---: | --- |
-| PCG 556 902 00 | 12 | 807-10 · Damping mat · 1000X500X2,6 It is necessary to rework · [P347-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347) |
 | 900 027 004 03 | 4 | 803-00 · Lock ring · A 6 · [P314-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=314)<br>803-10 · Lock ring · A 6 · [P320-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320), [P320-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320)<br>905-00 · Lock ring · A 6 · [P446-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |
 | 999 703 036 50 | 3 | 803-00 · Rubber stop · [P314-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=314)<br>803-05 · Rubber stop · [P317-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=317)<br>803-10 · Rubber stop · [P321-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321) |
 | 900 027 003 01 | 3 | 803-00 · Lock ring · A 5 · [P315-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=315)<br>810-00 · Lock ring · A 5 · [P364-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364)<br>813-00 · Lock ring · B 5 · [P376-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=376) |
@@ -1408,7 +1405,6 @@ Electrical & accessories
 | 914 624 123 00 | 1 | 904-20 · Motor pump · [P442-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=442) |
 | 914 628 221 11 | 1 | 904-20 · Clip · [P442-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=442) |
 | N 010 724 2 | 1 | 904-20 · Pan-head screw · [P442-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=442) |
-| 000 043 129 00 | 1 | 904-20 · Sealing strap · 25 X 20 X 2 · [P442-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=442) |
 | 914 628 417 10 | 1 | 904-20 · Hose · Water reservoir Pump · [P442-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=442) |
 | 914 628 418 10 | 1 | 904-20 · Breather hose · Pump Water reservoir · [P442-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=442) |
 | 914 628 419 10 | 1 | 904-20 · Hose · 790 MM Distributing piece Pump · [P442-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=442) |
@@ -1502,7 +1498,6 @@ Electrical & accessories
 | 473 035 605 | 1 | 998-00 · Installation set · for - VW - Car radio Not for TYP 914-6 Installation set Comprising: · [P459-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |
 | 914 645 503 10 | 1 | 998-00 · Loudspeaker · 8 OHM · [P459-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |
 | 900 189 011 02 | 1 | 998-00 · Half-round screw · AM 4 X 8 · [P459-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |
-| 999 025 106 50 | 1 | 998-00 · Rubber washer · 10 X 3,8 X 4 · [P459-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |
 | 999 507 320 02 | 1 | 998-00 · Nut lock clip · M 5 · [P459-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |
 | N 021 196 1 | 1 | 998-00 · Lock nut · M 5 · [P459-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |
 | N 021 196 3 | 1 | 998-00 · Hexagon nut · M 5 · [P459-50](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |

@@ -472,7 +472,20 @@ def cylinder_seal(r):
                 location='base' if compact(r)=='021101341A' else 'head')
 
 # Nominal journal, housing and width. Section codes describe the trial topology.
+rubber_calls={
+    '99970417350':('26 X 19,5 X 8,5',dict(outside=26,bore=19.5,height=8.5,edge=.42)),
+    '99902510650':('10 X 3,8 X 4',dict(outside=10,bore=3.8,height=4,edge=.12)),
+    '00004312900':('25 X 20 X 2',dict(length=25,width=20,height=2,bore=6.4))}
+def soft_part(r):
+    if compact(r)=='PCG55690200':
+        assert r['name']=='Damping mat' and r['detail']=='1000X500X2,6 It is necessary to rework'
+        return dict(length=1000,width=500,height=2.6,replacementHeight=2.3)
+    call,spec=rubber_calls[compact(r)]
+    assert r['detail']==call and r['name'] in ('Rubber washer','Sealing ring','Sealing strap')
+    return spec
+
 radials={
+    'PCG20130100':(12,18,3,'G','Sportomatic G'),
     '99911305752':(65,85,10,'A','Crank flywheel'),
     '99911304952':(30,50,10,'A','Crank pulley'),
     '99911303650':(10,18,6,'A','Speedometer drive'),
@@ -654,6 +667,8 @@ def register():
             **family('ClevisForks','99916600102',spring_pin),
             **family('ClevisForks','90016600202 90016600201',fork),
             **family('MainJournals',' '.join(n for seq in main_numbers[1:] for n in seq),main_bush),
+            **family('MatStock','PCG55690200',soft_part),
+            **family('ServiceRubber',' '.join(rubber_calls),soft_part),
             **family('LocatingPins',' '.join(pin_calls),locating_pin),
             **family('MainSets',' '.join(main_kits),main_pack),
             **family('RodShells',' '.join(rod_numbers),rod_bush),

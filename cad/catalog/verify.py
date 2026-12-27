@@ -152,6 +152,28 @@ for o,blob in zip(meta,data):
         extent=[d['outside']]*2+[d['sample']]
         assert r['stepDiameters']==[d['bore'],d['outside']]
         assert isclose(r['volume'],pi*d['sample']*d['wall']*(d['bore']+d['wall']))
+    elif o['tray']=='MatStock':
+        extent=[d['length'],d['width'],d['height']]
+        assert len(r['rows'])==12 and extent==[1000,500,2.6]
+        assert d['replacementHeight']==2.3 and isclose(r['volume'],1300000)
+    elif o['tray']=='ServiceRubber':
+        assert d['bore'] in r['gauges']
+        if 'length' in d:
+            extent=[d['length'],d['width'],d['height']]
+            assert isclose(r['volume'],(d['length']*d['width']-pi*d['bore']**2/4)*d['height'])
+        else:
+            extent=[d['outside']]*2+[d['height']]
+            assert r['gauges']==[d['bore'],d['outside']]
+            assert 0<d['edge']<d['height']/4
+    elif o['tray']=='RadialSeals' and d['profile']=='G':
+        extent=[d['outside']]*2+[d['height']]
+        assert r['components']==['Lip','Insert'] and k=='PETPCG20130100'
+        assert r['bearingFaces']==o['bearingFaces'] and len(o['bearingFaces'])==2
+        assert sum(o['bearingFaces'])==o['faces'] and min(o['bearingFaces'])>0
+        assert r['stepCheck']['lands']==5 and r['audit']['grooves']==4
+        pairs=r['stepCheck']['pairs']
+        assert len(pairs)==3 and max(abs(t[1]) for t in pairs)<1.e-6
+        assert max(t[0] for t in pairs[:2])<1.e-5 and isclose(pairs[2][0],1.09)
     elif o['tray']=='RadialSeals':
         extent=[d['outside']]*2+[d['height']]
         assert r['components']==['Lip','Insert','Spring']

@@ -10,6 +10,21 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Rubber service parts and damping stock
+
+[Rubber parts](https://tk0130.github.io/Open-914/#petservicerubber) · [Radial seals](https://tk0130.github.io/Open-914/#petradialseals) · [Uncut mat](https://tk0130.github.io/Open-914/#petmatstock) · [CAD and STEP](index.md#rubber-service-parts)
+
+![Springless shaft seal and its insert, oil passage seal, and pump pad](rubber-review.png)
+
+| Number | Evidence and limits |
+| --- | --- |
+| 999 704 173 50 | PET 135 gives 26 outside, 19.5 bore and 8.5 height. [Porsche Motorsport plate 1.15, item 3](https://www.carreracup.com.au/wp-content/uploads/2017/02/2014-991-Cup_Parts-Catalogue_H.pdf.pdf#page=29) shows the same number, full dimensions and annular section. The [supplier listing](https://en.hoffmann-speedster.com/sealing-ring-oil-cooler-oil-pump-911-big) gives 8 high. Verify free height and compression before choosing a substitute. The 0.42 edge radii are estimates. Keep this service kit part separate from GA oil cooler seals. |
+| 999 025 106 50 | PET 459 and the [radio parts list](https://www.design911.com/diagrams/d/49498/0) give 10 × 3.8 × 4, interpreted as outside, bore and thickness. A nominal M4 shank would require 0.10 radial stretch. The M4 callout is nearby on the page. The pairing and 0.12 edge radii need verification. |
+| 000 043 129 00 | [Pump bracket diagram 904-20, item 13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=441) and [Design911](https://www.design911.co.uk/parts/00004312900/) show a 25 × 20 × 2 pad. A trial centered 6.4 opening follows the M6 × 15 bolt and B6.4 washer on that axis. Confirm whether this opening is punched before fitting. |
+| PCG 556 902 00 | [US PET plate 807-10](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=346) shows the trim shapes. Page 347 repeats one 1000 × 500 × 2.6 service blank across twelve lines. [Porsche Classic, page 16](https://files.porsche.com/f/332100/b47f1cac19/originale-01-porsche-classic-teile-special-superlowres-en-us.pdf#page=16) prints 2.3 for that number. Both gauges are recorded in the source. The single PET blank has 0.5 m² area and 1.3 L volume. **All vehicle cut patterns remain open.** |
+
+The STEP check remeasures all three openings and contacts a matching cylindrical gauge with zero solid overlap. No compression, torque or installed clearance is inferred.
+
 ### Locating pins and pedal stop rivet
 
 [Inspect four parts](https://tk0130.github.io/Open-914/#petlocatingpins) · [Profiles](locating.py) · [STEP and FreeCAD](index.md#dowels-sleeve-and-rivet) · [Seat inventory](locating-check.json)
@@ -120,7 +135,7 @@ The browser tray shows thirteen 32 mm samples for comparing bores and wall secti
 
 ### Radial shaft seals
 
-[Inspect nine seals in 3D](https://tk0130.github.io/Open-914/#petradialseals) · [STEP, FreeCAD and PET positions](index.md#radial-shaft-seals) · [Section generator](radial.py) · [Contact checks](RadialSeals.json)
+[Inspect ten seals in 3D](https://tk0130.github.io/Open-914/#petradialseals) · [STEP, FreeCAD and PET positions](index.md#radial-shaft-seals) · [Section generator](radial.py) · [Contact checks](RadialSeals.json)
 
 ![Oil-side views with the front hub seal separated for inspection](seal-review.png)
 
@@ -128,6 +143,7 @@ Dimensions are nominal shaft × housing × width. The rubber lip, folded insert 
 
 | Number | mm | Dimension and section evidence |
 | --- | --- | --- |
+| PCG 201 301 00 | 12 × 18 × 3 | Kit page 220 plus [Porsche 307-05, position 14](https://files.porsche.com/f/332100/b73edacfce/kat070-e-914-76-katalog.pdf#page=193), G section. Sportomatic reference only. |
 | 999 113 057 52 | 65 × 85 × 10 | PET 134 and [Elring 494.500](https://www.kmotorshop.com/en/article-detail/view/76120/shaft-seal-crankshaft-494-500-elring-999-113-057-50-999-113-057-51-999-113-057-52), single lip. Six-cylinder kit. |
 | 999 113 049 52 | 30 × 50 × 10 | PET 134 and [Elring 347.922](https://eeuroparts.com/product/elring-347922-engine-crankshaft-seal-front), single lip. Keep separate from the GA fan end. |
 | 999 113 036 50 | 10 × 18 × 6 | PET 184 specifies BA. [Speedometer drive](https://www.fcpeuro.com/products/porsche-gasket-oem-supplier-99911303650) agrees with both kit entries. |
@@ -140,7 +156,9 @@ Dimensions are nominal shaft × housing × width. The rubber lip, folded insert 
 
 The [Dichta A and AS section illustrations, page 6](https://hlgroup.fi/wp-content/uploads/Dichta-tuoteluettelo.pdf#page=6) guide the chamfers, web, insert bend, lip angles and spring pocket. These proportions are estimates scaled independently in radius and depth. The spring uses a circular envelope. Actual insert stock, free lip undersize, OD press fit, pumping ribs, compound and preload need original specimens. Colors aid inspection.
 
-For each imported STEP assembly, the six distance and common-volume pairs are lip to insert, spring and journal, then insert to journal, spring to journal and insert to spring. All 54 pairs gave zero overlap. The first three contacts are intentional. A cylindrical gauge tests the nominal journal only. At the [P181-02 output seal](../drive/hubs.py) the 65 mm kit OD would leave **1.5 mm radial clearance** in the 68 mm seat. The six-cylinder front seal is **5 mm larger in radius** than the [four-cylinder 52 mm mounting diameter](../front-bearings/build_parts.py). No substitution or installation follows from these checks.
+The **G section** has a single lip with no garter spring. [SKF G 12X18X3](https://documents.klium.com/857fd829-60b1-4d16-ba53-3ae6a4dbdc10/en/technical-data-sheet-skf-g-12x18x3-g-12x18x3-en.pdf) confirms the nominal envelope and sheet reinforcement. The [INA cutaway, page 7 and figure 2 on PDF page 10](https://www.brg-catalogues.com/Catalogue_store/INA%20FAG/TPI%20128%20Sealing%20rings.pdf#page=10) guides the angled core, return lip and four outer reliefs. The scaled offsets and 0.33 steel gauge remain estimates. On STEP reload the five outer lands stay within an 18 cylinder, the lip touches a 12 shaft and the steel clears the shaft radially by 1.09. None of the three pairs overlaps.
+
+For each of the nine spring-equipped STEP assemblies, the six distance and common-volume pairs are lip to insert, spring and journal, then insert to journal, spring to journal and insert to spring. All 54 pairs gave zero overlap. The first three contacts are intentional. A cylindrical gauge tests the nominal journal only. At the [P181-02 output seal](../drive/hubs.py) the 65 mm kit OD would leave **1.5 mm radial clearance** in the 68 mm seat. The six-cylinder front seal is **5 mm larger in radius** than the [four-cylinder 52 mm mounting diameter](../front-bearings/build_parts.py). No substitution or installation follows from these checks.
 
 ### Engine kit O-rings
 

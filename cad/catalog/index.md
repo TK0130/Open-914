@@ -331,6 +331,28 @@ Six separate thickness options. The 58.6 bore intersects the 60 journal at the t
 | 021 105 289 | End float shim 58.6 x 75.4 x 0.38 | [P083-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 | 021 105 291 | End float shim 58.6 x 75.4 x 0.24 | [P083-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 
+## Damping sheet stock
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petmatstock) · [STEP](MatStock.step) · [FreeCAD](MatStock.FCStd) · [Dimensions and exchange checks](MatStock.json)
+
+One uncut PET blank shared by twelve lines. All trimming remains open. A Porsche Classic catalog gives a second thickness of 2.3 mm. Verify stock before cutting.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| PCG 556 902 00 | Damping sheet 1000 x 500 x 2.6 / uncut PET stock | [P347-07](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-11](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-15](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-34](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-51](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-58](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) · [P347-63](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=347) |
+
+## Rubber service parts
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petservicerubber) · [STEP](ServiceRubber.step) · [FreeCAD](ServiceRubber.FCStd) · [Dimensions and exchange checks](ServiceRubber.json)
+
+Compare the 8.5 mm oil seal, radio washer and pump bracket pad. Edge radii and the bolt opening in the pad are estimates. No installed compression.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 999 704 173 50 | Oil passage seal 26 x 19.5 x 8.5 | [P135-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=135) |
+| 000 043 129 00 | Headlamp washer pump pad 25 x 20 x 2 | [P442-20](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=442) |
+| 999 025 106 50 | Radio rubber washer 10 x 3.8 x 4 | [P459-38](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=459) |
+
 ## Dowels, sleeve and rivet
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petlocatingpins) · [STEP](LocatingPins.step) · [FreeCAD](LocatingPins.FCStd) · [Dimensions and exchange checks](LocatingPins.json)
@@ -486,7 +508,7 @@ Both DIN 6888 sizes. The timing key crosses the No. 4 bearing in a trial on the 
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petradialseals) · [STEP](RadialSeals.step) · [FreeCAD](RadialSeals.FCStd) · [Dimensions and exchange checks](RadialSeals.json)
 
-Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant.
+Select one seal and explode it to inspect the insert. Only the G section omits the spring. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant.
 
 | Number | Study | Catalog occurrences |
 | --- | --- | --- |
@@ -495,6 +517,7 @@ Select one seal and explode it to inspect the insert and spring envelope. Positi
 | 999 113 036 50 | Speedometer drive seal 10 x 18 x 6 | [P184-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=184) · [P220-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) · [P221-18](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=221) |
 | 900 112 029 50 | Selector shaft seal 14 x 24 x 7 | [P220-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) · [P221-10](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=221) |
 | PCG 113 071 50 | Gearbox kit seal 25 x 35 x 6 | [P220-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) |
+| PCG 201 301 00 | Sportomatic G seal 12 x 18 x 3 | [P220-49](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) |
 | 999 113 286 40 | Gearbox kit seal 22 x 35 x 7 | [P220-51](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) |
 | 999 113 189 40 | Sportomatic freewheel seal 45 x 60 x 7 | [P220-52](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) |
 | 999 113 058 50 | Output kit seal 45 x 65 x 10 | [P220-55](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) |

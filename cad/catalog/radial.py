@@ -3,7 +3,46 @@ from body_tools import v,Part,Z
 from build_parts import turn
 from math import pi
 
+def low_section(d):
+    # Scale the INA figure 2 section over the 3 x 3 envelope. The open side
+    # faces positive Z. Four relieved grooves leave five continuous OD lands.
+    assert (d['bore'],d['outside'],d['height'])==(12,18,3)
+    insert=turn([(.53,7.09),(.53,8.56),(2.84,8.56),(2.84,8.23),(.86,8.23),(.86,7.09)],
+                {1:.50,4:.17})
+    outline=[(0,6.69),(0,8.78),(.35,9)]
+    radii={0:.15,1:.04,2:.03}
+    for i in range(4):
+        z=.69+.49*i
+        j=len(outline)
+        outline.extend([(z-.19,9),(z-.075,8.86),(z+.075,8.86),(z+.19,9)])
+        radii.update({j:.055,j+1:.105,j+2:.105,j+3:.055})
+    j=len(outline)
+    outline.extend([(2.4,9),(3,8.68),(3,8.27),(2.86,8.13),(1.36,8.02),
+                    (1.36,7.28),(2.63,6.29),(2.32,6),(.98,6.69)])
+    radii.update({j:.045,j+1:.04,j+2:.04,j+4:.30,j+5:.2,j+6:.02,j+8:.21})
+    rubber=turn(outline,radii).cut(insert)
+    return [('Lip',rubber,'#376357',None),('Insert',insert,'#a7b5c1',None)],dict(
+        insertStock=.33,grooves=4,lipStation=2.32)
+
+def low_check(parts,d):
+    assert set(parts)=={'Lip','Insert'}
+    lip,insert=parts['Lip'],parts['Insert']
+    bb=lip.optimalBoundingBox(False)
+    origin=v(bb.Center.x,bb.Center.y,bb.ZMin)
+    mandrel=Part.makeCylinder(d['bore']/2,5,origin-Z)
+    housing=Part.makeCylinder(d['outside']/2,5,origin-Z)
+    assert abs(bb.ZLength-3)<1.e-5 and abs(bb.XLength-18)<1.e-5
+    lands=[f for f in lip.Faces if isinstance(f.Surface,Part.Cylinder) and abs(f.Surface.Radius-9)<1.e-6]
+    assert len(lands)==5
+    tests=[]
+    for x,y in [(lip,insert),(lip,mandrel),(insert,mandrel)]:
+        tests.append([x.distToShape(y)[0],sum(abs(s.Volume) for s in x.common(y).Solids)])
+    assert max(q[1] for q in tests)<1.e-6 and max(v[0] for v in tests[:2])<1.e-5
+    assert abs(tests[2][0]-1.09)<1.e-5 and not lip.cut(housing).Solids
+    return dict(lands=len(lands),pairs=tests)
+
 def make_seal(d):
+    if d['profile']=='G':return low_section(d)
     a=d['bore']/2
     w=d['outside']/2-a
     h=d['height']
@@ -36,6 +75,7 @@ def make_seal(d):
                 insertRadialStock=.096*w,insertFaceStock=.094*h)
 
 def audit_seal(parts,d):
+    if d['profile']=='G':return low_check(parts,d)
     lip,insert,spring=[parts[k] for k in ('Lip','Insert','Spring')]
     bb=lip.optimalBoundingBox(False)
     center=v(bb.Center.x,bb.Center.y,bb.ZMin)

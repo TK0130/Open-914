@@ -645,6 +645,18 @@ def shape(item):
     if title in ('MainJournals','RodShells'):
         from carrier import plain
         return plain.shell(spec)
+    if title in ('ServiceRubber','MatStock'):
+        h=spec['height']
+        if 'length' in spec:
+            l,w=spec['length'],spec['width']
+            q=Part.makeBox(l,w,h,v(-l/2,-w/2,0))
+            if title=='MatStock':return q,'Damping sheet 1000 x 500 x 2.6 / uncut PET stock','#474b50'
+            return q.cut(cyl(0,0,-1,spec['bore']/2,h+2)),'Headlamp washer pump pad 25 x 20 x 2','#41494d'
+        a,b=spec['bore']/2,spec['outside']/2
+        q=cyl(0,0,0,b,h).cut(cyl(0,0,-1,a,h+2))
+        q=q.makeFillet(spec['edge'],[e for e in q.Edges if isinstance(e.Curve,Part.Circle)])
+        if spec['outside']==10:return q,'Radio rubber washer 10 x 3.8 x 4','#485056'
+        return q,'Oil passage seal 26 x 19.5 x 8.5','#966343'
     if title=='LocatingPins':
         from locating import pin
         return pin(spec)
@@ -721,7 +733,9 @@ def layout(items):
         if x and x+b.XLength>width:
             y-=height+6
             x=height=0
-        q.translate(v(x-b.XMin,y-b.YMax,-b.Center.z))
+        # Keep a single blank at its drawing origin. A solitary STEP product
+        # has no parent assembly occurrence to carry a layout translation.
+        if item['group']!='MatStock':q.translate(v(x-b.XMin,y-b.YMax,-b.Center.z))
         x+=b.XLength+6
         height=max(height,b.YLength)
         yield key,item,q,name,color
@@ -760,6 +774,16 @@ def build(title,items):
             from carrier import plain
             result[key]['checks']=plain.check_shell(b,result[key]['dimensions'])
             if title=='MainJournals':result[key]['difference']=plain.compare_shell(a,b)
+        if title=='ServiceRubber':
+            d=result[key]['dimensions']
+            b.check(True)
+            sizes=sorted(set(round(2*f.Surface.Radius,6) for f in b.Faces if isinstance(f.Surface,Part.Cylinder)))
+            assert d['bore'] in sizes
+            if 'outside' in d:assert d['outside'] in sizes
+            bb=b.optimalBoundingBox(False)
+            g=cyl(bb.Center.x,bb.Center.y,bb.ZMin-1,d['bore']/2,d['height']+2)
+            assert b.distToShape(g)[0]<1.e-6 and not b.common(g).Solids
+            result[key]['gauges']=sizes
         if title=='LocatingPins':
             from locating import measure
             result[key]['checks']=measure(b,result[key]['dimensions'])

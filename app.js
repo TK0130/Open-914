@@ -1383,9 +1383,22 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')||/^G0[3456]|^Release(Lever|Lock|Pivot)|^GearLever$/.test(o.key)));
  let id=o.i+1;
  gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:(hitsCover(o)||(witness&&o.key.startsWith('GASlope'+witness))||(touched?touched.has(o.key):pull>0&&o.key.startsWith('GAPathTubeE'))||(G.value==='gridlimit'&&!secondary&&!+range.value&&o.key==='GABenchShaftBR')||(G.value==='shaftclash'&&!secondary&&!+range.value&&o.key.startsWith('GABenchStud')))?[.94,.12,.04]:(!secondary&&wheelTest())&&/^R(08|12|13|14)R$/.test(o.key)?[.86,.32,.2]:o.rgb);
+ if(mesh.lampFaces&&!at&&(o!==pick||solo)){
+   const shades=[o.rgb,[.15,.17,.19],[.54,.39,.24],[.58,.77,.84]];
+   let offset=0;
+   mesh.lampFaces.forEach((count,i)=>{
+     if(count&&(i===3)===transparent){
+       gl.uniform3fv(U('color'),shades[i]);
+       gl.drawElements(gl.TRIANGLES,count*3,mesh.wide?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,offset);
+     }
+     offset+=count*(mesh.wide?12:6);
+   });
+   return;
+ }
  gl.drawElements(gl.TRIANGLES,mesh.faces*3,mesh.wide?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}
  for(const o of active){
-   if(!at&&glass(o)&&o!==pick&&!solo)panes.push(o);else paint(o,false)
+   if(!at&&o.lampFaces&&(o!==pick||solo)){paint(o,false);panes.push(o)}
+   else if(!at&&glass(o)&&o!==pick&&!solo)panes.push(o);else paint(o,false)
  }
  if(at){hitValid=true;return readHit(at,w,h)}
  if(panes.length){

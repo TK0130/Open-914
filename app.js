@@ -1388,12 +1388,13 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
    // One selectable service number. Matching offsets in the visible and ID passes.
    const deep=mesh.tray==='GeneratorBearings',radial=mesh.tray==='RadialSeals';
    const seal=[.18,.21,.24],cage=[.73,.53,.30],bright=[.84,.89,.93];
+   const hub=mesh.tray==='RearBearing';
    const mains=mesh.tray==='MainSets',pack=mesh.tray==='RingPack',oil=mesh.tray==='OilControl',rail=oil&&mesh.bearingFaces.length===3;
    const railSteel=[.62,.69,.74];
-   const shades=mains?[o.rgb,railSteel,[.52,.59,.64],o.rgb,o.rgb]:pack?[[.43,.5,.56],[.46,.51,.55],railSteel,cage,railSteel]:
+   const shades=hub?[o.rgb,railSteel,railSteel,seal,seal,railSteel,railSteel,cage,cage,bright,bright]:mains?[o.rgb,railSteel,[.52,.59,.64],o.rgb,o.rgb]:pack?[[.43,.5,.56],[.46,.51,.55],railSteel,cage,railSteel]:
                 rail?[railSteel,cage,railSteel]:oil?[o.rgb,cage]:radial?[o.rgb,[.66,.71,.76],bright]:deep?[o.rgb,[.55,.61,.67],seal,seal,cage,cage,[.50,.55,.60],bright]:
                    [o.rgb,[.55,.61,.67],cage,bright];
-   const dz=(mains?[0,1,-1,0,0]:pack?[1,.5,-1,-.5,0]:rail?[-1,0,1]:oil?[.5,-.5]:radial?[0,-1,1]:deep?[.63,-.63,1,-1,.30,-.30,0,0]:[1,-1,0,0]);
+   const dz=(hub?[0,.58,-.58,1,-1,.80,-.80,.36,-.36,.17,-.17]:mains?[0,1,-1,0,0]:pack?[1,.5,-1,-.5,0]:rail?[-1,0,1]:oil?[.5,-.5]:radial?[0,-1,1]:deep?[.63,-.63,1,-1,.30,-.30,0,0]:[1,-1,0,0]);
    let offset=0;
    mesh.bearingFaces.forEach((count,i)=>{
      const zone=pack?i%5:i,split=dz[zone]*range.value*.28;

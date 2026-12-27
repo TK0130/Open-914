@@ -69,6 +69,8 @@ viewer/bankrods.js binary
 viewer/bankleads.js binary
 viewer/bankfuel.js binary
 viewer/cyclecam.js binary
+viewer/clipset.js binary
+viewer/tubesection.js binary
 viewer/railbox.js binary
 viewer/railarms.js binary
 viewer/linkgear.js binary

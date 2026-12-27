@@ -734,13 +734,13 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4,'PortHeads':10,'ShaftBench':36,'GridCase':2,'GridBarrels':4,'GridHeads':2,'HeadFix':48,'InclinedCase':2,'InclinedHeads':2,'InclinedGear':56,'InclinedTubes':32,'LinkGear':36,'RailArms':8,'RailBox':6}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4,'PortHeads':10,'ShaftBench':36,'GridCase':2,'GridBarrels':4,'GridHeads':2,'HeadFix':48,'InclinedCase':2,'InclinedHeads':2,'InclinedGear':56,'InclinedTubes':32,'LinkGear':36,'RailArms':8,'RailBox':6,'ClipSet':12,'TubeSection':2}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
     assert len(detail)==count and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
     pairs=read(ga_folder/(tag+'-fit.json'))
-    assert (pairs or title in ('HingeTrace','DashSeal','BankHeads','BankIntake','BankCylinders','CycleCam','RimHeads','CupArms','GridHeads','GridBarrels','InclinedHeads','RailArms')) and max(pairs.values(),default=0)<.001
+    assert (pairs or title in ('HingeTrace','DashSeal','BankHeads','BankIntake','BankCylinders','CycleCam','RimHeads','CupArms','GridHeads','GridBarrels','InclinedHeads','RailArms','TubeSection')) and max(pairs.values(),default=0)<.001
     # FreeCAD writes a single product directly, with no assembly wrapper.
     expected=[] if count==1 else [title.encode()]
     expected.extend((k+'  '+v[0]).encode() for k,v in detail.items())
@@ -760,7 +760,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable','PortHeads','ShaftBench','GridCase','GridBarrels','GridHeads','HeadFix','InclinedCase','InclinedHeads','InclinedGear','InclinedTubes','LinkGear','RailArms','RailBox'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable','PortHeads','ShaftBench','GridCase','GridBarrels','GridHeads','HeadFix','InclinedCase','InclinedHeads','InclinedGear','InclinedTubes','LinkGear','RailArms','RailBox','ClipSet','TubeSection'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -1219,6 +1219,60 @@ rail_detail=read(ga_folder/'rail-detail.json')
 assert .31<rail_detail['EB'][-1]['arm_cover_mm']<.32 and min(rail_detail['projected'].values())>0
 for k in ('GASlopeHeadR','GAFormCoverR'):
     assert abs(rail_detail['strip'][k]-rail_detail['strip']['area_mm2'])<.001
+# GA retainer contacts, complete stroke ranges and tube service path.
+clip_set=read(ga_folder/'clipset.json')
+clip_parts={k for k in rail_parts if not k.startswith('GABenchBlock')}|set(clip_set)
+assert len(clip_parts)==224 and features(ga_folder/'ClipFit.FCStd')=={k:'Part::Feature' for k in clip_parts}
+clip_fit=read(ga_folder/'clip-fit.json')
+assert len(clip_fit['pairs_mm3'])==202 and max(clip_fit['pairs_mm3'].values())<.001
+clip_bail=read(ga_folder/'clip-bail.json')
+for hand in 'RL':
+    fit=clip_fit['contact'][hand]
+    contacts={k for k in clip_parts if k.endswith(hand) and k.startswith(('GAClipBlock','GASlopeTube'))}
+    assert set(fit['spring_mm'])==contacts and len(contacts)==8 and max(fit['spring_mm'].values())<1.e-6
+    assert abs(fit['pin_radial_mm']-.2)<1.e-6 and fit['bail_mm']<1.e-6
+    seats=clip_bail[hand]['contacts']
+    assert len(seats)==2 and all(abs(c['pin_mm']-.2)<1.e-6 and c['seat_mm']<1.e-6 for c in seats)
+    poses=clip_bail[hand]['poses']
+    assert [p['deg'] for p in poses]==[0,1,3,8,15,25,40,60,80]
+    assert poses[1]['cover_mm3']>230 and all(max(v for k,v in p.items() if k.endswith('_mm3'))>.001 for p in poses[1:])
+    assert not any(poses[0].values())
+clip_sweep=read(ga_folder/'clip-sweep.json')
+assert set(clip_sweep)==set(rail_motion)
+for tag,results in clip_sweep.items():
+    for kind in ('arm','rod'):
+        r=results[kind]
+        speed=rail_motion[tag]['radius_mm'] if kind=='arm' else 55
+        intervals=r['intervals']
+        assert abs(speed-r['speed'])<1.e-8 and intervals[0][0]==0
+        assert abs(intervals[-1][1]-rail_motion[tag]['peak_rad'])<1.e-9
+        assert all(a[1]==b[0] for a,b in zip(intervals,intervals[1:]))
+        assert min(row[-1] for row in intervals)==r['lower_mm']>0
+        assert all(a<b and abs(d-speed*(b-a)/2-lower)<1.e-8 for a,b,d,lower in intervals)
+clip_path=read(ga_folder/'clip-path.json')
+assert clip_path['tube']=='IAR' and clip_path['outside_mm3']==dict(Tube=0,SealInner=0,SealOuter=0)
+obstacles=set(clip_path['obstacles'])
+assert len(obstacles)==65 and {'GASlopeCaseR','GARailHeadR'}<=obstacles<=clip_parts
+assert len(clip_path['bands'])==7 and len(clip_path['samples'])==73
+steps=clip_path['stages']
+assert len(steps)==9 and steps[0]['start'][0]==0 and steps[-1]['end'][0]==245
+assert all(a['end']==b['start'] for a,b in zip(steps,steps[1:]))
+for i,step in enumerate(steps):
+    assert step['axial']==(step['start'][1:]==step['end'][1:])
+    assert min(t[-1] for t in step['checks'])==step['lower_mm']>0
+    clip_interval_ends={}
+    for j,k,a,b,speed,d,lower in step['checks']:
+        assert 0<=j<7 and k in obstacles and clip_interval_ends.get((j,k),0)==a<b<=1
+        assert abs(d-speed*(b-a)/2-lower)<1.e-9 and (speed==0)==step['axial']
+        clip_interval_ends[j,k]=b
+    assert set(clip_interval_ends.values())=={1}
+    for offset,end in enumerate(('start','end')):
+        p=clip_path['samples'][(i+offset)*8]
+        assert [p['mm'],p['deg'],p['dx']]==[step[end][j] for j in (0,1,3)]
+clip_js=(root/'viewer/clipset.js').read_text(encoding='utf8').splitlines()
+for var,values in [('clipPath',clip_path['samples']),('clipBail',clip_bail['L']['poses'])]:
+    if var=='clipBail':values=[dict(p,hits=['GAClipBailL'] if p['deg'] else []) for p in values]
+    assert 'const '+var+'='+json.dumps(values,separators=(',',':'))+';' in clip_js
 breather=read(ga_folder/'breather-check.json')
 revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))
 assert len(revised)==192 and not set(breather['replaced']).intersection(revised)

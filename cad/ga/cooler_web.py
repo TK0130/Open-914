@@ -103,6 +103,12 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='clipset':
+        path=json.loads((here/'clip-path.json').read_text())['samples']
+        bail=json.loads((here/'clip-bail.json').read_text())['L']['poses']
+        for p in bail:
+            p['hits']=['GAClipBailL'] if any(p[k]>.001 for k in ('head_mm3','seal_mm3','cover_mm3')) else []
+        script+='const clipPath='+compact(path)+';\nconst clipBail='+compact(bail)+';\n'
     if title=='railbox':
         script+='const railPull='+compact(json.loads((here/'rail-service.json').read_text()))+';\n'
     if title=='linkgear':
@@ -238,6 +244,8 @@ if __name__=='__main__':
     publish('bankintake')
     publish('bankexhaust')
     publish('bankcylinders')
+    publish('clipset')
+    publish('tubesection')
     publish('railbox')
     publish('railarms')
     publish('linkgear')

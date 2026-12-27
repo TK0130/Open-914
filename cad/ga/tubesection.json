@@ -1,0 +1,24 @@
+{
+  "GASectionCaseIAR": [
+    "Section through case tube register",
+    "P077-08",
+    "#b0aea3",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA tube sections"
+  ],
+  "GASectionHeadIAR": [
+    "Section through head tube register",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA tube sections"
+  ]
+}

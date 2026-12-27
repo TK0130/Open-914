@@ -159,6 +159,37 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA retaining wires
+
+[Inspect the tube opening](https://tk0130.github.io/Open-914/#clipsection) · [Full castings](https://tk0130.github.io/Open-914/#clippull) · [Turn the valve gear](https://tk0130.github.io/Open-914/#clipwire) · [Left head](https://tk0130.github.io/Open-914/#cliphead) · [Explode the cover](https://tk0130.github.io/Open-914/#clipcover) · [Try rigid release](https://tk0130.github.io/Open-914/#clipbail) · [Both banks](https://tk0130.github.io/Open-914/#clipfit)
+
+[![Tube opening and retaining wire studies in the browser](clip-review.png)](https://tk0130.github.io/Open-914/#clipsection)
+
+**Image reference CAD.** The spring touches all four tube rims and all four rocker bearing slots on each bank. Both cover bails seat, but the first degree of rigid release drives the wire into the cover. The free shape, installed preload and elastic deflection need measurement. The vehicle assembly still uses the earlier engine.
+
+[ClipFit.FCStd](ClipFit.FCStd) contains 224 parts. It replaces eight plain supports in [the previous housing study](#ga-rocker-housing) with eight slotted supports and adds four wires. [ClipSet.step](ClipSet.step) and [ClipSet.FCStd](ClipSet.FCStd) contain these twelve parts alone. [TubeSection.step](TubeSection.step) and [TubeSection.FCStd](TubeSection.FCStd) contain only the two 25 mm deep sections cut through the right forward inlet axis. The viewer adds the existing tube and its two seals.
+
+### Part identity and reconstruction
+
+| US catalog reference | Evidence and modeling choices |
+|---|---|
+| [113-05, item 5](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=92) · 021 109 339 · two springs | [Cool Air](https://www.coolairvw.co.uk/product/021109339-pushrod-tube-retaining-wire/) and the [formed wire photograph](https://www.ge-ma-classics.de/media/image/product/54001/lg/sicherungsfeder-stoesselsschutzrohr-typ4-motor-fuer-vw-bus-t2-t3-411-porsche-914.jpg) show the end hooks and offsets. The [four flats](https://www.thesamba.com/vw/gallery/pix/2614922.jpg) and [installed detail](https://www.thesamba.com/vw/gallery/pix/2614964.jpg) illustrate orientation on a [later Type 4](https://www.thesamba.com/vw/forum/viewtopic.php?t=805542). Each flat follows its own tube mouth plane. A [rough ¾ inch estimate](https://www.thesamba.com/vw/forum/viewtopic.php?p=8627729) sets 19.05 mm between theoretical bend intersections. Tangent bends shorten the straight portion. Wire diameter 1.60 mm and bend radii are estimates. |
+| [113-05, item 10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=93) · 021 109 427 · eight bearings | The [914 installation discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/822939-valve-adjustment-quandry.html) places the wire in the shaft support slots. Modeled slots have 1.88 mm width and a semicircular end. The slot center is 0.14 mm inboard of the wire center to seat one side of the wire. |
+| [113-00, item 18](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) · 021 101 487 · two bails | The [replacement pair](https://www.paruzzi.com/en/valve-cover-retaining-bails/41786) and [individual bail](https://www.bus-ok.de/media/image/product/14767/lg/t2-und-t3-spannbuegel-fuer-ventildeckel-typ4-motor-verglnr-021101487.jpg) show the inward hooks, two low lands and raised bow. The latter image spans about 1,058 pixels across the part with 16–20 pixels across the wire. Scaling to the assumed 300.9 mm span suggests 4.5–5.7 mm before perspective correction. The model uses 4.90 mm wire, 5.30 mm bores and 138 mm land spacing to fit the existing head and pressing. |
+
+### What clears
+
+* **Static assembly.** [202 comparisons to retained parts](clip-fit.json) and [16 within the new set](clipset-fit.json) report no solid overlap. The two lands of each bail touch the cover grooves and each pin has 0.20 mm radial clearance in the model. The [release trials](clip-bail.json) show 230.70 mm³ overlap with each cover at 1°. Every sampled nonzero rotation intersects the cover, gasket or head. Red indicates interference in the rigid trial.
+* **Valve motion.** The [eight stroke checks](clip-sweep.json) include the rocker, adjuster, locknut and pushrod against each bank's stationary wire. The smallest midpoint separations are 1.544 mm for the rocker assembly and 4.873 mm for the rod. Subtracting the maximum motion over each half interval gives lower bounds of 0.0097 and 1.076 mm respectively, rounded down. The return stroke retraces the same angles. These small bounds do not establish running clearance under load.
+* **Tube access.** The earlier [discrete trials](rail-service.json) hit the ledge. A [914 service account](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/298994-how-replacing-pushrod-tube-seals.html) describes partial withdrawal with tilt. The [new bench path](clip-path.json) is a CAD experiment for the right forward inlet only. Nine linked moves combine 245 mm of pull with up to 4.45° tilt and 2.55 mm of sideways offset. The openings are unchanged. The 65 fixed solids include the right case, head, cylinders, fasteners, valve components and three neighboring tubes with seals. The rocker assemblies, pushrods, retaining hardware, covers, engine tin, exhaust and vehicle are absent.
+* **Path check.** Seven overlapping cylindrical envelopes enclose the complete tube and relaxed rings. Subtracting the envelopes from all three solids leaves zero residual volume. A longer cylinder covers each axial sweep. During other moves the origin and angle interpolate between endpoints. Each interval uses the midpoint distance less the maximum surface travel to either endpoint. Bounding boxes exclude distant pairs. The smallest recorded bound among the remaining pairs is 0.0264 mm. The 73 viewer positions illustrate this path. The calculation uses the full castings and continuous intervals, independent of the displayed sections. No production tolerance, seal compression or tool access is established.
+
+**Measurements needed.** Record the bore centers relative to the machined cover rail, free and latched bail profiles, wire diameters, slot depths, mouth diameters and ledge positions on an identified GA head. A side view with a scale at each latch would help resolve how the bail clears the pressing.
+
+### Rebuild the studies
+
+After the [housing build](#ga-rocker-housing), run [clip_set.py](clip_set.py), [clip_fit.py](clip_fit.py), [clip_sweep.py](clip_sweep.py), [clip_bail.py](clip_bail.py), [clip_path.py](clip_path.py) and [clip_section.py](clip_section.py) in FreeCAD Python. Publish `clipset` and `tubesection` with [cooler_web.py](cooler_web.py) after generating both motion reports. Run `python scripts/verify.py` from the repository root.
+
 ## GA rocker housing
 
 [Left bank at outer exhaust peak](https://tk0130.github.io/Open-914/#railhead) · [Explode the cover](https://tk0130.github.io/Open-914/#railbox) · [Inspect the cup](https://tk0130.github.io/Open-914/#railarm) · [Turn cylinder 1](https://tk0130.github.io/Open-914/#railcycle) · [All 220 parts](https://tk0130.github.io/Open-914/#railfit)
@@ -167,7 +198,7 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** The new cups clear the revised housing in the model. The smallest sampled gap is **0.317 mm**, less than the uncertainty in locating these parts from photographs. The [previous contact study](#ga-rocker-linkage) and the installed engine are unchanged. The 9 mm vertical offset is a fit estimate. It cannot establish production tolerances, sealing performance or running clearance.
 
-[RailFit.FCStd](RailFit.FCStd) contains the assembled study at zero cam rise. [RailBox.step](RailBox.step) and [RailBox.FCStd](RailBox.FCStd) contain the two heads, seals and covers. [RailArms.step](RailArms.step) and [RailArms.FCStd](RailArms.FCStd) contain eight revised rockers. These 14 occurrences replace earlier studies on five existing catalog rows. [US catalog plate 113-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) identifies cover 021 101 471 and seal 021 101 481. The retaining wires are omitted until their anchor and preload positions can be measured.
+[RailFit.FCStd](RailFit.FCStd) contains the assembled study at zero cam rise. [RailBox.step](RailBox.step) and [RailBox.FCStd](RailBox.FCStd) contain the two heads, seals and covers. [RailArms.step](RailArms.step) and [RailArms.FCStd](RailArms.FCStd) contain eight revised rockers. These 14 occurrences replace earlier studies on five existing catalog rows. [US catalog plate 113-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) identifies cover 021 101 471 and seal 021 101 481. This earlier assembly omits the wires. See the [retaining wire study](#ga-retaining-wires) for their trial fit.
 
 ### What the photographs establish
 

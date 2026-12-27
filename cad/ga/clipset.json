@@ -1,0 +1,134 @@
+{
+  "GAClipBailR": [
+    "Formed valve cover bail R",
+    "P090-54",
+    "#a2a9aa",
+    [
+      0.0,
+      330.0,
+      0.0
+    ],
+    "GA retaining wires"
+  ],
+  "GAClipBailL": [
+    "Formed valve cover bail L",
+    "P090-54",
+    "#a2a9aa",
+    [
+      -0.0,
+      -330.0,
+      0.0
+    ],
+    "GA retaining wires"
+  ],
+  "GAClipSpringR": [
+    "Four-finger tube retaining spring R",
+    "P092-50",
+    "#c49a5d",
+    [
+      0.0,
+      161.0,
+      0.0
+    ],
+    "GA retaining wires"
+  ],
+  "GAClipSpringL": [
+    "Four-finger tube retaining spring L",
+    "P092-50",
+    "#c49a5d",
+    [
+      -0.0,
+      -161.0,
+      0.0
+    ],
+    "GA retaining wires"
+  ],
+  "GAClipBlockA1R": [
+    "Slotted rocker bearing A1R",
+    "P093-16",
+    "#b0aea3",
+    [
+      0.0,
+      90.0,
+      -36.0
+    ],
+    "GA slotted bearings"
+  ],
+  "GAClipBlockA1L": [
+    "Slotted rocker bearing A1L",
+    "P093-16",
+    "#b0aea3",
+    [
+      0.0,
+      -90.0,
+      -36.0
+    ],
+    "GA slotted bearings"
+  ],
+  "GAClipBlockA2R": [
+    "Slotted rocker bearing A2R",
+    "P093-16",
+    "#b0aea3",
+    [
+      0.0,
+      90.0,
+      -36.0
+    ],
+    "GA slotted bearings"
+  ],
+  "GAClipBlockA2L": [
+    "Slotted rocker bearing A2L",
+    "P093-16",
+    "#b0aea3",
+    [
+      0.0,
+      -90.0,
+      -36.0
+    ],
+    "GA slotted bearings"
+  ],
+  "GAClipBlockB1R": [
+    "Slotted rocker bearing B1R",
+    "P093-16",
+    "#b0aea3",
+    [
+      0.0,
+      90.0,
+      -36.0
+    ],
+    "GA slotted bearings"
+  ],
+  "GAClipBlockB1L": [
+    "Slotted rocker bearing B1L",
+    "P093-16",
+    "#b0aea3",
+    [
+      0.0,
+      -90.0,
+      -36.0
+    ],
+    "GA slotted bearings"
+  ],
+  "GAClipBlockB2R": [
+    "Slotted rocker bearing B2R",
+    "P093-16",
+    "#b0aea3",
+    [
+      0.0,
+      90.0,
+      -36.0
+    ],
+    "GA slotted bearings"
+  ],
+  "GAClipBlockB2L": [
+    "Slotted rocker bearing B2L",
+    "P093-16",
+    "#b0aea3",
+    [
+      0.0,
+      -90.0,
+      -36.0
+    ],
+    "GA slotted bearings"
+  ]
+}

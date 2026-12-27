@@ -6,6 +6,7 @@ sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
 
 titles={
+    'MachineScrews':('Metric machine screws','Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use.'),
     'RoadLamps':('Headlamp and fog bulbs','Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam.'),
     'SignalLamps':('Signal and interior lamps','Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement.'),
     'Cotters':('Split cotter pins','Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use.'),

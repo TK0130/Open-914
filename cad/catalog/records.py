@@ -312,10 +312,42 @@ def road_lamp(r):
     assert r['detail'].startswith(tag[s['series']]) or (r['id']=='P460-53' and s['series']=='H4')
     return dict(**s,volts=12)
 
+machine_numbers="""N0106971 N0106981 N0106951 N0107032 N0107042 N0107108 N0107152
+N0107271 N0108022 N0108111 N0141274 N0141387 N0141405 N0141423 N0141453
+90014601102 90014602102 90014604402"""
+def metric_screw(r):
+    n=compact(r)
+    if n in ('N0108022','N0108111'):
+        assert not r['detail'] and r['id'] in ('P428-15','P428-19')
+        d,l=(3,6) if n=='N0108022' else (5,8)
+        style='DIN85'
+    else:
+        style='DIN84' if n.startswith('N010') else 'DIN7985'
+        assert r['name']==('Pan-head screw' if style=='DIN84' else 'Oval-head screw')
+        line=r['detail']
+        if n=='N0107032' and r['id']=='P396-44':
+            assert line=='AM 4,8'
+            line='AM 4 X 8'  # P124-19 and VW Type 3 standard hardware list N-2
+        m=re.fullmatch(r'[AB]?M (\d) X (\d+)',line)
+        assert m,r
+        d,l=map(int,m.groups())
+    p,major={3:(.5,2.980),4:(.7,3.978),5:(.8,4.976),6:(1.,5.974)}[d]
+    s=dict(standard=style,diameter=d,length=l,pitch=p,major=major,rootRadius={3:.1,4:.2,5:.2,6:.25}[d])
+    if style=='DIN84':
+        head,h,slot,depth={4:(7,2.6,1.26,1.1),5:(8.5,3.3,1.26,1.3),6:(10,3.9,1.66,1.6)}[d]
+    elif style=='DIN85':
+        head,h,slot,depth={3:(6,1.8,.8,.7),5:(10,3.,1.2,1.2)}[d]
+    else:
+        head,h,drive,mouth,depth={3:(6,2.4,1,3,1.85),4:(8,3.1,2,4.4,2.29),
+              5:(10,3.8,2,4.9,3.02),6:(12,4.6,3,6.9,3.28)}[d]
+        return dict(**s,head=head,height=h,drive=drive,mouth=mouth,gauge=depth,crown=head*.8)
+    return dict(**s,head=head,height=h,slot=slot,depth=depth)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('SignalLamps',' '.join(signal_bulbs),signal_lamp),
             **family('Cotters',cotters,cotter),**family('Retainers',clip_numbers,e_clip),
+            **family('MachineScrews',machine_numbers,metric_screw),
             **family('TrimScrews',trim_numbers,trim_tap),
             **family('PanelScrews',pan_taps,tapping),
             **family('SplitRings',split_numbers,spring),**family('WaveRings',wave_numbers,spring),

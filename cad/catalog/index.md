@@ -2,6 +2,33 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Metric machine screws
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petmachinescrews) · [STEP](MachineScrews.step) · [FreeCAD](MachineScrews.FCStd) · [Dimensions and exchange checks](MachineScrews.json)
+
+Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| N 014 145 3 | DIN7985 PH3 M6 x 30, pitch 1 | [P122-06](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=122) |
+| N 010 727 1 | DIN84 slotted M6 x 30, pitch 1 | [P124-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=124) |
+| N 014 142 3 | DIN7985 PH3 M6 x 20, pitch 1 | [P318-23](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=318) |
+| N 014 140 5 | DIN7985 PH3 M6 x 15, pitch 1 | [P356-21](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=356) · [P359-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=359) |
+| N 010 715 2 | DIN84 slotted M6 x 15, pitch 1 | [P102-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=102) · [P108-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=108) |
+| N 010 698 1 | DIN84 slotted M4 x 12, pitch 0.7 | [P403-49](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=403) |
+| 900 146 044 02 | DIN7985 PH3 M6 x 10, pitch 1 | [P331-58](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=331) |
+| N 014 138 7 | DIN7985 PH3 M6 x 10, pitch 1 | [P124-02](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=124) · [P387-26](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=387) |
+| N 010 710 8 | DIN84 slotted M6 x 10, pitch 1 | [P107-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=107) · [P107-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=107) · [P108-21](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=108) · [P111-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=111) · [P124-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=124) · [P169-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=169) |
+| N 010 704 2 | DIN84 slotted M5 x 10, pitch 0.8 | [P107-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=107) · [P123-63](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=123) |
+| 900 146 011 02 | DIN7985 PH2 M4 x 10, pitch 0.7 | [P282-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=282) · [P451-46](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=451) |
+| N 010 697 1 | DIN84 slotted M4 x 10, pitch 0.7 | [P116-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=116) |
+| N 010 811 1 | DIN85 slotted M5 x 8, pitch 0.8 | [P428-15](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=428) |
+| N 010 703 2 | DIN84 slotted M4 x 8, pitch 0.7 | [P124-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=124) · [P396-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=396) |
+| 900 146 021 02 | DIN7985 PH1 M3 x 8, pitch 0.5 | [P361-52](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=361) |
+| N 014 127 4 | DIN7985 PH2 M5 x 6, pitch 0.8 | [P329-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=329) |
+| N 010 695 1 | DIN84 slotted M4 x 6, pitch 0.7 | [P403-55](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=403) |
+| N 010 802 2 | DIN85 slotted M3 x 6, pitch 0.5 | [P428-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=428) |
+
 ## Headlamp and fog bulbs
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petroadlamps) · [STEP](RoadLamps.step) · [FreeCAD](RoadLamps.FCStd) · [Dimensions and exchange checks](RoadLamps.json)

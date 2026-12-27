@@ -145,6 +145,24 @@ for o,blob in zip(meta,data):
         extent=[d['head'],l+d['height']-sag,d['head']]
         assert r['leadSamples']==sum(y+.05*p<=.46*p+p*i/8<=l-1.05*p for i in range(1,128))
         assert r['leadSamples']>=8
+    elif o['tray']=='MachineScrews':
+        D,p=d['diameter'],d['pitch']
+        assert d['major']=={3:2.98,4:3.978,5:4.976,6:5.974}[D]
+        assert p=={3:.5,4:.7,5:.8,6:1}[D]
+        assert r['profileSamples']==20
+        if d['standard']=='DIN84' and d['length']!=15:
+            grams={(4,6):1.17,(4,8):1.33,(4,10):1.47,(4,12):1.63,(5,10):2.55,(6,10):3.92,(6,30):7.45}
+            assert isclose(r['volume']*.00785,grams[D,d['length']],rel_tol=.025)
+        sag=0
+        if d['standard']=='DIN7985':
+            rf,m=d['crown'],d['mouth']
+            assert d['drive']=={3:1,4:2,5:2,6:3}[D]
+            for _ in range(6):
+                t=.105*m+.05*(rf-sqrt(rf*rf-(m/2)**2)-sag)
+                sag=rf-sqrt(rf*rf-(2.55*t)**2/2)
+        else:
+            assert d['standard'] in ('DIN84','DIN85') and 0<d['depth']<d['height']
+        extent=[d['head'],d['length']+d['height']-sag,d['head']]
     elif o['tray']=='HexNuts':
         f=d['flats']
         extent=[2*f/sqrt(3),f,d['height']]
@@ -184,6 +202,14 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+pairs=read(here/'machine-check.json')
+assert {p['diameter'] for p in pairs.values()}=={4,5,6} and len(pairs)==3
+for key,pair in pairs.items():
+    s,n=[expected[i]['dimensions'] for i in (key,pair['nut'])]
+    for field in ('diameter','pitch'):assert s[field]==n[field]==pair[field]
+    assert pair['rays']==64 and pair['halfPitchHits']==8 and pair['probe']==.003
+    assert isclose(pair['minimumNominalRadial'],(n['diameter']-s['major'])/2)
+    assert pair['minimumNominalRadial']>2*pair['probe']
 fixture=read(here/'shaft-check.json')
 assert abs(fixture['start_x']-1691)<.001 and abs(fixture['flywheel_x']-1721.1)<.001
 assert set(fixture['trials'])=={k for k,v in expected.items() if v['group']=='EndFloat'}

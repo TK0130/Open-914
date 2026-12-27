@@ -5888,5 +5888,150 @@
     "state": "Study",
     "path": "cad/catalog/TrimScrews.step",
     "note": "PET90014500402. Raised countersunk B 3.5 x 13, 80 deg, PH2. Dimensions in mm. Loose part only. 80 degree seats. The PET length includes the taper and excludes the crown. Check the cross recess and the sill trim production split before using. See cad/catalog/README.md."
+  },
+  "P122-06": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0141453. DIN7985 PH3 M6 x 30, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P124-29": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107271. DIN84 slotted M6 x 30, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P318-23": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0141423. DIN7985 PH3 M6 x 20, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P356-21": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0141405. DIN7985 PH3 M6 x 15, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P359-13": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0141405. DIN7985 PH3 M6 x 15, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P102-30": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107152. DIN84 slotted M6 x 15, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P108-19": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107152. DIN84 slotted M6 x 15, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P403-49": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0106981. DIN84 slotted M4 x 12, pitch 0.7. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P331-58": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PET90014604402. DIN7985 PH3 M6 x 10, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P124-02": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0141387. DIN7985 PH3 M6 x 10, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P387-26": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0141387. DIN7985 PH3 M6 x 10, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P107-39": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107108. DIN84 slotted M6 x 10, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P107-44": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107108. DIN84 slotted M6 x 10, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P108-21": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107108. DIN84 slotted M6 x 10, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P111-39": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107108. DIN84 slotted M6 x 10, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P124-27": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107108. DIN84 slotted M6 x 10, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P169-19": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107108. DIN84 slotted M6 x 10, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P107-48": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107042. DIN84 slotted M5 x 10, pitch 0.8. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P123-63": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107042. DIN84 slotted M5 x 10, pitch 0.8. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P282-30": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PET90014601102. DIN7985 PH2 M4 x 10, pitch 0.7. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P451-46": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PET90014601102. DIN7985 PH2 M4 x 10, pitch 0.7. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P116-13": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0106971. DIN84 slotted M4 x 10, pitch 0.7. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P428-15": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0108111. DIN85 slotted M5 x 8, pitch 0.8. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P124-19": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107032. DIN84 slotted M4 x 8, pitch 0.7. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P396-44": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0107032. DIN84 slotted M4 x 8, pitch 0.7. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P361-52": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PET90014602102. DIN7985 PH1 M3 x 8, pitch 0.5. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P329-17": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0141274. DIN7985 PH2 M5 x 6, pitch 0.8. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P403-55": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0106951. DIN84 slotted M4 x 6, pitch 0.7. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P428-19": {
+    "state": "Study",
+    "path": "cad/catalog/MachineScrews.step",
+    "note": "PETN0108022. DIN85 slotted M3 x 6, pitch 0.5. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
   }
 }

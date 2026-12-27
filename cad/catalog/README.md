@@ -88,6 +88,25 @@ The [heater control](https://files.porsche.com/f/332100/837641e74f/kat570-usa-91
 
 **Headlamp fit is unresolved.** The 8 groove calls for a 9–12 shaft, 1.05 groove width and 1.8 minimum end land. Both modeled carriers and both cranks in [lighting.FCStd](../lighting.FCStd) have straight 7.90 pins inside 8.00 sleeve bores. They extend only 1.50 and 1.00 beyond the sleeves, leaving deficits of 1.35 and 1.85 even before washer 914 750 191 10. Check an original pin, sleeve, washer and clip as a set before changing diameters or interpreting the PET 8 as a shaft size. No installed geometry changed.
 
+### Metric machine screws
+
+[Inspect the eighteen fasteners](https://tk0130.github.io/Open-914/#petmachinescrews) · [All 29 PET positions](index.md#metric-machine-screws) · [Paired thread gauges](machine-check.json)
+
+![Cheese head, slotted pan and cross drive details](machine-review.png)
+
+| Family | Evidence and decisions |
+| --- | --- |
+| N 010 6 and N 010 7 | [VW standard parts, N-2](https://www.thesamba.com/vw/archives/manuals/type3_parts_book/Type_3_Parts_Book_Group_N_Standard_Parts.pdf#page=3) identifies the slotted DIN 84 cheese heads. The [DIN 84 table, page 2](https://kishorindustries.in/img/pdf/din-84-slotted-cheese-head-screw.pdf#page=2) supplies head diameters, heights, minimum slot widths and depths and root fillets. For N 010 703 2 the 914 page 124 and VW agree on M4 × 8, resolving the abbreviated “AM 4,8” on page 396. |
+| N 010 710 8 | [Paruzzi](https://www.paruzzi.com/en/cylinder-screw-with-flat-slotted-head-m6/4841) links the older N 010 710 1 and confirms 10 under the slotted head. [The service set with washer](https://sierramadrecollection.com/products/porsche-engine-shroud-screw-with-washer-6mm-x-10mm-55-77-n-010-710-8) does not establish a captive washer. Compare N 011 652 1 in the flat washer tray. |
+| N 010 802 2 and N 010 811 1 | VW N-2 supplies the missing M3 × 6 and M5 × 8 sizes on PET page 428. [DIN 85 slot and head dimensions](https://www.fastenersfixingsandtools.co.uk/assets/file/pdf/DIN%2085%20PAN%20SLOT%20SCREW.pdf) distinguish these heads from the taller cheese series. |
+| N 014 1 and 900 146 | [VW N-7](https://www.thesamba.com/vw/archives/manuals/type3_parts_book/Type_3_Parts_Book_Group_N_Standard_Parts.pdf#page=8) identifies N 014 127 4 and N 014 140 5 as DIN 7985. [N 014 145 3](https://tk-carparts.de/linsenschraube-6-x-30-n0141453) and [N 014 142 3](https://www.buslab.com/product-p/n0141423.htm) corroborate lengths of 30 and 20. [Porsche's 900 146 044 02](https://www.boutiqueporschepoitiers.fr/produit/90014604402-vis-tete-bombee-porsche/) also describes a domed head. The cross drive on the other numbers is inferred from the series. The [DIN 7985 H drawing and photos](https://tashev-galving.com/files/spec/012%20ITT%20217.pdf) give nominal height, maximum diameter, cross width and the penetration range. |
+
+[The thread generator](machine.py) uses the [upper external major diameters](https://www.rcfastener.com/documents/RC_Specs/Metric_Socket_Threads_5G_6G_ISO965.pdf) with a [60° metric profile](https://www.muraki-ltd.co.jp/tool/products/cut/pdf/fmt_threading160506.pdf#page=32). Two rational arcs form each H/6 root. The 1/8 pitch crest fades at both ends. Thread lead, runout, head edge rounding, crown radius, aspect of the cross and end finish are estimates. The tables postdate the car and do not certify a tolerance class for a Porsche original.
+
+At the DIN 84 reference density of 7.85 g/cm³ the seven screws with tabulated lengths are within 2% of the approximate masses on page 2. M6 × 10 gives 3.885 g against 3.92 g. M6 × 15 falls between table rows and is excluded from that comparison. This checks scale and displaced volume only.
+
+The STEP check probes crest, flank and valley locations plus the drive on each screw. [Independent paired gauges](machine_check.py) use the actual FreeCAD solids at eight clockings and eight axial offsets per clocking. M4, M5 and M6 have modeled minimum radial differences of 0.011, 0.012 and 0.013 respectively on the sampled lines. Both surfaces bracket their targets within 0.003. Moving by half a pitch deliberately puts material from both members at all 24 control points. This checks thread geometry at the center of engagement, without simulating entry, coatings or load. The pairs are test fixtures and do not specify hardware combinations on the car.
+
 ### Raised countersunk tapping screws
 
 [Inspect the screws](https://tk0130.github.io/Open-914/#pettrimscrews) · [Twelve numbers, dimensions and PDF positions](index.md#raised-countersunk-tapping-screws)
@@ -195,6 +214,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

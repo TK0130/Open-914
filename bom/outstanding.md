@@ -2,22 +2,22 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,594 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,576 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,351 open rows, 1,908 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,322 open rows, 1,879 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 327 | 430 |
+| [1 · Engine](#group-1) | 319 | 413 |
 | [2 · Fuel, exhaust & heat](#group-2) | 43 | 69 |
 | [3 · Clutch & transaxle](#group-3) | 180 | 222 |
 | [4 · Front axle & steering](#group-4) | 81 | 83 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
 | [6 · Wheels & brakes](#group-6) | 99 | 116 |
-| [7 · Controls & pedals](#group-7) | 87 | 106 |
-| [8 · Body, trim & ventilation](#group-8) | 389 | 457 |
-| [9 · Electrical & accessories](#group-9) | 360 | 393 |
+| [7 · Controls & pedals](#group-7) | 86 | 104 |
+| [8 · Body, trim & ventilation](#group-8) | 384 | 451 |
+| [9 · Electrical & accessories](#group-9) | 356 | 389 |
 
 ## Group 0
 
@@ -56,7 +56,6 @@ Engine
 | 999 072 005 09 | 12 | 115-00 · Hexagon nut · M 6 X 12 · [P105-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=105)<br>117-15 · Hexagon nut · M 6 X 12 · [P127-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127), [P127-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127)<br>201-05 · Hexagon nut · M 6 X 12 · [P148-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=148)<br>701-10 · Hexagon nut · M 6 X 12 · [P279-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=279)<br>803-10 · Hexagon nut · M 6 X 12 · [P321-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321)<br>804-00 · Hexagon nut · M 6 X 12 · [P324-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324)<br>804-00 · Hexagon nut · M 6 X 15 · [P324-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324)<br>804-10 · Hexagon nut · M 6 X 12 · [P331-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=331)<br>811-00 · Hexagon nut · M 6 X 12 · [P369-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=369)<br>813-05 · Hexagon nut · M 6 X 12 · [P379-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=379)<br>904-05 · Hexagon nut · M 6 X 12 · [P435-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=435) |
 | 999 072 005 01 | 12 | 115-00 · Hexagon nut · M 6 X 12 · [P105-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=105)<br>117-15 · Hexagon nut · M 6 X 12 · [P127-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127), [P127-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127)<br>201-05 · Hexagon nut · M 6 X 12 · [P148-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=148)<br>701-10 · Hexagon nut · M 6 X 12 · [P279-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=279)<br>803-10 · Hexagon nut · M 6 X 12 · [P321-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321)<br>804-00 · Hexagon nut · M 6 X 12 · [P324-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324)<br>804-00 · Hexagon nut · M 6 X 15 · [P324-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324)<br>804-10 · Hexagon nut · M 6 X 12 · [P331-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=331)<br>811-00 · Hexagon nut · M 6 X 12 · [P369-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=369)<br>813-05 · Hexagon nut · M 6 X 12 · [P379-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=379)<br>904-05 · Hexagon nut · M 6 X 12 · [P435-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=435) |
 | N 012 301 1 | 6 | 112-05 · Circlip · [P087-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87)<br>198-00 · Circlip · 24 · [P139-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140), [P140-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| N 010 710 8 | 6 | 115-05 · Pan-head screw · AM 6 X 10 · [P107-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=107), [P107-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=107), [P108-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=108)<br>115-10 · Pan-head screw · AM 6 X 10 · [P111-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=111)<br>117-10 · Pan-head screw · AM 6 X 10 · [P124-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124)<br>202-15 · Pan-head screw · AM 6 X 10 · [P169-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=169) |
 | 900 075 105 02 | 5 | 117-10 · Screw · M 5 X 10 · [P121-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121)<br>701-10 · Screw · M 5 X 10 · [P279-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=279)<br>702-00 · Screw · M 5 X 10 · [P282-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282)<br>813-00 · Screw · M 5 X 10 · [P376-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=376)<br>998-00 · Screw · M 5 X 10 · [P459-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |
 | 022 129 637 | 3 | 114-05 · Elbow · M W0 129 582 &gt;&gt; · [P099-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=99)<br>116-05 · Elbow · Connecting hose · [P116-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116)<br>117-10 · Elbow · [P123-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) |
 | 021 107 351 B | 3 | 198-00 · Piston ring · Upper · [P139-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
@@ -90,14 +89,10 @@ Engine
 | N 020 343 1 | 2 | 114-05 · Hose · [P100-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=100)<br>116-05 · Hose · 18 X 2,5 Pot Bleeder Air cleaner · [P117-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=117) |
 | 022 129 260 | 2 | 114-05 · Clip · [P100-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=100)<br>117-10 · Clip · [P123-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) |
 | N 012 229 3 | 2 | 114-10 · Spring washer · A 8 · [P102-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=102)<br>116-05 · Spring washer · A 8 · [P115-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=115) |
-| N 010 715 2 | 2 | 114-10 · Pan-head screw · AM 6 X 15 · [P102-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=102)<br>115-05 · Pan-head screw · AM 6 X 15 · [P108-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=108) |
-| N 010 704 2 | 2 | 115-05 · Pan-head screw · AM 5 X 10 · [P107-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=107)<br>117-10 · Pan-head screw · AM 5 X 10 · [P123-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) |
 | N 020 022 3 | 2 | 115-10 · Stopper · A 8 X 1 · [P111-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=111)<br>116-05 · Stopper · A 8 X 1 · [P115-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=115) |
 | 111 129 635 | 2 | 116-05 · Hexagon-head bolt · [P116-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116)<br>202-15 · Hexagon-head bolt · M 6 · [P168-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=168) |
 | 022 129 967 T | 2 | 116-05 · Elbow · [P116-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116)<br>117-10 · Elbow · [P121-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121) |
 | 037 906 240 | 2 | 117-10 · Connector housing · [P123-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123)<br>901-05 · Connector housing · 2-pole Grey · [P388-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=388) |
-| N 014 138 7 | 2 | 117-10 · Oval-head screw · M 6 X 10 · [P124-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124)<br>901-05 · Oval-head screw · AM 6 X 10 · [P387-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=387) |
-| N 010 703 2 | 2 | 117-10 · Pan-head screw · AM 4 X 8 · [P124-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124)<br>901-15 · Pan-head screw · AM 4,8 · [P396-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=396) |
 | PCG 020 353 5 | 2 | 117-10 · Hose · 3,5 X 2 x 5000 · [P124-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124)<br>117-15 · Hose · 3,5 X 2 x 5000 · [P127-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127) |
 | N 020 371 1 | 2 | 117-10 · Hose · 14 X 2,5 · [P124-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124)<br>117-15 · Hose · 14 X 2,5 · [P127-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127) |
 | 901 108 218 00 | 2 | 198-00 · Gasket · for Connecting piece · [P135-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=135)<br>298-00 · Gasket · for Connecting piece · [P172-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=172) |
@@ -262,7 +257,6 @@ Engine
 | 039 131 594 | 1 | 116-05 · Flange · [P115-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=115) |
 | 021 131 599 A | 1 | 116-05 · Gasket · [P115-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=115) |
 | 022 129 623 C | 1 | 116-05 · Intake manifold · [P116-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116) |
-| N 010 697 1 | 1 | 116-05 · Pan-head screw · AM 4 X 10 · [P116-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116) |
 | 022 906 301 | 1 | 116-05 · Mass air flow meter · M &gt;&gt;EC0 037 551 · [P116-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116) |
 | 900 014 004 02 | 1 | 116-05 · Pan-head screw · M 6 X 12 · [P116-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116) |
 | 022 129 681 | 1 | 116-05 · Desk pad · [P116-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116) |
@@ -272,7 +266,6 @@ Engine
 | 039 129 688 | 1 | 116-05 · Bush · [P116-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116) |
 | 211 255 463 | 1 | 117-10 · Clip · $ 62 - 87 MM · [P121-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121) |
 | 022 906 035 | 1 | 117-10 · Pressure regulator · [P121-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121) |
-| N 014 145 3 | 1 | 117-10 · Oval-head screw · BM 6 X 30 · [P122-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=122) |
 | 022 133 073 A | 1 | 117-10 · Gasket · [P122-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=122) |
 | 039 133 075 A | 1 | 117-10 · Gasket · 0,5 MM · [P122-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=122) |
 | 039 133 075 B | 1 | 117-10 · Gasket · 0,8 MM · [P122-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=122) |
@@ -299,7 +292,6 @@ Engine
 | 022 906 111 D | 1 | 117-10 · Throttle-valve switch · [P124-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124) |
 | N 012 121 2 | 1 | 117-10 · Shake-proof washer · A 4,3 · [P124-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124) |
 | 022 906 171 B | 1 | 117-10 · Solenoid valve · [P124-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124) |
-| N 010 727 1 | 1 | 117-10 · Pan-head screw · AM 6 X 30 · [P124-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124) |
 | 311 906 161 C | 1 | 117-10 · Temperature switch · M W0 057 461 &gt;&gt; M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;GA0 016 000 M &gt;&gt; W0 250 000 · [P124-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124) |
 | 022 906 163 | 1 | 117-10 · Temperature switch · M &gt;&gt;EC0 037 551 · [P124-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124) |
 | 022 133 055 S | 1 | 117-15 · Distributor housing · M &gt;&gt;EC0 037 551 · [P126-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=126) |
@@ -845,7 +837,6 @@ Controls & pedals
 | 911 613 411 00 | 2 | 702-00 · Brake light switch · [P282-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282)<br>903-05 · Brake light switch · [P419-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=419) |
 | 911 613 411 01 | 2 | 702-00 · Brake light switch · [P282-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282)<br>903-05 · Brake light switch · [P419-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=419) |
 | 900 114 014 01 | 2 | 702-00 · Shake-proof washer · A 4,3 · [P282-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282)<br>904-20 · Shake-proof washer · [P442-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=442) |
-| 900 146 011 02 | 2 | 702-00 · Oval-head screw · AM 4 X 10 · [P282-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282)<br>905-05 · Oval-head screw · AM 4 X 10 · [P451-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=451) |
 | 999 513 008 40 | 2 | 702-00 · Tie-wrap · 100 MM · [P284-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=284)<br>906-00 · Tie-wrap · 100 · [P455-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=455) |
 | 901 424 017 00 | 1 | 701-05 · Stop plate · [P274-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=274) |
 | 911 424 133 04 | 1 | 701-05 · Compression spring · [P274-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=274) |
@@ -963,7 +954,6 @@ Body, trim & ventilation
 | 914 555 129 10 | 2 | 807-05 · Stopper · [P343-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=343)<br>809-00 · Stopper · [P359-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
 | 999 591 011 12 | 2 | 808-00 · Washer · [P350-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=350), [P356-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
 | 914 521 091 12 | 2 | 808-00 · Front seat · Leatherette/ Cloth Beige · [P350-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=350)<br>808-00 · Front seat · Leatherette Cloth Brown · [P350-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=350) |
-| N 014 140 5 | 2 | 808-00 · Oval-head screw · AM 6 X 15 · [P356-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356)<br>809-00 · Oval-head screw · AM 6 X 15 · [P359-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
 | 999 507 401 40 | 2 | 808-00 · Special nut · [P356-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356), [P356-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
 | 914 552 040 10 | 2 | 809-00 · Cover · Centre F 47529 00011&gt;&gt; · [P358-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=358)<br>998-00 · Cover · [P459-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |
 | N 900 488 01 | 2 | 810-00 · Speed nut · B 3,5 · [P364-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364)<br>998-00 · Speed nut · B 3,5 · [P460-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460) |
@@ -1047,7 +1037,6 @@ Body, trim & ventilation
 | 900 224 009 00 | 1 | 803-05 · Clinch pin · A 6H 9 X 48 · [P318-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318) |
 | 914 504 319 00 | 1 | 803-05 · Grommet · [P318-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318) |
 | 914 512 182 10 | 1 | 803-05 · Bush · [P318-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318) |
-| N 014 142 3 | 1 | 803-05 · Oval-head screw · AM 6 X 20 · [P318-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318) |
 | 999 702 091 50 | 1 | 803-05 · Rubber sleeve · [P318-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318) |
 | 914 512 059 10 | 1 | 803-10 · Hinge · [P320-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320) |
 | 914 512 060 10 | 1 | 803-10 · Hinge · [P320-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320) |
@@ -1104,9 +1093,7 @@ Body, trim & ventilation
 | 914 531 034 10 | 1 | 804-00 · Sealing for door slot · [P326-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=326) |
 | 111 899 145 | 1 | 804-00 · Hexagon-head bolt · M 8 · [P326-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=326) |
 | 211 837 097 | 1 | 804-05 · Rosette · [P329-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=329) |
-| N 014 127 4 | 1 | 804-05 · Oval-head screw · AM 5 X 6 · [P329-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=329) |
 | 914 542 109 10 | 1 | 804-10 · Shouldered bolt · [P331-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=331) |
-| 900 146 044 02 | 1 | 804-10 · Oval-head screw · AM 6 X 10 · [P331-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=331) |
 | 914 542 173 10 | 1 | 804-10 · End piece · [P331-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=331) |
 | 914 542 174 10 | 1 | 804-10 · Reinforcement · [P331-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=331) |
 | 900 140 032 02 | 1 | 804-10 · Rais. counters. h. tap. s. · B 2,9 X 6,5 · [P332-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=332) |
@@ -1227,7 +1214,6 @@ Body, trim & ventilation
 | 914 552 558 10 | 1 | 809-05 · Slotted nut · [P361-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 914 552 905 10 | 1 | 809-05 · Glove compartment lock · with 2 Main key W/o stipulated lock number · [P361-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 914 552 906 10 | 1 | 809-05 · Glove compartment lock · with 2 Main key State lock number · [P361-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
-| 900 146 021 02 | 1 | 809-05 · Oval-head screw · AM 3 X 8 · [P361-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 900 028 006 01 | 1 | 809-05 · Washer · B 3 · [P361-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 914 552 253 10 | 1 | 809-05 · Spacer · [P361-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 914 552 515 00 | 1 | 809-05 · Tension spring · [P361-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
@@ -1457,10 +1443,8 @@ Electrical & accessories
 | 021 903 357 | 1 | 902-05 · Diode · (+) · [P403-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | 021 903 357 A | 1 | 902-05 · Diode · (+) · [P403-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | 021 903 359 A | 1 | 902-05 · Diode plate · [P403-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
-| N 010 698 1 | 1 | 902-05 · Pan-head screw · AM 4 X 12 · [P403-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | 021 903 503 A | 1 | 902-05 · Stop plate · [P403-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | 021 903 519 | 1 | 902-05 · Spring · [P403-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
-| N 010 695 1 | 1 | 902-05 · Pan-head screw · AM 4 X 6 · [P403-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | N 012 106 1 | 1 | 902-05 · Lock washer · J 6,4 · [P403-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | N 011 116 1 | 1 | 902-05 · Hexagon nut · BM 6 · [P403-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | 021 903 543 | 1 | 902-05 · Retainer plate · [P404-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=404) |
@@ -1541,10 +1525,8 @@ Electrical & accessories
 | 111 905 865 K | 1 | 903-20 · Ignition starter switch · [P428-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) |
 | 111 953 575 | 1 | 903-20 · Spring · [P428-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) |
 | 111 953 573 A | 1 | 903-20 · Oval-head screw · [P428-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) |
-| N 010 811 1 | 1 | 903-20 · Pan-head screw · [P428-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) |
 | 111 953 559 A | 1 | 903-20 · Ball bearing · [P428-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) |
 | 111 953 563 A | 1 | 903-20 · Circlip · [P428-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) |
-| N 010 802 2 | 1 | 903-20 · Oval-head screw · [P428-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) |
 | 111 953 553 | 1 | 903-20 · Valve · Windscreen washer system · [P428-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) |
 | 111 953 572 A | 1 | 903-20 · Spacer sleeve · [P428-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) |
 | 914 347 903 02 | 1 | 903-20 · Lock cylinder · with keys W/o stipulated lock number · [P428-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=428) |

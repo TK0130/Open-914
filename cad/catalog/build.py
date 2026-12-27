@@ -7,6 +7,7 @@ from body_tools import App, Part, v, X, Y, Z, cyl, prism, export_checked
 import MeshPart
 from lamps import lamp_shape,check_lamp
 from road_lamps import road_shape,check_road
+from machine import machine_shape,check_machine
 import numpy as np
 stage=root/'build/catalog'
 stage.mkdir(exist_ok=True,parents=True)
@@ -501,6 +502,7 @@ def shape(item):
     if title=='Retainers':return e_clip_shape(spec)
     if title=='PanelScrews':return tapping_shape(spec)
     if title=='TrimScrews':return trim_shape(spec)
+    if title=='MachineScrews':return machine_shape(spec,tapping_head,steel)
     if title=='SocketHeads':return socket_shape(**spec)
     if title=='Pins':return pin_shape(**spec)
     if title=='ShaftSeals':return shaft_seal(**spec)
@@ -535,7 +537,7 @@ def layout(items):
     packed=[]
     cache={}
     for key,item in items:
-        if item['group'] in ('PanelScrews','TrimScrews'):
+        if item['group'] in ('PanelScrews','TrimScrews','MachineScrews'):
             signature=json.dumps(item['dimensions'])
             if signature not in cache:cache[signature]=shape(item)
             q,name,color=cache[signature]
@@ -584,6 +586,8 @@ def build(title,items):
         if title=='HexNuts':
             spec=result[key]['dimensions']
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
+        if title=='MachineScrews':
+            result[key]['profileSamples']=check_machine(b,result[key]['dimensions'])
         if title=='SignalLamps':check_lamp(b,result[key]['dimensions'])
         if title=='RoadLamps':check_road(b,result[key]['dimensions'])
         if title in ('PanelScrews','TrimScrews'):

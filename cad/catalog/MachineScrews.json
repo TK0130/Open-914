@@ -1,0 +1,695 @@
+{
+  "PETN0141453": {
+    "number": "N 014 145 3",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN7985",
+      "diameter": 6,
+      "length": 30,
+      "pitch": 1.0,
+      "major": 5.974,
+      "rootRadius": 0.25,
+      "head": 12,
+      "height": 4.6,
+      "drive": 3,
+      "mouth": 6.9,
+      "gauge": 3.28,
+      "crown": 9.600000000000001
+    },
+    "rows": [
+      "P122-06"
+    ],
+    "name": "DIN7985 PH3 M6 x 30, pitch 1",
+    "color": "#a3a8a9",
+    "volume": 1028.7318921502438,
+    "lo": [
+      -1e-07,
+      -34.50381980908749,
+      -6.000000000000004
+    ],
+    "hi": [
+      12.000000000000002,
+      0.0,
+      6.000000099999996
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      6.286734424065799e-05,
+      5.399710109454716e-07
+    ]
+  },
+  "PETN0107271": {
+    "number": "N 010 727 1",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN84",
+      "diameter": 6,
+      "length": 30,
+      "pitch": 1.0,
+      "major": 5.974,
+      "rootRadius": 0.25,
+      "head": 10,
+      "height": 3.9,
+      "slot": 1.66,
+      "depth": 1.6
+    },
+    "rows": [
+      "P124-29"
+    ],
+    "name": "DIN84 slotted M6 x 30, pitch 1",
+    "color": "#a3a8a9",
+    "volume": 945.7084317257753,
+    "lo": [
+      18.0,
+      -33.9000002,
+      -5.000000100000005
+    ],
+    "hi": [
+      28.0,
+      0.0,
+      5.000000099999996
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      1.091593674118485e-05,
+      1.0576501052399822e-07
+    ]
+  },
+  "PETN0141423": {
+    "number": "N 014 142 3",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN7985",
+      "diameter": 6,
+      "length": 20,
+      "pitch": 1.0,
+      "major": 5.974,
+      "rootRadius": 0.25,
+      "head": 12,
+      "height": 4.6,
+      "drive": 3,
+      "mouth": 6.9,
+      "gauge": 3.28,
+      "crown": 9.600000000000001
+    },
+    "rows": [
+      "P318-23"
+    ],
+    "name": "DIN7985 PH3 M6 x 20, pitch 1",
+    "color": "#a3a8a9",
+    "volume": 803.2984134051399,
+    "lo": [
+      34.0,
+      -24.503819809087492,
+      -6.000000150000002
+    ],
+    "hi": [
+      46.0,
+      0.0,
+      5.999999949999998
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      4.596595965722372e-05,
+      3.274368171237765e-07
+    ]
+  },
+  "PETN0141405": {
+    "number": "N 014 140 5",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN7985",
+      "diameter": 6,
+      "length": 15,
+      "pitch": 1.0,
+      "major": 5.974,
+      "rootRadius": 0.25,
+      "head": 12,
+      "height": 4.6,
+      "drive": 3,
+      "mouth": 6.9,
+      "gauge": 3.28,
+      "crown": 9.600000000000001
+    },
+    "rows": [
+      "P356-21",
+      "P359-13"
+    ],
+    "name": "DIN7985 PH3 M6 x 15, pitch 1",
+    "color": "#a3a8a9",
+    "volume": 690.5816742365103,
+    "lo": [
+      52.0,
+      -19.503819809087492,
+      -6.00000015
+    ],
+    "hi": [
+      64.00000019999999,
+      0.0,
+      6.000000049999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      3.739974647487543e-05,
+      2.343360507535448e-07
+    ]
+  },
+  "PETN0107152": {
+    "number": "N 010 715 2",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN84",
+      "diameter": 6,
+      "length": 15,
+      "pitch": 1.0,
+      "major": 5.974,
+      "rootRadius": 0.25,
+      "head": 10,
+      "height": 3.9,
+      "slot": 1.66,
+      "depth": 1.6
+    },
+    "rows": [
+      "P102-30",
+      "P108-19"
+    ],
+    "name": "DIN84 slotted M6 x 15, pitch 1",
+    "color": "#a3a8a9",
+    "volume": 607.5581729060324,
+    "lo": [
+      70.0000001,
+      -18.9000002,
+      -5.000000100000002
+    ],
+    "hi": [
+      80.0000001,
+      0.0,
+      5.0000000999999985
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      7.393214445983176e-06,
+      5.170654088093119e-08
+    ]
+  },
+  "PETN0106981": {
+    "number": "N 010 698 1",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN84",
+      "diameter": 4,
+      "length": 12,
+      "pitch": 0.7,
+      "major": 3.978,
+      "rootRadius": 0.2,
+      "head": 7,
+      "height": 2.6,
+      "slot": 1.26,
+      "depth": 1.1
+    },
+    "rows": [
+      "P403-49"
+    ],
+    "name": "DIN84 slotted M4 x 12, pitch 0.7",
+    "color": "#a3a8a9",
+    "volume": 205.74254811719138,
+    "lo": [
+      86.0000001,
+      -14.600000199999998,
+      -3.500000100000002
+    ],
+    "hi": [
+      93.0000001,
+      0.0,
+      3.5000000999999976
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      1.3656755015745148e-06,
+      2.1624092693652934e-08
+    ]
+  },
+  "PET90014604402": {
+    "number": "900 146 044 02",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN7985",
+      "diameter": 6,
+      "length": 10,
+      "pitch": 1.0,
+      "major": 5.974,
+      "rootRadius": 0.25,
+      "head": 12,
+      "height": 4.6,
+      "drive": 3,
+      "mouth": 6.9,
+      "gauge": 3.28,
+      "crown": 9.600000000000001
+    },
+    "rows": [
+      "P331-58"
+    ],
+    "name": "DIN7985 PH3 M6 x 10, pitch 1",
+    "color": "#a3a8a9",
+    "volume": 577.8649354552085,
+    "lo": [
+      0.0,
+      -55.00763961817498,
+      -6.000000000000001
+    ],
+    "hi": [
+      12.0,
+      -40.50381980908749,
+      6.000000099999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      2.8614109169211588e-05,
+      1.5497732197156466e-07
+    ]
+  },
+  "PETN0141387": {
+    "number": "N 014 138 7",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN7985",
+      "diameter": 6,
+      "length": 10,
+      "pitch": 1.0,
+      "major": 5.974,
+      "rootRadius": 0.25,
+      "head": 12,
+      "height": 4.6,
+      "drive": 3,
+      "mouth": 6.9,
+      "gauge": 3.28,
+      "crown": 9.600000000000001
+    },
+    "rows": [
+      "P124-02",
+      "P387-26"
+    ],
+    "name": "DIN7985 PH3 M6 x 10, pitch 1",
+    "color": "#a3a8a9",
+    "volume": 577.8649354552084,
+    "lo": [
+      18.0,
+      -55.00763961817498,
+      -6.000000000000001
+    ],
+    "hi": [
+      30.0,
+      -40.50381980908749,
+      6.000000099999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      2.861410905552475e-05,
+      1.549773219123282e-07
+    ]
+  },
+  "PETN0107108": {
+    "number": "N 010 710 8",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN84",
+      "diameter": 6,
+      "length": 10,
+      "pitch": 1.0,
+      "major": 5.974,
+      "rootRadius": 0.25,
+      "head": 10,
+      "height": 3.9,
+      "slot": 1.66,
+      "depth": 1.6
+    },
+    "rows": [
+      "P107-39",
+      "P107-44",
+      "P108-21",
+      "P111-39",
+      "P124-27",
+      "P169-19"
+    ],
+    "name": "DIN84 slotted M6 x 10, pitch 1",
+    "color": "#a3a8a9",
+    "volume": 494.8414199965811,
+    "lo": [
+      36.0,
+      -54.40382000908749,
+      -5.000000100000002
+    ],
+    "hi": [
+      46.0,
+      -40.50381980908749,
+      5.0000000999999985
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      6.191710724579025e-06,
+      3.5483384214668375e-08
+    ]
+  },
+  "PETN0107042": {
+    "number": "N 010 704 2",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN84",
+      "diameter": 5,
+      "length": 10,
+      "pitch": 0.8,
+      "major": 4.976,
+      "rootRadius": 0.2,
+      "head": 8.5,
+      "height": 3.3,
+      "slot": 1.26,
+      "depth": 1.3
+    },
+    "rows": [
+      "P107-48",
+      "P123-63"
+    ],
+    "name": "DIN84 slotted M5 x 10, pitch 0.8",
+    "color": "#a3a8a9",
+    "volume": 325.57110977606067,
+    "lo": [
+      52.0,
+      -53.803820009087495,
+      -4.250000100000002
+    ],
+    "hi": [
+      60.5,
+      -40.50381980908749,
+      4.2500000999999985
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      3.0488415063700813e-06,
+      2.5493075397196906e-08
+    ]
+  },
+  "PET90014601102": {
+    "number": "900 146 011 02",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN7985",
+      "diameter": 4,
+      "length": 10,
+      "pitch": 0.7,
+      "major": 3.978,
+      "rootRadius": 0.2,
+      "head": 8,
+      "height": 3.1,
+      "drive": 2,
+      "mouth": 4.4,
+      "gauge": 2.29,
+      "crown": 6.4
+    },
+    "rows": [
+      "P282-30",
+      "P451-46"
+    ],
+    "name": "DIN7985 PH2 M4 x 10, pitch 0.7",
+    "color": "#a3a8a9",
+    "volume": 205.79508716570055,
+    "lo": [
+      66.5000001,
+      -53.545376834627035,
+      -4.000000000000001
+    ],
+    "hi": [
+      74.5000001,
+      -40.50381980908749,
+      3.999999999999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      4.991632812334501e-05,
+      6.947594011322959e-07
+    ]
+  },
+  "PETN0106971": {
+    "number": "N 010 697 1",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN84",
+      "diameter": 4,
+      "length": 10,
+      "pitch": 0.7,
+      "major": 3.978,
+      "rootRadius": 0.2,
+      "head": 7,
+      "height": 2.6,
+      "slot": 1.26,
+      "depth": 1.1
+    },
+    "rows": [
+      "P116-13"
+    ],
+    "name": "DIN84 slotted M4 x 10, pitch 0.7",
+    "color": "#a3a8a9",
+    "volume": 185.97811276149443,
+    "lo": [
+      80.5000001,
+      -53.10382000908749,
+      -3.5000001000000007
+    ],
+    "hi": [
+      87.5000001,
+      -40.50381980908749,
+      3.500000099999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      1.2493674148572609e-06,
+      1.787800668321612e-08
+    ]
+  },
+  "PETN0108111": {
+    "number": "N 010 811 1",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN85",
+      "diameter": 5,
+      "length": 8,
+      "pitch": 0.8,
+      "major": 4.976,
+      "rootRadius": 0.2,
+      "head": 10,
+      "height": 3.0,
+      "slot": 1.2,
+      "depth": 1.2
+    },
+    "rows": [
+      "P428-15"
+    ],
+    "name": "DIN85 slotted M5 x 8, pitch 0.8",
+    "color": "#a3a8a9",
+    "volume": 334.5163529987739,
+    "lo": [
+      0.0,
+      -72.00763981817497,
+      -5.000000100000001
+    ],
+    "hi": [
+      10.0,
+      -61.00763961817498,
+      5.000000099999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      9.830996646087442e-06,
+      4.81679793487276e-08
+    ]
+  },
+  "PETN0107032": {
+    "number": "N 010 703 2",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN84",
+      "diameter": 4,
+      "length": 8,
+      "pitch": 0.7,
+      "major": 3.978,
+      "rootRadius": 0.2,
+      "head": 7,
+      "height": 2.6,
+      "slot": 1.26,
+      "depth": 1.1
+    },
+    "rows": [
+      "P124-19",
+      "P396-44"
+    ],
+    "name": "DIN84 slotted M4 x 8, pitch 0.7",
+    "color": "#a3a8a9",
+    "volume": 166.2133940250944,
+    "lo": [
+      16.0,
+      -71.60763981817497,
+      -3.5000001000000007
+    ],
+    "hi": [
+      23.0,
+      -61.00763961817498,
+      3.500000099999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      1.1316077745959774e-06,
+      1.4313558204626462e-08
+    ]
+  },
+  "PET90014602102": {
+    "number": "900 146 021 02",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN7985",
+      "diameter": 3,
+      "length": 8,
+      "pitch": 0.5,
+      "major": 2.98,
+      "rootRadius": 0.1,
+      "head": 6,
+      "height": 2.4,
+      "drive": 1,
+      "mouth": 3,
+      "gauge": 1.85,
+      "crown": 4.800000000000001
+    },
+    "rows": [
+      "P361-52"
+    ],
+    "name": "DIN7985 PH1 M3 x 8, pitch 0.5",
+    "color": "#a3a8a9",
+    "volume": 93.08210330829243,
+    "lo": [
+      28.9999999,
+      -71.37168405701686,
+      -3.000000000000001
+    ],
+    "hi": [
+      35.0,
+      -61.00763961817498,
+      2.999999999999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      1.1093435389852857e-05,
+      2.68616617222414e-07
+    ]
+  },
+  "PETN0141274": {
+    "number": "N 014 127 4",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN7985",
+      "diameter": 5,
+      "length": 6,
+      "pitch": 0.8,
+      "major": 4.976,
+      "rootRadius": 0.2,
+      "head": 10,
+      "height": 3.8,
+      "drive": 2,
+      "mouth": 4.9,
+      "gauge": 3.02,
+      "crown": 8.0
+    },
+    "rows": [
+      "P329-17"
+    ],
+    "name": "DIN7985 PH2 M5 x 6, pitch 0.8",
+    "color": "#a3a8a9",
+    "volume": 303.80341812141046,
+    "lo": [
+      41.0,
+      -70.7501712491798,
+      -5.000000000000001
+    ],
+    "hi": [
+      51.0000001,
+      -61.00763961817498,
+      4.999999999999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      6.675847436099502e-05,
+      4.735786370198258e-07
+    ]
+  },
+  "PETN0106951": {
+    "number": "N 010 695 1",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN84",
+      "diameter": 4,
+      "length": 6,
+      "pitch": 0.7,
+      "major": 3.978,
+      "rootRadius": 0.2,
+      "head": 7,
+      "height": 2.6,
+      "slot": 1.26,
+      "depth": 1.1
+    },
+    "rows": [
+      "P403-55"
+    ],
+    "name": "DIN84 slotted M4 x 6, pitch 0.7",
+    "color": "#a3a8a9",
+    "volume": 146.44853677142103,
+    "lo": [
+      57.0,
+      -69.60763981817497,
+      -3.5000001000000007
+    ],
+    "hi": [
+      64.0,
+      -61.00763961817498,
+      3.500000099999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      1.0108082335591462e-06,
+      1.1052726968560993e-08
+    ]
+  },
+  "PETN0108022": {
+    "number": "N 010 802 2",
+    "group": "MachineScrews",
+    "dimensions": {
+      "standard": "DIN85",
+      "diameter": 3,
+      "length": 6,
+      "pitch": 0.5,
+      "major": 2.98,
+      "rootRadius": 0.1,
+      "head": 6,
+      "height": 1.8,
+      "slot": 0.8,
+      "depth": 0.7
+    },
+    "rows": [
+      "P428-19"
+    ],
+    "name": "DIN85 slotted M3 x 6, pitch 0.5",
+    "color": "#a3a8a9",
+    "volume": 78.29333964755148,
+    "lo": [
+      70.0,
+      -68.80763981817498,
+      -3.0000001000000007
+    ],
+    "hi": [
+      76.0,
+      -61.00763961817498,
+      3.000000099999999
+    ],
+    "profileSamples": 20,
+    "exchange": [
+      3.5638526298953366e-06,
+      5.4432671784210684e-08
+    ]
+  }
+}

@@ -4693,5 +4693,60 @@
     "state": "Study",
     "path": "cad/catalog/Pins.step",
     "note": "PET90030900200. Coiled pedal pin 6 x 28, free OD 6.29 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md."
+  },
+  "P083-35": {
+    "state": "Study",
+    "path": "cad/catalog/EndFloat.step",
+    "note": "PET021105281. End float shim 58.6 x 75.4 x 0.30 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md."
+  },
+  "P083-37": {
+    "state": "Study",
+    "path": "cad/catalog/EndFloat.step",
+    "note": "PET021105283. End float shim 58.6 x 75.4 x 0.32 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md."
+  },
+  "P083-39": {
+    "state": "Study",
+    "path": "cad/catalog/EndFloat.step",
+    "note": "PET021105285. End float shim 58.6 x 75.4 x 0.34 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md."
+  },
+  "P083-41": {
+    "state": "Study",
+    "path": "cad/catalog/EndFloat.step",
+    "note": "PET021105287. End float shim 58.6 x 75.4 x 0.36 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md."
+  },
+  "P083-43": {
+    "state": "Study",
+    "path": "cad/catalog/EndFloat.step",
+    "note": "PET021105289. End float shim 58.6 x 75.4 x 0.38 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md."
+  },
+  "P083-45": {
+    "state": "Study",
+    "path": "cad/catalog/EndFloat.step",
+    "note": "PET021105291. End float shim 58.6 x 75.4 x 0.24 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md."
+  },
+  "P083-24": {
+    "state": "Study",
+    "path": "cad/catalog/ShaftSeals.step",
+    "note": "PET029105245B. Flywheel seal 75 x 95 x 10 mm. Loose part only. Oil side up. The fan seal has a dust lip. Internal sections are estimates. Spring and stiffener are omitted. See cad/catalog/README.md."
+  },
+  "P083-26": {
+    "state": "Study",
+    "path": "cad/catalog/ShaftSeals.step",
+    "note": "PET021105247A. Fan seal with dust lip 42 x 62 x 10 mm. Loose part only. Oil side up. The fan seal has a dust lip. Internal sections are estimates. Spring and stiffener are omitted. See cad/catalog/README.md."
+  },
+  "P083-34": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET021105279. O-ring 58.6 ID x 3 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P137-31": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET021105279. O-ring 58.6 ID x 3 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P134-08": {
+    "state": "Study",
+    "path": "cad/catalog/ORings.step",
+    "note": "PET99970100640. O-ring 8 ID x 2 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
   }
 }

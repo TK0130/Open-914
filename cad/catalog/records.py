@@ -61,8 +61,13 @@ def washer(r):
     return dict(bore=bore,outside=outside,height=height,bevel=0)
 
 o_rings="""99970112440 99970159640 99970159840 99970113550 99970129840
-99970108450 99970135940 99970128640 99970135240 99970134340 99970105350"""
+99970108450 99970135940 99970128640 99970135240 99970134340 99970105350 021105279 99970100640"""
 def torus(r):
+    supplemental={'021105279':(58.6,3),'99970100640':(8,2)}
+    if compact(r) in supplemental:
+        assert r['name']=='O-ring' and r['detail'] in ('','for Flywheel')
+        bore,section=supplemental[compact(r)]
+        return dict(bore=bore,section=section)
     if not r['detail'] or r['id']=='P221-20':return
     assert r['name']=='O-ring' or compact(r)=='99970105350'
     dims=[float(a.replace(',','.')) for a in re.findall(r'\d+(?:,\d+)?',r['detail'])]
@@ -131,9 +136,24 @@ def pin(r):
     od,wall,lead={3:(3.4,.6,.5),5:(5.5,1,.9),6:(6.55,1.25,1.2)}[d]
     return dict(form='split',diameter=d,length=l,outside=od,wall=wall,lead=lead)
 
+shim_numbers='021105281 021105283 021105285 021105287 021105289 021105291'
+def flyshim(r):
+    assert r['name']=='Spacer' and r['plate']=='112-00'
+    h=float(r['detail'].split(' ')[0].replace(',','.'))
+    assert h==dict(zip(shim_numbers.split(),[.30,.32,.34,.36,.38,.24]))[compact(r)]
+    return dict(bore=58.6,outside=75.4,height=h)
+
+def crankseal(r):
+    assert r['name']=='Sealing ring'
+    fan=compact(r)=='021105247A'
+    od=62 if fan else 95
+    assert r['detail']==f'$ {od} MM'
+    return dict(bore=42 if fan else 75,outside=od,height=10,dust=fan)
+
 def register():
     return {**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),
             **family('SocketHeads',sockets,socket),**family('Pins',pins,pin),
+            **family('EndFloat',shim_numbers,flyshim),**family('ShaftSeals','021105247A 029105245B',crankseal),
             **family('ORings',o_rings,torus),**family('SealRings',' '.join(flat_sizes),flat)}
 if __name__=='__main__':
     d=register()

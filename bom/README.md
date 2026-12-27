@@ -4,12 +4,12 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,590 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,693 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,579 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,683 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [0 · Tools & labels](0.jsonl) | 0 | 2 | 9 | 12 | 23 | **23** | 125 |
-| [1 · Engine](1.jsonl) | 99 | 114 | 40 | 509 | 762 | **523** | 1046 |
+| [1 · Engine](1.jsonl) | 99 | 114 | 40 | 509 | 762 | **512** | 1046 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | **126** | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **255** | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **111** | 114 |
@@ -18,7 +18,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **145** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **659** | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **581** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2590** | **3105** |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2579** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -53,9 +53,18 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P080-37 | 039 101 275 | [GATempGuard. GA 2.0 oil service study. Verify fit and applicability. See cad/ga for sources and assumptions.](../cad/ga/GA20.step) | Study |
 | P083-04 | 039 105 101 A | [GACrank. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/BankCore.step for GAOffsetCrank. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine.](../cad/ga/GA20.step) | Study |
 | P083-08 | 021 105 209 A | [GATimingPinion. GA 2.0 static valve drive study. Inferred 28 teeth. Flanks and mesh need measurement. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |
+| P083-24 | 029 105 245 B | [PET029105245B. Flywheel seal 75 x 95 x 10 mm. Loose part only. Oil side up. The fan seal has a dust lip. Internal sections are estimates. Spring and stiffener are omitted. See cad/catalog/README.md.](../cad/catalog/ShaftSeals.step) | Study |
+| P083-26 | 021 105 247 A | [PET021105247A. Fan seal with dust lip 42 x 62 x 10 mm. Loose part only. Oil side up. The fan seal has a dust lip. Internal sections are estimates. Spring and stiffener are omitted. See cad/catalog/README.md.](../cad/catalog/ShaftSeals.step) | Study |
 | P083-30 | 022 105 273 A | [GAFlywheel. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P083-31 | 021 105 275 | [GALockPlate. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P083-32 | N 013 197 1 | [PETN0131971. Dowel 6 x 18 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md.](../cad/catalog/Pins.step) | Study |
+| P083-34 | 021 105 279 | [PET021105279. O-ring 58.6 ID x 3 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md.](../cad/catalog/ORings.step) | Study |
+| P083-35 | 021 105 281 | [PET021105281. End float shim 58.6 x 75.4 x 0.30 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md.](../cad/catalog/EndFloat.step) | Study |
+| P083-37 | 021 105 283 | [PET021105283. End float shim 58.6 x 75.4 x 0.32 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md.](../cad/catalog/EndFloat.step) | Study |
+| P083-39 | 021 105 285 | [PET021105285. End float shim 58.6 x 75.4 x 0.34 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md.](../cad/catalog/EndFloat.step) | Study |
+| P083-41 | 021 105 287 | [PET021105287. End float shim 58.6 x 75.4 x 0.36 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md.](../cad/catalog/EndFloat.step) | Study |
+| P083-43 | 021 105 289 | [PET021105289. End float shim 58.6 x 75.4 x 0.38 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md.](../cad/catalog/EndFloat.step) | Study |
+| P083-45 | 021 105 291 | [PET021105291. End float shim 58.6 x 75.4 x 0.24 mm. Loose part only. Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies. See cad/catalog/README.md.](../cad/catalog/EndFloat.step) | Study |
 | P083-49 | N 014 336 1 | [GAFlyBolt1 / GAFlyBolt2 / GAFlyBolt3 / GAFlyBolt4 / GAFlyBolt5. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P083-56 | 111 105 313 A | [GAPilot. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
 | P083-63 | 039 105 401 | [GARodRF / GARodLF / GARodRA / GARodLA. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits.](../cad/ga/GA20.step) | Study |
@@ -243,6 +252,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P132-51 | 900 075 085 02 | [MountFix1L / MountFix2L / MountFix1R / MountFix2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegFix1L / RegFix2L / RegFix1R / RegFix2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
 | P132-57 | 914 375 162 00 | [MountPad1L / MountPad2L / MountPad1R / MountPad2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegPad1L / RegPad2L / RegPad1R / RegPad2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
 | P132-59 | 900 910 022 02 | [MountLock1L / MountLock2L / MountLock1R / MountLock2R. Side-shift engine support. Image reference only. Case position and fit unresolved. RegLock1L / RegLock2L / RegLock1R / RegLock2R. Alternative fit study in cad/ga/Datums.step. Body registration unverified.](../cad/ga/Carrier.step) | Study |
+| P134-08 | 999 701 006 40 | [PET99970100640. O-ring 8 ID x 2 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md.](../cad/catalog/ORings.step) | Study |
 | P134-20 | 900 123 011 30 | [PET90012301130. Seal 22 x 27 x 1.5 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md.](../cad/catalog/SealRings.step) | Study |
 | P134-35 | 999 701 124 40 | [PET99970112440. O-ring 67.5 ID x 4 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md.](../cad/catalog/ORings.step) | Study |
 | P135-26 | 900 123 008 30 | [PET90012300830. Seal 14 x 20 x 1.5 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md.](../cad/catalog/SealRings.step) | Study |
@@ -260,6 +270,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P136-56 | 999 701 596 40 | [PET99970159640. O-ring 8.3 ID x 2.4 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md.](../cad/catalog/ORings.step) | Study |
 | P136-58 | 999 701 598 40 | [PET99970159840. O-ring 20.3 ID x 2.4 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md.](../cad/catalog/ORings.step) | Study |
 | P136-62 | N 013 804 2 | [PETN0138042. Seal 6 x 10 x 1 mm. Loose part only. Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application. See cad/catalog/README.md.](../cad/catalog/SealRings.step) | Study |
+| P137-31 | 021 105 279 | [PET021105279. O-ring 58.6 ID x 3 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md.](../cad/catalog/ORings.step) | Study |
 | P139-57 | 039 101 301 C | [GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/BankCylinders.step for GAOffsetBarrelLF, GAOffsetBarrelRF, GAOffsetBarrelLA, GAOffsetBarrelRA. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. cad/ga/GridBarrels.step GAGridBarrelLF, GAGridBarrelRF, GAGridBarrelLA, GAGridBarrelRA. Lower stud slots extend 4 mm. Check fin breaks on an original barrel.](../cad/ga/GA20.step) | Study |
 | P141-62 |  | [GACamBearing1R / GACamBearing1L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |
 | P142-03 |  | [GACamBearing2R / GACamBearing2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations.](../cad/ga/GA20.step) | Study |

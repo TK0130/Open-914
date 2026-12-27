@@ -23,6 +23,32 @@ Length under head and key width in mm. Inspect the recessed drive by rotating th
 | 900 067 008 03 | Socket head M6 x 1, 12 long, key 5 | [P445-58](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=445) |
 | 900 067 051 02 | Socket head M5 x 0.8, 10 long, key 4 | [P315-01](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=315) |
 
+## Flywheel shims
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petendfloat) · [STEP](EndFloat.step) · [FreeCAD](EndFloat.FCStd) · [Dimensions and exchange checks](EndFloat.json)
+
+Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 021 105 281 | End float shim 58.6 x 75.4 x 0.30 | [P083-35](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+| 021 105 283 | End float shim 58.6 x 75.4 x 0.32 | [P083-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+| 021 105 285 | End float shim 58.6 x 75.4 x 0.34 | [P083-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+| 021 105 287 | End float shim 58.6 x 75.4 x 0.36 | [P083-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+| 021 105 289 | End float shim 58.6 x 75.4 x 0.38 | [P083-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+| 021 105 291 | End float shim 58.6 x 75.4 x 0.24 | [P083-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+
+## Crankshaft seals
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petshaftseals) · [STEP](ShaftSeals.step) · [FreeCAD](ShaftSeals.FCStd) · [Dimensions and exchange checks](ShaftSeals.json)
+
+Oil side up. The fan seal has a dust lip. Internal sections are estimates. Spring and stiffener are omitted.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 029 105 245 B | Flywheel seal 75 x 95 x 10 | [P083-24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+| 021 105 247 A | Fan seal with dust lip 42 x 62 x 10 | [P083-26](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+
 ## Pins and detent ball
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petpins) · [STEP](Pins.step) · [FreeCAD](Pins.FCStd) · [Dimensions and exchange checks](Pins.json)
@@ -114,6 +140,7 @@ Free circular sections. First dimension is the bore. Verify compound, groove and
 | --- | --- | --- |
 | 999 701 286 40 | O-ring 160 ID x 3 section | [P221-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=221) |
 | 999 701 124 40 | O-ring 67.5 ID x 4 section | [P134-35](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=134) |
+| 021 105 279 | O-ring 58.6 ID x 3 section | [P083-34](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) · [P137-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=137) |
 | 999 701 053 50 | O-ring 39.2 ID x 3 section | [P135-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=135) |
 | 999 701 359 40 | O-ring 40 ID x 1.5 section | [P194-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=194) · [P220-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) · [P221-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=221) |
 | 999 701 084 50 | O-ring 25.3 ID x 2.4 section | [P184-50](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=184) · [P220-23](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=220) |
@@ -122,6 +149,7 @@ Free circular sections. First dimension is the bore. Verify compound, groove and
 | 999 701 343 40 | O-ring 12.42 ID x 1.78 section | [P262-02](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=262) |
 | 999 701 352 40 | O-ring 12 ID x 1.7 section | [P240-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=240) |
 | 999 701 596 40 | O-ring 8.3 ID x 2.4 section | [P135-34](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=135) · [P136-56](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=136) |
+| 999 701 006 40 | O-ring 8 ID x 2 section | [P134-08](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=134) |
 | 999 701 298 40 | O-ring 10 ID x 1 section | [P136-46](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=136) |
 
 ## Flat sealing rings

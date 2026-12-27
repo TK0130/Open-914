@@ -65,7 +65,10 @@ for o,blob in zip(meta,data):
         t=d['section']
         extent=[d['bore']+2*t]*2+[t]
         assert isclose(r['volume'],pi**2*(d['bore']+t)*t*t/4)
-    elif o['tray'] in ('SealRings','Washers'):
+    elif o['tray']=='ShaftSeals':
+        extent=[d['outside']]*2+[d['height']]
+        assert d['dust']==(k=='PET021105247A') and d['outside']-d['bore']==20
+    elif o['tray'] in ('SealRings','Washers','EndFloat'):
         extent=[d['outside']]*2+[d['height']]
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['height']/4)
     else:raise ValueError(o['tray'])
@@ -75,5 +78,13 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+fixture=read(here/'shaft-check.json')
+assert abs(fixture['start_x']-1691)<.001 and abs(fixture['flywheel_x']-1721.1)<.001
+assert set(fixture['trials'])=={k for k,v in expected.items() if v['group']=='EndFloat'}
+for k,pairs in fixture['trials'].items():
+    d=expected[k]['dimensions']
+    overlap=pi*(60**2-d['bore']**2)*d['height']/4
+    assert all(abs(pairs[key]-overlap)<.001 for key in ('GACrank','GAOffsetCrank'))
+    assert pairs['GAMain1']==pairs['GAFlywheel']==0
 assert not members and occurrences=={rid for rid,item in progress.items() if item['path'].startswith('cad/catalog/')}
 print(f'Catalog checked {len(meta)} distinct solids, {len(occurrences)} PET positions and {len(trays)} review groups.')

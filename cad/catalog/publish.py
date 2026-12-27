@@ -7,6 +7,8 @@ from webmesh import split_creases
 
 titles={
     'SocketHeads':('Socket head screws','Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter.'),
+    'EndFloat':('Flywheel shims','Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies.'),
+    'ShaftSeals':('Crankshaft seals','Oil side up. The fan seal has a dust lip. Internal sections are estimates. Spring and stiffener are omitted.'),
     'Pins':('Pins and detent ball','The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering.'),
     'HexBolts':('Hex bolts','Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade.'),
     'ORings':('O-rings','Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use.'),

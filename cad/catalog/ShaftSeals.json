@@ -1,0 +1,62 @@
+{
+  "PET029105245B": {
+    "number": "029 105 245 B",
+    "group": "ShaftSeals",
+    "dimensions": {
+      "bore": 75,
+      "outside": 95,
+      "height": 10,
+      "dust": false
+    },
+    "rows": [
+      "P083-24"
+    ],
+    "name": "Flywheel seal 75 x 95 x 10",
+    "color": "#584039",
+    "volume": 11403.040960802733,
+    "lo": [
+      0.0,
+      -95.0,
+      -5.0
+    ],
+    "hi": [
+      95.0,
+      0.0,
+      5.0
+    ],
+    "exchange": [
+      1.57160684466362e-09,
+      6.533130382406735e-13
+    ]
+  },
+  "PET021105247A": {
+    "number": "021 105 247 A",
+    "group": "ShaftSeals",
+    "dimensions": {
+      "bore": 42,
+      "outside": 62,
+      "height": 10,
+      "dust": true
+    },
+    "rows": [
+      "P083-26"
+    ],
+    "name": "Fan seal with dust lip 42 x 62 x 10",
+    "color": "#905747",
+    "volume": 7445.610144099447,
+    "lo": [
+      0.0,
+      -163.0,
+      -5.0
+    ],
+    "hi": [
+      62.0,
+      -101.0,
+      5.0
+    ],
+    "exchange": [
+      5.720721674151719e-10,
+      5.667749325367919e-13
+    ]
+  }
+}

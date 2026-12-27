@@ -10,6 +10,19 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Crankshaft seals and flywheel shims
+
+[Both seals](https://tk0130.github.io/Open-914/#petshaftseals) · [Shim comparison](https://tk0130.github.io/Open-914/#petendfloat) · [Trial against both crank models](shaft-check.json)
+
+![Fan and flywheel crank seals and 0.30 mm shim](shaft-review.png)
+
+The [Type 4 shim listing](https://shopping.flat4.co.jp/html/products/detail/11713) gives 75.4 OD and 58.6 ID. [GoWesty](https://gowesty.com/products/flywheel-shim-various-sizes) matches the six part numbers and thicknesses on [Porsche page 83](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83). [VW Classic Parts](https://www.volkswagen-classic-parts.com/catalog/en_uk/part/021105281) lists a 76 mm envelope for the 0.30 ring. The working series uses the more specific replacement dimensions, with thicknesses 0.24, 0.30, 0.32, 0.34, 0.36 and 0.38. The other 0.24 entry 021 105 292 stays open pending independent section dimensions.
+
+[The FreeCAD check](shaft_check.py) places each shim separately against the existing outboard thrust face at X 1691, with axis Y 0, Z 216. Both the GA20 and BankCore crankshafts have a 60 diameter at that plane. Each trial intersects the shaft by 0.70 radially, or 31.30–49.55 mm³ depending on thickness. The modeled flywheel starts at X 1721.1. Confirm the flywheel hub, shaft step, bearing flange and actual shim seat before adjusting any of them. This trial does not determine end play or which stack to use.
+
+* 021 105 247 A follows [Elring 040.363](https://www.kmotorshop.com/en/article-detail/view/66265/shaft-seal-crankshaft-040-363-elring-021105247a-021-105-247-b-0326-22), 42 × 62 × 10 with dust lip. 029 105 245 B follows [the flywheel seal](https://www.fvd.net/en/shop/crankshaft-to-flywheel-seal-hi-75x95x10mm-029105245b~p297843) and [Elring 326.798](https://www.intercars24.ee/products/294609-shaft-seal-crankshaft-el326798), 75 × 95 × 10 without dust lip. The section uses [radial seal construction drawings](https://dichtomatik.fst.com/-/media/files/dichtomatik/solution-sheets/en/dichtomatik_radialshaftseals_brochure_en_2026.pdf#page=8) to distinguish the two profiles. Carrier thickness, flexible web, contact angles and spring pocket are estimates. The lips meet a nominal shaft without preload. Neither reinforcement nor spring is modeled separately.
+* For 021 105 279, [Elring 762.270](https://www.kmotorshop.com/en/article-detail/view/85214/seal-ring-762-270-elring-021105279-021-105-279-40-76472-00) gives 58.6 ID, 64.6 OD and 3 section. The [914Rubber listing](https://914rubber.com/crankshaft-to-flywheel-o-ring) gives 50 × 1. Verify against an original groove. For 999 701 006 40, [Stoddard](https://old.stoddard.com/99970100640.html) gives 8 × 2. This case seal appears in the broad kit list and needs a vehicle applicability check.
+
 ### Pins and detent ball
 
 [Inspect the eight parts](https://tk0130.github.io/Open-914/#petpins)
@@ -50,6 +63,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

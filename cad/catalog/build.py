@@ -112,11 +112,37 @@ def pin_shape(form,diameter,length=None,chamfer=None,outside=None,wall=None,lead
     q.rotate(v(),X,90)
     return q,name,'#757e82'
 
+def shaft_seal(bore,outside,height,dust):
+    # Oil side opens toward +Z. A captured garter-spring groove follows the lip.
+    # Dimensions are radial offsets from the nominal journal and axial heights.
+    a=bore/2
+    assert outside-bore==20 and height==10
+    profile=[(9.5,0),(10,.5),(10,9.55),(9.55,10),(8.35,10),(8.35,2.65),
+             (7.95,2.25),(5.2,2.25),(4.68,2.52),(3.35,4.55),(2.95,8.15),
+             (2.68,8.45),(.98,8.45),(0,6.15),(1.85,3.68)]
+    if dust:
+        profile.extend([(2.12,2.86),(1.95,2.35),(.18,1.02),(.04,.45),
+                        (.46,.36),(2.96,1.26),(3.35,1.21)])
+    else:profile.extend([(2.68,1.34),(3.38,.86)])
+    profile.extend([(3.93,.32),(4.9,.32),(5.22,0)])
+    wire=[v(a+x,0,z) for x,z in profile]
+    q=Part.Face(Part.makePolygon(wire+[wire[0]])).revolve(v(),Z,360)
+    groove=Part.makeTorus(a+3.05,.83,6.52*Z,Z)
+    q=q.cut(groove)
+    assert not q.isInside(v(a+2.7,0,6.52),1.e-6,False)
+    assert q.isInside(v(a+.2,0,6.15),1.e-6,False)
+    assert bool(q.isInside(v(a+.38,0,.78),1.e-6,False))==dust
+    assert not q.isInside(v(a+6,0,5),1.e-6,False)
+    q.check(True)
+    name=('Fan seal with dust lip' if dust else 'Flywheel seal')+f' {bore} x {outside} x {height}'
+    return q,name,'#905747' if dust else '#584039'
+
 def shape(item):
     spec=item['dimensions']
     title=item['group']
     if title=='SocketHeads':return socket_shape(**spec)
     if title=='Pins':return pin_shape(**spec)
+    if title=='ShaftSeals':return shaft_seal(**spec)
     if title=='HexBolts':
         q=bolt_shape(**spec)
         d,l,p,k=map(spec.get,('diameter','length','pitch','height'))
@@ -136,6 +162,9 @@ def shape(item):
         ideal=pi*(d*d-bore*bore)*h/4
         name=('Washer' if title=='Washers' else 'Seal')+f' {bore:g} x {d:g} x {h:g}'
         color=steel if title=='Washers' or d>90 else '#bd8864'
+        if title=='EndFloat':
+            name=f'End float shim {bore:g} x {d:g} x {h:.2f}'
+            color=steel
     assert abs(q.Volume-ideal)<1.e-5
     return q,name,color
 

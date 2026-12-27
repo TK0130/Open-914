@@ -37,7 +37,25 @@ def measure(a,b):
     d=car[a].distToShape(car[b])[0]
     gaps[a+' '+b]=round(d,6)
     print(a,b,d,flush=True)
+# Require the clamping faces and both gasket sandwiches to seat on both
+# sides. Pairs that only touch can fall outside the broad-phase search.
+def seated(a,b):
+    measure(a,b)
+    assert gaps[a+' '+b]==0,(a,b)
+    common=car[a].common(car[b])
+    assert common.isValid() and not common.Solids,(a,b)
+    if b+' '+a not in hits:hits[a+' '+b]=0
 for s in 'LR':
+    for a,b in [('RearStub','RBInner1'),('RBInner1','RBInner2'),('RBInner2','RearHub'),
+                ('RearHub','StubWasher'),('StubWasher','StubNut')]:
+        seated(a+s,b+s)
+    for end,mate in [('In','DriveFlange'),('Out','RearStub')]:
+        key=lambda k:'CV'+k+end+s
+        seated(mate+s,key('Seal'))
+        for a,b in [('Seal','Race'),('Race','Liner'),('Liner','Cap'),('Cap','Bridge1'),('Cap','Bridge2')]:
+            seated(key(a),key(b))
+        for i in range(4):
+            seated(key('Bridge'+str(1+i//2)),key('Screw'+str(i+1)))
     for a,b in [('RearHub','RearDisc'),('RearHub','RBInner1'),('RearStub','RearHub'),
                 ('CVRaceIn','DriveFlange'),('CVRaceOut','RearStub'),('CVStarIn','HalfShaft'),
                 ('DriveSeal','DriveFlange'),('CVBall1Out','CVCageOut'),

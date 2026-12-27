@@ -377,12 +377,12 @@ Compare the 8.5 mm oil seal, radio washer and pump bracket pad. Edge radii and t
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petaxlehardware) · [STEP](AxleHardware.step) · [FreeCAD](AxleHardware.FCStd) · [Dimensions and exchange checks](AxleHardware.json)
 
-Compare the 45 mm CV bolt and a provisional M20 castle nut. The nut slot does not align with the existing cross drilling. Check the original before installation.
+45 mm CV screw and low M20 castle nut. At the trial thread phase the slots clear the pin on both revised stubs. Verify actual nut height, thread indexing and plate relief.
 
 | Number | Study | Catalog occurrences |
 | --- | --- | --- |
 | 893 407 237 | CV screw M8 x 45 / 8 mm twelve point | [P243-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=243) |
-| 901 332 806 00 | Axle nut M20 x 1.5 / DIN 935 trial | [P242-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=242) |
+| 901 332 806 00 | Axle nut M20 x 1.5 / DIN 979 trial | [P242-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=242) |
 
 ## Drivetrain and lamp nuts
 

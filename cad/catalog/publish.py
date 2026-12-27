@@ -28,7 +28,7 @@ titles={
     'ServiceRubber':('Rubber service parts','Compare the 8.5 mm oil seal, radio washer and pump bracket pad. Edge radii and the bolt opening in the pad are estimates. No installed compression.'),
     'RearSupport':('Rear stabilizer mount','16 mm split rubber support, alternate 04 reference. Profile estimated from the existing bar and strap. No allowance for rubber compression. Check the bar diameter first.'),
     'RearBearing':('Rear wheel bearing','42 x 75 x 37 alternate. Explode the two angular contact rows, inner races, cages and reinforced seals. The envelope is documented. Internal sections are estimates.'),
-    'AxleHardware':('Rear axle hardware','Compare the 45 mm CV bolt and a provisional M20 castle nut. The nut slot does not align with the existing cross drilling. Check the original before installation.'),
+    'AxleHardware':('Rear axle hardware','45 mm CV screw and low M20 castle nut. At the trial thread phase the slots clear the pin on both revised stubs. Verify actual nut height, thread indexing and plate relief.'),
     'DriveNuts':('Drivetrain and lamp nuts','M8 x 1 valve adjuster, two M10 alternatives and an M14 x 1.5 generator nut. Basic DIN sections. The M8 nut is incompatible with the GA study using M10 adjusters.'),
     'LocatingPins':('Dowels, sleeve and rivet','Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation.'),
     'MainSets':('Main bearing sets','Four alternatives for a standard case. Explode to separate the center shells. Bearing sizes refer to nominal crank journals. Widths and drillings need verification.'),

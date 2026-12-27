@@ -43,7 +43,7 @@ def castellated(s,tool):
         cut=slot.copy()
         cut.rotate(v(),Z,i*360/s['slots'])
         q=q.cut(cut)
-    return q,'Axle nut M20 x 1.5 / DIN 935 trial','#bfa175'
+    return q,'Axle nut M20 x 1.5 / DIN 979 trial','#bfa175'
 
 def audit(q,s,check_thread):
     bb=q.optimalBoundingBox(False)

@@ -429,8 +429,8 @@ def axle_hardware(r):
         return dict(**stud_end(8,45),grip=2,head=13,height=8,drive=8,depth=4.65,
                     fillet=.35,profileEstimated=True)
     assert r['name']=='Castle nut' and compact(r)=='90133280600'
-    return dict(diameter=20,pitch=1.5,minor=20-5*3**.5*1.5/8,flats=30,height=22,
-                floor=16,slot=4.5,crown=28,slots=6,profileEstimated=True)
+    return dict(diameter=20,pitch=1.5,minor=20-5*3**.5*1.5/8,flats=30,height=16,
+                floor=10,slot=4.5,crown=28,slots=6,standard='DIN 979 trial',profileEstimated=True)
 
 def rear_support(r):
     assert compact(r)=='90133379304' and r['pos']=='24' and r['name']=='Rubber mounting'

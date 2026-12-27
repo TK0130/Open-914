@@ -796,6 +796,10 @@ def build(title,items):
         if title=='AxleHardware':
             from axle_hardware import audit
             result[key]['checks']=audit(b,result[key]['dimensions'],check_thread)
+            if 'slots' in result[key]['dimensions']:
+                delta=[x.cut(y) for x,y in ((a,b),(b,a))]
+                assert all(q.isValid() and not q.Solids for q in delta)
+                result[key]['difference']=[len(q.Solids) for q in delta]
         if title=='LocatingPins':
             from locating import measure
             result[key]['checks']=measure(b,result[key]['dimensions'])

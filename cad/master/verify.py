@@ -1984,12 +1984,37 @@ assert interfaces==dict(rear_axle_X=1940,rear_axle_Z=150,metal_output_span=236,i
                         input_above_output=66,disc_diameter=215,wheel_bearing_width=37,wheel_bearing_od=75)
 assert len(ElementTree.parse(drive/"section.svg").findall(".//{*}title"))>60
 drive_tests=read(drive/"interference.json")
-assert len(drive_tests)==1190 and all(0<=v<.001 for v in drive_tests.values())
+assert len(drive_tests)==1210 and all(0<=v<.001 for v in drive_tests.values())
 for pair in ("GearCase DiffCover","InputEnd ClutchDisc","HalfShaftR CVStarInR","CVStarInR CVCageInR",
              "RearDiscL RearHubL","RetainerL2 RearHubL","Lug1RL RearHubL","RearStubR RBInner2R"):
     assert pair in drive_tests,pair
 drive_gaps=read(drive/"dimensions.json")
-assert len(drive_gaps)==23 and min(drive_gaps.values())>0
+assert len(drive_gaps)==73 and min(drive_gaps.values())==0
+required_seats=set()
+for side in 'LR':
+    for first,second in [('RearStub','RBInner1'),('RBInner1','RBInner2'),('RBInner2','RearHub'),
+                         ('RearHub','RBInner1'),('RearHub','StubWasher'),('StubWasher','StubNut')]:
+        required_seats.add(first+side+' '+second+side)
+    for end,mate in [('In','DriveFlange'),('Out','RearStub')]:
+        prefix='CV'
+        suffix=end+side
+        required_seats.add(mate+side+' CVSeal'+suffix)
+        for first,second in [('Seal','Race'),('Race','Liner'),('Liner','Cap'),('Cap','Bridge1'),('Cap','Bridge2')]:
+            required_seats.add(prefix+first+suffix+' CV'+second+suffix)
+        for index in range(4):
+            required_seats.add('CVBridge'+str(1+index//2)+suffix+' CVScrew'+str(index+1)+suffix)
+assert {key for key,mm in drive_gaps.items() if mm==0}==required_seats
+for pair in required_seats:
+    assert pair in drive_tests or ' '.join(reversed(pair.split())) in drive_tests
+fit_keys=set(features(drive/'RearAxleFit.FCStd'))
+assert len(fit_keys)==44 and {'RearStubR','StubPinR','StubWasherR','RearHubR','WEPlateR','WESeatR',
+                               'PET90133280600','PET99905303500InnerA','PET99905303500InnerB'}<=fit_keys
+fit_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(drive/'RearAxleFit.step').read_bytes())
+assert len(fit_products)==45 and {v.split()[0].decode() for v in fit_products[1:]}==fit_keys
+seats=read(drive/'axle-seats.json')
+assert len(seats['native'])==5 and set(seats['native'])==set(seats['step'])
+for k,area in seats['native'].items():
+    assert area>25 and abs(area-seats['step'][k])<.001
 for side in "LR":
     assert abs(drive_gaps["RearHub"+side+" RearDisc"+side]-.1)<1e-4
     assert abs(drive_gaps["CVRaceIn"+side+" DriveFlange"+side]-.5)<1e-4

@@ -7337,12 +7337,12 @@
   "P243-16": {
     "state": "Study",
     "path": "cad/catalog/AxleHardware.step",
-    "note": "PET893407237. CV screw M8 x 45 / 8 mm twelve point. Dimensions in mm. Loose part only. Compare the 45 mm CV bolt and a provisional M20 castle nut. The nut slot does not align with the existing cross drilling. Check the original before installation. See cad/catalog/README.md."
+    "note": "PET893407237. CV screw M8 x 45 / 8 mm twelve point. Dimensions in mm. Loose part only. 45 mm CV screw and low M20 castle nut. At the trial thread phase the slots clear the pin on both revised stubs. Verify actual nut height, thread indexing and plate relief. See cad/catalog/README.md."
   },
   "P242-47": {
     "state": "Study",
     "path": "cad/catalog/AxleHardware.step",
-    "note": "PET90133280600. Axle nut M20 x 1.5 / DIN 935 trial. Dimensions in mm. Loose part only. Compare the 45 mm CV bolt and a provisional M20 castle nut. The nut slot does not align with the existing cross drilling. Check the original before installation. See cad/catalog/README.md."
+    "note": "PET90133280600. Axle nut M20 x 1.5 / DIN 979 trial. Dimensions in mm. Loose part only. 45 mm CV screw and low M20 castle nut. At the trial thread phase the slots clear the pin on both revised stubs. Verify actual nut height, thread indexing and plate relief. See cad/catalog/README.md."
   },
   "P246-05": {
     "state": "Study",

@@ -51,14 +51,28 @@ The [WEVO identification photographs on page 6](https://356-5speed.com/wp-conten
 
 Each joint contains an outer race, six balls, windowed cage, inner star, spring washer, circlip, two seals, boot, end cap and mounting hardware. The [Type 1 and 914 comparison](https://www.thesamba.com/vw/forum/viewtopic.php?p=7487404) provides a starting point for the assumed 32 joint width and 15.75 balls. The five-degree alternating tracks, cage windows and ball pitch are a static reconstruction. They do not define conjugate tracks, joint travel, preload or assembly instructions. The rear stub uses the catalog's 4 × 40 cotter shown before bending. Nut, split pin, dust seals and bearing components remain independently selectable. Hover labels for subcomponents can identify their parent assembly.
 
+### Wheel-end fit review
+
+[Right-hand alternative in FreeCAD](RearAxleFit.FCStd) · [STEP](RearAxleFit.step) · [Dimensions, sources and checks](../catalog/README.md#rear-wheel-bearing-and-axle-hardware) · [Contact areas in mm²](axle-seats.json)
+
+![Trial nut and stub thread section with cotter clearance](../catalog/axle-section.svg)
+
+![Threaded stub axle, relieved clamping plate and hub journal](axle-fit.png)
+
+The 42 mm journal now seats against both inner races. The races meet at absolute Y 679.75 and seat between the stub shoulder at 661.25 and the hub shoulder at 698.25. The 3.4 washer spans 730 to 733.4. The hole through the M20 × 1.5 thread remains at 747. These are nominal model stations. Actual interference, bearing preload and thread phase require measurements.
+
+The 44-part review assembly uses the alternate bearing and low castle nut in place of the installed variants. Its inboard race contacts the stub over only 25.23 mm². Confirm the shoulder and corner radii before inferring that this surface can carry load. The assembly omits the disc and retainer screws to expose the bearing interfaces.
+
+All four CV joints retain their shaft and flange datums. The paired plates have a relieved underside at the boot neck and a separate head-side chamfer. The seated screw length reaches 8.10 past the receiving face. The smooth receiving bores cannot establish thread engagement or safe bolt length.
+
 ## Verification and next measurements
 
 [Mesh closure and area](checks.json) · [Installed interference](interference.json) · [Static gaps in mm](dimensions.json) · [Adaptive STEP checks](exchange.json)
 
-The installed check compares each new solid with its neighbors, including the existing disc screws, rear rims and body. The 1,190 pairs with overlapping bounding boxes all returned zero common solid volume at the recorded precision. The two wheel hubs sit 0.10 mm from the inner disc faces. Each shaft has 0.50 mm between the CV race and its mating metal flange for the gasket. The static gaps serve to locate interfaces for review. They are not manufacturing tolerances. The separate [rear tire and wheel conflicts](../fitments/README.md#wheels-and-brakes) remain open.
+The installed check compares each new solid with its neighbors, including the existing disc screws, rear rims and body. The 1,210 checked pairs returned zero common solid volume at the recorded precision. The gap audit includes 52 required contacts across the two wheel ends and four CV joints. The two wheel hubs sit 0.10 mm from the inner disc faces. Each shaft has 0.50 mm between the CV race and its mating metal flange for the gasket. The static gaps serve to locate interfaces for review. They are not manufacturing tolerances. The separate [rear tire and wheel conflicts](../fitments/README.md#wheels-and-brakes) remain open.
 
 Four parts need adaptive integration because ordinary STEP mass calculations differ across trimmed surfaces. The exchange report compares the native and reopened boundaries in both directions and recalculates volumes and centroids with OCP. STEP may split or merge periodic edges. Independent checks require boundary and centroid errors below 0.001 mm and volume difference below 0.1 mm³. These limits check file conversion only.
 
 To improve this study, measure the bell face to differential axis, both output faces against the case center plane, the distance between CV faces at ride height, the bare axle spline diameters and the hub's bearing shoulders. Include the gearbox code, the axle type, the measurement tools and any replacement history in a [fit report](https://github.com/TK0130/Open-914/issues/new).
 
-Rebuild from the repository root using the [master guide](../master/README.md). The section and interface inputs live in [layout.py](layout.py), [gear.py](gear.py), [clutch.py](clutch.py), [shafts.py](shafts.py) and [hubs.py](hubs.py). Run the drive assembly before the master, then the installed check and adaptive exchange checks. For the section, run `cad/drive/sections.py` in FreeCAD Python and `python cad/drive/drawing.py`. For the sheets, run Blender 3.5 with `--background --python cad/cabin/studio.py -- Drive Box Joint Star WheelEnd Stack Shaft Tail Hub Casting`, then `python cad/drive/board.py` with Pillow.
+Rebuild from the repository root using the [master guide](../master/README.md). The section and interface inputs live in [layout.py](layout.py), [gear.py](gear.py), [clutch.py](clutch.py), [shafts.py](shafts.py) and [hubs.py](hubs.py). Run the drive assembly before the master, then the installed check and adaptive exchange checks. Regenerate the alternate corner with [axle_fit.py](../catalog/axle_fit.py) after rebuilding the hardware, bearing and wheel ends. The [fit checks](../catalog/axle_check.py), [nut section](../catalog/axle_section.py) and [CV section](../catalog/cv_section.py) use FreeCAD Python. For the section, run `cad/drive/sections.py` in FreeCAD Python and `python cad/drive/drawing.py`. For the sheets, run Blender 3.5 with `--background --python cad/cabin/studio.py -- Drive Box Joint Star WheelEnd Stack Shaft Tail Hub Casting`, then `python cad/drive/board.py` with Pillow.

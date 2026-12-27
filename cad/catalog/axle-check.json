@@ -10,11 +10,15 @@
         0
       ],
       "InnerA-RearHub": [
-        0.04,
+        0.0,
         0
       ],
       "InnerB-RearHub": [
-        0.04,
+        0.0,
+        0
+      ],
+      "InnerB-RearStub": [
+        0.0,
         0
       ],
       "SealA-WEPlate": [
@@ -26,22 +30,92 @@
         0
       ],
       "SealB-RearStub": [
-        4.005208,
+        3.920905,
         0
       ],
       "SealA-RearHub": [
-        1.623769,
+        1.517391,
         0
       ]
     },
-    "hubDiameter": 41.92,
+    "clampAreas": {
+      "RearStub-RBInner1": 140.2897,
+      "RBInner1-RBInner2": 611.44735,
+      "RBInner2-RearHub": 540.95279,
+      "RearHub-StubWasher": 1122.6717,
+      "StubWasher-StubNut": 452.57156,
+      "RearStub-InnerB": 25.23202,
+      "InnerB-InnerA": 494.54952,
+      "InnerA-RearHub": 425.8951,
+      "StubWasher-Alternative": 249.31679
+    },
+    "hubDiameter": 42.0,
     "nut": {
-      "washer": 733.5,
+      "washer": 733.4,
       "pinAxis": 747.0,
-      "slotFloor": 749.5,
-      "pinOverlap": 153.170645,
-      "nominalPinShortfall": 4.5,
-      "endProjection": 1.0
+      "slotFloor": 743.4,
+      "pinOverlap": 0,
+      "gaugeOverlap": 0,
+      "threadOverlap": 0,
+      "washerOverlap": 0,
+      "boreOverlap": 0,
+      "installedGaugeOverlap": 0,
+      "threadWitness": {
+        "radius": 9.5,
+        "male": [
+          [
+            1.14564,
+            1.85274
+          ],
+          [
+            2.64559,
+            3.35272
+          ],
+          [
+            4.14561,
+            4.85272
+          ],
+          [
+            5.64561,
+            6.35272
+          ],
+          [
+            7.14561,
+            7.85272
+          ],
+          [
+            8.64561,
+            9.0
+          ]
+        ],
+        "female": [
+          [
+            1.88159,
+            2.61674
+          ],
+          [
+            3.38159,
+            4.11673
+          ],
+          [
+            4.8816,
+            5.61674
+          ],
+          [
+            6.38159,
+            7.11673
+          ],
+          [
+            7.8816,
+            8.61674
+          ]
+        ],
+        "minAxialGap": 0.02885
+      },
+      "floorMargin": 1.6,
+      "sideMargin": 0.25,
+      "topMargin": 0.4,
+      "stubBeyondNut": 5.1
     },
     "cv": {
       "In1": {
@@ -51,15 +125,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "In2": {
         "bore": [
@@ -68,15 +142,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "In3": {
         "bore": [
@@ -85,15 +159,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "In4": {
         "bore": [
@@ -102,15 +176,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "Out1": {
         "bore": [
@@ -119,15 +193,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "Out2": {
         "bore": [
@@ -136,15 +210,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "Out3": {
         "bore": [
@@ -153,15 +227,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "Out4": {
         "bore": [
@@ -170,15 +244,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       }
     }
   },
@@ -193,11 +267,15 @@
         0
       ],
       "InnerA-RearHub": [
-        0.04,
+        0.0,
         0
       ],
       "InnerB-RearHub": [
-        0.04,
+        0.0,
+        0
+      ],
+      "InnerB-RearStub": [
+        0.0,
         0
       ],
       "SealA-WEPlate": [
@@ -209,22 +287,96 @@
         0
       ],
       "SealB-RearStub": [
-        4.005208,
+        3.920905,
         0
       ],
       "SealA-RearHub": [
-        1.623769,
+        1.517391,
         0
       ]
     },
-    "hubDiameter": 41.92,
+    "clampAreas": {
+      "RearStub-RBInner1": 140.2897,
+      "RBInner1-RBInner2": 611.44735,
+      "RBInner2-RearHub": 540.95279,
+      "RearHub-StubWasher": 1122.6717,
+      "StubWasher-StubNut": 452.57156,
+      "RearStub-InnerB": 25.23202,
+      "InnerB-InnerA": 494.54952,
+      "InnerA-RearHub": 425.8951,
+      "StubWasher-Alternative": 249.31679
+    },
+    "hubDiameter": 42.0,
     "nut": {
-      "washer": 733.5,
+      "washer": 733.4,
       "pinAxis": 747.0,
-      "slotFloor": 749.5,
-      "pinOverlap": 153.170645,
-      "nominalPinShortfall": 4.5,
-      "endProjection": 1.0
+      "slotFloor": 743.4,
+      "pinOverlap": 0,
+      "gaugeOverlap": 0,
+      "threadOverlap": 0,
+      "washerOverlap": 0,
+      "boreOverlap": 0,
+      "installedGaugeOverlap": 0,
+      "threadWitness": {
+        "radius": 9.5,
+        "male": [
+          [
+            1.0,
+            1.10269
+          ],
+          [
+            1.89564,
+            2.60272
+          ],
+          [
+            3.39562,
+            4.10273
+          ],
+          [
+            4.89561,
+            5.60272
+          ],
+          [
+            6.39561,
+            7.10273
+          ],
+          [
+            7.89561,
+            8.60272
+          ]
+        ],
+        "female": [
+          [
+            1.3,
+            1.86675
+          ],
+          [
+            2.63158,
+            3.36674
+          ],
+          [
+            4.13159,
+            4.86674
+          ],
+          [
+            5.63159,
+            6.36673
+          ],
+          [
+            7.1316,
+            7.86675
+          ],
+          [
+            8.63158,
+            9.0
+          ]
+        ],
+        "minAxialGap": 0.02886
+      },
+      "floorMargin": 1.6,
+      "sideMargin": 0.25,
+      "topMargin": 0.4,
+      "stubBeyondNut": 5.1
     },
     "cv": {
       "In1": {
@@ -234,15 +386,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "In2": {
         "bore": [
@@ -251,15 +403,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "In3": {
         "bore": [
@@ -268,15 +420,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "In4": {
         "bore": [
@@ -285,15 +437,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "Out1": {
         "bore": [
@@ -302,15 +454,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "Out2": {
         "bore": [
@@ -319,15 +471,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "Out3": {
         "bore": [
@@ -336,15 +488,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       },
       "Out4": {
         "bore": [
@@ -353,15 +505,15 @@
           8.6,
           8.16
         ],
-        "stack": 36.99,
+        "stack": 36.9,
         "reach": [
-          8.01,
-          11.01
+          8.1,
+          11.1
         ],
         "radial": 0.094,
-        "neckOverlap": 0.004437,
-        "seatLift": 0.007071,
-        "oldSeatGap": 0.11
+        "neckOverlap": 0,
+        "headArea": 66.25619,
+        "installedSeatGap": 0.0
       }
     }
   }

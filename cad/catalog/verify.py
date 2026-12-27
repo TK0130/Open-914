@@ -59,6 +59,10 @@ for o,blob in zip(meta,data):
     assert r['number']==o['number'] and o['row']==r['rows'][0] and o['occurrences']==r['rows']
     drilled=o['tray'] in ('MainSets','MainJournals')
     max_volume,max_center=(.08,.0002) if o['tray']=='RearBearing' else (.03,.000025) if drilled else (.001,.00001)
+    if k=='PET90133280600':
+        # Helical slot intersections change the quadrature on reimport.
+        assert r['difference']==[0,0]
+        max_volume,max_center=.005,.00002
     assert r['volume']>0 and 0<=r['exchange'][0]<max_volume
     assert 0<=r['exchange'][1]<max_center
     for rid in r['rows']:
@@ -101,7 +105,7 @@ for o,blob in zip(meta,data):
             assert r['checks']==dict(points=12,profileSamples=20)
             extent=[d['head'],d['length']+d['height'],d['head']]
         else:
-            assert r['checks']==dict(slots=6,leadSamples=59)
+            assert r['checks']==dict(slots=6,leadSamples=27)
             extent=[2*d['flats']/sqrt(3),d['flats'],d['height']]
     elif o['tray']=='LocatingPins':
         D=d['diameter']
@@ -415,21 +419,32 @@ for o,blob in zip(meta,data):
 axle=read(here/'axle-check.json')
 assert set(axle)=={'L','R'}
 for trial in axle.values():
-    assert trial['hubDiameter']==41.92
+    assert trial['hubDiameter']==42
+    assert len(trial['clampAreas'])==9 and min(trial['clampAreas'].values())>1
     contacts=trial['contacts']
-    assert len(contacts)==8 and all(volume==0 for gap,volume in contacts.values())
+    assert len(contacts)==9 and all(volume==0 for gap,volume in contacts.values())
     for k in ('Outer-WESeat','Outer-WEPlate'):assert contacts[k][0]==0
-    for k in ('InnerA-RearHub','InnerB-RearHub'):assert contacts[k][0]==.04
+    for k in ('InnerA-RearHub','InnerB-RearHub','InnerB-RearStub'):assert contacts[k][0]==0
     for k in ('SealA-WEPlate','SealB-WESeat'):assert contacts[k][0]==.32
     nut=trial['nut']
-    assert nut['slotFloor']+2-nut['pinAxis']==nut['nominalPinShortfall']==4.5
-    assert 153<nut['pinOverlap']<154 and nut['endProjection']==1
+    assert all(nut[key]==0 for key in ('pinOverlap','gaugeOverlap','threadOverlap','washerOverlap',
+                                       'boreOverlap','installedGaugeOverlap'))
+    assert nut['slotFloor']==743.4 and nut['pinAxis']==747 and nut['washer']==733.4
+    assert [nut[k] for k in ('floorMargin','sideMargin','topMargin','stubBeyondNut')]==[1.6,.25,.4,5.1]
+    witness=nut['threadWitness']
+    assert 0<witness['minAxialGap']<.03
+    for part in ['male','female']:
+        spans=witness[part]
+        # The first interval can start on the probe boundary or the entry
+        # chamfer. Only compare starts of turns beyond that interruption.
+        assert len(spans)>=5 and all(abs(b[0]-a[0]-1.5)<.001 for a,b in zip(spans[1:],spans[2:]))
+        assert all(.69<b-a<.75 for a,b in spans[1:-1])
     assert set(trial['cv'])=={end+str(j) for end in ('In','Out') for j in range(1,5)}
     for joint in trial['cv'].values():
-        assert joint['bore']==[8.56,8.6,8.6,8.16] and joint['stack']==36.99
-        assert joint['reach']==[8.01,11.01] and joint['radial']==.094
-        assert .0044<joint['neckOverlap']<.0045 and joint['seatLift']==.007071
-        assert joint['oldSeatGap']==.11
+        assert joint['bore']==[8.56,8.6,8.6,8.16] and joint['stack']==36.9
+        assert joint['reach']==[8.1,11.1] and joint['radial']==.094
+        assert joint['neckOverlap']==joint['installedSeatGap']==0
+        assert isclose(joint['headArea'],pi*(6.5**2-4.6**2),abs_tol=.00001)
 adjusters=read(here/'adjuster-check.json')
 assert set(adjusters)=={i+j+k for i in 'IE' for j in 'AB' for k in 'RL'}
 for tag,t in adjusters.items():

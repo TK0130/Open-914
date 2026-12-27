@@ -2,6 +2,20 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Headlamp and fog bulbs
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petroadlamps) · [STEP](RoadLamps.step) · [FreeCAD](RoadLamps.FCStd) · [Dimensions and exchange checks](RoadLamps.json)
+
+Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 999 631 202 90 | 12 V H4 60/55 W, P43t, glass OD 17 | [P445-06](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=445) · [P460-53](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=460) |
+| 900 631 109 90 | 12 V R2 45/40 W, P45t, glass OD 41 | [P445-01](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=445) |
+| 900 631 126 90 | 12 V H3 55 W, PK22s, glass OD 11.5 | [P446-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=446) · [P448-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=448) |
+| 900 631 130 90 | 12 V F2 35 W, BA20s, glass OD 36 | [P446-25](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=446) · [P460-23](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=460) |
+| 900 631 125 90 | 12 V H1 55 W, P14.5s, glass OD 8.5 | [P446-34](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=446) |
+
 ## Signal and interior lamps
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petsignallamps) · [STEP](SignalLamps.step) · [FreeCAD](SignalLamps.FCStd) · [Dimensions and exchange checks](SignalLamps.json)

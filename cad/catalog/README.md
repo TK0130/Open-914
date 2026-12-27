@@ -10,6 +10,28 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Headlamp and fog bulbs
+
+[Inspect five lamp options](https://tk0130.github.io/Open-914/#petroadlamps) · [STEP, FreeCAD and all eight PET positions](index.md#headlamp-and-fog-bulbs)
+
+![Dual beam bulbs and cabled H3](road-review.png)
+
+![H1, F2 and P43t cap detail](fog-review.png)
+
+These are 12 V service examples. PET lists alternatives and accessories, including European lighting and exclusions for the 1.8. No replaceable bulb has been put in the US sealed beam. P446-29 prints 6/12 V. P448-17 specifies 12 V for the same H3 number.
+
+| PET and replacement references | Glass Ø × body length | Datum and features |
+| --- | --- | --- |
+| [900 631 130 90](https://www.alleuro.com/Parts/Flosser/072601-012400) · Flösser 3329 F2, 35 W | 36 × 67 limits | BA20s. Unequal 4.5 and 3 keys project 2 from the 20.1 shell. Light center 30 above the key face. |
+| [900 631 125 90](https://www.design911.co.uk/parts/90063112590/) · [OSRAM H1 64150](https://www.osram.com/ecat/ORIGINAL%20LINE-Halogen%20headlight%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057023/ZMP_61208/) | 8.5 × 62.5 | P14.5s, 24 flange with chord and 14.4 axial-view pin separation along the major direction. Filament starts at 25 and spans 5. |
+| [900 631 126 90](https://www.design911.co.uk/p/halogen-bulb-h3-12v-55w-90063112690/) · [OSRAM H3 64151](https://www.osram.com/ecat/ORIGINAL%20LINE-Halogen%20headlight%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057023/ZMP_61217/) | 11.5 × 42 excluding lead | PK22s 22.2 keyed flange. Transverse 5 filament centered at 18. [Ushio 1000789](https://prolight.info/pdf_specs/Ushio_Graphic_Arts.pdf#page=35) supplies the 110 lead reference. The free bend follows two tangent arcs. |
+| [999 631 202 90](https://www.delawareporscheparts.com/oem-parts/porsche-bulb-99963120290) · [OSRAM H4 64193](https://www.osram.com/ecat/ORIGINAL%20LINE-Halogen%20headlight%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057023/ZMP_61180/) | 17 × 82 | P43t, 43 flange, 38 register, 7.95 and 6 keys. The driving filament runs from 22.3 to 26.8. Passing filament starts at 28.5. |
+| [900 631 109 90](https://sierramadrecollection.com/products/porsche-euro-headlight-bulb-12-volt-45-40w-p45t-900-631-109-90) · Flösser 3940 R2, [45/40 W length reference](https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0b5bf115-7c8b-4ded-86a0-86f4ad0a64db.pdf#page=91) | 41 × 75 | P45t with 47, 44.8 and 41.3 steps and 2.9 slot. U-shaped driving coil envelope. Passing filament starts at 28.5. |
+
+The [Flösser drawings and product photographs, PDF pages 14, 17, 19 and 34](https://flosser.com/fileadmin/user_upload/50-downloads/2024/Floesser_Katalog_2024_A4_16_08_23.pdf#page=34) guide the globe, sealed tips, retainers and terminals. [Tungsram PDF pages 8 and 17](https://www.lamptech.co.uk/Documents/Components/Tungsram%20-%20Lamp%20Components%20-%20Caps%20-%20199x%20HU.pdf#page=17) dimension the caps. [UN R37, sheets H1, H3 and H4](https://digitallibrary.un.org/record/640039/files/E_ECE_324_Rev.1_Add.36_Rev.5_E_ECE_TRANS_505_Rev.1_Add.36_Rev.5-EN.pdf#page=26) and [R2](https://digitallibrary.un.org/record/640039/files/E_ECE_324_Rev.1_Add.36_Rev.5_E_ECE_TRANS_505_Rev.1_Add.36_Rev.5-EN.pdf#page=135) give the reference planes, axial limits and filament layout. Both passing filaments span 5.5 above shields with 15° edges.
+
+[Geometry and gauge tests](road_lamps.py) probe the flange flats, keys, notches, terminal holes, glass walls, filament locations and shields as applicable, before export and on imported STEP. H1, H3 and H4 use maximum forward reaches of 44, 32 and 55. The 46 R2 reach, F2 solder height, forming details, blade dimensions and positions, supports, lead termination, glass thickness and black mask boundary are estimates. One continuous inspection solid per lamp with a sealed void. The geometry does not establish connector fit, optical performance or regulatory compliance.
+
 ### Signal and interior lamps
 
 [Inspect the lamps](https://tk0130.github.io/Open-914/#petsignallamps) · [PET positions and downloads](index.md#signal-and-interior-lamps) · [Rear housing trial](lamp-check.json)

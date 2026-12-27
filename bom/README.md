@@ -6,7 +6,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,372 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,611 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,364 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,606 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -19,8 +19,8 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **150** | 137 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **131** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **597** | 403 |
-| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **517** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2372** | **3105** |
+| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **509** | 400 |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2364** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -1191,6 +1191,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P444-44 | N 014 750 3 | [LiftInnerScrew1R LiftInnerScrew1L LiftInnerScrew2R LiftInnerScrew2L LiftInnerScrew3R LiftInnerScrew3L LiftOuterScrew1R LiftOuterScrew1L LiftOuterScrew2R LiftOuterScrew2L. Trial 905-00/10 M6 x 10 set. Confirm suffix against alternate P444-46.](../cad/ga/LampMount.step) | Study |
 | P444-48 | 900 114 002 02 | [LiftInnerWasher1R LiftInnerWasher1L LiftInnerWasher2R LiftInnerWasher2L LiftInnerWasher3R LiftInnerWasher3L LiftOuterWasher1R LiftOuterWasher1L LiftOuterWasher2R LiftOuterWasher2L. J6.4 toothed washers. Tooth form estimated.](../cad/ga/LampMount.step) | Study |
 | P444-58 | 111 941 261 B | [LiftL01R LiftL01L. Revised sealed beam assembly. Trial carrier and pivot coordinates.](../cad/ga/LampMount.step) | Study |
+| P445-01 | 900 631 109 90 | [PET90063110990. 12 V R2 45/40 W, P45t, glass OD 41 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md.](../cad/catalog/RoadLamps.step) | Study |
+| P445-06 | 999 631 202 90 | [PET99963120290. 12 V H4 60/55 W, P43t, glass OD 17 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md.](../cad/catalog/RoadLamps.step) | Study |
 | P445-13 | 914 031 107 20 | [LiftL02R LiftL02L. Revised sealed beam assembly. Trial carrier and pivot coordinates.](../cad/ga/LampMount.step) | Study |
 | P445-19 | 914 750 225 11 | [LiftL04L. Revised sealed beam assembly. Trial carrier and pivot coordinates.](../cad/ga/LampMount.step) | Study |
 | P445-20 | 914 750 226 11 | [LiftL04R. Revised sealed beam assembly. Trial carrier and pivot coordinates.](../cad/ga/LampMount.step) | Study |
@@ -1209,8 +1211,12 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P445-58 | 900 067 008 03 | [PET90006700803. Socket head M6 x 1, 12 long, key 5 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md.](../cad/catalog/SocketHeads.step) | Study |
 | P446-09 | 900 143 007 02 | [PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md.](../cad/catalog/PanelScrews.step) | Study |
 | P446-11 | 900 073 507 01 | [PET90007350701. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md.](../cad/catalog/PanelScrews.step) | Study |
+| P446-25 | 900 631 130 90 | [PET90063113090. 12 V F2 35 W, BA20s, glass OD 36 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md.](../cad/catalog/RoadLamps.step) | Study |
+| P446-29 | 900 631 126 90 | [PET90063112690. 12 V H3 55 W, PK22s, glass OD 11.5 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md.](../cad/catalog/RoadLamps.step) | Study |
+| P446-34 | 900 631 125 90 | [PET90063112590. 12 V H1 55 W, P14.5s, glass OD 8.5 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md.](../cad/catalog/RoadLamps.step) | Study |
 | P447-35 | 900 074 134 02 | [PET90007413402. Hex bolt M8 x 1.25, 45 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
 | P447-37 | N 012 241 1 | [PETN0122411. Wave washer M8, 8.4 x 15, free H 2.25 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md.](../cad/catalog/WaveRings.step) | Study |
+| P448-17 | 900 631 126 90 | [PET90063112690. 12 V H3 55 W, PK22s, glass OD 11.5 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md.](../cad/catalog/RoadLamps.step) | Study |
 | P448-34 | N 011 527 4 | [PETN0115274. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P448-36 | 900 025 008 09 | [PET90002500809. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P448-38 | 900 025 008 04 | [PET90002500804. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
@@ -1253,11 +1259,13 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P459-36 | 900 025 002 03 | [PET90002500203. Washer 4.3 x 9 x 0.8 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P459-40 | N 010 205 6 | [PETN0102056. Hex bolt M5 x 0.8, 10 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
 | P459-44 | N 012 225 2 | [PETN0122252. Wave washer M5, 5.3 x 11, free H 1.65 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md.](../cad/catalog/WaveRings.step) | Study |
+| P460-23 | 900 631 130 90 | [PET90063113090. 12 V F2 35 W, BA20s, glass OD 36 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md.](../cad/catalog/RoadLamps.step) | Study |
 | P460-27 | 900 074 134 02 | [PET90007413402. Hex bolt M8 x 1.25, 45 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
 | P460-29 | N 012 241 1 | [PETN0122411. Wave washer M8, 8.4 x 15, free H 2.25 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md.](../cad/catalog/WaveRings.step) | Study |
 | P460-31 | 900 075 035 02 | [PET90007503502. Hex bolt M10 x 1.5, 15 long, AF 17 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
 | P460-33 | N 012 230 1 | [PETN0122301. Wave washer M10, 10.5 x 21, free H 3.15 mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md.](../cad/catalog/WaveRings.step) | Study |
 | P460-44 | 900 143 033 02 | [PET90014303302. Pan tapping screw B 3.5 x 13, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md.](../cad/catalog/PanelScrews.step) | Study |
+| P460-53 | 999 631 202 90 | [PET99963120290. 12 V H4 60/55 W, P43t, glass OD 17 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md.](../cad/catalog/RoadLamps.step) | Study |
 
 ## Supplemental studies
 

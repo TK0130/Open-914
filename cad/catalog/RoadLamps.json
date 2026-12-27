@@ -1,0 +1,231 @@
+{
+  "PET99963120290": {
+    "number": "999 631 202 90",
+    "group": "RoadLamps",
+    "dimensions": {
+      "series": "H4",
+      "watts": "60/55",
+      "osram": "64193",
+      "base": "P43t",
+      "diameter": 17.0,
+      "length": 82.0,
+      "rear": 27.0,
+      "lightCenter": 28.5,
+      "span": 5.5,
+      "driveSpan": 4.5,
+      "gap": 1.7,
+      "wall": 0.8,
+      "flange": 43.0,
+      "register": 38.0,
+      "hub": 22.02,
+      "step": 7.2,
+      "keyWidths": [
+        7.95,
+        6.0
+      ],
+      "blade": 8.0,
+      "volts": 12
+    },
+    "rows": [
+      "P445-06",
+      "P460-53"
+    ],
+    "name": "12 V H4 60/55 W, P43t, glass OD 17",
+    "color": "#adaaa2",
+    "volume": 16901.4103128425,
+    "lo": [
+      0.0,
+      -82.0,
+      -23.7
+    ],
+    "hi": [
+      43.0,
+      4.107825191113079e-17,
+      23.7
+    ],
+    "exchange": [
+      0.00010282930088578723,
+      1.4559017429767606e-07
+    ]
+  },
+  "PET90063110990": {
+    "number": "900 631 109 90",
+    "group": "RoadLamps",
+    "dimensions": {
+      "series": "R2",
+      "watts": "45/40",
+      "flosser": "3940",
+      "base": "P45t",
+      "diameter": 41.0,
+      "length": 75.0,
+      "rear": 29.0,
+      "lightCenter": 28.5,
+      "span": 5.5,
+      "gap": 1.8,
+      "wall": 0.7,
+      "flange": 47.0,
+      "register": 44.8,
+      "upper": 41.3,
+      "hub": 22.02,
+      "step": 10.0,
+      "rim": 4.7,
+      "blade": 8.0,
+      "volts": 12
+    },
+    "rows": [
+      "P445-01"
+    ],
+    "name": "12 V R2 45/40 W, P45t, glass OD 41",
+    "color": "#adaaa2",
+    "volume": 24457.948426481846,
+    "lo": [
+      49.00000000000001,
+      -75.0,
+      -23.47761174943656
+    ],
+    "hi": [
+      95.88128004601106,
+      1.3936218502830633e-31,
+      23.47761174943656
+    ],
+    "exchange": [
+      0.00048454511488671415,
+      3.775872644097726e-07
+    ]
+  },
+  "PET90063112690": {
+    "number": "900 631 126 90",
+    "group": "RoadLamps",
+    "dimensions": {
+      "series": "H3",
+      "watts": "55",
+      "osram": "64151",
+      "base": "PK22s",
+      "diameter": 11.5,
+      "length": 42.0,
+      "rear": 10.0,
+      "lightCenter": 18.0,
+      "span": 5.0,
+      "flange": 22.2,
+      "press": [
+        14.0,
+        4.9
+      ],
+      "wall": 0.7,
+      "blade": 6.3,
+      "wireLength": 110.0,
+      "volts": 12
+    },
+    "rows": [
+      "P446-29",
+      "P448-17"
+    ],
+    "name": "12 V H3 55 W, PK22s, glass OD 11.5",
+    "color": "#adaaa2",
+    "volume": 3294.0849161167334,
+    "lo": [
+      101.88128004601107,
+      -74.2500001,
+      -10.863702596081735
+    ],
+    "hi": [
+      144.33128014601107,
+      4.107825191113079e-17,
+      10.863702596081733
+    ],
+    "exchange": [
+      1.3975186448078603e-06,
+      9.439392209420125e-09
+    ]
+  },
+  "PET90063113090": {
+    "number": "900 631 130 90",
+    "group": "RoadLamps",
+    "dimensions": {
+      "series": "F2",
+      "watts": "35",
+      "flosser": "3329",
+      "base": "BA20s",
+      "diameter": 36.0,
+      "length": 67.0,
+      "rear": 17.5,
+      "lightCenter": 30.0,
+      "capDiameter": 20.1,
+      "capLength": 24.5,
+      "solder": 1.5,
+      "wall": 0.65,
+      "keyWidths": [
+        4.5,
+        3.0
+      ],
+      "projection": 2.0,
+      "span": 9.0,
+      "volts": 12
+    },
+    "rows": [
+      "P446-25",
+      "P460-23"
+    ],
+    "name": "12 V F2 35 W, BA20s, glass OD 36",
+    "color": "#adaaa2",
+    "volume": 10602.127889478894,
+    "lo": [
+      1.1686097468332243e-15,
+      -155.0,
+      -18.0000001
+    ],
+    "hi": [
+      36.0000002,
+      -88.00000000000001,
+      18.0000001
+    ],
+    "exchange": [
+      1.0726584150688723e-05,
+      1.6761432807881472e-08
+    ]
+  },
+  "PET90063112590": {
+    "number": "900 631 125 90",
+    "group": "RoadLamps",
+    "dimensions": {
+      "series": "H1",
+      "watts": "55",
+      "osram": "64150",
+      "base": "P14.5s",
+      "diameter": 8.5,
+      "length": 62.5,
+      "rear": 18.5,
+      "lightCenter": 27.5,
+      "span": 5.0,
+      "flange": 24.0,
+      "pitch": 14.4,
+      "press": [
+        11.75,
+        4.2
+      ],
+      "wall": 0.65,
+      "blade": 6.3,
+      "volts": 12
+    },
+    "rows": [
+      "P446-34"
+    ],
+    "name": "12 V H1 55 W, P14.5s, glass OD 8.5",
+    "color": "#adaaa2",
+    "volume": 3419.770750943132,
+    "lo": [
+      42.0000002,
+      -150.5,
+      -12.0
+    ],
+    "hi": [
+      66.0000002,
+      -88.0,
+      12.0
+    ],
+    "exchange": [
+      0.0004680379379351507,
+      3.059302965929173e-06
+    ]
+  }
+}

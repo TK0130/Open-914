@@ -2,9 +2,9 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,611 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,606 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,372 open rows, 1,929 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,364 open rows, 1,921 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
@@ -17,7 +17,7 @@ Of 2,372 open rows, 1,929 belong to these numbers, 296 [share a number with exis
 | [6 · Wheels & brakes](#group-6) | 99 | 116 |
 | [7 · Controls & pedals](#group-7) | 87 | 106 |
 | [8 · Body, trim & ventilation](#group-8) | 400 | 469 |
-| [9 · Electrical & accessories](#group-9) | 366 | 402 |
+| [9 · Electrical & accessories](#group-9) | 361 | 394 |
 
 ## Group 0
 
@@ -1352,11 +1352,8 @@ Electrical & accessories
 | 113 947 561 G | 2 | 903-05 · Contact switch · Handbrake contact piece · [P419-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=419)<br>903-05 · Contact switch · [P419-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=419) |
 | 911 615 109 01 | 2 | 903-05 · Standard type relay · [P420-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=420)<br>998-00 · Standard type relay · [P460-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460) |
 | 914 631 164 00 | 2 | 905-00 · Headlamp · Asymmetrical Not for 914-1,8 · [P444-50](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=444)<br>905-00 · Headlamp · H 4 · [P444-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=444) |
-| 999 631 202 90 | 2 | 905-00 · Bulb · H 4 · [P445-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445)<br>998-00 · Bulb · White · [P460-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460) |
 | 911 631 108 00 | 2 | 905-00 · Terminal sleeve housing · 3-pole · [P445-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445)<br>998-00 · Terminal sleeve housing · 3-pole · [P460-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460) |
 | 914 631 134 11 | 2 | 905-00 · Fog headlamp · Light-diffusing lens White without Bulb · [P446-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446)<br>998-00 · Fog headlamp · [P460-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460) |
-| 900 631 130 90 | 2 | 905-00 · Bulb · D 12 V - 35 W for Fog headlamp · [P446-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446)<br>998-00 · Bulb · D 12 V - 35 W · [P460-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460) |
-| 900 631 126 90 | 2 | 905-00 · Halogen bulb · H 3 YC 6/12 V - 55 W Not for 914-1,8 · [P446-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446)<br>905-00 · Halogen bulb · H 3 YC 12 V - 55 W · [P448-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=448) |
 | 914 631 029 10 | 2 | 905-00 · Support · [P447-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=447)<br>998-00 · Support · [P460-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460) |
 | 914 631 030 10 | 2 | 905-00 · Support · [P447-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=447)<br>998-00 · Support · [P460-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=460) |
 | 914 631 974 00 | 2 | 905-00 · Retaining ring · with Screw · [P447-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=447), [P448-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=448) |
@@ -1601,7 +1598,6 @@ Electrical & accessories
 | 914 631 901 10 | 1 | 905-00 · Headlamp · Adjusting screw with Threaded piece · [P444-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=444) |
 | 999 591 338 02 | 1 | 905-00 · Speed nut · [P444-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=444) |
 | 999 591 460 01 | 1 | 905-00 · Speed nut · [P444-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=444) |
-| 900 631 109 90 | 1 | 905-00 · Bulb · A 12 V - 45/40 ES White Not for 914-1,8 · [P445-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |
 | 901 631 123 01 | 1 | 905-00 · Cap · [P445-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |
 | 341 941 183 A | 1 | 905-00 · Pan-head screw · [P445-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |
 | 900 145 004 02 | 1 | 905-00 · Rais. counters. h. tap. s. · B 3,5 X 13 · [P445-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |
@@ -1617,7 +1613,6 @@ Electrical & accessories
 | 914 750 196 10 | 1 | 905-00 · Protection cap · [P446-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |
 | 999 591 331 02 | 1 | 905-00 · Speed nut · B 4,2 · [P446-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |
 | 914 631 131 10 | 1 | 905-00 · Additional headlamp · H 3 White without Bulb Not for 914-1,8 · [P446-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |
-| 900 631 125 90 | 1 | 905-00 · Halogen bulb · H 1 VA 12 V - 55 W Not for 914-1,8 · [P446-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |
 | 914 631 914 10 | 1 | 905-00 · Gasket · for Fog headlamp · [P446-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |
 | 914 631 923 10 | 1 | 905-00 · Gasket · for High-beam headlight And Fog headlamp Not for 914-1,8 · [P446-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |
 | 914 631 913 11 | 1 | 905-00 · Light-diffusing lens · White for Additional headlamp · [P446-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |

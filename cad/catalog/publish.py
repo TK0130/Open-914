@@ -6,6 +6,7 @@ sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
 
 titles={
+    'RoadLamps':('Headlamp and fog bulbs','Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam.'),
     'SignalLamps':('Signal and interior lamps','Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement.'),
     'Cotters':('Split cotter pins','Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use.'),
     'Retainers':('Radial retaining clips','Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware.'),
@@ -22,6 +23,49 @@ titles={
     'SealRings':('Flat sealing rings','Inside diameter, outside diameter and free thickness in mm. Verify material, crush and kit application.'),
     'Washers':('Flat washers','Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish.')
 }
+def road_regions(verts,faces,s):
+    # Recover each lamp's seat from the extrema, excluding the H3 flying
+    # lead from the body length and accounting for the asymmetric H4 lug.
+    lo,hi=verts.min(axis=0),verts.max(axis=0)
+    axis=(lo+hi)/2
+    kind=s['series']
+    axis[1]=hi[1]-s['length']+s['rear']
+    if kind=='H4':axis[2]=hi[2]-21.5
+    if kind=='H3':
+        axis[0]=hi[0]-19.8
+        axis[2]=hi[2]-10.904
+    if kind=='R2':axis[2]=hi[2]-23.5
+    tri=(verts-axis)[faces]
+    u=tri[:,:,1].mean(axis=1)
+    radius=np.hypot(tri[:,:,0],tri[:,:,2])
+    r=radius.max(axis=1)
+    region=np.zeros(len(faces),dtype=int)
+    if kind=='F2':
+        region[(u>=-16.01)&(u<-13.15)]=1
+        glass=u>8.501
+        leads=glass&(r<5.1)&(u<32)
+    elif kind in ('H1','H3'):
+        h1=kind=='H1'
+        if h1:region[(u<-8.65)&(u>-10.001)]=1
+        else:
+            region[((r>10)&(u<-4))|(u<-10.001)]=1
+            region[(tri[:,:,0].mean(axis=1)<-13)&(u<2.765)]=1
+        glass=(u>(18.6 if h1 else 7.7))&(r<s['diameter']/2+.025)
+        leads=glass&(r<(3.34 if h1 else 4.04))&(u<(35 if h1 else 22))
+    else:
+        h4=kind=='H4'
+        a=14.8 if h4 else 16.3
+        region[(u<-a)&(u>=-a-1.761)]=1
+        glass=u>(12.101 if h4 else 8.251)
+        leads=glass&(r<5.84)&(u<39)
+        if h4:region[u>45]=1
+        glass&=region!=1
+    region[glass]=3
+    region[leads]=2
+    counts=np.bincount(region,minlength=4).tolist()
+    assert min(counts)>0
+    return faces[region.argsort(kind='stable')],counts
+
 def lamp_regions(verts,faces,s):
     # Keep one clickable mesh. Sort triangles into metal, dielectric,
     # internal supports and transparent glass for both WebGL contexts.
@@ -81,6 +125,8 @@ def publish():
             with np.load(root/'build/catalog'/(k+'.npz')) as mesh:
                 verts,faces=split_creases(mesh['v'],mesh['f'])
             appearance={}
+            if title=='RoadLamps':
+                faces,appearance['lampFaces']=road_regions(verts,faces,item['dimensions'])
             if title=='SignalLamps':
                 faces,appearance['lampFaces']=lamp_regions(verts,faces,item['dimensions'])
             lo=verts.min(axis=0)

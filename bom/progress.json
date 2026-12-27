@@ -5783,5 +5783,45 @@
     "state": "Study",
     "path": "cad/catalog/SignalLamps.step",
     "note": "PET99963111590. Lamp 12 V 32/3 CP, BAY15d, 26.5 x 50.8 mm. Loose part only. Transparent envelopes show estimated supports. Inspect the staggered BAY15d pins, dual contacts and separate filament heights. Overall size is for the cited replacement. See cad/catalog/README.md."
+  },
+  "P445-06": {
+    "state": "Study",
+    "path": "cad/catalog/RoadLamps.step",
+    "note": "PET99963120290. 12 V H4 60/55 W, P43t, glass OD 17 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md."
+  },
+  "P460-53": {
+    "state": "Study",
+    "path": "cad/catalog/RoadLamps.step",
+    "note": "PET99963120290. 12 V H4 60/55 W, P43t, glass OD 17 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md."
+  },
+  "P445-01": {
+    "state": "Study",
+    "path": "cad/catalog/RoadLamps.step",
+    "note": "PET90063110990. 12 V R2 45/40 W, P45t, glass OD 41 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md."
+  },
+  "P446-29": {
+    "state": "Study",
+    "path": "cad/catalog/RoadLamps.step",
+    "note": "PET90063112690. 12 V H3 55 W, PK22s, glass OD 11.5 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md."
+  },
+  "P448-17": {
+    "state": "Study",
+    "path": "cad/catalog/RoadLamps.step",
+    "note": "PET90063112690. 12 V H3 55 W, PK22s, glass OD 11.5 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md."
+  },
+  "P446-25": {
+    "state": "Study",
+    "path": "cad/catalog/RoadLamps.step",
+    "note": "PET90063113090. 12 V F2 35 W, BA20s, glass OD 36 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md."
+  },
+  "P460-23": {
+    "state": "Study",
+    "path": "cad/catalog/RoadLamps.step",
+    "note": "PET90063113090. 12 V F2 35 W, BA20s, glass OD 36 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md."
+  },
+  "P446-34": {
+    "state": "Study",
+    "path": "cad/catalog/RoadLamps.step",
+    "note": "PET90063112590. 12 V H1 55 W, P14.5s, glass OD 8.5 mm. Loose part only. Inspect the flange keys and filament positions. Lead bends are illustrative. Catalog options include non-US lamps. No change to the US sealed beam. See cad/catalog/README.md."
   }
 }

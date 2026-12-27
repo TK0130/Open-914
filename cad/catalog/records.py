@@ -269,8 +269,34 @@ def signal_lamp(r):
                 reference=ref,lightCenter=focus,span=width,solder=1.6 if small else 1.5,
                 contacts=2 if stagger else 1,secondary=[2.8,2.8] if stagger else None)
 
+# Station zero on each flange (BA20s on the forward face of the keys).
+# Lengths describe the lamp body. The H3 flexible tail is separately gauged.
+road_bulbs={
+    '90063113090':dict(series='F2',watts='35',flosser='3329',base='BA20s',diameter=36.,
+        length=67.,rear=17.5,lightCenter=30.,capDiameter=20.1,capLength=24.5,
+        solder=1.5,wall=.65,keyWidths=[4.5,3.],projection=2.,span=9.),
+    '90063112590':dict(series='H1',watts='55',osram='64150',base='P14.5s',diameter=8.5,
+        length=62.5,rear=18.5,lightCenter=27.5,span=5.,flange=24.,pitch=14.4,
+        press=[11.75,4.2],wall=.65,blade=6.3),
+    '90063112690':dict(series='H3',watts='55',osram='64151',base='PK22s',diameter=11.5,
+        length=42.,rear=10.,lightCenter=18.,span=5.,flange=22.2,
+        press=[14.,4.9],wall=.7,blade=6.3,wireLength=110.),
+    '99963120290':dict(series='H4',watts='60/55',osram='64193',base='P43t',diameter=17.,
+        length=82.,rear=27.,lightCenter=28.5,span=5.5,driveSpan=4.5,gap=1.7,wall=.8,
+        flange=43.,register=38.,hub=22.02,step=7.2,keyWidths=[7.95,6.],blade=8.),
+    '90063110990':dict(series='R2',watts='45/40',flosser='3940',base='P45t',diameter=41.,
+        length=75.,rear=29.,lightCenter=28.5,span=5.5,gap=1.8,wall=.7,
+        flange=47.,register=44.8,upper=41.3,hub=22.02,step=10.,rim=4.7,blade=8.)}
+def road_lamp(r):
+    s=road_bulbs[compact(r)]
+    assert r['name'] in ('Bulb','Halogen bulb')
+    tag={'H4':'H 4','H1':'H 1 VA','H3':'H 3 YC','R2':'A 12 V - 45/40','F2':'D 12 V - 35 W'}
+    assert r['detail'].startswith(tag[s['series']]) or (r['id']=='P460-53' and s['series']=='H4')
+    return dict(**s,volts=12)
+
 def register():
-    return {**family('SignalLamps',' '.join(signal_bulbs),signal_lamp),
+    return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
+            **family('SignalLamps',' '.join(signal_bulbs),signal_lamp),
             **family('Cotters',cotters,cotter),**family('Retainers',clip_numbers,e_clip),
             **family('PanelScrews',pan_taps,tapping),
             **family('SplitRings',split_numbers,spring),**family('WaveRings',wave_numbers,spring),

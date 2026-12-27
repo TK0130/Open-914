@@ -71,6 +71,25 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='RoadLamps':
+        zones=o['lampFaces']
+        assert len(zones)==4 and sum(zones)==o['faces'] and min(zones)>0
+        kind=d['series']
+        assert d['length']-d['rear']=={'F2':49.5,'H1':44,'H3':32,'H4':55,'R2':46}[kind]
+        assert d['lightCenter']=={'F2':30,'H1':27.5,'H3':18,'H4':28.5,'R2':28.5}[kind]
+        if kind=='H3':
+            assert d['wireLength']==110 and d['flange']==22.2
+            relief=(11.1**2+10.4**2-2.5**2)/(2*10.4)
+            extent=[42.45,32+7.95+7+7+19+1.3,relief+sqrt(11.1**2-2.075**2)]
+        elif kind=='R2':
+            flange=d['flange']/2
+            extent=[2*sqrt(flange**2-1.83**2+.75**2),75,flange+sqrt(flange**2-1.45**2)]
+        elif kind=='H4':
+            assert d['lightCenter']-d['driveSpan']-d['gap']==22.3
+            extent=[43,82,21.5+25.9]
+        else:
+            width=d.get('flange',d['diameter'])
+            extent=[width,d['length'],width]
     elif o['tray']=='SignalLamps':
         zones=o['lampFaces']
         assert len(zones)==4 and sum(zones)==o['faces'] and min(zones[0],zones[2],zones[3])>0

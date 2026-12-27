@@ -1430,6 +1430,27 @@ The pivot nut sections reproduce the earlier 0.5 inner allowance and 2 mm outer 
 2. Use FreeCAD Python for [rear_hardware.py](rear_hardware.py) and [hardware_check.py](hardware_check.py) after building the arms and mount study. [Bench interferences](rearhardware-fit.json) are checked on reopened solids. The thread checks compare successive flank locations in FreeCAD and STEP and test one indexed M18 pair per side.
 3. Run `python cad/fitments/exchange.py RearHardware` with OCP. Direct volume integration differed by 0.535 mm³ per pin. The [independent audit](hardware-exchange.json) checks trimmed boundaries and reduces the volume difference to 0.0053 mm³ or less. Run [hardware_sheet.py](hardware_sheet.py) with Pillow and publish rearhardware using [cooler_web.py](cooler_web.py).
 
+## Rear pivot fit
+
+[Right arm](https://tk0130.github.io/Open-914/#axlepivots) · [Left arm](https://tk0130.github.io/Open-914/#axlepivotleft) · [Inner hardware](https://tk0130.github.io/Open-914/#axleinner) · [Outer hardware](https://tk0130.github.io/Open-914/#axleouter) · [Carrier and nut](https://tk0130.github.io/Open-914/#pivotthreads) · [52-part FreeCAD assembly](PivotAssembly.FCStd) · [14 hardware solids](AxlePivots.FCStd) · [Hardware STEP](AxlePivots.step)
+
+**Image reference CAD.** This variant keeps the [rear mount study](#rear-mount-study), bearing centres, arms, hollow shaft, bushes and X/Z 1540/74 pivot fixed. It replaces the four 21 mm smooth stud envelopes with trial threaded ends, nuts, inserts and two washers. The complete car and earlier comparisons remain separate.
+
+![Section through both pivot ends and the old tip stations](axle-pivots.svg)
+
+| Right and left | Mount thickness | Washer | Nut | Previous projection | Trial projection |
+|---|---:|---:|---:|---:|---:|
+| Inner | 4 mm | 2.5 mm | 14 mm | +0.5 mm | +5.5 mm |
+| Outer | 9 mm | — | 14 mm | −2 mm | +3 mm |
+
+Projection includes the 1 mm chamfer. [US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) shows four 999 084 029 02 nuts and two N 011 534 4 washers. The drawing places item 8 at the end opposite the outer carrier. The inboard position remains a hypothesis. [Porsche Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) gives M14 × 1.5. The [914Rubber description](https://914rubber.com/solid-stainless-steel-trailing-arm-pivot-shaft-set) identifies the original hollow shaft with welded ends. An [owner describing removal](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/61413-rear-suspension-bushing-replacement.html) estimated about an inch of thread. The trial uses 26 mm from shoulder to tip including relief and chamfer. That is an envelope estimate. No factory end length or tolerance was found.
+
+The [hardware comparison](#rear-suspension-hardware) supplies the 14 mm nut and 2.5 mm washer. The installed insert uses a Ø14.04 displaced bore in place of the free Ø13.36 bore. The simplified annulus omits material displacement into the thread roots. The study does not establish locking action, preload or strength. Measure both end projections, full thread length, original hardware, boss and bracket gauges on an unmodified arm before using this for fit decisions.
+
+[Reopened fit results](axlepivots-check.json) cover 644 hardware-to-neighbor pairs, including the two wheels, tires and cabin splices. Exact common volumes are recorded for overlapping bounds and [within the hardware](axlepivots-fit.json). Every mounting face seats within 0.001 mm. Eight axial probes per nut sample 67 adjacent thread flanks at radii 6.45 and 6.88 mm over four angles. The roughly 0.05 mm axial gap is modeled clearance. It cannot establish an actual thread fit. The study covers a single pose.
+
+After building Arms, Mounts and RearHardware, run [axle_pivots.py](axle_pivots.py), [axle_check.py](axle_check.py) and [axle_sections.py](axle_sections.py) in FreeCAD Python. Use [cooler_web.py](cooler_web.py) to publish the lighter browser meshes. Use the native solids for inspection.
+
 ## Rear mount study
 
 [Right in 3D](https://tk0130.github.io/Open-914/#mountcheck) · [Left](https://tk0130.github.io/Open-914/#mountleft) · [Rails and seats](https://tk0130.github.io/Open-914/#mountpair) · [42-part FreeCAD comparison](MountComparison.FCStd) · [Eight body and shim variants in FreeCAD](Mounts.FCStd) · [STEP](Mounts.step)
@@ -1454,7 +1475,7 @@ X increases aft, Y right, Z up, in mm. Trial C is the aft member of the two more
 
 The [photo check](mount-photo.json) uses the 350 × 350 left pad image and [914Rubber shim](https://914rubber.com/914-trailing-arm-shim-hw-kit). With the remote boss assigned to the toe fork A, the upper and lower near bosses are compared to pairs drawn from top fork B, large hole C and small hole D. Under weak perspective the smaller/larger singular value ratio of the planar mapping should resemble the apparent axis ratio of a circular shoulder, about 31/39 = 0.795. ABC gives 0.802, ABD 0.480 and ACD 0.699. Varying each picked coordinate by −2, 0 or +2 pixels gives overlapping ranges for ABC and ACD. Three points fully determine this mapping. This is a plausibility check with no independent scale. Both the carrier and console use ABC by construction.
 
-**Fastener check remains open.** [Porsche Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) and [US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) distinguish the three M10 × 55 body screws per side from M14 × 1.5 pivot nuts. For comparison a [DIN 985 nut](https://docs.rs-online.com/4365/A700000011075154.pdf#page=1) is 14 mm high and a [15 × 28 washer](https://www.pgb-europe.com/en-gb/9770/flat-washer-din-125a-m14-a2-15-28-25) is 2.5 mm thick. The inner trial leaves only 0.5 mm beyond that example stack before chamfer and runout. The 9 mm outer cheek leaves 12 mm of stud, **2 mm short of the example nut alone**. Original locknut height, stud lengths, effective threads, washer placement and bracket thickness need direct measurement. No stud was extended to hide this discrepancy.
+**Original 21 mm envelopes.** See the [threaded pivot comparison](#rear-pivot-fit) for the revised fit. [Porsche Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) and [US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) distinguish the three M10 × 55 body screws per side from M14 × 1.5 pivot nuts. For comparison a [DIN 985 nut](https://docs.rs-online.com/4365/A700000011075154.pdf#page=1) is 14 mm high and a [15 × 28 washer](https://www.pgb-europe.com/en-gb/9770/flat-washer-din-125a-m14-a2-15-28-25) is 2.5 mm thick. The inner trial leaves only 0.5 mm beyond that example stack before chamfer and runout. The 9 mm outer cheek leaves 12 mm of stud, **2 mm short of the example nut alone**. Original locknut height, stud lengths, effective threads, washer placement and bracket thickness need direct measurement. This earlier study preserves the initial discrepancy.
 
 ### Reproduction
 

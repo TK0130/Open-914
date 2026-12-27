@@ -124,6 +124,8 @@ const hardwareViews=['rearhardware','shockpin','pinball','shocknut','pivotlocks'
 const hardwarePart=o=>['Lower shock hardware','Pivot hardware'].includes(o.group);
 const jigViews=['mountcheck','mountleft','mountprofile','mountpad','mountboss','mountpair'];
 const mountStudy=o=>o.group==='Rear mount trial';
+const pivotFitPart=o=>o.group==='Rear pivot fit';
+const pivotAssembly=o=>pivotFitPart(o)||mountStudy(o)||(trailingPart(o)&&!o.key.startsWith('TAEnd'));
 const armViews=['arms','armleft','armbox','armpivot','armend','armbracket','armfit','armrail'];
 const trailingPart=o=>['Arm structure','Arm pivot','Arm mounts'].includes(o.group);
 const armPivot=o=>o.group==='Arm pivot'&&o.key.endsWith('R');
@@ -308,6 +310,8 @@ const breatherExtras=new Set(('AuxGAHookA AuxGAHookF AuxGAPin AuxGAPlug AuxGASpr
  'InBootAL InBootAR InBootFL InBootFR TBCoil TBDisc TBLever TBScrewL TBScrewR TBSeal TBSpindle TBSwitch').split(' '));
 const breatherFit=o=>breatherGroups.includes(o.group)||breatherExtras.has(o.key)||(plugReview(o)&&!['VacPlenum','VacLine10'].includes(o.key));
 const serviceStudies={
+ ...Object.fromEntries(['axlepivots','axlepivotleft','axleinner','axleouter','pivotthreads'].map(k=>[k,
+   ['PivotAssembly','AxlePivots','rear-pivot-fit']])),
  ...Object.fromEntries(['thermalfit','heatpair','heatjoint','heaterduct','bailleft','bailright',...hxViews].map(k=>[k,
   ['ThermalFit',['heatpair','heaterduct','bailleft','bailright'].includes(k)?'HeatShell':'PortJoints','ga-exhaust-joints']])),
  heatcut:['PortSection','PortSection','ga-exhaust-joints'],
@@ -700,6 +704,11 @@ const views={
  shocknut:['Shock nut and lock ring',o=>['ShockLockR','ShockNutR'].includes(o.key),'B18 split ring shown free. Nut and washer dimensions use DIN comparators.'],
  pivotlocks:['Pivot nuts and washers',o=>o.group==='Pivot hardware','Four M14 × 1.5 nuts with separate insert studies and two A15 washers. The original locking construction needs confirmation.'],
  pivotnut:['Pivot locking nut',o=>['PivotNut1R','PivotRing1R'].includes(o.key),'Explode to inspect the captive insert. This DIN 985 comparison is 2 mm taller than the exposed outer stud.'],
+ axlepivots:['Right rear pivot assembly',o=>pivotAssembly(o)&&o.key.endsWith('R'),'Trial 26 mm studs with M14 × 1.5 locknuts. Static fit only. FreeCAD includes both arms and the body study. STEP contains the 14 pivot parts.'],
+ axlepivotleft:['Left rear pivot assembly',o=>pivotAssembly(o)&&o.key.endsWith('L'),'Same trial shoulder spacing and right-hand threads. Check lengths and washer position on an original shaft.'],
+ axleinner:['Inner pivot hardware',o=>pivotFitPart(o)&&o.key.endsWith('InR'),'A15 washer inboard. The 26 mm trial stud projects 5.5 mm past the nut with the 4 mm boss in place. Explode to see the insert.'],
+ axleouter:['Outer pivot hardware',o=>pivotFitPart(o)&&o.key.endsWith('OutR'),'The 9 mm carrier occupies the space between shoulder and nut. The trial tip projects 3 mm past the nut.'],
+ pivotthreads:['Rear pivot threads',o=>o.key==='APEndOutR'||o.key==='APNutOutR'||o.key==='APRingOutR'||o.key==='TALinkR','Compare the unverified carrier thickness with the M14 × 1.5 trial. The insert shows a displaced bore. No torque or locking behavior is simulated.'],
  mountcheck:['Right rear mount study',o=>(mountStudy(o)||trailingPart(o))&&o.key.endsWith('R'),'Static comparison. The arm stays fixed. The revised rail, pivot and outer seats use estimated dimensions. STEP includes both sides and example shims.'],
  mountleft:['Left rear mount study',o=>(mountStudy(o)||trailingPart(o))&&o.key.endsWith('L'),'Check the mirrored mock-up. Both sides need independent body measurements before alignment.'],
  mountprofile:['Revised rail section',o=>['TAInnerR','TAOuterR','TATubeR','JigR06R'].includes(o.key),'Inspect the lower rise above the arm. Compare with Rail and arm conflict. The gap is for this single pose only.'],
@@ -879,7 +888,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study','GA cable trial','GA inclined rockers','GA revised rocker boxes','GA barrel rockers','GA heat exchanger trial','GA exhaust sections','GA pivot study','GA tube sections','GA retaining wires','GA slotted bearings',...slopeGroups,...gridGroups,'GA service bores','GA shaft fixture',...formedGroups,...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study','GA cable trial','GA inclined rockers','GA revised rocker boxes','GA barrel rockers','GA heat exchanger trial','GA exhaust sections','GA pivot study','GA tube sections','GA retaining wires','GA slotted bearings',...slopeGroups,...gridGroups,'GA service bores','GA shaft fixture',...formedGroups,...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear pivot fit','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -1489,6 +1498,7 @@ function viewFor(o){
  if(gutterPart(o))return 'gutter';
  if(bogePart(o))return 'boge';
  if(swayPart(o))return 'sway';
+ if(pivotFitPart(o))return o.key.endsWith('R')?'axlepivots':'axlepivotleft';
  if(hardwarePart(o))return o.group==='Pivot hardware'?'pivotlocks':'rearhardware';
  if(mountStudy(o))return o.key.endsWith('R')?'mountcheck':'mountleft';
  if(trailingPart(o))return o.key.endsWith('R')?'arms':'armleft';
@@ -1652,6 +1662,8 @@ function change(){
  else if(['towercase','freshplenum'].includes(G.value))pose(-.92,.66);
  else if(['plugreview','vaporlines'].includes(G.value))pose(-.55,1.03);
  else if(['plugbank','plugtin','fillerfit'].includes(G.value))pose(2.45,.48);
+ else if(['axleinner','axleouter','pivotthreads'].includes(G.value))pose(G.value==='axleinner'?1.05:2.12,.29);
+ else if(['axlepivots','axlepivotleft'].includes(G.value))pose(G.value==='axlepivots'?-.48:2.7,-.36);
  else if(serviceStudies[G.value])pose(-.91,.36);
  else if(sparkViews[G.value])pose(['sparkfit','vacuum','ignition','plugleads'].includes(G.value)?-.62:-.94,['sparkfit','vacuum','ignition','plugleads'].includes(G.value)?1.08:.44);
  else if(airStudies.includes(G.value)||loopViews.includes(G.value))pose(G.value==='linkage'?1.1:-.69,G.value==='linkage' ? .36 : .66);

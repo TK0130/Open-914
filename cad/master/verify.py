@@ -654,6 +654,37 @@ for a,blob in zip(jig_rows,jig_meshes):
     assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
     assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
 
+# Separate mounted comparison. Do not mix the four prior smooth end caps
+# into the thread and locknut study.
+pivots=read(ga_folder/'axlepivots.json')
+assembly_keys=(set(arms)|set(mounts)|set(pivots))-{k for k in arms if k.startswith('TAEnd')}
+assert len(pivots)==14 and len(assembly_keys)==52
+assert features(ga_folder/'AxlePivots.FCStd')=={k:'Part::Feature' for k in pivots}
+assert {k for k,v in features(ga_folder/'PivotAssembly.FCStd').items() if v=='Part::Feature'}==assembly_keys
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'AxlePivots.step').read_bytes())==[b'AxlePivots']+[(k+'  '+v[0]).encode() for k,v in pivots.items()]
+pair_report=read(ga_folder/'axlepivots-check.json')
+assert max(read(ga_folder/'axlepivots-fit.json').values())<.001
+assert pair_report['external_pairs']==644 and len(pair_report['common_mm3'])>=24
+assert max(pair_report['common_mm3'].values())<.001
+for side in 'RL':
+    for end,shoulder,prev,after in [('In',420,.5,5.5),('Out',736,-2,3)]:
+        joint=pair_report['stacks'][end+side]
+        assert joint['shoulder_abs_y']==shoulder and joint['stud_length_mm']==26
+        assert joint['old_projection_past_nut_mm']==prev and joint['projection_past_nut_mm']==after
+        assert max(joint['seat_gaps_mm'])<.001 and joint['flanks']>=64
+        lo,hi=joint['axial_clearance_mm']
+        assert .035<lo<=hi<.065
+lines=(root/'viewer/axlepivots.js').read_text(encoding='utf8').splitlines()
+pivot_rows,pivot_blobs=[json.loads(line.split('push(...')[1][:-2]) for line in lines]
+assert [r['key'] for r in pivot_rows]==list(pivots) and len(pivot_blobs)==14
+for a,blob in zip(pivot_rows,pivot_blobs):
+    assert a['number']==jig_pet[a['row']]['number'] and a['key'] in progress[a['row']]['note']
+    assert [a[k] for k in ('name','row','color','offset','group')]==pivots[a['key']]
+    assert not a['base'] and a['category']=='image reference CAD'
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+    assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+
 # Rear hardware bench. The stabilizer callout is the same pair of service pins.
 hardware=read(ga_folder/'rearhardware.json')
 assert len(hardware)==18 and features(ga_folder/'RearHardware.FCStd')=={k:'Part::Feature' for k in hardware}
@@ -2376,4 +2407,4 @@ for row, entry, chunk in zip(parts, catalog, chunks):
 pet_script=(root/'viewer/pet.js').read_text(encoding='utf8').splitlines()
 pet_count=len(json.loads(pet_script[1].removeprefix('catalog.push(...').removesuffix(');')))
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)+len(hardware)+len(sway_rows)+len(aux)+pet_count} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)+len(pivots)+len(hardware)+len(sway_rows)+len(aux)+pet_count} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

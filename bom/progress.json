@@ -2332,12 +2332,12 @@
   "P242-02": {
     "state": "Study",
     "path": "cad/ga/TrailingArms.FCStd",
-    "note": "WESeatL TATubeL TAShaftL TAEndInL TABushInL TAEndOutL TABushOutL TAInnerL TAOuterL TAThroatL TAPassageL TAEyeL TABraceL TAStay1L TAStay2L TAStay3L Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md."
+    "note": "WESeatL TATubeL TAShaftL TAEndInL TABushInL TAEndOutL TABushOutL TAInnerL TAOuterL TAThroatL TAPassageL TAEyeL TABraceL TAStay1L TAStay2L TAStay3L Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md. APEndInL APEndOutL Trial 26 mm threaded ends in PivotAssembly.FCStd."
   },
   "P242-05": {
     "state": "Study",
     "path": "cad/ga/TrailingArms.FCStd",
-    "note": "WESeatR TATubeR TAShaftR TAEndInR TABushInR TAEndOutR TABushOutR TAInnerR TAOuterR TAThroatR TAPassageR TAEyeR TABraceR TAStay1R TAStay2R TAStay3R Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md."
+    "note": "WESeatR TATubeR TAShaftR TAEndInR TABushInR TAEndOutR TABushOutR TAInnerR TAOuterR TAThroatR TAPassageR TAEyeR TABraceR TAStay1R TAStay2R TAStay3R Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md. APEndInR APEndOutR Trial 26 mm threaded ends in PivotAssembly.FCStd."
   },
   "P242-31": {
     "state": "Study",
@@ -2402,12 +2402,12 @@
   "P242-17": {
     "state": "Study",
     "path": "cad/ga/RearHardware.step",
-    "note": "PivotNut1R PivotRing1R PivotNut2R PivotRing2R PivotNut1L PivotRing1L PivotNut2L PivotRing2L Four M14 x 1.5 pivot nuts with insert studies. Lock construction and stud engagement unverified."
+    "note": "PivotNut1R PivotRing1R PivotNut2R PivotRing2R PivotNut1L PivotRing1L PivotNut2L PivotRing2L Four M14 x 1.5 pivot nuts with insert studies. Lock construction and stud engagement unverified. APNutInR APRingInR APNutOutR APRingOutR APNutInL APRingInL APNutOutL APRingOutL Four installed thread pairs and displaced insert bores in AxlePivots.step. Lock behavior unverified."
   },
   "P242-19": {
     "state": "Study",
     "path": "cad/ga/RearHardware.step",
-    "note": "PivotFlatR PivotFlatL A15 pivot washers. Outside diameter, thickness and position need checking."
+    "note": "PivotFlatR PivotFlatL A15 pivot washers. Outside diameter, thickness and position need checking. APFlatInR APFlatInL Inboard position assumed in AxlePivots.step."
   },
   "P245-60": {
     "state": "Study",

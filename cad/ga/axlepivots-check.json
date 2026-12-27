@@ -1,0 +1,113 @@
+{
+  "stacks": {
+    "InR": {
+      "shoulder_abs_y": 420.0,
+      "stud_length_mm": 26.0,
+      "nut_abs_y": [
+        399.5,
+        413.5
+      ],
+      "seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "old_projection_past_nut_mm": 0.5,
+      "projection_past_nut_mm": 5.5,
+      "flanks": 67,
+      "axial_clearance_mm": [
+        0.04984,
+        0.04989
+      ]
+    },
+    "OutR": {
+      "shoulder_abs_y": 736.0,
+      "stud_length_mm": 26.0,
+      "nut_abs_y": [
+        745.0,
+        759.0
+      ],
+      "seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "old_projection_past_nut_mm": -2.0,
+      "projection_past_nut_mm": 3.0,
+      "flanks": 67,
+      "axial_clearance_mm": [
+        0.04984,
+        0.04989
+      ]
+    },
+    "InL": {
+      "shoulder_abs_y": 420.0,
+      "stud_length_mm": 26.0,
+      "nut_abs_y": [
+        399.5,
+        413.5
+      ],
+      "seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "old_projection_past_nut_mm": 0.5,
+      "projection_past_nut_mm": 5.5,
+      "flanks": 67,
+      "axial_clearance_mm": [
+        0.04984,
+        0.04989
+      ]
+    },
+    "OutL": {
+      "shoulder_abs_y": 736.0,
+      "stud_length_mm": 26.0,
+      "nut_abs_y": [
+        745.0,
+        759.0
+      ],
+      "seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "old_projection_past_nut_mm": -2.0,
+      "projection_past_nut_mm": 3.0,
+      "flanks": 67,
+      "axial_clearance_mm": [
+        0.04984,
+        0.04989
+      ]
+    }
+  },
+  "external_pairs": 644,
+  "common_mm3": {
+    "APEndInR TATubeR": 0,
+    "APEndInR TAShaftR": 0,
+    "APEndInR TABushInR": 0,
+    "APEndInR JigR07R": 0,
+    "APNutInR JigR07R": 0,
+    "APRingInR JigR07R": 0,
+    "APFlatInR JigR07R": 0,
+    "APEndOutR TATubeR": 0,
+    "APEndOutR TAShaftR": 0,
+    "APEndOutR TABushOutR": 0,
+    "APEndOutR TALinkR": 0,
+    "APNutOutR TALinkR": 0,
+    "APEndInL TATubeL": 0,
+    "APEndInL TAShaftL": 0,
+    "APEndInL TABushInL": 0,
+    "APEndInL JigR07L": 0,
+    "APNutInL JigR07L": 0,
+    "APRingInL JigR07L": 0,
+    "APFlatInL JigR07L": 0,
+    "APEndOutL TATubeL": 0,
+    "APEndOutL TAShaftL": 0,
+    "APEndOutL TABushOutL": 0,
+    "APEndOutL TALinkL": 0,
+    "APNutOutL TALinkL": 0
+  }
+}

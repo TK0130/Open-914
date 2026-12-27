@@ -1,0 +1,538 @@
+{
+  "PET021198481A": {
+    "number": "021 198 481 A",
+    "group": "MainSets",
+    "dimensions": {
+      "undersize": 0.0,
+      "numbers": [
+        "021105501B",
+        "021105531E",
+        "021105561A",
+        "021105591"
+      ],
+      "members": [
+        {
+          "position": 1,
+          "journal": 60.0,
+          "housing": 70,
+          "undersize": 0.0,
+          "bore": 60.09,
+          "width": 26.1,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05,
+          "flange": 78,
+          "thrust": 22.1
+        },
+        {
+          "position": 2,
+          "journal": 60.0,
+          "housing": 70,
+          "undersize": 0.0,
+          "bore": 60.09,
+          "width": 24,
+          "split": true,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        },
+        {
+          "position": 3,
+          "journal": 60.0,
+          "housing": 70,
+          "undersize": 0.0,
+          "bore": 60.09,
+          "width": 22,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        },
+        {
+          "position": 4,
+          "journal": 40.0,
+          "housing": 50,
+          "undersize": 0.0,
+          "bore": 40.09,
+          "width": 15,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        }
+      ]
+    },
+    "rows": [
+      "P140-60"
+    ],
+    "name": "Main bearing set / standard",
+    "color": "#a7b5c1",
+    "volume": 82925.84914504006,
+    "lo": [
+      -168.0,
+      -39.0,
+      -13.05
+    ],
+    "hi": [
+      154.0000001,
+      39.0,
+      13.05
+    ],
+    "components": [
+      "Main1",
+      "Main2",
+      "Main2B",
+      "Main3",
+      "Main4"
+    ],
+    "bearingFaces": [
+      18844,
+      5820,
+      5820,
+      12052,
+      9472
+    ],
+    "audit": {
+      "positions": 4
+    },
+    "exchange": [
+      0.019806080443231622,
+      1.4468791580844776e-05
+    ],
+    "difference": {
+      "Main1": [
+        0,
+        0
+      ],
+      "Main2": [
+        0,
+        0
+      ],
+      "Main2B": [
+        0,
+        0
+      ],
+      "Main3": [
+        0,
+        0
+      ],
+      "Main4": [
+        0,
+        0
+      ]
+    },
+    "stepCheck": {
+      "splitOverlap": 0.0,
+      "shells": 5,
+      "grades": [
+        60.0,
+        60.0,
+        60.0,
+        40.0
+      ]
+    }
+  },
+  "PET021198483A": {
+    "number": "021 198 483 A",
+    "group": "MainSets",
+    "dimensions": {
+      "undersize": 0.25,
+      "numbers": [
+        "021105507B",
+        "021105537E",
+        "021105567A",
+        "021105597"
+      ],
+      "members": [
+        {
+          "position": 1,
+          "journal": 59.75,
+          "housing": 70,
+          "undersize": 0.25,
+          "bore": 59.84,
+          "width": 26.1,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05,
+          "flange": 78,
+          "thrust": 22.1
+        },
+        {
+          "position": 2,
+          "journal": 59.75,
+          "housing": 70,
+          "undersize": 0.25,
+          "bore": 59.84,
+          "width": 24,
+          "split": true,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        },
+        {
+          "position": 3,
+          "journal": 59.75,
+          "housing": 70,
+          "undersize": 0.25,
+          "bore": 59.84,
+          "width": 22,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        },
+        {
+          "position": 4,
+          "journal": 39.75,
+          "housing": 50,
+          "undersize": 0.25,
+          "bore": 39.84,
+          "width": 15,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        }
+      ]
+    },
+    "rows": [
+      "P141-11"
+    ],
+    "name": "Main bearing set / 0.25 undersize",
+    "color": "#a7b5c1",
+    "volume": 84863.6455914434,
+    "lo": [
+      -168.0,
+      -129.0,
+      -13.05
+    ],
+    "hi": [
+      154.0000001,
+      -51.0,
+      13.05
+    ],
+    "components": [
+      "Main1",
+      "Main2",
+      "Main2B",
+      "Main3",
+      "Main4"
+    ],
+    "bearingFaces": [
+      18136,
+      5820,
+      5820,
+      11344,
+      9380
+    ],
+    "audit": {
+      "positions": 4
+    },
+    "exchange": [
+      0.021143542900972534,
+      1.379553214733511e-05
+    ],
+    "difference": {
+      "Main1": [
+        0,
+        0
+      ],
+      "Main2": [
+        0,
+        0
+      ],
+      "Main2B": [
+        0,
+        0
+      ],
+      "Main3": [
+        0,
+        0
+      ],
+      "Main4": [
+        0,
+        0
+      ]
+    },
+    "stepCheck": {
+      "splitOverlap": 0.0,
+      "shells": 5,
+      "grades": [
+        59.75,
+        59.75,
+        59.75,
+        39.75
+      ]
+    }
+  },
+  "PET021198485A": {
+    "number": "021 198 485 A",
+    "group": "MainSets",
+    "dimensions": {
+      "undersize": 0.5,
+      "numbers": [
+        "021105513B",
+        "021105543E",
+        "021105573A",
+        "021105603"
+      ],
+      "members": [
+        {
+          "position": 1,
+          "journal": 59.5,
+          "housing": 70,
+          "undersize": 0.5,
+          "bore": 59.59,
+          "width": 26.1,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05,
+          "flange": 78,
+          "thrust": 22.1
+        },
+        {
+          "position": 2,
+          "journal": 59.5,
+          "housing": 70,
+          "undersize": 0.5,
+          "bore": 59.59,
+          "width": 24,
+          "split": true,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        },
+        {
+          "position": 3,
+          "journal": 59.5,
+          "housing": 70,
+          "undersize": 0.5,
+          "bore": 59.59,
+          "width": 22,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        },
+        {
+          "position": 4,
+          "journal": 39.5,
+          "housing": 50,
+          "undersize": 0.5,
+          "bore": 39.59,
+          "width": 15,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        }
+      ]
+    },
+    "rows": [
+      "P141-26"
+    ],
+    "name": "Main bearing set / 0.50 undersize",
+    "color": "#a7b5c1",
+    "volume": 86792.90993410604,
+    "lo": [
+      -168.0,
+      -219.0,
+      -13.05
+    ],
+    "hi": [
+      154.0000001,
+      -141.0,
+      13.05
+    ],
+    "components": [
+      "Main1",
+      "Main2",
+      "Main2B",
+      "Main3",
+      "Main4"
+    ],
+    "bearingFaces": [
+      18136,
+      5820,
+      5820,
+      11344,
+      9380
+    ],
+    "audit": {
+      "positions": 4
+    },
+    "exchange": [
+      0.021247054941341048,
+      1.344985360158837e-05
+    ],
+    "difference": {
+      "Main1": [
+        0,
+        0
+      ],
+      "Main2": [
+        0,
+        0
+      ],
+      "Main2B": [
+        0,
+        0
+      ],
+      "Main3": [
+        0,
+        0
+      ],
+      "Main4": [
+        0,
+        0
+      ]
+    },
+    "stepCheck": {
+      "splitOverlap": 0.0,
+      "shells": 5,
+      "grades": [
+        59.5,
+        59.5,
+        59.5,
+        39.5
+      ]
+    }
+  },
+  "PET021198487A": {
+    "number": "021 198 487 A",
+    "group": "MainSets",
+    "dimensions": {
+      "undersize": 0.75,
+      "numbers": [
+        "021105519A",
+        "021105549E",
+        "021105579A",
+        "021105609"
+      ],
+      "members": [
+        {
+          "position": 1,
+          "journal": 59.25,
+          "housing": 70,
+          "undersize": 0.75,
+          "bore": 59.34,
+          "width": 26.1,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05,
+          "flange": 78,
+          "thrust": 22.1
+        },
+        {
+          "position": 2,
+          "journal": 59.25,
+          "housing": 70,
+          "undersize": 0.75,
+          "bore": 59.34,
+          "width": 24,
+          "split": true,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        },
+        {
+          "position": 3,
+          "journal": 59.25,
+          "housing": 70,
+          "undersize": 0.75,
+          "bore": 59.34,
+          "width": 22,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        },
+        {
+          "position": 4,
+          "journal": 39.25,
+          "housing": 50,
+          "undersize": 0.75,
+          "bore": 39.34,
+          "width": 15,
+          "split": false,
+          "feed": 4.0,
+          "grooveWidth": 5.4,
+          "grooveDepth": 1.05
+        }
+      ]
+    },
+    "rows": [
+      "P141-41"
+    ],
+    "name": "Main bearing set / 0.75 undersize",
+    "color": "#a7b5c1",
+    "volume": 88713.62317348325,
+    "lo": [
+      -168.0,
+      -309.0,
+      -13.05
+    ],
+    "hi": [
+      154.0000001,
+      -231.0,
+      13.05
+    ],
+    "components": [
+      "Main1",
+      "Main2",
+      "Main2B",
+      "Main3",
+      "Main4"
+    ],
+    "bearingFaces": [
+      18792,
+      6128,
+      6128,
+      12000,
+      9380
+    ],
+    "audit": {
+      "positions": 4
+    },
+    "exchange": [
+      0.021349777231080225,
+      1.3229626844839046e-05
+    ],
+    "difference": {
+      "Main1": [
+        0,
+        0
+      ],
+      "Main2": [
+        0,
+        0
+      ],
+      "Main2B": [
+        0,
+        0
+      ],
+      "Main3": [
+        0,
+        0
+      ],
+      "Main4": [
+        0,
+        0
+      ]
+    },
+    "stepCheck": {
+      "splitOverlap": 0.0,
+      "shells": 5,
+      "grades": [
+        59.25,
+        59.25,
+        59.25,
+        39.25
+      ]
+    }
+  }
+}

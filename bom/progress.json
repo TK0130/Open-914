@@ -7023,5 +7023,180 @@
     "state": "Study",
     "path": "cad/catalog/RingPack.step",
     "note": "PET021198175A. 93 mm ring set for four pistons. Dimensions in mm. Loose part only. Four packs for one engine. Explode to separate the two compression rings, spacer and rails. Pitch and spacing are display dimensions. See cad/catalog/README.md."
+  },
+  "P140-60": {
+    "state": "Study",
+    "path": "cad/catalog/MainSets.step",
+    "note": "PET021198481A. Main bearing set / standard. Dimensions in mm. Loose part only. Four alternatives for a standard case. Explode to separate the center shells. Bearing sizes refer to nominal crank journals. Widths and drillings need verification. See cad/catalog/README.md."
+  },
+  "P141-11": {
+    "state": "Study",
+    "path": "cad/catalog/MainSets.step",
+    "note": "PET021198483A. Main bearing set / 0.25 undersize. Dimensions in mm. Loose part only. Four alternatives for a standard case. Explode to separate the center shells. Bearing sizes refer to nominal crank journals. Widths and drillings need verification. See cad/catalog/README.md."
+  },
+  "P141-26": {
+    "state": "Study",
+    "path": "cad/catalog/MainSets.step",
+    "note": "PET021198485A. Main bearing set / 0.50 undersize. Dimensions in mm. Loose part only. Four alternatives for a standard case. Explode to separate the center shells. Bearing sizes refer to nominal crank journals. Widths and drillings need verification. See cad/catalog/README.md."
+  },
+  "P141-41": {
+    "state": "Study",
+    "path": "cad/catalog/MainSets.step",
+    "note": "PET021198487A. Main bearing set / 0.75 undersize. Dimensions in mm. Loose part only. Four alternatives for a standard case. Explode to separate the center shells. Bearing sizes refer to nominal crank journals. Widths and drillings need verification. See cad/catalog/README.md."
+  },
+  "P084-14": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105507B. Main 1 bearing / 59.75 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-16": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105507B. Main 1 bearing / 59.75 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P084-19": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105513B. Main 1 bearing / 59.5 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-31": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105513B. Main 1 bearing / 59.5 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P084-24": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105519A. Main 1 bearing / 59.25 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-47": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105519A. Main 1 bearing / 59.25 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P084-62": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105567A. Main 3 bearing / 59.75 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-22": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105567A. Main 3 bearing / 59.75 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P085-04": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105573A. Main 3 bearing / 59.5 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-37": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105573A. Main 3 bearing / 59.5 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P085-09": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105579A. Main 3 bearing / 59.25 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-53": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105579A. Main 3 bearing / 59.25 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P085-19": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105597. Main 4 bearing / 39.75 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-24": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105597. Main 4 bearing / 39.75 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P085-24": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105603. Main 4 bearing / 39.5 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-39": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105603. Main 4 bearing / 39.5 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P085-29": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105609. Main 4 bearing / 39.25 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-55": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105609. Main 4 bearing / 39.25 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P084-36": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105537E. Main 2 half shell / 59.75 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-18": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105537E. Main 2 half shell / 59.75 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P084-43": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105543E. Main 2 half shell / 59.5 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-33": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105543E. Main 2 half shell / 59.5 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P084-50": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105549E. Main 2 half shell / 59.25 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P141-49": {
+    "state": "Study",
+    "path": "cad/catalog/MainJournals.step",
+    "note": "PET021105549E. Main 2 half shell / 59.25 journal. Dimensions in mm. Loose part only. Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison. See cad/catalog/README.md."
+  },
+  "P085-35": {
+    "state": "Study",
+    "path": "cad/catalog/RodShells.step",
+    "note": "PET021105701A. Rod shell 1.7 and 1.8 / 55 journal. Dimensions in mm. Loose part only. Seven individual halves for different rods and reground journals. The GA big end as modeled is 1.20 mm larger in diameter than the 52.8 reference. See cad/catalog/README.md."
+  },
+  "P085-38": {
+    "state": "Study",
+    "path": "cad/catalog/RodShells.step",
+    "note": "PET021105707A. Rod shell 1.7 and 1.8 / 54.75 journal. Dimensions in mm. Loose part only. Seven individual halves for different rods and reground journals. The GA big end as modeled is 1.20 mm larger in diameter than the 52.8 reference. See cad/catalog/README.md."
+  },
+  "P085-43": {
+    "state": "Study",
+    "path": "cad/catalog/RodShells.step",
+    "note": "PET021105713A. Rod shell 1.7 and 1.8 / 54.5 journal. Dimensions in mm. Loose part only. Seven individual halves for different rods and reground journals. The GA big end as modeled is 1.20 mm larger in diameter than the 52.8 reference. See cad/catalog/README.md."
+  },
+  "P085-48": {
+    "state": "Study",
+    "path": "cad/catalog/RodShells.step",
+    "note": "PET021105719A. Rod shell 1.7 and 1.8 / 54.25 journal. Dimensions in mm. Loose part only. Seven individual halves for different rods and reground journals. The GA big end as modeled is 1.20 mm larger in diameter than the 52.8 reference. See cad/catalog/README.md."
+  },
+  "P085-41": {
+    "state": "Study",
+    "path": "cad/catalog/RodShells.step",
+    "note": "PET039105707. Rod shell 2.0 / 49.75 journal. Dimensions in mm. Loose part only. Seven individual halves for different rods and reground journals. The GA big end as modeled is 1.20 mm larger in diameter than the 52.8 reference. See cad/catalog/README.md."
+  },
+  "P085-46": {
+    "state": "Study",
+    "path": "cad/catalog/RodShells.step",
+    "note": "PET039105713. Rod shell 2.0 / 49.5 journal. Dimensions in mm. Loose part only. Seven individual halves for different rods and reground journals. The GA big end as modeled is 1.20 mm larger in diameter than the 52.8 reference. See cad/catalog/README.md."
+  },
+  "P085-52": {
+    "state": "Study",
+    "path": "cad/catalog/RodShells.step",
+    "note": "PET039105719. Rod shell 2.0 / 49.25 journal. Dimensions in mm. Loose part only. Seven individual halves for different rods and reground journals. The GA big end as modeled is 1.20 mm larger in diameter than the 52.8 reference. See cad/catalog/README.md."
   }
 }

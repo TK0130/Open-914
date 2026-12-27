@@ -592,11 +592,60 @@ def piston_set(r):
     return dict(contents=list(ring_lines[93]),count=4,standPitch=103,
                 levels=[12,7,0],pieces=[ring_spec(93,i) for i in range(3)])
 
+# Type 4. Housing and reground journal sizes are distinct dimensions.
+main_numbers=[
+    ('021105501B','021105531E','021105561A','021105591'),
+    ('021105507B','021105537E','021105567A','021105597'),
+    ('021105513B','021105543E','021105573A','021105603'),
+    ('021105519A','021105549E','021105579A','021105609')]
+main_kits=['021198481A','021198483A','021198485A','021198487A']
+rod_numbers={'021105701A':0,'021105707A':1,'021105713A':2,'021105719A':3,
+             '039105707':1,'039105713':2,'039105719':3}
+
+def cut_size(r):
+    s=r['detail'].replace(',','.').lower()
+    return float(re.search(r'undersize (0\.\d+) mm',s)[1]) if 'undersize' in s else 0.
+
+def main_spec(idx,grade):
+    od=50 if idx==4 else 70
+    journal=od-10-grade*.25
+    spec=dict(position=idx,journal=journal,housing=od,undersize=grade*.25,
+              bore=round(journal+.09,2),width=[26.10,24,22,15][idx-1],split=idx==2,
+              feed=4.0,grooveWidth=5.4,grooveDepth=1.05)
+    if idx==1:spec.update(flange=78,thrust=22.10)
+    return spec
+
+def main_bush(r):
+    grade,pos=next((i,seq.index(compact(r))+1) for i,seq in enumerate(main_numbers) if compact(r) in seq)
+    assert r['name']==('Bearing shell' if pos==2 else 'Crankshaft bearing')
+    d=main_spec(pos,grade)
+    if 'Outer' in r['detail']:
+        assert str(d['housing'])+' MM' in r['detail'] and cut_size(r)==d['undersize']
+    assert r['detail'].split(' Outer')[0].endswith(str(pos))
+    return d
+
+def main_pack(r):
+    i=main_kits.index(compact(r))
+    assert r['name']=='Set of crankshaft bearings' and cut_size(r)==i*.25
+    return dict(undersize=i*.25,numbers=list(main_numbers[i]),members=[main_spec(j,i) for j in range(1,5)])
+
+def rod_bush(r):
+    pn=compact(r)
+    two=pn.startswith('039')
+    under=rod_numbers[pn]*.25
+    assert r['name'] in ('Conrod bearing shell','Bearing shell') and cut_size(r)==under
+    journal=(50 if two else 55)-under
+    return dict(journal=journal,undersize=under,housing=52.8 if two else 57.8,bore=round(journal+.06,2),
+                split=True,width=22 if two else 24,tabWidth=4,tabHeight=.72,tabLength=3.6)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('RepairStuds',' '.join(repair_studs),repair_stud),
             **family('ClevisForks','99916600102',spring_pin),
             **family('ClevisForks','90016600202 90016600201',fork),
+            **family('MainJournals',' '.join(n for seq in main_numbers[1:] for n in seq),main_bush),
+            **family('MainSets',' '.join(main_kits),main_pack),
+            **family('RodShells',' '.join(rod_numbers),rod_bush),
             **family('CompressionRings',' '.join(n for seq in ring_lines.values() for n in seq[:2]),piston_ring),
             **family('OilControl',' '.join(seq[2] for seq in ring_lines.values()),piston_ring),
             **family('RingPack','021198175A',piston_set),

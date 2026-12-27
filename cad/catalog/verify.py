@@ -57,7 +57,9 @@ for o,blob in zip(meta,data):
     assert r['group']==o['tray'] and o['group']==trays[o['tray']][0]
     assert o['category']=='image reference CAD' and not o['base'] and o['name']==r['name']
     assert r['number']==o['number'] and o['row']==r['rows'][0] and o['occurrences']==r['rows']
-    assert r['volume']>0 and 0<=r['exchange'][0]<.001 and 0<=r['exchange'][1]<.00001
+    drilled=o['tray'] in ('MainSets','MainJournals')
+    assert r['volume']>0 and 0<=r['exchange'][0]<(.03 if drilled else .001)
+    assert 0<=r['exchange'][1]<(.000025 if drilled else .00001)
     for rid in r['rows']:
         assert rid not in occurrences and rows[rid]['number']==o['number']
         occurrences.add(rid)
@@ -73,6 +75,23 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='MainSets':
+        chk=r['stepCheck']
+        assert chk['splitOverlap']==0 and chk['shells']==5
+        assert r['components']==['Main1','Main2','Main2B','Main3','Main4']
+        assert set(r['difference'])==set(r['components']) and max(max(a) for a in r['difference'].values())<1.e-6
+        assert r['bearingFaces']==o['bearingFaces'] and len(o['bearingFaces'])==5
+        assert sum(o['bearingFaces'])==o['faces'] and min(o['bearingFaces'])>0
+        assert d['numbers']==list(main_numbers[main_kits.index(k[3:])])
+        assert chk['grades']==[60-d['undersize']]*3+[40-d['undersize']]
+        extent=[322,78,26.1]
+    elif o['tray'] in ('MainJournals','RodShells'):
+        main=o['tray']=='MainJournals'
+        D=d.get('flange',d['housing'])
+        assert r['checks']['minimumWall']>1.36
+        assert isclose(r['checks']['diametral'],.09 if main else .06)
+        if main:assert max(r['difference'])<1.e-6
+        extent=[D+d.get('tabHeight',0),D/2 if d['split'] else D,d['width']]
     elif o['tray']=='CompressionRings':
         D=d['outside']
         extent=[D/2+sqrt((D/2)**2-(d['gap']/2)**2),D,d['height']]
@@ -325,6 +344,18 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+plain=read(here/'plain-check.json')
+assert plain['originalThrust']==20 and set(plain['rods'])=={'RF','RA','LF','LA'}
+assert all(r==dict(eye=54,oldShell=53.94,target=52.8,bush=24.08,pin=24,excess=1.2) for r in plain['rods'].values())
+assert set(plain['kitTrials'])=={'PET'+k for k in main_kits}
+assert set(plain['repair'])=={'PET'+k for k in rod_numbers}
+for k,r in plain['repair'].items():
+    assert isclose(r['radialOnStandard'],.03-expected[k]['dimensions']['undersize']/2)
+for k,trials in plain['kitTrials'].items():
+    assert set(trials)==set(plain['mains'])=={'Main1','Main2','Main2B','Main3','Main4'}
+    assert all(isclose(c,.045-expected[k]['dimensions']['undersize']/2) for c in trials.values())
+for r in plain['mains'].values():
+    assert r['GACrank']==r['GACaseL']==r['GACaseR']==0 and isclose(r['oldBore']-r['newBore'],.03)
 stack=read(here/'cylinder-check.json')
 assert set(stack)=={'RF','RA','LF','LA'}
 base=expected['PET021101341A']['dimensions']

@@ -1,0 +1,275 @@
+{
+  "PET021105701A": {
+    "number": "021 105 701 A",
+    "group": "RodShells",
+    "dimensions": {
+      "journal": 55.0,
+      "undersize": 0.0,
+      "housing": 57.8,
+      "bore": 55.06,
+      "split": true,
+      "width": 24,
+      "tabWidth": 4,
+      "tabHeight": 0.72,
+      "tabLength": 3.6
+    },
+    "rows": [
+      "P085-35"
+    ],
+    "name": "Rod shell 1.7 and 1.8 / 55 journal",
+    "color": "#a4adb2",
+    "volume": 2905.4992333365108,
+    "lo": [
+      0.0,
+      -28.9,
+      -12.0
+    ],
+    "hi": [
+      58.519999999999996,
+      0.0,
+      12.0
+    ],
+    "checks": {
+      "diametral": 0.060000000000002274,
+      "minimumWall": 1.3699999999999974
+    },
+    "exchange": [
+      2.1736923372372985e-10,
+      4.213587721611708e-13
+    ]
+  },
+  "PET021105707A": {
+    "number": "021 105 707 A",
+    "group": "RodShells",
+    "dimensions": {
+      "journal": 54.75,
+      "undersize": 0.25,
+      "housing": 57.8,
+      "bore": 54.81,
+      "split": true,
+      "width": 24,
+      "tabWidth": 4,
+      "tabHeight": 0.72,
+      "tabLength": 3.6
+    },
+    "rows": [
+      "P085-38"
+    ],
+    "name": "Rod shell 1.7 and 1.8 / 54.75 journal",
+    "color": "#a4adb2",
+    "volume": 3164.3989007156933,
+    "lo": [
+      64.51999999999998,
+      -28.9,
+      -12.0
+    ],
+    "hi": [
+      123.03999999999999,
+      0.0,
+      12.0
+    ],
+    "checks": {
+      "diametral": 0.060000000000002274,
+      "minimumWall": 1.4949999999999974
+    },
+    "exchange": [
+      2.0554580260068178e-10,
+      3.5306205325989757e-13
+    ]
+  },
+  "PET021105713A": {
+    "number": "021 105 713 A",
+    "group": "RodShells",
+    "dimensions": {
+      "journal": 54.5,
+      "undersize": 0.5,
+      "housing": 57.8,
+      "bore": 54.56,
+      "split": true,
+      "width": 24,
+      "tabWidth": 4,
+      "tabHeight": 0.72,
+      "tabLength": 3.6
+    },
+    "rows": [
+      "P085-43"
+    ],
+    "name": "Rod shell 1.7 and 1.8 / 54.5 journal",
+    "color": "#a4adb2",
+    "volume": 3422.1204113744056,
+    "lo": [
+      0.0,
+      -63.8,
+      -12.000000000000007
+    ],
+    "hi": [
+      58.519999999999996,
+      -34.9,
+      12.000000000000007
+    ],
+    "checks": {
+      "diametral": 0.060000000000002274,
+      "minimumWall": 1.6199999999999974
+    },
+    "exchange": [
+      2.091837814077735e-10,
+      3.4813013384573055e-13
+    ]
+  },
+  "PET021105719A": {
+    "number": "021 105 719 A",
+    "group": "RodShells",
+    "dimensions": {
+      "journal": 54.25,
+      "undersize": 0.75,
+      "housing": 57.8,
+      "bore": 54.31,
+      "split": true,
+      "width": 24,
+      "tabWidth": 4,
+      "tabHeight": 0.72,
+      "tabLength": 3.6
+    },
+    "rows": [
+      "P085-48"
+    ],
+    "name": "Rod shell 1.7 and 1.8 / 54.25 journal",
+    "color": "#a4adb2",
+    "volume": 3678.663763891587,
+    "lo": [
+      64.51999999999998,
+      -63.8,
+      -12.000000000000007
+    ],
+    "hi": [
+      123.03999999999999,
+      -34.9,
+      12.000000000000007
+    ],
+    "checks": {
+      "diametral": 0.060000000000002274,
+      "minimumWall": 1.7449999999999974
+    },
+    "exchange": [
+      2.0600054995156825e-10,
+      3.2853365561925606e-13
+    ]
+  },
+  "PET039105707": {
+    "number": "039 105 707",
+    "group": "RodShells",
+    "dimensions": {
+      "journal": 49.75,
+      "undersize": 0.25,
+      "housing": 52.8,
+      "bore": 49.81,
+      "split": true,
+      "width": 22,
+      "tabWidth": 4,
+      "tabHeight": 0.72,
+      "tabLength": 3.6
+    },
+    "rows": [
+      "P085-41"
+    ],
+    "name": "Rod shell 2.0 / 49.75 journal",
+    "color": "#a4adb2",
+    "volume": 2642.4183754578844,
+    "lo": [
+      0.0,
+      -96.19999999999999,
+      -11.0
+    ],
+    "hi": [
+      53.519999999999996,
+      -69.79999999999998,
+      11.0
+    ],
+    "checks": {
+      "diametral": 0.060000000000002274,
+      "minimumWall": 1.4949999999999974
+    },
+    "exchange": [
+      1.5916157281026244e-10,
+      2.6534681363434735e-13
+    ]
+  },
+  "PET039105713": {
+    "number": "039 105 713",
+    "group": "RodShells",
+    "dimensions": {
+      "journal": 49.5,
+      "undersize": 0.5,
+      "housing": 52.8,
+      "bore": 49.56,
+      "split": true,
+      "width": 22,
+      "tabWidth": 4,
+      "tabHeight": 0.72,
+      "tabLength": 3.6
+    },
+    "rows": [
+      "P085-46"
+    ],
+    "name": "Rod shell 2.0 / 49.5 journal",
+    "color": "#a4adb2",
+    "volume": 2857.065116478916,
+    "lo": [
+      59.51999999999999,
+      -96.19999999999999,
+      -11.000000000000007
+    ],
+    "hi": [
+      113.03999999999999,
+      -69.79999999999998,
+      11.000000000000007
+    ],
+    "checks": {
+      "diametral": 0.060000000000002274,
+      "minimumWall": 1.6199999999999974
+    },
+    "exchange": [
+      1.5870682545937598e-10,
+      2.7360785184471506e-13
+    ]
+  },
+  "PET039105719": {
+    "number": "039 105 719",
+    "group": "RodShells",
+    "dimensions": {
+      "journal": 49.25,
+      "undersize": 0.75,
+      "housing": 52.8,
+      "bore": 49.31,
+      "split": true,
+      "width": 22,
+      "tabWidth": 4,
+      "tabHeight": 0.72,
+      "tabLength": 3.6
+    },
+    "rows": [
+      "P085-52"
+    ],
+    "name": "Rod shell 2.0 / 49.25 journal",
+    "color": "#a4adb2",
+    "volume": 3070.6318311557716,
+    "lo": [
+      0.0,
+      -128.6,
+      -11.000000000000007
+    ],
+    "hi": [
+      53.519999999999996,
+      -102.19999999999999,
+      11.000000000000007
+    ],
+    "checks": {
+      "diametral": 0.060000000000002274,
+      "minimumWall": 1.7449999999999974
+    },
+    "exchange": [
+      1.5916157281026244e-10,
+      2.7356473210401426e-13
+    ]
+  }
+}

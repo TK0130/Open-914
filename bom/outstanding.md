@@ -2,14 +2,14 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,458 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,435 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,124 open rows, 1,688 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,089 open rows, 1,653 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 254 | 328 |
+| [1 · Engine](#group-1) | 231 | 293 |
 | [2 · Fuel, exhaust & heat](#group-2) | 38 | 49 |
 | [3 · Clutch & transaxle](#group-3) | 157 | 179 |
 | [4 · Front axle & steering](#group-4) | 78 | 80 |
@@ -63,18 +63,6 @@ Engine
 | 021 101 269 A | 2 | 111-05 · Sealing ring · for Lid · [P080-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80)<br>198-00 · Sealing ring · for Lid Oil pan · [P137-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 113 105 427 | 2 | 112-00 · Hexagon nut · [P084-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84), [P084-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84) |
 | 056 105 427 | 2 | 112-00 · Hexagon nut · [P084-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84), [P084-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84) |
-| 021 105 507 B | 2 | 112-00 · Crankshaft bearing · 1 Outer $ 70 MM Undersize 0.25 mm · [P084-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84)<br>198-00 · Crankshaft bearing · 1 · [P141-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 513 B | 2 | 112-00 · Crankshaft bearing · 1 Outer $ 70 MM Undersize 0.50 mm · [P084-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84)<br>198-00 · Crankshaft bearing · 1 · [P141-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 519 A | 2 | 112-00 · Crankshaft bearing · 1 Outer $ 70 MM Undersize 0,75 MM · [P084-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84)<br>198-00 · Crankshaft bearing · 1 · [P141-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 537 E | 2 | 112-00 · Bearing shell · for Crankshaft bearing 2 Outer $ 70 MM Undersize 0.25 mm · [P084-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84)<br>198-00 · Bearing shell · for Crankshaft bearing 2 · [P141-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 543 E | 2 | 112-00 · Bearing shell · for Crankshaft bearing 2 Outer $ 70 MM Undersize 0.50 mm · [P084-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84)<br>198-00 · Bearing shell · for Crankshaft bearing 2 · [P141-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 549 E | 2 | 112-00 · Bearing shell · for Crankshaft bearing 2 Outer $70 MM Undersize 0,75 MM · [P084-50](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84)<br>198-00 · Bearing shell · for Crankshaft bearing 2 · [P141-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 567 A | 2 | 112-00 · Crankshaft bearing · 3 Outer 70 MM Undersize 0.25 mm · [P084-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84)<br>198-00 · Crankshaft bearing · 3 · [P141-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 573 A | 2 | 112-00 · Crankshaft bearing · 3 Outer $ 70 MM Undersize 0.50 mm · [P085-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85)<br>198-00 · Crankshaft bearing · 3 · [P141-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 579 A | 2 | 112-00 · Crankshaft bearing · 3 Outer $ 70 MM Undersize 0,75 MM · [P085-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85)<br>198-00 · Crankshaft bearing · 3 · [P141-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 597 | 2 | 112-00 · Crankshaft bearing · 4 Outer $ 50 MM Undersize 0.25 mm · [P085-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85)<br>198-00 · Crankshaft bearing · 4 · [P141-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 603 | 2 | 112-00 · Crankshaft bearing · 4 Outer $ 50 MM Undersize 0.50 mm · [P085-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85)<br>198-00 · Crankshaft bearing · 4 · [P141-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 105 609 | 2 | 112-00 · Crankshaft bearing · 4 Outer $ 50 MM Undersize 0,75 MM · [P085-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85)<br>198-00 · Crankshaft bearing · 4 · [P141-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 | 039 198 075 A | 2 | 112-05 · Cylinder with piston · [P087-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87)<br>198-00 · Cylinder with piston · $ 94 MM with Ring And Bolt Comprising: · [P140-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
 | 311 906 041 A | 2 | 113-00 · Temperature sensor · [P090-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90)<br>117-10 · Temperature sensor · for Cylinder head M EC0 000 001&gt;&gt; M GC0 000 001&gt;&gt; M GA0 006 766&gt;&gt; M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;GA0 016 000 M &gt;&gt; W0 250 000 · [P123-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) |
 | N 020 902 1 | 2 | 114-00 · Tie-wrap · 6,5 X 210 · [P097-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=97)<br>901-05 · Tie-wrap · [P389-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
@@ -133,13 +121,6 @@ Engine
 | N 014 336 B | 1 | 112-00 · Hexagon-head bolt · M 12 X 1,5 X 25 Self-locking · [P083-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
 | 111 105 311 | 1 | 112-00 · Sealing ring · [P083-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
 | 022 105 401 | 1 | 112-00 · Connecting rod · [P083-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
-| 021 105 701 A | 1 | 112-00 · Bearing shell · Bearing shell · [P085-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85) |
-| 021 105 707 A | 1 | 112-00 · Bearing shell · Bearing shell Undersize 0.25 mm · [P085-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85) |
-| 039 105 707 | 1 | 112-00 · Conrod bearing shell · Undersize 0.25 mm · [P085-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85) |
-| 021 105 713 A | 1 | 112-00 · Bearing shell · Bearing shell Undersize 0.50 mm · [P085-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85) |
-| 039 105 713 | 1 | 112-00 · Conrod bearing shell · Undersize 0.50 mm · [P085-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85) |
-| 021 105 719 A | 1 | 112-00 · Bearing shell · Bearing shell Undersize 0,75 MM · [P085-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85) |
-| 039 105 719 | 1 | 112-00 · Conrod bearing shell · Undersize 0,75 MM · [P085-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85) |
 | 022 198 075 A | 1 | 112-05 · Cylinder with piston · [P087-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87) |
 | 022 107 111 A | 1 | 113-00 · Cylinder head · [P089-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
 | 022 101 351 C | 1 | 113-00 · Cylinder head · [P089-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
@@ -302,10 +283,6 @@ Engine
 | 021 107 111 M | 1 | 198-00 · Piston · [P139-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139) |
 | 039 107 111 | 1 | 198-00 · Piston · [P139-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139) |
 | 039 107 112 | 1 | 198-00 · Piston · [P140-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 198 481 A | 1 | 198-00 · Set of crankshaft bearings · Outer $ 70 MM Comprising: · [P140-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 198 483 A | 1 | 198-00 · Set of crankshaft bearings · Undersize 0.25 mm Outer $ 70 MM Comprising: · [P141-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 198 485 A | 1 | 198-00 · Set of crankshaft bearings · Undersize 0.50 mm Outer $ 70 MM Comprising: · [P141-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
-| 021 198 487 A | 1 | 198-00 · Set of crankshaft bearings · Undersize 0,75 MM Outer $ 70 MM Comprising: · [P141-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 | 021 198 541 | 1 | 198-00 · Camshaft bearing · 1 set Outer $ 27,5 MM Comprising: · [P141-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 
 ## Group 2

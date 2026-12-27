@@ -331,6 +331,56 @@ Six separate thickness options. The 58.6 bore intersects the 60 journal at the t
 | 021 105 289 | End float shim 58.6 x 75.4 x 0.38 | [P083-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 | 021 105 291 | End float shim 58.6 x 75.4 x 0.24 | [P083-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 
+## Main bearing sets
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petmainsets) · [STEP](MainSets.step) · [FreeCAD](MainSets.FCStd) · [Dimensions and exchange checks](MainSets.json)
+
+Four alternatives for a standard case. Explode to separate the center shells. Bearing sizes refer to nominal crank journals. Widths and drillings need verification.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 021 198 481 A | Main bearing set / standard | [P140-60](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 198 483 A | Main bearing set / 0.25 undersize | [P141-11](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 198 485 A | Main bearing set / 0.50 undersize | [P141-26](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 198 487 A | Main bearing set / 0.75 undersize | [P141-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+
+## Undersize main bearings
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petmainjournals) · [STEP](MainJournals.step) · [FreeCAD](MainJournals.FCStd) · [Dimensions and exchange checks](MainJournals.json)
+
+Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 021 105 507 B | Main 1 bearing / 59.75 journal | [P084-14](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=84) · [P141-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 513 B | Main 1 bearing / 59.5 journal | [P084-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=84) · [P141-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 519 A | Main 1 bearing / 59.25 journal | [P084-24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=84) · [P141-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 567 A | Main 3 bearing / 59.75 journal | [P084-62](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=84) · [P141-22](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 573 A | Main 3 bearing / 59.5 journal | [P085-04](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) · [P141-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 579 A | Main 3 bearing / 59.25 journal | [P085-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) · [P141-53](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 597 | Main 4 bearing / 39.75 journal | [P085-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) · [P141-24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 603 | Main 4 bearing / 39.5 journal | [P085-24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) · [P141-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 609 | Main 4 bearing / 39.25 journal | [P085-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) · [P141-55](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 537 E | Main 2 half shell / 59.75 journal | [P084-36](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=84) · [P141-18](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 543 E | Main 2 half shell / 59.5 journal | [P084-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=84) · [P141-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+| 021 105 549 E | Main 2 half shell / 59.25 journal | [P084-50](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=84) · [P141-49](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=141) |
+
+## Connecting rod shells
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petrodshells) · [STEP](RodShells.step) · [FreeCAD](RodShells.FCStd) · [Dimensions and exchange checks](RodShells.json)
+
+Seven individual halves for different rods and reground journals. The GA big end as modeled is 1.20 mm larger in diameter than the 52.8 reference.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 021 105 701 A | Rod shell 1.7 and 1.8 / 55 journal | [P085-35](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) |
+| 021 105 707 A | Rod shell 1.7 and 1.8 / 54.75 journal | [P085-38](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) |
+| 021 105 713 A | Rod shell 1.7 and 1.8 / 54.5 journal | [P085-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) |
+| 021 105 719 A | Rod shell 1.7 and 1.8 / 54.25 journal | [P085-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) |
+| 039 105 707 | Rod shell 2.0 / 49.75 journal | [P085-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) |
+| 039 105 713 | Rod shell 2.0 / 49.5 journal | [P085-46](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) |
+| 039 105 719 | Rod shell 2.0 / 49.25 journal | [P085-52](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=85) |
+
 ## Compression rings
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petcompressionrings) · [STEP](CompressionRings.step) · [FreeCAD](CompressionRings.FCStd) · [Dimensions and exchange checks](CompressionRings.json)

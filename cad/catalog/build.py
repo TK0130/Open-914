@@ -642,6 +642,9 @@ def shape(item):
     if title in ('EngineStuds','RepairStuds'):return stud_shape(spec)
     if title=='MachineScrews':return machine_shape(spec,tapping_head,steel)
     if title=='SocketHeads':return socket_shape(**spec)
+    if title in ('MainJournals','RodShells'):
+        from carrier import plain
+        return plain.shell(spec)
     if title=='CompressionRings':
         from carrier import ring_parts
         return ring_parts.compression(spec)
@@ -721,7 +724,7 @@ def layout(items):
         yield key,item,q,name,color
 
 def build(title,items):
-    if title in ('GeneratorBearings','CarrierBearings','RadialSeals','OilControl','RingPack'):
+    if title in ('GeneratorBearings','CarrierBearings','RadialSeals','OilControl','RingPack','MainSets'):
         from carrier import export_bearings
         return export_bearings(title,items)
     doc=App.newDocument(title)
@@ -750,6 +753,10 @@ def build(title,items):
         if title=='HexNuts':
             spec=result[key]['dimensions']
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
+        if title in ('MainJournals','RodShells'):
+            from carrier import plain
+            result[key]['checks']=plain.check_shell(b,result[key]['dimensions'])
+            if title=='MainJournals':result[key]['difference']=plain.compare_shell(a,b)
         if title=='CompressionRings':
             from carrier import ring_parts
             result[key]['measuredGap']=ring_parts.check_compression(b,result[key]['dimensions'])

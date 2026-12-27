@@ -6228,5 +6228,175 @@
     "state": "Study",
     "path": "cad/catalog/ToothedWashers.step",
     "note": "PETN0121212. Tooth washer A 4.3 x 8, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P197-50": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierBearings.step",
+    "note": "PET99905902700. Differential carrier bearing 32010X. Dimensions in mm. Loose part only. Explode to separate the cone and cup from the 23 rollers and cage. Both numbers use the same Timken reference. Check original bearing markings and shim stack. See cad/catalog/README.md."
+  },
+  "P200-49": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierBearings.step",
+    "note": "PET99905902700. Differential carrier bearing 32010X. Dimensions in mm. Loose part only. Explode to separate the cone and cup from the 23 rollers and cage. Both numbers use the same Timken reference. Check original bearing markings and shim stack. See cad/catalog/README.md."
+  },
+  "P197-51": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierBearings.step",
+    "note": "PET99905902702. Differential carrier bearing 32010X. Dimensions in mm. Loose part only. Explode to separate the cone and cup from the 23 rollers and cage. Both numbers use the same Timken reference. Check original bearing markings and shim stack. See cad/catalog/README.md."
+  },
+  "P200-50": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierBearings.step",
+    "note": "PET99905902702. Differential carrier bearing 32010X. Dimensions in mm. Loose part only. Explode to separate the cone and cup from the 23 rollers and cage. Both numbers use the same Timken reference. Check original bearing markings and shim stack. See cad/catalog/README.md."
+  },
+  "P197-49": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226300. Differential adjusting ring 0.25 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-19": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226300. Differential adjusting ring 0.25 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-21": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226500. Differential adjusting ring 2.40 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-21": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226500. Differential adjusting ring 2.40 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-23": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226501. Differential adjusting ring 2.50 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-23": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226501. Differential adjusting ring 2.50 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-25": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226502. Differential adjusting ring 2.60 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-25": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226502. Differential adjusting ring 2.60 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-27": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226503. Differential adjusting ring 2.70 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-27": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226503. Differential adjusting ring 2.70 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-29": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226504. Differential adjusting ring 2.80 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-29": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226504. Differential adjusting ring 2.80 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-31": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226505. Differential adjusting ring 2.90 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-31": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226505. Differential adjusting ring 2.90 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-33": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226506. Differential adjusting ring 3.00 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-33": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226506. Differential adjusting ring 3.00 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-35": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226507. Differential adjusting ring 3.10 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-35": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226507. Differential adjusting ring 3.10 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-37": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226508. Differential adjusting ring 3.20 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-37": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226508. Differential adjusting ring 3.20 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-39": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226509. Differential adjusting ring 3.30 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-39": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226509. Differential adjusting ring 3.30 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-41": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226510. Differential adjusting ring 3.40 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-41": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226510. Differential adjusting ring 3.40 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-43": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226511. Differential adjusting ring 3.50 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-43": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226511. Differential adjusting ring 3.50 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-45": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226512. Differential adjusting ring 3.60 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-45": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226512. Differential adjusting ring 3.60 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P197-47": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226513. Differential adjusting ring 3.70 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P200-47": {
+    "state": "Study",
+    "path": "cad/catalog/CarrierRings.step",
+    "note": "PET91533226513. Differential adjusting ring 3.70 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
   }
 }

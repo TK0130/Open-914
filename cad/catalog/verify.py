@@ -42,9 +42,11 @@ for title in trays:
     with zipfile.ZipFile(here/(title+'.FCStd')) as doc:
         assert doc.testzip() is None
         nodes=ElementTree.fromstring(doc.read('Document.xml')).findall('./Objects/Object')
-        assert {node.get('name') for node in nodes if node.get('type')=='Part::Feature'}==set(details)
+        feature_names={k+role for k,r in details.items() for role in r.get('components',[''])}
+        assert {node.get('name') for node in nodes if node.get('type')=='Part::Feature'}==feature_names
     products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(here/(title+'.step')).read_bytes())
-    assert products==([title.encode()] if len(details)>1 else [])+[(k+'  '+r['name']).encode() for k,r in details.items()]
+    labels=[(k+'  '+role).encode() for k,r in details.items() for role in r.get('components',[r['name']])]
+    assert products==([title.encode()] if len(labels)>1 else [])+labels
     for a,b in combinations(details.values(),2):
         assert any(min(ah, bh)+5.99<max(al, bl) for al,ah,bl,bh in zip(a['lo'],a['hi'],b['lo'],b['hi']))
     members.update(details)
@@ -71,6 +73,15 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='CarrierBearings':
+        assert r['components']==['Cone','Cup','Cage']+['Roller%02d'%i for i in range(1,24)]
+        assert r['bearingFaces']==o['bearingFaces'] and sum(o['bearingFaces'])==o['faces']
+        assert len(o['bearingFaces'])==4 and min(o['bearingFaces'])>0
+        chk=r['stepCheck']
+        assert chk['rollers']==d['count']==23 and chk['maxRaceGap']<.00001
+        assert min(chk['cageRingGaps'])>.015 and min(chk['minPocket'],chk['minNeighbor'])>.02
+        assert d['metric']==[50,80,20,15.5,20] and .35<r['volume']*7.85e-6<.45
+        extent=[80,80,22.5]
     elif o['tray']=='ToothedWashers':
         di,od,t,n=(d[x] for x in ('bore','outside','thickness','teeth'))
         band,tip=(od/2,di/2) if d['form']=='J' else (di/2,od/2)
@@ -228,7 +239,7 @@ for o,blob in zip(meta,data):
     elif o['tray']=='ShaftSeals':
         extent=[d['outside']]*2+[d['height']]
         assert d['dust']==(k=='PET021105247A') and d['outside']-d['bore']==20
-    elif o['tray'] in ('SealRings','Washers','WideWashers','EndFloat'):
+    elif o['tray'] in ('SealRings','Washers','WideWashers','EndFloat','CarrierRings'):
         extent=[d['outside']]*2+[d['height']]
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['height']/4)
     else:raise ValueError(o['tray'])
@@ -238,6 +249,17 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+carrier=read(here/'carrier-check.json')
+assert set(carrier)=={k for k,t in expected.items() if t['group']=='CarrierBearings'}
+for bearing in carrier.values():
+    assert bearing['cageSetback']==.5 and bearing['reversedCageOverlap']>0
+    assert set(bearing['trials'])=={'PET'+n for n in ring_options}
+    for k,t in bearing['trials'].items():
+        d=expected[k]['dimensions']
+        assert t['journalGap']==(d['bore']-50)/2==.5
+        assert isclose(t['contact'],pi*(31**2-26.02**2),abs_tol=.00001)
+        assert isclose(t['ringFace'],pi*(31**2-25.5**2),abs_tol=.00001)
+        if k!='PET91533226300':assert isclose(t['bothOrders'],d['height']+.25)
 bumper=read(here/'bumper-washers.json')
 assert bumper['radial']==.1 and bumper['fillet']==.4 and bumper['wideOnly']>0
 assert isclose(bumper['clearanceLift'],.4-sqrt(.4**2-.3**2),abs_tol=1.e-7)
@@ -284,4 +306,4 @@ for k,pairs in fixture['trials'].items():
     assert all(abs(pairs[key]-overlap)<.001 for key in ('GACrank','GAOffsetCrank'))
     assert pairs['GAMain1']==pairs['GAFlywheel']==0
 assert not clips and not members and occurrences=={rid for rid,item in progress.items() if item['path'].startswith('cad/catalog/')}
-print(f'Catalog checked {len(meta)} distinct solids, {len(occurrences)} PET positions and {len(trays)} review groups.')
+print(f'Catalog checked {len(meta)} distinct numbers, {len(occurrences)} PET positions and {len(trays)} review groups.')

@@ -2,6 +2,41 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Differential side bearings
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petcarrierbearings) · [STEP](CarrierBearings.step) · [FreeCAD](CarrierBearings.FCStd) · [Dimensions and exchange checks](CarrierBearings.json)
+
+Explode to separate the cone and cup from the 23 rollers and cage. Both numbers use the same Timken reference. Check original bearing markings and shim stack.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 999 059 027 00 | Differential carrier bearing 32010X | [P197-50](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-49](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 999 059 027 02 | Differential carrier bearing 32010X | [P197-51](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-50](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+
+## Differential adjusting rings
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petcarrierrings) · [STEP](CarrierRings.step) · [FreeCAD](CarrierRings.FCStd) · [Dimensions and exchange checks](CarrierRings.json)
+
+The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 915 332 263 00 | Differential adjusting ring 0.25 mm, trial OD 62 | [P197-49](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 00 | Differential adjusting ring 2.40 mm, trial OD 62 | [P197-21](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-21](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 01 | Differential adjusting ring 2.50 mm, trial OD 62 | [P197-23](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-23](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 02 | Differential adjusting ring 2.60 mm, trial OD 62 | [P197-25](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-25](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 03 | Differential adjusting ring 2.70 mm, trial OD 62 | [P197-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 04 | Differential adjusting ring 2.80 mm, trial OD 62 | [P197-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 05 | Differential adjusting ring 2.90 mm, trial OD 62 | [P197-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 06 | Differential adjusting ring 3.00 mm, trial OD 62 | [P197-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 07 | Differential adjusting ring 3.10 mm, trial OD 62 | [P197-35](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-35](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 08 | Differential adjusting ring 3.20 mm, trial OD 62 | [P197-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 09 | Differential adjusting ring 3.30 mm, trial OD 62 | [P197-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 10 | Differential adjusting ring 3.40 mm, trial OD 62 | [P197-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 11 | Differential adjusting ring 3.50 mm, trial OD 62 | [P197-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 12 | Differential adjusting ring 3.60 mm, trial OD 62 | [P197-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+| 915 332 265 13 | Differential adjusting ring 3.70 mm, trial OD 62 | [P197-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=197) · [P200-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=200) |
+
 ## Toothed lock washers
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#pettoothedwashers) · [STEP](ToothedWashers.step) · [FreeCAD](ToothedWashers.FCStd) · [Dimensions and exchange checks](ToothedWashers.json)

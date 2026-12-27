@@ -1345,6 +1345,7 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
   center=x*(o.lo[0]+o.span[0]/2)+v*(o.lo[1]+o.span[1]/2)+t*(o.lo[2]+o.span[2]/2)+u*o.lid[2]+w*o.lid[3];
   rad=(Math.abs(x)*o.span[0]+Math.abs(v)*o.span[1]+Math.abs(t)*o.span[2])/2;
  }
+ if(o.bearingFaces)rad+=Math.abs(w)*range.value*.28;
  lo[i]=Math.min(lo[i],center-rad);hi[i]=Math.max(hi[i],center+rad)}}
  let mid=lo.map((_,i)=>lo.reduce((sum,x,j)=>sum+(x+hi[j])*.5*rot[i*3+j],0));
  const fixed=!secondary&&!solo&&+range.value===0,detail=G.value==='corner'&&fixed,cowlFit=G.value==='cowlfit'&&fixed,post=G.value==='post'&&fixed;
@@ -1383,6 +1384,20 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')||/^G0[3456]|^Release(Lever|Lock|Pivot)|^GearLever$/.test(o.key)));
  let id=o.i+1;
  gl.uniform3fv(U('color'),at?[(id&255)/255,(id>>8)/255,0]:o===pick&&!solo?[1,.58,.1]:(hitsCover(o)||(witness&&o.key.startsWith('GASlope'+witness))||(touched?touched.has(o.key):pull>0&&o.key.startsWith('GAPathTubeE'))||(G.value==='gridlimit'&&!secondary&&!+range.value&&o.key==='GABenchShaftBR')||(G.value==='shaftclash'&&!secondary&&!+range.value&&o.key.startsWith('GABenchStud')))?[.94,.12,.04]:(!secondary&&wheelTest())&&/^R(08|12|13|14)R$/.test(o.key)?[.86,.32,.2]:o.rgb);
+ if(mesh.bearingFaces){
+   // One selectable service number. Matching offsets in the visible and ID passes.
+   const shades=[o.rgb,[.55,.61,.67],[.73,.53,.30],[.84,.89,.93]];
+   const dz=+range.value*.28;
+   let offset=0;
+   mesh.bearingFaces.forEach((count,i)=>{
+     const split=i===0?dz:i===1?-dz:0;
+     gl.uniform3fv(U('off'),o.shift.map((x,j)=>x-mid[j]+(j===2?split:0)));
+     if(!at&&(o!==pick||solo))gl.uniform3fv(U('color'),shades[i]);
+     gl.drawElements(gl.TRIANGLES,count*3,mesh.wide?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,offset);
+     offset+=count*(mesh.wide?12:6);
+   });
+   return;
+ }
  if(mesh.lampFaces&&!at&&(o!==pick||solo)){
    const shades=[o.rgb,[.15,.17,.19],[.54,.39,.24],[.58,.77,.84]];
    let offset=0;
@@ -1937,7 +1952,7 @@ const inspect=(()=>{
   loaded=false;release(state.active);state.active=[];
   if(state.gl)state.gl.clear(state.gl.COLOR_BUFFER_BIT|state.gl.DEPTH_BUFFER_BIT);
   state.G.value=view;state.identity=identity;state.mode=mode;reset();
-  range.disabled=items.length<2;
+  range.disabled=items.length<2&&!items[0]?.bearingFaces;
   $('detailCount').textContent=items.length?items.length+' '+(items.length===1?'part':'parts'):'';
   $('detailTitle').textContent=!items.length?'':single?pick.name:group?pick.group:views[view][0];
   $('detailInfo').textContent=!items.length?'':single?[pick.key,partReference(pick),pick.category,pick.size.join(' × ')+' mm'].join('  /  '):'Drag to orbit · Shift-drag to pan · Scroll to zoom';

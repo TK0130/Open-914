@@ -575,6 +575,9 @@ def shape(item):
         name=('Washer' if title in ('WideWashers','Washers') else 'Seal')+f' {bore:g} x {d:g} x {h:g}'
         color=steel if title in ('WideWashers','Washers') or d>90 else '#bd8864'
         if title=='WideWashers':name='Wide washer'+name[6:]
+        if title=='CarrierRings':
+            name=f'Differential adjusting ring {h:.2f} mm, trial OD {d:g}'
+            color=steel
         if title=='EndFloat':
             name=f'End float shim {bore:g} x {d:g} x {h:.2f}'
             color=steel
@@ -610,6 +613,9 @@ def layout(items):
         yield key,item,q,name,color
 
 def build(title,items):
+    if title=='CarrierBearings':
+        from carrier import export_bearings
+        return export_bearings(title,items)
     doc=App.newDocument(title)
     result={}
     for k,item,q,name,color in layout(items):

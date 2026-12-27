@@ -1,0 +1,86 @@
+"""Build 32010X service references. Each number has 26 individually named solids."""
+from records import here,root,save,json
+from body_tools import v,App,Part,export_checked
+import MeshPart,sys
+import numpy as np
+sys.path.insert(0,str(here.parent/'front-bearings'))
+from build_parts import bearing
+
+def export_bearings(title,items):
+    doc=App.newDocument(title)
+    result={}
+    mapped={}
+    for i,(key,item) in enumerate(items):
+        p=item['dimensions']
+        bodies,audit,*_=bearing(key,dict(p,row=item['rows'][0],number=item['number']))
+        name='Differential carrier bearing 32010X'
+        shapes,vertices,faces=[],[],[]
+        labels=[]
+        for role,s,color,_ in bodies:
+            label=key+'  '+role
+            s.translate(v(i*90,0,-8.75))
+            obj=doc.addObject('Part::Feature',key+role)
+            obj.Label=label
+            obj.Shape=s
+            assert len(s.Solids)==1 and s.isValid()
+            for k,val in dict(PartNumberPET=item['number'],Tracker=' '.join(item['rows']),
+                              DisplayColor=color,CADCategory='image reference CAD',
+                              EvidencePath='cad/catalog/README.md',DimensionsMM=json.dumps(p)).items():
+                obj.addProperty('App::PropertyString',k,'Open914')
+                setattr(obj,k,val)
+            m=MeshPart.meshFromShape(Shape=s,LinearDeflection=.015,AngularDeflection=.16,Relative=False)
+            assert m.isSolid()
+            vs,fs=m.Topology
+            faces.append(np.asarray(fs,dtype=np.int32)+sum(map(len,vertices)))
+            vertices.append(np.asarray(vs))
+            labels.append(role)
+            shapes.append(s)
+            mapped[obj.Name]=(key,role)
+        bb=Part.makeCompound(shapes).optimalBoundingBox(False)
+        counts=list(map(len,faces))
+        result[key]=dict(**item,name=name,color='#a7b5c1',volume=sum(s.Volume for s in shapes),
+                         lo=[bb.XMin,bb.YMin,bb.ZMin],hi=[bb.XMax,bb.YMax,bb.ZMax],
+                         components=labels,bearingFaces=counts[:3]+[sum(counts[3:])],
+                         audit=audit,exchange=[0,0])
+        np.savez(root/'build/catalog'/(key+'.npz'),v=np.concatenate(vertices),f=np.concatenate(faces))
+    doc.recompute()
+    native=here/(title+'.FCStd')
+    doc.saveAs(str(native))
+    imported={key:{} for key in result}
+    def compare(path,objname,a,b,dv,dc):
+        key,role=mapped[objname]
+        assert len(b.Solids)==1 and b.isValid()
+        result[key]['exchange']=[max(i,j) for i,j in zip(result[key]['exchange'],(dv,dc))]
+        imported[key][role]=b
+    export_checked(here/(title+'.step'),doc.Objects,compare)
+    App.closeDocument(doc.Name)
+    doc=App.openDocument(str(native))
+    assert len(doc.Objects)==len(mapped)
+    for obj in doc.Objects:
+        key,role=mapped[obj.Name]
+        assert obj.Shape.isValid() and abs(obj.Shape.Volume-imported[key][role].Volume)<.001
+    App.closeDocument(doc.Name)
+    for key,parts in imported.items():
+        assert set(parts)==set(result[key]['components'])
+        cone,cup,cage=(parts[t] for t in ('Cone','Cup','Cage'))
+        def bounds(s):
+            return s.optimalBoundingBox(False)
+        for body,r in [(cone,25),(cup,40)]:
+            assert any(isinstance(f.Surface,Part.Cylinder) and abs(f.Surface.Radius-r)<1.e-6 for f in body.Faces)
+        for ref,actual in [(20,bounds(cone).ZLength),(15.5,bounds(cup).ZLength),
+                           (20,bounds(cone).ZMax-bounds(cup).ZMin),
+                           (2.5,bounds(cone).ZMin-bounds(cage).ZMin),
+                           (.5,bounds(cone).ZMax-bounds(cage).ZMax)]:
+            assert abs(ref-actual)<1.e-5,(ref,actual)
+        rollers=[s for k,s in parts.items() if k.startswith('Roller')]
+        checks=[]
+        for j,s in enumerate(rollers):
+            # STEP contact on both generators. A deliberate cage clearance
+            # keeps the through windows independent of roller end radii.
+            checks.append([s.distToShape(q)[0] for q in (cone,cup,cage,rollers[j-1])])
+            assert max(checks[-1][:2])<1.e-5 and min(checks[-1][2:])>.02,checks[-1]
+        result[key]['stepCheck']=dict(rollers=len(checks),maxRaceGap=max(max(a[:2]) for a in checks),
+            minPocket=min(a[2] for a in checks),minNeighbor=min(a[3] for a in checks),
+            cageRingGaps=[cage.distToShape(q)[0] for q in (cone,cup)])
+        print(key,result[key]['stepCheck'],flush=True)
+    save(here/(title+'.json'),result)

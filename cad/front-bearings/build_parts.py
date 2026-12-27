@@ -43,11 +43,12 @@ def polar(s,phi):
 def check(q):
     assert len(q.Solids)==1 and q.isValid() and q.Volume>0
     return q.Solids[0]
-def bearing(name):
-    p=spec[name];n=p['count']
-    d,D,B,C,T=[25.4*i for i in p['inch']]
+def bearing(name,p=None):
+    if p is None:p=spec[name]
+    n=p['count']
+    d,D,B,C,T=p['metric'] if 'metric' in p else [25.4*i for i in p['inch']]
     start=B-T;end=start+C
-    a=radians(p['axis_deg']);z,r=p['small_zr'];rs=p['small_radius'];length=9.4911
+    a=radians(p['axis_deg']);z,r=p['small_zr'];rs=p['small_radius'];length=p.get('roller_length',9.4911)
     # Two contact generators and roller centerline all pass through a single apex.
     apex=z-r/tan(a);s=r/sin(a);beta=atan(rs/s);rl=(s+length)*tan(beta)
     axis=v(sin(a),0,cos(a));origin=v(r,0,z)
@@ -61,20 +62,27 @@ def bearing(name):
     h0,h1=p['ribs']
     left=corner(-.045,h0);right=corner(length+.045,h1)
     cone=check(turn([(0,d/2),(0,h0),*left,*right[::-1],(B,h1),(B,d/2)],
-                    {0:.3175,1:.105,2:.10,5:.105,6:.115,7:p['corner']}))
+                    {0:p.get('front_corner',.3175),1:.105,2:.10,5:.105,6:.115,7:p['corner']}))
     cup=check(turn([(start,(start-apex)*outer_slope),(start,D/2),(end,D/2),(end,(end-apex)*outer_slope)],
-                   {0:.12,1:1.27,2:.3175,3:.12}))
+                   {0:.12,1:p.get("cup_corner",1.27),2:p.get("front_corner",.3175),3:.12}))
     roller=Part.makeCone(rs,rl,length,origin,axis)
     roller=check(roller.makeFillet(.105,[e for e in roller.Edges if isinstance(e.Curve,Part.Circle)]))
     cf=p['cage_front'];w=p['cage_stock'];rb=p['cage_back_radius']
-    ri=lambda t:rb+(t-B)*tan(a)
+    rear=B-p.get('cage_setback',0)
+    ri=lambda t:rb+(t-rear)*tan(a)
     ro=lambda t:ri(t)+w/cos(a)
-    rim=ri(cf)-.31
-    cage=turn([(cf,rim),(cf,ro(cf)),(B-w*sin(a),ro(B-w*sin(a))),
-               (B,rb),(cf+w,ri(cf+w)),(cf+w,rim)],{0:.065,1:.225,2:.07,3:.07,4:.105,5:.055})
+    rim=ri(cf)-p.get('lip',.31)
+    if p.get('cage_setback'):
+        # The small-end return and square back edge are visible in the
+        # X32010X section. Keep a flat end at the catalog setback.
+        cage=turn([(cf,rim),(cf,ro(cf)),(rear,ro(rear)),(rear,rb),
+                   (cf+w*1.2,ri(cf+w*1.2)),(cf+w*1.2,rim)],{0:.075,1:.30,2:.06,3:.06,4:.12,5:.08})
+    else:
+        cage=turn([(cf,rim),(cf,ro(cf)),(rear-w*sin(a),ro(rear-w*sin(a))),
+                   (rear,rb),(cf+w,ri(cf+w)),(cf+w,rim)],{0:.065,1:.225,2:.07,3:.07,4:.105,5:.055})
     # Conical punches leave a small clearance around each tapered roller.
     tool=Part.makeCone(rs+.13,rl+.13,length+.36,origin-axis*.18,axis)
-    tool=tool.makeFillet(.23,[e for e in tool.Edges if isinstance(e.Curve,Part.Circle)])
+    tool=tool.makeFillet(p.get('window_radius',.23),[e for e in tool.Edges if isinstance(e.Curve,Part.Circle)])
     tools=[polar(tool,(i+.5)*360/n) for i in range(n)]
     cage=check(cage.cut(Part.makeCompound(tools)))
     bodies=[('Cone',cone,steel,21),('Cup',cup,steel,-20),('Cage',cage,cage_color,0)]

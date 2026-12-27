@@ -2,16 +2,16 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,555 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,538 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,283 open rows, 1,840 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,249 open rows, 1,806 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
 | [1 · Engine](#group-1) | 317 | 410 |
 | [2 · Fuel, exhaust & heat](#group-2) | 43 | 69 |
-| [3 · Clutch & transaxle](#group-3) | 180 | 222 |
+| [3 · Clutch & transaxle](#group-3) | 163 | 188 |
 | [4 · Front axle & steering](#group-4) | 79 | 81 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
 | [6 · Wheels & brakes](#group-6) | 96 | 109 |
@@ -441,23 +441,6 @@ Clutch & transaxle
 | 901 301 392 12 | 2 | 302-05 · Gasket · for Transmission cover · [P185-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=185)<br>398-00 · Gasket · for Transmission cover Front · [P220-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 999 611 919 20 | 2 | 302-05 · Ground strap · [P185-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=185)<br>902-10 · Ground strap · Transmission suspension · [P408-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=408) |
 | 901 302 901 02 | 2 | 303-00 · Ring gear and pinion shaft · 7:31 · [P187-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=187)<br>305-00 · Ring gear and pinion shaft · Drive shaft And Seat 7 : 31 · [P197-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197) |
-| 915 332 265 00 | 2 | 305-00 · Adjusting ring · 2,4 MM · [P197-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 2,4 MM · [P200-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 01 | 2 | 305-00 · Adjusting ring · 2,5 MM · [P197-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 2,5 MM · [P200-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 02 | 2 | 305-00 · Adjusting ring · 2,6 MM · [P197-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 2,6 MM · [P200-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 03 | 2 | 305-00 · Adjusting ring · 2,7 MM · [P197-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 2,7 MM · [P200-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 04 | 2 | 305-00 · Adjusting ring · 2,8 MM · [P197-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 2,8 MM · [P200-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 05 | 2 | 305-00 · Adjusting ring · 2,9 MM · [P197-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 2,9 MM · [P200-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 06 | 2 | 305-00 · Adjusting ring · 3,0 MM · [P197-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 3,0 MM · [P200-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 07 | 2 | 305-00 · Adjusting ring · 3,1 MM · [P197-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 3,1 MM · [P200-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 08 | 2 | 305-00 · Adjusting ring · 3,2 MM · [P197-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 3,2 MM · [P200-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 09 | 2 | 305-00 · Adjusting ring · 3,3 MM · [P197-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 3,3 MM · [P200-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 10 | 2 | 305-00 · Adjusting ring · 3,4 MM · [P197-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 3,4 MM · [P200-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 11 | 2 | 305-00 · Adjusting ring · 3,5 MM · [P197-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 3,5 MM · [P200-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 12 | 2 | 305-00 · Adjusting ring · 3,6 MM · [P197-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 3,6 MM · [P200-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 265 13 | 2 | 305-00 · Adjusting ring · 3,7 MM · [P197-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 3,7 MM · [P200-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 915 332 263 00 | 2 | 305-00 · Adjusting ring · [P197-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Adjusting ring · 0,25 MM · [P200-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 999 059 027 00 | 2 | 305-00 · Taper roller bearing · [P197-50](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Taper roller bearing · [P200-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
-| 999 059 027 02 | 2 | 305-00 · Taper roller bearing · [P197-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=197)<br>305-05 · Taper roller bearing · [P200-50](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
 | 901 303 191 01 | 2 | 398-00 · Gasket · [P220-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220), [P221-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
 | 900 112 029 50 | 2 | 398-00 · Radial sealing ring · 14 X 24 X 7 · [P220-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220), [P221-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |
 | 914 301 391 00 | 2 | 398-00 · Gasket · for Transmission cover · [P220-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220)<br>398-00 · Gasket · for Lid · [P221-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221) |

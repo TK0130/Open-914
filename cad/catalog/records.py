@@ -389,8 +389,32 @@ def tooth(r):
                 rFraction=fraction,fill=fill,tipRise=.22 if form=='V' else t,
                 cone=90 if form=='V' else 0,referenceGrams=mass)
 
+# US PET 305-00 positions 6, 7 and 8, repeated for 305-05 as 16, 15 and 17.
+# Use the Timken service cross section for both numbers, pending original markings.
+def taper(r):
+    assert r['name']=='Taper roller bearing' and r['pos'] in ('8','17')
+    return dict(pair='X32010X-Y32010X',metric=[50,80,20,15.5,20],count=23,
+        axis_deg=14.347,small_zr=[2.2135,30.7047],small_radius=2.9255,roller_length=14.0733,
+        ribs=[29.3524,32.6408],corner=1.02,cup_corner=1.02,front_corner=.255,
+        cage_front=-2.5,cage_setback=.5,cage_back_radius=35.126,cage_stock=.805,lip=.33,window_radius=.18)
+
+ring_options=['91533226300']+['915332265%02d'%i for i in range(14)]
+def diff_ring(r):
+    assert r['name']=='Adjusting ring'
+    n=compact(r)
+    fine=n=='91533226300'
+    h=.25 if fine else (24+int(n[-2:]))/10
+    assert r['pos'].strip('()') in (('7','15') if fine else ('6','16'))
+    if r['detail']:assert float(r['detail'].split()[0].replace(',','.'))==h
+    else:assert r['id']=='P197-49'
+    # ID from AASE on 263 only, transferred to 265 as a working hypothesis.
+    # 62 OD is a reported setup shim OD. Both outlines follow the 914 plate.
+    return dict(bore=51,outside=62,height=h,trialOD=True,trialID=not fine)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
+            **family('CarrierBearings','99905902700 99905902702',taper),
+            **family('CarrierRings',' '.join(ring_options),diff_ring),
             **family('SignalLamps',' '.join(signal_bulbs),signal_lamp),
             **family('Cotters',cotters,cotter),**family('Retainers',clip_numbers,e_clip),
             **family('ToothedWashers',' '.join(tooth_specs),tooth),

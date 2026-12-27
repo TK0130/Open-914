@@ -1,0 +1,482 @@
+{
+  "PET91533226300": {
+    "number": "915 332 263 00",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 0.25,
+      "trialOD": true,
+      "trialID": false
+    },
+    "rows": [
+      "P197-49",
+      "P200-19"
+    ],
+    "name": "Differential adjusting ring 0.25 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 244.06247927575703,
+    "lo": [
+      0.0,
+      -62.0,
+      -0.125
+    ],
+    "hi": [
+      62.0,
+      0.0,
+      0.125
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226500": {
+    "number": "915 332 265 00",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 2.4,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-21",
+      "P200-21"
+    ],
+    "name": "Differential adjusting ring 2.40 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 2342.999801047267,
+    "lo": [
+      68.0,
+      -62.0,
+      -1.2000000000000002
+    ],
+    "hi": [
+      130.0,
+      0.0,
+      1.2
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226501": {
+    "number": "915 332 265 01",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 2.5,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-23",
+      "P200-23"
+    ],
+    "name": "Differential adjusting ring 2.50 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 2440.6247927575682,
+    "lo": [
+      136.0,
+      -62.0,
+      -1.25
+    ],
+    "hi": [
+      198.0,
+      0.0,
+      1.25
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226502": {
+    "number": "915 332 265 02",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 2.6,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-25",
+      "P200-25"
+    ],
+    "name": "Differential adjusting ring 2.60 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 2538.249784467873,
+    "lo": [
+      204.0,
+      -62.0,
+      -1.3
+    ],
+    "hi": [
+      266.0,
+      0.0,
+      1.3000000000000003
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226503": {
+    "number": "915 332 265 03",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 2.7,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-27",
+      "P200-27"
+    ],
+    "name": "Differential adjusting ring 2.70 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 2635.874776178176,
+    "lo": [
+      0.0,
+      -130.0,
+      -1.35
+    ],
+    "hi": [
+      62.0,
+      -68.0,
+      1.35
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226504": {
+    "number": "915 332 265 04",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 2.8,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-29",
+      "P200-29"
+    ],
+    "name": "Differential adjusting ring 2.80 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 2733.4997678884783,
+    "lo": [
+      68.0,
+      -130.0,
+      -1.4
+    ],
+    "hi": [
+      130.0,
+      -68.0,
+      1.4
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226505": {
+    "number": "915 332 265 05",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 2.9,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-31",
+      "P200-31"
+    ],
+    "name": "Differential adjusting ring 2.90 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 2831.1247595987816,
+    "lo": [
+      136.0,
+      -130.0,
+      -1.4500000000000002
+    ],
+    "hi": [
+      198.0,
+      -68.0,
+      1.45
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226506": {
+    "number": "915 332 265 06",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 3.0,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-33",
+      "P200-33"
+    ],
+    "name": "Differential adjusting ring 3.00 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 2928.7497513090843,
+    "lo": [
+      204.0,
+      -130.0,
+      -1.5
+    ],
+    "hi": [
+      266.0,
+      -68.0,
+      1.5
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226507": {
+    "number": "915 332 265 07",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 3.1,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-35",
+      "P200-35"
+    ],
+    "name": "Differential adjusting ring 3.10 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 3026.374743019386,
+    "lo": [
+      0.0,
+      -198.0,
+      -1.55
+    ],
+    "hi": [
+      62.0,
+      -136.0,
+      1.55
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226508": {
+    "number": "915 332 265 08",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 3.2,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-37",
+      "P200-37"
+    ],
+    "name": "Differential adjusting ring 3.20 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 3123.9997347296894,
+    "lo": [
+      68.0,
+      -198.0,
+      -1.6
+    ],
+    "hi": [
+      130.0,
+      -136.0,
+      1.6
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226509": {
+    "number": "915 332 265 09",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 3.3,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-39",
+      "P200-39"
+    ],
+    "name": "Differential adjusting ring 3.30 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 3221.6247264399926,
+    "lo": [
+      136.0,
+      -198.0,
+      -1.65
+    ],
+    "hi": [
+      198.0,
+      -136.0,
+      1.65
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226510": {
+    "number": "915 332 265 10",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 3.4,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-41",
+      "P200-41"
+    ],
+    "name": "Differential adjusting ring 3.40 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 3319.249718150294,
+    "lo": [
+      204.0,
+      -198.0,
+      -1.7000000000000002
+    ],
+    "hi": [
+      266.0,
+      -136.0,
+      1.7000000000000002
+    ],
+    "exchange": [
+      9.094947017729282e-13,
+      8.881784197001252e-16
+    ]
+  },
+  "PET91533226511": {
+    "number": "915 332 265 11",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 3.5,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-43",
+      "P200-43"
+    ],
+    "name": "Differential adjusting ring 3.50 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 3416.874709860599,
+    "lo": [
+      0.0,
+      -266.0,
+      -1.75
+    ],
+    "hi": [
+      62.0,
+      -204.0,
+      1.75
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226512": {
+    "number": "915 332 265 12",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 3.6,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-45",
+      "P200-45"
+    ],
+    "name": "Differential adjusting ring 3.60 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 3514.4997015709023,
+    "lo": [
+      68.0,
+      -266.0,
+      -1.8
+    ],
+    "hi": [
+      130.0,
+      -204.0,
+      1.8
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET91533226513": {
+    "number": "915 332 265 13",
+    "group": "CarrierRings",
+    "dimensions": {
+      "bore": 51,
+      "outside": 62,
+      "height": 3.7,
+      "trialOD": true,
+      "trialID": true
+    },
+    "rows": [
+      "P197-47",
+      "P200-47"
+    ],
+    "name": "Differential adjusting ring 3.70 mm, trial OD 62",
+    "color": "#a3a8a9",
+    "volume": 3612.124693281203,
+    "lo": [
+      136.0,
+      -266.0,
+      -1.85
+    ],
+    "hi": [
+      198.0,
+      -204.0,
+      1.85
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  }
+}

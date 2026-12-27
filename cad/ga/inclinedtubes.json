@@ -1,0 +1,354 @@
+{
+  "GASlopePushIAR": [
+    "Hollow pushrod IA R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopePushIAL": [
+    "Hollow pushrod IA L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeTubeIAR": [
+    "Pushrod protection tube IA R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeTubeIAL": [
+    "Pushrod protection tube IA L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealInnerIAR": [
+    "Inner pushrod tube seal IA R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealInnerIAL": [
+    "Inner pushrod tube seal IA L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealOuterIAR": [
+    "Outer pushrod tube seal IA R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealOuterIAL": [
+    "Outer pushrod tube seal IA L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopePushEAR": [
+    "Hollow pushrod EA R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopePushEAL": [
+    "Hollow pushrod EA L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeTubeEAR": [
+    "Pushrod protection tube EA R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeTubeEAL": [
+    "Pushrod protection tube EA L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealInnerEAR": [
+    "Inner pushrod tube seal EA R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealInnerEAL": [
+    "Inner pushrod tube seal EA L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealOuterEAR": [
+    "Outer pushrod tube seal EA R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealOuterEAL": [
+    "Outer pushrod tube seal EA L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopePushIBR": [
+    "Hollow pushrod IB R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopePushIBL": [
+    "Hollow pushrod IB L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeTubeIBR": [
+    "Pushrod protection tube IB R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeTubeIBL": [
+    "Pushrod protection tube IB L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealInnerIBR": [
+    "Inner pushrod tube seal IB R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealInnerIBL": [
+    "Inner pushrod tube seal IB L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealOuterIBR": [
+    "Outer pushrod tube seal IB R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealOuterIBL": [
+    "Outer pushrod tube seal IB L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopePushEBR": [
+    "Hollow pushrod EB R",
+    "P092-30",
+    "#c3caca",
+    [
+      0.0,
+      315.0,
+      -125.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopePushEBL": [
+    "Hollow pushrod EB L",
+    "P092-30",
+    "#c3caca",
+    [
+      -0.0,
+      -315.0,
+      -125.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeTubeEBR": [
+    "Pushrod protection tube EB R",
+    "P092-43",
+    "#b9a16c",
+    [
+      0.0,
+      170.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeTubeEBL": [
+    "Pushrod protection tube EB L",
+    "P092-43",
+    "#b9a16c",
+    [
+      -0.0,
+      -170.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealInnerEBR": [
+    "Inner pushrod tube seal EB R",
+    "P092-53",
+    "#25282a",
+    [
+      0.0,
+      110.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealInnerEBL": [
+    "Inner pushrod tube seal EB L",
+    "P092-53",
+    "#25282a",
+    [
+      -0.0,
+      -110.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealOuterEBR": [
+    "Outer pushrod tube seal EB R",
+    "P093-01",
+    "#336956",
+    [
+      0.0,
+      241.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ],
+  "GASlopeSealOuterEBL": [
+    "Outer pushrod tube seal EB L",
+    "P093-01",
+    "#336956",
+    [
+      -0.0,
+      -241.0,
+      -185.0
+    ],
+    "GA inclined pushrods"
+  ]
+}

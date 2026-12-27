@@ -1,0 +1,24 @@
+{
+  "GASlopeCaseR": [
+    "Crankcase with revised tube axes R",
+    "P077-08",
+    "#99988c",
+    [
+      0.0,
+      245.0,
+      0.0
+    ],
+    "GA inclined case"
+  ],
+  "GASlopeCaseL": [
+    "Crankcase with revised tube axes L",
+    "P077-08",
+    "#99988c",
+    [
+      -0.0,
+      -245.0,
+      -0.0
+    ],
+    "GA inclined case"
+  ]
+}

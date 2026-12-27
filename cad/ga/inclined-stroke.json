@@ -1,0 +1,130 @@
+{
+  "IAR": {
+    "disc_head_mm3": 0,
+    "disc_barrel_mm3": 0,
+    "half": {
+      "retainer_guide_mm": 14.403335193258147,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    },
+    "peak": {
+      "retainer_guide_mm": 9.608928048698036,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    }
+  },
+  "EAR": {
+    "disc_head_mm3": 0,
+    "disc_barrel_mm3": 0,
+    "half": {
+      "retainer_guide_mm": 14.306793585349903,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    },
+    "peak": {
+      "retainer_guide_mm": 9.931918893621285,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    }
+  },
+  "IBR": {
+    "disc_head_mm3": 0,
+    "disc_barrel_mm3": 0,
+    "half": {
+      "retainer_guide_mm": 14.405241410491517,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    },
+    "peak": {
+      "retainer_guide_mm": 9.612922637366395,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    }
+  },
+  "EBR": {
+    "disc_head_mm3": 0,
+    "disc_barrel_mm3": 0,
+    "half": {
+      "retainer_guide_mm": 14.293676174202552,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    },
+    "peak": {
+      "retainer_guide_mm": 9.906512381124855,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    }
+  },
+  "IAL": {
+    "disc_head_mm3": 0,
+    "disc_barrel_mm3": 0,
+    "half": {
+      "retainer_guide_mm": 14.403335193258169,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    },
+    "peak": {
+      "retainer_guide_mm": 9.60892804869798,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    }
+  },
+  "EAL": {
+    "disc_head_mm3": 0,
+    "disc_barrel_mm3": 0,
+    "half": {
+      "retainer_guide_mm": 14.306793585350007,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    },
+    "peak": {
+      "retainer_guide_mm": 9.931918893621337,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    }
+  },
+  "IBL": {
+    "disc_head_mm3": 0,
+    "disc_barrel_mm3": 0,
+    "half": {
+      "retainer_guide_mm": 14.405241410491524,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    },
+    "peak": {
+      "retainer_guide_mm": 9.612922637366415,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    }
+  },
+  "EBL": {
+    "disc_head_mm3": 0,
+    "disc_barrel_mm3": 0,
+    "half": {
+      "retainer_guide_mm": 14.293676174202561,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    },
+    "peak": {
+      "retainer_guide_mm": 9.906512381124871,
+      "head_mm3": 0,
+      "seat_mm3": 0,
+      "guide_mm3": 0
+    }
+  }
+}

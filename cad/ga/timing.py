@@ -8,14 +8,14 @@ ball=5.
 palm=50.
 stud_x=(23,101)
 # Half of a bank, paired intake and exhaust. The four lobes serve both banks.
-def ways(bank_x=-20):
+def ways(bank_x=-20,ball_z=cup_z):
     for s,letter in [(-1,'A'),(1,'B')]:
         for kind,cam,head,end in [('I',38,40,34),('E',86,84,102)]:
             # Cam lobes stay in the case frame as the head moves.
             x=s*cam-bank_x
             p=V(x,palm,cam_z)
             dx=s*end-x
-            dz=cup_z-cam_z
+            dz=ball_z-cam_z
             d=V(dx,sqrt(260**2-dx**2-dz**2),dz)
             yield kind+letter,s*head,p,d/260
 def align(q,p,n):
@@ -28,7 +28,7 @@ def axes(s,bank_x=-20):
     for k,x,p,n in ways(bank_x):
         pt=p+bank_x*X
         yield V(s*pt.x,s*pt.y,pt.z),V(s*n.x,s*n.y,n.z)
-def follower_train(bank_x=-20):
+def follower_train(bank_x=-20,ball_z=cup_z):
     # Both pushrod ends share a 5 mm spherical radius. Drill the entire
     # 270 mm rod, including the noses, for the oil feed.
     tube=lathe([(9.5,0),(12,0),(12,1.2),(10.65,1.2),(10.65,4.6),
@@ -43,7 +43,7 @@ def follower_train(bank_x=-20):
                 (10.9,43.5),(10.9,46.5),(11.985,47.3),(11.985,63.8),
                 (11.2,64.65),(10.8,64.65),(9.95,63.4),(9.95,50.15),(0,50.15)],.22)
     shoe=trim(shoe,[Part.makeSphere(5.13,V(0,0,palm)),axle(-15,0,45,1.35,30)])
-    for key,x,p,n in ways(bank_x):
+    for key,x,p,n in ways(bank_x,ball_z):
         def emit(k,title,row,q,color,delta):
             bank(k+key,title+' '+key,row,q,color,delta,'GA pushrods',bank_x)
         emit('Tappet','Solid cam follower','P092-31',moved(along(shoe),V(p.x,0,cam_z)),iron,V(0,72,-85))

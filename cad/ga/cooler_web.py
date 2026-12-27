@@ -49,10 +49,10 @@ def publish(title):
                 continue
         with np.load(root/'build'/'ga'/(k+'.npz')) as mesh:
             v,f=mesh['v'],mesh['f']
-            if title in ('gutter','boge','dashseal') and len(f)>22000:
+            if title in ('gutter','boge','dashseal','inclinedgear') and len(f)>22000:
                 sys.path.insert(0,str(root/'build'/'viewer-deps'))
                 import fast_simplification as fs
-                target=84000 if title=='dashseal' else 22000
+                target=84000 if title=='dashseal' else 14000 if title=='inclinedgear' else 22000
                 v,f=fs.simplify(v,f,target_count=target,agg=8)
                 assert np.isfinite(v).all() and len(f)>10000
             v,f=split_creases(v,f)
@@ -103,6 +103,11 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='inclinedheads':
+        fit=json.loads((here/'inclined-fit.json').read_text())
+        dims={k:fit[k] for k in ('shaft_shift_mm','rail_shift_mm','angle_deg','face_z_mm')}
+        dims['pull']=json.loads((here/'inclined-service.json').read_text())
+        script+='const slopeData='+compact(dims)+';\n'
     if title=='headfix':
         travel=json.loads((here/'grid-travel.json').read_text())
         script+='const gridPull='+compact(travel)+';\n'
@@ -228,6 +233,7 @@ if __name__=='__main__':
     publish('bankintake')
     publish('bankexhaust')
     publish('bankcylinders')
+    for k in ('inclinedcase','inclinedgear','inclinedtubes','inclinedheads'):publish(k)
     for k in ('gridcase','gridbarrels','gridheads','headfix'):publish(k)
     publish('portheads')
     publish('shaftbench')

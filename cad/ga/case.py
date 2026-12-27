@@ -6,7 +6,7 @@ from pressure import pressure_pad
 from filtration import filter_pad
 from sump import sump_pad
 
-def crankcase(breather=None,bank_x=-20,half_pitch=62,pattern=stud_grid):
+def crankcase(breather=None,bank_x=-20,half_pitch=62,pattern=stud_grid,paths=axes):
     # Keep the original study reproducible. An alternate pad supplies
     # the cast features and aperture together, before splitting the case.
     if breather is None:
@@ -26,7 +26,7 @@ def crankcase(breather=None,bank_x=-20,half_pitch=62,pattern=stud_grid):
     for s in [-1,1]:
         face=card(72,bank_x*s,0,247+2*(half_pitch-62),119,25,38)
         webs.append(face if s==1 else moved(face,-182*Y))
-        for p,n in axes(s,bank_x):
+        for p,n in paths(s,bank_x):
             webs.extend([bore(p.x,33 if s==1 else -94,cam_z,17.4,61),tunnel(p,n,16,30,17)])
     # Cut the common crank bay, oil return spaces and cam tunnel before
     # restoring the bearing partitions. Leave a full flywheel-end bulkhead.
@@ -48,7 +48,7 @@ def crankcase(breather=None,bank_x=-20,half_pitch=62,pattern=stud_grid):
         for z in [-63,63]:
             drills.append(bore(x,-113,z,5.25,226))
     for s in (-1,1):
-        for p,n in axes(s,bank_x):
+        for p,n in paths(s,bank_x):
             drills.extend([bore(p.x,0 if s==1 else -77,cam_z,12.06,77),tunnel(p,n,22.6,40,13.75)])
     for a in [34,144,220,320]:
         drills.append(axle(146,154*cos(a*pi/180),154*sin(a*pi/180),5.6,46))

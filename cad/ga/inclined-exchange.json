@@ -1,0 +1,49 @@
+{
+  "InclinedCase-GASlopeCaseL": {
+    "faces": 455,
+    "edges": [
+      1360,
+      1360
+    ],
+    "boundary_mm": 4.933268732348247e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.1442365748807788,
+    "centroid_delta_mm": 3.9909955710503896e-08,
+    "volume_mm3": 3267559.123550904,
+    "adaptive_delta_mm3": 0.0018049492500722408
+  },
+  "InclinedHeads-GASlopeHeadL": {
+    "faces": 652,
+    "edges": [
+      1943,
+      1943
+    ],
+    "boundary_mm": 8.486233565580459e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.4859152655117214,
+    "centroid_delta_mm": 3.38958941367732e-07,
+    "raw_adaptive_delta_mm3": 0.000238779466599226,
+    "raw_adaptive_centroid_mm": 3.396111371250361e-07,
+    "method": "Gauss-Kronrod with knot spans",
+    "original_centroid_delta_mm": 4.3393117051120115e-05,
+    "volume_mm3": 2656669.9620118267,
+    "adaptive_delta_mm3": 0.0002705231308937073
+  },
+  "InclinedHeads-GASlopeHeadR": {
+    "faces": 652,
+    "edges": [
+      1943,
+      1943
+    ],
+    "boundary_mm": 8.486233565580459e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.4859152669087052,
+    "centroid_delta_mm": 3.3895995809516655e-07,
+    "raw_adaptive_delta_mm3": 0.00023877667263150215,
+    "raw_adaptive_centroid_mm": 3.3961498482528017e-07,
+    "method": "Gauss-Kronrod with knot spans",
+    "original_centroid_delta_mm": 4.339312059707097e-05,
+    "volume_mm3": 2656669.9620118267,
+    "adaptive_delta_mm3": 0.00027052033692598343
+  }
+}

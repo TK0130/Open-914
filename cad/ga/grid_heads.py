@@ -9,7 +9,7 @@ from timing import shaft_z
 post_z=-39+11.4+7.6
 pad_y=305.9
 
-def supports(head):
+def supports(head,post_z=post_z):
     pads=[];tools=[]
     for x in post_x():
         # Root spreads into the wall. Rounded rectangular machined pad

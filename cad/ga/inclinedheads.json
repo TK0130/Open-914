@@ -1,0 +1,24 @@
+{
+  "GASlopeHeadL": [
+    "Inclined valve head and lower pedestals L",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      -235.0,
+      0.0
+    ],
+    "GA inclined heads"
+  ],
+  "GASlopeHeadR": [
+    "Inclined valve head and lower pedestals R",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      235.0,
+      0.0
+    ],
+    "GA inclined heads"
+  ]
+}

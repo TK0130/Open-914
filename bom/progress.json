@@ -1407,7 +1407,7 @@
   "P077-08": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. See cad/ga/BreatherPad.step for GAPadCaseR, GAPadCaseL. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine. See cad/ga/BankCore.step for GAOffsetCaseR, GAOffsetCaseL. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. cad/ga/GridCase.step GAGridCaseR, GAGridCaseL. Case drilling trial with offset lower outer studs."
+    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. See cad/ga/BreatherPad.step for GAPadCaseR, GAPadCaseL. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine. See cad/ga/BankCore.step for GAOffsetCaseR, GAOffsetCaseL. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. cad/ga/GridCase.step GAGridCaseR, GAGridCaseL. Case drilling trial with offset lower outer studs. cad/ga/InclinedCase.step GASlopeCaseR, GASlopeCaseL. Tube socket directions from the Type 4 section trial."
   },
   "P083-04": {
     "state": "Study",
@@ -1512,7 +1512,7 @@
   "P089-46": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankHeads.step for GAOffsetHeadL, GAOffsetHeadR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. See cad/ga/RimHeads.step for GAFormHeadL, GAFormHeadR. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/PortHeads.step includes GAPortHeadR, GAPortHeadL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions. cad/ga/GridHeads.step GAGridHeadL, GAGridHeadR. Offset head drilling and raised rocker pads. Trial shaft hits valve hardware at 360 degrees."
+    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankHeads.step for GAOffsetHeadL, GAOffsetHeadR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. See cad/ga/RimHeads.step for GAFormHeadL, GAFormHeadR. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/PortHeads.step includes GAPortHeadR, GAPortHeadL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions. cad/ga/GridHeads.step GAGridHeadL, GAGridHeadR. Offset head drilling and raised rocker pads. Trial shaft hits valve hardware at 360 degrees. cad/ga/InclinedHeads.step GASlopeHeadL, GASlopeHeadR. GA trial with inclined ports and a lower shaft row. Confirm valve axes and seal access. cad/ga/InclinedGear.step GASlopeInsertIAR, GASlopeInsertIAL, GASlopeInsertIBR, GASlopeInsertIBL, GASlopeInsertEAR, GASlopeInsertEAL, GASlopeInsertEBR, GASlopeInsertEBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P090-53": {
     "state": "Study",
@@ -1532,37 +1532,37 @@
   "P093-56": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAValveIAR / GAValveIAL / GAValveIBR / GAValveIBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. See cad/ga/cycle-check.json for inlet lift and piston clearance in the trial cycle."
+    "note": "GAValveIAR / GAValveIAL / GAValveIBR / GAValveIBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. See cad/ga/cycle-check.json for inlet lift and piston clearance in the trial cycle. cad/ga/InclinedGear.step GASlopeValveIAR, GASlopeValveIAL, GASlopeValveIBR, GASlopeValveIBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P090-34": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAGuideIAR / GAGuideIAL / GAGuideIBR / GAGuideIBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates. cad/ga/PortHeads.step includes GAPortGuideIAR, GAPortGuideIAL, GAPortGuideIBR, GAPortGuideIBL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions."
+    "note": "GAGuideIAR / GAGuideIAL / GAGuideIBR / GAGuideIBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates. cad/ga/PortHeads.step includes GAPortGuideIAR, GAPortGuideIAL, GAPortGuideIBR, GAPortGuideIBL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions. cad/ga/InclinedGear.step GASlopePortGuideIAR, GASlopePortGuideIAL, GASlopePortGuideIBR, GASlopePortGuideIBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P094-05": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASpringIAR / GASpringIAL / GASpringIBR / GASpringIBL / GASpringEAR / GASpringEAL / GASpringEBR / GASpringEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+    "note": "GASpringIAR / GASpringIAL / GASpringIBR / GASpringIBL / GASpringEAR / GASpringEAL / GASpringEBR / GASpringEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. cad/ga/InclinedGear.step GASlopeSpringIAR, GASlopeSpringIAL, GASlopeSpringIBR, GASlopeSpringIBL, GASlopeSpringEAR, GASlopeSpringEAL, GASlopeSpringEBR, GASlopeSpringEBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P094-06": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GARetainerIAR / GARetainerIAL / GARetainerIBR / GARetainerIBL / GARetainerEAR / GARetainerEAL / GARetainerEBR / GARetainerEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+    "note": "GARetainerIAR / GARetainerIAL / GARetainerIBR / GARetainerIBL / GARetainerEAR / GARetainerEAL / GARetainerEBR / GARetainerEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. cad/ga/InclinedGear.step GASlopeRetainerIAR, GASlopeRetainerIAL, GASlopeRetainerIBR, GASlopeRetainerIBL, GASlopeRetainerEAR, GASlopeRetainerEAL, GASlopeRetainerEBR, GASlopeRetainerEBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P094-07": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALock1IAR / GALock1IAL / GALock2IAR / GALock2IAL / GALock1IBR / GALock1IBL / GALock2IBR / GALock2IBL / GALock1EAR / GALock1EAL / GALock2EAR / GALock2EAL / GALock1EBR / GALock1EBL / GALock2EBR / GALock2EBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+    "note": "GALock1IAR / GALock1IAL / GALock2IAR / GALock2IAL / GALock1IBR / GALock1IBL / GALock2IBR / GALock2IBL / GALock1EAR / GALock1EAL / GALock2EAR / GALock2EAL / GALock1EBR / GALock1EBL / GALock2EBR / GALock2EBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. cad/ga/InclinedGear.step GASlopeLock1IAR, GASlopeLock1IAL, GASlopeLock2IAR, GASlopeLock2IAL, GASlopeLock1IBR, GASlopeLock1IBL, GASlopeLock2IBR, GASlopeLock2IBL, GASlopeLock1EAR, GASlopeLock1EAL, GASlopeLock2EAR, GASlopeLock2EAL, GASlopeLock1EBR, GASlopeLock1EBL, GASlopeLock2EBR, GASlopeLock2EBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P094-03": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAValveEAR / GAValveEAL / GAValveEBR / GAValveEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. See cad/ga/cycle-check.json for exhaust lift and piston clearance in the trial cycle."
+    "note": "GAValveEAR / GAValveEAL / GAValveEBR / GAValveEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. See cad/ga/cycle-check.json for exhaust lift and piston clearance in the trial cycle. cad/ga/InclinedGear.step GASlopeValveEAR, GASlopeValveEAL, GASlopeValveEBR, GASlopeValveEBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P090-49": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAGuideEAR / GAGuideEAL / GAGuideEBR / GAGuideEBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates. cad/ga/PortHeads.step includes GAPortGuideEAR, GAPortGuideEAL, GAPortGuideEBR, GAPortGuideEBL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions."
+    "note": "GAGuideEAR / GAGuideEAL / GAGuideEBR / GAGuideEBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates. cad/ga/PortHeads.step includes GAPortGuideEAR, GAPortGuideEAL, GAPortGuideEBR, GAPortGuideEBL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions. cad/ga/InclinedGear.step GASlopePortGuideEAR, GASlopePortGuideEAL, GASlopePortGuideEBR, GASlopePortGuideEBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P092-15": {
     "state": "Study",
@@ -1602,22 +1602,22 @@
   "P092-30": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAPushIAR / GAPushIAL / GAPushEAR / GAPushEAL / GAPushIBR / GAPushIBL / GAPushEBR / GAPushEBL. GA 2.0 static valve drive study. Hollow pushrod shown in plate 113-05. Length based on a replacement. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathPushIAR, GAPathPushIAL, GAPathPushEAR, GAPathPushEAL, GAPathPushIBR, GAPathPushIBL, GAPathPushEBR, GAPathPushEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
+    "note": "GAPushIAR / GAPushIAL / GAPushEAR / GAPushEAL / GAPushIBR / GAPushIBL / GAPushEBR / GAPushEBL. GA 2.0 static valve drive study. Hollow pushrod shown in plate 113-05. Length based on a replacement. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathPushIAR, GAPathPushIAL, GAPathPushEAR, GAPathPushEAL, GAPathPushIBR, GAPathPushIBL, GAPathPushEBR, GAPathPushEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. cad/ga/InclinedTubes.step GASlopePushIAR, GASlopePushIAL, GASlopePushEAR, GASlopePushEAL, GASlopePushIBR, GASlopePushIBL, GASlopePushEBR, GASlopePushEBL. Tube, rod and seal directions to the provisional rocker cups. Straight extraction hits the gasket ledge."
   },
   "P092-43": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GATubeIAR / GATubeIAL / GATubeEAR / GATubeEAL / GATubeIBR / GATubeIBL / GATubeEBR / GATubeEBL. GA 2.0 static valve drive study. Tube geometry follows a 208 mm replacement. Verify revision. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathTubeIAR, GAPathTubeIAL, GAPathTubeEAR, GAPathTubeEAL, GAPathTubeIBR, GAPathTubeIBL, GAPathTubeEBR, GAPathTubeEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
+    "note": "GATubeIAR / GATubeIAL / GATubeEAR / GATubeEAL / GATubeIBR / GATubeIBL / GATubeEBR / GATubeEBL. GA 2.0 static valve drive study. Tube geometry follows a 208 mm replacement. Verify revision. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathTubeIAR, GAPathTubeIAL, GAPathTubeEAR, GAPathTubeEAL, GAPathTubeIBR, GAPathTubeIBL, GAPathTubeEBR, GAPathTubeEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. cad/ga/InclinedTubes.step GASlopeTubeIAR, GASlopeTubeIAL, GASlopeTubeEAR, GASlopeTubeEAL, GASlopeTubeIBR, GASlopeTubeIBL, GASlopeTubeEBR, GASlopeTubeEBL. Tube, rod and seal directions to the provisional rocker cups. Straight extraction hits the gasket ledge."
   },
   "P092-53": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASealInnerIAR / GASealInnerIAL / GASealInnerEAR / GASealInnerEAL / GASealInnerIBR / GASealInnerIBL / GASealInnerEBR / GASealInnerEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathSealInnerIAR, GAPathSealInnerIAL, GAPathSealInnerEAR, GAPathSealInnerEAL, GAPathSealInnerIBR, GAPathSealInnerIBL, GAPathSealInnerEBR, GAPathSealInnerEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
+    "note": "GASealInnerIAR / GASealInnerIAL / GASealInnerEAR / GASealInnerEAL / GASealInnerIBR / GASealInnerIBL / GASealInnerEBR / GASealInnerEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathSealInnerIAR, GAPathSealInnerIAL, GAPathSealInnerEAR, GAPathSealInnerEAL, GAPathSealInnerIBR, GAPathSealInnerIBL, GAPathSealInnerEBR, GAPathSealInnerEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. cad/ga/InclinedTubes.step GASlopeSealInnerIAR, GASlopeSealInnerIAL, GASlopeSealInnerEAR, GASlopeSealInnerEAL, GASlopeSealInnerIBR, GASlopeSealInnerIBL, GASlopeSealInnerEBR, GASlopeSealInnerEBL. Tube, rod and seal directions to the provisional rocker cups. Straight extraction hits the gasket ledge."
   },
   "P093-01": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASealOuterIAR / GASealOuterIAL / GASealOuterEAR / GASealOuterEAL / GASealOuterIBR / GASealOuterIBL / GASealOuterEBR / GASealOuterEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathSealOuterIAR, GAPathSealOuterIAL, GAPathSealOuterEAR, GAPathSealOuterEAL, GAPathSealOuterIBR, GAPathSealOuterIBL, GAPathSealOuterEBR, GAPathSealOuterEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
+    "note": "GASealOuterIAR / GASealOuterIAL / GASealOuterEAR / GASealOuterEAL / GASealOuterIBR / GASealOuterIBL / GASealOuterEBR / GASealOuterEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathSealOuterIAR, GAPathSealOuterIAL, GAPathSealOuterEAR, GAPathSealOuterEAL, GAPathSealOuterIBR, GAPathSealOuterIBL, GAPathSealOuterEBR, GAPathSealOuterEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. cad/ga/InclinedTubes.step GASlopeSealOuterIAR, GASlopeSealOuterIAL, GASlopeSealOuterEAR, GASlopeSealOuterEAL, GASlopeSealOuterIBR, GASlopeSealOuterIBL, GASlopeSealOuterEBR, GASlopeSealOuterEBL. Tube, rod and seal directions to the provisional rocker cups. Straight extraction hits the gasket ledge."
   },
   "P093-12": {
     "state": "Study",

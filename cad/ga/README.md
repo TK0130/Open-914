@@ -159,6 +159,47 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA inclined valves
+
+[Inspect the assembly](https://tk0130.github.io/Open-914/#slopefit) · [Turn cylinder 1 through 720°](https://tk0130.github.io/Open-914/#slopecycle) · [Check the tube ledge](https://tk0130.github.io/Open-914/#slopepull) · [Download 184 parts in FreeCAD](InclinedFit.FCStd)
+
+[![Inclined head, cylinder 1 at 465 degrees and tube lips touching the lower return](inclined-review.png)](https://tk0130.github.io/Open-914/#slopehead)
+
+**Image reference CAD.** The lower shaft position and downward valve inclination eliminate the spring and retainer clashes found in the [earlier trial](#ga-head-stud-grid). The car and running engine retain their earlier geometry. This separate assembly has the valves closed. It omits the rocker arms, adjusting screws, shaft spacers and cover bails. The rods end at estimated cup centers. A straight pull still catches the casting.
+
+### Evidence and assumptions
+
+A [transverse section of a Type 4](https://www.thesamba.com/vw/gallery/pix/1308284.jpg) shows the valve lines descending from the chambers toward the rocker galleries. The crank and wrist pin centers define the horizontal reference. In this 444 × 639 scan, the [two traces](inclined-trace.json) give 12.77° and 12.70° over 40 image columns per side. The [line fit](inclined_trace.py) weights dark pixels in a three-pixel strip around each manually identified line. The traces come from one drawing. Printing, scan distortion, line choice and the unspecified engine variant limit the inference. This drawing does not identify a 1974 GA machining angle.
+
+The model uses **12.5° downward** as a trial value. [Machinists discussing VW heads](https://www.thesamba.com/vw/forum/viewtopic.php?t=296068) also report values near 9.5–10°. The [original 039 101 371 A heads](https://forums.pelicanparts.com/porsche-914-used-parts-sale-wanted/1007541-2-0-heads-complete-pair-039101371a.html) establish chamber and gallery orientation. The [replacement head gallery](https://aapistons.com/cdn/shop/products/039101351E_1.jpg?v=1756334488&width=870) shows rocker studs below the lower nut row. None of these photographs resolves the shaft height directly.
+
+* At roughly 0.52 pixels/mm the valve traces pass about two pixels below the cylinder axis near the faces. The assumed centers are at Y = ±210.5 mm, Z = −4 mm relative to the crank. Both banks retain the previous 124.5 mm pitch and 50 mm stagger.
+* A [Type 4 rocker measurement](https://www.thesamba.com/vw/forum/viewtopic.php?p=10158282) suggests about 35 mm perpendicular reach on the valve side and 27 mm on the cup side. The same discussion reports different effective ratios for intake and exhaust. For the first fit, hold the shaft at |Y| = 318 mm and solve Z = −4 − (318 − 210.5) tan(12.5°) − 35 / cos(12.5°). Rounding gives **Z = −64 mm**, 25 mm below the lower head studs. The 89 mm support pitch and 305.9 mm pedestal face station remain provisional. A further 27 mm drop gives a trial cup height of −91 mm.
+* The [head generator](inclined_heads.py) forms rounded bearing pads before machining the inclined seat, guide, spring and port features. A 0.15 mm radial step avoids a tangent intersection in the exhaust throat. The 280 × 110 mm [gasket outline](#ga-stamped-rocker-boxes) moves down 30 mm with the cover. The casting returns behind it. These are modeling choices pending measurements.
+
+### Parts for inspection
+
+| View | Exchange files | Contents |
+|---|---|---|
+| [Left bank](https://tk0130.github.io/Open-914/#slopehead) | [Heads STEP](InclinedHeads.step) · [FreeCAD](InclinedHeads.FCStd) | Two castings with the revised gallery, lower pedestals, register bores and sealing lands. |
+| [Valve sets](https://tk0130.github.io/Open-914/#slopegear) | [Gear STEP](InclinedGear.step) · [FreeCAD](InclinedGear.FCStd) | Eight sets of valves, inserts, guides, coils, retainers and split keepers. |
+| [Case](https://tk0130.github.io/Open-914/#slopecase) | [Case STEP](InclinedCase.step) · [FreeCAD](InclinedCase.FCStd) | Two halves with new sockets along the revised tube axes. |
+| [Pushrod tubes](https://tk0130.github.io/Open-914/#slopepull) | [Tube STEP](InclinedTubes.step) · [FreeCAD](InclinedTubes.FCStd) | Eight hollow pushrods, eight formed tubes and sixteen relaxed seals. |
+
+### Clearance findings
+
+1. [Static registration](inclined-fit.json) found zero shared volume in 346 cross-group pairs selected by bounding boxes. Both cork faces contact 5,633.77 mm² of head each. Bearing blocks contact 77% of their flat footprints and stud washers 88–92%. Contact area alone cannot establish load capacity.
+2. [Valve travel](inclined-cycle.json) uses the [existing lift law](cycle.py) as an input. A 17.1 mm radius envelope from each spring seat to the closed valve tip covers the nominal coil and retainer through axial travel. Its smallest modeled margins are **8.24 mm to the shaft assemblies** and **3.09 mm to the head fasteners**. The solid retainer check at closed, half and peak lift gives at least 11.36 mm to the shaft. This assumes axial motion without spring bow, lash changes or deflection. The browser compresses the active turns for illustration.
+3. The [disc sweep](inclined-stroke.json) checks a full-radius valve head through 10 mm of axial travel against each casting and cylinder barrel. The actual valves also clear the inserts, guides and castings at half and peak lift. The smallest sampled retainer-to-guide gap is 9.61 mm.
+4. [Piston checks](inclined-piston.json) compare the innermost point of each inclined valve with the crown plane every 0.25° through 720°. After local refinement, the smallest plane gaps are **2.13 mm inlet** and **3.65 mm exhaust**. At those angles the dished piston solids give 2.14 and 3.76 mm respectively. The sampled angles are estimates of the limiting poses. No mechanical safety factor is implied.
+5. [Tube checks](inclined-service.json) show that the 31.02 mm envelope clears the fasteners by at least 27.73 mm with the rocker sets removed. A straight through-bore would cut the gasket seat. With the land preserved, all eight metal lips intersect the lower return in the sampled 28.4–31.6 mm pulls. The relaxed seals also intersect at 31.0–34.1 mm. A [914 service discussion](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/298994-how-replacing-pushrod-tube-seals.html) describes partially withdrawing and tilting the tubes. An angled path has yet to be demonstrated in this model.
+
+**Measurements needed next.** On one identified GA casting, record a guide mandrel relative to the cylinder register, the valve-face centers, both pedestal faces and the installed shaft centerline from the same datum. Record the tube socket and gasket edge in that section. These measurements would distinguish a position error from a service maneuver before rebuilding the rocker arms.
+
+### Rebuild and check
+
+Run [inclined_trace.py](inclined_trace.py) with a local copy of the linked scan. In the project FreeCAD environment run [inclined_axes.py](inclined_axes.py), [inclined_heads.py](inclined_heads.py), [inclined_gear.py](inclined_gear.py), [inclined_fit.py](inclined_fit.py), [inclined_cycle.py](inclined_cycle.py), [inclined_piston.py](inclined_piston.py), [inclined_stroke.py](inclined_stroke.py) and [inclined_service.py](inclined_service.py). The checks reuse BankService, PortHeads, GridBarrels, HeadFix, ShaftBench and PressedBox. The head export includes the trim curves on the underlying surfaces. Run `python cad/fitments/exchange.py InclinedCase InclinedHeads InclinedGear InclinedTubes` with OCP for the [independent STEP audit](inclined-exchange.json). [cooler_web.py](cooler_web.py) publishes the meshes and service positions.
+
 ## GA head stud grid
 
 [Inspect 124 parts](https://tk0130.github.io/Open-914/#gridfit) · [FreeCAD assembly](GridFit.FCStd) · [Right bank](https://tk0130.github.io/Open-914/#gridmount) · [Shaft conflict](https://tk0130.github.io/Open-914/#gridlimit) · [Pull the tubes](https://tk0130.github.io/Open-914/#gridpull)

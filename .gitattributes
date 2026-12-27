@@ -69,6 +69,10 @@ viewer/bankrods.js binary
 viewer/bankleads.js binary
 viewer/bankfuel.js binary
 viewer/cyclecam.js binary
+viewer/inclinedcase.js binary
+viewer/inclinedgear.js binary
+viewer/inclinedtubes.js binary
+viewer/inclinedheads.js binary
 viewer/gridcase.js binary
 viewer/gridbarrels.js binary
 viewer/gridheads.js binary

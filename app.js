@@ -235,19 +235,23 @@ const portEngine=o=>portParts(o)||(boxEngine(o)&&!replacePorts(o));
 const portCar=o=>portParts(o)||(boxCar(o)&&!replacePorts(o));
 const pullStations=[0,65,75];
 const slopeGroups=['GA inclined case','GA inclined pushrods','GA inclined heads','GA inclined valves'];
+const clipViews=['clipfit','cliphead','clipwire','clipcover','clipbail','clippull','clipsection'];
+const clipPart=o=>o.key.startsWith('GAClip');
+const clipKit=o=>clipPart(o)||(railKit(o)&&!o.key.startsWith('GABenchBlock'));
+const clipAccess=()=>['clippull','clipsection'].includes(G.value);
 const railViews=['railfit','railhead','railbox','railcycle','railarm','railpull'];
 const railPart=o=>o.key.startsWith('GARail');
 const railKit=o=>railPart(o)||((linked(o)||slopeKit(o))&&!/^GA(SlopeHead|Form|LinkArm)/.test(o.key));
 const linkViews=['linkfit','linkhead','linkcycle','linkarms','linkpull'];
 const linked=o=>o.group==='GA inclined rockers';
-const rockerMotion=()=>['railhead','railcycle','linkcycle','linkhead'].includes(G.value);
-const slopeViews=[...railViews,...linkViews,'slopefit','slopehead','slopecycle','slopegear','slopecase','slopepull'];
+const rockerMotion=()=>['cliphead','clipwire','railhead','railcycle','linkcycle','linkhead'].includes(G.value);
+const slopeViews=[...clipViews,...railViews,...linkViews,'slopefit','slopehead','slopecycle','slopegear','slopecase','slopepull'];
 const slopeKit=o=>slopeGroups.includes(o.group)||['GA head hardware','GA slotted cylinders'].includes(o.group)||trialShaft(o)||/^GAForm(Cover|Cork)/.test(o.key);
 const slopeAngle=slopeData.angle_deg*Math.PI/180;
 const gridGroups=['GA case grid','GA slotted cylinders','GA head grid','GA head hardware'];
 const gridViews=['gridfit','gridcore','griddeck','gridfix','gridmount','gridlimit','gridpull'];
 const gridFrame=o=>gridGroups.includes(o.group)||trialShaft(o)||/^GA(PortGuide|Path(Tube|Seal))/.test(o.key);
-const pulling=()=>['portpull','gridpull','slopepull','linkpull','railpull'].includes(G.value);
+const pulling=()=>['portpull','gridpull','slopepull','linkpull','railpull','clippull','clipsection','clipbail'].includes(G.value);
 const gridStops=Object.keys(gridPull.EAR.poses_mm3).filter(d=>Object.values(gridPull).every(r=>d in r.poses_mm3)).map(Number).sort((a,b)=>a-b);
 function pullContacts(mm){
  const hits=new Set();
@@ -258,7 +262,7 @@ function pullContacts(mm){
  return hits;
 }
 const boxViews=['portcar','portfit','porthead','portpull','portguides','shaftbench','shaftclash','boxcar','boxfit','boxseat','boxstroke','boxarms','boxpress'];
-const cycleViews=['railhead','railcycle','linkhead','linkcycle','slopecycle','portfit','boxfit','boxstroke','valvecycle','valveone','camphase','covertravel'];
+const cycleViews=['cliphead','clipwire','railhead','railcycle','linkhead','linkcycle','slopecycle','portfit','boxfit','boxstroke','valvecycle','valveone','camphase','covertravel'];
 const cycleSet=new Set(cycleKeys);
 const bankServiceViews=[...boxViews,...cycleViews,'bankservice','revisedtin','bankheater','bankvalves','bankrod','bankwires','bankfuel'];
 const withServices=o=>bankStudy(o)||bankServiceGroups.includes(o.group)||Object.hasOwn(serviceOffsets,o.key);
@@ -280,6 +284,13 @@ const breatherExtras=new Set(('AuxGAHookA AuxGAHookF AuxGAPin AuxGAPlug AuxGASpr
  'InBootAL InBootAR InBootFL InBootFR TBCoil TBDisc TBLever TBScrewL TBScrewR TBSeal TBSpindle TBSwitch').split(' '));
 const breatherFit=o=>breatherGroups.includes(o.group)||breatherExtras.has(o.key)||(plugReview(o)&&!['VacPlenum','VacLine10'].includes(o.key));
 const serviceStudies={
+ clipfit:['ClipFit','ClipSet','ga-retaining-wires'],
+ cliphead:['ClipFit','ClipSet','ga-retaining-wires'],
+ clipwire:['ClipFit','ClipSet','ga-retaining-wires'],
+ clipcover:['ClipFit','ClipSet','ga-retaining-wires'],
+ clipbail:['ClipFit','ClipSet','ga-retaining-wires'],
+ clippull:['ClipFit','InclinedTubes','ga-retaining-wires'],
+ clipsection:['TubeSection','TubeSection','ga-retaining-wires'],
  railfit:['RailFit','RailBox','ga-rocker-housing'],
  railhead:['RailFit','RailBox','ga-rocker-housing'],
  railcycle:['RailFit','RailArms','ga-rocker-housing'],
@@ -395,6 +406,13 @@ const views={
  dashglass:['Through the windshield',dashGlass,'Exterior view of the closed instrument hood. Hide the pad to reveal the three gauge cases.'],
  dashback:['Instrument hood from outside',dashboard,'Same direction with the glass and cowl removed. Rotate to inspect the driver side.'],
  dashstrip:['Lower windshield strip',o=>o.key==='DashStrip','Two legs follow the turned flange under the windshield. Free profile and compression need measurements.'],
+ clipwire:['Pushrod tube retaining spring',o=>/^GA(Clip(Spring|Block[AB][12])|BenchShaft[AB]|Slope(Tube|Push)[IE][AB]|RailArm[IE][AB])L$/.test(o.key),'One wire seats in four slotted supports and presses on the four tube lips. Turn the crank to inspect clearance. The lift readout follows cylinder 1.'],
+ cliphead:['Retainers · left cylinder head',o=>clipKit(o)&&o.key.endsWith('L')&&!/^GA(ClipBail|RailCover|GridBarrel|SlopeCase)/.test(o.key),'Left bank with the cover and bail removed. Inspect the spring beneath the rocker shafts. The bearing grooves and installed spring shape are estimated.'],
+ clipfit:['GA heads with retainers',clipKit,'224 parts at zero cam rise. Explode to compare the bowed cover bails and the separate springs inside. The STEP file contains the twelve retainer and bearing parts.'],
+ clipcover:['Bail and cover · left bank',o=>/^GA(ClipBail|Rail(Head|Cork|Cover))L$/.test(o.key),'Explode to inspect the two hinge bores and the formed wire on both cover seats. The exploded view separates components for inspection.'],
+ clipbail:['Bail rotation · rigid trial',o=>/^GA(ClipBail|Rail(Head|Cork|Cover))L$/.test(o.key),'Red marks interference during rigid rotation about the hinge pins. The real bail flexes. This trial does not simulate spring force or establish a release path.'],
+ clipsection:['Tube withdrawal · cutaway',o=>/^GA(Section(Head|Case)|Slope(Tube|SealInner|SealOuter))IAR$/.test(o.key),'Move the slider to follow the right forward inlet tube through the sectioned case and head. The full castings were checked. The downloads contain the two cutaway solids.'],
+ clippull:['Tube withdrawal · full castings',o=>/^GA(RailHeadR|Slope(CaseR|(Tube|SealInner|SealOuter)IAR))$/.test(o.key),'Bench study of the right forward inlet tube. The rocker set, spring and pushrod are removed. The path includes tilt and sideways travel. Vehicle and tool access remain unverified.'],
  railhead:['Revised rocker housing · left head',o=>railKit(o)&&o.key.endsWith('L')&&!/^GA(RailCover|GridBarrel|SlopeCase)/.test(o.key),'Cover removed. At 70.5° inspect the outer exhaust cup against the cork. Lift readings follow cylinder 1. The shaft-to-gasket offset still needs measurement on a GA head.'],
  railfit:['Revised rocker assembly',railKit,'220 parts at zero cam rise. Explode to inspect the mating surfaces on both banks. The 9 mm shaft offset is a fit estimate.'],
  railbox:['Gasket and stamped cover',o=>/^GARail(Head|Cork|Cover)L$/.test(o.key),'Explode the left head to compare the return, gasket and casting. The two diagonal corner pairs follow a cork gasket photograph. The CAD downloads include both banks.'],
@@ -803,7 +821,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study','GA cable trial','GA inclined rockers','GA revised rocker boxes','GA barrel rockers',...slopeGroups,...gridGroups,'GA service bores','GA shaft fixture',...formedGroups,...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study','GA cable trial','GA inclined rockers','GA revised rocker boxes','GA barrel rockers','GA tube sections','GA retaining wires','GA slotted bearings',...slopeGroups,...gridGroups,'GA service bores','GA shaft fixture',...formedGroups,...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -1088,12 +1106,16 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  }
  const slopeMode=G.value==='slopepull';
  const gridMode=G.value==='gridpull';
- const pulls=G.value==='railpull'?railPull:G.value==='linkpull'?linkPull:null;
+ const pulls=clipAccess()?clipPath:G.value==='clipbail'?clipBail:G.value==='railpull'?railPull:G.value==='linkpull'?linkPull:null;
  const tilt=pulls&&!secondary&&!solo?pulls[+range.value]:null;
  const pull=tilt?tilt.mm:!secondary&&pulling()&&!solo?(gridMode?gridStops:pullStations)[+range.value]:null;
  const witness=slopeMode&&pull!==null?['','Tube','SealOuter'][+range.value]:'';
  const touched=tilt?new Set(tilt.hits):gridMode&&pull!==null?pullContacts(pull):null;
- if(tilt&&!at){
+ if(tilt&&!at&&clipAccess()){
+  $('trialReadout').textContent=Number(tilt.mm.toFixed(2))+' mm · '+Number(tilt.deg.toFixed(2))+'° · X '+Number(tilt.dx.toFixed(2))+' mm';
+ }else if(tilt&&!at&&G.value==='clipbail'){
+  $('trialReadout').textContent=tilt.deg+'° · '+(tilt.hits.length?'Rigid contact':'Seated');
+ }else if(tilt&&!at){
   $('trialReadout').textContent=tilt.mm+' mm · '+tilt.deg+'° · '+(tilt.hits.length?'Contact':'Clear at sample');
  }else if(pull!==null&&!at&&slopeMode){
   $('trialReadout').textContent=['Installed','Metal lip at ledge · contact','Seal at ledge · contact'][+range.value];
@@ -1174,8 +1196,9 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  if(G.value==='oilfilter')shift[1]-=100;
  if(G.value==='sender'||G.value==='strainer')shift[2]+=60;
  if(G.value==='pressure'&&o.key.startsWith('GAOilRelief'))shift[1]+=64;
- if(railViews.includes(G.value)&&o.key.startsWith('GARailHead'))shift.fill(0);
- if(G.value==='railfit'&&/^GARail(Cork|Cover)/.test(o.key))shift[1]*=3;
+ if((railViews.includes(G.value)||clipViews.includes(G.value))&&o.key.startsWith('GARailHead'))shift.fill(0);
+ if(clipViews.includes(G.value)&&o.key.startsWith('GAClipBail'))shift[1]*=G.value==='clipfit'?2.4:1;
+ if(['railfit','clipfit'].includes(G.value)&&/^GARail(Cork|Cover)/.test(o.key))shift[1]*=3;
  if(G.value==='boxseat'&&o.key.startsWith('GAFormHead'))shift.fill(0);
  if(G.value==='rockerfit'){
   shift[0]=shift[2]=0;
@@ -1203,7 +1226,10 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  }else o.shift=secondary?shift.map(x=>x*range.value/100):exploded(o,shift);
  if(tilt){
   o.shift=[0,0,0];
-  if(o.key.endsWith('IAR')){o.shift=tilt.shift.slice();o.joint=tilt.joint;}
+  if(G.value==='clipbail'&&o.key==='GAClipBailL'){
+   const a=tilt.deg*pi/180,c=Math.cos(a),s=Math.sin(a);
+   o.joint=[c,s,-282*(1-c)-9*s,-9*(1-c)+282*s];
+  }else if(/^GASlope(Tube|SealInner|SealOuter)IAR$/.test(o.key)){o.shift=tilt.shift.slice();o.joint=tilt.joint;}
  }else if(pull!==null){
   const row=(slopeMode?slopeData.pull:tubePull)[o.key.slice(-3)];
   const mm=slopeMode&&row&&witness?row[witness].pull_mm:pull;
@@ -1298,6 +1324,8 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
  if(o.key==='DashStrip')return 'dashstrip';
+ if(clipPart(o))return 'clipfit';
+ if(o.group==='GA tube sections')return 'clipsection';
  if(railPart(o))return 'railfit';
  if(linked(o))return 'linkfit';
  if(slopeGroups.includes(o.group))return 'slopefit';
@@ -1408,9 +1436,9 @@ async function show(){
  $('meta').textContent=pick?[pick.category,pick.row,pick.number,pick.group,pick.size.join(' × ')+' mm'].filter(Boolean).join('   /   '):'Click the model or search the parts list.';
  $('isolate').disabled=!pick||solo;$('hide').disabled=!pick||solo||active.length<2;$('back').disabled=!solo;
  $('shaftControl').hidden=!shiftStudy()||solo;
- $('sliderTitle').textContent=pulling()?'Pull tube':shiftStudy()?'Ball travel':wiping()?'Crank':opening()?'Opening':wheelTest()?'Camber':trialView()?'Move aft':'Explode';
+ $('sliderTitle').textContent=G.value==='clipbail'?'Rotate bail':pulling()?'Pull tube':shiftStudy()?'Ball travel':wiping()?'Crank':opening()?'Opening':wheelTest()?'Camber':trialView()?'Move aft':'Explode';
  $('trialReadout').hidden=(!pulling()&&!shiftStudy()&&!trialView()&&!wheelTest()&&!opening()&&!wiping())||solo;
- $('range').max=G.value==='railpull'?railPull.length-1:G.value==='linkpull'?linkPull.length-1:G.value==='gridpull'?gridStops.length-1:pulling()?2:shiftStudy()?4:wiping()?wiperMotion.poses.length-1:opening()?lidStudy().poses.length-1:wheelTest()?50:trialView()?carrierTravel.dx:300;
+ $('range').max=clipAccess()?clipPath.length-1:G.value==='clipbail'?clipBail.length-1:G.value==='railpull'?railPull.length-1:G.value==='linkpull'?linkPull.length-1:G.value==='gridpull'?gridStops.length-1:pulling()?2:shiftStudy()?4:wiping()?wiperMotion.poses.length-1:opening()?lidStudy().poses.length-1:wheelTest()?50:trialView()?carrierTravel.dx:300;
  updateScopes();
  $('range').disabled=active.length<2;$('restore').disabled=!hidden.size;
  listing();inspect.follow();
@@ -1449,6 +1477,12 @@ function change(){
  else if(G.value==='boxpress')pose(-1.14,.62);
  else if(G.value==='boxarms')pose(-1.38,-.74);
  else if(G.value==='porthead')pose(-.28,.31);
+ else if(G.value==='cliphead')pose(-.36,-.21);
+ else if(G.value==='clipfit')pose(-.81,.36);
+ else if(G.value==='clipwire')pose(-.32,-.37);
+ else if(['clipcover','clipbail'].includes(G.value))pose(-.68,.35);
+ else if(G.value==='clippull')pose(1.85,-.39);
+ else if(G.value==='clipsection')pose(1.33,.28);
  else if(G.value==='railhead')pose(-.45,.24);
  else if(G.value==='railfit')pose(-.81,.36);
  else if(G.value==='railbox')pose(-1.02,.33);

@@ -2,6 +2,22 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Split cotter pins
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petcotters) · [STEP](Cotters.step) · [FreeCAD](Cotters.FCStd) · [Dimensions and exchange checks](Cotters.json)
+
+Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 021 013 00 | Split cotter 2 x 25, closed width 1.75 | [P230-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=230) |
+| 900 021 015 00 | Split cotter 3 x 20, closed width 2.8 | [P283-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=283) |
+| N 012 521 1 | Split cotter 2 x 20, closed width 1.75 | [P227-01](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=227) |
+| 900 021 008 00 | Split cotter 2 x 15, closed width 1.75 | [P281-10](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=281) · [P282-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=282) |
+| 900 021 008 0A | Split cotter 2 x 15, closed width 1.75 | [P281-11](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=281) · [P282-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=282) |
+| N 012 515 1 | Split cotter 2 x 15, closed width 1.75 | [P230-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=230) |
+| 900 021 002 02 | Split cotter 1.5 x 10, closed width 1.35 | [P324-35](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=324) |
+
 ## Radial retaining clips
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petretainers) · [STEP](Retainers.step) · [FreeCAD](Retainers.FCStd) · [Dimensions and exchange checks](Retainers.json)

@@ -2,7 +2,7 @@
 from records import *
 from xml.etree import ElementTree
 from itertools import combinations
-from math import pi, isclose, sqrt
+from math import pi, isclose, sqrt, atan2
 import zipfile, zlib, base64
 
 expected=register()
@@ -59,6 +59,17 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='Cotters':
+        c,b,g,l,a=[d[k] for k in ('eyeWidth','eyeLength','gap','length','extension')]
+        wire=(d['shank']-g)/2
+        eye=c/2-wire
+        assert d['shank']<d['hole']<c
+        extent=[c,b+l+a,2*wire]
+        h=b-c/2
+        rho=(h*h+(g/2)**2-eye**2)/(2*eye-g)
+        angle=atan2(h,rho+g/2)
+        length=2*l+a+2*angle*(rho+eye)+pi*eye+4*wire/3
+        assert isclose(r['volume'],length*pi*wire*wire/2,rel_tol=1.e-6)
     elif o['tray']=='Retainers':
         c=clips.pop(k)
         height=r['hi'][1]-r['lo'][1]

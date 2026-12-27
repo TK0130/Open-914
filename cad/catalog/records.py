@@ -219,8 +219,23 @@ def e_clip(r):
     return dict(groove=d,throat=a,outside=od,thickness=h,grooveWidth=width,
                 endLand=end,shaftMin=small,shaftMax=large,referenceGrams=weight)
 
+cotters='N0125211 90002101300 N0125151 90002100800 9000210080A 90002101500 90002100202'
+def cotter(r):
+    assert r['name']=='Cotter pin'
+    if not r['detail']:
+        assert r['id'] in ('P281-10','P281-11') and compact(r) in ('90002100800','9000210080A')
+        d,l=2,15
+    else:
+        dia,length=r['detail'].split(' X ')
+        d,l=float(dia.replace(',','.')),int(length)
+    # The old 1.5 and 3 PET designations have their own nominal hole labels.
+    shank,width,eye,offset={1.5:(1.35,2.6,3.2,1.875),2:(1.75,3.4,4,1.875),
+                            3:(2.8,5.45,6.4,2.4)}[d]
+    return dict(hole=d,length=l,shank=shank,eyeWidth=width,eyeLength=eye,
+                extension=offset,gap=.02)
+
 def register():
-    return {**family('Retainers',clip_numbers,e_clip),
+    return {**family('Cotters',cotters,cotter),**family('Retainers',clip_numbers,e_clip),
             **family('PanelScrews',pan_taps,tapping),
             **family('SplitRings',split_numbers,spring),**family('WaveRings',wave_numbers,spring),
             **family('HexNuts',nut_numbers,nut),**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),

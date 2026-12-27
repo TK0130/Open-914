@@ -5658,5 +5658,50 @@
     "state": "Study",
     "path": "cad/catalog/PanelScrews.step",
     "note": "PETN0139567. Pan tapping screw BZ 3.5 x 6.5, pitch 1.27, PH2 mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+  },
+  "P230-40": {
+    "state": "Study",
+    "path": "cad/catalog/Cotters.step",
+    "note": "PET90002101300. Split cotter 2 x 25, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md."
+  },
+  "P283-13": {
+    "state": "Study",
+    "path": "cad/catalog/Cotters.step",
+    "note": "PET90002101500. Split cotter 3 x 20, closed width 2.8 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md."
+  },
+  "P227-01": {
+    "state": "Study",
+    "path": "cad/catalog/Cotters.step",
+    "note": "PETN0125211. Split cotter 2 x 20, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md."
+  },
+  "P281-10": {
+    "state": "Study",
+    "path": "cad/catalog/Cotters.step",
+    "note": "PET90002100800. Split cotter 2 x 15, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md."
+  },
+  "P282-41": {
+    "state": "Study",
+    "path": "cad/catalog/Cotters.step",
+    "note": "PET90002100800. Split cotter 2 x 15, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md."
+  },
+  "P281-11": {
+    "state": "Study",
+    "path": "cad/catalog/Cotters.step",
+    "note": "PET9000210080A. Split cotter 2 x 15, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md."
+  },
+  "P282-43": {
+    "state": "Study",
+    "path": "cad/catalog/Cotters.step",
+    "note": "PET9000210080A. Split cotter 2 x 15, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md."
+  },
+  "P230-47": {
+    "state": "Study",
+    "path": "cad/catalog/Cotters.step",
+    "note": "PETN0125151. Split cotter 2 x 15, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md."
+  },
+  "P324-35": {
+    "state": "Study",
+    "path": "cad/catalog/Cotters.step",
+    "note": "PET90002100202. Split cotter 1.5 x 10, closed width 1.35 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md."
   }
 }

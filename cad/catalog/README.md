@@ -10,6 +10,18 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Split cotter pins
+
+[Inspect straight pins in 3D](https://tk0130.github.io/Open-914/#petcotters) · [Numbers and PET pages](index.md#split-cotter-pins)
+
+![Half-round wire, loop and the two lengths of leg](cotter-review.png)
+
+* Porsche shows [900 021 008 0A at 2 × 15 with a looped head](https://files.porsche.com/f/332100/f035e86f54/originale-02-porscheclassic-teilespezial-lowres-enus.pdf#page=15). The [pedal parts cross-reference](https://www.parts-wise.com/knowledge-base/workshop-guides/pedal-cluster-rebuild-porsche-911/) connects 900 021 008 00 with that replacement and lists 900 021 015 00 at 3 × 20. Page 282 supplies the size for the two earlier unsized 702-00 entries on page 281.
+* See also [N 012 521 1 at 2 × 20](https://www.mavment.com/en/hardware-and-special-tools-spare-parts-porsche-356/5809-cotter-pin-2x20-n0125211.html), [900 021 013 00 at 2 × 25](https://www.aasesales.com/products/f7d-b52-i-s53-t-105692) and [N 012 515 1 at 2 × 15](https://www.design911.com/diagrams/d/49428/0/). For 900 021 002 02, [914 page 324](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=324) sets 1.5 × 10. Do not transfer dimensions from other applications in [the replacement family](https://www.boutiqueporschemarseille.fr/produit/90002100101-goupille-fendue-porsche/).
+* [Viteria Emiliana page 121](https://www.viteriaemiliana.it/storage/downloads/file/60754a1dc017e.pdf#page=121) tabulates 1.5, 2 and 3 hole designations with shank ranges 1.30–1.40, 1.70–1.80 and 2.70–2.90. [Westfield](https://www.westfieldfasteners.co.uk/Standards/Pin-Cotter.html) calls the outer two series 1.6 and 3.2. These studies keep the Porsche labels. [Length runs from the underside of the eye to the short leg](https://www.normteile-leinigen.de/Blog/splint). Eye width, closed shank and extra leg length use range midpoints. The two tangent neck bends, square cuts and 0.02 separation of the flats are estimates.
+
+Each pin is one continuous half-round sweep. The independent volume calculation includes the wire centroid offset around the eye. The straight legs clear a cylindrical hole of the PET size and the head obstructs further insertion in a rigid test block. No spread, bending load, retention performance or fit to a production ball joint, castle nut or pedal has been established.
+
 ### Radial retaining clips
 
 [Compare seven numbers](https://tk0130.github.io/Open-914/#petretainers) · [Callouts and files](index.md#radial-retaining-clips) · [Groove tests](clip-check.json)

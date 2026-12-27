@@ -416,10 +416,50 @@ def e_clip_shape(s):
         assert not q.isInside(probe-side*X*.005,.00001,False)
     return q,f'E clip for {d:g} groove, throat {a:g}, thickness {h:g}','#81888a'
 
+def cotter_shape(s):
+    # Sweep semicircular stock around the INSIDE edge of the eye, with the
+    # flats facing each other. Both neck bends are tangent to the eye circle.
+    d,l,D,c,b,a,g=(s[k] for k in ('hole','length','shank','eyeWidth','eyeLength','extension','gap'))
+    r=(D-g)/2
+    eye=c/2-r
+    offset=g/2
+    h=b-c/2
+    rho=(h*h+offset*offset-eye*eye)/(2*(eye-offset))
+    assert rho>r and eye>offset
+    neck=v(offset+rho,0,0)
+    center=-h*Y
+    contact=center+(neck-center)*(eye/(eye+rho))
+    mid=neck+((contact-neck).normalize()-X).normalize()*rho
+    arm=offset*X
+    right=arm+(l+a)*Y
+    left=-arm+l*Y
+    mirror=lambda t:v(-t.x,t.y,0)
+    path=Part.Wire([Part.makeLine(right,arm),Part.Arc(arm,mid,contact).toShape(),
+                    Part.Arc(contact,center-Y*eye,mirror(contact)).toShape(),
+                    Part.Arc(mirror(contact),mirror(mid),-arm).toShape(),Part.makeLine(-arm,left)])
+    profile=Part.Wire([Part.Arc(right+r*Z,right+r*X,right-r*Z).toShape(),
+                       Part.makeLine(right-r*Z,right+r*Z)])
+    q=path.makePipeShell([profile],True,False)
+    q.check(True)
+    assert not q.isInside(center,.00001,False) and not q.isInside(Y*l*.5,.00001,False)
+    assert q.isInside(Y*(l+.5*a)+X*.5*r,.00001,False)
+    assert not q.isInside(Y*(l+.5*a)-X*.5*r,.00001,False)
+    # Gauge the unspread legs, then move the plate into the loop.
+    plate=Part.makeBox(2*c,l+a+1,2*c,v(-c,0,-c)).cut(cyl(0,-1,0,d/2,l+a+3,Y))
+    assert not q.common(plate).Solids
+    # Keep the gauge plane away from the eye equator and the tori seams.
+    plate.translate(-.83*h*Y)
+    assert q.common(plate).Volume>.01
+    # The flats turn through a net half circle. The centroid of the half
+    # round follows an additional pi * 4r/(3*pi) of arc in the bends.
+    assert abs(q.Volume/((path.Length+4*r/3)*pi*r*r/2)-1)<1.e-6
+    return q,f'Split cotter {d:g} x {l}, closed width {D:g}',steel
+
 def shape(item):
     spec=item['dimensions']
     title=item['group']
     if title in ('SplitRings','WaveRings'):return spring_shape(**spec)
+    if title=='Cotters':return cotter_shape(spec)
     if title=='Retainers':return e_clip_shape(spec)
     if title=='PanelScrews':return tapping_shape(spec)
     if title=='SocketHeads':return socket_shape(**spec)

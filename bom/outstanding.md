@@ -2,9 +2,9 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,625 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,618 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,397 open rows, 1,954 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,388 open rows, 1,945 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
@@ -12,11 +12,11 @@ Of 2,397 open rows, 1,954 belong to these numbers, 296 [share a number with exis
 | [1 · Engine](#group-1) | 327 | 430 |
 | [2 · Fuel, exhaust & heat](#group-2) | 43 | 69 |
 | [3 · Clutch & transaxle](#group-3) | 180 | 222 |
-| [4 · Front axle & steering](#group-4) | 84 | 86 |
+| [4 · Front axle & steering](#group-4) | 81 | 83 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
 | [6 · Wheels & brakes](#group-6) | 99 | 116 |
-| [7 · Controls & pedals](#group-7) | 90 | 111 |
-| [8 · Body, trim & ventilation](#group-8) | 402 | 474 |
+| [7 · Controls & pedals](#group-7) | 87 | 106 |
+| [8 · Body, trim & ventilation](#group-8) | 401 | 473 |
 | [9 · Electrical & accessories](#group-9) | 372 | 414 |
 
 ## Group 0
@@ -650,7 +650,6 @@ Front axle & steering
 | 911 341 049 01 | 1 | 402-00 · Ball joint · F 47229 19033 · [P226-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) |
 | 901 341 425 00 | 1 | 402-00 · Grooved nut · [P226-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) |
 | 901 341 426 00 | 1 | 402-00 · Tab washer · [P226-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) |
-| N 012 521 1 | 1 | 402-00 · Cotter pin · 2 X 20 · [P227-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | 911 341 119 06 | 1 | 402-00 · Threaded pin · F 47229 19033 · [P227-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | 900 089 006 01 | 1 | 402-00 · Washer · 8 F 47229 19033 · [P227-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | 900 910 022 03 | 1 | 402-00 · Lock nut · M 8 F 47229 19033 · [P227-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
@@ -664,9 +663,7 @@ Front axle & steering
 | 901 347 056 02 | 1 | 403-00 · Bellow support · [P230-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
 | 911 347 056 00 | 1 | 403-00 · Bellow support · Together with with Wheels 195/65 HR 15 · [P230-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
 | 911 347 031 00 | 1 | 403-00 · Tie rod · [P230-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
-| 900 021 013 00 | 1 | 403-00 · Cotter pin · 2 X 25 · [P230-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
 | 901 347 315 01 | 1 | 403-00 · Joint fork · [P230-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
-| N 012 515 1 | 1 | 403-00 · Cotter pin · 2 X 15 · [P230-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
 | 901 347 215 00 | 1 | 403-00 · Stop bush · [P230-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
 | 901 347 248 00 | 1 | 403-00 · Tab washer · [P230-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
 | 901 347 241 01 | 1 | 403-00 · Steering shaft bearing · [P230-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
@@ -840,8 +837,6 @@ Controls & pedals
 | 999 513 002 40 | 2 | 701-05 · Tie-wrap · [P275-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=275)<br>902-10 · Tie-wrap · for Headlamp Housing · [P410-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=410) |
 | N 020 910 4 | 2 | 701-05 · Tie-wrap · [P275-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=275)<br>902-10 · Tie-wrap · for Headlamp Housing · [P410-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=410) |
 | 999 513 003 40 | 2 | 701-05 · Tie-wrap · [P275-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=275)<br>902-10 · Tie-wrap · for Headlamp Housing · [P410-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=410) |
-| 900 021 008 00 | 2 | 702-00 · Cotter pin · [P281-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281)<br>702-00 · Cotter pin · 2 X 15 · [P282-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
-| 900 021 008 0A | 2 | 702-00 · Cotter pin · [P281-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281)<br>702-00 · Cotter pin · 2 X 15 · [P282-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
 | 999 166 001 02 | 2 | 702-00 · Bolt · [P281-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281), [P283-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 901 423 193 00 | 2 | 702-00 · Rubber stop · [P281-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281), [P282-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
 | 901 423 253 00 | 2 | 702-00 · Bearing sleeve · [P281-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281), [P282-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
@@ -909,7 +904,6 @@ Controls & pedals
 | 901 423 507 02 | 1 | 702-00 · Intermediate piece · [P283-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | N 011 564 2 | 1 | 702-00 · Washer · [P283-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | N 011 564 4 | 1 | 702-00 · Washer · [P283-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
-| 900 021 015 00 | 1 | 702-00 · Cotter pin · 3 X 20 · [P283-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 914 423 401 05 | 1 | 702-00 · Clutch cable · [P283-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 914 423 283 00 | 1 | 702-00 · Tab washer · [P283-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 914 423 922 02 | 1 | 702-00 · Sealing sleeve · [P283-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
@@ -1087,7 +1081,6 @@ Body, trim & ventilation
 | 311 831 443 | 1 | 804-00 · Spring washer · [P324-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324) |
 | 914 531 037 10 | 1 | 804-00 · Door support · [P324-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324) |
 | 900 088 014 02 | 1 | 804-00 · Eccentric bolt · 6 H 11 X 16 X 12 · [P324-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324) |
-| 900 021 002 02 | 1 | 804-00 · Cotter pin · 1,5 X 10 · [P324-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324) |
 | 914 531 515 10 | 1 | 804-00 · Operating rod · [P324-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324) |
 | 914 531 516 10 | 1 | 804-00 · Operating rod · [P324-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324) |
 | 911 531 565 00 | 1 | 804-00 · Rubber mounting · [P324-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324) |

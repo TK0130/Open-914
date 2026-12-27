@@ -6,7 +6,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,397 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,625 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,388 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,618 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -14,13 +14,13 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [1 · Engine](1.jsonl) | 99 | 114 | 40 | 509 | 762 | **491** | 1046 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | **107** | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **248** | 367 |
-| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **100** | 114 |
+| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **97** | 114 |
 | [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **11** | 17 |
 | [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **150** | 137 |
-| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **136** | 209 |
-| [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **599** | 403 |
+| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **131** | 209 |
+| [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **598** | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **532** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2397** | **3105** |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2388** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -519,6 +519,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P226-42 | 900 067 063 02 | [PET90006706302. Socket head M10 x 1.5, 20 long, key 8 mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md.](../cad/catalog/SocketHeads.step) | Study |
 | P226-49 | 911 341 049 05 | [BallR / BallL Lower ball joint and boot. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P226-62 | 901 341 425 01 | [BallNutR / BallNutL Slotted ball joint retainer. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P227-01 | N 012 521 1 | [PETN0125211. Split cotter 2 x 20, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md.](../cad/catalog/Cotters.step) | Study |
 | P227-14 | 911 341 119 07 | [WedgeR / WedgeL Ball joint wedge pin. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P227-18 | 900 089 006 02 | [WedgeWasherR Wedge pin washer R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
 | P227-26 | 900 910 022 09 | [WedgeNutR Wedge pin locknut R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
@@ -540,8 +541,10 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P230-23 | 911 347 031 01 | [TieRodR / TieRodL Tie rod and adjusting flats. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P230-37 | 911 347 322 04 | [RodEndR / RodEndL Outer tie rod ball joint. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P230-38 | N 011 210 1 | [RodNutR / RodNutL Castellated tie rod nut. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-40 | 900 021 013 00 | [PET90002101300. Split cotter 2 x 25, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md.](../cad/catalog/Cotters.step) | Study |
 | P230-43 | 901 347 315 03 | [ForkR / ForkL Inner tie rod clevis. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P230-44 | 911 347 327 00 | [ForkBoltR / ForkBoltL Clevis pivot bolt. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P230-47 | N 012 515 1 | [PETN0125151. Split cotter 2 x 15, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md.](../cad/catalog/Cotters.step) | Study |
 | P230-49 | 914 347 210 00 | [LowerShaft Lower steering shaft and flange. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P230-50 | 901 347 201 02 | [Coupling Flexible steering disc. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P230-53 | 900 074 129 02 | [PET90007412902. Hex bolt M8 x 1.25, 42 long, AF 13 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
@@ -699,6 +702,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P279-30 | 311 129 777 | [HeatPinL, HeatPinR. Image reference CAD. Provisional lever and wire geometry. Verify stroke and installed length.](../cad/ga/EngineServices.step) | Study |
 | P279-31 | N 010 205 6 | [PETN0102056. Hex bolt M5 x 0.8, 10 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
 | P281-05 | 901 423 010 01 | [GasPedal / GasFoot / GasPin. Accelerator with longitudinal tread and hinge eye. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P281-10 | 900 021 008 00 | [PET90002100800. Split cotter 2 x 15, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md.](../cad/catalog/Cotters.step) | Study |
+| P281-11 | 900 021 008 0A | [PET9000210080A. Split cotter 2 x 15, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md.](../cad/catalog/Cotters.step) | Study |
 | P281-13 | 900 309 002 00 | [PET90030900200. Coiled pedal pin 6 x 28, free OD 6.29 mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md.](../cad/catalog/Pins.step) | Study |
 | P281-23 | 900 075 057 03 | [PET90007505703. Hex bolt M6 x 1, 16 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
 | P281-27 | 900 075 057 03 | [PET90007505703. Hex bolt M6 x 1, 16 long, AF 10 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
@@ -712,6 +717,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P281-63 | 900 025 008 04 | [PET90002500804. Washer 10.5 x 20 x 2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P282-15 | N 010 205 6 | [PETN0102056. Hex bolt M5 x 0.8, 10 long, AF 8 mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
 | P282-24 | 911 423 065 02 | [PedalCradle. Bent bearing bracket with two bored webs. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P282-41 | 900 021 008 00 | [PET90002100800. Split cotter 2 x 15, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md.](../cad/catalog/Cotters.step) | Study |
+| P282-43 | 900 021 008 0A | [PET9000210080A. Split cotter 2 x 15, closed width 1.75 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md.](../cad/catalog/Cotters.step) | Study |
 | P282-53 | 911 423 341 01 | [CradleBush1 / CradleBush2. Outer cross-shaft bushing 1. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P282-54 | 901 423 320 01 | [PedalShaft. Clutch cross shaft. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P282-56 | 901 423 312 00 | [ClutchArm. Clutch pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
@@ -720,6 +727,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P283-02 | 914 423 210 00 | [ClutchPad / BrakePad. Chevron tread sleeve for clutch. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P283-03 | 901 423 053 02 | [BrakeArm. Brake pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P283-04 | 911 423 542 00 | [BrakeSleeve. Brake pedal bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P283-13 | 900 021 015 00 | [PET90002101500. Split cotter 3 x 20, closed width 2.8 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md.](../cad/catalog/Cotters.step) | Study |
 | P283-44 | 900 025 007 03 | [PET90002500703. Washer 8.4 x 16 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P283-46 | 900 076 025 02 | [PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
 | P283-48 | 900 076 064 02 | [PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
@@ -899,6 +907,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P324-25 | N 011 524 27 | [PETN01152427. Washer 6.4 x 12 x 1.6 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P324-29 | 900 027 014 02 | [PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md.](../cad/catalog/SplitRings.step) | Study |
 | P324-31 | N 012 006 4 | [PETN0120064. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md.](../cad/catalog/SplitRings.step) | Study |
+| P324-35 | 900 021 002 02 | [PET90002100202. Split cotter 1.5 x 10, closed width 1.35 mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md.](../cad/catalog/Cotters.step) | Study |
 | P324-43 | 411 837 071 | [ReleaseCupL / ReleaseLeverL / ReleaseLockL / ReleasePivotL. Recess for inside release L. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P324-44 | 411 837 072 | [ReleaseCupR / ReleaseLeverR / ReleaseLockR / ReleasePivotR. Recess for inside release R. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P325-35 | 900 027 014 02 | [PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5 mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md.](../cad/catalog/SplitRings.step) | Study |

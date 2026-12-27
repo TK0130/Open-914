@@ -7,6 +7,29 @@ root=here.parents[1]
 sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
 catalog={r['id']:r['number'] for f in ("1","2","3","5","6","7","8","9") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
+def pivot_data():
+    def read(name):return json.loads((here/(name+'.json')).read_text())
+    def export(name,items):return 'const '+name+'='+json.dumps(items,separators=(',',':'))+';\n'
+    poses=read('pivot-motion')['banks']['L']['poses']
+    meshes={}
+    for lift in sorted(set(row['lift_mm'] for row in poses)):
+        if not lift:continue
+        with np.load(root/'build'/'ga'/('pivot-'+str(lift)+'.npz')) as mesh:
+            v,f=split_creases(mesh['v'],mesh['f'])
+        low=v.min(0)
+        span=np.ptp(v,axis=0)
+        assert len(v)<65536
+        raw=np.rint((v-low)*65535/span).astype('<u2').tobytes()+f.astype('<u2').tobytes()
+        meshes[lift]=dict(count=len(v),faces=len(f),lo=low.tolist(),span=span.tolist(),
+                           payload=base64.b64encode(zlib.compress(raw,6)).decode())
+    paths={}
+    for tag,rows in read('access-witness').items():
+        samples=read('access-'+tag)['samples']
+        paths[tag]=[dict(samples[r['sample']],hits=sorted({k for pair,v in r['checks_mm3'].items()
+                       if v>.001 for k in pair.split()})) for r in rows]
+    return (export('pivotMeshes',meshes)+export('pivotPoses',poses)+export('accessTrials',paths)
+           +export('accessContext',read('pivot-fit')['context']))
+
 def publish(title):
     data=json.loads((here/(title+'.json')).read_text())
     rows=[];chunks=[]
@@ -103,6 +126,7 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='pivotbox':script+=pivot_data()
     if title=='clipset':
         path=json.loads((here/'clip-path.json').read_text())['samples']
         bail=json.loads((here/'clip-bail.json').read_text())['L']['poses']
@@ -244,6 +268,7 @@ if __name__=='__main__':
     publish('bankintake')
     publish('bankexhaust')
     publish('bankcylinders')
+    publish('pivotbox')
     publish('clipset')
     publish('tubesection')
     publish('railbox')

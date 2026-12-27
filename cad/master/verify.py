@@ -734,7 +734,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4,'PortHeads':10,'ShaftBench':36,'GridCase':2,'GridBarrels':4,'GridHeads':2,'HeadFix':48,'InclinedCase':2,'InclinedHeads':2,'InclinedGear':56,'InclinedTubes':32,'LinkGear':36,'RailArms':8,'RailBox':6,'ClipSet':12,'TubeSection':2}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4,'PortHeads':10,'ShaftBench':36,'GridCase':2,'GridBarrels':4,'GridHeads':2,'HeadFix':48,'InclinedCase':2,'InclinedHeads':2,'InclinedGear':56,'InclinedTubes':32,'LinkGear':36,'RailArms':8,'RailBox':6,'ClipSet':12,'TubeSection':2,'PivotBox':4}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -760,7 +760,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable','PortHeads','ShaftBench','GridCase','GridBarrels','GridHeads','HeadFix','InclinedCase','InclinedHeads','InclinedGear','InclinedTubes','LinkGear','RailArms','RailBox','ClipSet','TubeSection'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable','PortHeads','ShaftBench','GridCase','GridBarrels','GridHeads','HeadFix','InclinedCase','InclinedHeads','InclinedGear','InclinedTubes','LinkGear','RailArms','RailBox','ClipSet','TubeSection','PivotBox'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -1273,6 +1273,64 @@ clip_js=(root/'viewer/clipset.js').read_text(encoding='utf8').splitlines()
 for var,values in [('clipPath',clip_path['samples']),('clipBail',clip_bail['L']['poses'])]:
     if var=='clipBail':values=[dict(p,hits=['GAClipBailL'] if p['deg'] else []) for p in values]
     assert 'const '+var+'='+json.dumps(values,separators=(',',':'))+';' in clip_js
+# Revised wire pivots and service interference. Keep the failed cases reproducible.
+pivot_box=read(ga_folder/'pivotbox.json')
+pivot_items={k for k in clip_parts if not k.startswith(('GAClipBail','GARailHead'))}|set(pivot_box)
+pivot_fit=read(ga_folder/'pivot-fit.json')
+assert len(pivot_items)==224 and features(ga_folder/'PivotFit.FCStd')=={k:'Part::Feature' for k in pivot_items}
+assert len(pivot_fit['seated_mm3'])==192 and max(pivot_fit['seated_mm3'].values())<.001
+assert len(pivot_fit['service_mm3'])==139
+conflicts={k for k,v in pivot_fit['service_mm3'].items() if v>.001}
+assert len(conflicts)==19 and 'GAPivotBailL HXElbowL' in conflicts
+access_parts=set(pivot_fit['context'])|{k for k in pivot_items if k.startswith(('GAPivotHead','GASlopeCase','GASlopeTube','GASlopeSeal'))}
+assert len(access_parts)==60 and features(ga_folder/'TubeAccess.FCStd')=={k:'Part::Feature' for k in access_parts}
+exchange=read(ga_folder/'pivot-exchange.json')
+assert set(exchange)=={'PivotBox-GAPivotHeadL','PivotBox-GAPivotHeadR'}
+assert all(max(r[k] for k in ('boundary_mm','adaptive_delta_mm3','centroid_delta_mm'))<.001 for r in exchange.values())
+pivot_motion=read(ga_folder/'pivot-motion.json')
+assert pivot_motion['metrics']['convergence_mm_per_mm']<1.e-5
+for h,report in pivot_motion['banks'].items():
+    assert len(report['contacts'])==2 and all(c['seat_mm']<1.e-6 and abs(c['pin_mm']-.2)<1.e-6 for c in report['contacts'])
+    poses=report['poses']
+    assert len(poses)==20 and poses[0]['deg']==0 and poses[-1]['deg']==90
+    assert max(p['lift_mm'] for p in poses)==10.5 and poses[1]['rigid_cover_mm3']>86
+    assert max(max(p['overlap_mm3'].values()) for p in poses)==0
+    assert all(abs(p['pin_slide_mm'])<1 and abs(p['length_change_mm'])<1.e-6 for p in poses)
+    assert min(p['deg'] for p in poses if p['service_mm3'].get('GAOffsetHXUpper'+h,0)>.001)==55
+    assert (poses[0]['service_mm3'].get('HXElbow'+h,0)>.001)==(h=='L')
+assert set(pivot_motion['banks'])=={'R','L'}
+pivot_browser=(root/'viewer/pivotbox.js').read_text(encoding='utf8').splitlines()
+def pivot_variable(name):
+    prefix='const '+name+'='
+    return json.loads(next(line[len(prefix):-1] for line in pivot_browser if line.startswith(prefix)))
+assert pivot_variable('pivotPoses')==pivot_motion['banks']['L']['poses']
+assert pivot_variable('accessContext')==pivot_fit['context']
+flex_meshes=pivot_variable('pivotMeshes')
+assert {float(k) for k in flex_meshes}=={p['lift_mm'] for p in poses if p['lift_mm']}
+for mesh in flex_meshes.values():
+    raw=zlib.decompress(base64.b64decode(mesh['payload'],validate=True))
+    assert len(raw)==6*(mesh['count']+mesh['faces']) and min(mesh['span'])>0
+    assert max(i for i, in struct.iter_unpack('<H',raw[6*mesh['count']:]))<mesh['count']
+witness=read(ga_folder/'access-witness.json')
+access_browser=pivot_variable('accessTrials')
+assert set(witness)==set(access_browser)==set(clip_sweep)
+for tag,samples in witness.items():
+    route=read(ga_folder/('access-'+tag+'.json'))
+    assert route['tube']==tag and route['outside_mm3']==clip_path['outside_mm3']
+    assert len(route['samples'])==73 and len(route['stages'])==9 and route['samples'][-1]['mm']==245
+    assert len(set(route['obstacles']))==81 and set(route['obstacles'])<=pivot_items|access_parts
+    assert {k for k in pivot_fit['context'] if k.endswith(tag[-1])}<=set(route['obstacles'])
+    assert len(samples)==len(access_browser[tag])==11 and samples[0]['sample']==0 and samples[-1]['sample']==72
+    assert (max(samples[0]['checks_mm3'].values())>.001)==(tag[1]=='B')
+    assert any(p['hits'] for p in access_browser[tag])
+    for r,b in zip(samples,access_browser[tag]):
+        hits={k for pair,v in r['checks_mm3'].items() if v>.001 for k in pair.split()}
+        assert b==dict(route['samples'][r['sample']],hits=sorted(hits))
+        assert all('GASlope'+stem+tag+' GAPivotHead'+tag[-1] in r['checks_mm3'] for stem in ('Tube','SealInner','SealOuter'))
+    for step in route['stages']:
+        assert min(r[-1] for r in step['checks'])==step['lower_mm']
+        for j,k,a,b,speed,d,bound in step['checks']:
+            assert 0<=j<7 and k in route['obstacles'] and 0<=a<b<=1 and abs(d-speed*(b-a)/2-bound)<1.e-8
 breather=read(ga_folder/'breather-check.json')
 revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))
 assert len(revised)==192 and not set(breather['replaced']).intersection(revised)

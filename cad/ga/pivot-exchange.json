@@ -1,0 +1,36 @@
+{
+  "PivotBox-GAPivotHeadL": {
+    "faces": 658,
+    "edges": [
+      1968,
+      1968
+    ],
+    "boundary_mm": 8.486233565580459e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.473231913987547,
+    "centroid_delta_mm": 3.3843075174729717e-07,
+    "raw_adaptive_delta_mm3": 0.0003306567668914795,
+    "raw_adaptive_centroid_mm": 3.398235894719296e-07,
+    "method": "Gauss-Kronrod with knot spans",
+    "original_centroid_delta_mm": 4.2956161207925596e-05,
+    "volume_mm3": 2645605.042760892,
+    "adaptive_delta_mm3": 0.00036283349618315697
+  },
+  "PivotBox-GAPivotHeadR": {
+    "faces": 658,
+    "edges": [
+      1968,
+      1968
+    ],
+    "boundary_mm": 8.486233565580459e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.4732319111935794,
+    "centroid_delta_mm": 3.3842739036021866e-07,
+    "raw_adaptive_delta_mm3": 0.00033066049218177795,
+    "raw_adaptive_centroid_mm": 3.398249834961671e-07,
+    "method": "Gauss-Kronrod with knot spans",
+    "original_centroid_delta_mm": 4.2956162925804995e-05,
+    "volume_mm3": 2645605.0427608974,
+    "adaptive_delta_mm3": 0.00036283722147345543
+  }
+}

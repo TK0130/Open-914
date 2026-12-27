@@ -1,0 +1,837 @@
+{
+  "IAR": [
+    {
+      "sample": 0,
+      "checks_mm3": {
+        "GASlopeTubeIAR HXEarAR": 4e-05,
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR HXEarAR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 8,
+      "checks_mm3": {
+        "GASlopeTubeIAR HXEarAR": 4e-05,
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 16,
+      "checks_mm3": {
+        "GASlopeTubeIAR HXEarAR": 0,
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 24,
+      "checks_mm3": {
+        "GASlopeTubeIAR HXEarAR": 0,
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 32,
+      "checks_mm3": {
+        "GASlopeTubeIAR HXEarAR": 0,
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 40,
+      "checks_mm3": {
+        "GASlopeTubeIAR HXEarAR": 0,
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 48,
+      "checks_mm3": {
+        "GASlopeTubeIAR HXEarAR": 62.44591,
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 56,
+      "checks_mm3": {
+        "GASlopeTubeIAR HXEarAR": 62.44591,
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 64,
+      "checks_mm3": {
+        "GASlopeTubeIAR HXEarAR": 6.003,
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 68,
+      "checks_mm3": {
+        "GASlopeTubeIAR HXEarAR": 0,
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR HXEarAR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 72,
+      "checks_mm3": {
+        "GASlopeTubeIAR GAPivotHeadR": 0,
+        "GASlopeSealInnerIAR GAPivotHeadR": 0,
+        "GASlopeSealOuterIAR GAPivotHeadR": 0
+      }
+    }
+  ],
+  "EAR": [
+    {
+      "sample": 0,
+      "checks_mm3": {
+        "GASlopeTubeEAR HXEarAR": 0,
+        "GASlopeTubeEAR GAPivotHeadR": 0,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR HXEarAR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 8,
+      "checks_mm3": {
+        "GASlopeTubeEAR HXEarAR": 0,
+        "GASlopeTubeEAR GAPivotHeadR": 0,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 16,
+      "checks_mm3": {
+        "GASlopeTubeEAR HXEarAR": 0,
+        "GASlopeTubeEAR GAPivotHeadR": 2.02626,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 25.45715
+      }
+    },
+    {
+      "sample": 24,
+      "checks_mm3": {
+        "GASlopeTubeEAR HXEarAR": 0,
+        "GASlopeTubeEAR GAPivotHeadR": 7.90605,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 34.47899
+      }
+    },
+    {
+      "sample": 32,
+      "checks_mm3": {
+        "GASlopeTubeEAR HXEarAR": 0,
+        "GASlopeTubeEAR GAPivotHeadR": 9.15105,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 38.68874
+      }
+    },
+    {
+      "sample": 40,
+      "checks_mm3": {
+        "GASlopeTubeEAR HXEarAR": 0,
+        "GASlopeTubeEAR GAPivotHeadR": 11.34776,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 41.40689
+      }
+    },
+    {
+      "sample": 48,
+      "checks_mm3": {
+        "GASlopeTubeEAR HXEarAR": 0,
+        "GASlopeTubeEAR GAPivotHeadR": 196.29212,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 99.32427
+      }
+    },
+    {
+      "sample": 56,
+      "checks_mm3": {
+        "GASlopeTubeEAR HXEarAR": 0,
+        "GASlopeTubeEAR GAPivotHeadR": 3.14885,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 64,
+      "checks_mm3": {
+        "GASlopeTubeEAR HXEarAR": 0,
+        "GASlopeTubeEAR GAPivotHeadR": 0,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 68,
+      "checks_mm3": {
+        "GASlopeTubeEAR HXEarAR": 0,
+        "GASlopeTubeEAR GAPivotHeadR": 0,
+        "GASlopeSealInnerEAR HXEarAR": 0,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 72,
+      "checks_mm3": {
+        "GASlopeTubeEAR GAPivotHeadR": 0,
+        "GASlopeSealInnerEAR GAPivotHeadR": 0,
+        "GASlopeSealOuterEAR GAPivotHeadR": 0
+      }
+    }
+  ],
+  "IBR": [
+    {
+      "sample": 0,
+      "checks_mm3": {
+        "GASlopeTubeIBR HXEarBR": 0.76929,
+        "GASlopeTubeIBR GAPivotHeadR": 0,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR HXEarBR": 2.1937,
+        "GASlopeSealOuterIBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 8,
+      "checks_mm3": {
+        "GASlopeTubeIBR HXEarBR": 0,
+        "GASlopeTubeIBR GAPivotHeadR": 0,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 16,
+      "checks_mm3": {
+        "GASlopeTubeIBR HXEarBR": 0,
+        "GASlopeTubeIBR GAPivotHeadR": 0,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 24,
+      "checks_mm3": {
+        "GASlopeTubeIBR HXEarBR": 0,
+        "GASlopeTubeIBR GAPivotHeadR": 0,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 32,
+      "checks_mm3": {
+        "GASlopeTubeIBR HXEarBR": 0,
+        "GASlopeTubeIBR GAPivotHeadR": 0,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 40,
+      "checks_mm3": {
+        "GASlopeTubeIBR HXEarBR": 0,
+        "GASlopeTubeIBR GAPivotHeadR": 0,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 48,
+      "checks_mm3": {
+        "GASlopeTubeIBR HXEarBR": 0,
+        "GASlopeTubeIBR GAPivotHeadR": 14.75648,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR GAPivotHeadR": 30.01292
+      }
+    },
+    {
+      "sample": 56,
+      "checks_mm3": {
+        "GASlopeTubeIBR HXEarBR": 0,
+        "GASlopeTubeIBR GAPivotHeadR": 0,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 64,
+      "checks_mm3": {
+        "GASlopeTubeIBR HXEarBR": 0,
+        "GASlopeTubeIBR GAPivotHeadR": 0,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 68,
+      "checks_mm3": {
+        "GASlopeTubeIBR HXEarBR": 0,
+        "GASlopeTubeIBR GAPivotHeadR": 0,
+        "GASlopeSealInnerIBR HXEarBR": 0,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 72,
+      "checks_mm3": {
+        "GASlopeTubeIBR GAPivotHeadR": 0,
+        "GASlopeSealInnerIBR GAPivotHeadR": 0,
+        "GASlopeSealOuterIBR GAPivotHeadR": 0
+      }
+    }
+  ],
+  "EBR": [
+    {
+      "sample": 0,
+      "checks_mm3": {
+        "GASlopeTubeEBR HXEarBR": 3.27145,
+        "GASlopeTubeEBR GAPivotHeadR": 0,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR HXEarBR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 8,
+      "checks_mm3": {
+        "GASlopeTubeEBR HXEarBR": 3.27145,
+        "GASlopeTubeEBR GAPivotHeadR": 0,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 16,
+      "checks_mm3": {
+        "GASlopeTubeEBR HXEarBR": 0,
+        "GASlopeTubeEBR GAPivotHeadR": 0.04892,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 10.01654
+      }
+    },
+    {
+      "sample": 24,
+      "checks_mm3": {
+        "GASlopeTubeEBR HXEarBR": 0,
+        "GASlopeTubeEBR GAPivotHeadR": 3.72096,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 23.15088
+      }
+    },
+    {
+      "sample": 32,
+      "checks_mm3": {
+        "GASlopeTubeEBR HXEarBR": 0,
+        "GASlopeTubeEBR GAPivotHeadR": 1.73652,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 17.42013
+      }
+    },
+    {
+      "sample": 40,
+      "checks_mm3": {
+        "GASlopeTubeEBR HXEarBR": 0,
+        "GASlopeTubeEBR GAPivotHeadR": 3.34021,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 21.2409
+      }
+    },
+    {
+      "sample": 48,
+      "checks_mm3": {
+        "GASlopeTubeEBR HXEarBR": 90.06957,
+        "GASlopeTubeEBR GAPivotHeadR": 79.49853,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 56.65587
+      }
+    },
+    {
+      "sample": 56,
+      "checks_mm3": {
+        "GASlopeTubeEBR HXEarBR": 90.06957,
+        "GASlopeTubeEBR GAPivotHeadR": 1.82756,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 64,
+      "checks_mm3": {
+        "GASlopeTubeEBR HXEarBR": 22.87545,
+        "GASlopeTubeEBR GAPivotHeadR": 0,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 68,
+      "checks_mm3": {
+        "GASlopeTubeEBR HXEarBR": 0,
+        "GASlopeTubeEBR GAPivotHeadR": 0,
+        "GASlopeSealInnerEBR HXEarBR": 0,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 0
+      }
+    },
+    {
+      "sample": 72,
+      "checks_mm3": {
+        "GASlopeTubeEBR GAPivotHeadR": 0,
+        "GASlopeSealInnerEBR GAPivotHeadR": 0,
+        "GASlopeSealOuterEBR GAPivotHeadR": 0
+      }
+    }
+  ],
+  "IAL": [
+    {
+      "sample": 0,
+      "checks_mm3": {
+        "GASlopeTubeIAL HXEarBL": 4e-05,
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL HXEarBL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 8,
+      "checks_mm3": {
+        "GASlopeTubeIAL HXEarBL": 4e-05,
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 16,
+      "checks_mm3": {
+        "GASlopeTubeIAL HXEarBL": 0,
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 24,
+      "checks_mm3": {
+        "GASlopeTubeIAL HXEarBL": 0,
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 32,
+      "checks_mm3": {
+        "GASlopeTubeIAL HXEarBL": 0,
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 40,
+      "checks_mm3": {
+        "GASlopeTubeIAL HXEarBL": 0,
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 48,
+      "checks_mm3": {
+        "GASlopeTubeIAL HXEarBL": 62.44591,
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 56,
+      "checks_mm3": {
+        "GASlopeTubeIAL HXEarBL": 62.44591,
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 64,
+      "checks_mm3": {
+        "GASlopeTubeIAL HXEarBL": 6.003,
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 68,
+      "checks_mm3": {
+        "GASlopeTubeIAL HXEarBL": 0,
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL HXEarBL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 72,
+      "checks_mm3": {
+        "GASlopeTubeIAL GAPivotHeadL": 0,
+        "GASlopeSealInnerIAL GAPivotHeadL": 0,
+        "GASlopeSealOuterIAL GAPivotHeadL": 0
+      }
+    }
+  ],
+  "EAL": [
+    {
+      "sample": 0,
+      "checks_mm3": {
+        "GASlopeTubeEAL HXEarBL": 0,
+        "GASlopeTubeEAL GAPivotHeadL": 0,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL HXEarBL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 8,
+      "checks_mm3": {
+        "GASlopeTubeEAL HXEarBL": 0,
+        "GASlopeTubeEAL GAPivotHeadL": 0,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 16,
+      "checks_mm3": {
+        "GASlopeTubeEAL HXEarBL": 0,
+        "GASlopeTubeEAL GAPivotHeadL": 2.02626,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 25.45715
+      }
+    },
+    {
+      "sample": 24,
+      "checks_mm3": {
+        "GASlopeTubeEAL HXEarBL": 0,
+        "GASlopeTubeEAL GAPivotHeadL": 7.90605,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 34.47899
+      }
+    },
+    {
+      "sample": 32,
+      "checks_mm3": {
+        "GASlopeTubeEAL HXEarBL": 0,
+        "GASlopeTubeEAL GAPivotHeadL": 9.15105,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 38.68874
+      }
+    },
+    {
+      "sample": 40,
+      "checks_mm3": {
+        "GASlopeTubeEAL HXEarBL": 0,
+        "GASlopeTubeEAL GAPivotHeadL": 11.34776,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 41.40689
+      }
+    },
+    {
+      "sample": 48,
+      "checks_mm3": {
+        "GASlopeTubeEAL HXEarBL": 0,
+        "GASlopeTubeEAL GAPivotHeadL": 196.29212,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 99.32427
+      }
+    },
+    {
+      "sample": 56,
+      "checks_mm3": {
+        "GASlopeTubeEAL HXEarBL": 0,
+        "GASlopeTubeEAL GAPivotHeadL": 3.14885,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 64,
+      "checks_mm3": {
+        "GASlopeTubeEAL HXEarBL": 0,
+        "GASlopeTubeEAL GAPivotHeadL": 0,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 68,
+      "checks_mm3": {
+        "GASlopeTubeEAL HXEarBL": 0,
+        "GASlopeTubeEAL GAPivotHeadL": 0,
+        "GASlopeSealInnerEAL HXEarBL": 0,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 72,
+      "checks_mm3": {
+        "GASlopeTubeEAL GAPivotHeadL": 0,
+        "GASlopeSealInnerEAL GAPivotHeadL": 0,
+        "GASlopeSealOuterEAL GAPivotHeadL": 0
+      }
+    }
+  ],
+  "IBL": [
+    {
+      "sample": 0,
+      "checks_mm3": {
+        "GASlopeTubeIBL HXEarAL": 0.76929,
+        "GASlopeTubeIBL GAPivotHeadL": 0,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL HXEarAL": 2.1937,
+        "GASlopeSealOuterIBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 8,
+      "checks_mm3": {
+        "GASlopeTubeIBL HXEarAL": 0,
+        "GASlopeTubeIBL GAPivotHeadL": 0,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 16,
+      "checks_mm3": {
+        "GASlopeTubeIBL HXEarAL": 0,
+        "GASlopeTubeIBL GAPivotHeadL": 0,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 24,
+      "checks_mm3": {
+        "GASlopeTubeIBL HXEarAL": 0,
+        "GASlopeTubeIBL GAPivotHeadL": 0,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 32,
+      "checks_mm3": {
+        "GASlopeTubeIBL HXEarAL": 0,
+        "GASlopeTubeIBL GAPivotHeadL": 0,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 40,
+      "checks_mm3": {
+        "GASlopeTubeIBL HXEarAL": 0,
+        "GASlopeTubeIBL GAPivotHeadL": 0,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 48,
+      "checks_mm3": {
+        "GASlopeTubeIBL HXEarAL": 0,
+        "GASlopeTubeIBL GAPivotHeadL": 14.75648,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL GAPivotHeadL": 30.013
+      }
+    },
+    {
+      "sample": 56,
+      "checks_mm3": {
+        "GASlopeTubeIBL HXEarAL": 0,
+        "GASlopeTubeIBL GAPivotHeadL": 0,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 64,
+      "checks_mm3": {
+        "GASlopeTubeIBL HXEarAL": 0,
+        "GASlopeTubeIBL GAPivotHeadL": 0,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 68,
+      "checks_mm3": {
+        "GASlopeTubeIBL HXEarAL": 0,
+        "GASlopeTubeIBL GAPivotHeadL": 0,
+        "GASlopeSealInnerIBL HXEarAL": 0,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 72,
+      "checks_mm3": {
+        "GASlopeTubeIBL GAPivotHeadL": 0,
+        "GASlopeSealInnerIBL GAPivotHeadL": 0,
+        "GASlopeSealOuterIBL GAPivotHeadL": 0
+      }
+    }
+  ],
+  "EBL": [
+    {
+      "sample": 0,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXEarAL": 3.27145,
+        "GASlopeTubeEBL GAPivotHeadL": 0,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL HXEarAL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 8,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXEarAL": 3.27145,
+        "GASlopeTubeEBL HXElbowL": 0,
+        "GASlopeTubeEBL GAPivotHeadL": 0,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL HXElbowL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 16,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXEarAL": 0,
+        "GASlopeTubeEBL HXElbowL": 0,
+        "GASlopeTubeEBL GAPivotHeadL": 0.04892,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL HXElbowL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 10.01654
+      }
+    },
+    {
+      "sample": 24,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXEarAL": 0,
+        "GASlopeTubeEBL HXElbowL": 0,
+        "GASlopeTubeEBL GAPivotHeadL": 3.72096,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL HXElbowL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 23.15088
+      }
+    },
+    {
+      "sample": 32,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXEarAL": 0,
+        "GASlopeTubeEBL HXElbowL": 0,
+        "GASlopeTubeEBL GAPivotHeadL": 1.73652,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL HXElbowL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 17.42013
+      }
+    },
+    {
+      "sample": 40,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXEarAL": 0,
+        "GASlopeTubeEBL HXElbowL": 0,
+        "GASlopeTubeEBL GAPivotHeadL": 3.34021,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL HXElbowL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 21.2409
+      }
+    },
+    {
+      "sample": 48,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXEarAL": 90.06957,
+        "GASlopeTubeEBL HXElbowL": 0,
+        "GASlopeTubeEBL GAPivotHeadL": 79.49853,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL HXElbowL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 56.65587
+      }
+    },
+    {
+      "sample": 56,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXEarAL": 90.06957,
+        "GASlopeTubeEBL HXElbowL": 222.81801,
+        "GASlopeTubeEBL GAPivotHeadL": 1.82756,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL HXElbowL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 64,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXEarAL": 22.87545,
+        "GASlopeTubeEBL HXElbowL": 243.26405,
+        "GASlopeTubeEBL GAPivotHeadL": 0,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL HXElbowL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 68,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXEarAL": 0,
+        "GASlopeTubeEBL HXElbowL": 230.22908,
+        "GASlopeTubeEBL GAPivotHeadL": 0,
+        "GASlopeSealInnerEBL HXEarAL": 0,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 0
+      }
+    },
+    {
+      "sample": 72,
+      "checks_mm3": {
+        "GASlopeTubeEBL HXElbowL": 230.77919,
+        "GASlopeTubeEBL GAPivotHeadL": 0,
+        "GASlopeSealInnerEBL HXElbowL": 0.17781,
+        "GASlopeSealInnerEBL GAPivotHeadL": 0,
+        "GASlopeSealOuterEBL GAPivotHeadL": 0
+      }
+    }
+  ]
+}

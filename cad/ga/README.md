@@ -159,6 +159,47 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA service access
+
+[Flex the bail](https://tk0130.github.io/Open-914/#pivotflex) · [With heater fitted](https://tk0130.github.io/Open-914/#pivotheat) · [Both heads](https://tk0130.github.io/Open-914/#pivotfit) · [Tin and exhaust](https://tk0130.github.io/Open-914/#accessfit)
+
+[![Seated bail, deformed wire and right inlet tube obstruction](pivot-review.png)](https://tk0130.github.io/Open-914/#pivotflex)
+
+**Image reference CAD.** Every trial tube route has an obstruction in this assembly. The cover bail also intersects heater hardware. The installed master remains unchanged. These studies identify conflicts in the model and do not establish how the parts on a real car will move.
+
+### Pivot and wire
+
+The [914 valve adjustment photographs](https://www.aircoolednut.com/erkson/personal/porsche914-73/914_valve_adjust.htm) show the connection pipe and elbow removed for access. [Photo 8](https://www.aircoolednut.com/erkson/personal/porsche914-73/914_valve_adjust%20008.jpg) shows the wire passing across the pressed land and turning down beside the cover. The [replacement wire](https://www.bus-ok.de/media/image/product/14767/lg/t2-und-t3-spannbuegel-fuer-ventildeckel-typ4-motor-verglnr-021101487.jpg) shows the bent ends and two contact flats. Neither image measures the pivot depth or height. The [earlier pivot](#ga-retaining-wires) was left at the original gallery height when the cover moved. Its axis sat 46 mm above the seat line.
+
+[PivotBox.step](PivotBox.step) and [PivotBox.FCStd](PivotBox.FCStd) include two recast heads and two wires. This alternative places the bosses on the seat line, at local Z −55 mm and absolute lateral distance 282 mm from the crank axis. It retains the estimated 5.30 mm bores and 4.90 mm wire. Both lands seat on each cover and all four pins have 0.20 mm radial clearance. [PivotFit.FCStd](PivotFit.FCStd) replaces the prior heads and bails in the 224-part fixture. The 192 comparisons with retained parts and [two internal checks](pivotbox-fit.json) show zero solid overlap. [STEP integration across spline spans](pivot-exchange.json) reduces an apparent 2.47 mm³ volume difference to less than 0.00037 mm³ per casting.
+
+[Wire calculation](service_flex.py) · [Motion results](pivot-motion.json)
+
+* A symmetric, planar beam approximation applies equal outward loads at the two flats. The model holds each return at the pin bend and enforces zero rotation and lateral displacement at the center. Integrating curvature along the straight construction segments gives the relative displacement at each bend. Doubling subdivisions from 64 to 128 changes the largest normalized displacement by less than 0.000007 mm per mm of imposed lift.
+* Each pose rebuilds the round wire with tangent bends. Allowing up to 0.985 mm of axial pin movement preserves total centerline length. The 20 poses per bank span 0–90° downward. The largest imposed lift is 10.5 mm at 23°. This schedule was chosen to test clearance. It is not a measured force or displacement history. The linear model estimates about 0.82% peak bending strain before preload. Actual material, permanent set, local bend strain, friction and available axial float are unknown.
+* Rigid rotation of the new bail by 1° still intersects the cover by 86.19 mm³. The deformed solids show no overlap with head, seal or pressing at the sampled positions. Clearance between poses remains open. The left elbow intersects the seated wire by 82.80 mm³ and also crosses the cork and cover. Both upper jackets first intersect the wire at the 55° sample. The [installed comparison](https://tk0130.github.io/Open-914/#pivotheat) retains the elbow deliberately. Red marks wire contact with heater parts.
+
+### Eight tube trials
+
+[TubeAccess.FCStd](TubeAccess.FCStd) contains 60 solids for inspection, including the case halves, heads, eight tubes and sixteen seals, both upper cooling tins and 30 heater and exhaust parts. The [static comparison](pivot-fit.json) against the full seated fixture reports 19 overlaps in 139 candidate pairs. The largest involve the four two-hole flanges and the revised head castings. The [earlier heat exchanger](#ga-bank-cooling-and-services) and its existing pipe ends are retained to expose this disagreement.
+
+Each link opens an individual trial. A and B are bank-local, so their fore/aft order reverses on the left. The table gives selected [solid intersection measurements](access-witness.json) from 11 positions per tube. The first recorded contact is a sample, not the exact onset.
+
+| Right | Left | Selected interference on both banks |
+|---|---|---|
+| [Front inlet](https://tk0130.github.io/Open-914/#accessiar) | [Rear inlet](https://tk0130.github.io/Open-914/#accessial) | At 24 mm pull and 4.45° tilt the tube overlaps the flange by 62.45 mm³. |
+| [Front exhaust](https://tk0130.github.io/Open-914/#accessear) | [Rear exhaust](https://tk0130.github.io/Open-914/#accesseal) | At 12 mm pull and 0.65° tilt the outer ring overlaps the head by 25.46 mm³. |
+| [Rear inlet](https://tk0130.github.io/Open-914/#accessibr) | [Front inlet](https://tk0130.github.io/Open-914/#accessibl) | At rest the flange intersects the tube by 0.77 mm³ and outer seal by 2.19 mm³. |
+| [Rear exhaust](https://tk0130.github.io/Open-914/#accessebr) | [Front exhaust](https://tk0130.github.io/Open-914/#accessebl) | At rest the tube overlaps the flange by 3.27 mm³. The left tube also hits the heater elbow later in the trial. |
+
+[Envelope checks](service_paths.py) apply the earlier nine-stage bench path separately to each inclined axis, mirroring tilt and sideways shift for the left bank. Each test includes 65 case, head and neighboring components plus 16 service parts. The installed tin stays in place. Pushrods, rocker assemblies, wires and covers are excluded during withdrawal. Seven cylinders enclose each tube and its two relaxed rings. A nonpositive interval bound flags a possible conflict. The [independent solid checks](service_witness.py) test the actual tube and rings against the head, two flanges and elbow. Red highlights these sampled overlaps. Alternative routes and seal deformation have not been ruled out.
+
+**Next measurements.** On the same head, locate both hinge bores and the exhaust flange seats from the gasket plane. Record the two port centers, flange profile, stud spacing, exposed pipe length, elbow position, free bail profile and loaded wire travel. Check the underside of the gallery and exhaust bosses together before changing port alignment or cutting reliefs.
+
+### Rebuild
+
+Start from [ClipFit](#ga-retaining-wires) and BankService. Run [service_pivot.py](service_pivot.py), [service_fit.py](service_fit.py), [service_flex.py](service_flex.py), [service_paths.py](service_paths.py) and [service_witness.py](service_witness.py) with FreeCAD Python. The path script accepts individual tags such as `IAR` or defaults to all eight. Run `python cad/fitments/exchange.py PivotBox` with OCP. Publish `pivotbox` through [cooler_web.py](cooler_web.py) and run `python scripts/verify.py`.
+
 ## GA retaining wires
 
 [Inspect the tube opening](https://tk0130.github.io/Open-914/#clipsection) · [Full castings](https://tk0130.github.io/Open-914/#clippull) · [Turn the valve gear](https://tk0130.github.io/Open-914/#clipwire) · [Left head](https://tk0130.github.io/Open-914/#cliphead) · [Explode the cover](https://tk0130.github.io/Open-914/#clipcover) · [Try rigid release](https://tk0130.github.io/Open-914/#clipbail) · [Both banks](https://tk0130.github.io/Open-914/#clipfit)

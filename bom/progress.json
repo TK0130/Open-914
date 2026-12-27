@@ -6143,5 +6143,90 @@
     "state": "Study",
     "path": "cad/catalog/FormedWashers.step",
     "note": "PET90002800601. Wave washer M3, 3.2 x 8, free H 1.2. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md."
+  },
+  "P420-50": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0121322. Tooth washer A 8.4 x 15, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P305-22": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PET90011402101. Tooth washer J 8.2 x 14, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P306-11": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PET90011402101. Tooth washer J 8.2 x 14, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P339-23": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0421213. Tooth washer A 6.4 x 11, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P354-03": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0421213. Tooth washer A 6.4 x 11, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P354-33": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0421213. Tooth washer A 6.4 x 11, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P368-49": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0421213. Tooth washer A 6.4 x 11, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P399-47": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0421213. Tooth washer A 6.4 x 11, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P436-01": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0421211. Tooth washer J 6.4 x 11, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P450-17": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0421211. Tooth washer J 6.4 x 11, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P450-57": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0421211. Tooth washer J 6.4 x 11, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P451-19": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0421211. Tooth washer J 6.4 x 11, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P369-41": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PET90011501101. Tooth washer V 5.3 x 9.8, 14 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P368-34": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PET90011400601. Tooth washer A 4.3 x 8, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P282-28": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PET90011401401. Tooth washer A 4.3 x 8, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P442-09": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PET90011401401. Tooth washer A 4.3 x 8, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
+  },
+  "P124-17": {
+    "state": "Study",
+    "path": "cad/catalog/ToothedWashers.step",
+    "note": "PETN0121212. Tooth washer A 4.3 x 8, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md."
   }
 }

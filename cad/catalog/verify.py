@@ -2,7 +2,7 @@
 from records import *
 from xml.etree import ElementTree
 from itertools import combinations
-from math import pi, isclose, sqrt, atan2
+from math import pi, isclose, sqrt, atan2, cos
 import zipfile, zlib, base64
 
 expected=register()
@@ -71,6 +71,19 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='ToothedWashers':
+        di,od,t,n=(d[x] for x in ('bore','outside','thickness','teeth'))
+        band,tip=(od/2,di/2) if d['form']=='J' else (di/2,od/2)
+        rc=tip+(band-tip)*d['rFraction']
+        wall=t*sqrt(2) if d['cone'] else t
+        ideal=pi*wall*(abs(rc**2-band**2)+d['fill']*abs(tip**2-rc**2))
+        assert isclose(r['volume'],ideal,rel_tol=.00001) and r['checkedTeeth']==n
+        if d['cone']:
+            assert n==14 and d['cone']==90
+            extent=[od,od*cos((1-d['fill'])*pi/n),(od-di)/2+wall+d['tipRise']/2]
+        else:
+            assert n==8 and d['tipRise']==t
+            extent=[od,od,2*t]
     elif o['tray']=='FormedWashers':
         h,t,a,b=d['height'],d['thickness'],d['bore']/2,d['outside']/2
         extent=[2*b,2*b,h]
@@ -225,6 +238,13 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+bumper=read(here/'bumper-washers.json')
+assert bumper['radial']==.1 and bumper['fillet']==.4 and bumper['wideOnly']>0
+assert isclose(bumper['clearanceLift'],.4-sqrt(.4**2-.3**2),abs_tol=1.e-7)
+for mode,height in [('free',3.6),('half',3.2),('flat',2.8)]:
+    trial=bumper['trials'][mode]
+    assert trial['stack']==height and trial['lockBolt']>0
+    assert trial['wideBolt']==trial['lockWide']==0
 column=read(here/'column-washer.json')
 steering=expected['PETN0122391']['dimensions']
 assert column['gap']==2 and column['thickness']==steering['thickness']

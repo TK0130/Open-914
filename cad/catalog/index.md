@@ -2,6 +2,23 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Toothed lock washers
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#pettoothedwashers) · [STEP](ToothedWashers.step) · [FreeCAD](ToothedWashers.FCStd) · [Dimensions and exchange checks](ToothedWashers.json)
+
+Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| N 012 132 2 | Tooth washer A 8.4 x 15, 8 teeth | [P420-50](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=420) |
+| 900 114 021 01 | Tooth washer J 8.2 x 14, 8 teeth | [P305-22](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=305) · [P306-11](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=306) |
+| N 042 121 3 | Tooth washer A 6.4 x 11, 8 teeth | [P339-23](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=339) · [P354-03](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=354) · [P354-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=354) · [P368-49](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=368) · [P399-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=399) |
+| N 042 121 1 | Tooth washer J 6.4 x 11, 8 teeth | [P436-01](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=436) · [P450-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) · [P450-57](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=450) · [P451-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=451) |
+| 900 115 011 01 | Tooth washer V 5.3 x 9.8, 14 teeth | [P369-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=369) |
+| 900 114 006 01 | Tooth washer A 4.3 x 8, 8 teeth | [P368-34](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=368) |
+| 900 114 014 01 | Tooth washer A 4.3 x 8, 8 teeth | [P282-28](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=282) · [P442-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=442) |
+| N 012 121 2 | Tooth washer A 4.3 x 8, 8 teeth | [P124-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=124) |
+
 ## Curved and wave washers
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petformedwashers) · [STEP](FormedWashers.step) · [FreeCAD](FormedWashers.FCStd) · [Dimensions and exchange checks](FormedWashers.json)

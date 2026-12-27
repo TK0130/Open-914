@@ -8,6 +8,7 @@ import MeshPart
 from lamps import lamp_shape,check_lamp
 from road_lamps import road_shape,check_road
 from machine import machine_shape,check_machine
+from toothed import teeth_shape,check_teeth
 import numpy as np
 stage=root/'build/catalog'
 stage.mkdir(exist_ok=True,parents=True)
@@ -541,6 +542,7 @@ def shape(item):
     spec=item['dimensions']
     title=item['group']
     if title in ('SplitRings','WaveRings'):return spring_shape(**spec)
+    if title=='ToothedWashers':return teeth_shape(spec)
     if title=='FormedWashers':return formed_shape(spec)
     if title=='SignalLamps':return lamp_shape(spec)
     if title=='RoadLamps':return road_shape(spec)
@@ -584,7 +586,7 @@ def layout(items):
     packed=[]
     cache={}
     for key,item in items:
-        if item['group'] in ('PanelScrews','TrimScrews','MachineScrews'):
+        if item['group'] in ('PanelScrews','TrimScrews','MachineScrews','ToothedWashers'):
             signature=json.dumps(item['dimensions'])
             if signature not in cache:cache[signature]=shape(item)
             q,name,color=cache[signature]
@@ -633,6 +635,8 @@ def build(title,items):
         if title=='HexNuts':
             spec=result[key]['dimensions']
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
+        if title=='ToothedWashers':
+            result[key]['checkedTeeth']=check_teeth(b,result[key]['dimensions'])
         if title=='FormedWashers':
             result[key]['sections']=check_formed(b,result[key]['dimensions'])
         if title=='MachineScrews':

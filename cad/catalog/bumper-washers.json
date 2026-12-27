@@ -1,0 +1,26 @@
+{
+  "radial": 0.1,
+  "fillet": 0.4,
+  "clearanceLift": 0.1354249,
+  "wideOnly": 0.09267502,
+  "trials": {
+    "free": {
+      "stack": 3.6,
+      "lockBolt": 0.00579969,
+      "wideBolt": 0,
+      "lockWide": 0
+    },
+    "half": {
+      "stack": 3.2,
+      "lockBolt": 0.01355575,
+      "wideBolt": 0,
+      "lockWide": 0
+    },
+    "flat": {
+      "stack": 2.8,
+      "lockBolt": 0.16670202,
+      "wideBolt": 0,
+      "lockWide": 0
+    }
+  }
+}

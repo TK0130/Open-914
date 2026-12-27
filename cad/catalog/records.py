@@ -368,10 +368,32 @@ def formed(r):
     return dict(form=form,nominal=d,bore=di,outside=od,thickness=t,
                 height=round((low+high)/2,4),low=low,high=high,waves=3 if form=='B' else 0)
 
+# Tooth rows. OD and ID refer to the projected envelope, not the root circle.
+# rFraction is the share of radial width occupied by the cut fingers.
+tooth_specs={
+    'N0121212':('A',4.3),'90011401401':('A',4.3),'90011400601':('A',4.3),
+    'N0421213':('A',6.4),'N0121322':('A',8.4),
+    'N0421211':('J',6.4),'90011402101':('J',8.2),'90011501101':('V',5.3)}
+def tooth(r):
+    form,bore=tooth_specs[compact(r)]
+    assert r['name'] in ('Shake-proof washer','Spring washer')
+    if r['detail']:
+        code,d=r['detail'].split()[:2]
+        assert code==form and float(d.replace(',','.'))==bore
+    else:assert r['id']=='P442-09' and compact(r)=='90011401401'
+    od,t,mass={
+        ('A',4.3):(8,.5,.095),('A',6.4):(11,.7,.217),('A',8.4):(15,.8,.450),
+        ('J',6.4):(11,.7,.250),('J',8.2):(14,.8,.550),('V',5.3):(9.8,.3,.142)}[form,bore]
+    fraction,fill={'A':(.57,.47),'J':(.5,.51),'V':(.44,.92)}[form]
+    return dict(form=form,bore=bore,outside=od,thickness=t,teeth=14 if form=='V' else 8,
+                rFraction=fraction,fill=fill,tipRise=.22 if form=='V' else t,
+                cone=90 if form=='V' else 0,referenceGrams=mass)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('SignalLamps',' '.join(signal_bulbs),signal_lamp),
             **family('Cotters',cotters,cotter),**family('Retainers',clip_numbers,e_clip),
+            **family('ToothedWashers',' '.join(tooth_specs),tooth),
             **family('FormedWashers',' '.join(formed_sizes),formed),
             **family('WideWashers',' '.join(wide_sizes),wide_washer),
             **family('MachineScrews',machine_numbers,metric_screw),

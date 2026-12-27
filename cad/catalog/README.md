@@ -88,6 +88,18 @@ The [heater control](https://files.porsche.com/f/332100/837641e74f/kat570-usa-91
 
 **Headlamp fit is unresolved.** The 8 groove calls for a 9–12 shaft, 1.05 groove width and 1.8 minimum end land. Both modeled carriers and both cranks in [lighting.FCStd](../lighting.FCStd) have straight 7.90 pins inside 8.00 sleeve bores. They extend only 1.50 and 1.00 beyond the sleeves, leaving deficits of 1.35 and 1.85 even before washer 914 750 191 10. Check an original pin, sleeve, washer and clip as a set before changing diameters or interpreting the PET 8 as a shaft size. No installed geometry changed.
 
+### Toothed lock washers
+
+[Inspect eight numbers](https://tk0130.github.io/Open-914/#pettoothedwashers) · [CAD and 17 PET positions](index.md#toothed-lock-washers) · [Front bumper results](bumper-washers.json)
+
+![External, internal and countersunk tooth forms](tooth-review.png)
+
+The [period VW standard parts list, N-4](https://www.thesamba.com/vw/archives/manuals/type3_parts_book/Type_3_Parts_Book_Group_N_Standard_Parts.pdf#page=5) assigns N 012 121 2 to DIN 6797. [Porsche Originale 02, page 32](https://files.porsche.com/f/332100/c67fd34016/originale-02-ww.pdf#page=32) shows the external form on 900 114 014 01. P282-28 supplies A4.3 for its unsized repeat on P442-09. P368-34 gives A4.3 for 900 114 006 01. The other selections follow the 914 PET with supporting references for [A6.4](https://www.rosepassion.com/de/n0421213-p891-zahnscheibe-a-6-4-mm-P891), [J6.4](https://www.rosepassion.com/en/shake-proof-washer-P890), [A8.4](https://www.porsche.at/media/Kwc_Basic_DownloadTag_Component/4740-45397-124808-downloadTag/default/6ecdd181/1748941295/kat092-d-911-77-katalog.pdf#page=195) and [V5.3](https://www.autoatlanta.com/pages/914-70-76-parts/804-00?pn=91453190311). Verify the original stamping and plating on each number.
+
+Güde tables supply minimum ID, maximum OD, stock thickness and counts for [6797 A](https://www.guede.net/wp-content/uploads/2019/02/DIN6797A_en.pdf), [6797 internal](https://www.guede.net/wp-content/uploads/2019/02/DIN6797I_en.pdf) and [6798 V](https://www.guede.net/wp-content/uploads/2019/02/DIN6798V_en.pdf). Use eight teeth at twice stock height for A and J, following the [height reference](https://www.lindstromfasteners.com/wp-content/uploads/2016/09/lindstromManual2.pdf#page=52). V has 14 serrations on a 90° seat. The [ruled fingers](toothed.py) approximate cut depths, gaps and twist, with constant projected thickness through the twist. The trial V edge rise is 0.22. At 7.85 g/cm³ the A and J masses differ from the table by up to 12%. V gives 0.170 g between [Beneri](https://www.beneri.com/en/prodotto/din-6798-v) at 0.142 and Güde at 0.200. All 70 teeth are probed after STEP import.
+
+The [bumper trial](bumper_washers.py) follows the bolt, J8.2 and wide washer order suggested by P305-20/22/24 and P306-09/11/13. The 24 OD washer clears in all three stacks. The 900 114 021 01 tips have just 0.10 radial clearance over the M8 shank. The modeled 0.40 fillet overlaps the teeth by 0.0058, 0.0136 and 0.1667 mm³ at free, half and zero rise. A rigid axial shift of 0.1354 would reach tangency. Check the actual bolt neck and washer edges before changing either part. The trials omit elastic deformation, embedding and preload.
+
 ### Curved and wave washers
 
 [Inspect the seven numbers](https://tk0130.github.io/Open-914/#petformedwashers) · [FreeCAD, STEP and PET positions](index.md#curved-and-wave-washers) · [Steering wheel trial](column-washer.json)
@@ -239,6 +251,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

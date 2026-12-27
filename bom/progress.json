@@ -1407,7 +1407,7 @@
   "P077-08": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. See cad/ga/BreatherPad.step for GAPadCaseR, GAPadCaseL. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine. See cad/ga/BankCore.step for GAOffsetCaseR, GAOffsetCaseL. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
+    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. See cad/ga/BreatherPad.step for GAPadCaseR, GAPadCaseL. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine. See cad/ga/BankCore.step for GAOffsetCaseR, GAOffsetCaseL. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. cad/ga/GridCase.step GAGridCaseR, GAGridCaseL. Case drilling trial with offset lower outer studs."
   },
   "P083-04": {
     "state": "Study",
@@ -1487,32 +1487,32 @@
   "P139-57": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/BankCylinders.step for GAOffsetBarrelLF, GAOffsetBarrelRF, GAOffsetBarrelLA, GAOffsetBarrelRA. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
+    "note": "GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/BankCylinders.step for GAOffsetBarrelLF, GAOffsetBarrelRF, GAOffsetBarrelLA, GAOffsetBarrelRA. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. cad/ga/GridBarrels.step GAGridBarrelLF, GAGridBarrelRF, GAGridBarrelLA, GAGridBarrelRA. Lower stud slots extend 4 mm. Check fin breaks on an original barrel."
   },
   "P079-47": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAStud1R / GAStud1L / GAStud3R / GAStud3L / GAStud5R / GAStud5L / GAStud7R / GAStud7L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GAStud1R / GAStud1L / GAStud3R / GAStud3L / GAStud5R / GAStud5L / GAStud7R / GAStud7L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. cad/ga/HeadFix.step GAGridStud1R, GAGridStud1L, GAGridStud3R, GAGridStud3L, GAGridStud5R, GAGridStud5L, GAGridStud7R, GAGridStud7L. Stud, washer and nut trial. Check seat heights and exhaust tube clearance."
   },
   "P090-22": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAWasher1R / GAWasher1L / GAWasher2R / GAWasher2L / GAWasher3R / GAWasher3L / GAWasher4R / GAWasher4L / GAWasher5R / GAWasher5L / GAWasher6R / GAWasher6L / GAWasher7R / GAWasher7L / GAWasher8R / GAWasher8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GAWasher1R / GAWasher1L / GAWasher2R / GAWasher2L / GAWasher3R / GAWasher3L / GAWasher4R / GAWasher4L / GAWasher5R / GAWasher5L / GAWasher6R / GAWasher6L / GAWasher7R / GAWasher7L / GAWasher8R / GAWasher8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. cad/ga/HeadFix.step GAGridWasher1R, GAGridWasher1L, GAGridWasher2R, GAGridWasher2L, GAGridWasher3R, GAGridWasher3L, GAGridWasher4R, GAGridWasher4L, GAGridWasher5R, GAGridWasher5L, GAGridWasher6R, GAGridWasher6L, GAGridWasher7R, GAGridWasher7L, GAGridWasher8R, GAGridWasher8L. Stud, washer and nut trial. Check seat heights and exhaust tube clearance."
   },
   "P090-30": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GANut1R / GANut1L / GANut2R / GANut2L / GANut3R / GANut3L / GANut4R / GANut4L / GANut5R / GANut5L / GANut6R / GANut6L / GANut7R / GANut7L / GANut8R / GANut8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GANut1R / GANut1L / GANut2R / GANut2L / GANut3R / GANut3L / GANut4R / GANut4L / GANut5R / GANut5L / GANut6R / GANut6L / GANut7R / GANut7L / GANut8R / GANut8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. cad/ga/HeadFix.step GAGridNut1R, GAGridNut1L, GAGridNut2R, GAGridNut2L, GAGridNut3R, GAGridNut3L, GAGridNut4R, GAGridNut4L, GAGridNut5R, GAGridNut5L, GAGridNut6R, GAGridNut6L, GAGridNut7R, GAGridNut7L, GAGridNut8R, GAGridNut8L. Stud, washer and nut trial. Check seat heights and exhaust tube clearance."
   },
   "P079-36": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAStud2R / GAStud2L / GAStud4R / GAStud4L / GAStud6R / GAStud6L / GAStud8R / GAStud8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GAStud2R / GAStud2L / GAStud4R / GAStud4L / GAStud6R / GAStud6L / GAStud8R / GAStud8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. cad/ga/HeadFix.step GAGridStud2R, GAGridStud2L, GAGridStud4R, GAGridStud4L, GAGridStud6R, GAGridStud6L, GAGridStud8R, GAGridStud8L. Stud, washer and nut trial. Check seat heights and exhaust tube clearance."
   },
   "P089-46": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankHeads.step for GAOffsetHeadL, GAOffsetHeadR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. See cad/ga/RimHeads.step for GAFormHeadL, GAFormHeadR. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/PortHeads.step includes GAPortHeadR, GAPortHeadL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions."
+    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankHeads.step for GAOffsetHeadL, GAOffsetHeadR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. See cad/ga/RimHeads.step for GAFormHeadL, GAFormHeadR. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/PortHeads.step includes GAPortHeadR, GAPortHeadL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions. cad/ga/GridHeads.step GAGridHeadL, GAGridHeadR. Offset head drilling and raised rocker pads. Trial shaft hits valve hardware at 360 degrees."
   },
   "P090-53": {
     "state": "Study",

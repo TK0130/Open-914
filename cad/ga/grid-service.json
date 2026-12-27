@@ -1,0 +1,100 @@
+{
+  "bench": {
+    "GABenchStudA1R GAGridWasher3R": 68.49291,
+    "GABenchStudA1R GAGridNut3R": 110.56604,
+    "GABenchStudA1L GAGridWasher3L": 68.49291,
+    "GABenchStudA1L GAGridNut3L": 110.56604,
+    "GABenchStudA2R GAGridWasher1R": 34.06635,
+    "GABenchStudA2R GAGridNut1R": 16.26816,
+    "GABenchStudA2L GAGridWasher1L": 34.06635,
+    "GABenchStudA2L GAGridNut1L": 16.26816,
+    "GABenchStudB1R GAGridWasher5R": 68.49291,
+    "GABenchStudB1R GAGridNut5R": 110.56604,
+    "GABenchStudB1L GAGridWasher5L": 68.49291,
+    "GABenchStudB1L GAGridNut5L": 110.56604,
+    "GABenchStudB2R GAGridWasher7R": 34.06635,
+    "GABenchStudB2R GAGridNut7R": 16.26816,
+    "GABenchStudB2L GAGridWasher7L": 34.06635,
+    "GABenchStudB2L GAGridNut7L": 16.26816
+  },
+  "old": {
+    "GARockerStudA1R GAGridWasher3R": 1.21177,
+    "GARockerStudA1L GAGridWasher3L": 1.21177,
+    "GARockerStudB1R GAGridWasher5R": 1.21177,
+    "GARockerStudB1L GAGridWasher5L": 1.21177
+  },
+  "pull": {
+    "IAL": {
+      "gap_mm": 2.5924412831467514,
+      "gauge_mm3": 0.0,
+      "positions_mm3": {
+        "0": {},
+        "65": {},
+        "75": {}
+      }
+    },
+    "EAL": {
+      "gap_mm": 0.0,
+      "gauge_mm3": 97.95731,
+      "positions_mm3": {
+        "0": {},
+        "65": {},
+        "75": {}
+      }
+    },
+    "IBL": {
+      "gap_mm": 1.1027004317074678,
+      "gauge_mm3": 0.0,
+      "positions_mm3": {
+        "0": {},
+        "65": {},
+        "75": {}
+      }
+    },
+    "EBL": {
+      "gap_mm": 0.0,
+      "gauge_mm3": 83.41423,
+      "positions_mm3": {
+        "0": {},
+        "65": {},
+        "75": {}
+      }
+    },
+    "IAR": {
+      "gap_mm": 2.5924412831466594,
+      "gauge_mm3": 0.0,
+      "positions_mm3": {
+        "0": {},
+        "65": {},
+        "75": {}
+      }
+    },
+    "EAR": {
+      "gap_mm": 0.0,
+      "gauge_mm3": 97.95731,
+      "positions_mm3": {
+        "0": {},
+        "65": {},
+        "75": {}
+      }
+    },
+    "IBR": {
+      "gap_mm": 1.1027004317074272,
+      "gauge_mm3": 0.0,
+      "positions_mm3": {
+        "0": {},
+        "65": {},
+        "75": {}
+      }
+    },
+    "EBR": {
+      "gap_mm": 0.0,
+      "gauge_mm3": 83.41423,
+      "positions_mm3": {
+        "0": {},
+        "65": {},
+        "75": {}
+      }
+    }
+  }
+}

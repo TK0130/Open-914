@@ -1,0 +1,46 @@
+{
+  "GAGridBarrelLF": [
+    "94 mm barrel with elongated lower stud slots LF",
+    "P139-57",
+    "#666b6c",
+    [
+      -34.9,
+      -148.0,
+      0.0
+    ],
+    "GA slotted cylinders"
+  ],
+  "GAGridBarrelRF": [
+    "94 mm barrel with elongated lower stud slots RF",
+    "P139-57",
+    "#666b6c",
+    [
+      -14.9,
+      148.0,
+      0.0
+    ],
+    "GA slotted cylinders"
+  ],
+  "GAGridBarrelLA": [
+    "94 mm barrel with elongated lower stud slots LA",
+    "P139-57",
+    "#666b6c",
+    [
+      14.9,
+      -148.0,
+      0.0
+    ],
+    "GA slotted cylinders"
+  ],
+  "GAGridBarrelRA": [
+    "94 mm barrel with elongated lower stud slots RA",
+    "P139-57",
+    "#666b6c",
+    [
+      34.9,
+      148.0,
+      0.0
+    ],
+    "GA slotted cylinders"
+  ]
+}

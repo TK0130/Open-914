@@ -27,8 +27,8 @@ def barrels():
         nut=hexagon(17,end-12.4,10).cut(cyl(0,0,end-14,5.1,14))
         fix('Nut','M10 cylinder head nut','P090-30',along(nut),turned,520)
 
-def heads(bank_x=-20,half_pitch=62,rail=None):
-    studs=stud_grid(half_pitch)
+def heads(bank_x=-20,half_pitch=62,rail=None,pattern=stud_grid,mounts=head_mounts):
+    studs=pattern(half_pitch)
     # Working from the two-register face toward the rocker gasket plane.
     head=card(194,0,0,304,154,36,13)
     bosses=[card(204,0,-4,265,112,24,64),card(260,0,-9,272,119,32,48)]
@@ -73,7 +73,7 @@ def heads(bank_x=-20,half_pitch=62,rail=None):
             tools.append(tunnel(p,n,239,41,9.8))
     head=joined(head,[axle(-141,282,-9,8.5,10),axle(131,282,-9,8.5,10)])
     head=head.cut(tuple(tools+[axle(-144,282,-9,2.65,18),axle(126,282,-9,2.65,18)]))
-    head=head_mounts(seats_and_bores(head))
+    head=mounts(seats_and_bores(head))
     bank('Head','2.0 three-stud cylinder head','P089-46',head,alloy,V(0,395,0),'GA heads')
     gasket=card(308.1,0,-9,272,119,32,2.9).cut(card(308,0,-9,258,105,27,4))
     gasket=trim(gasket,[bore(x,307,-54,10.9,6) for x in (-102,-34,34,102)])

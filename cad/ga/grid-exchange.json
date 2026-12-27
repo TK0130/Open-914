@@ -1,0 +1,99 @@
+{
+  "GridCase-GAGridCaseL": {
+    "faces": 456,
+    "edges": [
+      1364,
+      1364
+    ],
+    "boundary_mm": 7.148531346362091e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.15175268473103642,
+    "centroid_delta_mm": 5.605992038911342e-08,
+    "volume_mm3": 3272140.8794863783,
+    "adaptive_delta_mm3": 0.0026773144491016865
+  },
+  "GridBarrels-GAGridBarrelLA": {
+    "faces": 667,
+    "edges": [
+      2020,
+      2020
+    ],
+    "boundary_mm": 2.3600357954568247e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.4862966308137402,
+    "centroid_delta_mm": 1.6783037428151534e-07,
+    "volume_mm3": 304018.58351897344,
+    "adaptive_delta_mm3": 0.000985259481240064
+  },
+  "GridBarrels-GAGridBarrelLF": {
+    "faces": 667,
+    "edges": [
+      2020,
+      2020
+    ],
+    "boundary_mm": 2.3600357954568247e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.48629663104657084,
+    "centroid_delta_mm": 1.6783010979423345e-07,
+    "volume_mm3": 304018.5835189732,
+    "adaptive_delta_mm3": 0.0009852599469013512
+  },
+  "GridBarrels-GAGridBarrelRA": {
+    "faces": 667,
+    "edges": [
+      2020,
+      2020
+    ],
+    "boundary_mm": 2.364993651001831e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.48629663145402446,
+    "centroid_delta_mm": 1.6783035872341298e-07,
+    "volume_mm3": 304018.58351897355,
+    "adaptive_delta_mm3": 0.0009852598886936903
+  },
+  "GridBarrels-GAGridBarrelRF": {
+    "faces": 667,
+    "edges": [
+      2020,
+      2020
+    ],
+    "boundary_mm": 2.364993651001831e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.4862966309883632,
+    "centroid_delta_mm": 1.6783029649103718e-07,
+    "volume_mm3": 304018.5835189736,
+    "adaptive_delta_mm3": 0.0009852599469013512
+  },
+  "GridHeads-GAGridHeadL": {
+    "faces": 670,
+    "edges": [
+      2080,
+      2080
+    ],
+    "boundary_mm": 8.486233565580459e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.4188941698521376,
+    "centroid_delta_mm": 3.946650335911591e-08,
+    "raw_adaptive_delta_mm3": 0.0035311682149767876,
+    "raw_adaptive_centroid_mm": 3.62697469813636e-08,
+    "method": "Gauss-Kronrod with knot spans",
+    "volume_mm3": 2469349.2540597185,
+    "adaptive_delta_mm3": 0.003309031017124653
+  },
+  "GridHeads-GAGridHeadR": {
+    "faces": 670,
+    "edges": [
+      2080,
+      2080
+    ],
+    "boundary_mm": 8.486233565580459e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.4188941651955247,
+    "centroid_delta_mm": 3.946369659096835e-08,
+    "raw_adaptive_delta_mm3": 0.0035311682149767876,
+    "raw_adaptive_centroid_mm": 3.62667751384522e-08,
+    "method": "Gauss-Kronrod with knot spans",
+    "volume_mm3": 2469349.25405972,
+    "adaptive_delta_mm3": 0.0033090305514633656
+  }
+}

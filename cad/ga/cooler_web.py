@@ -103,6 +103,9 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='headfix':
+        travel=json.loads((here/'grid-travel.json').read_text())
+        script+='const gridPull='+compact(travel)+';\n'
     if title=='portheads':
         script+='const tubePull='+compact(json.loads((here/'port-pull.json').read_text()))+';\n'
     if title=='boxcable':
@@ -225,6 +228,7 @@ if __name__=='__main__':
     publish('bankintake')
     publish('bankexhaust')
     publish('bankcylinders')
+    for k in ('gridcase','gridbarrels','gridheads','headfix'):publish(k)
     publish('portheads')
     publish('shaftbench')
     publish('pressedbox')

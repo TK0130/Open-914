@@ -733,13 +733,13 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4,'PortHeads':10,'ShaftBench':36}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4,'PortHeads':10,'ShaftBench':36,'GridCase':2,'GridBarrels':4,'GridHeads':2,'HeadFix':48}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
     assert len(detail)==count and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
     pairs=read(ga_folder/(tag+'-fit.json'))
-    assert (pairs or title in ('HingeTrace','DashSeal','BankHeads','BankIntake','BankCylinders','CycleCam','RimHeads','CupArms')) and max(pairs.values(),default=0)<.001
+    assert (pairs or title in ('HingeTrace','DashSeal','BankHeads','BankIntake','BankCylinders','CycleCam','RimHeads','CupArms','GridHeads','GridBarrels')) and max(pairs.values(),default=0)<.001
     # FreeCAD writes a single product directly, with no assembly wrapper.
     expected=[] if count==1 else [title.encode()]
     expected.extend((k+'  '+v[0]).encode() for k,v in detail.items())
@@ -759,7 +759,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable','PortHeads','ShaftBench'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable','PortHeads','ShaftBench','GridCase','GridBarrels','GridHeads','HeadFix'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -1031,6 +1031,52 @@ assert shaft_trial['two_px_range_mm'][0]>86 and shaft_trial['two_px_range_mm'][1
 assert len(shaft_trial['pairs_mm3'])==156 and len(shaft_trial['conflicts_mm3'])==16
 assert {k:v for k,v in shaft_trial['pairs_mm3'].items() if v>.001}==shaft_trial['conflicts_mm3']
 assert all(re.fullmatch(r'GABenchStud[AB][12][LR] GA(Nut|Washer)[1357][LR]',k) for k in shaft_trial['conflicts_mm3'])
+# Alternate head grid. Keep the static reference separate from the timed engine.
+grid_parts=set().union(*(read(ga_folder/(k+'.json')) for k in ('gridcase','gridbarrels','gridheads','headfix','shaftbench')))
+grid_parts.update(k for k in port_parts if 'Guide' in k)
+grid_parts.update(k for k in read(ga_folder/'bankrods.json') if k.startswith(('GAPathTube','GAPathSeal')))
+grid=read(ga_folder/'grid-fit.json')
+assert grid['parts']==len(grid_parts)==124 and grid['shift_mm']==9
+assert features(ga_folder/'GridFit.FCStd')=={k:'Part::Feature' for k in grid_parts}
+assert len(grid['pairs_mm3'])==152 and max(grid['pairs_mm3'].values())<.001
+assert len(grid['bearing'])==40
+for k,r in grid['bearing'].items():
+    ratio=r['bearing_mm2']/r['face_mm2']
+    assert (.999 if 'Nut' in k else .83 if 'Washer' in k else .62)<ratio<1.001
+clashes=[k for k,v in grid['valve_pairs_mm3'].items() if v>.001]
+assert len(clashes)==14 and all(re.fullmatch(r'GA(Spring|Retainer)[IE][AB][LR] GABenchShaft[AB][LR]',k) for k in clashes)
+limits=read(ga_folder/'grid-limits.json')
+assert -.009<limits['interval_mm']==limits['max_z_from_retainer_mm']-limits['min_z_from_washer_mm']<0
+cap_trace=read(ga_folder/'grid-cycle.json')
+assert set(cap_trace)==set(port_pull)
+for tag,row in cap_trace.items():
+    assert row['witness_at_360'] and 609<=row['overlap_samples']<=624
+    assert row['overlap_samples']==sum(hi-lo+1 for lo,hi in row['witness_spans_deg'])
+    assert any(lo<=360<=hi for lo,hi in row['witness_spans_deg'])
+grid_exchange=read(ga_folder/'grid-exchange.json')
+assert {'GridHeads-GAGridHead'+s for s in 'LR'}<=set(grid_exchange)
+for r in grid_exchange.values():
+    assert r['adaptive_delta_mm3']<.1 and r['centroid_delta_mm']<.001 and r['boundary_mm']<.001
+photo=read(ga_folder/'grid-photo.json')
+assert len(photo)==3 and all(len(r['centers_px'])==8 and r['offset_rms_px']<r['rectangular_rms_px'] for r in photo.values())
+gauge=read(ga_folder/'grid-gauge.json')
+service_grid=read(ga_folder/'grid-service.json')
+assert len(service_grid['bench'])==16 and len(service_grid['old'])==4
+travel_grid=read(ga_folder/'grid-travel.json')
+assert set(gauge)==set(service_grid['pull'])==set(travel_grid)==set(port_pull)
+assert (root/'viewer/headfix.js').read_text().splitlines()[2]=='const gridPull='+json.dumps(travel_grid,separators=(',',':'))+';'
+for tag,row in travel_grid.items():
+    assert gauge[tag]['casting_mm']>.139 and gauge[tag]['studs_mm']>.34
+    assert abs(row['axis_distance_mm']-15.51-row['outer_bound_mm'])<1e-6
+    assert abs(row['axis_distance_mm']-14.1-row['metal_bound_mm'])<1e-6
+    sample=row['poses_mm3']
+    assert all(sample[k]==v=={} for k,v in service_grid['pull'][tag]['positions_mm3'].items())
+    assert set(map(str,[*range(0,70,5),75,269]))<=set(sample)
+    if tag.startswith('E'):
+        assert row['metal_bound_mm']<0 and service_grid['pull'][tag]['gauge_mm3']>83
+        assert all(any(k.startswith('GAPath'+stem+tag) for k in sample['25']) for stem in ('Tube','SealOuter'))
+    else:
+        assert row['outer_bound_mm']>1.1 and not any(sample.values())
 breather=read(ga_folder/'breather-check.json')
 revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))
 assert len(revised)==192 and not set(breather['replaced']).intersection(revised)

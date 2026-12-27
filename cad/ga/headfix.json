@@ -1,0 +1,530 @@
+{
+  "GAGridStud1R": [
+    "Lower 221.5 mm head stud 1 R",
+    "P079-47",
+    "#444b50",
+    [
+      -13.709999999999999,
+      60.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud1L": [
+    "Lower 221.5 mm head stud 1 L",
+    "P079-47",
+    "#444b50",
+    [
+      13.709999999999999,
+      -60.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher1R": [
+    "A10.5 flat washer 1 R",
+    "P090-22",
+    "#c3caca",
+    [
+      -13.709999999999999,
+      157.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher1L": [
+    "A10.5 flat washer 1 L",
+    "P090-22",
+    "#c3caca",
+    [
+      13.709999999999999,
+      -157.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut1R": [
+    "M10 cylinder head nut, 15 mm AF 1 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -13.709999999999999,
+      195.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut1L": [
+    "M10 cylinder head nut, 15 mm AF 1 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      13.709999999999999,
+      -195.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud2R": [
+    "Upper 172.5 mm head stud 2 R",
+    "P079-36",
+    "#444b50",
+    [
+      -13.229999999999999,
+      60.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud2L": [
+    "Upper 172.5 mm head stud 2 L",
+    "P079-36",
+    "#444b50",
+    [
+      13.229999999999999,
+      -60.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher2R": [
+    "A10.5 flat washer 2 R",
+    "P090-22",
+    "#c3caca",
+    [
+      -13.229999999999999,
+      157.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher2L": [
+    "A10.5 flat washer 2 L",
+    "P090-22",
+    "#c3caca",
+    [
+      13.229999999999999,
+      -157.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut2R": [
+    "M10 cylinder head nut, 15 mm AF 2 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -13.229999999999999,
+      195.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut2L": [
+    "M10 cylinder head nut, 15 mm AF 2 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      13.229999999999999,
+      -195.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud3R": [
+    "Lower 221.5 mm head stud 3 R",
+    "P079-47",
+    "#444b50",
+    [
+      -1.71,
+      60.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud3L": [
+    "Lower 221.5 mm head stud 3 L",
+    "P079-47",
+    "#444b50",
+    [
+      1.71,
+      -60.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher3R": [
+    "A10.5 flat washer 3 R",
+    "P090-22",
+    "#c3caca",
+    [
+      -1.71,
+      157.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher3L": [
+    "A10.5 flat washer 3 L",
+    "P090-22",
+    "#c3caca",
+    [
+      1.71,
+      -157.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut3R": [
+    "M10 cylinder head nut, 15 mm AF 3 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -1.71,
+      195.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut3L": [
+    "M10 cylinder head nut, 15 mm AF 3 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      1.71,
+      -195.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud4R": [
+    "Upper 172.5 mm head stud 4 R",
+    "P079-36",
+    "#444b50",
+    [
+      -1.71,
+      60.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud4L": [
+    "Upper 172.5 mm head stud 4 L",
+    "P079-36",
+    "#444b50",
+    [
+      1.71,
+      -60.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher4R": [
+    "A10.5 flat washer 4 R",
+    "P090-22",
+    "#c3caca",
+    [
+      -1.71,
+      157.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher4L": [
+    "A10.5 flat washer 4 L",
+    "P090-22",
+    "#c3caca",
+    [
+      1.71,
+      -157.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut4R": [
+    "M10 cylinder head nut, 15 mm AF 4 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -1.71,
+      195.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut4L": [
+    "M10 cylinder head nut, 15 mm AF 4 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      1.71,
+      -195.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud5R": [
+    "Lower 221.5 mm head stud 5 R",
+    "P079-47",
+    "#444b50",
+    [
+      1.71,
+      60.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud5L": [
+    "Lower 221.5 mm head stud 5 L",
+    "P079-47",
+    "#444b50",
+    [
+      -1.71,
+      -60.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher5R": [
+    "A10.5 flat washer 5 R",
+    "P090-22",
+    "#c3caca",
+    [
+      1.71,
+      157.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher5L": [
+    "A10.5 flat washer 5 L",
+    "P090-22",
+    "#c3caca",
+    [
+      -1.71,
+      -157.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut5R": [
+    "M10 cylinder head nut, 15 mm AF 5 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      1.71,
+      195.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut5L": [
+    "M10 cylinder head nut, 15 mm AF 5 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -1.71,
+      -195.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud6R": [
+    "Upper 172.5 mm head stud 6 R",
+    "P079-36",
+    "#444b50",
+    [
+      1.71,
+      60.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud6L": [
+    "Upper 172.5 mm head stud 6 L",
+    "P079-36",
+    "#444b50",
+    [
+      -1.71,
+      -60.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher6R": [
+    "A10.5 flat washer 6 R",
+    "P090-22",
+    "#c3caca",
+    [
+      1.71,
+      157.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher6L": [
+    "A10.5 flat washer 6 L",
+    "P090-22",
+    "#c3caca",
+    [
+      -1.71,
+      -157.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut6R": [
+    "M10 cylinder head nut, 15 mm AF 6 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      1.71,
+      195.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut6L": [
+    "M10 cylinder head nut, 15 mm AF 6 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -1.71,
+      -195.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud7R": [
+    "Lower 221.5 mm head stud 7 R",
+    "P079-47",
+    "#444b50",
+    [
+      13.709999999999999,
+      60.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud7L": [
+    "Lower 221.5 mm head stud 7 L",
+    "P079-47",
+    "#444b50",
+    [
+      -13.709999999999999,
+      -60.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher7R": [
+    "A10.5 flat washer 7 R",
+    "P090-22",
+    "#c3caca",
+    [
+      13.709999999999999,
+      157.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher7L": [
+    "A10.5 flat washer 7 L",
+    "P090-22",
+    "#c3caca",
+    [
+      -13.709999999999999,
+      -157.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut7R": [
+    "M10 cylinder head nut, 15 mm AF 7 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      13.709999999999999,
+      195.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut7L": [
+    "M10 cylinder head nut, 15 mm AF 7 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -13.709999999999999,
+      -195.0,
+      -9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud8R": [
+    "Upper 172.5 mm head stud 8 R",
+    "P079-36",
+    "#444b50",
+    [
+      13.229999999999999,
+      60.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridStud8L": [
+    "Upper 172.5 mm head stud 8 L",
+    "P079-36",
+    "#444b50",
+    [
+      -13.229999999999999,
+      -60.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher8R": [
+    "A10.5 flat washer 8 R",
+    "P090-22",
+    "#c3caca",
+    [
+      13.229999999999999,
+      157.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridWasher8L": [
+    "A10.5 flat washer 8 L",
+    "P090-22",
+    "#c3caca",
+    [
+      -13.229999999999999,
+      -157.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut8R": [
+    "M10 cylinder head nut, 15 mm AF 8 R",
+    "P090-30",
+    "#a2a9aa",
+    [
+      13.229999999999999,
+      195.0,
+      9.36
+    ],
+    "GA head hardware"
+  ],
+  "GAGridNut8L": [
+    "M10 cylinder head nut, 15 mm AF 8 L",
+    "P090-30",
+    "#a2a9aa",
+    [
+      -13.229999999999999,
+      -195.0,
+      9.36
+    ],
+    "GA head hardware"
+  ]
+}

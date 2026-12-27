@@ -6,7 +6,7 @@ from pressure import pressure_pad
 from filtration import filter_pad
 from sump import sump_pad
 
-def crankcase(breather=None,bank_x=-20,half_pitch=62):
+def crankcase(breather=None,bank_x=-20,half_pitch=62,pattern=stud_grid):
     # Keep the original study reproducible. An alternate pad supplies
     # the cast features and aperture together, before splitting the case.
     if breather is None:
@@ -43,7 +43,7 @@ def crankcase(breather=None,bank_x=-20,half_pitch=62):
             axle(-173,0,0,31,11),axle(-174,0,cam_z,26,18)]
     for s in (-1,1):
         drills.extend([bore(x,72 if s==1 else -122,0,50.13,50) for x in (bank_x*s-half_pitch,bank_x*s+half_pitch)])
-        drills.extend([bore(x+bank_x*s,81 if s==1 else -116,z,6.07,35) for x,z in stud_grid(half_pitch)])
+        drills.extend([bore(x+bank_x*s,81 if s==1 else -116,z,6.07,35) for x,z in pattern(half_pitch)])
     for x in (-119,0,121):
         for z in [-63,63]:
             drills.append(bore(x,-113,z,5.25,226))

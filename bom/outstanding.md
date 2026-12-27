@@ -2,14 +2,14 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,508 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,504 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,218 open rows, 1,775 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,213 open rows, 1,770 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 289 | 381 |
+| [1 · Engine](#group-1) | 285 | 376 |
 | [2 · Fuel, exhaust & heat](#group-2) | 43 | 69 |
 | [3 · Clutch & transaxle](#group-3) | 163 | 188 |
 | [4 · Front axle & steering](#group-4) | 79 | 81 |
@@ -81,7 +81,6 @@ Engine
 | 021 105 609 | 2 | 112-00 · Crankshaft bearing · 4 Outer $ 50 MM Undersize 0,75 MM · [P085-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85)<br>198-00 · Crankshaft bearing · 4 · [P141-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 | 039 198 075 A | 2 | 112-05 · Cylinder with piston · [P087-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87)<br>198-00 · Cylinder with piston · $ 94 MM with Ring And Bolt Comprising: · [P140-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
 | 021 198 175 A | 2 | 112-05 · Piston ring · Piston rings Comprising: Piston ring Oil scraper ring Oil scraper ring · [P087-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87)<br>198-00 · Piston ring · $ 93 MM Comprising: · [P140-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 101 341 A | 2 | 113-00 · Sealing ring · 100 X 109 Crankcase Cylinder · [P089-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89)<br>198-00 · Sealing ring · 100 X 109 for Crankcase And Cylinder · [P137-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 311 906 041 A | 2 | 113-00 · Temperature sensor · [P090-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90)<br>117-10 · Temperature sensor · for Cylinder head M EC0 000 001&gt;&gt; M GC0 000 001&gt;&gt; M GA0 006 766&gt;&gt; M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;GA0 016 000 M &gt;&gt; W0 250 000 · [P123-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) |
 | N 020 902 1 | 2 | 114-00 · Tie-wrap · 6,5 X 210 · [P097-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=97)<br>901-05 · Tie-wrap · [P389-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
 | N 020 902 A | 2 | 114-00 · Tie-wrap · 6,5 X 210 · [P097-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=97)<br>901-05 · Tie-wrap · [P389-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
@@ -157,8 +156,6 @@ Engine
 | 021 105 719 A | 1 | 112-00 · Bearing shell · Bearing shell Undersize 0,75 MM · [P085-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85) |
 | 039 105 719 | 1 | 112-00 · Conrod bearing shell · Undersize 0,75 MM · [P085-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85) |
 | 022 198 075 A | 1 | 112-05 · Cylinder with piston · [P087-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87) |
-| 021 101 343 A | 1 | 113-00 · Sealing ring · 93 X 104 Cylinder Cylinder head · [P089-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
-| 039 101 343 B | 1 | 113-00 · Sealing ring · 94 X 105 Cylinder Cylinder head · [P089-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
 | 022 107 111 A | 1 | 113-00 · Cylinder head · [P089-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
 | 022 101 351 C | 1 | 113-00 · Cylinder head · [P089-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
 | PCG 101 351 CX | 1 | 113-00 · Cylinder head · [P089-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
@@ -318,7 +315,6 @@ Engine
 | N 025 658 B | 1 | 198-00 · Ball · [P136-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=136) |
 | 900 152 005 00 | 1 | 198-00 · Circlip · 16 · [P136-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=136) |
 | 900 152 017 00 | 1 | 198-00 · Circlip · 28 · [P136-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=136) |
-| 021 101 343 | 1 | 198-00 · Sealing ring · 90 X 99 for Cylinder And Cylinder head · [P137-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 021 109 349 | 1 | 198-00 · Sealing ring · $ 23,5 MM for Protective tube Valve pushrod Red · [P137-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 021 115 315 | 1 | 198-00 · Gasket · for Connection piece Oil inlet · [P138-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=138) |
 | 021 127 311 A | 1 | 198-00 · Gasket · for Intermediate flange · [P138-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=138) |

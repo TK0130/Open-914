@@ -1,0 +1,114 @@
+{
+  "LF": {
+    "contactMm2": {
+      "baseCase": 1436.44015,
+      "baseBarrel": 1477.33395,
+      "headBarrel": 1498.91669,
+      "headCasting": 1594.20119
+    },
+    "axis": [
+      1470.75,
+      216.0
+    ],
+    "bottom": 110.0,
+    "deck": 203.1,
+    "caseSeat": 110.0,
+    "headSeat": 203.2,
+    "barrelDelta": 0.14,
+    "headDelta": 0.74,
+    "initial": {
+      "baseIntoBarrel": 206.826752,
+      "headIntoCasting": 956.520715
+    },
+    "trial": {
+      "baseCase": 0,
+      "baseBarrel": 0,
+      "headBarrel": 0,
+      "headCasting": 0
+    }
+  },
+  "RF": {
+    "contactMm2": {
+      "baseCase": 1436.44015,
+      "baseBarrel": 1477.33395,
+      "headBarrel": 1498.91669,
+      "headCasting": 1594.20119
+    },
+    "axis": [
+      1520.75,
+      216.0
+    ],
+    "bottom": 110.0,
+    "deck": 203.1,
+    "caseSeat": 110.0,
+    "headSeat": 203.2,
+    "barrelDelta": 0.14,
+    "headDelta": 0.74,
+    "initial": {
+      "baseIntoBarrel": 206.826752,
+      "headIntoCasting": 956.520715
+    },
+    "trial": {
+      "baseCase": 0,
+      "baseBarrel": 0,
+      "headBarrel": 0,
+      "headCasting": 0
+    }
+  },
+  "LA": {
+    "contactMm2": {
+      "baseCase": 1436.44015,
+      "baseBarrel": 1477.33395,
+      "headBarrel": 1498.91669,
+      "headCasting": 1594.20119
+    },
+    "axis": [
+      1595.25,
+      216.0
+    ],
+    "bottom": 110.0,
+    "deck": 203.1,
+    "caseSeat": 110.0,
+    "headSeat": 203.2,
+    "barrelDelta": 0.14,
+    "headDelta": 0.74,
+    "initial": {
+      "baseIntoBarrel": 206.826752,
+      "headIntoCasting": 956.520715
+    },
+    "trial": {
+      "baseCase": 0,
+      "baseBarrel": 0,
+      "headBarrel": 0,
+      "headCasting": 0
+    }
+  },
+  "RA": {
+    "contactMm2": {
+      "baseCase": 1436.44015,
+      "baseBarrel": 1477.33395,
+      "headBarrel": 1498.91669,
+      "headCasting": 1594.20119
+    },
+    "axis": [
+      1645.25,
+      216.0
+    ],
+    "bottom": 110.0,
+    "deck": 203.1,
+    "caseSeat": 110.0,
+    "headSeat": 203.2,
+    "barrelDelta": 0.14,
+    "headDelta": 0.74,
+    "initial": {
+      "baseIntoBarrel": 206.826752,
+      "headIntoCasting": 956.520715
+    },
+    "trial": {
+      "baseCase": 0,
+      "baseBarrel": 0,
+      "headBarrel": 0,
+      "headCasting": 0
+    }
+  }
+}

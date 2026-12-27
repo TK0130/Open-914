@@ -459,9 +459,22 @@ def repair_stud(r):
     assert bool(m[2])==(tap>=12) and l-a-b>(tap-end)/2+.24
     return dict(tap=stud_end(tap,a),nutEnd=stud_end(end,b),length=l,threadLengthsEstimated=True)
 
+# Catalog shorthand is retained alongside measured service-part diameters.
+cylinder_sizes={
+    '021101341A':(100,109,100,109,.14),
+    '021101343':(90,99,90.4,99.6,.7),
+    '021101343A':(93,104,93.4,104.6,.7),
+    '039101343B':(94,105,94.4,104.6,.7)}
+def cylinder_seal(r):
+    a,b,di,od,h=cylinder_sizes[compact(r)]
+    assert r['detail'].startswith('%d X %d '%(a,b)) and r['name']=='Sealing ring'
+    return dict(bore=di,outside=od,height=h,catalog=[a,b],
+                location='base' if compact(r)=='021101341A' else 'head')
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('RepairStuds',' '.join(repair_studs),repair_stud),
+            **family('CylinderRings',' '.join(cylinder_sizes),cylinder_seal),
             **family('EngineStuds',' '.join(ordinary_studs),ordinary_stud),
             **family('GeneratorBearings','021903221 021903221A',alternator_bearing),
             **family('CarrierBearings','99905902700 99905902702',taper),

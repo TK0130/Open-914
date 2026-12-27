@@ -2,6 +2,19 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Cylinder sealing rings
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petcylinderrings) · [STEP](CylinderRings.step) · [FreeCAD](CylinderRings.FCStd) · [Dimensions and exchange checks](CylinderRings.json)
+
+Loose service rings by actual reference dimensions. The GA study has no base space and only 0.10 mm at the head. Verify engine-specific sealing practice and deck height.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 021 101 341 A | Cylinder base seal 100 x 109 x 0.14 | [P089-05](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=89) · [P137-18](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=137) |
+| 021 101 343 A | Cylinder head seal 93.4 x 104.6 x 0.7 | [P089-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=89) |
+| 039 101 343 B | Cylinder head seal 94.4 x 104.6 x 0.7 | [P089-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=89) |
+| 021 101 343 | Cylinder head seal 90.4 x 99.6 x 0.7 | [P137-24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=137) |
+
 ## Engine studs
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petenginestuds) · [STEP](EngineStuds.step) · [FreeCAD](EngineStuds.FCStd) · [Dimensions and exchange checks](EngineStuds.json)

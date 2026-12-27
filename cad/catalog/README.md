@@ -10,6 +10,25 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Cylinder sealing rings
+
+[Four rings in 3D](https://tk0130.github.io/Open-914/#petcylinderrings) · [STEP, FreeCAD and five PET positions](index.md#cylinder-sealing-rings) · [All four GA seats](cylinder-check.json)
+
+![Section through the right front GA cylinder and trial rings](cylinder-section.svg)
+
+[US PET illustration 113-00](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=88) shows the base and head positions separately. The printed numbers and sizes are preserved in the [dimension file](CylinderRings.json). The CAD uses finer published service dimensions when available. These are free envelopes. Lamination, surface treatment, compression, prior machining and which sealing method is appropriate to an individual engine remain open.
+
+| Porsche number | PET ID × OD | Service ID × OD × thickness | Reference |
+| --- | --- | --- | --- |
+| 021 101 341 A | 100 × 109 | 100 × 109 × 0.14 | [Heritage](https://www.heritagepartscentre.com/uk/021101341a-cylinder-base-gasket-type4-all.html) and [Mecatechnic](https://www.mecatechnic.com/en-GB/p/under-cylinder-shim-thickness-014-mm-1700-2000-engines-1-item_C133651) |
+| 021 101 343 | 90 × 99 | 90.4 × 99.6 × 0.70 | [Elring 187.330](https://www.kmotorshop.com/en/article-detail/view/69820/gasket-cylinder-head-187-330-elring-021101343-021-101-343-10074900), kit reference only |
+| 021 101 343 A | 93 × 104 | 93.4 × 104.6 × 0.70 | [Porsche Poitiers](https://www.boutiqueporschepoitiers.fr/produit/021101343a-anneau-joint-porsche/) and [VW Classic Parts nominal dimensions](https://www.volkswagen-classic-parts.com/catalog/de_de/part/021101343A?ct=2&epis=039&f=industriemotor&g=industriemotor) |
+| 039 101 343 B | 94 × 105 | 94.4 × 104.6 × 0.70 | [Elring listing](https://www.fcpeuro.com/products/porsche-engine-cylinder-head-gasket-elring-039101343b) and [nominal replacement](https://www.coolairvw.co.uk/product/039101343b-type4-cylinder-head-gasket/) |
+
+**GA stack conflict.** The [solid check](cylinder_check.py) finds the same result at each bore of [GridCase](../ga/GridCase.step), [GridBarrels](../ga/GridBarrels.step) and [PortJoints](../ga/PortJoints.step). The barrel flange and case meet at 110 from center. The barrel deck reaches 203.10 and the head seat is at 203.20. Inserting both free rings at those coordinates overlaps the barrel by 206.83 mm³ at the base and the head by 956.52 mm³ per cylinder.
+
+For the [section drawing](cylinder_section.py), the barrel moves out 0.14 and the head moves out 0.74 **in the fixture only**. This clears the four local interfaces with 1,436.44 mm² of base contact on the case and 1,498.92 mm² of head ring contact on the barrel. The latter is about 94% of the head ring face after the two barrel chamfers. These areas describe flat contact in CAD. They do not predict sealing. Verify the original gasket stack, deck and compressed thickness before moving any installed geometry or evaluating valve travel with this stack.
+
 ### Engine studs and oversize repairs
 
 [Standard ends](https://tk0130.github.io/Open-914/#petenginestuds) · [Stepped repairs](https://tk0130.github.io/Open-914/#petrepairstuds) · [14 standard numbers](index.md#engine-studs) · [14 repair numbers](index.md#oversize-repair-studs)
@@ -302,6 +321,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

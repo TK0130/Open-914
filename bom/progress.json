@@ -6553,5 +6553,30 @@
     "state": "Study",
     "path": "cad/catalog/RepairStuds.step",
     "note": "PETN0144781. M8 to M6 stud, 21 overall, ends 9 and 10 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P089-05": {
+    "state": "Study",
+    "path": "cad/catalog/CylinderRings.step",
+    "note": "PET021101341A. Cylinder base seal 100 x 109 x 0.14. Dimensions in mm. Loose part only. Loose service rings by actual reference dimensions. The GA study has no base space and only 0.10 mm at the head. Verify engine-specific sealing practice and deck height. See cad/catalog/README.md."
+  },
+  "P137-18": {
+    "state": "Study",
+    "path": "cad/catalog/CylinderRings.step",
+    "note": "PET021101341A. Cylinder base seal 100 x 109 x 0.14. Dimensions in mm. Loose part only. Loose service rings by actual reference dimensions. The GA study has no base space and only 0.10 mm at the head. Verify engine-specific sealing practice and deck height. See cad/catalog/README.md."
+  },
+  "P089-13": {
+    "state": "Study",
+    "path": "cad/catalog/CylinderRings.step",
+    "note": "PET021101343A. Cylinder head seal 93.4 x 104.6 x 0.7. Dimensions in mm. Loose part only. Loose service rings by actual reference dimensions. The GA study has no base space and only 0.10 mm at the head. Verify engine-specific sealing practice and deck height. See cad/catalog/README.md."
+  },
+  "P089-29": {
+    "state": "Study",
+    "path": "cad/catalog/CylinderRings.step",
+    "note": "PET039101343B. Cylinder head seal 94.4 x 104.6 x 0.7. Dimensions in mm. Loose part only. Loose service rings by actual reference dimensions. The GA study has no base space and only 0.10 mm at the head. Verify engine-specific sealing practice and deck height. See cad/catalog/README.md."
+  },
+  "P137-24": {
+    "state": "Study",
+    "path": "cad/catalog/CylinderRings.step",
+    "note": "PET021101343. Cylinder head seal 90.4 x 99.6 x 0.7. Dimensions in mm. Loose part only. Loose service rings by actual reference dimensions. The GA study has no base space and only 0.10 mm at the head. Verify engine-specific sealing practice and deck height. See cad/catalog/README.md."
   }
 }

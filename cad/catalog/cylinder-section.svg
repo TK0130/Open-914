@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 752">
+<rect width="1160" height="752" fill="#f4f7f6"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#173942">
+<text x="40" y="44" font-size="17" font-weight="600" fill="#173942">OPEN–914     /     GA 2.0     /     RIGHT FRONT CYLINDER     /     Z = 216 mm</text>
+<text x="40" y="92" font-size="36" font-weight="700" fill="#173942">Where the free rings meet the castings</text>
+<text x="40" y="127" font-size="19" font-weight="400" fill="#173942">Solid sections from the trial stack. The dashed lines mark the original barrel foot and head seat.</text>
+<text x="40" y="182" font-size="24" font-weight="650" fill="#173942">01   Base ring   /   021 101 341 A</text>
+<rect x="40" y="215" width="516" height="390" fill="#fff" stroke="#b5c7cb"/>
+<path d="M124.36 421.47 L124.36 605.00 L556.00 605.00 L556.00 421.47 L124.36 421.47 Z" fill="#86b2af" fill-rule="evenodd" stroke="#193e47" stroke-width="1"/>
+<text x="261.1428571428569" y="524.7058823529426" font-size="17" font-weight="650" fill="#123741">Case</text>
+<path d="M40.00 215.00 L40.00 605.00 L113.71 605.00 L113.71 389.35 L556.00 389.35 L556.00 215.00 L40.00 215.00 Z" fill="#365764" fill-rule="evenodd" stroke="#193e47" stroke-width="1"/>
+<text x="261.1428571428569" y="295.29411764706066" font-size="17" font-weight="650" fill="#ffffff">Barrel</text>
+<path d="M113.71 421.47 L482.29 421.47 L482.29 389.35 L113.71 389.35 L113.71 421.47 Z" fill="#e2a13e" fill-rule="evenodd" stroke="#193e47" stroke-width="1"/>
+<path d="M40 421.47058823529505h516" stroke="#bd4335" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="40" y="638" font-size="20" font-weight="650" fill="#173942">0.14 mm ring   ·   0.00 mm available</text>
+<text x="40" y="670" font-size="17" font-weight="400" fill="#173942">Trial barrel shift +0.14 mm outboard</text>
+<text x="604" y="182" font-size="24" font-weight="650" fill="#173942">02   Head ring   /   039 101 343 B</text>
+<rect x="604" y="215" width="516" height="390" fill="#fff" stroke="#b5c7cb"/>
+<path d="M1073.79 350.54 L1073.79 605.00 L1120.00 605.00 L1120.00 215.00 L604.00 215.00 L604.00 350.54 L1073.79 350.54 Z" fill="#86b2af" fill-rule="evenodd" stroke="#193e47" stroke-width="1"/>
+<text x="808.0895522388063" y="278.93442622950795" font-size="17" font-weight="650" fill="#123741">Head</text>
+<path d="M638.66 478.41 L638.66 605.00 L1062.24 605.00 L1062.24 491.20 L1031.43 440.05 L661.76 440.05 L638.66 478.41 Z" fill="#365764" fill-rule="evenodd" stroke="#193e47" stroke-width="1"/>
+<text x="808.0895522388063" y="525.7213114754095" font-size="17" font-weight="650" fill="#ffffff">Barrel</text>
+<path d="M654.06 440.05 L1046.84 440.05 L1046.84 350.54 L654.06 350.54 L654.06 440.05 Z" fill="#e2a13e" fill-rule="evenodd" stroke="#193e47" stroke-width="1"/>
+<path d="M604 445.16393442623007h516" stroke="#bd4335" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="604" y="638" font-size="20" font-weight="650" fill="#173942">0.70 mm ring   ·   0.10 mm initially available</text>
+<text x="604" y="670" font-size="17" font-weight="400" fill="#173942">Trial head shift +0.74 mm including the base ring</text>
+<text x="40" y="723" font-size="16" font-weight="400" fill="#173942">Outboard is up. Axial scale enlarged independently in each view. Ring compression and service configuration remain unknown.</text>
+</g></svg>

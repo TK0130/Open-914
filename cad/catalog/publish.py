@@ -6,6 +6,7 @@ sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
 
 titles={
+    'CylinderRings':('Cylinder sealing rings','Loose service rings by actual reference dimensions. The GA study has no base space and only 0.10 mm at the head. Verify engine-specific sealing practice and deck height.'),
     'EngineStuds':('Engine studs','Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud.'),
     'RepairStuds':('Oversize repair studs','The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates.'),
     'GeneratorBearings':('Generator ball bearings','Explode the sealed 6201 and 6203 studies to inspect the retainers, stepped seals and balls. This is a component illustration. Confirm alternator and bearing markings.'),

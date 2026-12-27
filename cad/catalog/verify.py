@@ -262,7 +262,7 @@ for o,blob in zip(meta,data):
     elif o['tray']=='ShaftSeals':
         extent=[d['outside']]*2+[d['height']]
         assert d['dust']==(k=='PET021105247A') and d['outside']-d['bore']==20
-    elif o['tray'] in ('SealRings','Washers','WideWashers','EndFloat','CarrierRings'):
+    elif o['tray'] in ('SealRings','Washers','WideWashers', 'EndFloat','CarrierRings','CylinderRings'):
         extent=[d['outside']]*2+[d['height']]
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['height']/4)
     else:raise ValueError(o['tray'])
@@ -272,6 +272,19 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+stack=read(here/'cylinder-check.json')
+assert set(stack)=={'RF','RA','LF','LA'}
+base=expected['PET021101341A']['dimensions']
+upper=expected['PET039101343B']['dimensions']
+for code,g in stack.items():
+    assert g['caseSeat']==g['bottom']==110 and isclose(g['headSeat']-g['deck'],.10)
+    assert g['barrelDelta']==base['height'] and isclose(g['headDelta'],base['height']+upper['height']-.1)
+    assert all(v==0 for v in g['trial'].values())
+    for key,r1,r2 in [('baseCase',50.13,54.5),('baseBarrel',50,54.5),
+                      ('headBarrel',47.3,52.1),('headCasting',47.2,52.3)]:
+        assert isclose(g['contactMm2'][key],pi*(r2*r2-r1*r1),abs_tol=.00001)
+    for key,face,h in [('baseIntoBarrel','baseBarrel',.14),('headIntoCasting','headCasting',.6)]:
+        assert isclose(g['initial'][key],g['contactMm2'][face]*h,abs_tol=.00001)
 stud_pairs=read(here/'stud-pairs.json')
 assert set(stud_pairs)=={'PETN0145452','PETN0143979'}
 for k,checks in stud_pairs.items():

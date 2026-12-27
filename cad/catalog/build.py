@@ -577,6 +577,9 @@ def shape(item):
         name=('Washer' if title in ('WideWashers','Washers') else 'Seal')+f' {bore:g} x {d:g} x {h:g}'
         color=steel if title in ('WideWashers','Washers') or d>90 else '#bd8864'
         if title=='WideWashers':name='Wide washer'+name[6:]
+        if title=='CylinderRings':
+            name=f"Cylinder {spec['location']} seal {bore:g} x {d:g} x {h:g}"
+            color='#aab2b7'
         if title=='CarrierRings':
             name=f'Differential adjusting ring {h:.2f} mm, trial OD {d:g}'
             color=steel

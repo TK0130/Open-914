@@ -1,5 +1,7 @@
 # 1974 US 914-4 · modeling register
 
+[Review outstanding part numbers and their source pages](outstanding.md) · [Browse the new CAD studies](../cad/catalog/index.md)
+
 Open [BOM.html](../BOM.html) from a local checkout to search numbers, model codes, plates and CAD status. Expand a row to see notes and its catalog page. This file is generated. See [the workflow](../docs/method.md) for edits.
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.

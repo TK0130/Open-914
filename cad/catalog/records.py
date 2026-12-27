@@ -592,6 +592,16 @@ def piston_set(r):
     return dict(contents=list(ring_lines[93]),count=4,standPitch=103,
                 levels=[12,7,0],pieces=[ring_spec(93,i) for i in range(3)])
 
+pin_calls={
+    '111101123':('for Crankshaft bearing',dict(diameter=4.98,length=8,lead=.3)),
+    '90001202800':('10 M 6 X 50',dict(diameter=10,length=50,crown=10,limits=[10.006,10.015])),
+    '90019700200':('4 X 28',dict(diameter=4.4,length=28,hole=4,stock=.8,slot=1.4,lead=.65,end=3.8)),
+    '90012101720':('B 5 X 0,75 X 10',dict(diameter=5,length=10,stock=.75,head=7.5,rise=1,root=.4))}
+def locating_pin(r):
+    call,spec=pin_calls[compact(r)]
+    assert r['detail']==call and r['name'] in ('Straight pin','Tensioning sleeve','Tubular rivet')
+    return spec
+
 # Type 4. Housing and reground journal sizes are distinct dimensions.
 main_numbers=[
     ('021105501B','021105531E','021105561A','021105591'),
@@ -644,6 +654,7 @@ def register():
             **family('ClevisForks','99916600102',spring_pin),
             **family('ClevisForks','90016600202 90016600201',fork),
             **family('MainJournals',' '.join(n for seq in main_numbers[1:] for n in seq),main_bush),
+            **family('LocatingPins',' '.join(pin_calls),locating_pin),
             **family('MainSets',' '.join(main_kits),main_pack),
             **family('RodShells',' '.join(rod_numbers),rod_bush),
             **family('CompressionRings',' '.join(n for seq in ring_lines.values() for n in seq[:2]),piston_ring),

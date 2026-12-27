@@ -7198,5 +7198,25 @@
     "state": "Study",
     "path": "cad/catalog/RodShells.step",
     "note": "PET039105719. Rod shell 2.0 / 49.25 journal. Dimensions in mm. Loose part only. Seven individual halves for different rods and reground journals. The GA big end as modeled is 1.20 mm larger in diameter than the 52.8 reference. See cad/catalog/README.md."
+  },
+  "P181-37": {
+    "state": "Study",
+    "path": "cad/catalog/LocatingPins.step",
+    "note": "PET90001202800. Intermediate plate dowel 10 m6 x 50. Dimensions in mm. Loose part only. Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation. See cad/catalog/README.md."
+  },
+  "P283-40": {
+    "state": "Study",
+    "path": "cad/catalog/LocatingPins.step",
+    "note": "PET90012101720. Pedal stop tubular rivet B 5 x 0.75 x 10. Dimensions in mm. Loose part only. Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation. See cad/catalog/README.md."
+  },
+  "P079-33": {
+    "state": "Study",
+    "path": "cad/catalog/LocatingPins.step",
+    "note": "PET111101123. Crank bearing dowel 4.98 x 8. Dimensions in mm. Loose part only. Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation. See cad/catalog/README.md."
+  },
+  "P190-47": {
+    "state": "Study",
+    "path": "cad/catalog/LocatingPins.step",
+    "note": "PET90019700200. Spring sleeve 4 x 28 / free diameter trial. Dimensions in mm. Loose part only. Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation. See cad/catalog/README.md."
   }
 }

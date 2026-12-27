@@ -75,6 +75,24 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='LocatingPins':
+        D=d['diameter']
+        L=d['length']
+        c=r['checks']
+        assert D in c['diameters']
+        if 'slot' in d:
+            assert isclose(c['gap'],d['slot']) and c['radialClosure']==.2
+            assert c['diameters']==[2.8,4.4] and d['slot']>pi*(D-d['hole'])
+            extent=[D/2+sqrt((D/2)**2-(d['slot']/2)**2),D,L]
+        elif 'crown' in d:
+            assert c['land']==L
+            extent=[D,D,L+2*(d['crown']-sqrt(d['crown']**2-D**2/4))]
+        elif 'head' in d:
+            assert c['diameters']==[3.5,5,7.5] and c['underhead']==10
+            extent=[d['head']]*2+[L+d['rise']]
+        else:
+            extent=[D,D,L]
+            assert isclose(r['volume'],pi*(D**2*L/4-D*d['lead']**2+2*d['lead']**3/3))
     elif o['tray']=='MainSets':
         chk=r['stepCheck']
         assert chk['splitOverlap']==0 and chk['shells']==5
@@ -344,6 +362,10 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+loc=read(here/'locating-check.json')
+assert loc['plate']['landOverhang']==12.7 and loc['plate']['thickness']==37.3
+assert min(abs(d-10) for d in loc['plate']['axialDiameters'])>1
+assert len(loc['bearing'])==5 and all(q==dict(original=[4.8],kit=[4]) for q in loc['bearing'].values())
 plain=read(here/'plain-check.json')
 assert plain['originalThrust']==20 and set(plain['rods'])=={'RF','RA','LF','LA'}
 assert all(r==dict(eye=54,oldShell=53.94,target=52.8,bush=24.08,pin=24,excess=1.2) for r in plain['rods'].values())

@@ -645,6 +645,9 @@ def shape(item):
     if title in ('MainJournals','RodShells'):
         from carrier import plain
         return plain.shell(spec)
+    if title=='LocatingPins':
+        from locating import pin
+        return pin(spec)
     if title=='CompressionRings':
         from carrier import ring_parts
         return ring_parts.compression(spec)
@@ -757,6 +760,9 @@ def build(title,items):
             from carrier import plain
             result[key]['checks']=plain.check_shell(b,result[key]['dimensions'])
             if title=='MainJournals':result[key]['difference']=plain.compare_shell(a,b)
+        if title=='LocatingPins':
+            from locating import measure
+            result[key]['checks']=measure(b,result[key]['dimensions'])
         if title=='CompressionRings':
             from carrier import ring_parts
             result[key]['measuredGap']=ring_parts.check_compression(b,result[key]['dimensions'])

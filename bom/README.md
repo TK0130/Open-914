@@ -6,21 +6,21 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,089 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,435 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,085 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,431 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [0 · Tools & labels](0.jsonl) | 0 | 2 | 9 | 12 | 23 | **23** | 125 |
-| [1 · Engine](1.jsonl) | 99 | 114 | 40 | 509 | 762 | **358** | 1046 |
+| [1 · Engine](1.jsonl) | 99 | 114 | 40 | 509 | 762 | **357** | 1046 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | **79** | 287 |
-| [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **205** | 367 |
+| [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **203** | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **94** | 114 |
 | [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **11** | 17 |
 | [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **147** | 137 |
-| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **125** | 209 |
+| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **124** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **558** | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **489** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2089** | **3105** |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2085** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -70,6 +70,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P079-18 | N 014 591 1 | [PETN0145911. M8 to M6 stud, 34 overall, ends 12 and 18 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md.](../cad/catalog/RepairStuds.step) | Study |
 | P079-25 | 900 076 010 0B | [PET9000760100B. Hex nut M6 x 1, AF 10, height 5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
 | P079-31 | 113 101 111 | [PET113101111. Dowel 8 x 25. Dimensions in mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md.](../cad/catalog/Pins.step) | Study |
+| P079-33 | 111 101 123 | [PET111101123. Crank bearing dowel 4.98 x 8. Dimensions in mm. Loose part only. Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation. See cad/catalog/README.md.](../cad/catalog/LocatingPins.step) | Study |
 | P079-36 | 025 101 147 A | [GAStud2R / GAStud2L / GAStud4R / GAStud4L / GAStud6R / GAStud6L / GAStud8R / GAStud8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. cad/ga/HeadFix.step GAGridStud2R, GAGridStud2L, GAGridStud4R, GAGridStud4L, GAGridStud6R, GAGridStud6L, GAGridStud8R, GAGridStud8L. Stud, washer and nut trial. Check seat heights and exhaust tube clearance.](../cad/ga/GA20.step) | Study |
 | P079-41 | N 021 570 1 | [PETN0215701. M14 to M10 stud, 173 overall, ends 20 and 32 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md.](../cad/catalog/RepairStuds.step) | Study |
 | P079-47 | 021 101 147 A | [GAStud1R / GAStud1L / GAStud3R / GAStud3L / GAStud5R / GAStud5L / GAStud7R / GAStud7L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. cad/ga/HeadFix.step GAGridStud1R, GAGridStud1L, GAGridStud3R, GAGridStud3L, GAGridStud5R, GAGridStud5L, GAGridStud7R, GAGridStud7L. Stud, washer and nut trial. Check seat heights and exhaust tube clearance.](../cad/ga/GA20.step) | Study |
@@ -596,6 +597,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P181-02 | 999 113 183 40 | [DriveSealL / DriveSealR. Radial shaft seal 45 x 68 x 10 L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P181-32 | N 012 432 1 | [PETN0124321. E clip for 2.3 groove, throat 1.94, thickness 0.6. Dimensions in mm. Loose part only. Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware. See cad/catalog/README.md.](../cad/catalog/Retainers.step) | Study |
 | P181-36 | 911 301 221 00 | [GearPlate. Intermediate bearing carrier. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P181-37 | 900 012 028 00 | [PET90001202800. Intermediate plate dowel 10 m6 x 50. Dimensions in mm. Loose part only. Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation. See cad/catalog/README.md.](../cad/catalog/LocatingPins.step) | Study |
 | P181-49 | 900 025 007 03 | [PET90002500703. Washer 8.4 x 16 x 1.6. Dimensions in mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P182-08 | 914 301 311 01 | [DiffCover. Ribbed differential side cover. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P182-18 | 999 090 101 02 | [DiffFastener1 / DiffFastener2 / DiffFastener3 / DiffFastener4 / DiffFastener5 / DiffFastener6 / DiffFastener7 / DiffFastener8 / DiffFastener9 / DiffFastener10. Side cover stud and nut 1. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
@@ -620,6 +622,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P185-27 | 900 910 022 02 | [HangFrontLockL / HangBackLockL / HangFrontLockR / HangBackLockR. Front Flange lock nut. Image reference study. Verify original dimensions and installation.](../cad/ga/Transmission.step) | Study |
 | P187-19 | 016 311 103 | [InputEnd. Transmission input spline and pilot end. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P189-54 | 900 309 004 00 | [PET90030900400. Slotted spring pin 3 x 18, free OD 3.4. Dimensions in mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md.](../cad/catalog/Pins.step) | Study |
+| P190-47 | 900 197 002 00 | [PET90019700200. Spring sleeve 4 x 28 / free diameter trial. Dimensions in mm. Loose part only. Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation. See cad/catalog/README.md.](../cad/catalog/LocatingPins.step) | Study |
 | P194-17 | 900 309 003 00 | [PET90030900300. Slotted spring pin 5 x 24, free OD 5.5. Dimensions in mm. Loose part only. The 6 x 28 pedal pin is coiled. Spring pins are free, before compression. Nominal hole and free diameter differ. Check the pin type before ordering. See cad/catalog/README.md.](../cad/catalog/Pins.step) | Study |
 | P194-26 | N 012 241 1 | [PETN0122411. Wave washer M8, 8.4 x 15, free H 2.25. Dimensions in mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md.](../cad/catalog/WaveRings.step) | Study |
 | P194-28 | 900 075 083 02 | [PET90007508302. Hex bolt M8 x 1.25, 25 long, AF 13. Dimensions in mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
@@ -944,6 +947,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P283-20 | 900 166 002 02 | [PET90016600202. Clutch cable fork G 6 x 24 M6. Dimensions in mm. Loose part only. Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate. See cad/catalog/README.md.](../cad/catalog/ClevisForks.step) | Study |
 | P283-22 | 900 166 002 01 | [PET90016600201. Clutch cable fork G 6 x 24 M6. Dimensions in mm. Loose part only. Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate. See cad/catalog/README.md.](../cad/catalog/ClevisForks.step) | Study |
 | P283-24 | 999 166 001 02 | [PET99916600102. Clutch fork pin and spring 6 x 24. Dimensions in mm. Loose part only. Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate. See cad/catalog/README.md.](../cad/catalog/ClevisForks.step) | Study |
+| P283-40 | 900 121 017 20 | [PET90012101720. Pedal stop tubular rivet B 5 x 0.75 x 10. Dimensions in mm. Loose part only. Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation. See cad/catalog/README.md.](../cad/catalog/LocatingPins.step) | Study |
 | P283-44 | 900 025 007 03 | [PET90002500703. Washer 8.4 x 16 x 1.6. Dimensions in mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P283-46 | 900 076 025 02 | [PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
 | P283-48 | 900 076 064 02 | [PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |

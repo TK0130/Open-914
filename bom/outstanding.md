@@ -2,20 +2,20 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,435 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,431 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,089 open rows, 1,653 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,085 open rows, 1,649 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 231 | 293 |
+| [1 · Engine](#group-1) | 230 | 292 |
 | [2 · Fuel, exhaust & heat](#group-2) | 38 | 49 |
-| [3 · Clutch & transaxle](#group-3) | 157 | 179 |
+| [3 · Clutch & transaxle](#group-3) | 155 | 177 |
 | [4 · Front axle & steering](#group-4) | 78 | 80 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
 | [6 · Wheels & brakes](#group-6) | 96 | 109 |
-| [7 · Controls & pedals](#group-7) | 82 | 98 |
+| [7 · Controls & pedals](#group-7) | 81 | 97 |
 | [8 · Body, trim & ventilation](#group-8) | 375 | 433 |
 | [9 · Electrical & accessories](#group-9) | 350 | 380 |
 
@@ -98,7 +98,6 @@ Engine
 | 021 101 107 | 1 | 111-05 · Vibration damper · [P079-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
 | 021 101 109 | 1 | 111-05 · Cap · [P079-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
 | 021 101 109 A | 1 | 111-05 · Stopper · Timing mark sender · [P079-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
-| 111 101 123 | 1 | 111-05 · Straight pin · for Crankshaft bearing · [P079-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
 | 021 101 149 A | 1 | 111-05 · Oil tube · with Heat shield M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;GA0 016 000 · [P079-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
 | 113 101 157 C | 1 | 111-05 · Lid · for Camshaft · [P080-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80) |
 | 021 101 187 | 1 | 111-05 · Hexagon-head bolt · M 8 X 113 · [P080-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80) |
@@ -375,7 +374,6 @@ Clutch & transaxle
 | 901 303 017 01 | 1 | 302-00 · Cam follower · [P181-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181) |
 | 901 303 017 02 | 1 | 302-00 · Cam follower · [P181-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181) |
 | 914 613 541 02 | 1 | 302-00 · Back-up light switch · [P181-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181) |
-| 900 012 028 00 | 1 | 302-00 · Straight pin · 10 M 6 X 50 · [P181-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181) |
 | 999 052 016 00 | 1 | 302-00 · Four-point bearing · [P181-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181) |
 | 999 052 016 0A | 1 | 302-00 · Four-point bearing · [P181-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181) |
 | 999 053 025 00 | 1 | 302-00 · Angular-contact bearing · Two-row · [P181-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181) |
@@ -443,7 +441,6 @@ Clutch & transaxle
 | 911 302 226 02 | 1 | 303-05 · Shifting gear · for 1st gear And Reverse gear · [P190-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=190) |
 | 901 302 271 01 | 1 | 303-05 · Elastic bolt · [P190-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=190) |
 | 914 318 331 10 | 1 | 303-05 · Shaft · [P190-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=190) |
-| 900 197 002 00 | 1 | 303-05 · Tensioning sleeve · 4 X 28 · [P190-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=190) |
 | 914 303 103 00 | 1 | 304-05 · Gear shift rod · 2. - 3rd gear · [P194-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=194) |
 | 914 303 141 02 | 1 | 304-05 · Gear shift rod · 1st gear And Reverse gear · [P194-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=194) |
 | 901 303 103 01 | 1 | 304-05 · Gear shift rod · 4. - 5th gear · [P194-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=194) |
@@ -782,7 +779,6 @@ Controls & pedals
 | N 021 193 1 | 1 | 702-00 · Hexagon nut · M 7 · [P283-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 901 551 065 20 | 1 | 702-00 · Stop · for Accelerator pedal · [P283-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 901 551 671 20 | 1 | 702-00 · Hexagon-head bolt · [P283-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
-| 900 121 017 20 | 1 | 702-00 · Tubular rivet · B 5 X 0,75 X 10 · [P283-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 999 706 005 80 | 1 | 702-00 · Suspension strap · [P283-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 
 ## Group 8

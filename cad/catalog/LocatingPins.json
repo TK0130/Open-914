@@ -1,0 +1,156 @@
+{
+  "PET90001202800": {
+    "number": "900 012 028 00",
+    "group": "LocatingPins",
+    "dimensions": {
+      "diameter": 10,
+      "length": 50,
+      "crown": 10,
+      "limits": [
+        10.006,
+        10.015
+      ]
+    },
+    "rows": [
+      "P181-37"
+    ],
+    "name": "Intermediate plate dowel 10 m6 x 50",
+    "color": "#b4bec2",
+    "volume": 4034.7324522466397,
+    "lo": [
+      0.0,
+      -10.0,
+      -26.33974596215561
+    ],
+    "hi": [
+      10.0,
+      0.0,
+      26.33974596215561
+    ],
+    "checks": {
+      "diameters": [
+        10.0
+      ],
+      "land": 50.0
+    },
+    "exchange": [
+      1.1459633242338896e-10,
+      4.14314051144892e-14
+    ]
+  },
+  "PET90012101720": {
+    "number": "900 121 017 20",
+    "group": "LocatingPins",
+    "dimensions": {
+      "diameter": 5,
+      "length": 10,
+      "stock": 0.75,
+      "head": 7.5,
+      "rise": 1,
+      "root": 0.4
+    },
+    "rows": [
+      "P283-40"
+    ],
+    "name": "Pedal stop tubular rivet B 5 x 0.75 x 10",
+    "color": "#bca678",
+    "volume": 131.87614411323912,
+    "lo": [
+      16.0,
+      -7.5,
+      -5.500000050000001
+    ],
+    "hi": [
+      23.5,
+      0.0,
+      5.50000005
+    ],
+    "checks": {
+      "diameters": [
+        3.5,
+        5.0,
+        7.5
+      ],
+      "underhead": 10.0
+    },
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET111101123": {
+    "number": "111 101 123",
+    "group": "LocatingPins",
+    "dimensions": {
+      "diameter": 4.98,
+      "length": 8,
+      "lead": 0.3
+    },
+    "rows": [
+      "P079-33"
+    ],
+    "name": "Crank bearing dowel 4.98 x 8",
+    "color": "#b4bec2",
+    "volume": 154.47399573260233,
+    "lo": [
+      0.0,
+      -20.980000000000004,
+      -4.0
+    ],
+    "hi": [
+      4.98,
+      -16.0,
+      4.0
+    ],
+    "checks": {
+      "diameters": [
+        4.98
+      ]
+    },
+    "exchange": [
+      1.1084466677857563e-12,
+      2.4258817681306622e-14
+    ]
+  },
+  "PET90019700200": {
+    "number": "900 197 002 00",
+    "group": "LocatingPins",
+    "dimensions": {
+      "diameter": 4.4,
+      "length": 28,
+      "hole": 4,
+      "stock": 0.8,
+      "slot": 1.4,
+      "lead": 0.65,
+      "end": 3.8
+    },
+    "rows": [
+      "P190-47"
+    ],
+    "name": "Spring sleeve 4 x 28 / free diameter trial",
+    "color": "#677782",
+    "volume": 218.78034285112585,
+    "lo": [
+      10.98,
+      -20.4,
+      -14.000000000000002
+    ],
+    "hi": [
+      15.265665361461421,
+      -16.0,
+      14.000000000000004
+    ],
+    "checks": {
+      "diameters": [
+        2.8,
+        4.4
+      ],
+      "gap": 1.3999999999999986,
+      "radialClosure": 0.2
+    },
+    "exchange": [
+      1.972466634470038e-10,
+      5.741013822388694e-13
+    ]
+  }
+}

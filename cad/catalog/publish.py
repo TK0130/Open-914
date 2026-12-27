@@ -24,6 +24,7 @@ titles={
     'PanelScrews':('Panel tapping screws','B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use.'),
     'SocketHeads':('Socket head screws','Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter.'),
     'EndFloat':('Flywheel shims','Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies.'),
+    'LocatingPins':('Dowels, sleeve and rivet','Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation.'),
     'MainSets':('Main bearing sets','Four alternatives for a standard case. Explode to separate the center shells. Bearing sizes refer to nominal crank journals. Widths and drillings need verification.'),
     'MainJournals':('Undersize main bearings','Repair bearings for three crankshaft grinds. The No. 2 position uses two identical halves. The four kits also include a standard-size comparison.'),
     'RodShells':('Connecting rod shells','Seven individual halves for different rods and reground journals. The GA big end as modeled is 1.20 mm larger in diameter than the 52.8 reference.'),

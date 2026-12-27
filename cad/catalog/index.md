@@ -331,6 +331,19 @@ Six separate thickness options. The 58.6 bore intersects the 60 journal at the t
 | 021 105 289 | End float shim 58.6 x 75.4 x 0.38 | [P083-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 | 021 105 291 | End float shim 58.6 x 75.4 x 0.24 | [P083-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 
+## Dowels, sleeve and rivet
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petlocatingpins) · [STEP](LocatingPins.step) · [FreeCAD](LocatingPins.FCStd) · [Dimensions and exchange checks](LocatingPins.json)
+
+Separate crank bearing and gearbox dowels, a free-state slotted pin trial and an unset pedal stop rivet. Confirm both pin ends and sleeve construction before installation.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 012 028 00 | Intermediate plate dowel 10 m6 x 50 | [P181-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=181) |
+| 900 121 017 20 | Pedal stop tubular rivet B 5 x 0.75 x 10 | [P283-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=283) |
+| 111 101 123 | Crank bearing dowel 4.98 x 8 | [P079-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=79) |
+| 900 197 002 00 | Spring sleeve 4 x 28 / free diameter trial | [P190-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=190) |
+
 ## Main bearing sets
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petmainsets) · [STEP](MainSets.step) · [FreeCAD](MainSets.FCStd) · [Dimensions and exchange checks](MainSets.json)

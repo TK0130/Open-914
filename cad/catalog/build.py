@@ -492,10 +492,56 @@ def cotter_shape(s):
     assert abs(q.Volume/((path.Length+4*r/3)*pi*r*r/2)-1)<1.e-6
     return q,f'Split cotter {d:g} x {l}, closed width {D:g}',steel
 
+def formed_shape(s):
+    if s['form']=='B':
+        return spring_shape(**{k:s[k] for k in ('nominal','bore','outside','thickness','height','waves')})
+    # Cylindrical bend with constant normal thickness and circular projected edges.
+    a,b,t,h=(s[k] for k in ('bore','outside','thickness','height'))
+    sag=h-t
+    radius=((b/2)**2+sag*sag)/(2*sag)
+    z0=sag-radius
+    sheet=cyl(0,-b,z0,radius+t,2*b,Y).cut(cyl(0,-b-1,z0,radius,2*b+2,Y))
+    # Short arcs at the trimmed bend improve STEP integral agreement.
+    def disk(d):
+        arc=Part.makeCylinder(d/2,h+2,-Z,Z,45)
+        for angle in (45,90,180):
+            other=arc.copy()
+            other.rotate(v(),Z,angle)
+            arc=arc.fuse(other)
+        return arc
+    q=disk(b).cut(disk(a)).common(sheet)
+    q.check(True)
+    return q,'Curved spring washer A{nominal}, {bore:g} x {outside:g}, free H {height:g}'.format(**s),steel
+
+def check_formed(q,s):
+    bb=q.optimalBoundingBox(False)
+    origin=v(bb.Center.x,bb.Center.y,bb.ZMin)
+    R=s['outside']/2
+    r=s['bore']/2
+    t=s['thickness']
+    sag=s['height']-t
+    curvature=(R*R+sag*sag)/(2*sag)
+    assert abs(bb.ZLength-s['height'])<1.e-5
+    for i in range(24):
+        a=(i+.3)*pi/12
+        for u in (.16,.84):
+            rad=r+u*(R-r)
+            x,y=rad*cos(a),rad*sin(a)
+            if s['form']=='A':
+                low,high=[sag-curvature+sqrt(c*c-x*x) for c in (curvature,curvature+t)]
+            else:
+                low=sag*(1-cos(a*s['waves']))/2
+                high=low+t
+            p=origin+v(x,y,0)
+            assert q.isInside(p+Z*(low+.005),1.e-6,False) and not q.isInside(p+Z*(low-.005),1.e-6,False)
+            assert q.isInside(p+Z*(high-.005),1.e-6,False) and not q.isInside(p+Z*(high+.005),1.e-6,False)
+    return 48
+
 def shape(item):
     spec=item['dimensions']
     title=item['group']
     if title in ('SplitRings','WaveRings'):return spring_shape(**spec)
+    if title=='FormedWashers':return formed_shape(spec)
     if title=='SignalLamps':return lamp_shape(spec)
     if title=='RoadLamps':return road_shape(spec)
     if title=='Cotters':return cotter_shape(spec)
@@ -587,6 +633,8 @@ def build(title,items):
         if title=='HexNuts':
             spec=result[key]['dimensions']
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
+        if title=='FormedWashers':
+            result[key]['sections']=check_formed(b,result[key]['dimensions'])
         if title=='MachineScrews':
             result[key]['profileSamples']=check_machine(b,result[key]['dimensions'])
         if title=='SignalLamps':check_lamp(b,result[key]['dimensions'])

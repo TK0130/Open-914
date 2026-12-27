@@ -2,22 +2,22 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,570 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,563 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,308 open rows, 1,865 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,300 open rows, 1,857 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 319 | 413 |
+| [1 · Engine](#group-1) | 318 | 411 |
 | [2 · Fuel, exhaust & heat](#group-2) | 43 | 69 |
 | [3 · Clutch & transaxle](#group-3) | 180 | 222 |
-| [4 · Front axle & steering](#group-4) | 81 | 83 |
+| [4 · Front axle & steering](#group-4) | 79 | 81 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
-| [6 · Wheels & brakes](#group-6) | 97 | 110 |
+| [6 · Wheels & brakes](#group-6) | 96 | 109 |
 | [7 · Controls & pedals](#group-7) | 86 | 104 |
-| [8 · Body, trim & ventilation](#group-8) | 381 | 444 |
-| [9 · Electrical & accessories](#group-9) | 355 | 388 |
+| [8 · Body, trim & ventilation](#group-8) | 379 | 442 |
+| [9 · Electrical & accessories](#group-9) | 354 | 387 |
 
 ## Group 0
 
@@ -88,7 +88,6 @@ Engine
 | N 020 902 A | 2 | 114-00 · Tie-wrap · 6,5 X 210 · [P097-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=97)<br>901-05 · Tie-wrap · [P389-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
 | N 020 343 1 | 2 | 114-05 · Hose · [P100-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=100)<br>116-05 · Hose · 18 X 2,5 Pot Bleeder Air cleaner · [P117-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=117) |
 | 022 129 260 | 2 | 114-05 · Clip · [P100-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=100)<br>117-10 · Clip · [P123-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) |
-| N 012 229 3 | 2 | 114-10 · Spring washer · A 8 · [P102-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=102)<br>116-05 · Spring washer · A 8 · [P115-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=115) |
 | N 020 022 3 | 2 | 115-10 · Stopper · A 8 X 1 · [P111-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=111)<br>116-05 · Stopper · A 8 X 1 · [P115-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=115) |
 | 111 129 635 | 2 | 116-05 · Hexagon-head bolt · [P116-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116)<br>202-15 · Hexagon-head bolt · M 6 · [P168-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=168) |
 | 022 129 967 T | 2 | 116-05 · Elbow · [P116-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116)<br>117-10 · Elbow · [P121-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121) |
@@ -650,7 +649,6 @@ Front axle & steering
 | 999 059 098 00 | 1 | 402-00 · Taper roller bearing · [P227-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | 901 341 623 00 | 1 | 402-00 · Spacer ring · [P227-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | 477 405 641 | 1 | 402-00 · Radial sealing ring · [P227-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
-| N 012 241 8 | 1 | 402-00 · Spring washer · [P227-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | 421 839 455 | 1 | 402-00 · Gasket · [P228-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=228) |
 | 901 347 056 02 | 1 | 403-00 · Bellow support · [P230-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
 | 911 347 056 00 | 1 | 403-00 · Bellow support · Together with with Wheels 195/65 HR 15 · [P230-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
@@ -671,7 +669,6 @@ Front axle & steering
 | 914 347 099 00 | 1 | 403-10 · Slip ring · [P238-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=238) |
 | 900 269 006 07 | 1 | 403-10 · Countersunk-head screw · [P238-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=238) |
 | 914 347 809 00 | 1 | 403-10 · Steering wheel · Foam part · [P238-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=238) |
-| N 012 239 1 | 1 | 403-10 · Spring washer · [P238-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=238) |
 | 901 347 823 01 | 1 | 403-10 · Rubber cap · [P238-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=238) |
 | 914 613 805 12 | 1 | 403-10 · Horn button · -VW- · [P238-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=238) |
 | 900 027 005 01 | 1 | 403-10 · Lock ring · A 8 · [P238-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=238) |
@@ -755,7 +752,6 @@ Wheels & brakes
 | 311 615 277 | 1 | 602-00 · Sealing ring · [P255-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=255) |
 | 911 352 950 06 | 1 | 602-00 · Brake pad repair set · without asbestos without Installation parts F 47229 19033&gt;&gt; · [P256-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=256) |
 | 914 352 801 00 | 1 | 603-00 · Protective plate · [P258-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
-| 900 028 014 01 | 1 | 603-00 · Lock ring · B 12 · [P258-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 914 352 423 00 | 1 | 603-00 · Fixed calliper · without Brake pad · [P258-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 914 352 424 00 | 1 | 603-00 · Fixed calliper · without Brake pad · [P258-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 901 352 937 10 | 1 | 603-00 · Protection cap · [P258-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
@@ -1052,7 +1048,6 @@ Body, trim & ventilation
 | 914 559 219 10 | 1 | 803-10 · Bearing bracket · [P321-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321) |
 | 914 512 219 10 | 1 | 803-10 · Clip · [P321-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321) |
 | 914 512 215 10 | 1 | 803-10 · Joint · [P322-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=322) |
-| 900 028 004 01 | 1 | 803-10 · Spring washer · A8 · [P322-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=322) |
 | 914 512 227 10 | 1 | 803-10 · Rotary slide · [P322-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=322) |
 | 914 512 228 10 | 1 | 803-10 · Rotary slide · [P322-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=322) |
 | 914 501 569 10 | 1 | 803-10 · Bearing · [P322-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=322) |
@@ -1209,7 +1204,6 @@ Body, trim & ventilation
 | 914 552 558 10 | 1 | 809-05 · Slotted nut · [P361-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 914 552 905 10 | 1 | 809-05 · Glove compartment lock · with 2 Main key W/o stipulated lock number · [P361-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 914 552 906 10 | 1 | 809-05 · Glove compartment lock · with 2 Main key State lock number · [P361-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
-| 900 028 006 01 | 1 | 809-05 · Washer · B 3 · [P361-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 914 552 253 10 | 1 | 809-05 · Spacer · [P361-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 914 552 515 00 | 1 | 809-05 · Tension spring · [P361-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 914 552 055 10 | 1 | 809-05 · Restraining strap · [P362-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=362) |
@@ -1380,7 +1374,6 @@ Electrical & accessories
 | 914 618 013 10 | 1 | 901-05 · Retaining bracket · for Control unit · [P389-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
 | 914 618 119 10 | 1 | 901-05 · Retaining bracket · [P389-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
 | 914 618 114 10 | 1 | 901-05 · Oval-head screw · [P389-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
-| 900 028 030 01 | 1 | 901-05 · Spring washer · A 7 · [P389-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
 | 900 014 054 02 | 1 | 901-05 · Pan-head screw · M 5 X 6 · [P389-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
 | 900 138 030 02 | 1 | 901-05 · Tapping screw · BZ 3,9 X 6,5 · [P389-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
 | 900 151 001 02 | 1 | 901-05 · Washer · A 4,3 · [P389-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |

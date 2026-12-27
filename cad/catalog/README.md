@@ -88,6 +88,20 @@ The [heater control](https://files.porsche.com/f/332100/837641e74f/kat570-usa-91
 
 **Headlamp fit is unresolved.** The 8 groove calls for a 9–12 shaft, 1.05 groove width and 1.8 minimum end land. Both modeled carriers and both cranks in [lighting.FCStd](../lighting.FCStd) have straight 7.90 pins inside 8.00 sleeve bores. They extend only 1.50 and 1.00 beyond the sleeves, leaving deficits of 1.35 and 1.85 even before washer 914 750 191 10. Check an original pin, sleeve, washer and clip as a set before changing diameters or interpreting the PET 8 as a shaft size. No installed geometry changed.
 
+### Curved and wave washers
+
+[Inspect the seven numbers](https://tk0130.github.io/Open-914/#petformedwashers) · [FreeCAD, STEP and PET positions](index.md#curved-and-wave-washers) · [Steering wheel trial](column-washer.json)
+
+![Free steering washer and two smaller spring forms](formed-review.png)
+
+**The B18 washer does not fit the current upper shaft model.** The [P238 illustration and list](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=238) place N 012 239 1 next to the M18 × 1.5 nut. [Sierra Madre](https://sierramadrecollection.com/products/porsche-steering-wheel-nut-lock-washer-356-911-912-914-50-89-n-012-239-1) gives 19 × 33 for the 914 replacement. Use that diameter in preference to the generic 34. The 1.6 stock is a DIN assumption.
+
+The [column check](column_washer.py) measures 2.00 between the current hub and nut faces. At a trial height of 2.00 the wave clears the two faces but overlaps the shaft by 8.71 mm³. Even a flat 1.60 washer pushed all the way up against the nut encounters a 19.56 shaft diameter at its bottom face. That leaves 0.28 radial interference and 4.30 mm³ of overlap. Check the original shoulder profile, wheel seat, nut height and washer before changing the [column model](../axle/column.py). The horn pad is clear in all four centered trials. No spring rate, preload or installed position is inferred.
+
+* Type A uses the [Böllhoff 137 A dimensions](https://eshop.boellhoff.de/out/media/pdf/DIN_137_A_Edelstahl_A2___en.pdf#page=1). PET specifies A7 for 900 028 030 01 and A8 for 900 028 004 01 and [N 012 229 3](https://pecas.vw.com.br/produto/arruela-vw-n0122293/7760). See also [VW N-5](https://www.thesamba.com/vw/archives/manuals/type3_parts_book/Type_3_Parts_Book_Group_N_Standard_Parts.pdf#page=6) for earlier A8 and B18 numbers. The A7 and A8 models are bent about one axis with constant normal thickness and cylindrical projected edges.
+* Type B uses the [WASI tables on pages 50–51](https://www.wasi.de/fileadmin/wasi/pdf/Kataloge/Kataloge/WASI_NORM-Katalog_2105_DE.pdf#page=51). [Porsche Originale 02](https://files.porsche.com/f/332100/c67fd34016/originale-02-ww.pdf#page=36) confirms 900 028 006 01 as B3. [The front axle diagram](https://d911api.datadial.net/diagrams/d/49426/0/) confirms B8 × 15 for N 012 241 8. [The earlier Porsche listing](https://www.restoration-design.com/pdf/PET%20catalogues/PORSCHE%20356B%20%20356C%201960-1965.pdf#page=188) corroborates B12 for 900 028 014 01. The three-wave profile follows the same assumption as the wave washer tray. The model uses the midpoint of each published height interval. Reimport tests sample both faces at 48 positions per washer.
+* 900 028 003 01 is A6 on page 317 and B6 on page 369. N 012 028 1 has no size at P223-50 and conflicting [A10](https://www.porsche.at/media/Kwc_Basic_DownloadTag_Component/4740-45397-124824-downloadTag/default/8594ee1e/1778489647/kat014-d-944-91-katalog.pdf#page=198) and [B10](https://www.porsche.at/media/Kwc_Basic_DownloadTag_Component/4740-45397-124822-downloadTag/default/199e77cf/1777464496/kat005-d-944-85-katalog.pdf#page=131) references. Both remain open.
+
 ### Wide washers
 
 [Inspect six numbers](https://tk0130.github.io/Open-914/#petwidewashers) · [PET rows and CAD](index.md#wide-washers) · [Eight centered trials](washer-check.json)
@@ -225,6 +239,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

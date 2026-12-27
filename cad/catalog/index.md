@@ -2,6 +2,22 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Curved and wave washers
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petformedwashers) · [STEP](FormedWashers.step) · [FreeCAD](FormedWashers.FCStd) · [Dimensions and exchange checks](FormedWashers.json)
+
+Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| N 012 239 1 | Wave washer M18, 19 x 33, free H 4.9 | [P238-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=238) |
+| 900 028 014 01 | Wave washer M12, 13 x 24, free H 3.75 | [P258-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=258) |
+| 900 028 004 01 | Curved spring washer A8, 8.4 x 15, free H 2.55 | [P322-12](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=322) |
+| N 012 229 3 | Curved spring washer A8, 8.4 x 15, free H 2.55 | [P102-26](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=102) · [P115-42](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=115) |
+| N 012 241 8 | Wave washer M8, 8.4 x 15, free H 2.25 | [P227-63](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=227) |
+| 900 028 030 01 | Curved spring washer A7, 7.4 x 12, free H 1.8 | [P389-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=389) |
+| 900 028 006 01 | Wave washer M3, 3.2 x 8, free H 1.2 | [P361-54](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=361) |
+
 ## Wide washers
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petwidewashers) · [STEP](WideWashers.step) · [FreeCAD](WideWashers.FCStd) · [Dimensions and exchange checks](WideWashers.json)

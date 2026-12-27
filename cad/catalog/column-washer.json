@@ -1,0 +1,59 @@
+{
+  "gap": 2.0,
+  "axis": [
+    0.9084904526785743,
+    0.0,
+    0.4179056082321452
+  ],
+  "seat": [
+    297.45562625625075,
+    -378.0,
+    593.7895880778757
+  ],
+  "thickness": 1.6,
+  "bore": 19,
+  "outside": 33,
+  "trials": {
+    "free": {
+      "height": 4.9,
+      "overlap": {
+        "Handwheel": 188.557457,
+        "WheelNut": 135.734722,
+        "MainShaft": 18.732738,
+        "HornPad": 0
+      }
+    },
+    "minimum": {
+      "height": 3.3,
+      "overlap": {
+        "Handwheel": 74.727361,
+        "WheelNut": 55.580178,
+        "MainShaft": 12.912636,
+        "HornPad": 0
+      }
+    },
+    "gap": {
+      "height": 2.0,
+      "overlap": {
+        "Handwheel": 0,
+        "WheelNut": 0,
+        "MainShaft": 8.708491,
+        "HornPad": 0
+      }
+    },
+    "flat": {
+      "height": 1.6,
+      "overlap": {
+        "Handwheel": 0,
+        "WheelNut": 0,
+        "MainShaft": 8.366478,
+        "HornPad": 0
+      }
+    }
+  },
+  "flatAtNut": {
+    "shaftDiameter": 19.56,
+    "overlap": 4.296084,
+    "radialConflict": 0.28
+  }
+}

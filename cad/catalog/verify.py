@@ -71,6 +71,29 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='FormedWashers':
+        h,t,a,b=d['height'],d['thickness'],d['bore']/2,d['outside']/2
+        extent=[2*b,2*b,h]
+        assert isclose(h,(d['low']+d['high'])/2) and r['sections']==48
+        if d['form']=='A':
+            # Integrate the vertical separation of the cylindrical skins
+            # on two projected disks, subtracting the central aperture.
+            from math import sin,cos
+            c=(b*b+(h-t)**2)/(2*(h-t))
+            def disk_volume(rad):
+                delta=pi/512
+                total=0
+                for i in range(256):
+                    angle=(i+.5)*delta
+                    x2=(rad*sin(angle))**2
+                    total+=(rad*cos(angle))**2*(sqrt((c+t)**2-x2)-sqrt(c*c-x2))
+                return total*4*delta
+            volume=disk_volume(b)-disk_volume(a)
+            assert d['waves']==0
+        else:
+            assert d['form']=='B' and d['waves']==3
+            volume=pi*(b*b-a*a)*t
+        assert isclose(volume,r['volume'],rel_tol=.00002)
     elif o['tray']=='RoadLamps':
         zones=o['lampFaces']
         assert len(zones)==4 and sum(zones)==o['faces'] and min(zones)>0
@@ -202,6 +225,16 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+column=read(here/'column-washer.json')
+steering=expected['PETN0122391']['dimensions']
+assert column['gap']==2 and column['thickness']==steering['thickness']
+for name,t in column['trials'].items():
+    contact=t['overlap']
+    assert contact['HornPad']==0 and contact['MainShaft']>0
+    for k in ('Handwheel','WheelNut'):assert (contact[k]>0)==(t['height']>column['gap'])
+limit=column['flatAtNut']
+assert limit['overlap']>0 and isclose((limit['shaftDiameter']-steering['bore'])/2,limit['radialConflict'])
+assert limit['radialConflict']==.28
 washers=read(here/'washer-check.json')
 assert {'PET'+k for k in washers}=={k for k,t in expected.items() if t['group']=='WideWashers'}
 assert sum(map(len,washers.values()))==8

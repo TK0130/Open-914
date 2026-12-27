@@ -6,21 +6,21 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,308 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,570 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,300 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,563 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [0 · Tools & labels](0.jsonl) | 0 | 2 | 9 | 12 | 23 | **23** | 125 |
-| [1 · Engine](1.jsonl) | 99 | 114 | 40 | 509 | 762 | **477** | 1046 |
+| [1 · Engine](1.jsonl) | 99 | 114 | 40 | 509 | 762 | **475** | 1046 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | **106** | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **248** | 367 |
-| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **97** | 114 |
+| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **95** | 114 |
 | [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **11** | 17 |
-| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **148** | 137 |
+| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **147** | 137 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **130** | 209 |
-| [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **568** | 403 |
-| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **500** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2308** | **3105** |
+| [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **566** | 403 |
+| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **499** | 400 |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2300** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -164,6 +164,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P102-04 | 021 117 151 A | [CoolSeal1 / CoolSeal2. Uninstalled cooler study. Trial core envelope intersects C05 and R01. See cad/ga.](../cad/ga/Cooler.step) | Study |
 | P102-09 | N 011 524 27 | [PETN01152427. Washer 6.4 x 12 x 1.6. Dimensions in mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P102-15 | 900 076 010 0B | [PET9000760100B. Hex nut M6 x 1, AF 10, height 5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
+| P102-26 | N 012 229 3 | [PETN0122293. Curved spring washer A8, 8.4 x 15, free H 2.55. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md.](../cad/catalog/FormedWashers.step) | Study |
 | P102-30 | N 010 715 2 | [PETN0107152. DIN84 slotted M6 x 15, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md.](../cad/catalog/MachineScrews.step) | Study |
 | P102-34 | 900 025 007 03 | [PET90002500703. Washer 8.4 x 16 x 1.6. Dimensions in mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P104-09 | 021 119 031 AD | [GAFanWheel / GAFanPulley / GAFanRivet1 / GAFanRivet2 / GAFanRivet3 / GAFanRivet4. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed.](../cad/ga/Cooling.step) | Study |
@@ -219,6 +220,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P111-48 | 271 821 767 | [GAStatBolt. GA air cooling study. Geometry and installation unverified. See cad/ga/BoxCable.step for GAFormStatBolt. Pulley location is provisional. Confirm on an original GA case.](../cad/ga/Cooling.step) | Study |
 | P111-50 | 021 119 955 | [GAStatSeal. GA air cooling study. Geometry and installation unverified. See cad/ga/BoxCable.step for GAFormStatSeal. Pulley location is provisional. Confirm on an original GA case.](../cad/ga/Cooling.step) | Study |
 | P115-12 | 900 075 083 02 | [PET90007508302. Hex bolt M8 x 1.25, 25 long, AF 13. Dimensions in mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
+| P115-42 | N 012 229 3 | [PETN0122293. Curved spring washer A8, 8.4 x 15, free H 2.55. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md.](../cad/catalog/FormedWashers.step) | Study |
 | P115-44 | 039 129 607 A | [BoxCover, BoxPan, BoxBand1, BoxBand2, BoxClipFI, BoxClipFO, BoxClipAI, BoxClipAO. GA housing through GA 016000. Stamped cover profile from photos. Lower tray, clips, bands and inlet estimated. Trial 10 degree rotation.](../cad/ga/AirBox.step) | Study |
 | P115-53 | N 010 216 7 | [PETN0102167. Hex bolt M6 x 1, 18 long, AF 10. Dimensions in mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
 | P115-60 | 039 129 620 A | [BoxSeal, BoxPaper. C 2290 replacement envelope 216 x 215 x 46 mm. Pleat count and frame section estimated.](../cad/ga/AirBox.step) | Study |
@@ -538,6 +540,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P227-14 | 911 341 119 07 | [WedgeR / WedgeL Ball joint wedge pin. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P227-18 | 900 089 006 02 | [WedgeWasherR Wedge pin washer R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
 | P227-26 | 900 910 022 09 | [WedgeNutR Wedge pin locknut R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
+| P227-63 | N 012 241 8 | [PETN0122418. Wave washer M8, 8.4 x 15, free H 2.25. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md.](../cad/catalog/FormedWashers.step) | Study |
 | P228-06 | 311 405 625 D | [Front inner tapered bearing, 914-4. Timken L45449 / L45410 reference, 21 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Inner.step) | Study |
 | P228-10 | 311 405 645 | [Front outer tapered bearing, 914-4. Timken LM11749 / LM11710 reference, 14 rollers. Cage pockets estimated. One bearing shown.](../cad/front-bearings/Outer.step) | Study |
 | P228-13 | 311 405 641 B | [Front wheel grease seal, 914-4. Competing 38 mm and 40 mm contact references. Inspect both separate CAD alternatives and measure the spindle before selection.](../cad/front-bearings/README.md) | Study |
@@ -573,6 +576,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P238-04 | 914 347 061 18 | [MainShaft Steering wheel shaft. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P238-05 | 111 953 535 D | [Guide Guide sleeve. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P238-09 | 914 347 804 11 | [Handwheel Four-spoke 380 mm wheel study. Grip, hub and dish need measurements.](../cad/axle/FrontAxle.step) | Study |
+| P238-17 | N 012 239 1 | [PETN0122391. Wave washer M18, 19 x 33, free H 4.9. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md.](../cad/catalog/FormedWashers.step) | Study |
 | P238-18 | 900 078 007 02 | [WheelNut Steering wheel nut M18. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P238-23 |  | [HornPad Unmarked butterfly horn pad. Porsche option has no dedicated number on this row.](../cad/axle/FrontAxle.step) | Study |
 | P238-25 | 900 042 008 00 | [ColumnClip1 / ColumnClip2 Bearing circlip 1. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
@@ -669,6 +673,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P256-26 | 411 698 471 A | [BoreSealInR Inboard piston seal R. Photo reconstruction. Dimensions and fit unverified.](../cad/axle/FrontAxle.step) | Study |
 | P258-06 | 914 352 401 10 | [Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification.](../cad/discs/README.md) | Study |
 | P258-07 | 900 013 037 02 | [Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope.](../cad/discs/Retainer.step) | Study |
+| P258-19 | 900 028 014 01 | [PET90002801401. Wave washer M12, 13 x 24, free H 3.75. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md.](../cad/catalog/FormedWashers.step) | Study |
 | P261-16 | 900 151 028 02 | [PET90015102802. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md.](../cad/catalog/WideWashers.step) | Study |
 | P261-18 | 900 151 028 01 | [PET90015102801. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md.](../cad/catalog/WideWashers.step) | Study |
 | P261-20 | 900 143 007 02 | [PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2. Dimensions in mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md.](../cad/catalog/PanelScrews.step) | Study |
@@ -927,6 +932,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P322-02 | 900 151 008 02 | [PET90015100802. Wide washer 8.4 x 24 x 2. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md.](../cad/catalog/WideWashers.step) | Study |
 | P322-04 | 900 076 025 02 | [PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
 | P322-06 | 900 076 064 02 | [PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
+| P322-12 | 900 028 004 01 | [PET90002800401. Curved spring washer A8, 8.4 x 15, free H 2.55. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md.](../cad/catalog/FormedWashers.step) | Study |
 | P324-06 | 914 531 167 10 | [E03L Door skin with folded hems L · 804-00/1, skin region  /  E04L Pierced inner door pressing L · 804-00/1, five service openings and R08 winder pressing](../cad/exterior.step) | Study |
 | P324-08 | 914 531 168 10 | [E03R Door skin with folded hems R · 804-00/1, skin region  /  E04R Pierced inner door pressing R · 804-00/1, five service openings and R08 winder pressing See cad/ga/BodyFit.FCStd for the revised station relative to the wheel centers.](../cad/exterior.step) | Study |
 | P324-25 | N 011 524 27 | [PETN01152427. Washer 6.4 x 12 x 1.6. Dimensions in mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
@@ -1063,6 +1069,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P361-47 | 914 552 051 11 | [GloveDoor. Glove compartment lid. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P361-51 | 914 552 086 10 | [GlovePull. Return handle with tapped-hole pilots. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P361-52 | 900 146 021 02 | [PET90014602102. DIN7985 PH1 M3 x 8, pitch 0.5. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md.](../cad/catalog/MachineScrews.step) | Study |
+| P361-54 | 900 028 006 01 | [PET90002800601. Wave washer M3, 3.2 x 8, free H 1.2. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md.](../cad/catalog/FormedWashers.step) | Study |
 | P361-57 | 914 552 501 11 | [GloveBin. Glove compartment liner with rounded back. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits.](../cad/cabin/Cabin.step) | Study |
 | P361-60 | 900 076 027 02 | [PET90007602702. Hex nut M5 x 0.8, AF 8, height 4. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
 | P361-62 | N 012 225 2 | [PETN0122252. Wave washer M5, 5.3 x 11, free H 1.65. Dimensions in mm. Loose part only. Unloaded three-wave trial. Thickness and free height are distinct. Confirm the number of waves and the installed deflection. See cad/catalog/README.md.](../cad/catalog/WaveRings.step) | Study |
@@ -1149,6 +1156,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P387-26 | N 014 138 7 | [PETN0141387. DIN7985 PH3 M6 x 10, pitch 1. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md.](../cad/catalog/MachineScrews.step) | Study |
 | P387-42 | N 011 524 27 | [PETN01152427. Washer 6.4 x 12 x 1.6. Dimensions in mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P387-48 | N 013 948 1 | [PETN0139481. Pan tapping screw B 5.5 x 25, pitch 1.81, PH3. Dimensions in mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md.](../cad/catalog/PanelScrews.step) | Study |
+| P389-30 | 900 028 030 01 | [PET90002803001. Curved spring washer A7, 7.4 x 12, free H 1.8. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md.](../cad/catalog/FormedWashers.step) | Study |
 | P389-34 | N 012 005 3 | [PETN0120053. Split lock washer M5, 5.1 x 8.7, free H 2.6. Dimensions in mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md.](../cad/catalog/SplitRings.step) | Study |
 | P389-44 | N 011 524 27 | [PETN01152427. Washer 6.4 x 12 x 1.6. Dimensions in mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md.](../cad/catalog/Washers.step) | Study |
 | P389-48 | 900 027 014 02 | [PET90002701402. Split lock washer M6, 6.4 x 11.4, free H 3.5. Dimensions in mm. Loose part only. Unloaded B series. Inspect the split and axial rise. Installed clamp loads and compression are unknown. See cad/catalog/README.md.](../cad/catalog/SplitRings.step) | Study |

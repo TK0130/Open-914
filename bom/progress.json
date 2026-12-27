@@ -6103,5 +6103,45 @@
     "state": "Study",
     "path": "cad/catalog/WideWashers.step",
     "note": "PETN0116631. Wide washer 3.7 x 11 x 0.8. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P238-17": {
+    "state": "Study",
+    "path": "cad/catalog/FormedWashers.step",
+    "note": "PETN0122391. Wave washer M18, 19 x 33, free H 4.9. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md."
+  },
+  "P258-19": {
+    "state": "Study",
+    "path": "cad/catalog/FormedWashers.step",
+    "note": "PET90002801401. Wave washer M12, 13 x 24, free H 3.75. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md."
+  },
+  "P322-12": {
+    "state": "Study",
+    "path": "cad/catalog/FormedWashers.step",
+    "note": "PET90002800401. Curved spring washer A8, 8.4 x 15, free H 2.55. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md."
+  },
+  "P102-26": {
+    "state": "Study",
+    "path": "cad/catalog/FormedWashers.step",
+    "note": "PETN0122293. Curved spring washer A8, 8.4 x 15, free H 2.55. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md."
+  },
+  "P115-42": {
+    "state": "Study",
+    "path": "cad/catalog/FormedWashers.step",
+    "note": "PETN0122293. Curved spring washer A8, 8.4 x 15, free H 2.55. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md."
+  },
+  "P227-63": {
+    "state": "Study",
+    "path": "cad/catalog/FormedWashers.step",
+    "note": "PETN0122418. Wave washer M8, 8.4 x 15, free H 2.25. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md."
+  },
+  "P389-30": {
+    "state": "Study",
+    "path": "cad/catalog/FormedWashers.step",
+    "note": "PET90002803001. Curved spring washer A7, 7.4 x 12, free H 1.8. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md."
+  },
+  "P361-54": {
+    "state": "Study",
+    "path": "cad/catalog/FormedWashers.step",
+    "note": "PET90002800601. Wave washer M3, 3.2 x 8, free H 1.2. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md."
   }
 }

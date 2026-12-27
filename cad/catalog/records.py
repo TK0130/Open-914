@@ -351,10 +351,28 @@ def wide_washer(r):
     assert float(r['detail'].split()[-1].replace(',','.'))==bore
     return dict(bore=bore,outside=d,height=h,bevel=0)
 
+# Form, nominal thread, bore, outside, section, minimum and maximum free H.
+formed_sizes={
+    '90002803001':('A',7,7.4,12,.5,1.2,2.4),
+    '90002800401':('A',8,8.4,15,.5,1.7,3.4),
+    'N0122293':('A',8,8.4,15,.5,1.7,3.4),
+    '90002800601':('B',3,3.2,8,.5,.8,1.6),
+    'N0122418':('B',8,8.4,15,.8,1.5,3.0),
+    '90002801401':('B',12,13,24,1.2,2.5,5.),
+    'N0122391':('B',18,19,33,1.6,3.3,6.5)}
+def formed(r):
+    form,d,di,od,t,low,high=formed_sizes[compact(r)]
+    assert r['name'] in ('Lock ring','Spring washer','Washer')
+    if r['detail']:assert r['detail'].replace(' ','')==form+str(d)
+    else:assert r['id'] in ('P238-17','P227-63')
+    return dict(form=form,nominal=d,bore=di,outside=od,thickness=t,
+                height=round((low+high)/2,4),low=low,high=high,waves=3 if form=='B' else 0)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('SignalLamps',' '.join(signal_bulbs),signal_lamp),
             **family('Cotters',cotters,cotter),**family('Retainers',clip_numbers,e_clip),
+            **family('FormedWashers',' '.join(formed_sizes),formed),
             **family('WideWashers',' '.join(wide_sizes),wide_washer),
             **family('MachineScrews',machine_numbers,metric_screw),
             **family('TrimScrews',trim_numbers,trim_tap),

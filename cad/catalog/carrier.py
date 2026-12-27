@@ -18,7 +18,12 @@ def export_bearings(title,items):
         radial=title=='RadialSeals'
         rings=title in ('OilControl','RingPack')
         mains=title=='MainSets'
-        if mains:
+        rear=title=='RearBearing'
+        if rear:
+            import wheel_bearing
+            bodies,name=wheel_bearing.package(p)
+            audit=dict(angularContact=True,sectionEstimated=True)
+        elif mains:
             bodies,name=plain.kit(p)
             audit=dict(positions=4)
         elif rings:
@@ -39,7 +44,7 @@ def export_bearings(title,items):
         labels=[]
         for role,s,color,_ in bodies:
             label=key+'  '+role
-            s.translate(v(0,-90*i,0) if mains else v((i%3)*104,-(i//3)*104,0) if rings else v(i*94,0,0) if radial else v(i*48,0,0) if deep else v(i*90,0,-8.75))
+            s.translate(v(0,-90*i,0) if mains or rear else v((i%3)*104,-(i//3)*104,0) if rings else v(i*94,0,0) if radial else v(i*48,0,0) if deep else v(i*90,0,-8.75))
             obj=doc.addObject('Part::Feature',key+role)
             obj.Label=label
             obj.Shape=s
@@ -49,7 +54,7 @@ def export_bearings(title,items):
                               EvidencePath='cad/catalog/README.md',DimensionsMM=json.dumps(p)).items():
                 obj.addProperty('App::PropertyString',k,'Open914')
                 setattr(obj,k,val)
-            linear,angular=(.028,.26) if rings or mains else (.035,.35) if radial else (.015,.16)
+            linear,angular=(.028,.26) if rings or mains or rear else (.035,.35) if radial else (.015,.16)
             m=MeshPart.meshFromShape(Shape=s,LinearDeflection=linear,AngularDeflection=angular,Relative=False)
             assert m.isSolid()
             vs,fs=m.Topology
@@ -60,7 +65,10 @@ def export_bearings(title,items):
             mapped[obj.Name]=(key,role)
         bb=Part.makeCompound(shapes).optimalBoundingBox(False)
         counts=list(map(len,faces))
-        if radial or rings or mains:zones=counts
+        if rear:
+            n=p['perRow']
+            zones=counts[:9]+[sum(counts[9:9+n]),sum(counts[9+n:])]
+        elif radial or rings or mains:zones=counts
         elif deep:
             n=p['count']
             zones=counts[:6]+[sum(counts[6:6+n]),sum(counts[6+n:])]
@@ -86,12 +94,23 @@ def export_bearings(title,items):
     for obj in doc.Objects:
         key,role=mapped[obj.Name]
         assert obj.Shape.isValid()
-        if mains:
+        if rear and role.startswith('Cage'):
+            # Default OCC quadrature drifts at the spherical window trims.
+            # Keep raw deltas and require empty two-way solid differences.
+            a,b=obj.Shape.Solids[0],imported[key][role]
+            differences=[len(x.cut(y).Solids) for x,y in [(a,b),(b,a)]]
+            assert differences==[0,0] and abs(a.Volume-b.Volume)<.08
+            assert (a.CenterOfMass-b.CenterOfMass).Length<.0002
+            result[key].setdefault('difference',{})[role]=differences
+        elif mains:
             result[key].setdefault('difference',{})[role]=plain.compare_shell(obj.Shape.Solids[0],imported[key][role])
         else:assert abs(obj.Shape.Volume-imported[key][role].Volume)<.001
     App.closeDocument(doc.Name)
     for key,parts in imported.items():
         assert set(parts)==set(result[key]['components'])
+        if title=='RearBearing':
+            result[key]['stepCheck']=wheel_bearing.audit(parts,result[key]['dimensions'])
+            continue
         if title=='MainSets':
             result[key]['stepCheck']=plain.audit(parts,result[key]['dimensions'])
             continue

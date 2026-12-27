@@ -1,0 +1,368 @@
+{
+  "L": {
+    "contacts": {
+      "Outer-WESeat": [
+        0.0,
+        0
+      ],
+      "Outer-WEPlate": [
+        0.0,
+        0
+      ],
+      "InnerA-RearHub": [
+        0.04,
+        0
+      ],
+      "InnerB-RearHub": [
+        0.04,
+        0
+      ],
+      "SealA-WEPlate": [
+        0.32,
+        0
+      ],
+      "SealB-WESeat": [
+        0.32,
+        0
+      ],
+      "SealB-RearStub": [
+        4.005208,
+        0
+      ],
+      "SealA-RearHub": [
+        1.623769,
+        0
+      ]
+    },
+    "hubDiameter": 41.92,
+    "nut": {
+      "washer": 733.5,
+      "pinAxis": 747.0,
+      "slotFloor": 749.5,
+      "pinOverlap": 153.170645,
+      "nominalPinShortfall": 4.5,
+      "endProjection": 1.0
+    },
+    "cv": {
+      "In1": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "In2": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "In3": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "In4": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "Out1": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "Out2": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "Out3": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "Out4": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      }
+    }
+  },
+  "R": {
+    "contacts": {
+      "Outer-WESeat": [
+        0.0,
+        0
+      ],
+      "Outer-WEPlate": [
+        0.0,
+        0
+      ],
+      "InnerA-RearHub": [
+        0.04,
+        0
+      ],
+      "InnerB-RearHub": [
+        0.04,
+        0
+      ],
+      "SealA-WEPlate": [
+        0.32,
+        0
+      ],
+      "SealB-WESeat": [
+        0.32,
+        0
+      ],
+      "SealB-RearStub": [
+        4.005208,
+        0
+      ],
+      "SealA-RearHub": [
+        1.623769,
+        0
+      ]
+    },
+    "hubDiameter": 41.92,
+    "nut": {
+      "washer": 733.5,
+      "pinAxis": 747.0,
+      "slotFloor": 749.5,
+      "pinOverlap": 153.170645,
+      "nominalPinShortfall": 4.5,
+      "endProjection": 1.0
+    },
+    "cv": {
+      "In1": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "In2": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "In3": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "In4": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "Out1": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "Out2": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "Out3": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      },
+      "Out4": {
+        "bore": [
+          8.56,
+          8.6,
+          8.6,
+          8.16
+        ],
+        "stack": 36.99,
+        "reach": [
+          8.01,
+          11.01
+        ],
+        "radial": 0.094,
+        "neckOverlap": 0.004437,
+        "seatLift": 0.007071,
+        "oldSeatGap": 0.11
+      }
+    }
+  }
+}

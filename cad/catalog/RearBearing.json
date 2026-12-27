@@ -1,0 +1,146 @@
+{
+  "PET99905303500": {
+    "number": "999 053 035 00",
+    "group": "RearBearing",
+    "dimensions": {
+      "bore": 42,
+      "outside": 75,
+      "width": 37,
+      "rows": 2,
+      "perRow": 14,
+      "ball": 9.8,
+      "pitch": 58.4,
+      "spacing": 17.5,
+      "angle": 25,
+      "osculation": 0.52,
+      "pocketGap": 0.14,
+      "internalEstimated": true
+    },
+    "rows": [
+      "P242-27"
+    ],
+    "name": "Rear wheel bearing 42 x 75 x 37 / two rows",
+    "color": "#a7b5c1",
+    "volume": 80058.08394657011,
+    "lo": [
+      -37.5,
+      -37.5,
+      -18.5
+    ],
+    "hi": [
+      37.5000001,
+      37.5,
+      18.5
+    ],
+    "components": [
+      "Outer",
+      "InnerA",
+      "InnerB",
+      "SealA",
+      "SealB",
+      "ShieldA",
+      "ShieldB",
+      "CageA",
+      "CageB",
+      "BallA01",
+      "BallA02",
+      "BallA03",
+      "BallA04",
+      "BallA05",
+      "BallA06",
+      "BallA07",
+      "BallA08",
+      "BallA09",
+      "BallA10",
+      "BallA11",
+      "BallA12",
+      "BallA13",
+      "BallA14",
+      "BallB01",
+      "BallB02",
+      "BallB03",
+      "BallB04",
+      "BallB05",
+      "BallB06",
+      "BallB07",
+      "BallB08",
+      "BallB09",
+      "BallB10",
+      "BallB11",
+      "BallB12",
+      "BallB13",
+      "BallB14"
+    ],
+    "bearingFaces": [
+      28150,
+      14602,
+      14602,
+      26456,
+      26456,
+      7060,
+      7060,
+      12586,
+      12586,
+      23772,
+      23772
+    ],
+    "audit": {
+      "angularContact": true,
+      "sectionEstimated": true
+    },
+    "exchange": [
+      0.07462271584108748,
+      0.0001650402948030821
+    ],
+    "difference": {
+      "CageA": [
+        0,
+        0
+      ],
+      "CageB": [
+        0,
+        0
+      ]
+    },
+    "stepCheck": {
+      "A": {
+        "count": 14,
+        "maxRaceGap": 9.116556333899468e-10,
+        "minimumPocket": 0.13999984543291494,
+        "sealContacts": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clearances": [
+          0.6999999809580886,
+          2.3735424830735186,
+          1.2634205442674336,
+          3.0999999999999996,
+          6.409999999999996,
+          3.1952225430495993,
+          2.109999999999999
+        ]
+      },
+      "B": {
+        "count": 14,
+        "maxRaceGap": 6.114952305287402e-09,
+        "minimumPocket": 0.13999984544537408,
+        "sealContacts": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clearances": [
+          0.6999999809580881,
+          2.3735424830735132,
+          1.2634205442594575,
+          3.0999999999999996,
+          6.409999999999993,
+          3.195222543055733,
+          2.109999999999874
+        ]
+      }
+    }
+  }
+}

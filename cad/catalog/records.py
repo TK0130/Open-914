@@ -422,6 +422,26 @@ def diff_ring(r):
     # 62 OD is a reported setup shim OD. Both outlines follow the 914 plate.
     return dict(bore=51,outside=62,height=h,trialOD=True,trialID=not fine)
 
+# Rear axle alternatives on PET plates 501 and 502.
+def axle_hardware(r):
+    if compact(r)=='893407237':
+        assert r['name']=='Pan-head screw' and r['detail']=='M 8 X 45'
+        return dict(**stud_end(8,45),grip=2,head=13,height=8,drive=8,depth=4.65,
+                    fillet=.35,profileEstimated=True)
+    assert r['name']=='Castle nut' and compact(r)=='90133280600'
+    return dict(diameter=20,pitch=1.5,minor=20-5*3**.5*1.5/8,flats=30,height=22,
+                floor=16,slot=4.5,crown=28,slots=6,profileEstimated=True)
+
+def rear_support(r):
+    assert compact(r)=='90133379304' and r['pos']=='24' and r['name']=='Rubber mounting'
+    return dict(bore=16,length=37,waist=30.4,flat=12,radius=14,flange=17,
+                corner=3.4,endCorner=4.7,gap=.20,mouth=.86,profileEstimated=True)
+
+def hub_bearing(r):
+    assert r['name']=='Ball bearing' and r['detail']=='Two-row' and r['pos']=='10'
+    return dict(bore=42,outside=75,width=37,rows=2,perRow=14,ball=9.8,pitch=58.4,
+                spacing=17.5,angle=25,osculation=.52,pocketGap=.14,internalEstimated=True)
+
 # PET generator plate 902. SKF service boundaries with NSK ball complement.
 def alternator_bearing(r):
     assert r['name']=='Deep-groove ball bearing'
@@ -692,6 +712,9 @@ def register():
             **family('KitRings','021109349 90017404140 90017406840',kit_ring),
             **family('CylinderRings',' '.join(cylinder_sizes),cylinder_seal),
             **family('EngineStuds',' '.join(ordinary_studs),ordinary_stud),
+            **family('AxleHardware','893407237 90133280600',axle_hardware),
+            **family('RearSupport','90133379304',rear_support),
+            **family('RearBearing','99905303500',hub_bearing),
             **family('GeneratorBearings','021903221 021903221A',alternator_bearing),
             **family('CarrierBearings','99905902700 99905902702',taper),
             **family('CarrierRings',' '.join(ring_options),diff_ring),

@@ -58,8 +58,9 @@ for o,blob in zip(meta,data):
     assert o['category']=='image reference CAD' and not o['base'] and o['name']==r['name']
     assert r['number']==o['number'] and o['row']==r['rows'][0] and o['occurrences']==r['rows']
     drilled=o['tray'] in ('MainSets','MainJournals')
-    assert r['volume']>0 and 0<=r['exchange'][0]<(.03 if drilled else .001)
-    assert 0<=r['exchange'][1]<(.000025 if drilled else .00001)
+    max_volume,max_center=(.08,.0002) if o['tray']=='RearBearing' else (.03,.000025) if drilled else (.001,.00001)
+    assert r['volume']>0 and 0<=r['exchange'][0]<max_volume
+    assert 0<=r['exchange'][1]<max_center
     for rid in r['rows']:
         assert rid not in occurrences and rows[rid]['number']==o['number']
         occurrences.add(rid)
@@ -75,6 +76,33 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='RearSupport':
+        extent=[2*d['flange'],d['length'],d['flat']+d['flange']]
+        assert d['bore']==16 and r['checks']['split']==[.273333,.566667]
+        for side in 'LR':
+            contact=r['checks'][side]
+            assert contact['shoulder']==.2
+            assert contact['contact']==dict(Bar=0,Bow=0,Base=0,Bolt1=5.49445,Bolt2=5.49445)
+    elif o['tray']=='RearBearing':
+        extent=[d['outside']]*2+[d['width']]
+        assert [d['bore'],*extent]==[42,75,75,37] and d['rows']==2
+        assert r['difference']=={'CageA':[0,0],'CageB':[0,0]}
+        assert r['bearingFaces']==o['bearingFaces'] and sum(o['bearingFaces'])==o['faces']
+        assert len(r['bearingFaces'])==11 and min(r['bearingFaces'])>0
+        assert r['components']==['Outer']+[name+x for name in ('Inner','Seal','Shield','Cage') for x in 'AB']+[
+            'Ball'+x+f'{i+1:02d}' for x in 'AB' for i in range(d['perRow'])]
+        for bank in 'AB':
+            chk=r['stepCheck'][bank]
+            assert chk['count']==d['perRow'] and chk['maxRaceGap']<1.e-5
+            assert isclose(chk['minimumPocket'],d['pocketGap'],abs_tol=1.e-5)
+            assert max(chk['sealContacts'])<1.e-5 and min(chk['clearances'])>.01
+    elif o['tray']=='AxleHardware':
+        if 'drive' in d:
+            assert r['checks']==dict(points=12,profileSamples=20)
+            extent=[d['head'],d['length']+d['height'],d['head']]
+        else:
+            assert r['checks']==dict(slots=6,leadSamples=59)
+            extent=[2*d['flats']/sqrt(3),d['flats'],d['height']]
     elif o['tray']=='LocatingPins':
         D=d['diameter']
         L=d['length']
@@ -384,6 +412,24 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+axle=read(here/'axle-check.json')
+assert set(axle)=={'L','R'}
+for trial in axle.values():
+    assert trial['hubDiameter']==41.92
+    contacts=trial['contacts']
+    assert len(contacts)==8 and all(volume==0 for gap,volume in contacts.values())
+    for k in ('Outer-WESeat','Outer-WEPlate'):assert contacts[k][0]==0
+    for k in ('InnerA-RearHub','InnerB-RearHub'):assert contacts[k][0]==.04
+    for k in ('SealA-WEPlate','SealB-WESeat'):assert contacts[k][0]==.32
+    nut=trial['nut']
+    assert nut['slotFloor']+2-nut['pinAxis']==nut['nominalPinShortfall']==4.5
+    assert 153<nut['pinOverlap']<154 and nut['endProjection']==1
+    assert set(trial['cv'])=={end+str(j) for end in ('In','Out') for j in range(1,5)}
+    for joint in trial['cv'].values():
+        assert joint['bore']==[8.56,8.6,8.6,8.16] and joint['stack']==36.99
+        assert joint['reach']==[8.01,11.01] and joint['radial']==.094
+        assert .0044<joint['neckOverlap']<.0045 and joint['seatLift']==.007071
+        assert joint['oldSeatGap']==.11
 adjusters=read(here/'adjuster-check.json')
 assert set(adjusters)=={i+j+k for i in 'IE' for j in 'AB' for k in 'RL'}
 for tag,t in adjusters.items():

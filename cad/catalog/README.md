@@ -12,6 +12,49 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Rear wheel bearing and axle hardware
+
+[Explode the bearing](https://tk0130.github.io/Open-914/?v=97#petrearbearing) · [Inspect the nut and CV screw](https://tk0130.github.io/Open-914/?v=97#petaxlehardware) · [Inspect the stabilizer mount](https://tk0130.github.io/Open-914/?v=97#petrearsupport) · [Left and right fit results](axle-check.json)
+
+![Exploded double-row bearing, threaded castle nut and twelve-point CV screw](rear-axle-review.png)
+
+The [US PET rear axle drawing](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=241) places the bearing at 10 and the CV screws at 31. These are alternatives to existing studies. No additional parts have been installed in the vehicle.
+
+**999 053 035 00 · P242-27.** [Design911](https://www.design911.co.uk/p/porsche-911-rear-wheel-bearing-99905303500/) gives the 42 × 75 × 37 envelope. Its [replacement listing](https://www.design911.co.uk/parts/99905303500/) also links 999 053 034 00. A [914 teardown](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/2459-rear-wheel-bearings.html) describes the split inner race. The [SKF first-generation hub unit section, p. 215](https://cdn.skfmediahub.skf.com/api/public/0941c5affd030090/pdf_preview_medium/0941c5affd030090_pdf_preview_medium.pdf#page=215) guides the two angular-contact rows, cages and seals. SKF's illustration describes a family of bearings. It does not dimension the internals of this Porsche number.
+
+![Aligned radial half-section from the native rear bearing](bearing-section.svg)
+
+[Wheel bearing generator](wheel_bearing.py) · [Native file](RearBearing.FCStd) · [STEP](RearBearing.step) · [Inspection data](RearBearing.json)
+
+* The 37 solids include two staggered rows of 14 balls on a 58.4 pitch circle, two crown cages, three races and two seals with separate metal inserts. Ball size, count, spacing and pitch follow the existing drivetrain study. The 25° contact angle, groove radius of 0.52 ball diameters, cage pockets, seal sections and blends are estimates.
+* After STEP reimport the audit checks all 56 race contacts and normal inclinations, the 28 pocket gaps and the two seal interfaces with each race and reinforcement. The two cage volume integrals differ by less than 0.08 mm³. Both directional Boolean differences were empty for each cage. The [exporter](carrier.py) retains the numerical residuals and the cage-specific check.
+* [Trial placement](axle_check.py) uses each current bearing center and aims local +Z outboard. Both outer races meet the carrier and retainer, leaving 0.32 at the adjacent seal faces. No common solid was found for the eight checked pairs per side. **The modeled hub land is Ø41.92, leaving 0.04 radial clearance inside Ø42.** Measure the hub and obtain bearing fit tolerances before setting any press fit or preload.
+
+**893 407 237 · P243-16.** [Allzim](https://store.allzim.com/c-v-joint-bolt-12pt-914-924-944-t-s-s2-968.html) supports M8 × 1.25 × 45 with an 8 mm twelve-point drive. [914Rubber](https://914rubber.com/cv-joint-bolt-m8-x-45) sells a drilled replacement. The trial omits the retrofit safety-wire hole. Head Ø13 × 8, 2 mm plain neck, 0.35 fillet, 4.65 recess depth and the interpretation of drive size across opposite tips are estimates. The [thread and socket checks](axle_hardware.py) sample the helix, twelve tips, twelve valleys and socket floor.
+
+| Length below head | Bridge through joint | Reach beyond receiving face |
+| --- | ---: | ---: |
+| 45 per PET | 36.99 | 8.01 |
+| 48 replacement comparison | 36.99 | 11.01 |
+
+[Febi 03004](https://superparts.pl/sruba-przegubu-m8x48-febi-bilstein-03004-893407237-156214) is also cross-listed under this number. The 48 length is a sensitivity check only. All 16 existing bolt axes have Ø8.56 bridge, Ø8.60 cap, Ø8.60 race and Ø8.16 receiver passages. The receiver is smooth in the model. The 0.094 radial gap to the trial thread crest and the reach calculations establish neither engagement nor bottoming clearance. Check the real tapped depth, underhead relief and any additional locking washer thickness.
+
+The existing smooth screw has a 0.11 gap to the paired plate. Seating the trial head flush would put 0.0044 mm³ of the estimated neck fillet inside the sharp plate edge. With a 0.35 radius and 0.28 radial space, the calculated lift is 0.35 − √(0.35² − 0.07²), about 0.007 mm. A second solid check at this lift plus 0.0005 clears the plate. This result is sensitive to an unmeasured edge break. It is a CAD diagnostic, far below the precision of the photo-based geometry.
+
+**901 332 806 00 · P242-47.** [Original nut listing](https://www.aasesales.com/collections/porsche-911-axles-steering/products/c6d-104916) supports the number. [Related early axle measurements](https://forums.pelicanparts.com/porsche-911-technical-forum/630453-loose-rear-wheel-bearings-help.html) suggest M20 × 1.5 and 30 across flats. The [DIN 935 table](https://www.schrauben-lexikon.de/download/tiso_7035.pdf#page=1) supplies a trial high nut, 22 overall with a 28 crown, 16 floor and six 4.5 slots. This is an unconfirmed profile for the early Porsche nut.
+
+**The high nut blocks the pin on both modeled axles.** Measured outward from vehicle center, the washer face is at 733.5 and the Ø4 pin axis at 747. The slot floor must reach 745 or lower. The trial stops at 749.5, a 4.5 shortfall with about 153.17 mm³ pin interference per side. Check the original nut height, slot depth, washer stack and cross drilling together. Keep the existing 01 alternative separate.
+
+#### Rear stabilizer support
+
+![Split support in three orientations](stabilizer-mount-review.png)
+
+**901 333 793 04 · P246-05.** [PET 502-00, item 24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=244) shows the retaining lips and formed strap. [FVD's 911 and 914 replacement](https://www.fvd.net/en-us/shop/rubber-mounting-911-914-stabiliser-rear-axle-16mm-90133379304eq-90133379304~p313593) gives 16 mm. Its 45 × 40 × 37 listing lacks dimension datums. Only the 37 span is used as a trial. A [911 cross-reference](https://www.ricambiporscheepoca.com/cataloghi/51-porsche-911-%2874-90%29-coupe-1975_2.7-catalogo.pdf#page=28) also groups this number with a 15 mm replacement. Confirm bar diameter and suffix.
+
+The [related 01 photograph](https://www.mecatechnic.com/img/photos/zoom/RS11583.jpg) guides the centered side slit, approximately 2.1 bore diameters across the flange and rounded backing corners. The 04 trial takes its R14 waist and 12 flat offset from the existing strap and base. The 30.4 seat span, tapered split, entry bevels and corner radii are estimates. [STEP checks](RearSupport.json) find contact with the bar, strap and base on both sides without solid overlap, 0.20 per shoulder and 5.49 minimum distance to the adjacent fasteners. This represents a mounted profile without a rubber compression model.
+
+**Open rear axle numbers.** [Plate 502-00](https://914catalog.com/diagram/502-00) pairs rear Koni PCG 333 051 50 with front insert PCG 341 903 50. Measure eye center to upper shoulder at both limits, eye sleeve, stem and seat datums. For Bilstein 914 333 521 04 and 914 333 533 01 obtain the dish depth, spring register, support ring section and damper groove. The [Bilstein 24-001793](https://cart.bilsteinus.com/shock-24-001793.html) extended and collapsed lengths describe a different product and cannot establish those dimensions.
+
 ### Valve adjuster, generator and M10 nuts
 
 [Inspect four numbers](https://tk0130.github.io/Open-914/#petdrivenuts) · [STEP and native file](index.md#drivetrain-and-lamp-nuts) · [Eight adjuster checks](adjuster-check.json) · [Interference section](adjuster-section.svg)
@@ -494,6 +537,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py), [adjuster_check.py](adjuster_check.py), [adjuster_section.py](adjuster_section.py), [locating_check.py](locating_check.py), [plain_check.py](plain_check.py), [piston_check.py](piston_check.py), [fork_check.py](fork_check.py), [key_check.py](key_check.py), [hose_check.py](hose_check.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py), [axle_check.py](axle_check.py), [bearing_section.py](bearing_section.py), [adjuster_check.py](adjuster_check.py), [adjuster_section.py](adjuster_section.py), [locating_check.py](locating_check.py), [plain_check.py](plain_check.py), [piston_check.py](piston_check.py), [fork_check.py](fork_check.py), [key_check.py](key_check.py), [hose_check.py](hose_check.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

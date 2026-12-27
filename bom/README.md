@@ -6,7 +6,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,063 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,422 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,059 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,418 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -15,12 +15,12 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | **79** | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **200** | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **94** | 114 |
-| [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **11** | 17 |
+| [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **7** | 17 |
 | [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **147** | 137 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **124** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **546** | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **484** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2063** | **3105** |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2059** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -799,11 +799,13 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P242-21 | 914 331 533 03 | [CamShim2 2 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only.](../cad/ga/ShimKit.step) | Study |
 | P242-23 | 914 331 533 04 | [CamShim3 3 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout. JigShimR JigShimL in cad/ga/Mounts.step for static comparison only. Factory gauge pending.](../cad/ga/ShimKit.step) | Study |
 | P242-25 | 914 331 533 05 | [CamShim4 4 mm rear alignment shim. Alternative stock thickness. Photo-derived profile and console fit need measurement. Bench layout only.](../cad/ga/ShimKit.step) | Study |
+| P242-27 | 999 053 035 00 | [PET99905303500. Rear wheel bearing 42 x 75 x 37 / two rows. Dimensions in mm. Loose part only. 42 x 75 x 37 alternate. Explode the two angular contact rows, inner races, cages and reinforced seals. The envelope is documented. Internal sections are estimates. See cad/catalog/README.md.](../cad/catalog/RearBearing.step) | Study |
 | P242-29 | 999 053 034 00 | [RBOuterL / RBOuterR / RBInner1L / RBInner1R / RBSeal1L / RBSeal1R / RBBall1N1L / RBBall1N1R / RBBall1N2L / RBBall1N2R / RBBall1N3L / RBBall1N3R / RBBall1N4L / RBBall1N4R / RBBall1N5L / RBBall1N5R / RBBall1N6L / RBBall1N6R / RBBall1N7L / RBBall1N7R / RBBall1N8L / RBBall1N8R / RBBall1N9L / RBBall1N9R / RBBall1N10L / RBBall1N10R / RBBall1N11L / RBBall1N11R / RBBall1N12L / RBBall1N12R / RBBall1N13L / RBBall1N13R / RBBall1N14L / RBBall1N14R / RBInner2L / RBInner2R / RBSeal2L / RBSeal2R / RBBall2N1L / RBBall2N1R / RBBall2N2L / RBBall2N2R / RBBall2N3L / RBBall2N3R / RBBall2N4L / RBBall2N4R / RBBall2N5L / RBBall2N5R / RBBall2N6L / RBBall2N6R / RBBall2N7L / RBBall2N7R / RBBall2N8L / RBBall2N8R / RBBall2N9L / RBBall2N9R / RBBall2N10L / RBBall2N10R / RBBall2N11L / RBBall2N11R / RBBall2N12L / RBBall2N12R / RBBall2N13L / RBBall2N13R / RBBall2N14L / RBBall2N14R. Double row wheel bearing outer ring L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P242-31 | 914 331 213 00 | [WEPlateL WEPlateR Drawn rear bearing retainers. Image-scaled aperture and four-hole pattern. Static image reference only.](../cad/ga/WheelEnds.step) | Study |
 | P242-34 | 900 075 078 03 | [WEFix1L WEFix1R WEFix2L WEFix2R WEFix3L WEFix3R WEFix4L WEFix4R M8 x 15 retainer screws with 1.25 pitch. Suffix selection provisional. Static image reference only.](../cad/ga/WheelEnds.step) | Study |
 | P242-38 | 900 027 015 03 | [WERing1L WERing1R WERing2L WERing2R WERing3L WERing3R WERing4L WERing4R B8 split lock rings in nominal compressed position. Section and suffix provisional. Static image reference only.](../cad/ga/WheelEnds.step) | Study |
 | P242-45 | 914 331 605 07 | [RearHubL / RearHubR. Four lug wheel hub with turned register L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P242-47 | 901 332 806 00 | [PET90133280600. Axle nut M20 x 1.5 / DIN 935 trial. Dimensions in mm. Loose part only. Compare the 45 mm CV bolt and a provisional M20 castle nut. The nut slot does not align with the existing cross drilling. Check the original before installation. See cad/catalog/README.md.](../cad/catalog/AxleHardware.step) | Study |
 | P242-48 | 901 332 806 01 | [StubNutL / StubNutR. Slotted rear wheel nut L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P242-49 | 999 025 046 01 | [StubWasherL / StubWasherR. Hardened stub axle washer L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P242-50 | N 012 538 1 | [StubPinL / StubPinR. 4 x 40 split pin, straight legs L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
@@ -815,6 +817,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P243-10 | 999 095 019 00 | [CVDowel1InL / CVDowel1InR / CVDowel1OutL / CVDowel1OutR / CVDowel2InL / CVDowel2InR / CVDowel2OutL / CVDowel2OutR. Inner split locating pin 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P243-12 | 914 332 237 01 | [CVSealInL / CVSealInR / CVSealOutL / CVSealOutR. Inner flange paper gasket L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P243-14 | 914 332 223 01 | [RearStubL / RearStubR. Rear stub axle with 37 spline shank L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
+| P243-16 | 893 407 237 | [PET893407237. CV screw M8 x 45 / 8 mm twelve point. Dimensions in mm. Loose part only. Compare the 45 mm CV bolt and a provisional M20 castle nut. The nut slot does not align with the existing cross drilling. Check the original before installation. See cad/catalog/README.md.](../cad/catalog/AxleHardware.step) | Study |
 | P243-18 | N 911 082 01 | [CVScrew1InL / CVScrew1InR / CVScrew1OutL / CVScrew1OutR / CVScrew2InL / CVScrew2InR / CVScrew2OutL / CVScrew2OutR / CVScrew3InL / CVScrew3InR / CVScrew3OutL / CVScrew3OutR / CVScrew4InL / CVScrew4InR / CVScrew4OutL / CVScrew4OutR. Inner M8 x 45 multiple tooth screw 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P243-24 | 901 332 191 00 | [CVBridge1InL / CVBridge1InR / CVBridge1OutL / CVBridge1OutR / CVBridge2InL / CVBridge2InR / CVBridge2OutL / CVBridge2OutR. Inner paired bolt plate 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P245-12 | 914 333 051 02 | [BogeTubeR BogeTubeL BogeEyeR BogeEyeL BogeBushR BogeBushL BogeSleeveR BogeSleeveL BogeGuideR BogeGuideL BogeWiperR BogeWiperL BogeRodR BogeRodL. Boge pair, exterior studies only. Lower eye exceeds trial pin stack. No travel inference.](../cad/ga/Boge.step) | Study |
@@ -840,6 +843,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P246-02 | 901 343 782 00 | [SwayTopR SwayFootR SwayTopL SwayFootL Four articulated bushings. Captive lips with an estimated spherical pocket.](../cad/ga/RearSway.step) | Study |
 | P246-03 | 914 333 565 01 | [ShockPinR ShockPinL Same two pins as P245-54 at stabilizer callout 23. Shared reference only, no additional quantity. SwayPinR SwayPinL reuse these parts in cad/ga/SwayComparison.FCStd.](../cad/ga/RearHardware.step) | Study |
 | P246-04 | 901 333 793 01 | [SwayBlockR SwayBlockL Split rubber supports for the 16 mm bar. Section inferred from photos.](../cad/ga/RearSway.step) | Study |
+| P246-05 | 901 333 793 04 | [PET90133379304. Split rear stabilizer support / 16 mm mounted trial. Dimensions in mm. Loose part only. 16 mm split rubber support, alternate 04 reference. Profile estimated from the existing bar and strap. No allowance for rubber compression. Check the bar diameter first. See cad/catalog/README.md.](../cad/catalog/RearSupport.step) | Study |
 | P246-06 | 901 333 753 01 | [SwayBowR SwayBowL Pressed two-hole straps. Check pitch and arch profile.](../cad/ga/RearSway.step) | Study |
 | P246-07 | 900 075 087 02 | [PET90007508702. Hex bolt M8 x 1.25, 16 long, AF 13. Dimensions in mm. Loose part only. Underhead length, pitch and width across flats in mm. Smooth major diameter. Confirm actual thread extent, head and grade. See cad/catalog/README.md.](../cad/catalog/HexBolts.step) | Study |
 | P246-09 | 900 075 087 03 | [SwayBolt1R SwayBolt2R SwayBolt1L SwayBolt2L M8 x 16 support bolts. Only one catalog suffix represented.](../cad/ga/RearSway.step) | Study |

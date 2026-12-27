@@ -657,6 +657,12 @@ def shape(item):
         q=q.makeFillet(spec['edge'],[e for e in q.Edges if isinstance(e.Curve,Part.Circle)])
         if spec['outside']==10:return q,'Radio rubber washer 10 x 3.8 x 4','#485056'
         return q,'Oil passage seal 26 x 19.5 x 8.5','#966343'
+    if title=='RearSupport':
+        import sway_bush
+        return sway_bush.make(spec)
+    if title=='AxleHardware':
+        from axle_hardware import joint_screw,castellated
+        return joint_screw(spec) if 'drive' in spec else castellated(spec,internal_tool)
     if title=='LocatingPins':
         from locating import pin
         return pin(spec)
@@ -735,13 +741,13 @@ def layout(items):
             x=height=0
         # Keep a single blank at its drawing origin. A solitary STEP product
         # has no parent assembly occurrence to carry a layout translation.
-        if item['group']!='MatStock':q.translate(v(x-b.XMin,y-b.YMax,-b.Center.z))
+        if item['group'] not in ('MatStock','RearSupport'):q.translate(v(x-b.XMin,y-b.YMax,-b.Center.z))
         x+=b.XLength+6
         height=max(height,b.YLength)
         yield key,item,q,name,color
 
 def build(title,items):
-    if title in ('GeneratorBearings','CarrierBearings','RadialSeals','OilControl','RingPack','MainSets'):
+    if title in ('RearBearing','GeneratorBearings','CarrierBearings','RadialSeals','OilControl','RingPack','MainSets'):
         from carrier import export_bearings
         return export_bearings(title,items)
     doc=App.newDocument(title)
@@ -784,6 +790,12 @@ def build(title,items):
             g=cyl(bb.Center.x,bb.Center.y,bb.ZMin-1,d['bore']/2,d['height']+2)
             assert b.distToShape(g)[0]<1.e-6 and not b.common(g).Solids
             result[key]['gauges']=sizes
+        if title=='RearSupport':
+            import sway_bush
+            result[key]['checks']=sway_bush.audit(b,result[key]['dimensions'])
+        if title=='AxleHardware':
+            from axle_hardware import audit
+            result[key]['checks']=audit(b,result[key]['dimensions'],check_thread)
         if title=='LocatingPins':
             from locating import measure
             result[key]['checks']=measure(b,result[key]['dimensions'])

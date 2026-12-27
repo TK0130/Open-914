@@ -52,8 +52,8 @@ test = """<script>
   G.value=key;change();await wait();
   check(active.length>0&&active.every(o=>!o.base&&o.group===group&&viewFor(o)===key&&partReference(o).includes(o.number)),key+' loose parts');
   check($('native').href.endsWith('/'+tray+'.FCStd')&&$('step').href.endsWith('/'+tray+'.step')&&$('guide').href.includes('catalog/index.md#'),key+' downloads');
-  if(['CarrierBearings','GeneratorBearings','RadialSeals','OilControl','RingPack','MainSets'].includes(tray)){
-    check(active.length===({RadialSeals:10,OilControl:5,RingPack:1,MainSets:4}[tray]||2)&&active.every(o=>o.bearingFaces.reduce((a,b)=>a+b)===o.faces),tray+' material ranges');
+  if(['CarrierBearings','GeneratorBearings','RadialSeals','OilControl','RingPack','MainSets','RearBearing'].includes(tray)){
+    check(active.length===({RadialSeals:10,OilControl:5,RingPack:1,MainSets:4,RearBearing:1}[tray]||2)&&active.every(o=>o.bearingFaces.reduce((a,b)=>a+b)===o.faces),tray+' material ranges');
     await selectPart(active[0]);await detailReady(1);
     check(!$('detailRange').disabled&&detail.active[0].key===active[0].key,tray+' single assembly explosion');
     $('detailRange').value=200;$('detailRange').oninput();

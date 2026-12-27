@@ -353,6 +353,37 @@ Compare the 8.5 mm oil seal, radio washer and pump bracket pad. Edge radii and t
 | 000 043 129 00 | Headlamp washer pump pad 25 x 20 x 2 | [P442-20](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=442) |
 | 999 025 106 50 | Radio rubber washer 10 x 3.8 x 4 | [P459-38](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=459) |
 
+## Rear stabilizer mount
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petrearsupport) · [STEP](RearSupport.step) · [FreeCAD](RearSupport.FCStd) · [Dimensions and exchange checks](RearSupport.json)
+
+16 mm split rubber support, alternate 04 reference. Profile estimated from the existing bar and strap. No allowance for rubber compression. Check the bar diameter first.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 901 333 793 04 | Split rear stabilizer support / 16 mm mounted trial | [P246-05](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=246) |
+
+## Rear wheel bearing
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petrearbearing) · [STEP](RearBearing.step) · [FreeCAD](RearBearing.FCStd) · [Dimensions and exchange checks](RearBearing.json)
+
+42 x 75 x 37 alternate. Explode the two angular contact rows, inner races, cages and reinforced seals. The envelope is documented. Internal sections are estimates.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 999 053 035 00 | Rear wheel bearing 42 x 75 x 37 / two rows | [P242-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=242) |
+
+## Rear axle hardware
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petaxlehardware) · [STEP](AxleHardware.step) · [FreeCAD](AxleHardware.FCStd) · [Dimensions and exchange checks](AxleHardware.json)
+
+Compare the 45 mm CV bolt and a provisional M20 castle nut. The nut slot does not align with the existing cross drilling. Check the original before installation.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 893 407 237 | CV screw M8 x 45 / 8 mm twelve point | [P243-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=243) |
+| 901 332 806 00 | Axle nut M20 x 1.5 / DIN 935 trial | [P242-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=242) |
+
 ## Drivetrain and lamp nuts
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petdrivenuts) · [STEP](DriveNuts.step) · [FreeCAD](DriveNuts.FCStd) · [Dimensions and exchange checks](DriveNuts.json)

@@ -7328,5 +7328,25 @@
     "state": "Study",
     "path": "cad/catalog/DriveNuts.step",
     "note": "PET90007801100. Hex nut M8 x 1, AF 13, height 6.5. Dimensions in mm. Loose part only. M8 x 1 valve adjuster, two M10 alternatives and an M14 x 1.5 generator nut. Basic DIN sections. The M8 nut is incompatible with the GA study using M10 adjusters. See cad/catalog/README.md."
+  },
+  "P242-27": {
+    "state": "Study",
+    "path": "cad/catalog/RearBearing.step",
+    "note": "PET99905303500. Rear wheel bearing 42 x 75 x 37 / two rows. Dimensions in mm. Loose part only. 42 x 75 x 37 alternate. Explode the two angular contact rows, inner races, cages and reinforced seals. The envelope is documented. Internal sections are estimates. See cad/catalog/README.md."
+  },
+  "P243-16": {
+    "state": "Study",
+    "path": "cad/catalog/AxleHardware.step",
+    "note": "PET893407237. CV screw M8 x 45 / 8 mm twelve point. Dimensions in mm. Loose part only. Compare the 45 mm CV bolt and a provisional M20 castle nut. The nut slot does not align with the existing cross drilling. Check the original before installation. See cad/catalog/README.md."
+  },
+  "P242-47": {
+    "state": "Study",
+    "path": "cad/catalog/AxleHardware.step",
+    "note": "PET90133280600. Axle nut M20 x 1.5 / DIN 935 trial. Dimensions in mm. Loose part only. Compare the 45 mm CV bolt and a provisional M20 castle nut. The nut slot does not align with the existing cross drilling. Check the original before installation. See cad/catalog/README.md."
+  },
+  "P246-05": {
+    "state": "Study",
+    "path": "cad/catalog/RearSupport.step",
+    "note": "PET90133379304. Split rear stabilizer support / 16 mm mounted trial. Dimensions in mm. Loose part only. 16 mm split rubber support, alternate 04 reference. Profile estimated from the existing bar and strap. No allowance for rubber compression. Check the bar diameter first. See cad/catalog/README.md."
   }
 }

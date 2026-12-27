@@ -1,0 +1,83 @@
+{
+  "PET893407237": {
+    "number": "893 407 237",
+    "group": "AxleHardware",
+    "dimensions": {
+      "diameter": 8,
+      "major": 7.972,
+      "pitch": 1.25,
+      "length": 45,
+      "grip": 2,
+      "head": 13,
+      "height": 8,
+      "drive": 8,
+      "depth": 4.65,
+      "fillet": 0.35,
+      "profileEstimated": true
+    },
+    "rows": [
+      "P243-16"
+    ],
+    "name": "CV screw M8 x 45 / 8 mm twelve point",
+    "color": "#59636a",
+    "volume": 2687.108693354589,
+    "lo": [
+      0.0,
+      -53.0000001,
+      -6.500000000000001
+    ],
+    "hi": [
+      13.0,
+      0.0,
+      6.5
+    ],
+    "checks": {
+      "points": 12,
+      "profileSamples": 20
+    },
+    "exchange": [
+      1.5700743460911326e-06,
+      8.662573787853497e-09
+    ]
+  },
+  "PET90133280600": {
+    "number": "901 332 806 00",
+    "group": "AxleHardware",
+    "dimensions": {
+      "diameter": 20,
+      "pitch": 1.5,
+      "minor": 18.376202367904177,
+      "flats": 30,
+      "height": 22,
+      "floor": 16,
+      "slot": 4.5,
+      "crown": 28,
+      "slots": 6,
+      "profileEstimated": true
+    },
+    "rows": [
+      "P242-47"
+    ],
+    "name": "Axle nut M20 x 1.5 / DIN 935 trial",
+    "color": "#bfa175",
+    "volume": 8912.307763127184,
+    "lo": [
+      19.0,
+      -30.000000000000007,
+      -11.000000100000003
+    ],
+    "hi": [
+      53.641016151377556,
+      -8.881784197001252e-16,
+      11.000000100000005
+    ],
+    "checks": {
+      "slots": 6,
+      "leadSamples": 59
+    },
+    "exchange": [
+      0.0006132887519925134,
+      8.09079048183422e-06
+    ]
+  }
+}

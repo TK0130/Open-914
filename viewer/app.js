@@ -235,8 +235,19 @@ const portEngine=o=>portParts(o)||(boxEngine(o)&&!replacePorts(o));
 const portCar=o=>portParts(o)||(boxCar(o)&&!replacePorts(o));
 const pullStations=[0,65,75];
 const slopeGroups=['GA inclined case','GA inclined pushrods','GA inclined heads','GA inclined valves'];
+const thermalPart=o=>o.group==='GA heat exchanger trial';
+const thermalKit=o=>thermalPart(o)||thermalFixed.includes(o.key)||(pivotKit(o)&&!o.key.startsWith('GAPivotHead'));
+const heaterSide=(o,h)=>o.key.endsWith(h)&&(thermalPart(o)||thermalFixed.includes(o.key)||/^GA(PivotBail|RailCover|RailCork)/.test(o.key));
+const heatHand=()=>G.value==='bailright'?'R':G.value==='bailleft'?'L':'';
+const hxTag=()=>G.value.startsWith('tubehx')?G.value.slice(6).toUpperCase():'';
+const hxMoves=()=>thermalPulls[hxTag()];
+const hxViews=Object.keys(thermalPulls).map(k=>'tubehx'+k.toLowerCase());
+const heatRelease=()=>thermalBails[heatHand()].map(p=>({...p,hits:p.hits.length?[...p.hits,'GAPivotBail'+heatHand()]:[]}));
+const rightBails=Object.fromEntries(Object.entries(pivotMeshes).map(([key,m])=>[key,
+ {...m,turnHalf:true,lo:[3116-m.lo[0]-m.span[0],-m.lo[1]-m.span[1],m.lo[2]]}]));
+const flexShapes=()=>heatHand()==='R'?rightBails:pivotMeshes;
 const accessKey=()=>G.value.startsWith('access')?G.value.slice(6).toUpperCase():'';
-const flexView=()=>['pivotflex','pivotheat'].includes(G.value);
+const flexView=()=>!!heatHand()||['pivotflex','pivotheat'].includes(G.value);
 const pivotKit=o=>o.group==='GA pivot study'||(clipKit(o)&&!/^GA(ClipBail|RailHead)/.test(o.key));
 const pivotCover=o=>/^GA(Pivot(Head|Bail)|Rail(Cork|Cover))L$/.test(o.key);
 const accessIds=Object.keys(accessTrials).map(tag=>'access'+tag.toLowerCase());
@@ -258,13 +269,13 @@ const railKit=o=>railPart(o)||((linked(o)||slopeKit(o))&&!/^GA(SlopeHead|Form|Li
 const linkViews=['linkfit','linkhead','linkcycle','linkarms','linkpull'];
 const linked=o=>o.group==='GA inclined rockers';
 const rockerMotion=()=>['cliphead','clipwire','railhead','railcycle','linkcycle','linkhead'].includes(G.value);
-const slopeViews=['pivotfit',...clipViews,...railViews,...linkViews,'slopefit','slopehead','slopecycle','slopegear','slopecase','slopepull'];
+const slopeViews=['thermalfit','pivotfit',...clipViews,...railViews,...linkViews,'slopefit','slopehead','slopecycle','slopegear','slopecase','slopepull'];
 const slopeKit=o=>slopeGroups.includes(o.group)||['GA head hardware','GA slotted cylinders'].includes(o.group)||trialShaft(o)||/^GAForm(Cover|Cork)/.test(o.key);
 const slopeAngle=slopeData.angle_deg*Math.PI/180;
 const gridGroups=['GA case grid','GA slotted cylinders','GA head grid','GA head hardware'];
 const gridViews=['gridfit','gridcore','griddeck','gridfix','gridmount','gridlimit','gridpull'];
 const gridFrame=o=>gridGroups.includes(o.group)||trialShaft(o)||/^GA(PortGuide|Path(Tube|Seal))/.test(o.key);
-const pulling=()=>flexView()||accessIds.includes(G.value)||['portpull','gridpull','slopepull','linkpull','railpull','clippull','clipsection','clipbail'].includes(G.value);
+const pulling=()=>!!hxMoves()||flexView()||accessIds.includes(G.value)||['portpull','gridpull','slopepull','linkpull','railpull','clippull','clipsection','clipbail'].includes(G.value);
 const gridStops=Object.keys(gridPull.EAR.poses_mm3).filter(d=>Object.values(gridPull).every(r=>d in r.poses_mm3)).map(Number).sort((a,b)=>a-b);
 function pullContacts(mm){
  const hits=new Set();
@@ -297,6 +308,9 @@ const breatherExtras=new Set(('AuxGAHookA AuxGAHookF AuxGAPin AuxGAPlug AuxGASpr
  'InBootAL InBootAR InBootFL InBootFR TBCoil TBDisc TBLever TBScrewL TBScrewR TBSeal TBSpindle TBSwitch').split(' '));
 const breatherFit=o=>breatherGroups.includes(o.group)||breatherExtras.has(o.key)||(plugReview(o)&&!['VacPlenum','VacLine10'].includes(o.key));
 const serviceStudies={
+ ...Object.fromEntries(['thermalfit','heatpair','heatjoint','heaterduct','bailleft','bailright',...hxViews].map(k=>[k,
+  ['ThermalFit',['heatpair','heaterduct','bailleft','bailright'].includes(k)?'HeatShell':'PortJoints','ga-exhaust-joints']])),
+ heatcut:['PortSection','PortSection','ga-exhaust-joints'],
  pivotfit:['PivotFit','PivotBox','ga-service-access'],
  pivotflex:['PivotFit','PivotBox','ga-service-access'],
  pivotheat:['PivotFit','PivotBox','ga-service-access'],
@@ -424,6 +438,21 @@ const views={
  dashglass:['Through the windshield',dashGlass,'Exterior view of the closed instrument hood. Hide the pad to reveal the three gauge cases.'],
  dashback:['Instrument hood from outside',dashboard,'Same direction with the glass and cowl removed. Rotate to inspect the driver side.'],
  dashstrip:['Lower windshield strip',o=>o.key==='DashStrip','Two legs follow the turned flange under the windshield. Free profile and compression need measurements.'],
+ heatcut:['Exhaust port · section',o=>o.group==='GA exhaust sections','Section through the right front exhaust joint. Explode to inspect the copper ring, oval neck and drilled stud sleeves. The sealing land has incomplete support.'],
+ heatjoint:['Exhaust port · flange and ring',o=>/^GATherm(EarAR|SealAR)$/.test(o.key),'The 43 × 37 × 2 mm copper ring sits 25 mm above the sleeve faces. Select the section view to see the mating pipe and head.'],
+ heatpair:['Heat exchangers · pressed jackets',o=>/^GATherm(?!Head)/.test(o.key)||/^(FlowPlate|HXEnd|HungHXRear)[LR]$/.test(o.key),'Explode both jackets to see the paired primaries, formed center valleys, seam returns, oval port joints and stepped elbows. STEP contains the shells and elbows.'],
+ heaterduct:['Heater elbows · sockets',o=>/^(GAThermElbow|HeatBox|FlowPlate)[LR]$/.test(o.key),'Each elbow has a flapper spigot, standing seam and reduced end with two screw holes. The bends interpolate the existing end stations.'],
+ thermalfit:['GA heads · revised heat exchangers',thermalKit,'258-part static trial including both upper tins, flapper housings and exhaust joints. Tube extraction, bail travel and sealing support remain unresolved.'],
+ bailleft:['Bail and revised heater · left',o=>heaterSide(o,'L'),'Rotate the wire to see sampled interference in red. The first left contact is with the elbow at 26°. The motion is prescribed, with no load test.'],
+ bailright:['Bail and revised heater · right',o=>heaterSide(o,'R'),'The right wire first intersects the upper jacket at the 60° sample. Red indicates solid overlap with the moving wire.'],
+ ...Object.fromEntries(Object.keys(thermalPulls).map(tag=>{
+   const side=tag[2],front=(tag[1]==='A')===(side==='R');
+   const title=(side==='R'?'Right ':'Left ')+(front?'front ':'rear ')+(tag[0]==='I'?'inlet':'exhaust')+' · revised joint';
+   const shown=o=>o.key==='GAThermHead'+side||o.key==='GASlopeCase'+side||
+    (o.key.endsWith(tag)&&/^GASlope(Tube|SealInner|SealOuter)/.test(o.key))||
+    (o.key.endsWith(side)&&/^GATherm(Ear[AB]|Seal[AB]|Elbow)/.test(o.key));
+   return ['tubehx'+tag.toLowerCase(),[title,shown,'Same withdrawal path with new port hardware. Red marks sampled contact. The complete fixture was used for checks. Only the receivers, seals, elbow and stud sleeves are displayed here.']];
+ })),
  pivotflex:['Bail flex · bench',pivotCover,'Move the slider to inspect 20 trial shapes. Both pins slide in the revised bosses. The rise is imposed. Wire stiffness, preload and clearance between poses remain unverified.'],
  pivotheat:['Bail flex · heater fitted',o=>pivotCover(o)||(o.key.endsWith('L')&&accessContext.includes(o.key)),'Red marks measured wire overlap with the left heater hardware. The inlet elbow already intersects the wire at rest. The downloads contain the seated head trial.'],
  pivotfit:['GA heads · revised pivots',pivotKit,'224 parts with the hinge bosses at the height of the two stamped grooves. Explode for inspection. The revised axis is an estimate.'],
@@ -848,7 +877,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study','GA cable trial','GA inclined rockers','GA revised rocker boxes','GA barrel rockers','GA pivot study','GA tube sections','GA retaining wires','GA slotted bearings',...slopeGroups,...gridGroups,'GA service bores','GA shaft fixture',...formedGroups,...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study','GA cable trial','GA inclined rockers','GA revised rocker boxes','GA barrel rockers','GA heat exchanger trial','GA exhaust sections','GA pivot study','GA tube sections','GA retaining wires','GA slotted bearings',...slopeGroups,...gridGroups,'GA service bores','GA shaft fixture',...formedGroups,...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -952,6 +981,7 @@ async function unpack(o,context=gl){
  const raw=new Uint16Array(data,0,nv),p=new Float32Array(nv),n=new Float32Array(nv);
  const end=nv*2+o.faces*(o.wide?12:6);
  const f=o.wide?new Uint32Array(data.slice(nv*2,end)):new Uint16Array(data,nv*2,3*o.faces);
+ if(o.turnHalf)for(let i=0;i<nv;i+=3){raw[i]=65535-raw[i];raw[i+1]=65535-raw[i+1];}
  if(o.turnZ)for(let i=0;i<nv;i+=3){
    const a=raw[i],b=raw[i+1];
    raw[i]=o.turnZ>0?65535-b:b;
@@ -1133,13 +1163,15 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  }
  const slopeMode=G.value==='slopepull';
  const gridMode=G.value==='gridpull';
- const pulls=flexView()?flexFrames(G.value==='pivotheat'):accessTrials[accessKey()]|| (clipAccess()?clipPath:G.value==='clipbail'?clipBail:G.value==='railpull'?railPull:G.value==='linkpull'?linkPull:null);
+ const pulls=heatHand()?heatRelease():hxMoves()?hxMoves():flexView()?flexFrames(G.value==='pivotheat'):accessTrials[accessKey()]|| (clipAccess()?clipPath:G.value==='clipbail'?clipBail:G.value==='railpull'?railPull:G.value==='linkpull'?linkPull:null);
  const tilt=pulls&&!secondary&&!solo?pulls[+range.value]:null;
  const pull=tilt?tilt.mm:!secondary&&pulling()&&!solo?(gridMode?gridStops:pullStations)[+range.value]:null;
  const witness=slopeMode&&pull!==null?['','Tube','SealOuter'][+range.value]:'';
  const touched=tilt?new Set(tilt.hits):gridMode&&pull!==null?pullContacts(pull):null;
  if(tilt&&!at&&flexView()){
   $('trialReadout').textContent=tilt.deg+'° · '+tilt.lift_mm+' mm lift · '+(tilt.hits.length?'Heater contact':tilt.deg?'No overlap at pose':'Seated');
+ }else if(tilt&&!at&&hxMoves()){
+  $('trialReadout').textContent=Number(tilt.mm.toFixed(2))+' mm · '+(tilt.ring?'Inner seal contact':tilt.hits.length?'Contact':'No hit at sample');
  }else if(tilt&&!at&&accessTrials[accessKey()]){
   $('trialReadout').textContent=Number(tilt.mm.toFixed(2))+' mm · '+Number(tilt.deg.toFixed(2))+'° · '+(tilt.hits.length?'Contact':'No hit at sample');
  }else if(tilt&&!at&&clipAccess()){
@@ -1229,7 +1261,9 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  if(G.value==='pressure'&&o.key.startsWith('GAOilRelief'))shift[1]+=64;
  if((railViews.includes(G.value)||clipViews.includes(G.value))&&o.key.startsWith('GARailHead'))shift.fill(0);
  if(clipViews.includes(G.value)&&o.key.startsWith('GAClipBail'))shift[1]*=G.value==='clipfit'?2.4:1;
- if(G.value==='pivotfit'&&o.key.startsWith('GAPivotBail'))shift[1]*=2.4;
+ if(G.value==='heatcut'&&o.key==='GAPortCutHeadR')shift.fill(0);
+ if(G.value==='heatcut'&&o.key!=='GAPortCutHeadR')shift[2]-=44;
+ if(['thermalfit','pivotfit'].includes(G.value)&&o.key.startsWith('GAPivotBail'))shift[1]*=2.4;
  if(['railfit','clipfit','pivotfit'].includes(G.value)&&/^GARail(Cork|Cover)/.test(o.key))shift[1]*=3;
  if(G.value==='boxseat'&&o.key.startsWith('GAFormHead'))shift.fill(0);
  if(G.value==='rockerfit'){
@@ -1258,9 +1292,12 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  }else o.shift=secondary?shift.map(x=>x*range.value/100):exploded(o,shift);
  if(tilt){
   o.shift=[0,0,0];
-  if(flexView()&&o.key==='GAPivotBailL'){
-   const a=tilt.deg*pi/180,c=Math.cos(a),s=Math.sin(a);
-   o.joint=[c,s,-282*(1-c)-55*s,-55*(1-c)+282*s];
+  if(flexView()&&o.key==='GAPivotBail'+(heatHand()||'L')){
+   const hand=heatHand()==='R'?1:-1;
+   const a=-hand*tilt.deg*pi/180,c=Math.cos(a),s=Math.sin(a);
+   o.joint=[c,s,hand*282*(1-c)-55*s,-55*(1-c)-hand*282*s];
+  }else if(hxMoves()){
+   if(o.key.endsWith(hxTag())){o.shift=tilt.shift.slice();o.joint=tilt.joint;}
   }else if(accessTrials[accessKey()]){
    if(o.key.endsWith(accessKey())){o.shift=tilt.shift.slice();o.joint=tilt.joint;}
   }else if(G.value==='clipbail'&&o.key==='GAClipBailL'){
@@ -1338,7 +1375,7 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  if(o.compression<0)gl.uniform3f(U('springAxis'),Math.cos(slopeAngle),-Math.sin(slopeAngle),slopeData.face_z_mm);
  gl.uniform1f(U('compression'),o.compression||0);
  gl.uniform4fv(U('joint'),o.joint);gl.uniform4fv(U('lid'),o.lid);
- const mesh=tilt&&flexView()&&o.key==='GAPivotBailL'&&tilt.lift_mm?pivotMeshes[tilt.lift_mm]:o;
+ const mesh=tilt&&flexView()&&o.key==='GAPivotBail'+(heatHand()||'L')&&tilt.lift_mm?flexShapes()[tilt.lift_mm]:o;
  gl.bindVertexArray(mesh.vao);gl.uniform3fv(U('off'),o.shift.map((x,i)=>x-mid[i]));
  gl.uniform1i(U('topFinish'),o.key==='E10');
  gl.uniform1i(U('chrome'),(o!==pick||solo)&&(o.key==='B01'||o.key==='B05'||o.key.startsWith('B04')||/^G0[3456]|^Release(Lever|Lock|Pivot)|^GearLever$/.test(o.key)));
@@ -1362,6 +1399,8 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
 function pose(a=-.63,e=.39){az=a;el=e;zoom=1;pan=[0,0];draw()}
 function viewFor(o){
  if(o.key==='DashStrip')return 'dashstrip';
+ if(thermalPart(o))return 'thermalfit';
+ if(o.group==='GA exhaust sections')return 'heatcut';
  if(o.group==='GA pivot study')return 'pivotfit';
  if(clipPart(o))return 'clipfit';
  if(o.group==='GA tube sections')return 'clipsection';
@@ -1477,12 +1516,12 @@ async function show(){
  $('shaftControl').hidden=!shiftStudy()||solo;
  $('sliderTitle').textContent=flexView()||G.value==='clipbail'?'Rotate bail':pulling()?'Pull tube':shiftStudy()?'Ball travel':wiping()?'Crank':opening()?'Opening':wheelTest()?'Camber':trialView()?'Move aft':'Explode';
  $('trialReadout').hidden=(!pulling()&&!shiftStudy()&&!trialView()&&!wheelTest()&&!opening()&&!wiping())||solo;
- $('range').max=flexView()?pivotPoses.length-1:accessTrials[accessKey()]?accessTrials[accessKey()].length-1:clipAccess()?clipPath.length-1:G.value==='clipbail'?clipBail.length-1:G.value==='railpull'?railPull.length-1:G.value==='linkpull'?linkPull.length-1:G.value==='gridpull'?gridStops.length-1:pulling()?2:shiftStudy()?4:wiping()?wiperMotion.poses.length-1:opening()?lidStudy().poses.length-1:wheelTest()?50:trialView()?carrierTravel.dx:300;
+ $('range').max=hxMoves()?hxMoves().length-1:flexView()?pivotPoses.length-1:accessTrials[accessKey()]?accessTrials[accessKey()].length-1:clipAccess()?clipPath.length-1:G.value==='clipbail'?clipBail.length-1:G.value==='railpull'?railPull.length-1:G.value==='linkpull'?linkPull.length-1:G.value==='gridpull'?gridStops.length-1:pulling()?2:shiftStudy()?4:wiping()?wiperMotion.poses.length-1:opening()?lidStudy().poses.length-1:wheelTest()?50:trialView()?carrierTravel.dx:300;
  updateScopes();
  $('range').disabled=active.length<2;$('restore').disabled=!hidden.size;
  listing();inspect.follow();
  try{
- const todo=active.concat(flexView()?Object.values(pivotMeshes):[]).filter(o=>!o.vao);
+ const todo=active.concat(flexView()?Object.values(flexShapes()):[]).filter(o=>!o.vao);
  for(let i=0;i<todo.length;i+=12){
  if(id!==seq)return;
  $('loading').hidden=false;$('loading').textContent='Preparing geometry · '+i+' / '+todo.length;
@@ -1517,6 +1556,13 @@ function change(){
  else if(G.value==='boxarms')pose(-1.38,-.74);
  else if(G.value==='porthead')pose(-.28,.31);
  else if(G.value==='cliphead')pose(-.36,-.21);
+ else if(G.value==='heatcut')pose(-1.43,.12);
+ else if(G.value==='heatjoint')pose(-.67,.62);
+ else if(G.value==='heaterduct')pose(-1.13,.48);
+ else if(G.value==='heatpair')pose(-.44,.8);
+ else if(G.value==='thermalfit')pose(-.94,-.58);
+ else if(heatHand())pose(heatHand()==='R'?2.4:-.72,-.29);
+ else if(hxMoves())pose(hxTag()[2]==='R'?1.85:-1.28,-.68);
  else if(flexView())pose(-.69,-.32);
  else if(G.value==='accessfit')pose(-.96,-.67);
  else if(accessTrials[accessKey()])pose(accessKey()[2]==='R'?1.85:-1.28,-.68);

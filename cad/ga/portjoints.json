@@ -1,0 +1,156 @@
+{
+  "GAThermSealAR": [
+    "Oval copper ring A R",
+    "P168-08",
+    "#b59a74",
+    [
+      -0.0,
+      -0.0,
+      -42.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermPipeAR": [
+    "Oval to round primary A R",
+    "P167-30",
+    "#928575",
+    [
+      0.0,
+      100.0,
+      0.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermEarAR": [
+    "Twin sleeve flange A R",
+    "P167-30",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -81.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermSealBR": [
+    "Oval copper ring B R",
+    "P168-08",
+    "#b59a74",
+    [
+      -0.0,
+      -0.0,
+      -42.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermPipeBR": [
+    "Oval to round primary B R",
+    "P167-30",
+    "#928575",
+    [
+      -0.0,
+      -105.0,
+      -0.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermEarBR": [
+    "Twin sleeve flange B R",
+    "P167-30",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -81.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermHeadR": [
+    "Three-stud head with oval exhaust sockets R",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      0.0,
+      192.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermSealAL": [
+    "Oval copper ring A L",
+    "P168-08",
+    "#b59a74",
+    [
+      -0.0,
+      -0.0,
+      -42.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermPipeAL": [
+    "Oval to round primary A L",
+    "P167-20",
+    "#928575",
+    [
+      -0.0,
+      -100.0,
+      -0.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermEarAL": [
+    "Twin sleeve flange A L",
+    "P167-20",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -81.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermSealBL": [
+    "Oval copper ring B L",
+    "P168-08",
+    "#b59a74",
+    [
+      -0.0,
+      -0.0,
+      -42.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermPipeBL": [
+    "Oval to round primary B L",
+    "P167-20",
+    "#928575",
+    [
+      0.0,
+      105.0,
+      0.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermEarBL": [
+    "Twin sleeve flange B L",
+    "P167-20",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -81.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermHeadL": [
+    "Three-stud head with oval exhaust sockets L",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      0.0,
+      192.0
+    ],
+    "GA heat exchanger trial"
+  ]
+}

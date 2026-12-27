@@ -1,0 +1,68 @@
+{
+  "GAThermElbowL": [
+    "Stepped warm air elbow L",
+    "P167-43",
+    "#676d71",
+    [
+      -100.0,
+      0.0,
+      75.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermUpperL": [
+    "Upper double-drawn heater jacket L",
+    "P167-20",
+    "#a8a499",
+    [
+      0.0,
+      0.0,
+      130.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermLowerL": [
+    "Lower double-drawn heater jacket L",
+    "P167-20",
+    "#a8a499",
+    [
+      -0.0,
+      -0.0,
+      -130.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermElbowR": [
+    "Stepped warm air elbow R",
+    "P167-43",
+    "#676d71",
+    [
+      -100.0,
+      0.0,
+      75.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermUpperR": [
+    "Upper double-drawn heater jacket R",
+    "P167-30",
+    "#a8a499",
+    [
+      0.0,
+      0.0,
+      130.0
+    ],
+    "GA heat exchanger trial"
+  ],
+  "GAThermLowerR": [
+    "Lower double-drawn heater jacket R",
+    "P167-30",
+    "#a8a499",
+    [
+      -0.0,
+      -0.0,
+      -130.0
+    ],
+    "GA heat exchanger trial"
+  ]
+}

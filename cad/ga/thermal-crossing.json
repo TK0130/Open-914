@@ -1,0 +1,970 @@
+{
+  "IAR": [
+    {
+      "mm": 150.25596174581523,
+      "dy": -16,
+      "seal": "GAThermSealAR",
+      "distance_mm": 1.5254122910895276,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 152.27344037901145,
+      "dy": -14,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.7248830073023463,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 154.29091901220764,
+      "dy": -12,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.07342918222781666,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 156.30839764540383,
+      "dy": -10,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 0.43213
+    },
+    {
+      "mm": 158.32587627860005,
+      "dy": -8,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 1.53056
+    },
+    {
+      "mm": 160.34335491179624,
+      "dy": -6,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 2.24984
+    },
+    {
+      "mm": 162.36083354499243,
+      "dy": -4,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 2.24953
+    },
+    {
+      "mm": 164.37831217818865,
+      "dy": -2,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 1.54814
+    },
+    {
+      "mm": 166.39579081138484,
+      "dy": 0,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 0.51876
+    },
+    {
+      "mm": 168.41326944458103,
+      "dy": 2,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 0.0032
+    },
+    {
+      "mm": 170.43074807777725,
+      "dy": 4,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.5178419480970168,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 172.44822671097344,
+      "dy": 6,
+      "seal": "GAThermSealAR",
+      "distance_mm": 1.2320508058592152,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 174.46570534416963,
+      "dy": 8,
+      "seal": "GAThermSealAR",
+      "distance_mm": 2.0719422411295514,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 176.48318397736583,
+      "dy": 10,
+      "seal": "GAThermSealAR",
+      "distance_mm": 3.0293080526848275,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 178.50066261056202,
+      "dy": 12,
+      "seal": "GAThermSealAR",
+      "distance_mm": 4.09533130290315,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 180.51814124375824,
+      "dy": 14,
+      "seal": "GAThermSealAR",
+      "distance_mm": 5.260797729820495,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 182.53561987695446,
+      "dy": 16,
+      "seal": "GAThermSealAR",
+      "distance_mm": 6.516368943466582,
+      "overlap_mm3": 0
+    }
+  ],
+  "EAR": [
+    {
+      "mm": 149.25326312290122,
+      "dy": -16,
+      "seal": "GAThermSealAR",
+      "distance_mm": 5.194554781677693,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 151.25933371475182,
+      "dy": -14,
+      "seal": "GAThermSealAR",
+      "distance_mm": 4.134335584504808,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 153.26540430660242,
+      "dy": -12,
+      "seal": "GAThermSealAR",
+      "distance_mm": 3.1857355887623684,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 155.27147489845302,
+      "dy": -10,
+      "seal": "GAThermSealAR",
+      "distance_mm": 2.358611254859835,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 157.27754549030362,
+      "dy": -8,
+      "seal": "GAThermSealAR",
+      "distance_mm": 1.6618542682129438,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 159.2836160821542,
+      "dy": -6,
+      "seal": "GAThermSealAR",
+      "distance_mm": 1.1028940528006628,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 161.2896866740048,
+      "dy": -4,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.6873066854934514,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 163.2957572658554,
+      "dy": -2,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.4186178831545718,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 165.301827857706,
+      "dy": 0,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.29834426189977814,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 167.3078984495566,
+      "dy": 2,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.3262393742377893,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 169.31396904140718,
+      "dy": 4,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.5006355556158261,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 171.32003963325778,
+      "dy": 6,
+      "seal": "GAThermSealAR",
+      "distance_mm": 0.8187462775869705,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 173.32611022510838,
+      "dy": 8,
+      "seal": "GAThermSealAR",
+      "distance_mm": 1.276834915521384,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 175.33218081695895,
+      "dy": 10,
+      "seal": "GAThermSealAR",
+      "distance_mm": 1.8702381767934766,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 177.33825140880958,
+      "dy": 12,
+      "seal": "GAThermSealAR",
+      "distance_mm": 2.5933075512864336,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 179.34432200066016,
+      "dy": 14,
+      "seal": "GAThermSealAR",
+      "distance_mm": 3.439364464026244,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 181.35039259251076,
+      "dy": 16,
+      "seal": "GAThermSealAR",
+      "distance_mm": 4.400748145858402,
+      "overlap_mm3": 0
+    }
+  ],
+  "IBR": [
+    {
+      "mm": 149.72610066561742,
+      "dy": -16,
+      "seal": "GAThermSealBR",
+      "distance_mm": 6.227402691969543,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 151.73755089010518,
+      "dy": -14,
+      "seal": "GAThermSealBR",
+      "distance_mm": 5.082308607806368,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 153.74900111459294,
+      "dy": -12,
+      "seal": "GAThermSealBR",
+      "distance_mm": 4.039382684905912,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 155.7604513390807,
+      "dy": -10,
+      "seal": "GAThermSealBR",
+      "distance_mm": 3.1087268512316513,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 157.77190156356846,
+      "dy": -8,
+      "seal": "GAThermSealBR",
+      "distance_mm": 2.2999762156507675,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 159.7833517880562,
+      "dy": -6,
+      "seal": "GAThermSealBR",
+      "distance_mm": 1.6218119518110647,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 161.79480201254395,
+      "dy": -4,
+      "seal": "GAThermSealBR",
+      "distance_mm": 1.0814924736010554,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 163.80625223703169,
+      "dy": -2,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.6844906014331726,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 165.81770246151945,
+      "dy": 0,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.4343201910630048,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 167.8291526860072,
+      "dy": 2,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.33259056675339693,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 169.84060291049497,
+      "dy": 4,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.3792481556688381,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 171.85205313498273,
+      "dy": 6,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.5728910989130833,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 173.86350335947049,
+      "dy": 8,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.9110222551611379,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 175.87495358395824,
+      "dy": 10,
+      "seal": "GAThermSealBR",
+      "distance_mm": 1.390155190053887,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 177.88640380844598,
+      "dy": 12,
+      "seal": "GAThermSealBR",
+      "distance_mm": 2.005776454932703,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 179.89785403293374,
+      "dy": 14,
+      "seal": "GAThermSealBR",
+      "distance_mm": 2.7522443657293714,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 181.90930425742147,
+      "dy": 16,
+      "seal": "GAThermSealBR",
+      "distance_mm": 3.6227324871544333,
+      "overlap_mm3": 0
+    }
+  ],
+  "EBR": [
+    {
+      "mm": 151.38435118299586,
+      "dy": -16,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.7602824648970572,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 153.41466788444023,
+      "dy": -14,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.06299043063518718,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 155.44498458588458,
+      "dy": -12,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 0.57877
+    },
+    {
+      "mm": 157.47530128732893,
+      "dy": -10,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 1.94755
+    },
+    {
+      "mm": 159.50561798877328,
+      "dy": -8,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 2.87237
+    },
+    {
+      "mm": 161.53593469021763,
+      "dy": -6,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 3.00792
+    },
+    {
+      "mm": 163.56625139166198,
+      "dy": -4,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 2.33983
+    },
+    {
+      "mm": 165.59656809310636,
+      "dy": -2,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 1.09902
+    },
+    {
+      "mm": 167.6268847945507,
+      "dy": 0,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.0,
+      "overlap_mm3": 0.11083
+    },
+    {
+      "mm": 169.65720149599505,
+      "dy": 2,
+      "seal": "GAThermSealBR",
+      "distance_mm": 0.30234841473004126,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 171.68751819743943,
+      "dy": 4,
+      "seal": "GAThermSealBR",
+      "distance_mm": 1.0062952921927792,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 173.71783489888378,
+      "dy": 6,
+      "seal": "GAThermSealBR",
+      "distance_mm": 1.837759523883532,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 175.74815160032813,
+      "dy": 8,
+      "seal": "GAThermSealBR",
+      "distance_mm": 2.788294036934458,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 177.77846830177248,
+      "dy": 10,
+      "seal": "GAThermSealBR",
+      "distance_mm": 3.848928005535494,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 179.80878500321683,
+      "dy": 12,
+      "seal": "GAThermSealBR",
+      "distance_mm": 5.01035180000592,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 181.83910170466118,
+      "dy": 14,
+      "seal": "GAThermSealBR",
+      "distance_mm": 6.263165248532375,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 183.86941840610555,
+      "dy": 16,
+      "seal": "GAThermSealBR",
+      "distance_mm": 7.598138339892133,
+      "overlap_mm3": 0
+    }
+  ],
+  "IAL": [
+    {
+      "mm": 150.25596174581523,
+      "dy": -16,
+      "seal": "GAThermSealBL",
+      "distance_mm": 1.525412291089524,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 152.27344037901145,
+      "dy": -14,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.7248830073023329,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 154.29091901220764,
+      "dy": -12,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.07342918222785584,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 156.30839764540383,
+      "dy": -10,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 0.43213
+    },
+    {
+      "mm": 158.32587627860005,
+      "dy": -8,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 1.53056
+    },
+    {
+      "mm": 160.34335491179624,
+      "dy": -6,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 2.24984
+    },
+    {
+      "mm": 162.36083354499243,
+      "dy": -4,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 2.24953
+    },
+    {
+      "mm": 164.37831217818865,
+      "dy": -2,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 1.54814
+    },
+    {
+      "mm": 166.39579081138484,
+      "dy": 0,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 0.51876
+    },
+    {
+      "mm": 168.41326944458103,
+      "dy": 2,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 0.0032
+    },
+    {
+      "mm": 170.43074807777725,
+      "dy": 4,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.517841948096821,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 172.44822671097344,
+      "dy": 6,
+      "seal": "GAThermSealBL",
+      "distance_mm": 1.2320508058592001,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 174.46570534416963,
+      "dy": 8,
+      "seal": "GAThermSealBL",
+      "distance_mm": 2.071942241129527,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 176.48318397736583,
+      "dy": 10,
+      "seal": "GAThermSealBL",
+      "distance_mm": 3.0293080526848386,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 178.50066261056202,
+      "dy": 12,
+      "seal": "GAThermSealBL",
+      "distance_mm": 4.095331302903301,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 180.51814124375824,
+      "dy": 14,
+      "seal": "GAThermSealBL",
+      "distance_mm": 5.260797729820477,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 182.53561987695446,
+      "dy": 16,
+      "seal": "GAThermSealBL",
+      "distance_mm": 6.51636894346653,
+      "overlap_mm3": 0
+    }
+  ],
+  "EAL": [
+    {
+      "mm": 149.25326312290122,
+      "dy": -16,
+      "seal": "GAThermSealBL",
+      "distance_mm": 5.194554781677693,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 151.25933371475182,
+      "dy": -14,
+      "seal": "GAThermSealBL",
+      "distance_mm": 4.134335584504795,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 153.26540430660242,
+      "dy": -12,
+      "seal": "GAThermSealBL",
+      "distance_mm": 3.1857355887623666,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 155.27147489845302,
+      "dy": -10,
+      "seal": "GAThermSealBL",
+      "distance_mm": 2.3586112548598472,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 157.27754549030362,
+      "dy": -8,
+      "seal": "GAThermSealBL",
+      "distance_mm": 1.6618542682129307,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 159.2836160821542,
+      "dy": -6,
+      "seal": "GAThermSealBL",
+      "distance_mm": 1.102894052800651,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 161.2896866740048,
+      "dy": -4,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.6873066854934379,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 163.2957572658554,
+      "dy": -2,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.4186178831545629,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 165.301827857706,
+      "dy": 0,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.29834426189978214,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 167.3078984495566,
+      "dy": 2,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.3262393742377799,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 169.31396904140718,
+      "dy": 4,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.5006355556158301,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 171.32003963325778,
+      "dy": 6,
+      "seal": "GAThermSealBL",
+      "distance_mm": 0.8187462775869884,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 173.32611022510838,
+      "dy": 8,
+      "seal": "GAThermSealBL",
+      "distance_mm": 1.2768349155213523,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 175.33218081695895,
+      "dy": 10,
+      "seal": "GAThermSealBL",
+      "distance_mm": 1.8702381767934904,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 177.33825140880958,
+      "dy": 12,
+      "seal": "GAThermSealBL",
+      "distance_mm": 2.5933075512864376,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 179.34432200066016,
+      "dy": 14,
+      "seal": "GAThermSealBL",
+      "distance_mm": 3.4393644640262306,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 181.35039259251076,
+      "dy": 16,
+      "seal": "GAThermSealBL",
+      "distance_mm": 4.400748145858417,
+      "overlap_mm3": 0
+    }
+  ],
+  "IBL": [
+    {
+      "mm": 149.72610066561742,
+      "dy": -16,
+      "seal": "GAThermSealAL",
+      "distance_mm": 6.227402691969512,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 151.73755089010518,
+      "dy": -14,
+      "seal": "GAThermSealAL",
+      "distance_mm": 5.082308607806368,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 153.74900111459294,
+      "dy": -12,
+      "seal": "GAThermSealAL",
+      "distance_mm": 4.039382684905938,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 155.7604513390807,
+      "dy": -10,
+      "seal": "GAThermSealAL",
+      "distance_mm": 3.1087268512316637,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 157.77190156356846,
+      "dy": -8,
+      "seal": "GAThermSealAL",
+      "distance_mm": 2.29997621565075,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 159.7833517880562,
+      "dy": -6,
+      "seal": "GAThermSealAL",
+      "distance_mm": 1.6218119518110623,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 161.79480201254395,
+      "dy": -4,
+      "seal": "GAThermSealAL",
+      "distance_mm": 1.0814924736010505,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 163.80625223703169,
+      "dy": -2,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.6844906014331791,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 165.81770246151945,
+      "dy": 0,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.43432019106299774,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 167.8291526860072,
+      "dy": 2,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.3325905667533994,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 169.84060291049497,
+      "dy": 4,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.37924815566881614,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 171.85205313498273,
+      "dy": 6,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.572891098913082,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 173.86350335947049,
+      "dy": 8,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.9110222551611379,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 175.87495358395824,
+      "dy": 10,
+      "seal": "GAThermSealAL",
+      "distance_mm": 1.3901551900538964,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 177.88640380844598,
+      "dy": 12,
+      "seal": "GAThermSealAL",
+      "distance_mm": 2.0057764549327,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 179.89785403293374,
+      "dy": 14,
+      "seal": "GAThermSealAL",
+      "distance_mm": 2.7522443657293336,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 181.90930425742147,
+      "dy": 16,
+      "seal": "GAThermSealAL",
+      "distance_mm": 3.6227324871544186,
+      "overlap_mm3": 0
+    }
+  ],
+  "EBL": [
+    {
+      "mm": 151.38435118299586,
+      "dy": -16,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.7602824648970531,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 153.41466788444023,
+      "dy": -14,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.06299043063523128,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 155.44498458588458,
+      "dy": -12,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 0.57877
+    },
+    {
+      "mm": 157.47530128732893,
+      "dy": -10,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 1.94755
+    },
+    {
+      "mm": 159.50561798877328,
+      "dy": -8,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 2.87237
+    },
+    {
+      "mm": 161.53593469021763,
+      "dy": -6,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 3.00792
+    },
+    {
+      "mm": 163.56625139166198,
+      "dy": -4,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 2.33983
+    },
+    {
+      "mm": 165.59656809310636,
+      "dy": -2,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 1.09902
+    },
+    {
+      "mm": 167.6268847945507,
+      "dy": 0,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.0,
+      "overlap_mm3": 0.11083
+    },
+    {
+      "mm": 169.65720149599505,
+      "dy": 2,
+      "seal": "GAThermSealAL",
+      "distance_mm": 0.3023484147300573,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 171.68751819743943,
+      "dy": 4,
+      "seal": "GAThermSealAL",
+      "distance_mm": 1.0062952921927792,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 173.71783489888378,
+      "dy": 6,
+      "seal": "GAThermSealAL",
+      "distance_mm": 1.8377595238835205,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 175.74815160032813,
+      "dy": 8,
+      "seal": "GAThermSealAL",
+      "distance_mm": 2.7882940369344618,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 177.77846830177248,
+      "dy": 10,
+      "seal": "GAThermSealAL",
+      "distance_mm": 3.848928005535312,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 179.80878500321683,
+      "dy": 12,
+      "seal": "GAThermSealAL",
+      "distance_mm": 5.010351800005908,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 181.83910170466118,
+      "dy": 14,
+      "seal": "GAThermSealAL",
+      "distance_mm": 6.2631652485323395,
+      "overlap_mm3": 0
+    },
+    {
+      "mm": 183.86941840610555,
+      "dy": 16,
+      "seal": "GAThermSealAL",
+      "distance_mm": 7.59813833989208,
+      "overlap_mm3": 0
+    }
+  ]
+}

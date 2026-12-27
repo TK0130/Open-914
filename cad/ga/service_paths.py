@@ -13,7 +13,7 @@ def trial(tag,base,external,poses_only=False):
     origin=datum+V(hand*(bank_x+p.x),hand*p.y,p.z)
     n=V(hand*n.x,hand*n.y,n.z)
     fixed={k:q for k,q in base.items() if k.startswith('GAGridBarrel'+h) or
-           (k.endswith(h) and k.startswith(('GAPivotHead','GASlope','GAGrid'))
+           (k.endswith(h) and k.startswith(('GAPivotHead','GAThermHead','GASlope','GAGrid'))
             and not k.startswith('GASlopePush') and not k.endswith(('Tube'+tag,'SealOuter'+tag,'SealInner'+tag)))}
     assert poses_only or len(fixed)==65
     fixed.update({k:q for k,q in external.items() if k.endswith(h)})

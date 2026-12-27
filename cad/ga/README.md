@@ -159,6 +159,48 @@ The [1973–74 diagram](https://bowlsby.net/914/Classic/zTN_FI_Hose_Fuel_2.0L_19
 
 **Image reference CAD.** Confirm the line exit stations, rail spacing, regulator bracket, clamps, socket fit, bend limits and hot clearances on a GA engine. No pressure, sealing or fuel-system safety qualification is implied. These are model checks only.
 
+## GA exhaust joints
+
+[Port section](https://tk0130.github.io/Open-914/#heatcut) · [Stud sleeves](https://tk0130.github.io/Open-914/#heatjoint) · [Both exchangers](https://tk0130.github.io/Open-914/#heatpair) · [Elbow sockets](https://tk0130.github.io/Open-914/#heaterduct) · [258-part fixture](https://tk0130.github.io/Open-914/#thermalfit)
+
+[![Right port in section, both heater jackets and the two warm-air connections](thermal-review.png)](https://tk0130.github.io/Open-914/#heatcut)
+
+**Image reference CAD. Engine integration is on hold.** The revised interfaces clear the seated assembly. Only 80–81% of each pipe's contact area on the copper ring has head material directly behind it. Both cover wires hit heater parts during the trial release. All eight trial pushrod tube removal paths still have obstructions. These results describe this fixture and the chosen paths. They cannot establish leakage or access on a real car.
+
+### Evidence and dimensions
+
+The [US catalogue, plate 202-15](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=166) identifies 039 256 091 left and 039 256 092 right through GA 0 016 000, elbow 022 256 121, M8 nuts, 8.4 washers and M6 × 10 screws. The [seal listing](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=168) gives 039 256 251 for this application. Check the engine number before applying these references.
+
+| Feature | Evidence | Reconstruction in mm |
+| --- | --- | --- |
+| Exhaust joint | [VW Classic Parts](https://www.volkswagen-classic-parts.com/catalog/de_at/part/039256251) gives 43 × 37 × 2. The [ring photograph](https://www.heritagepartscentre.com/uk/039256251-sealing-ring-heat-exchanger-to-cylinder-head.html) shows the oval outline. | Use the listed size as the outside envelope. The elliptical profile and 36 × 30 opening are estimates. The pipe end measures 41.9 × 35.9 outside and 37.3 × 31.3 inside, transitioning to a round 33.6 OD and 29.8 bore. |
+| Flange and pads | A [Type 4 comparison](https://www.thesamba.com/vw/forum/viewtopic.php?p=10339194) reports about 21.5 from the pad to the installed gasket, [about 25 protrusion on the stock pipe](https://www.thesamba.com/vw/gallery/pix/2559761.jpg) and [23.5–24 on a replacement](https://www.thesamba.com/vw/gallery/pix/2559758.jpg). These are field measurements. | The pipe projects 25 above the flange. The head pads end 21.5 below the underside of the gasket, leaving 3.5 between pad and flange. Paired 17.3 OD sleeves are 19 tall with 8.7 bores. Sleeve dimensions and webs are photo estimates. The inherited 54 stud pitch needs measurement. |
+| Jacket | [Installed 914 teardown](https://www.aircoolednut.com/erkson/personal/porsche914-73/914_valve_adjust.htm) and [detail](https://www.aircoolednut.com/erkson/personal/porsche914-73/914_valve_adjust%20008.jpg) show the connection near the cover. Compare the [left exchanger](https://partworks.de/Waermetauscher-fuer-PORSCHE-914-4-2-0-039256091) and [SSI replacement pair](https://www.design911.co.uk/p/exhaust-heat-exchangers--stainless-steel-porsche-914-4-72-75/). | Two crowns, a shallow valley and edge returns follow 16 cross sections between X 1454 and 2182. The waist, relief around the eyes, 1.15 nominal wall and 5 wide seam are estimates. Existing end plates and muffler stations constrain the path. |
+| Warm-air connection | The [replacement elbow](https://www.heritagepartscentre.com/uk/022256121-heat-exchanger-connector-elbow.html) and [end detail](https://www.heritagepartscentre.com/media/catalog/product/0/2/022256121_1_4DEB3439-9E6A-46D1-B41D45FD4F82307F.JPG) show a reduced lip, seam and fastener hole. | A 59.6 OD spigot enters the existing 60 bore by 16. The elbow has a 56 bore, 58.2 reduced end and opposed 6.8 holes. The 36 radius bends interpolate between the current flapper and plate. The photo shows a straighter leg. Socket axes, clocking and the different left and right offsets are provisional. |
+
+The [generator](thermal_ports.py) derives one axis for each socket, ring, pipe and saddle from the inclined tube tracks at Y ±242. The two right X stations are 1510.105 and 1643.118. The left stations are 1472.882 and 1605.895. The gasket spans Z 118 to 120. Coordinates are model datums. The sleeve relief allows about 0.09 radial clearance at the round tube. Welds, fastening hardware, gasket crush and clamp loads are outside this test.
+
+### Interference and service results
+
+* [Static assembly](thermal-fit.json) combines 222 retained parts from PivotFit, 16 heater and tin parts and 20 new solids. All 324 candidate pairs tested clear at a 0.001 mm³ reporting threshold. The earlier [service access study](#ga-service-access) keeps its original geometry for comparison.
+* [Seal support](thermal-seats.json) intersects both bearing faces on the same plane. The pipe contacts 264.46 mm² of the 401.34 mm² ring. Only 211.88–214.30 mm² of that footprint is backed by the head. None of nine concentric test ellipses per joint has continuous support. The [25 mm section](PortSection.step) cuts through the front right joint.
+* [Rocker motion](thermal-stroke.json) clears on all eight full angular sweeps. Minimum sampled separation is 0.317 mm. The conservative lower bound is 0.047 mm. This checks only the modeled motion and its obstacles.
+* [Bail release](thermal-release.json) repeats 20 prescribed wire poses per bank. The [left bail](https://tk0130.github.io/Open-914/#bailleft) first hits the elbow at 26° and the jacket at 55°. The [right bail](https://tk0130.github.io/Open-914/#bailright) first hits the jacket at 60°. Excluding the detachable elbows and connecting pipes from the same pairwise results leaves the first contacts at 55° left and 60° right, both against upper jackets. Both wires reach a primary at 80°. These are sampled positions, without a spring force model.
+* Each 245 mm withdrawal reuses the prior nine-stage path against 82 obstacles. Eleven solid checks per tube supplement the interval bounds. A [second pass](thermal-crossing.json) adds 17 positions per tube at 2 mm lateral increments across the copper ring. It catches both IA collisions missed by the coarse samples. The viewer marks sampled interference in red.
+
+| Tube | Left and right trials | Observed obstruction |
+| --- | --- | --- |
+| IA | [L](https://tk0130.github.io/Open-914/#tubehxial) · [R](https://tk0130.github.io/Open-914/#tubehxiar) | Inner seal meets copper near 160.34 mm withdrawal, up to 2.25 mm³ in these samples. |
+| IB | [L](https://tk0130.github.io/Open-914/#tubehxibl) · [R](https://tk0130.github.io/Open-914/#tubehxibr) | Head contact at 24 mm and 4.45°. |
+| EA | [L](https://tk0130.github.io/Open-914/#tubehxeal) · [R](https://tk0130.github.io/Open-914/#tubehxear) | Tube and outer seal meet the head at 12 mm and 0.65°. |
+| EB | [L](https://tk0130.github.io/Open-914/#tubehxebl) · [R](https://tk0130.github.io/Open-914/#tubehxebr) | Head contact at 12 mm, then inner seal against copper near 161.54 mm, up to 3.01 mm³. |
+
+Before changing a route, measure the original head's sealing land and port opening relative to the pushrod tube bores, then record stud pitch, saddle height and the installed elbow axes. Compare the wire path with a filmed release on an original car with the heater connections removed as in the teardown.
+
+### Files and reproduction
+
+Download the [FreeCAD fixture](ThermalFit.FCStd), [heads and primary assemblies](PortJoints.step), [jacket halves and elbows](HeatShell.step) or [cutaway](PortSection.FCStd). Run [thermal_ports.py](thermal_ports.py), [thermal_shell.py](thermal_shell.py), [thermal_section.py](thermal_section.py) and [thermal_fit.py](thermal_fit.py) in the GA FreeCAD Python environment in that order. Run [thermal_motion.py](thermal_motion.py) with `rocker`, then `bail`, then without arguments for all tubes. Follow with [thermal_crossing.py](thermal_crossing.py) and [cooler_web.py](cooler_web.py) for the viewer. From the repository root run `python cad/fitments/exchange.py PortJoints HeatShell` with OCP for the [independent STEP comparison](thermal-exchange.json). The largest adaptive volume difference on the heads and elbows was under 0.00023 mm³. This tests the file transfer only.
+
 ## GA service access
 
 [Flex the bail](https://tk0130.github.io/Open-914/#pivotflex) · [With heater fitted](https://tk0130.github.io/Open-914/#pivotheat) · [Both heads](https://tk0130.github.io/Open-914/#pivotfit) · [Tin and exhaust](https://tk0130.github.io/Open-914/#accessfit)

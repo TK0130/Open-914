@@ -734,7 +734,7 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4,'PortHeads':10,'ShaftBench':36,'GridCase':2,'GridBarrels':4,'GridHeads':2,'HeadFix':48,'InclinedCase':2,'InclinedHeads':2,'InclinedGear':56,'InclinedTubes':32,'LinkGear':36,'RailArms':8,'RailBox':6,'ClipSet':12,'TubeSection':2,'PivotBox':4}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4,'PortHeads':10,'ShaftBench':36,'GridCase':2,'GridBarrels':4,'GridHeads':2,'HeadFix':48,'InclinedCase':2,'InclinedHeads':2,'InclinedGear':56,'InclinedTubes':32,'LinkGear':36,'RailArms':8,'RailBox':6,'ClipSet':12,'TubeSection':2,'PivotBox':4,'PortJoints':14,'HeatShell':6,'PortSection':4}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
@@ -760,7 +760,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable','PortHeads','ShaftBench','GridCase','GridBarrels','GridHeads','HeadFix','InclinedCase','InclinedHeads','InclinedGear','InclinedTubes','LinkGear','RailArms','RailBox','ClipSet','TubeSection','PivotBox'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable','PortHeads','ShaftBench','GridCase','GridBarrels','GridHeads','HeadFix','InclinedCase','InclinedHeads','InclinedGear','InclinedTubes','LinkGear','RailArms','RailBox','ClipSet','TubeSection','PivotBox','PortJoints','HeatShell','PortSection'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -1331,6 +1331,75 @@ for tag,samples in witness.items():
         assert min(r[-1] for r in step['checks'])==step['lower_mm']
         for j,k,a,b,speed,d,bound in step['checks']:
             assert 0<=j<7 and k in route['obstacles'] and 0<=a<b<=1 and abs(d-speed*(b-a)/2-bound)<1.e-8
+# The thermal fixture is a comparison in the GA frame. No old flanges or bails
+# from the installed engine should be counted a second time.
+thermal_fit=read(ga_folder/'thermal-fit.json')
+thermal_new=set(read(ga_folder/'portjoints.json'))|set(read(ga_folder/'heatshell.json'))
+thermal_items={k for k in pivot_items if not k.startswith('GAPivotHead')}|thermal_new|set(thermal_fit['kept'])
+assert len(thermal_items)==258 and features(ga_folder/'ThermalFit.FCStd')=={k:'Part::Feature' for k in thermal_items}
+assert len(thermal_fit['pairs_mm3'])==324 and not thermal_fit['conflicts_mm3']
+assert max(thermal_fit['pairs_mm3'].values())<.001
+thermal_seats=read(ga_folder/'thermal-seats.json')
+assert set(thermal_seats)==set(thermal_fit['seats'])=={'AL','AR','BL','BR'}
+for pos,r in thermal_seats.items():
+    seat=thermal_fit['seats'][pos]
+    assert seat['size_mm']==[37,43,2] and abs(r['ring_mm2']-math.pi*(18.5*21.5-15*18))<.001
+    assert abs(seat['head_mm2']-r['land_mm2'])<.001 and abs(seat['pipe_mm2']-r['pipe_mm2'])<.001
+    assert 210<r['backed_mm2']<215<r['pipe_mm2']<r['land_mm2']<r['ring_mm2']
+    assert len(r['tracks_mm'])==9 and all(0<c<b-1 for a,b,c in r['tracks_mm'])
+thermal_exchange=read(ga_folder/'thermal-exchange.json')
+assert set(thermal_exchange)=={k+h for k in ('PortJoints-GAThermHead','HeatShell-GAThermElbow') for h in 'LR'}
+assert all(max(r[k] for k in ('boundary_mm','adaptive_delta_mm3','centroid_delta_mm'))<.001 for r in thermal_exchange.values())
+thermal_js=(root/'viewer/portjoints.js').read_text(encoding='utf8').splitlines()
+def thermal_variable(name):
+    prefix='const '+name+'='
+    return json.loads(next(line[len(prefix):-1] for line in thermal_js if line.startswith(prefix)))
+thermal_bails=read(ga_folder/'thermal-release.json')
+assert thermal_variable('thermalBails')==thermal_bails and thermal_variable('thermalFixed')==thermal_fit['kept']
+for h,angle in [('L',26),('R',60)]:
+    poses=thermal_bails[h]
+    assert len(poses)==20 and next(p['deg'] for p in poses if p['hits'])==angle
+    # Detach the heater elbow and connecting pipe without changing the prescribed motion.
+    loose={'GAThermElbow'+h,'GAPathPipe'+h,'FlowPipe'+h}
+    first=next(p for p in poses if set(p['hits'])-loose)
+    assert first['deg']==(55 if h=='L' else 60) and set(first['hits'])-loose=={'GAThermUpper'+h}
+    assert next(p['deg'] for p in poses if 'GAThermPipeA'+h in p['hits'])==80
+    for p,old in zip(poses,pivot_motion['banks'][h]['poses']):
+        assert (p['deg'],p['lift_mm'])==(old['deg'],old['lift_mm'])
+        assert set(p['checks_mm3'])<=thermal_items and p['hits']==[k for k,v in p['checks_mm3'].items() if v>.001]
+        assert not any(k.startswith(('GARail','GAThermHead')) for k in p['hits'])
+thermal_stroke=read(ga_folder/'thermal-stroke.json')
+thermal_cross=read(ga_folder/'thermal-crossing.json')
+thermal_moves=thermal_variable('thermalPulls')
+assert set(thermal_stroke)==set(thermal_cross)==set(thermal_moves)==set(rail_motion)
+for tag,r in thermal_stroke.items():
+    assert r['peak_rad']==rail_motion[tag]['peak_rad'] and min(a[-1] for a in r['bounds'])==r['lower_mm']>.04
+    assert r['bounds'][0][0]==0 and r['bounds'][-1][1]==r['peak_rad']
+    assert all(a[1]==b[0] for a,b in zip(r['bounds'],r['bounds'][1:]))
+    assert all(d>.31 and v==0 for a,d,v in r['samples'])
+    route=read(ga_folder/('thermal-'+tag+'.json'))
+    assert route['outside_mm3']==clip_path['outside_mm3'] and route['tube']==tag
+    assert len(set(route['obstacles']))==82 and set(route['obstacles'])<=thermal_items
+    assert len(route['stages'])==9 and route['samples']==read(ga_folder/('access-'+tag+'.json'))['samples']
+    for step in route['stages']:
+        assert min(v[-1] for v in step['checks'])==step['lower_mm']
+        for j,k,a,b,speed,d,bound in step['checks']:
+            assert k in route['obstacles'] and abs(d-speed*(b-a)/2-bound)<1.e-8
+    assert len(route['witness'])==11 and not route['witness'][0]['hits']
+    browser=thermal_moves[tag]
+    assert any(p['hits'] for p in browser)
+    assert [p for p in browser if not p.get('ring')]==[dict(route['samples'][t['sample']],hits=t['hits']) for t in route['witness']]
+    for t in route['witness']:
+        assert t['hits']==sorted({k for pair,v in t['checks_mm3'].items() if v>.001 for k in pair.split()})
+    assert len(thermal_cross[tag])==17
+    peak=max(thermal_cross[tag],key=lambda x:x['overlap_mm3'])
+    assert (peak['overlap_mm3']>.001)==(tag[:2] in ('IA','EB'))
+    if peak['overlap_mm3']>.001:
+        p=next(p for p in browser if p.get('ring'))
+        assert p['hits']==['GASlopeSealInner'+tag,peak['seal']] and p['mm']==peak['mm']
+        a,b=route['samples'][64::8]
+        u=(p['mm']-a['mm'])/(b['mm']-a['mm'])
+        assert all(abs(x+(y-x)*u-z)<1.e-8 for x,y,z in zip(a['shift'],b['shift'],p['shift']))
 breather=read(ga_folder/'breather-check.json')
 revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))
 assert len(revised)==192 and not set(breather['replaced']).intersection(revised)

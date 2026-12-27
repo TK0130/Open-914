@@ -7,6 +7,27 @@ root=here.parents[1]
 sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
 catalog={r['id']:r['number'] for f in ("1","2","3","5","6","7","8","9") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
+def thermal_data():
+    def read(name):return json.loads((here/('thermal-'+name+'.json')).read_text())
+    def export(name,items):return 'const '+name+'='+json.dumps(items,separators=(',',':'))+';\n'
+    crossing=read('crossing')
+    pulls={}
+    for tag,checks in crossing.items():
+        report=read(tag)
+        samples=report['samples']
+        rows=[dict(samples[r['sample']],hits=r['hits']) for r in report['witness']]
+        # The late ring crossing is inside the last straight leg. Use its
+        # exact rigid pose, not the nearest position on the original slider.
+        peak=max(checks,key=lambda r:r['overlap_mm3'])
+        if peak['overlap_mm3']>.001:
+            a,b=samples[64],samples[72]
+            u=(peak['mm']-a['mm'])/(b['mm']-a['mm'])
+            v=[x+(y-x)*u for x,y in zip(a['shift'],b['shift'])]
+            rows.insert(-2,dict(a,mm=peak['mm'],shift=v,ring=True,hits=['GASlopeSealInner'+tag,peak['seal']]))
+        pulls[tag]=rows
+    return (export('thermalPulls',pulls)+export('thermalBails',read('release'))+
+            export('thermalFixed',read('fit')['kept']))
+
 def pivot_data():
     def read(name):return json.loads((here/(name+'.json')).read_text())
     def export(name,items):return 'const '+name+'='+json.dumps(items,separators=(',',':'))+';\n'
@@ -126,6 +147,7 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='portjoints':script+=thermal_data()
     if title=='pivotbox':script+=pivot_data()
     if title=='clipset':
         path=json.loads((here/'clip-path.json').read_text())['samples']
@@ -268,6 +290,9 @@ if __name__=='__main__':
     publish('bankintake')
     publish('bankexhaust')
     publish('bankcylinders')
+    publish('portjoints')
+    publish('heatshell')
+    publish('portsection')
     publish('pivotbox')
     publish('clipset')
     publish('tubesection')

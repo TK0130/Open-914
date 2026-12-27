@@ -1,0 +1,46 @@
+{
+  "GAPortCutHeadR": [
+    "Head socket section",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      0.0,
+      44.0
+    ],
+    "GA exhaust sections"
+  ],
+  "GAPortCutSealAR": [
+    "Copper seal section",
+    "P168-08",
+    "#b59a74",
+    [
+      0.0,
+      0.0,
+      14.0
+    ],
+    "GA exhaust sections"
+  ],
+  "GAPortCutPipeAR": [
+    "Primary neck section",
+    "P167-30",
+    "#928575",
+    [
+      -0.0,
+      -0.0,
+      -16.0
+    ],
+    "GA exhaust sections"
+  ],
+  "GAPortCutEarAR": [
+    "Stud sleeves section",
+    "P167-30",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -50.0
+    ],
+    "GA exhaust sections"
+  ]
+}

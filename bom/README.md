@@ -6,7 +6,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,249 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,538 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,247 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,536 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -19,8 +19,8 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **147** | 137 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **129** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **558** | 403 |
-| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **492** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2249** | **3105** |
+| [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **490** | 400 |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2247** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -1233,6 +1233,8 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P399-41 | 900 073 507 01 | [PET90007350701. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2. Dimensions in mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md.](../cad/catalog/PanelScrews.step) | Study |
 | P399-47 | N 042 121 3 | [PETN0421213. Tooth washer A 6.4 x 11, 8 teeth. Dimensions in mm. Loose part only. Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet. See cad/catalog/README.md.](../cad/catalog/ToothedWashers.step) | Study |
 | P399-51 | 900 076 010 0B | [PET9000760100B. Hex nut M6 x 1, AF 10, height 5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
+| P403-10 | 021 903 221 | [PET021903221. Generator bearing 6201 sealed reference. Dimensions in mm. Loose part only. Explode the sealed 6201 and 6203 studies to inspect the retainers, stepped seals and balls. This is a component illustration. Confirm alternator and bearing markings. See cad/catalog/README.md.](../cad/catalog/GeneratorBearings.step) | Study |
+| P403-14 | 021 903 221 A | [PET021903221A. Generator bearing 6203 sealed reference. Dimensions in mm. Loose part only. Explode the sealed 6201 and 6203 studies to inspect the retainers, stepped seals and balls. This is a component illustration. Confirm alternator and bearing markings. See cad/catalog/README.md.](../cad/catalog/GeneratorBearings.step) | Study |
 | P403-23 | 900 067 081 02 | [PET90006708102. Socket head M8 x 1.25, 35 long, key 6. Dimensions in mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md.](../cad/catalog/SocketHeads.step) | Study |
 | P403-25 | 900 067 102 02 | [PET90006710202. Socket head M8 x 1.25, 35 long, key 6. Dimensions in mm. Loose part only. Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter. See cad/catalog/README.md.](../cad/catalog/SocketHeads.step) | Study |
 | P403-49 | N 010 698 1 | [PETN0106981. DIN84 slotted M4 x 12, pitch 0.7. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md.](../cad/catalog/MachineScrews.step) | Study |

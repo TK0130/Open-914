@@ -2,9 +2,9 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,538 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,536 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,249 open rows, 1,806 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,247 open rows, 1,804 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
@@ -17,7 +17,7 @@ Of 2,249 open rows, 1,806 belong to these numbers, 296 [share a number with exis
 | [6 · Wheels & brakes](#group-6) | 96 | 109 |
 | [7 · Controls & pedals](#group-7) | 85 | 102 |
 | [8 · Body, trim & ventilation](#group-8) | 375 | 433 |
-| [9 · Electrical & accessories](#group-9) | 352 | 382 |
+| [9 · Electrical & accessories](#group-9) | 350 | 380 |
 
 ## Group 0
 
@@ -1396,8 +1396,6 @@ Electrical & accessories
 | 021 903 209 | 1 | 902-05 · Gasket · [P402-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
 | 022 903 213 | 1 | 902-05 · Claw-pole rotor · [P402-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
 | 021 903 220 | 1 | 902-05 · Parts kit · for Claw-pole rotor M &gt;&gt; W0 250 000 M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;EC0 037 551 M &gt;&gt;GA0 016 000 · [P402-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
-| 021 903 221 | 1 | 902-05 · Deep-groove ball bearing · for Housing Generator · [P403-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
-| 021 903 221 A | 1 | 902-05 · Deep-groove ball bearing · for Bearing shaft · [P403-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | 021 903 231 | 1 | 902-05 · Screw · M 8 X 71 · [P403-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | 021 903 243 A | 1 | 902-05 · Square nut · M 8 · [P403-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | 021 903 295 | 1 | 902-05 · Suppressor condenser · [P403-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |

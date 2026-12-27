@@ -613,7 +613,7 @@ def layout(items):
         yield key,item,q,name,color
 
 def build(title,items):
-    if title=='CarrierBearings':
+    if title in ('GeneratorBearings','CarrierBearings'):
         from carrier import export_bearings
         return export_bearings(title,items)
     doc=App.newDocument(title)

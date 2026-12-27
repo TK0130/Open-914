@@ -10,6 +10,23 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Generator ball bearings
+
+[Explode the 6201 and 6203](https://tk0130.github.io/Open-914/#petgeneratorbearings) · [FreeCAD, STEP and both PET rows](index.md#generator-ball-bearings) · [Checks](GeneratorBearings.json)
+
+![Generator housing bearing, pressed pockets with rivets, and the full separated seal stack](generator-review.png)
+
+[Plate 902-05](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=401) places item 11 at the housing end and 12 behind the pulley. [The SKF automotive interchange](https://www.mondialtecnica.eu/wp-content/uploads/2018/09/SKF-457013.pdf#page=183) lists 021-903-221 as 6201-2RSJ and 021903221A as 6203-2RSJ. See also the [201SS Porsche cross-reference](https://www.finditparts.com/products/4289105/national-seals-201ss), [6203 Volkswagen cross-reference](https://www.finditparts.com/products/3549610/skf-6203-2rsh) and [Type 4 front bearing](https://www.paruzzi.com/en/alternator-front-bearing/4963). The A suffix changes the size. Verify the alternator tag, seats and shield markings on the original unit.
+
+| PET reference | Bore × OD × width | Recesses d₂ / D₂ | Balls | Reference mass |
+| --- | --- | --- | --- | --- |
+| 021 903 221 | [12 × 32 × 10](https://www.skf.com/uk/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-6201-2RSH) | 16.2 / 27.34 | [7 × 5.953](https://www.nsk.com/engineering/6201ddu-apn.html) | 37 g |
+| 021 903 221 A | [17 × 40 × 12](https://docs.rs-online.com/0afb/A700000008284563.pdf#page=1) | 21.75 / 34.98 | [8 × 6.747](https://www.nsk.com/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6203ddu-apn.html) | 67 g |
+
+These are sealed service studies. The [model](deep.py) combines SKF recess references and the 6203 cutaway with NSK ball complements and pressed steel cage construction. The 0.60 boundary radii use the catalog chamfer dimension. The midpoint pitch circles, race radii of 0.52 ball diameter, drawn pocket stock, joining rivets and seal lips are estimates. Each seal is one body without a separate stiffener. The exploded illustration moves the races through the balls for inspection. It is not an assembly path.
+
+The 42 STEP solids include all balls and rivets. Both raceways touch each ball in the nominal model. Sampled cage clearance at every upper pocket is 0.09. Minimum cage to seal distances are 0.646 and 1.199. Both seal beads and lips seat without solid overlap. Applying steel density to the entire volume gives 38.4 and 68.5 g as a rough scale check, including the seals. No grease volume, internal clearance class, interference fit or service rating is established.
+
 ### Differential side bearings and adjusting rings
 
 [Explode the bearings](https://tk0130.github.io/Open-914/#petcarrierbearings) · [Compare the 15 ring sizes](https://tk0130.github.io/Open-914/#petcarrierrings) · [Bearing downloads](index.md#differential-side-bearings) · [Ring downloads](index.md#differential-adjusting-rings)

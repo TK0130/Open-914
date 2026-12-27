@@ -6398,5 +6398,15 @@
     "state": "Study",
     "path": "cad/catalog/CarrierRings.step",
     "note": "PET91533226513. Differential adjusting ring 3.70 mm, trial OD 62. Dimensions in mm. Loose part only. The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified. See cad/catalog/README.md."
+  },
+  "P403-10": {
+    "state": "Study",
+    "path": "cad/catalog/GeneratorBearings.step",
+    "note": "PET021903221. Generator bearing 6201 sealed reference. Dimensions in mm. Loose part only. Explode the sealed 6201 and 6203 studies to inspect the retainers, stepped seals and balls. This is a component illustration. Confirm alternator and bearing markings. See cad/catalog/README.md."
+  },
+  "P403-14": {
+    "state": "Study",
+    "path": "cad/catalog/GeneratorBearings.step",
+    "note": "PET021903221A. Generator bearing 6203 sealed reference. Dimensions in mm. Loose part only. Explode the sealed 6201 and 6203 studies to inspect the retainers, stepped seals and balls. This is a component illustration. Confirm alternator and bearing markings. See cad/catalog/README.md."
   }
 }

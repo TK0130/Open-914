@@ -6,6 +6,7 @@ sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
 
 titles={
+    'GeneratorBearings':('Generator ball bearings','Explode the sealed 6201 and 6203 studies to inspect the retainers, stepped seals and balls. This is a component illustration. Confirm alternator and bearing markings.'),
     'CarrierBearings':('Differential side bearings','Explode to separate the cone and cup from the 23 rollers and cage. Both numbers use the same Timken reference. Check original bearing markings and shim stack.'),
     'CarrierRings':('Differential adjusting rings','The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified.'),
     'ToothedWashers':('Toothed lock washers','Inspect the twisted teeth at free height. J points inward, A outward. V uses a 90 degree seat. The J8.2 teeth touch the current bumper bolt fillet.'),
@@ -132,7 +133,7 @@ def publish():
             with np.load(root/'build/catalog'/(k+'.npz')) as mesh:
                 verts,faces=split_creases(mesh['v'],mesh['f'])
             appearance={}
-            if title=='CarrierBearings':appearance['bearingFaces']=item['bearingFaces']
+            if 'bearingFaces' in item:appearance['bearingFaces']=item['bearingFaces']
             if title=='RoadLamps':
                 faces,appearance['lampFaces']=road_regions(verts,faces,item['dimensions'])
             if title=='SignalLamps':

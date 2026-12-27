@@ -73,6 +73,18 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='GeneratorBearings':
+        n=d['count']
+        assert r['components']==['Inner','Outer','Front','Back','Upper','Lower']+[
+            t+'%02d'%i for t in ('Rivet','Ball') for i in range(1,n+1)]
+        assert r['bearingFaces']==o['bearingFaces'] and sum(o['bearingFaces'])==o['faces']
+        assert len(o['bearingFaces'])==8 and min(o['bearingFaces'])>0
+        chk=r['stepCheck']
+        assert chk['balls']==n and chk['maxRaceGap']<.00001
+        assert min(chk['cageToRings']+[chk['cageToSeal'],chk['rivetToBall'],chk['neighbor']])>.01
+        for lim in ('minPocket','maxPocket'):assert abs(chk[lim]-d['pocketGap'])<1.e-5
+        assert abs(r['volume']*.00785-d['referenceGrams'])<.05*d['referenceGrams']
+        extent=[d['outside']]*2+[d['width']]
     elif o['tray']=='CarrierBearings':
         assert r['components']==['Cone','Cup','Cage']+['Roller%02d'%i for i in range(1,24)]
         assert r['bearingFaces']==o['bearingFaces'] and sum(o['bearingFaces'])==o['faces']

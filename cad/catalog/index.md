@@ -2,6 +2,17 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Generator ball bearings
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petgeneratorbearings) · [STEP](GeneratorBearings.step) · [FreeCAD](GeneratorBearings.FCStd) · [Dimensions and exchange checks](GeneratorBearings.json)
+
+Explode the sealed 6201 and 6203 studies to inspect the retainers, stepped seals and balls. This is a component illustration. Confirm alternator and bearing markings.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 021 903 221 | Generator bearing 6201 sealed reference | [P403-10](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=403) |
+| 021 903 221 A | Generator bearing 6203 sealed reference | [P403-14](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=403) |
+
 ## Differential side bearings
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petcarrierbearings) · [STEP](CarrierBearings.step) · [FreeCAD](CarrierBearings.FCStd) · [Dimensions and exchange checks](CarrierBearings.json)

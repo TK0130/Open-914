@@ -1,10 +1,11 @@
-"""Build 32010X service references. Each number has 26 individually named solids."""
+"""Export bearing assemblies as named solids with one browser entry per service number."""
 from records import here,root,save,json
 from body_tools import v,App,Part,export_checked
 import MeshPart,sys
 import numpy as np
 sys.path.insert(0,str(here.parent/'front-bearings'))
 from build_parts import bearing
+from deep import deep_groove,audit_deep
 
 def export_bearings(title,items):
     doc=App.newDocument(title)
@@ -12,13 +13,19 @@ def export_bearings(title,items):
     mapped={}
     for i,(key,item) in enumerate(items):
         p=item['dimensions']
-        bodies,audit,*_=bearing(key,dict(p,row=item['rows'][0],number=item['number']))
-        name='Differential carrier bearing 32010X'
+        deep=title=='GeneratorBearings'
+        if deep:
+            bodies=deep_groove(p)
+            name='Generator bearing '+p['series']+' sealed reference'
+            audit=dict(ballDiameter=p['ball'],pitchDiameter=p['pitch'],raceRadius=p['ball']*p['osculation'])
+        else:
+            bodies,audit,*_=bearing(key,dict(p,row=item['rows'][0],number=item['number']))
+            name='Differential carrier bearing 32010X'
         shapes,vertices,faces=[],[],[]
         labels=[]
         for role,s,color,_ in bodies:
             label=key+'  '+role
-            s.translate(v(i*90,0,-8.75))
+            s.translate(v(i*48,0,0) if deep else v(i*90,0,-8.75))
             obj=doc.addObject('Part::Feature',key+role)
             obj.Label=label
             obj.Shape=s
@@ -38,9 +45,13 @@ def export_bearings(title,items):
             mapped[obj.Name]=(key,role)
         bb=Part.makeCompound(shapes).optimalBoundingBox(False)
         counts=list(map(len,faces))
+        if deep:
+            n=p['count']
+            zones=counts[:6]+[sum(counts[6:6+n]),sum(counts[6+n:])]
+        else:zones=counts[:3]+[sum(counts[3:])]
         result[key]=dict(**item,name=name,color='#a7b5c1',volume=sum(s.Volume for s in shapes),
                          lo=[bb.XMin,bb.YMin,bb.ZMin],hi=[bb.XMax,bb.YMax,bb.ZMax],
-                         components=labels,bearingFaces=counts[:3]+[sum(counts[3:])],
+                         components=labels,bearingFaces=zones,
                          audit=audit,exchange=[0,0])
         np.savez(root/'build/catalog'/(key+'.npz'),v=np.concatenate(vertices),f=np.concatenate(faces))
     doc.recompute()
@@ -62,6 +73,10 @@ def export_bearings(title,items):
     App.closeDocument(doc.Name)
     for key,parts in imported.items():
         assert set(parts)==set(result[key]['components'])
+        if title=='GeneratorBearings':
+            result[key]['stepCheck']=audit_deep(parts,result[key]['dimensions'])
+            print(key,result[key]['stepCheck'],flush=True)
+            continue
         cone,cup,cage=(parts[t] for t in ('Cone','Cup','Cage'))
         def bounds(s):
             return s.optimalBoundingBox(False)

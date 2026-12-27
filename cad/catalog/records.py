@@ -411,8 +411,19 @@ def diff_ring(r):
     # 62 OD is a reported setup shim OD. Both outlines follow the 914 plate.
     return dict(bore=51,outside=62,height=h,trialOD=True,trialID=not fine)
 
+# PET generator plate 902. SKF service boundaries with NSK ball complement.
+def alternator_bearing(r):
+    assert r['name']=='Deep-groove ball bearing'
+    index={'021903221':('6201',12,32,10,16.2,27.34,7,5.953,37),
+           '021903221A':('6203',17,40,12,21.75,34.98,8,6.747,67)}
+    code,d,D,b,d2,D2,n,ball,mass=index[compact(r)]
+    return dict(series=code,bore=d,outside=D,width=b,recesses=[d2,D2],corner=.6,
+                count=n,ball=ball,pitch=(d+D)/2,referenceGrams=mass,
+                osculation=.52,cageStock=.3 if n==7 else .35,pocketGap=.09)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
+            **family('GeneratorBearings','021903221 021903221A',alternator_bearing),
             **family('CarrierBearings','99905902700 99905902702',taper),
             **family('CarrierRings',' '.join(ring_options),diff_ring),
             **family('SignalLamps',' '.join(signal_bulbs),signal_lamp),

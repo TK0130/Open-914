@@ -554,6 +554,11 @@ def shape(item):
     if title in ('EngineStuds','RepairStuds'):return stud_shape(spec)
     if title=='MachineScrews':return machine_shape(spec,tapping_head,steel)
     if title=='SocketHeads':return socket_shape(**spec)
+    if title=='HoseStock':
+        a,b,h=spec['bore'],spec['outside'],spec['sample']
+        q=Part.makeCylinder(b/2,h).cut(Part.makeCylinder(a/2,h+2,-Z))
+        color={'Vent tube trial':'#c79f72','PVC overflow':'#9bafa7','Fuel':'#393838'}.get(spec['usage'],'#485059')
+        return q,spec['usage']+f' section {a:g} ID x {b:g} OD',color
     if title=='Pins':return pin_shape(**spec)
     if title=='ShaftSeals':return shaft_seal(**spec)
     if title=='HexNuts':return nut_shape(**spec)
@@ -647,6 +652,11 @@ def build(title,items):
         if title=='HexNuts':
             spec=result[key]['dimensions']
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
+        if title=='HoseStock':
+            d=result[key]['dimensions']
+            sizes=sorted(2*f.Surface.Radius for f in b.Faces if isinstance(f.Surface,Part.Cylinder))
+            assert len(sizes)==2 and max(abs(i-j) for i,j in zip(sizes,[d['bore'],d['outside']]))<.00001
+            result[key]['stepDiameters']=sizes
         if title=='ToothedWashers':
             result[key]['checkedTeeth']=check_teeth(b,result[key]['dimensions'])
         if title=='FormedWashers':

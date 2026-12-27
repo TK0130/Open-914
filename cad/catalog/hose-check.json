@@ -1,0 +1,268 @@
+{
+  "lengths": {
+    "HoseP14939Section": {
+      "stock": "N0203612",
+      "position": "25",
+      "bore": 4,
+      "outside": 9,
+      "length": 290,
+      "quantity": 1,
+      "row": "P149-39",
+      "exchange": [
+        0.0,
+        1.232593832992841e-16
+      ]
+    },
+    "HoseP14941Section": {
+      "stock": "N0203612",
+      "position": "26",
+      "bore": 4,
+      "outside": 9,
+      "length": 540,
+      "quantity": 1,
+      "row": "P149-41",
+      "exchange": [
+        0.0,
+        1.1529239101706046e-17
+      ]
+    },
+    "HoseP14948Section": {
+      "stock": "99918114540",
+      "position": "27",
+      "bore": 15,
+      "outside": 19,
+      "length": 140,
+      "quantity": 1,
+      "row": "P149-48",
+      "exchange": [
+        0.0,
+        5.551115123125773e-16
+      ]
+    },
+    "HoseP14956Section": {
+      "stock": "99918114540",
+      "position": "29",
+      "bore": 15,
+      "outside": 19,
+      "length": 560,
+      "quantity": 1,
+      "row": "P149-56",
+      "exchange": [
+        1.4551915228366852e-11,
+        5.859559392487869e-14
+      ]
+    },
+    "HoseP14959Section": {
+      "stock": "99918114540",
+      "position": "30",
+      "bore": 15,
+      "outside": 19,
+      "length": 880,
+      "quantity": 1,
+      "row": "P149-59",
+      "exchange": [
+        0.0,
+        5.959285352767412e-16
+      ]
+    },
+    "HoseP15011Section": {
+      "stock": "N0203612",
+      "position": "35",
+      "bore": 4,
+      "outside": 9,
+      "length": 280,
+      "quantity": 2,
+      "row": "P150-11",
+      "exchange": [
+        3.637978807091713e-12,
+        4.0194431341143594e-14
+      ]
+    },
+    "HoseP15014Section": {
+      "stock": "99918130840",
+      "position": "36",
+      "bore": 3.15,
+      "outside": 5,
+      "length": 3550,
+      "quantity": 1,
+      "row": "P150-14",
+      "exchange": [
+        1.4551915228366852e-10,
+        6.827128892726876e-13
+      ]
+    },
+    "HoseP12448Section": {
+      "stock": "PCG0203535",
+      "position": "49",
+      "bore": 3.5,
+      "outside": 7.5,
+      "length": 5000,
+      "quantity": 1,
+      "row": "P124-48",
+      "exchange": [
+        0.0,
+        1.143340472802958e-16
+      ]
+    }
+  },
+  "routes": {
+    "LoopFeed": {
+      "row": "P152-04",
+      "stock": "N0203591",
+      "bore": 9,
+      "od": 15,
+      "cylindricalDiameters": [
+        9.0,
+        15.0
+      ],
+      "boreIncrease": 0.0,
+      "developed": 390.0,
+      "reference": 390,
+      "difference": 0.0,
+      "application": "fuel line"
+    },
+    "LoopReturn": {
+      "row": "P152-10",
+      "stock": "99918003050",
+      "bore": 7,
+      "od": 12,
+      "cylindricalDiameters": [
+        7.0,
+        12.0
+      ],
+      "boreIncrease": 0.0,
+      "developed": 440.0,
+      "reference": 440,
+      "difference": -0.0,
+      "application": "fuel line"
+    },
+    "RouteTee": {
+      "row": "P152-37",
+      "stock": "99918003050",
+      "bore": 7,
+      "od": 12,
+      "cylindricalDiameters": [
+        8.24,
+        9.6,
+        12.0
+      ],
+      "boreIncrease": 1.24,
+      "developed": 65.0,
+      "reference": 65,
+      "difference": 0.0,
+      "application": "fuel line"
+    },
+    "RouteBranch": {
+      "row": "P152-40",
+      "stock": "99918003050",
+      "bore": 7,
+      "od": 12,
+      "cylindricalDiameters": [
+        7.3,
+        9.6,
+        12.0
+      ],
+      "boreIncrease": 0.3,
+      "developed": 150.0,
+      "reference": 150,
+      "difference": -0.0,
+      "application": "fuel line"
+    },
+    "RouteRail": {
+      "row": "P153-31",
+      "stock": "99918003050",
+      "bore": 7,
+      "od": 12,
+      "cylindricalDiameters": [
+        7.3,
+        12.0
+      ],
+      "boreIncrease": 0.3,
+      "developed": 210.0,
+      "reference": 210,
+      "difference": -0.0,
+      "application": "fuel line"
+    },
+    "RouteRegulator": {
+      "row": "P153-43",
+      "stock": "99918003050",
+      "bore": 7,
+      "od": 12,
+      "cylindricalDiameters": [
+        7.3,
+        12.0
+      ],
+      "boreIncrease": 0.3,
+      "developed": 820.0,
+      "reference": 820,
+      "difference": 0.0,
+      "application": "fuel line"
+    },
+    "FuelRearBypass": {
+      "row": "P153-06",
+      "stock": "99918003050",
+      "bore": 7,
+      "od": 12,
+      "cylindricalDiameters": [
+        7.0,
+        8.9,
+        9.6,
+        12.0
+      ],
+      "boreIncrease": 0.0,
+      "developed": 35.0,
+      "reference": 35,
+      "difference": 0.0,
+      "application": "fuel line"
+    },
+    "FuelRearDelivery": {
+      "row": "P152-38",
+      "stock": "99918003050",
+      "bore": 7,
+      "od": 12,
+      "cylindricalDiameters": [
+        7.0,
+        8.9,
+        12.0
+      ],
+      "boreIncrease": 0.0,
+      "developed": 80.0,
+      "reference": 80,
+      "difference": 0.0,
+      "application": "fuel line"
+    },
+    "FuelRearSuction": {
+      "row": "P152-57",
+      "stock": "99918003050",
+      "bore": 7,
+      "od": 12,
+      "cylindricalDiameters": [
+        7.0,
+        8.9,
+        10.9,
+        12.0
+      ],
+      "boreIncrease": 0.0,
+      "developed": 300.0,
+      "reference": 300,
+      "difference": 0.0,
+      "application": "fuel line"
+    },
+    "VaporLine3": {
+      "row": "P150-11",
+      "stock": "N0203612",
+      "bore": 4,
+      "od": 9,
+      "cylindricalDiameters": [
+        4.0,
+        5.2,
+        9.0
+      ],
+      "boreIncrease": 0.0,
+      "developed": 101.6,
+      "reference": 280,
+      "difference": -178.4,
+      "application": "compare only"
+    }
+  }
+}

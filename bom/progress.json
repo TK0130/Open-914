@@ -6653,5 +6653,195 @@
     "state": "Study",
     "path": "cad/catalog/KitRings.step",
     "note": "PET021109349. O-ring 23.5 ID x 3.5 section. Dimensions in mm. Loose part only. The two 50 x 4 rings share a service cross-reference. The red pushrod ring is an early option. Verify engine serial and actual tube ends. See cad/catalog/README.md."
+  },
+  "P099-61": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203491. Breather section 21 ID x 26 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P100-05": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203441. Breather section 20 ID x 25 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P100-03": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203431. Breather section 18 ID x 23 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P117-10": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203431. Breather section 18 ID x 23 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P149-44": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918114540. PVC overflow section 15 ID x 19 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P149-52": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918114540. PVC overflow section 15 ID x 19 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P149-57": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918114540. PVC overflow section 15 ID x 19 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P124-52": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203711. Air section 14 ID x 19 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P127-27": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203711. Air section 14 ID x 19 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P152-02": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203591. Intake section 9 ID x 15 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P152-43": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203591. Intake section 9 ID x 15 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P127-33": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203761. Hose section 9 ID x 15 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P127-25": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203592. Air section 9 ID x 14 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P152-06": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918003050. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P152-30": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918003050. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P152-52": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918003050. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P152-62": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918003050. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P153-25": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918003050. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P153-37": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918003050. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P154-19": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918003050. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P152-08": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET9991800305A. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P152-32": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET9991800305A. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P152-54": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET9991800305A. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P153-02": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET9991800305A. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P153-28": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET9991800305A. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P153-40": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET9991800305A. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P154-21": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET9991800305A. Fuel section 7 ID x 12 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P127-31": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETN0203751. Vacuum section 4.5 ID x 9.5 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P124-48": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETPCG0203535. Vacuum section 3.5 ID x 7.5 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P127-23": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PETPCG0203535. Vacuum section 3.5 ID x 7.5 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P150-12": {
+    "state": "Study",
+    "path": "cad/catalog/HoseStock.step",
+    "note": "PET99918130840. Vent tube trial section 3.15 ID x 5 OD. Dimensions in mm. Loose part only. 32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID. See cad/catalog/README.md."
+  },
+  "P149-39": {
+    "state": "Study",
+    "path": "cad/catalog/HoseLengths.step",
+    "note": "HoseP14939Section. N0203612 cut to 290 mm. Straight study only. Check variant, vent tube bore and routing. See cad/catalog/README.md."
+  },
+  "P149-41": {
+    "state": "Study",
+    "path": "cad/catalog/HoseLengths.step",
+    "note": "HoseP14941Section. N0203612 cut to 540 mm. Straight study only. Check variant, vent tube bore and routing. See cad/catalog/README.md."
+  },
+  "P149-48": {
+    "state": "Study",
+    "path": "cad/catalog/HoseLengths.step",
+    "note": "HoseP14948Section. 99918114540 cut to 140 mm. Straight study only. Check variant, vent tube bore and routing. See cad/catalog/README.md."
+  },
+  "P149-56": {
+    "state": "Study",
+    "path": "cad/catalog/HoseLengths.step",
+    "note": "HoseP14956Section. 99918114540 cut to 560 mm. Straight study only. Check variant, vent tube bore and routing. See cad/catalog/README.md."
+  },
+  "P149-59": {
+    "state": "Study",
+    "path": "cad/catalog/HoseLengths.step",
+    "note": "HoseP14959Section. 99918114540 cut to 880 mm. Straight study only. Check variant, vent tube bore and routing. See cad/catalog/README.md."
+  },
+  "P150-11": {
+    "state": "Study",
+    "path": "cad/catalog/HoseLengths.step",
+    "note": "HoseP15011Section. N0203612 cut to 280 mm. Straight study only. Check variant, vent tube bore and routing. See cad/catalog/README.md."
+  },
+  "P150-14": {
+    "state": "Study",
+    "path": "cad/catalog/HoseLengths.step",
+    "note": "HoseP15014Section. 99918130840 cut to 3550 mm. Straight study only. Check variant, vent tube bore and routing. See cad/catalog/README.md."
   }
 }

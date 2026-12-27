@@ -24,6 +24,7 @@ titles={
     'PanelScrews':('Panel tapping screws','B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use.'),
     'SocketHeads':('Socket head screws','Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter.'),
     'EndFloat':('Flywheel shims','Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies.'),
+    'HoseStock':('Hose cross sections','32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID.'),
     'RadialSeals':('Radial shaft seals','Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant.'),
     'KitRings':('Engine kit O-rings','The two 50 x 4 rings share a service cross-reference. The red pushrod ring is an early option. Verify engine serial and actual tube ends.'),
     'ShaftSeals':('Crankshaft seals','Oil side up. The fan seal has a dust lip. Internal sections are estimates. Spring and stiffener are omitted.'),
@@ -156,6 +157,20 @@ def publish():
                  faces=len(faces),count=len(verts),wide=wide))
         index.append('')
     assert len(expected)==len(catalog)
+    index.extend(['## Straight hose lengths','',
+        '[FreeCAD with editable lengths](HoseLengths.FCStd) · [STEP](HoseLengths.step) · [Route audit](hose-check.json)','',
+        'One per reference length. Preserve the quantity and check model restrictions. Positions 27 and 29 are alternatives to 30. The 5 m stock is shown straight.','',
+        '| PET | Stock number | ID × OD | Length | Catalog qty |','| --- | --- | --- | --- | --- |'])
+    for k,s in read(here/'hose-check.json')['lengths'].items():
+        rid=s['row']
+        assert cut_info(rid).items()<=s.items()
+        link=f"[{rid}]({pet}#page={int(rid[1:4])})"
+        index.append(f"| {link} | {s['stock']} | {s['bore']} × {s['outside']} | {s['length']} | {s['quantity']} |")
+        if rows[rid]['number']:continue
+        path='cad/catalog/HoseLengths.step'
+        assert rid not in progress or progress[rid]['path']==path
+        progress[rid]=dict(state='Study',path=path,note=f"{k}. {s['stock']} cut to {s['length']} mm. Straight study only. Check variant, vent tube bore and routing. See cad/catalog/README.md.")
+    index.append('')
     save(root/'bom/progress.json',progress)
     (here/'index.md').write_text('\n'.join(index),encoding='utf8',newline='\n')
     (root/'viewer/pet.js').write_text('const petTrays='+js(titles)+';\ncatalog.push(...'+js(catalog)+');\nchunks.push(...'+js(chunks)+');\n',encoding='utf8',newline='\n')

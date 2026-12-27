@@ -331,6 +331,28 @@ Six separate thickness options. The 58.6 bore intersects the 60 journal at the t
 | 021 105 289 | End float shim 58.6 x 75.4 x 0.38 | [P083-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 | 021 105 291 | End float shim 58.6 x 75.4 x 0.24 | [P083-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 
+## Hose cross sections
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#pethosestock) · [STEP](HoseStock.step) · [FreeCAD](HoseStock.FCStd) · [Dimensions and exchange checks](HoseStock.json)
+
+32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| N 020 349 1 | Breather section 21 ID x 26 OD | [P099-61](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=99) |
+| N 020 344 1 | Breather section 20 ID x 25 OD | [P100-05](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=100) |
+| N 020 343 1 | Breather section 18 ID x 23 OD | [P100-03](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=100) · [P117-10](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=117) |
+| 999 181 145 40 | PVC overflow section 15 ID x 19 OD | [P149-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) · [P149-52](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) · [P149-57](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) |
+| N 020 371 1 | Air section 14 ID x 19 OD | [P124-52](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=124) · [P127-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=127) |
+| N 020 359 1 | Intake section 9 ID x 15 OD | [P152-02](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=152) · [P152-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=152) |
+| N 020 376 1 | Hose section 9 ID x 15 OD | [P127-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=127) |
+| N 020 359 2 | Air section 9 ID x 14 OD | [P127-25](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=127) |
+| 999 180 030 50 | Fuel section 7 ID x 12 OD | [P152-06](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=152) · [P152-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=152) · [P152-52](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=152) · [P152-62](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=152) · [P153-25](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=153) · [P153-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=153) · [P154-19](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=154) |
+| 999 180 030 5A | Fuel section 7 ID x 12 OD | [P152-08](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=152) · [P152-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=152) · [P152-54](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=152) · [P153-02](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=153) · [P153-28](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=153) · [P153-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=153) · [P154-21](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=154) |
+| N 020 375 1 | Vacuum section 4.5 ID x 9.5 OD | [P127-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=127) |
+| PCG 020 353 5 | Vacuum section 3.5 ID x 7.5 OD | [P124-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=124) · [P127-23](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=127) |
+| 999 181 308 40 | Vent tube trial section 3.15 ID x 5 OD | [P150-12](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=150) |
+
 ## Radial shaft seals
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petradialseals) · [STEP](RadialSeals.step) · [FreeCAD](RadialSeals.FCStd) · [Dimensions and exchange checks](RadialSeals.json)
@@ -573,3 +595,20 @@ Inside diameter, outside diameter and thickness in mm. Confirm washer series and
 | N 011 524 27 | Washer 6.4 x 12 x 1.6 | [P078-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=78) · [P102-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=102) · [P154-50](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=154) · [P281-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=281) · [P302-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=302) · [P314-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=314) · [P320-24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=320) · [P320-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=320) · [P321-22](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=321) · [P324-25](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=324) · [P325-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=325) · [P358-61](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=358) · [P377-38](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=377) · [P379-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=379) · [P387-42](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=387) · [P389-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=389) |
 | N 011 652 1 | Washer 7 x 12 x 1.2 | [P105-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=105) · [P105-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=105) · [P105-49](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=105) · [P107-37](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=107) · [P107-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=107) · [P108-15](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=108) · [P108-24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=108) · [P108-42](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=108) · [P108-47](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=108) · [P109-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=109) · [P167-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=167) · [P168-01](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=168) · [P169-17](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=169) |
 | 900 025 002 03 | Washer 4.3 x 9 x 0.8 | [P111-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=111) · [P302-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=302) · [P459-36](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=459) |
+
+## Straight hose lengths
+
+[FreeCAD with editable lengths](HoseLengths.FCStd) · [STEP](HoseLengths.step) · [Route audit](hose-check.json)
+
+One per reference length. Preserve the quantity and check model restrictions. Positions 27 and 29 are alternatives to 30. The 5 m stock is shown straight.
+
+| PET | Stock number | ID × OD | Length | Catalog qty |
+| --- | --- | --- | --- | --- |
+| [P149-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) | N0203612 | 4 × 9 | 290 | 1 |
+| [P149-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) | N0203612 | 4 × 9 | 540 | 1 |
+| [P149-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) | 99918114540 | 15 × 19 | 140 | 1 |
+| [P149-56](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) | 99918114540 | 15 × 19 | 560 | 1 |
+| [P149-59](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) | 99918114540 | 15 × 19 | 880 | 1 |
+| [P150-11](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=150) | N0203612 | 4 × 9 | 280 | 2 |
+| [P150-14](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=150) | 99918130840 | 3.15 × 5 | 3550 | 1 |
+| [P124-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=124) | PCG0203535 | 3.5 × 7.5 | 5000 | 1 |

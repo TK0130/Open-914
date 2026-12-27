@@ -497,9 +497,56 @@ def kit_ring(r):
     assert r['detail']=='A 50 X 4'
     return dict(bore=50,section=4)
 
+# ID x OD. Most PET vacuum lines specify ID x wall instead.
+hose_sections={
+    'N0203491':(21,26,'Breather'),
+    'N0203431':(18,23,'Breather'),
+    'N0203441':(20,25,'Breather'),
+    'PCG0203535':(3.5,7.5,'Vacuum'),
+    'N0203711':(14,19,'Air'),
+    'N0203592':(9,14,'Air'),
+    'N0203751':(4.5,9.5,'Vacuum'),
+    'N0203761':(9,15,'Hose'),
+    '99918114540':(15,19,'PVC overflow'),
+    '99918130840':(3.15,5,'Vent tube trial'),
+    'N0203591':(9,15,'Intake'),
+    '99918003050':(7,12,'Fuel'),
+    '9991800305A':(7,12,'Fuel')}
+def hose(r):
+    number=compact(r)
+    a,b,usage=hose_sections[number]
+    assert r['name'] in ('Hose','Fuel hose','Breather hose')
+    if r['detail']:
+        dims=[float(t.replace(',','.')) for t in re.findall(r'\d+(?:,\d+)?',r['detail'])]
+        if number=='99918130840':assert dims==[b,a]
+        elif r['detail'].startswith('C ') or 'PVC' in r['detail']:assert dims[:2]==[a,b]
+        else:assert dims[:2]==[a,(b-a)/2]
+    else:assert r['id'] in ('P099-61','P100-03','P100-05')
+    return dict(bore=a,outside=b,wall=(b-a)/2,sample=32,usage=usage)
+
+# Unnumbered lengths have separate IDs in the PET extraction. The 5 m roll
+# belongs to the original PCG number. No new numbered part for a cut length.
+hose_lengths={
+    'P149-39':('N0203612',290),'P149-41':('N0203612',540),
+    'P149-48':('99918114540',140),'P149-56':('99918114540',560),
+    'P149-59':('99918114540',880),'P150-11':('N0203612',280),
+    'P150-14':('99918130840',3550),'P124-48':('PCG0203535',5000)}
+def cut_info(rid):
+    pn,length=hose_lengths[rid]
+    r=rows[rid]
+    if pn=='N0203612':
+        assert rows['P150-09']['detail']=='4 X 2,5'
+        a,b=4,9
+    else:a,b,_=hose_sections[pn]
+    if not r['number']:assert r['name']==f'{length} MM'
+    else:assert compact(r)==pn and r['detail'].endswith('x '+str(length))
+    return dict(stock=pn,position=r['pos'],bore=a,outside=b,length=length,
+                quantity=int(r['qty']),row=rid)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('RepairStuds',' '.join(repair_studs),repair_stud),
+            **family('HoseStock',' '.join(hose_sections),hose),
             **family('RadialSeals',' '.join(radials),radial),
             **family('KitRings','021109349 90017404140 90017406840',kit_ring),
             **family('CylinderRings',' '.join(cylinder_sizes),cylinder_seal),

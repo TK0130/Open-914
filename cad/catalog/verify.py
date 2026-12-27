@@ -73,6 +73,10 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='HoseStock':
+        extent=[d['outside']]*2+[d['sample']]
+        assert r['stepDiameters']==[d['bore'],d['outside']]
+        assert isclose(r['volume'],pi*d['sample']*d['wall']*(d['bore']+d['wall']))
     elif o['tray']=='RadialSeals':
         extent=[d['outside']]*2+[d['height']]
         assert r['components']==['Lip','Insert','Spring']
@@ -381,5 +385,26 @@ for k,pairs in fixture['trials'].items():
     overlap=pi*(60**2-d['bore']**2)*d['height']/4
     assert all(abs(pairs[key]-overlap)<.001 for key in ('GACrank','GAOffsetCrank'))
     assert pairs['GAMain1']==pairs['GAFlywheel']==0
+hose=read(here/'hose-check.json')
+assert {s['row'] for s in hose['lengths'].values()}==set(hose_lengths)
+with zipfile.ZipFile(here/'HoseLengths.FCStd') as doc:
+    assert doc.testzip() is None
+    nodes=ElementTree.fromstring(doc.read('Document.xml')).findall('./Objects/Object')
+    assert {n.get('name') for n in nodes if n.get('type')=='Part::Cut'}==set(hose['lengths'])
+cuts=(here/'HoseLengths.step').read_bytes()
+for k,s in hose['lengths'].items():
+    rid=s['row']
+    assert cut_info(rid).items()<=s.items() and max(s['exchange'])<.001
+    assert f"{rid}  {s['stock']}  {s['length']} mm".encode() in cuts
+    if rows[rid]['number']:continue
+    assert rid not in occurrences and progress[rid]['state']=='Study'
+    assert progress[rid]['path']=='cad/catalog/HoseLengths.step' and k in progress[rid]['note']
+    occurrences.add(rid)
+assert len(hose['routes'])==10
+for key,t in hose['routes'].items():
+    assert t['cylindricalDiameters'][-1]==t['od']
+    assert t['boreIncrease']==(1.24 if key=='RouteTee' else .3 if key in ('RouteBranch','RouteRail','RouteRegulator') else 0)
+    assert t['difference']==(-178.4 if key=='VaporLine3' else 0)
+    assert isclose(t['developed'],t['reference']+t['difference'])
 assert not clips and not members and occurrences=={rid for rid,item in progress.items() if item['path'].startswith('cad/catalog/')}
 print(f'Catalog checked {len(meta)} distinct numbers, {len(occurrences)} PET positions and {len(trays)} review groups.')

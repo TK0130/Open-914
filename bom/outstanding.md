@@ -2,15 +2,15 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,492 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,479 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,198 open rows, 1,755 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,160 open rows, 1,724 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 280 | 371 |
-| [2 · Fuel, exhaust & heat](#group-2) | 43 | 69 |
+| [1 · Engine](#group-1) | 272 | 360 |
+| [2 · Fuel, exhaust & heat](#group-2) | 38 | 49 |
 | [3 · Clutch & transaxle](#group-3) | 157 | 179 |
 | [4 · Front axle & steering](#group-4) | 78 | 80 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
@@ -84,14 +84,11 @@ Engine
 | 311 906 041 A | 2 | 113-00 · Temperature sensor · [P090-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90)<br>117-10 · Temperature sensor · for Cylinder head M EC0 000 001&gt;&gt; M GC0 000 001&gt;&gt; M GA0 006 766&gt;&gt; M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;GA0 016 000 M &gt;&gt; W0 250 000 · [P123-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) |
 | N 020 902 1 | 2 | 114-00 · Tie-wrap · 6,5 X 210 · [P097-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=97)<br>901-05 · Tie-wrap · [P389-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
 | N 020 902 A | 2 | 114-00 · Tie-wrap · 6,5 X 210 · [P097-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=97)<br>901-05 · Tie-wrap · [P389-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
-| N 020 343 1 | 2 | 114-05 · Hose · [P100-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=100)<br>116-05 · Hose · 18 X 2,5 Pot Bleeder Air cleaner · [P117-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=117) |
 | 022 129 260 | 2 | 114-05 · Clip · [P100-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=100)<br>117-10 · Clip · [P123-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) |
 | N 020 022 3 | 2 | 115-10 · Stopper · A 8 X 1 · [P111-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=111)<br>116-05 · Stopper · A 8 X 1 · [P115-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=115) |
 | 111 129 635 | 2 | 116-05 · Hexagon-head bolt · [P116-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116)<br>202-15 · Hexagon-head bolt · M 6 · [P168-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=168) |
 | 022 129 967 T | 2 | 116-05 · Elbow · [P116-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116)<br>117-10 · Elbow · [P121-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121) |
 | 037 906 240 | 2 | 117-10 · Connector housing · [P123-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123)<br>901-05 · Connector housing · 2-pole Grey · [P388-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=388) |
-| PCG 020 353 5 | 2 | 117-10 · Hose · 3,5 X 2 x 5000 · [P124-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124)<br>117-15 · Hose · 3,5 X 2 x 5000 · [P127-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127) |
-| N 020 371 1 | 2 | 117-10 · Hose · 14 X 2,5 · [P124-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=124)<br>117-15 · Hose · 14 X 2,5 · [P127-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127) |
 | 901 108 218 00 | 2 | 198-00 · Gasket · for Connecting piece · [P135-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=135)<br>298-00 · Gasket · for Connecting piece · [P172-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=172) |
 | 901 108 398 01 | 2 | 198-00 · Gasket · without asbestos for Carburettor · [P136-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=136)<br>298-00 · Gasket · [P172-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=172) |
 | PCG 100 914 00 | 2 | 198-00 · Sealing ring · [P136-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=136)<br>298-00 · Sealing ring · [P172-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=172) |
@@ -184,8 +181,6 @@ Engine
 | 022 115 469 | 1 | 114-05 · Vacuum hose · [P099-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=99) |
 | 022 115 486 | 1 | 114-05 · Stopper · M W0 129 582 &gt;&gt; · [P099-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=99) |
 | 022 115 611 | 1 | 114-05 · Oil level dipstick · Yellow Chrome · [P099-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=99) |
-| N 020 349 1 | 1 | 114-05 · Hose · [P099-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=99) |
-| N 020 344 1 | 1 | 114-05 · Hose · [P100-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=100) |
 | 021 117 171 A | 1 | 114-10 · Clip · for Oil cooler · [P102-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=102) |
 | 021 117 181 | 1 | 114-10 · Bracket · for Oil cooler · [P102-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=102) |
 | 039 117 187 | 1 | 114-10 · Support · for Oil cooler · [P102-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=102) |
@@ -265,9 +260,6 @@ Engine
 | 022 133 062 H | 1 | 117-15 · Throttle body · M &gt;&gt;EC0 037 551 · [P126-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=126) |
 | 022 133 062 L | 1 | 117-15 · Throttle body · M &gt;&gt;EC0 037 551 · [P126-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=126) |
 | N 011 151 2 | 1 | 117-15 · Hexagon nut · M 8 for Shaft · [P126-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=126) |
-| N 020 359 2 | 1 | 117-15 · Hose · 9 X 2,5 · [P127-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127) |
-| N 020 375 1 | 1 | 117-15 · Hose · 4,5 X 2,5 · [P127-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127) |
-| N 020 376 1 | 1 | 117-15 · Hose · 9 X 3 · [P127-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=127) |
 | 999 704 172 50 | 1 | 198-00 · Sealing ring · [P134-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
 | 930 101 391 01 | 1 | 198-00 · Gasket · for Oil strainer · [P134-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
 | 901 104 191 00 | 1 | 198-00 · Cylinder base gasket · [P134-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=134) |
@@ -341,11 +333,7 @@ Fuel, exhaust & heat
 | Number | Open rows | Plate, description and source |
 | --- | ---: | --- |
 | 900 075 010 02 | 9 | 201-05 · Hexagon nut · M 6 X 12 · [P148-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=148)<br>701-10 · Hexagon nut · M 6 X 12 · [P279-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=279)<br>803-10 · Hexagon nut · M 6 X 12 · [P321-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321)<br>804-00 · Hexagon nut · M 6 X 12 · [P324-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324)<br>804-00 · Hexagon nut · M 6 X 15 · [P324-50](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324)<br>804-10 · Hexagon nut · M 6 X 12 · [P331-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=331)<br>811-00 · Hexagon nut · M 6 X 12 · [P369-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=369)<br>813-05 · Hexagon nut · M 6 X 12 · [P379-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=379)<br>904-05 · Hexagon nut · M 6 X 12 · [P435-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=435) |
-| 999 180 030 50 | 7 | 201-10 · Fuel hose · C 7 X 12 · [P152-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=152), [P152-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=152), [P152-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=152), [P154-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=154)<br>201-10 · Fuel hose · C 7 X 12 Return line · [P152-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=152), [P153-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153)<br>201-10 · Fuel hose · C 7 X 12 Pressure line · [P153-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153) |
-| 999 180 030 5A | 7 | 201-10 · Fuel hose · C 7 X 12 · [P152-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=152), [P152-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=152), [P152-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=152), [P154-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=154)<br>201-10 · Fuel hose · C 7 X 12 Return line · [P153-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153), [P153-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153)<br>201-10 · Fuel hose · C 7 X 12 Pressure line · [P153-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153) |
-| 999 181 145 40 | 3 | 201-05 · Hose · 15 X 19 PVC 720 Not for Tank ventilation · [P149-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149), [P149-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149)<br>201-05 · Hose · 15 X 19 PVC 720 · [P149-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149) |
 | 914 356 543 00 | 2 | 201-05 · Rubber sleeve · [P150-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=150)<br>201-10 · Rubber sleeve · [P153-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153) |
-| N 020 359 1 | 2 | 201-10 · Hose · C 9 X 15 · [P152-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=152), [P152-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=152) |
 | PCG 512 055 02 | 2 | 201-10 · Hose clamp · S 12/9 ZY · [P153-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=153)<br>604-00 · Hose clamp · [P261-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
 | 901 100 998 00 | 2 | 298-00 · Sealing ring · [P172-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=172), [P172-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=172) |
 | 914 201 308 10 | 1 | 201-05 · Desk pad · [P148-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=148) |
@@ -354,7 +342,6 @@ Fuel, exhaust & heat
 | 171 201 801 | 1 | 201-05 · Carbon canister · [P149-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149) |
 | 171 201 801 C | 1 | 201-05 · Carbon canister · [P149-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149) |
 | 113 809 169 | 1 | 201-05 · Support · with Restraining strap · [P149-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149) |
-| 999 181 308 40 | 1 | 201-05 · Breather hose · 5 X 3,15 · [P150-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=150) |
 | 311 611 753 | 1 | 201-05 · Water drain sleeve · [P150-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=150) |
 | 823 823 591 | 1 | 201-05 · Grommet · [P150-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=150) |
 | 999 591 378 40 | 1 | 201-05 · Clip · [P150-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=150) |
@@ -1704,13 +1691,6 @@ Inspect parent assemblies and kit contents before assigning an identity.
 * 198-00 · Chain adjuster · 901.105.049.02 Comprising: · [P136-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=136)
 * 201-05 · Sender · Electric See group 9/03/05 · [P148-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=148)
 * 201-05 · Expansion tank · [P148-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=148)
-* 201-05 · 290 MM · [P149-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149)
-* 201-05 · 540 MM · Not for Tank ventilation · [P149-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149)
-* 201-05 · 140 MM · [P149-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149)
-* 201-05 · 560 MM · [P149-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149)
-* 201-05 · 880 MM · [P149-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149)
-* 201-05 · 280 MM · [P150-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=150)
-* 201-05 · 3550 MM · [P150-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=150)
 * 201-05 · 3250 MM · [P150-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=150)
 * 201-05 · 430 MM · [P150-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=150)
 * 201-05 · 935 MM · [P150-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=150)

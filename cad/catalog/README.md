@@ -10,6 +10,28 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Hose stock and developed lengths
+
+[Compare sections in 3D](https://tk0130.github.io/Open-914/#pethosestock) · [Stock models](index.md#hose-cross-sections) · [Editable straight lengths](index.md#straight-hose-lengths) · [Route measurements](hose-check.json)
+
+![Three 32 mm samples from the browser, framed individually](hose-review.png)
+
+The browser tray shows thirteen 32 mm samples for comparing bores and wall sections. Sample length has no installation meaning. In [HoseLengths.FCStd](HoseLengths.FCStd), expand a cut and edit the outer cylinder's Height to change the length. The cutting tool tracks it. The eight separate [STEP solids](HoseLengths.step) show one instance of each referenced length, including 5 m of stock. Keep the quantity in the index, including two pieces at position 35. The different tank layouts in [201-05](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=149) must be read separately.
+
+| Stock | ID × OD in mm | Evidence |
+| --- | --- | --- |
+| N 020 349 1, N 020 344 1 | 21 × 26, 20 × 25 | Read positions 15A and 17 on [PET 99](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=99) and [100](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=100) directly. The text extraction missed the diameter and 2.5 wall. 1.8 applications. |
+| N 020 343 1 | 18 × 23 | PET 100 and 117 agree with [Volkswagen Classic Parts](https://www.volkswagen-classic-parts.com/catalog/en_uk/part/N%20%200203431). |
+| PCG 020 353 5 | 3.5 × 7.5 | PET 124 and 127 specify 3.5 × 2 wall × 5000. [Type 911](https://type911shop.co.uk/911-1972-83-Air-Vacuum-Hose-35x20-Per-Metre) also lists 3.5 × 2. Do not use the roll length as an installed dimension. |
+| N 020 371 1, N 020 359 2 | 14 × 19, 9 × 14 | [Sierra Madre](https://sierramadrecollection.com/products/porsche-vacuum-hose-14x19mm-914-912e-70-76-n-020-371-1), [Schrauberkontor](https://schrauberkontor.de/teil/n0203592-schlauch) and [914Rubber's ID and wall convention](https://wiki.914rubber.com/doku.php?id=vacuum_hose). |
+| N 020 375 1, N 020 376 1 | 4.5 × 9.5, 9 × 15 | [PET 127](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=127) gives 2.5 and 3 walls. See [4.5 vacuum hose](https://germansupply.com/vacuum-hose-4-5mm-green.html) and [9 mm Continental listing](https://www.autohausaz.com/pn/N203761). |
+| 999 181 145 40 | 15 × 19 | [Overflow hose](https://914rubber.com/fuel-tank-overflow-hose-for-porsche-914) and PET 149. PVC 720 appears on the material line. The separate position lengths are 140, 560 and 880. |
+| 999 181 308 40 | 3.15 × 5 trial | [PET 150](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=150) gives 5 × 3.15 and 3550 long. A [1974 owner reports 5 mm rigid tubing](https://914rubber.com/vent-line-angle-bushing-for-porsche-914). Interpreting 5 as OD gives 0.925 wall. Measure both diameters and the shelf grommet before use. |
+| N 020 359 1 | 9 × 15 | [9 mm fuel hose](https://sierramadrecollection.com/products/porsche-braided-hose-bulk-9mm-n-020-359-1) and PET 152. A [replacement](https://www.design911.com/p/braided-fuel-hose-9-3mm-id-15-3mm-od-sold-by-the-metre-for-porsche-911-carrera-turbo-914-924-928-pcg020359a-1/) specifies 9.3 × 15.3. |
+| 999 180 030 50 and 999 180 030 5A | 7 × 12 | [PET 152–154](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=152) specifies C 7 × 12 on both [50](https://www.design911.co.uk/parts/99918003050/) and [5A](https://www.design911.co.uk/parts/9991800305A/). Shared envelopes retain separate part numbers. |
+
+[The route check](hose_check.py) reopens four GA documents. Dividing the cylindrical and toroidal outside area by circumference recovers all nine fuel cut lengths within 0.00001 mm. The 65 mm tee link has an **8.24 mm minimum bore**. The 150, 210 and 820 mm routes have **7.3 mm** bores. Those exceed 7 mm stock by 1.24 and 0.30 mm respectively, before any larger local sockets. The 101.6 mm canister link shares the 4 × 2.5 stock of position 35, but is 178.4 mm shorter than a 280 mm cut. Verify whether these positions serve the same installation before changing any routes. No routing has been changed. Braid texture, inner layers, pressure capability, fuel compatibility, stretch and clamp compression are outside these studies.
+
 ### Radial shaft seals
 
 [Inspect nine seals in 3D](https://tk0130.github.io/Open-914/#petradialseals) · [STEP, FreeCAD and PET positions](index.md#radial-shaft-seals) · [Section generator](radial.py) · [Contact checks](RadialSeals.json)
@@ -351,6 +373,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py), [hose_check.py](hose_check.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

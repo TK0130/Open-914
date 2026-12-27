@@ -41,6 +41,18 @@ The two dowels use PET dimensions, [DIN 7](https://www.fasteners.eu/standards/DI
 
 [Inspect twelve part numbers](https://tk0130.github.io/Open-914/#petsocketheads). The 900 067 series uses the hex socket pattern shown by the [M6 × 15 reference](https://www.aasesales.com/products/f7d-s53-3t-b52-i-110435), [M8 × 20 listing](https://www.sandelplan-356.com/Allen-screwt-M8x20-356B-T6-356C) and [900 067 102 02](https://wwspares.com/en/products/90006710202). The second source supplies the missing size on P238-30. Confirm the drive and any head variants on each original. The [DIN 912 / ISO 4762 table](https://www.fasteners.eu/standards/DIN/912/) sets maximum smooth head diameter and height, nominal key width, minimum socket depth, root radius and coarse pitch. The recess has a conical entry and blind drill point. Their angles, the rolled top edge and the thread lead are inferred. The model uses the major diameter without helical flanks.
 
+### Threaded nuts
+
+[Inspect the nuts](https://tk0130.github.io/Open-914/#pethexnuts) · [Geometry and thread checks](HexNuts.json)
+
+![M8 and M6 internal thread profiles and the 7 mm VW washer](thread-review.png)
+
+The eight numbers use M4, M5, M6 and M8 basic right-hand threads. For 900 076 010 0B the [M6 listing](https://sierramadrecollection.com/products/porsche-hexagon-nut-m6-356-356a-914-924-928-944-911-959-50-98-900-076-010-0b) agrees with 26 entries. The M4 callout on P116-17 remains open. Compare [900 076 064 02](https://www.design911.co.uk/parts/90007606402/), [the M5 callout](https://www.boutiqueporscheparis.fr/pieces/911-classic/911/1971/107-025/) and [N 011 004 6](https://www.boutiqueporschemarseille.fr/produit/n0110046-n-0110046-ecrou-6-pans-porsche/). Blank sizes on P227-59 and P442-08 stay open.
+
+The [DIN 934 table](https://andrewsfasteners.uk/standards/din-934-hexagon-nuts-basic-dimensions/) gives the wrench and height limits. The model uses upper limits and coarse pitch as a working assumption. The [basic thread dimensions](https://www.roymech.co.uk/Useful_Tables/Screws/iso-metric-thread-dimensions/) set the minor diameter. Each bore is cut with a helical tool with 60° flanks. End chamfers, the root flat and thread entry are model choices. There is no fit allowance, plating, wrench deformation or locking feature. Confirm the series and original thickness before using the section.
+
+The builder probes alternating void and material at half-pitch offsets every eighth turn away from each entrance. The native construction and STEP readback passed 15–20 pairs per nut. The CAD kernel reports C0 continuity on some trimmed sweep faces or edges on M4, M6 and M8. The bodies pass solid validity and transfer checks. Inspect those transitions before reusing the B-reps for further booleans. The smooth bolt studies cannot be used for a thread engagement test.
+
 ### Hex bolts
 
 Porsche supplies diameter and underhead length. The catalog also gives 1.5 pitch on two M12 parts and a 22 long thread on N 010 345 5. Other head heights, conventional coarse pitches, wrench sizes and underhead radii follow the historical [DIN 931 dimensional table](https://www.fasteners.eu/standards/DIN/931/). Compare [DIN 933](https://www.fasteners.eu/standards/DIN/933/) for the fully threaded pattern. M5 pitch is 0.8 per the 931 table. The model retains 17 and 19 flats for M10 and M12 pending checks on originals. The assumed 0.3 bearing pad, conical corner chamfer and tip lead are visible in [the generator](build.py).
@@ -49,7 +61,9 @@ The smooth major diameter is for envelope review. Only the explicitly specified 
 
 ### Flat washers
 
-Bores follow PET. Normal-series outer diameters and nominal thicknesses use [DIN 125 A](https://www.fasteners.eu/standards/din/125-A/), taking the midpoint of the thickness limits. The 8.4 × 20 × 2 part uses all three printed dimensions. The [900 025 007 03 listing](https://sierramadrecollection.com/products/porsche-flat-washer-8mm-x-16mm-900-025-007-03) supports a 16 outside diameter. [N 011 524 27](https://www.fvd.net/en-us/shop/washer-m6-4-n01152427~p250521) supports 6.4. The conflicting 5.3 entry and B form rows stay open. The 900 151 series also stays open because an [additional Porsche listing](https://www.boutiqueporschepoitiers.fr/pieces/911-classic/993/1994/304-005/) gives a wider washer than a normal series assumption would predict.
+[Paruzzi's N 011 652 1 reference](https://www.paruzzi.com/en/7-mm-washers-12-mm-wide/7272) specifies a 7 mm bore, 12 mm outside diameter and 1.2 mm height. These are used for the 13 occurrences of this exact number, including one with no printed size.
+
+For the other washers, bores follow PET. Normal-series outer diameters and nominal thicknesses use [DIN 125 A](https://www.fasteners.eu/standards/din/125-A/), taking the midpoint of the thickness limits. The 8.4 × 20 × 2 part uses all three printed dimensions. The [900 025 007 03 listing](https://sierramadrecollection.com/products/porsche-flat-washer-8mm-x-16mm-900-025-007-03) supports a 16 outside diameter. [N 011 524 27](https://www.fvd.net/en-us/shop/washer-m6-4-n01152427~p250521) supports 6.4. The conflicting 5.3 entry and B form rows stay open. The 900 151 series also stays open because an [additional Porsche listing](https://www.boutiqueporschepoitiers.fr/pieces/911-classic/993/1994/304-005/) gives a wider washer than a normal series assumption would predict.
 
 ### O-rings
 

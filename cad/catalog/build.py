@@ -137,12 +137,66 @@ def shaft_seal(bore,outside,height,dust):
     name=('Fan seal with dust lip' if dust else 'Flywheel seal')+f' {bore} x {outside} x {height}'
     return q,name,'#905747' if dust else '#584039'
 
+def check_thread(q,d,p,h,minor):
+    center=q.optimalBoundingBox(False).Center
+    k=0
+    for turn in range(1,12):
+        for i in range(8):
+            angle=(turn+i/8)*2*pi
+            level=p*(-1.22+turn+i/8)
+            if level<1.55*p or level>h-1.05*p:continue
+            phi=angle+11*pi/180
+            radius=(minor+d)/4
+            pt=center+v(radius*cos(phi),radius*sin(phi),level-h/2)
+            assert not q.isInside(pt,1.e-5,False),(d,turn,i,q.Volume,'cut')
+            assert q.isInside(pt-.5*p*Z,1.e-5,False),(d,turn,i,q.Volume,'crest')
+            k+=1
+    assert k>=15
+    return k
+
+def nut_shape(diameter,pitch,flats,height,minor):
+    # Right hand basic metric internal profile. Each flank spans 5/16 pitch.
+    d,p,f,h=diameter,pitch,flats,height
+    r=minor/2
+    a=f/sqrt(3)
+    q=prism([(a*cos(i*pi/3),a*sin(i*pi/3),0) for i in range(6)],h*Z)
+    for z,axis in [(0,Z),(h,-Z)]:
+        q=q.common(Part.makeCone(f*.455,f*.455+h*sqrt(3),h,z*Z,axis))
+    z=-p*1.22
+    wire=Part.makeHelix(p,h+3*p,r)
+    wire.translate(z*Z)
+    extra=.04*p
+    prof=[v(r-extra,0,z-.375*p-extra/sqrt(3)),v(d/2,0,z-p/16),
+          v(d/2,0,z+p/16),v(r-extra,0,z+.375*p+extra/sqrt(3))]
+    tool=Part.Wire(wire.Edges).makePipeShell([Part.makePolygon(prof+[prof[0]])],True,True)
+    assert tool.isValid() and len(tool.Solids)==1
+    tool.rotate(v(),Z,11)
+    # Build the central bore together with the helix, avoiding a cut against
+    # an already trimmed bore seam.
+    core=cyl(0,0,-2*p,r,h+5*p)
+    full=core.fuse(tool)
+    assert len(full.Solids)==1 and full.isValid() and full.Volume>core.Volume+tool.Volume*.65
+    q=q.cut(full)
+    for z0,axis in [(0,Z),(h,-Z)]:
+        q=q.cut(Part.makeCone(.54*d,0,.54*d,z0*Z,axis))
+    check_thread(q,d,p,h,minor)
+    # OCC can report C0 continuity on a Frenet sweep or its trimmed edges.
+    # Record this separately. Never accept topology or self-intersection errors.
+    assert q.isValid() and len(q.Solids)==1
+    try:q.check(True)
+    except ValueError as exc:
+        issues=[s for s in str(exc).splitlines() if s.startswith('Error')]
+        assert issues and all(s.endswith('BOPAlgo GeomAbs_C0') for s in issues),str(exc)
+        print('C0 flags',d,len(issues),flush=True)
+    return q,f'Hex nut M{d} x {p:g}, AF {f}, height {h:g}',steel
+
 def shape(item):
     spec=item['dimensions']
     title=item['group']
     if title=='SocketHeads':return socket_shape(**spec)
     if title=='Pins':return pin_shape(**spec)
     if title=='ShaftSeals':return shaft_seal(**spec)
+    if title=='HexNuts':return nut_shape(**spec)
     if title=='HexBolts':
         q=bolt_shape(**spec)
         d,l,p,k=map(spec.get,('diameter','length','pitch','height'))
@@ -212,6 +266,9 @@ def build(title,items):
     native=here/(title+'.FCStd')
     doc.saveAs(str(native))
     def compare(path,key,a,b,dv,dc):
+        if title=='HexNuts':
+            spec=result[key]['dimensions']
+            result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
         result[key]['exchange']=[dv,dc]
         return False
     export_checked(here/(title+'.step'),doc.Objects,compare)

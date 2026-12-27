@@ -4748,5 +4748,365 @@
     "state": "Study",
     "path": "cad/catalog/ORings.step",
     "note": "PET99970100640. O-ring 8 ID x 2 section mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+  },
+  "P224-30": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P261-49": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P265-45": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P274-27": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P283-46": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P305-45": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P306-33": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P317-52": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P322-04": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P399-27": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P408-22": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P445-24": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P224-32": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P261-51": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P265-48": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P274-29": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P283-48": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P305-47": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P306-35": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P317-54": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P322-06": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P399-29": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P408-24": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P445-26": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P078-33": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P079-14": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P079-25": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P099-21": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P102-15": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P111-10": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P116-11": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P122-53": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P148-23": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P150-05": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P154-40": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P154-60": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P167-62": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P178-05": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P281-51": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P304-13": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P304-21": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P304-46": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P318-10": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P321-56": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P358-57": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P399-51": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P435-53": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P436-09": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P442-18": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P451-15": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET9000760100B. Hex nut M6 x 1, AF 10, height 5 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P364-27": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007600401. Hex nut M5 x 0.8, AF 8, height 4 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P377-04": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007600402. Hex nut M5 x 0.8, AF 8, height 4 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P281-33": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602702. Hex nut M5 x 0.8, AF 8, height 4 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P305-33": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602702. Hex nut M5 x 0.8, AF 8, height 4 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P305-58": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602702. Hex nut M5 x 0.8, AF 8, height 4 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P361-60": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602702. Hex nut M5 x 0.8, AF 8, height 4 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P365-33": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PET90007602702. Hex nut M5 x 0.8, AF 8, height 4 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P359-25": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PETN0110046. Hex nut M4 x 0.7, AF 7, height 3.2 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P359-27": {
+    "state": "Study",
+    "path": "cad/catalog/HexNuts.step",
+    "note": "PETN011004G. Hex nut M4 x 0.7, AF 7, height 3.2 mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+  },
+  "P105-33": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P105-40": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P105-49": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P107-37": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P107-43": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P108-15": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P108-24": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P108-42": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P108-47": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P109-09": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P167-44": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P168-01": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
+  },
+  "P169-17": {
+    "state": "Study",
+    "path": "cad/catalog/Washers.step",
+    "note": "PETN0116521. Washer 7 x 12 x 1.2 mm. Loose part only. Inside diameter, outside diameter and thickness in mm. Confirm washer series and finish. See cad/catalog/README.md."
   }
 }

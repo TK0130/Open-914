@@ -44,6 +44,11 @@ for o,blob in zip(meta,data):
     if o['tray']=='HexBolts':
         f=d['flats']
         extent=[2*f/sqrt(3),d['height']+d['length'],f]
+    elif o['tray']=='HexNuts':
+        f=d['flats']
+        extent=[2*f/sqrt(3),f,d['height']]
+        assert isclose(d['minor'],d['diameter']-1.082531755*d['pitch'],abs_tol=1e-8)
+        assert r['leadSamples']==sum(1 for n in range(8,96) if 1.55*d['pitch']<=d['pitch']*(n/8-1.22)<=d['height']-1.05*d['pitch'])
     elif o['tray']=='SocketHeads':
         extent=[d['head'],d['diameter']+d['length'],d['head']]
         assert d['depth']+d['flats']*.28<d['diameter']

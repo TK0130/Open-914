@@ -48,9 +48,12 @@ def bolt(r):
 # DIN 125 A nominal normal series. No substitution for large or small series.
 washer_data={4.3:(9,.8),5.3:(10,1),6.4:(12,1.6),7.4:(14,1.6),8.4:(16,1.6),10.5:(20,2)}
 washers="""N01152427 N0115274 90002500809 90002500804 90002500703 90002500203
-N0115332 90002503402 90002502802 99915102202"""
+N0115332 90002503402 90002502802 99915102202 N0116521"""
 def washer(r):
     assert r['name']=='Washer',r
+    if compact(r)=='N0116521':
+        assert r['detail'] in ('7','')
+        return dict(bore=7,outside=12,height=1.2,bevel=0)
     if compact(r)=='99915102202':
         assert r['detail']=='20 X 8,4 X 2'
         return dict(bore=8.4,outside=20,height=2,bevel=0)
@@ -150,8 +153,19 @@ def crankseal(r):
     assert r['detail']==f'$ {od} MM'
     return dict(bore=42 if fan else 75,outside=od,height=10,dust=fan)
 
+nut_numbers="""9000760100B 90007602502 90007606402 90007602702 90007600401
+90007600402 N0110046 N011004G"""
+def nut(r):
+    assert r['name'] in ('Nut','Hexagon nut')
+    if r['id']=='P116-17' or not r['detail']:return
+    m=re.match(r'M *(\d+)(?: F |$)',r['detail'])
+    assert m,r
+    d=int(m[1])
+    pitch,flat,height={4:(.7,7,3.2),5:(.8,8,4),6:(1,10,5),8:(1.25,13,6.5)}[d]
+    return dict(diameter=d,pitch=pitch,flats=flat,height=height,minor=d-5*3**.5*pitch/8)
+
 def register():
-    return {**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),
+    return {**family('HexNuts',nut_numbers,nut),**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),
             **family('SocketHeads',sockets,socket),**family('Pins',pins,pin),
             **family('EndFloat',shim_numbers,flyshim),**family('ShaftSeals','021105247A 029105245B',crankseal),
             **family('ORings',o_rings,torus),**family('SealRings',' '.join(flat_sizes),flat)}

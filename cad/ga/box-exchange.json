@@ -1,0 +1,15 @@
+{
+  "RimHeads-GAFormHeadR": {
+    "faces": 590,
+    "edges": [
+      1876,
+      1876
+    ],
+    "boundary_mm": 6.234291241432482e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.5877979677170515,
+    "centroid_delta_mm": 3.896299500232147e-08,
+    "volume_mm3": 2446590.306335793,
+    "adaptive_delta_mm3": 0.0016451957635581493
+  }
+}

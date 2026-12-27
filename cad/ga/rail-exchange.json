@@ -1,0 +1,36 @@
+{
+  "RailBox-GARailHeadL": {
+    "faces": 658,
+    "edges": [
+      1970,
+      1970
+    ],
+    "boundary_mm": 8.486233565580459e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.467921447008848,
+    "centroid_delta_mm": 3.383078808850569e-07,
+    "raw_adaptive_delta_mm3": 0.00034110015258193016,
+    "raw_adaptive_centroid_mm": 3.389440914716764e-07,
+    "method": "Gauss-Kronrod with knot spans",
+    "original_centroid_delta_mm": 4.325005857271823e-05,
+    "volume_mm3": 2645619.1337487367,
+    "adaptive_delta_mm3": 0.0003721923567354679
+  },
+  "RailBox-GARailHeadR": {
+    "faces": 658,
+    "edges": [
+      1970,
+      1970
+    ],
+    "boundary_mm": 8.486233565580459e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.4679214456118643,
+    "centroid_delta_mm": 3.3830725338837483e-07,
+    "raw_adaptive_delta_mm3": 0.0003410954959690571,
+    "raw_adaptive_centroid_mm": 3.389512825146342e-07,
+    "method": "Gauss-Kronrod with knot spans",
+    "original_centroid_delta_mm": 4.3250054798218786e-05,
+    "volume_mm3": 2645619.133748736,
+    "adaptive_delta_mm3": 0.00037219375371932983
+  }
+}

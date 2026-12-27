@@ -1,0 +1,836 @@
+{
+  "metrics": {
+    "compliance_over_inverse_EI_mm3": 115947.31079930908,
+    "surface_strain_per_mm": 0.0007816224051128178,
+    "rotation_rad_per_mm": 0.01606072094946266,
+    "convergence_mm_per_mm": 6.698727986198527e-06
+  },
+  "unit_offsets": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.1395348460219326,
+      0.0
+    ],
+    [
+      0.0275351749817724,
+      0.10577746709348468
+    ],
+    [
+      0.0275351749817724,
+      0.6433220489456006
+    ],
+    [
+      0.08960751756600724,
+      0.831896254264795
+    ],
+    [
+      0.08960751756600724,
+      1.1348049033864496
+    ],
+    [
+      0.027435669917729534,
+      1.2521102763077279
+    ],
+    [
+      -1.2176503819710731e-14,
+      1.3673400899622432
+    ]
+  ],
+  "banks": {
+    "R": {
+      "contacts": [
+        {
+          "pin_mm": 0.19999999999979776,
+          "seat_mm": 0.0
+        },
+        {
+          "pin_mm": 0.19999999999979776,
+          "seat_mm": 0.0
+        }
+      ],
+      "poses": [
+        {
+          "deg": 0,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -8.681417392935984e-13
+        },
+        {
+          "deg": 1,
+          "lift_mm": 1.5,
+          "pin_slide_mm": 0.037942659276097856,
+          "service_mm3": {
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 86.1926,
+          "peak_strain": 0.0011724336076692266,
+          "length_change_mm": -1.5433630920775084e-12
+        },
+        {
+          "deg": 3,
+          "lift_mm": 2.5,
+          "pin_slide_mm": 0.08253057935729657,
+          "service_mm3": {
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 229.75118,
+          "peak_strain": 0.0019540560127820445,
+          "length_change_mm": 2.0256640583517296e-12
+        },
+        {
+          "deg": 6,
+          "lift_mm": 3,
+          "pin_slide_mm": 0.11059069019367485,
+          "service_mm3": {
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 267.03142,
+          "peak_strain": 0.0023448672153384533,
+          "length_change_mm": -1.6398232853323527e-12
+        },
+        {
+          "deg": 10,
+          "lift_mm": 4,
+          "pin_slide_mm": 0.17819975089506102,
+          "service_mm3": {
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 300.85491,
+          "peak_strain": 0.003126489620451271,
+          "length_change_mm": -5.401770822271279e-12
+        },
+        {
+          "deg": 15,
+          "lift_mm": 6,
+          "pin_slide_mm": 0.35908186502024364,
+          "service_mm3": {
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 272.67825,
+          "peak_strain": 0.0046897344306769066,
+          "length_change_mm": -1.6398232853323527e-12
+        },
+        {
+          "deg": 20,
+          "lift_mm": 9,
+          "pin_slide_mm": 0.7430027252449065,
+          "service_mm3": {
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 139.31631,
+          "peak_strain": 0.00703460164601536,
+          "length_change_mm": 5.980531981800345e-12
+        },
+        {
+          "deg": 23,
+          "lift_mm": 10.5,
+          "pin_slide_mm": 0.9846829351066617,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 270.99258,
+          "peak_strain": 0.008207035253684587,
+          "length_change_mm": 3.318230647966643e-11
+        },
+        {
+          "deg": 26,
+          "lift_mm": 10,
+          "pin_slide_mm": 0.9004904193926677,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 411.02323,
+          "peak_strain": 0.007816224051128178,
+          "length_change_mm": 1.8423896911675257e-11
+        },
+        {
+          "deg": 29,
+          "lift_mm": 10,
+          "pin_slide_mm": 0.9004904193926677,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 412.9776,
+          "peak_strain": 0.007816224051128178,
+          "length_change_mm": 1.919557845771401e-11
+        },
+        {
+          "deg": 32,
+          "lift_mm": 9,
+          "pin_slide_mm": 0.7430027252449065,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 488.80616,
+          "peak_strain": 0.00703460164601536,
+          "length_change_mm": 5.787611595290657e-12
+        },
+        {
+          "deg": 35,
+          "lift_mm": 7,
+          "pin_slide_mm": 0.47215991505999,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 371.96441,
+          "peak_strain": 0.005471356835789725,
+          "length_change_mm": -1.9292038650968855e-13
+        },
+        {
+          "deg": 40,
+          "lift_mm": 5,
+          "pin_slide_mm": 0.26106049276816634,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.003908112025564089,
+          "length_change_mm": 1.9292038650968856e-12
+        },
+        {
+          "deg": 45,
+          "lift_mm": 3,
+          "pin_slide_mm": 0.11059069019367485,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0023448672153384533,
+          "length_change_mm": -1.5433630920775084e-12
+        },
+        {
+          "deg": 50,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -7.716815460387542e-13
+        },
+        {
+          "deg": 55,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "GAOffsetHXUpperR": 359.37674,
+            "FlowPlateR": 0,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 22.76814
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -7.716815460387542e-13
+        },
+        {
+          "deg": 60,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "GAOffsetHXUpperR": 196.2402,
+            "FlowPlateR": 0,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 102.7862
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -7.716815460387542e-13
+        },
+        {
+          "deg": 70,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 0,
+            "GAOffsetHXPipeBR": 0,
+            "GAOffsetHXUpperR": 661.40945,
+            "FlowPlateR": 20.83126,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 179.90355
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -1.061062125803287e-12
+        },
+        {
+          "deg": 80,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 325.68266,
+            "GAOffsetHXPipeBR": 0,
+            "GAOffsetHXUpperR": 155.16603,
+            "FlowPlateR": 23.08915,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 28.75828
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -9.646019325484428e-13
+        },
+        {
+          "deg": 90,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAR": 238.97055,
+            "GAOffsetHXPipeBR": 0,
+            "GAOffsetHXUpperR": 32.42302,
+            "FlowPlateR": 30.29479,
+            "HXEarAR": 0,
+            "HXEarBR": 0,
+            "HXElbowR": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -1.1575223190581313e-12
+        }
+      ]
+    },
+    "L": {
+      "contacts": [
+        {
+          "pin_mm": 0.1999999999999733,
+          "seat_mm": 0.0
+        },
+        {
+          "pin_mm": 0.1999999999999733,
+          "seat_mm": 0.0
+        }
+      ],
+      "poses": [
+        {
+          "deg": 0,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "HXElbowL": 82.79782
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -1.9292038650968855e-13
+        },
+        {
+          "deg": 1,
+          "lift_mm": 1.5,
+          "pin_slide_mm": 0.037942659276097856,
+          "service_mm3": {
+            "HXElbowL": 80.81985
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 86.1926,
+          "peak_strain": 0.0011724336076692266,
+          "length_change_mm": -1.4469028988226642e-12
+        },
+        {
+          "deg": 3,
+          "lift_mm": 2.5,
+          "pin_slide_mm": 0.08253057935729657,
+          "service_mm3": {
+            "HXElbowL": 77.57971
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 229.75118,
+          "peak_strain": 0.0019540560127820445,
+          "length_change_mm": 2.0256640583517296e-12
+        },
+        {
+          "deg": 6,
+          "lift_mm": 3,
+          "pin_slide_mm": 0.11059069019367485,
+          "service_mm3": {
+            "HXElbowL": 74.55116
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 267.03142,
+          "peak_strain": 0.0023448672153384533,
+          "length_change_mm": -1.7362834785871969e-12
+        },
+        {
+          "deg": 10,
+          "lift_mm": 4,
+          "pin_slide_mm": 0.17819975089506102,
+          "service_mm3": {
+            "HXElbowL": 73.13963
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 300.85491,
+          "peak_strain": 0.003126489620451271,
+          "length_change_mm": -5.208850435761591e-12
+        },
+        {
+          "deg": 15,
+          "lift_mm": 6,
+          "pin_slide_mm": 0.35908186502024364,
+          "service_mm3": {
+            "HXElbowL": 74.40166
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 272.67826,
+          "peak_strain": 0.0046897344306769066,
+          "length_change_mm": -1.7362834785871969e-12
+        },
+        {
+          "deg": 20,
+          "lift_mm": 9,
+          "pin_slide_mm": 0.7430027252449065,
+          "service_mm3": {
+            "HXElbowL": 75.15489
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 139.31631,
+          "peak_strain": 0.00703460164601536,
+          "length_change_mm": 5.980531981800345e-12
+        },
+        {
+          "deg": 23,
+          "lift_mm": 10.5,
+          "pin_slide_mm": 0.9846829351066617,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "HXElbowL": 75.25232
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 270.99257,
+          "peak_strain": 0.008207035253684587,
+          "length_change_mm": 3.308584628641158e-11
+        },
+        {
+          "deg": 26,
+          "lift_mm": 10,
+          "pin_slide_mm": 0.9004904193926677,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 75.69118
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 411.02323,
+          "peak_strain": 0.007816224051128178,
+          "length_change_mm": 1.8809737684694633e-11
+        },
+        {
+          "deg": 29,
+          "lift_mm": 10,
+          "pin_slide_mm": 0.9004904193926677,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 76.09806
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 412.9776,
+          "peak_strain": 0.007816224051128178,
+          "length_change_mm": 1.93884988442237e-11
+        },
+        {
+          "deg": 32,
+          "lift_mm": 9,
+          "pin_slide_mm": 0.7430027252449065,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 76.62491
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 488.80616,
+          "peak_strain": 0.00703460164601536,
+          "length_change_mm": 5.980531981800345e-12
+        },
+        {
+          "deg": 35,
+          "lift_mm": 7,
+          "pin_slide_mm": 0.47215991505999,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 77.21358
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 371.96441,
+          "peak_strain": 0.005471356835789725,
+          "length_change_mm": -9.646019325484428e-14
+        },
+        {
+          "deg": 40,
+          "lift_mm": 5,
+          "pin_slide_mm": 0.26106049276816634,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 78.21241
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.003908112025564089,
+          "length_change_mm": 1.9292038650968856e-12
+        },
+        {
+          "deg": 45,
+          "lift_mm": 3,
+          "pin_slide_mm": 0.11059069019367485,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 79.93089
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0023448672153384533,
+          "length_change_mm": -1.6398232853323527e-12
+        },
+        {
+          "deg": 50,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 83.46081
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -1.9292038650968855e-13
+        },
+        {
+          "deg": 55,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "GAOffsetHXUpperL": 359.1302,
+            "FlowPlateL": 0,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 89.89025
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -9.646019325484428e-14
+        },
+        {
+          "deg": 60,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "GAOffsetHXUpperL": 196.24012,
+            "FlowPlateL": 0,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 102.53683
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -1.9292038650968855e-13
+        },
+        {
+          "deg": 70,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 0,
+            "GAOffsetHXPipeBL": 0,
+            "GAOffsetHXUpperL": 498.24579,
+            "FlowPlateL": 7.75023,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 104.40809
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -4.823009662742214e-13
+        },
+        {
+          "deg": 80,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 269.20986,
+            "GAOffsetHXPipeBL": 0,
+            "GAOffsetHXUpperL": 147.42381,
+            "FlowPlateL": 28.31166,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 144.34773
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -2.893805797645328e-13
+        },
+        {
+          "deg": 90,
+          "lift_mm": 0,
+          "pin_slide_mm": 0.0,
+          "service_mm3": {
+            "GAOffsetHXPipeAL": 182.63004,
+            "GAOffsetHXPipeBL": 0,
+            "GAOffsetHXUpperL": 32.42275,
+            "FlowPlateL": 28.31166,
+            "HXEarAL": 0,
+            "HXEarBL": 0,
+            "HXElbowL": 0
+          },
+          "overlap_mm3": {
+            "cover": 0,
+            "seal": 0,
+            "head": 0
+          },
+          "rigid_cover_mm3": 0,
+          "peak_strain": 0.0,
+          "length_change_mm": -6.752213527839099e-13
+        }
+      ]
+    }
+  }
+}

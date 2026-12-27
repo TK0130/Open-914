@@ -1,0 +1,15 @@
+{
+  "BankCooling-GAPathTinR": {
+    "faces": 178,
+    "edges": [
+      527,
+      527
+    ],
+    "boundary_mm": 6.395097000425269e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.226301653921837,
+    "centroid_delta_mm": 3.717859300025554e-07,
+    "volume_mm3": 83481.01171297998,
+    "adaptive_delta_mm3": 0.00029553083004429936
+  }
+}

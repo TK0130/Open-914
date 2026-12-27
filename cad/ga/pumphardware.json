@@ -1,0 +1,266 @@
+{
+  "StrapScrew1": [
+    "M5 x 35 slotted pan screw 1",
+    "P154-33",
+    "#c3caca",
+    [
+      -0.0,
+      -51.0,
+      -0.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapSquare1": [
+    "M5 square nut 1",
+    "P154-35",
+    "#a2a9aa",
+    [
+      0.0,
+      54.0,
+      0.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapBuffer1": [
+    "Rubber hanger with extended lower stud 1",
+    "P154-37",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      70.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapWasher1": [
+    "6.4 mm flat washer 1",
+    "P154-48",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -36.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapLock1": [
+    "B6 split ring 1",
+    "P154-42",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -52.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapNut1": [
+    "Lower M6 hanger nut 1",
+    "P154-38",
+    "#c3caca",
+    [
+      -0.0,
+      -0.0,
+      -77.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapScrew2": [
+    "M5 x 35 slotted pan screw 2",
+    "P154-33",
+    "#c3caca",
+    [
+      -0.0,
+      -51.0,
+      -0.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapSquare2": [
+    "M5 square nut 2",
+    "P154-35",
+    "#a2a9aa",
+    [
+      0.0,
+      54.0,
+      0.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapBuffer2": [
+    "Rubber hanger with extended lower stud 2",
+    "P154-37",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      70.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapWasher2": [
+    "6.4 mm flat washer 2",
+    "P154-48",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -36.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapLock2": [
+    "B6 split ring 2",
+    "P154-42",
+    "#666b6c",
+    [
+      -0.0,
+      -0.0,
+      -52.0
+    ],
+    "Pump strap fittings"
+  ],
+  "StrapNut2": [
+    "Lower M6 hanger nut 2",
+    "P154-38",
+    "#c3caca",
+    [
+      -0.0,
+      -0.0,
+      -77.0
+    ],
+    "Pump strap fittings"
+  ],
+  "ClipDBand": [
+    "Pump delivery S12/9 band",
+    "P153-53",
+    "#a2a9aa",
+    [
+      42.000000000000014,
+      0.0,
+      0.0
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipDScrew": [
+    "Pump delivery slotted screw",
+    "P153-53",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      -34.000000000000014
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipDPlate": [
+    "Pump delivery retaining plate",
+    "P153-53",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      29.000000000000014
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipRBand": [
+    "Pump return S12/9 band",
+    "P153-53",
+    "#a2a9aa",
+    [
+      42.00000000000001,
+      0.0,
+      0.0
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipRScrew": [
+    "Pump return slotted screw",
+    "P153-53",
+    "#c3caca",
+    [
+      0.0,
+      7.549516567451066e-15,
+      34.00000000000001
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipRPlate": [
+    "Pump return retaining plate",
+    "P153-53",
+    "#666b6c",
+    [
+      0.0,
+      -6.4392935428259095e-15,
+      -29.000000000000007
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipRailBand": [
+    "Rail hose S12/9 band",
+    "P153-53",
+    "#a2a9aa",
+    [
+      0.0,
+      42.0,
+      -9.325873406851315e-15
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipRailScrew": [
+    "Rail hose slotted screw",
+    "P153-53",
+    "#c3caca",
+    [
+      -0.0,
+      7.549516567451064e-15,
+      34.0
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipRailPlate": [
+    "Rail hose retaining plate",
+    "P153-53",
+    "#666b6c",
+    [
+      0.0,
+      -6.439293542825908e-15,
+      -29.0
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipRegBand": [
+    "Regulator hose S12/9 band",
+    "P153-53",
+    "#a2a9aa",
+    [
+      0.0,
+      42.0,
+      -9.325873406851315e-15
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipRegScrew": [
+    "Regulator hose slotted screw",
+    "P153-53",
+    "#c3caca",
+    [
+      -0.0,
+      7.549516567451064e-15,
+      34.0
+    ],
+    "Fuel hose clips"
+  ],
+  "ClipRegPlate": [
+    "Regulator hose retaining plate",
+    "P153-53",
+    "#666b6c",
+    [
+      0.0,
+      -6.439293542825908e-15,
+      -29.0
+    ],
+    "Fuel hose clips"
+  ]
+}

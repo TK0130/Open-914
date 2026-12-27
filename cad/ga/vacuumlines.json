@@ -1,0 +1,90 @@
+{
+  "VacPlenum": [
+    "Distributor with three manifold takeoffs",
+    "P126-19",
+    "#424748",
+    [
+      -0.0,
+      -0.0,
+      -65.0
+    ],
+    "GA vacuum connections"
+  ],
+  "VacNeck": [
+    "Throttle with clean air and retard takeoffs",
+    "P126-38",
+    "#b2b1a4",
+    [
+      0.0,
+      0.0,
+      40.0
+    ],
+    "GA vacuum connections"
+  ],
+  "VacLine10": [
+    "10 Open advance vent 8 in",
+    "P127-21",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      70.0
+    ],
+    "GA vacuum connections"
+  ],
+  "VacLine11": [
+    "11 Vacuum retard 24 in",
+    "P396-13",
+    "#417354",
+    [
+      0.0,
+      0.0,
+      87.0
+    ],
+    "GA vacuum connections"
+  ],
+  "VacLine12": [
+    "12 Manifold sensing 24 in",
+    "P117-04",
+    "#303438",
+    [
+      0.0,
+      0.0,
+      104.0
+    ],
+    "GA vacuum connections"
+  ],
+  "VacLine13": [
+    "13 Filtered air to side inlet 21 in",
+    "P127-08",
+    "#a44839",
+    [
+      0.0,
+      0.0,
+      121.0
+    ],
+    "GA vacuum connections"
+  ],
+  "VacLine14": [
+    "14 End port to manifold 17 in",
+    "P127-08",
+    "#a44839",
+    [
+      0.0,
+      0.0,
+      138.0
+    ],
+    "GA vacuum connections"
+  ],
+  "VacLine15": [
+    "15 Overrun signal 18 in",
+    "P127-08",
+    "#417354",
+    [
+      0.0,
+      0.0,
+      155.0
+    ],
+    "GA vacuum connections"
+  ]
+}

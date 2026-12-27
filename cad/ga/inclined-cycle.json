@@ -1,0 +1,194 @@
+{
+  "IAR": {
+    "unit": [
+      0.0,
+      0.9762960071199334,
+      -0.21643961393810288
+    ],
+    "radius_mm": 17.1,
+    "peak_mm": 9.827963278855384,
+    "support": {
+      "part": "GABenchShaftAR",
+      "radial_margin_mm": 8.242963652659611
+    },
+    "head_hardware": {
+      "part": "GAGridWasher3R",
+      "radial_margin_mm": 3.091653730773963
+    },
+    "retainer_to_shaft_mm": {
+      "0.0": 11.362079149284568,
+      "4.913981639427692": 14.205068309758703,
+      "9.827963278855384": 17.583209580683683
+    },
+    "angles": 720,
+    "peak_deg": 645
+  },
+  "EAR": {
+    "unit": [
+      0.0,
+      0.9762960071199334,
+      -0.21643961393810288
+    ],
+    "radius_mm": 17.1,
+    "peak_mm": 9.126315947771202,
+    "support": {
+      "part": "GABenchShaftAR",
+      "radial_margin_mm": 8.242963652659611
+    },
+    "head_hardware": {
+      "part": "GAGridWasher1R",
+      "radial_margin_mm": 6.946646620154336
+    },
+    "retainer_to_shaft_mm": {
+      "0.0": 11.362079149284543,
+      "4.563157973885601": 13.984016144714115,
+      "9.126315947771202": 17.07232676111359
+    },
+    "angles": 720,
+    "peak_deg": 430
+  },
+  "IBR": {
+    "unit": [
+      0.0,
+      0.9762960071199334,
+      -0.21643961393810288
+    ],
+    "radius_mm": 17.1,
+    "peak_mm": 9.82391258294144,
+    "support": {
+      "part": "GABenchShaftBR",
+      "radial_margin_mm": 8.242963652659611
+    },
+    "head_hardware": {
+      "part": "GAGridWasher5R",
+      "radial_margin_mm": 3.091653730773963
+    },
+    "retainer_to_shaft_mm": {
+      "0.0": 11.362079149284561,
+      "4.91195629147072": 14.203783431767096,
+      "9.82391258294144": 17.58023632169013
+    },
+    "angles": 720,
+    "peak_deg": 105
+  },
+  "EBR": {
+    "unit": [
+      0.0,
+      0.9762960071199334,
+      -0.21643961393810288
+    ],
+    "radius_mm": 17.1,
+    "peak_mm": 9.15332590149943,
+    "support": {
+      "part": "GABenchShaftBR",
+      "radial_margin_mm": 8.242963652659611
+    },
+    "head_hardware": {
+      "part": "GAGridWasher7R",
+      "radial_margin_mm": 6.946646620154336
+    },
+    "retainer_to_shaft_mm": {
+      "0.0": 11.362079149284556,
+      "4.576662950749715": 13.992468859589357,
+      "9.15332590149943": 17.091836547086487
+    },
+    "angles": 720,
+    "peak_deg": 610
+  },
+  "IAL": {
+    "unit": [
+      0.0,
+      -0.9762960071199334,
+      -0.21643961393810288
+    ],
+    "radius_mm": 17.1,
+    "peak_mm": 9.827963278855384,
+    "support": {
+      "part": "GABenchShaftAL",
+      "radial_margin_mm": 8.242963652659611
+    },
+    "head_hardware": {
+      "part": "GAGridWasher3L",
+      "radial_margin_mm": 3.091653730773963
+    },
+    "retainer_to_shaft_mm": {
+      "0.0": 11.362079149284659,
+      "4.913981639427692": 14.205068309758774,
+      "9.827963278855384": 17.58320958068381
+    },
+    "angles": 720,
+    "peak_deg": 465
+  },
+  "EAL": {
+    "unit": [
+      0.0,
+      -0.9762960071199334,
+      -0.21643961393810288
+    ],
+    "radius_mm": 17.1,
+    "peak_mm": 9.126315947771202,
+    "support": {
+      "part": "GABenchShaftAL",
+      "radial_margin_mm": 8.242963652659611
+    },
+    "head_hardware": {
+      "part": "GAGridWasher1L",
+      "radial_margin_mm": 6.946646620154336
+    },
+    "retainer_to_shaft_mm": {
+      "0.0": 11.36207914928458,
+      "4.563157973885601": 13.98401614471413,
+      "9.126315947771202": 17.07232676111365
+    },
+    "angles": 720,
+    "peak_deg": 250
+  },
+  "IBL": {
+    "unit": [
+      0.0,
+      -0.9762960071199334,
+      -0.21643961393810288
+    ],
+    "radius_mm": 17.1,
+    "peak_mm": 9.82391258294144,
+    "support": {
+      "part": "GABenchShaftBL",
+      "radial_margin_mm": 8.242963652659611
+    },
+    "head_hardware": {
+      "part": "GAGridWasher5L",
+      "radial_margin_mm": 3.091653730773963
+    },
+    "retainer_to_shaft_mm": {
+      "0.0": 11.36207914928461,
+      "4.91195629147072": 14.20378343176721,
+      "9.82391258294144": 17.58023632169022
+    },
+    "angles": 720,
+    "peak_deg": 285
+  },
+  "EBL": {
+    "unit": [
+      0.0,
+      -0.9762960071199334,
+      -0.21643961393810288
+    ],
+    "radius_mm": 17.1,
+    "peak_mm": 9.15332590149943,
+    "support": {
+      "part": "GABenchShaftBL",
+      "radial_margin_mm": 8.242963652659611
+    },
+    "head_hardware": {
+      "part": "GAGridWasher7L",
+      "radial_margin_mm": 6.946646620154336
+    },
+    "retainer_to_shaft_mm": {
+      "0.0": 11.362079149284561,
+      "4.576662950749715": 13.992468859589403,
+      "9.15332590149943": 17.091836547086572
+    },
+    "angles": 720,
+    "peak_deg": 70
+  }
+}

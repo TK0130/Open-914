@@ -24,10 +24,10 @@
     "mesh_area_delta": 4.1912224466589265e-06
   },
   "CrashPad": {
-    "volume_mm3": 5392395.601573613,
-    "faces": 128,
+    "volume_mm3": 6509698.895051605,
+    "faces": 170,
     "closed": true,
-    "mesh_area_delta": 3.261154257050425e-05
+    "mesh_area_delta": 4.829112089455023e-05
   },
   "KneeRoll": {
     "volume_mm3": 4069040.326468723,

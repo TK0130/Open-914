@@ -1,0 +1,396 @@
+{
+  "shift_mm": 9.0,
+  "parts": 124,
+  "pairs_mm3": {
+    "GAGridBarrelLF GAGridCaseL": 0,
+    "GAGridBarrelRF GAGridCaseR": 0,
+    "GAGridBarrelLA GAGridCaseL": 0,
+    "GAGridBarrelRA GAGridCaseR": 0,
+    "GAGridHeadL GAGridBarrelLF": 0,
+    "GAGridHeadL GAGridBarrelLA": 0,
+    "GAGridHeadR GAGridBarrelRF": 0,
+    "GAGridHeadR GAGridBarrelRA": 0,
+    "GAGridStud1R GAGridCaseR": 0,
+    "GAGridStud1R GAGridBarrelRF": 0,
+    "GAGridStud1R GAGridHeadR": 0,
+    "GAGridStud1L GAGridCaseL": 0,
+    "GAGridStud1L GAGridBarrelLA": 0,
+    "GAGridStud1L GAGridHeadL": 0,
+    "GAGridWasher1R GAGridHeadR": 0,
+    "GAGridWasher1L GAGridHeadL": 0,
+    "GAGridNut1R GAGridHeadR": 0,
+    "GAGridNut1L GAGridHeadL": 0,
+    "GAGridStud2R GAGridCaseR": 0,
+    "GAGridStud2R GAGridBarrelRF": 0,
+    "GAGridStud2R GAGridHeadR": 0,
+    "GAGridStud2L GAGridCaseL": 0,
+    "GAGridStud2L GAGridBarrelLA": 0,
+    "GAGridStud2L GAGridHeadL": 0,
+    "GAGridWasher2R GAGridHeadR": 0,
+    "GAGridWasher2L GAGridHeadL": 0,
+    "GAGridNut2R GAGridHeadR": 0,
+    "GAGridNut2L GAGridHeadL": 0,
+    "GAGridStud3R GAGridCaseR": 0,
+    "GAGridStud3R GAGridBarrelRF": 0,
+    "GAGridStud3R GAGridHeadR": 0,
+    "GAGridStud3L GAGridCaseL": 0,
+    "GAGridStud3L GAGridBarrelLA": 0,
+    "GAGridStud3L GAGridHeadL": 0,
+    "GAGridWasher3R GAGridHeadR": 0,
+    "GAGridWasher3L GAGridHeadL": 0,
+    "GAGridNut3R GAGridHeadR": 0,
+    "GAGridNut3L GAGridHeadL": 0,
+    "GAGridStud4R GAGridCaseR": 0,
+    "GAGridStud4R GAGridBarrelRF": 0,
+    "GAGridStud4R GAGridHeadR": 0,
+    "GAGridStud4L GAGridCaseL": 0,
+    "GAGridStud4L GAGridBarrelLA": 0,
+    "GAGridStud4L GAGridHeadL": 0,
+    "GAGridWasher4R GAGridHeadR": 0,
+    "GAGridWasher4L GAGridHeadL": 0,
+    "GAGridNut4R GAGridHeadR": 0,
+    "GAGridNut4L GAGridHeadL": 0,
+    "GAGridStud5R GAGridCaseR": 0,
+    "GAGridStud5R GAGridBarrelRA": 0,
+    "GAGridStud5R GAGridHeadR": 0,
+    "GAGridStud5L GAGridCaseL": 0,
+    "GAGridStud5L GAGridBarrelLF": 0,
+    "GAGridStud5L GAGridHeadL": 0,
+    "GAGridWasher5R GAGridHeadR": 0,
+    "GAGridWasher5L GAGridHeadL": 0,
+    "GAGridNut5R GAGridHeadR": 0,
+    "GAGridNut5L GAGridHeadL": 0,
+    "GAGridStud6R GAGridCaseR": 0,
+    "GAGridStud6R GAGridBarrelRA": 0,
+    "GAGridStud6R GAGridHeadR": 0,
+    "GAGridStud6L GAGridCaseL": 0,
+    "GAGridStud6L GAGridBarrelLF": 0,
+    "GAGridStud6L GAGridHeadL": 0,
+    "GAGridWasher6R GAGridHeadR": 0,
+    "GAGridWasher6L GAGridHeadL": 0,
+    "GAGridNut6R GAGridHeadR": 0,
+    "GAGridNut6L GAGridHeadL": 0,
+    "GAGridStud7R GAGridCaseR": 0,
+    "GAGridStud7R GAGridBarrelRA": 0,
+    "GAGridStud7R GAGridHeadR": 0,
+    "GAGridStud7L GAGridCaseL": 0,
+    "GAGridStud7L GAGridBarrelLF": 0,
+    "GAGridStud7L GAGridHeadL": 0,
+    "GAGridWasher7R GAGridHeadR": 0,
+    "GAGridWasher7L GAGridHeadL": 0,
+    "GAGridNut7R GAGridHeadR": 0,
+    "GAGridNut7L GAGridHeadL": 0,
+    "GAGridStud8R GAGridCaseR": 0,
+    "GAGridStud8R GAGridBarrelRA": 0,
+    "GAGridStud8R GAGridHeadR": 0,
+    "GAGridStud8L GAGridCaseL": 0,
+    "GAGridStud8L GAGridBarrelLF": 0,
+    "GAGridStud8L GAGridHeadL": 0,
+    "GAGridWasher8R GAGridHeadR": 0,
+    "GAGridWasher8L GAGridHeadL": 0,
+    "GAGridNut8R GAGridHeadR": 0,
+    "GAGridNut8L GAGridHeadL": 0,
+    "GABenchBlockA1R GAGridHeadR": 0,
+    "GABenchBlockA1L GAGridHeadL": 0,
+    "GABenchStudA1R GAGridHeadR": 0,
+    "GABenchStudA1L GAGridHeadL": 0,
+    "GABenchBlockA2R GAGridHeadR": 0,
+    "GABenchBlockA2L GAGridHeadL": 0,
+    "GABenchStudA2R GAGridHeadR": 0,
+    "GABenchStudA2L GAGridHeadL": 0,
+    "GABenchBlockB1R GAGridHeadR": 0,
+    "GABenchBlockB1L GAGridHeadL": 0,
+    "GABenchStudB1R GAGridHeadR": 0,
+    "GABenchStudB1L GAGridHeadL": 0,
+    "GABenchBlockB2R GAGridHeadR": 0,
+    "GABenchBlockB2L GAGridHeadL": 0,
+    "GABenchStudB2R GAGridHeadR": 0,
+    "GABenchStudB2L GAGridHeadL": 0,
+    "GAPortGuideIAR GAGridHeadR": 0,
+    "GAPortGuideIAL GAGridHeadL": 0,
+    "GAPortGuideEAR GAGridHeadR": 0,
+    "GAPortGuideEAL GAGridHeadL": 0,
+    "GAPortGuideIBR GAGridHeadR": 0,
+    "GAPortGuideIBL GAGridHeadL": 0,
+    "GAPortGuideEBR GAGridHeadR": 0,
+    "GAPortGuideEBL GAGridHeadL": 0,
+    "GAPathTubeIAR GAGridCaseR": 0,
+    "GAPathTubeIAR GAGridBarrelRF": 0,
+    "GAPathTubeIAR GAGridHeadR": 0,
+    "GAPathTubeIAL GAGridCaseL": 0,
+    "GAPathTubeIAL GAGridBarrelLA": 0,
+    "GAPathTubeIAL GAGridHeadL": 0,
+    "GAPathSealInnerIAR GAGridCaseR": 0,
+    "GAPathSealInnerIAL GAGridCaseL": 0,
+    "GAPathSealOuterIAR GAGridHeadR": 0,
+    "GAPathSealOuterIAL GAGridHeadL": 0,
+    "GAPathTubeEAR GAGridCaseR": 0,
+    "GAPathTubeEAR GAGridBarrelRF": 0,
+    "GAPathTubeEAR GAGridHeadR": 0,
+    "GAPathTubeEAL GAGridCaseL": 0,
+    "GAPathTubeEAL GAGridBarrelLA": 0,
+    "GAPathTubeEAL GAGridHeadL": 0,
+    "GAPathSealInnerEAR GAGridCaseR": 0,
+    "GAPathSealInnerEAL GAGridCaseL": 0,
+    "GAPathSealOuterEAR GAGridHeadR": 0,
+    "GAPathSealOuterEAL GAGridHeadL": 0,
+    "GAPathTubeIBR GAGridCaseR": 0,
+    "GAPathTubeIBR GAGridBarrelRA": 0,
+    "GAPathTubeIBR GAGridHeadR": 0,
+    "GAPathTubeIBL GAGridCaseL": 0,
+    "GAPathTubeIBL GAGridBarrelLF": 0,
+    "GAPathTubeIBL GAGridHeadL": 0,
+    "GAPathSealInnerIBR GAGridCaseR": 0,
+    "GAPathSealInnerIBL GAGridCaseL": 0,
+    "GAPathSealOuterIBR GAGridHeadR": 0,
+    "GAPathSealOuterIBL GAGridHeadL": 0,
+    "GAPathTubeEBR GAGridCaseR": 0,
+    "GAPathTubeEBR GAGridBarrelRA": 0,
+    "GAPathTubeEBR GAGridHeadR": 0,
+    "GAPathTubeEBL GAGridCaseL": 0,
+    "GAPathTubeEBL GAGridBarrelLF": 0,
+    "GAPathTubeEBL GAGridHeadL": 0,
+    "GAPathSealInnerEBR GAGridCaseR": 0,
+    "GAPathSealInnerEBL GAGridCaseL": 0,
+    "GAPathSealOuterEBR GAGridHeadR": 0,
+    "GAPathSealOuterEBL GAGridHeadL": 0
+  },
+  "bearing": {
+    "GAGridWasher1L": {
+      "face_mm2": 243.28679149693806,
+      "bearing_mm2": 202.65702377774522
+    },
+    "GAGridNut1L": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher2L": {
+      "face_mm2": 243.28679149693772,
+      "bearing_mm2": 224.23841917917218
+    },
+    "GAGridNut2L": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher3L": {
+      "face_mm2": 243.28679149693806,
+      "bearing_mm2": 224.23841917917247
+    },
+    "GAGridNut3L": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher4L": {
+      "face_mm2": 243.28679149693772,
+      "bearing_mm2": 214.87896160825892
+    },
+    "GAGridNut4L": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher5L": {
+      "face_mm2": 243.28679149693806,
+      "bearing_mm2": 224.23841917917247
+    },
+    "GAGridNut5L": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher6L": {
+      "face_mm2": 243.28679149693772,
+      "bearing_mm2": 214.87896160825932
+    },
+    "GAGridNut6L": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher7L": {
+      "face_mm2": 243.28679149693806,
+      "bearing_mm2": 211.35101603917343
+    },
+    "GAGridNut7L": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher8L": {
+      "face_mm2": 243.28679149693772,
+      "bearing_mm2": 224.23841917917218
+    },
+    "GAGridNut8L": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GABenchBlockA1L": {
+      "face_mm2": 316.3275952701197,
+      "bearing_mm2": 196.1622502197556
+    },
+    "GABenchBlockA2L": {
+      "face_mm2": 316.3275952701197,
+      "bearing_mm2": 213.54923710712058
+    },
+    "GABenchBlockB1L": {
+      "face_mm2": 316.3275952701197,
+      "bearing_mm2": 196.16225021976004
+    },
+    "GABenchBlockB2L": {
+      "face_mm2": 316.3275952701197,
+      "bearing_mm2": 213.54923710711842
+    },
+    "GAGridWasher1R": {
+      "face_mm2": 243.28679149693806,
+      "bearing_mm2": 202.65702377774522
+    },
+    "GAGridNut1R": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher2R": {
+      "face_mm2": 243.28679149693772,
+      "bearing_mm2": 224.23841917917218
+    },
+    "GAGridNut2R": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher3R": {
+      "face_mm2": 243.28679149693806,
+      "bearing_mm2": 224.23841917917247
+    },
+    "GAGridNut3R": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher4R": {
+      "face_mm2": 243.28679149693772,
+      "bearing_mm2": 214.87896160825892
+    },
+    "GAGridNut4R": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher5R": {
+      "face_mm2": 243.28679149693806,
+      "bearing_mm2": 224.23841917917247
+    },
+    "GAGridNut5R": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher6R": {
+      "face_mm2": 243.28679149693772,
+      "bearing_mm2": 214.87896160825932
+    },
+    "GAGridNut6R": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher7R": {
+      "face_mm2": 243.28679149693806,
+      "bearing_mm2": 211.35101603917343
+    },
+    "GAGridNut7R": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GAGridWasher8R": {
+      "face_mm2": 243.28679149693772,
+      "bearing_mm2": 224.23841917917218
+    },
+    "GAGridNut8R": {
+      "face_mm2": 65.55121567274325,
+      "bearing_mm2": 65.55121567274325
+    },
+    "GABenchBlockA1R": {
+      "face_mm2": 316.3275952701197,
+      "bearing_mm2": 196.1622502197556
+    },
+    "GABenchBlockA2R": {
+      "face_mm2": 316.3275952701197,
+      "bearing_mm2": 213.54923710712058
+    },
+    "GABenchBlockB1R": {
+      "face_mm2": 316.3275952701197,
+      "bearing_mm2": 196.16225021976004
+    },
+    "GABenchBlockB2R": {
+      "face_mm2": 316.3275952701197,
+      "bearing_mm2": 213.54923710711842
+    }
+  },
+  "valve_pairs_mm3": {
+    "GAValveIAR GAGridHeadR": 0,
+    "GAValveIAR GABenchBlockA1R": 0,
+    "GAValveIAR GABenchStudA1R": 0,
+    "GAValveIAR GABenchShaftAR": 0,
+    "GAValveIAL GAGridHeadL": 0,
+    "GAValveIAL GABenchBlockA1L": 0,
+    "GAValveIAL GABenchStudA1L": 0,
+    "GAValveIAL GABenchShaftAL": 0,
+    "GASpringIAR GAGridHeadR": 0,
+    "GASpringIAR GABenchBlockA1R": 0,
+    "GASpringIAR GABenchShaftAR": 109.8,
+    "GASpringIAL GAGridHeadL": 0,
+    "GASpringIAL GABenchBlockA1L": 0,
+    "GASpringIAL GABenchShaftAL": 45.2772,
+    "GARetainerIAR GABenchBlockA1R": 0,
+    "GARetainerIAR GABenchShaftAR": 148.71113,
+    "GARetainerIAL GABenchBlockA1L": 0,
+    "GARetainerIAL GABenchShaftAL": 131.94035,
+    "GAValveIBR GAGridHeadR": 0,
+    "GAValveIBR GABenchBlockB1R": 0,
+    "GAValveIBR GABenchStudB1R": 0,
+    "GAValveIBR GABenchShaftBR": 0,
+    "GAValveIBL GAGridHeadL": 0,
+    "GAValveIBL GABenchBlockB1L": 0,
+    "GAValveIBL GABenchStudB1L": 0,
+    "GAValveIBL GABenchShaftBL": 0,
+    "GASpringIBR GAGridHeadR": 0,
+    "GASpringIBR GABenchBlockB1R": 0,
+    "GASpringIBR GABenchShaftBR": 110.25428,
+    "GASpringIBL GAGridHeadL": 0,
+    "GASpringIBL GABenchBlockB1L": 0,
+    "GASpringIBL GABenchShaftBL": 0,
+    "GARetainerIBR GABenchBlockB1R": 0,
+    "GARetainerIBR GABenchShaftBR": 148.7113,
+    "GARetainerIBL GAGridHeadL": 0,
+    "GARetainerIBL GABenchBlockB1L": 0,
+    "GARetainerIBL GABenchShaftBL": 39.21284,
+    "GAValveEAR GAGridHeadR": 0,
+    "GAValveEAR GABenchBlockA2R": 0,
+    "GAValveEAR GABenchStudA2R": 0,
+    "GAValveEAR GABenchShaftAR": 0,
+    "GAValveEAL GAGridHeadL": 0,
+    "GAValveEAL GABenchBlockA2L": 0,
+    "GAValveEAL GABenchStudA2L": 0,
+    "GAValveEAL GABenchShaftAL": 0,
+    "GASpringEAR GAGridHeadR": 0,
+    "GASpringEAR GABenchBlockA2R": 0,
+    "GASpringEAR GABenchShaftAR": 0,
+    "GASpringEAL GAGridHeadL": 0,
+    "GASpringEAL GABenchBlockA2L": 0,
+    "GASpringEAL GABenchShaftAL": 71.92411,
+    "GARetainerEAR GAGridHeadR": 0,
+    "GARetainerEAR GABenchBlockA2R": 0,
+    "GARetainerEAR GABenchShaftAR": 42.48315,
+    "GARetainerEAL GABenchBlockA2L": 0,
+    "GARetainerEAL GABenchShaftAL": 144.45838,
+    "GAValveEBR GAGridHeadR": 0,
+    "GAValveEBR GABenchBlockB2R": 0,
+    "GAValveEBR GABenchStudB2R": 0,
+    "GAValveEBR GABenchShaftBR": 0,
+    "GAValveEBL GAGridHeadL": 0,
+    "GAValveEBL GABenchBlockB2L": 0,
+    "GAValveEBL GABenchStudB2L": 0,
+    "GAValveEBL GABenchShaftBL": 0,
+    "GASpringEBR GAGridHeadR": 0,
+    "GASpringEBR GABenchBlockB2R": 0,
+    "GASpringEBR GABenchShaftBR": 109.23217,
+    "GASpringEBL GAGridHeadL": 0,
+    "GASpringEBL GABenchBlockB2L": 0,
+    "GASpringEBL GABenchShaftBL": 109.2332,
+    "GARetainerEBR GABenchBlockB2R": 0,
+    "GARetainerEBR GABenchShaftBR": 147.99799,
+    "GARetainerEBL GABenchBlockB2L": 0,
+    "GARetainerEBL GABenchShaftBL": 147.99799
+  }
+}

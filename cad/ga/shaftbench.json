@@ -1,0 +1,398 @@
+{
+  "GABenchBlockA1R": [
+    "Drilled rocker bearing A1 R",
+    "P093-16",
+    "#b0aea3",
+    [
+      62.0,
+      70.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchBlockA1L": [
+    "Drilled rocker bearing A1 L",
+    "P093-16",
+    "#b0aea3",
+    [
+      -62.0,
+      -70.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchStudA1R": [
+    "53 mm stepped M10 / M7 rocker stud A1 R",
+    "P090-15",
+    "#444b50",
+    [
+      0.0,
+      -94.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchStudA1L": [
+    "53 mm stepped M10 / M7 rocker stud A1 L",
+    "P090-15",
+    "#444b50",
+    [
+      -0.0,
+      94.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchRingA1R": [
+    "B7 lock washer A1 R",
+    "P090-18",
+    "#a2a9aa",
+    [
+      0.0,
+      86.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchRingA1L": [
+    "B7 lock washer A1 L",
+    "P090-18",
+    "#a2a9aa",
+    [
+      -0.0,
+      -86.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchNutA1R": [
+    "M7 rocker nut A1 R",
+    "P090-20",
+    "#a2a9aa",
+    [
+      0.0,
+      116.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchNutA1L": [
+    "M7 rocker nut A1 L",
+    "P090-20",
+    "#a2a9aa",
+    [
+      -0.0,
+      -116.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchBlockA2R": [
+    "Drilled rocker bearing A2 R",
+    "P093-16",
+    "#b0aea3",
+    [
+      -62.0,
+      70.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchBlockA2L": [
+    "Drilled rocker bearing A2 L",
+    "P093-16",
+    "#b0aea3",
+    [
+      62.0,
+      -70.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchStudA2R": [
+    "53 mm stepped M10 / M7 rocker stud A2 R",
+    "P090-15",
+    "#444b50",
+    [
+      0.0,
+      -94.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchStudA2L": [
+    "53 mm stepped M10 / M7 rocker stud A2 L",
+    "P090-15",
+    "#444b50",
+    [
+      -0.0,
+      94.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchRingA2R": [
+    "B7 lock washer A2 R",
+    "P090-18",
+    "#a2a9aa",
+    [
+      0.0,
+      86.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchRingA2L": [
+    "B7 lock washer A2 L",
+    "P090-18",
+    "#a2a9aa",
+    [
+      -0.0,
+      -86.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchNutA2R": [
+    "M7 rocker nut A2 R",
+    "P090-20",
+    "#a2a9aa",
+    [
+      0.0,
+      116.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchNutA2L": [
+    "M7 rocker nut A2 L",
+    "P090-20",
+    "#a2a9aa",
+    [
+      -0.0,
+      -116.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchShaftAR": [
+    "Cross-drilled rocker shaft A R",
+    "P093-12",
+    "#a2a9aa",
+    [
+      -100.0,
+      6.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchShaftAL": [
+    "Cross-drilled rocker shaft A L",
+    "P093-12",
+    "#a2a9aa",
+    [
+      100.0,
+      -6.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchBlockB1R": [
+    "Drilled rocker bearing B1 R",
+    "P093-16",
+    "#b0aea3",
+    [
+      -62.0,
+      70.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchBlockB1L": [
+    "Drilled rocker bearing B1 L",
+    "P093-16",
+    "#b0aea3",
+    [
+      62.0,
+      -70.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchStudB1R": [
+    "53 mm stepped M10 / M7 rocker stud B1 R",
+    "P090-15",
+    "#444b50",
+    [
+      0.0,
+      -94.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchStudB1L": [
+    "53 mm stepped M10 / M7 rocker stud B1 L",
+    "P090-15",
+    "#444b50",
+    [
+      -0.0,
+      94.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchRingB1R": [
+    "B7 lock washer B1 R",
+    "P090-18",
+    "#a2a9aa",
+    [
+      0.0,
+      86.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchRingB1L": [
+    "B7 lock washer B1 L",
+    "P090-18",
+    "#a2a9aa",
+    [
+      -0.0,
+      -86.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchNutB1R": [
+    "M7 rocker nut B1 R",
+    "P090-20",
+    "#a2a9aa",
+    [
+      0.0,
+      116.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchNutB1L": [
+    "M7 rocker nut B1 L",
+    "P090-20",
+    "#a2a9aa",
+    [
+      -0.0,
+      -116.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchBlockB2R": [
+    "Drilled rocker bearing B2 R",
+    "P093-16",
+    "#b0aea3",
+    [
+      62.0,
+      70.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchBlockB2L": [
+    "Drilled rocker bearing B2 L",
+    "P093-16",
+    "#b0aea3",
+    [
+      -62.0,
+      -70.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchStudB2R": [
+    "53 mm stepped M10 / M7 rocker stud B2 R",
+    "P090-15",
+    "#444b50",
+    [
+      0.0,
+      -94.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchStudB2L": [
+    "53 mm stepped M10 / M7 rocker stud B2 L",
+    "P090-15",
+    "#444b50",
+    [
+      -0.0,
+      94.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchRingB2R": [
+    "B7 lock washer B2 R",
+    "P090-18",
+    "#a2a9aa",
+    [
+      0.0,
+      86.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchRingB2L": [
+    "B7 lock washer B2 L",
+    "P090-18",
+    "#a2a9aa",
+    [
+      -0.0,
+      -86.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchNutB2R": [
+    "M7 rocker nut B2 R",
+    "P090-20",
+    "#a2a9aa",
+    [
+      0.0,
+      116.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchNutB2L": [
+    "M7 rocker nut B2 L",
+    "P090-20",
+    "#a2a9aa",
+    [
+      -0.0,
+      -116.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchShaftBR": [
+    "Cross-drilled rocker shaft B R",
+    "P093-12",
+    "#a2a9aa",
+    [
+      100.0,
+      6.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ],
+  "GABenchShaftBL": [
+    "Cross-drilled rocker shaft B L",
+    "P093-12",
+    "#a2a9aa",
+    [
+      -100.0,
+      -6.0,
+      0.0
+    ],
+    "GA shaft fixture"
+  ]
+}

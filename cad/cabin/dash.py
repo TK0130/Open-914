@@ -44,10 +44,26 @@ def dash():
            [3,21,22,23,22,5],1296)
     rim=roll(roll(rim,4,1,-648),4,1,648)
     rim=rim.cut(box(45,-566,560,190,376,120))
-    hood=binnacle(104,198,583.5,752,126).cut(binnacle(90,178,551,732,155))
+    # A blind recess opens only towards the seats. Cutting the entire arch
+    # with one sloping plane used to expose all three cases to the screen.
+    # Front skin and pocket turn separately around the top of the tachometer.
+    back=xz(-610,[(104,575),(104,642),(108,693),(114,713),
+                  (139,730),(192,755),(241,755),(241,575)],
+                 [0,115,74,28,76,60,0,0],460)
+    outside=binnacle(103,198,583.5,752,127).common(back)
+    outside=edge_round(outside,5,lambda e:e.BoundBox.XMax<104.001 and e.BoundBox.ZLength>45)
+    cavity=xz(-596,[(120,548),(120,663),(123,708),(125,718),
+                    (140,724),(193,736),(247,736),(247,548)],
+                  [0,120,50,6,43,45,0,0],436)
+    inside=binnacle(110,178,551,732,140).common(cavity)
+    # The glass curves aft at the left A pillar. Sweep the limiting plane
+    # across the pod on a skew, leaving a parallel inner return above the cans.
+    def rake(q,delta):
+        def start(z):return V(93+delta+1.5*(z-700)+.132*242,-620,z)
+        tool=profile([start(650),start(770),V(30,-620,770),V(30,-620,650)],0,V(-66,500,0))
+        return q.cut(tool)
+    hood=rake(outside,0).cut(rake(inside,6.2)).removeSplitter()
     hood=edge_round(hood,7,lambda e:e.BoundBox.XMin>229.99 and e.CenterOfMass.z>710)
-    slope=xz(-640,[(52,605),(100,605),(207,762),(207,830),(52,830)],0,500)
-    hood=hood.cut(slope)
     # Shallow relief for the pull-out ash receiver, immediately above HVAC.
     top=rim.fuse(hood).removeSplitter().cut(panel(86,-56,589,139,58,8,156))
     item('CrashPad','Upper dash pad with arched binnacle and ashtray recess','P359-35',top,pad,120*Z)

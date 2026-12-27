@@ -1,0 +1,68 @@
+{
+  "GARailHeadL": [
+    "Three-stud head with revised gasket rail L",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      -235.0,
+      0.0
+    ],
+    "GA revised rocker boxes"
+  ],
+  "GARailHeadR": [
+    "Three-stud head with revised gasket rail R",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      235.0,
+      0.0
+    ],
+    "GA revised rocker boxes"
+  ],
+  "GARailCorkR": [
+    "Profiled cork seal R",
+    "P090-53",
+    "#bc8952",
+    [
+      0.0,
+      115.0,
+      0.0
+    ],
+    "GA revised rocker boxes"
+  ],
+  "GARailCorkL": [
+    "Profiled cork seal L",
+    "P090-53",
+    "#bc8952",
+    [
+      -0.0,
+      -115.0,
+      0.0
+    ],
+    "GA revised rocker boxes"
+  ],
+  "GARailCoverR": [
+    "Pressed steel cover with folded return R",
+    "P090-52",
+    "#44494d",
+    [
+      0.0,
+      196.0,
+      0.0
+    ],
+    "GA revised rocker boxes"
+  ],
+  "GARailCoverL": [
+    "Pressed steel cover with folded return L",
+    "P090-52",
+    "#44494d",
+    [
+      -0.0,
+      -196.0,
+      0.0
+    ],
+    "GA revised rocker boxes"
+  ]
+}

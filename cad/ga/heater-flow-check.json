@@ -1,0 +1,332 @@
+{
+  "sides": {
+    "L": {
+      "port_contacts_mm2": [
+        2009.31,
+        193.6022
+      ],
+      "blocked_mm3": [
+        0,
+        0,
+        0
+      ],
+      "clearance_mm": {
+        "carrier": 6.76227,
+        "socket": 0.25,
+        "elbow": 11.4
+      }
+    },
+    "R": {
+      "port_contacts_mm2": [
+        2009.31,
+        193.6022
+      ],
+      "blocked_mm3": [
+        0,
+        0,
+        0
+      ],
+      "clearance_mm": {
+        "carrier": 18.86393,
+        "socket": 0.25,
+        "elbow": 10.98304
+      }
+    }
+  },
+  "travel": [
+    {
+      "dx": 0,
+      "dy": 0,
+      "clearance_mm": {
+        "FlowBranchL": 23.8429,
+        "FlowLidL": 11.745,
+        "FlowSealL": 22.9008,
+        "FlowScrew2L": 16.001
+      }
+    },
+    {
+      "dx": -5,
+      "dy": 0,
+      "clearance_mm": {
+        "FlowBranchL": 23.8989,
+        "FlowLidL": 10.7925,
+        "FlowSealL": 22.9572,
+        "FlowScrew2L": 15.3197
+      }
+    },
+    {
+      "dx": 5,
+      "dy": 0,
+      "clearance_mm": {
+        "FlowBranchL": 23.8989,
+        "FlowLidL": 13.1238,
+        "FlowSealL": 22.9572,
+        "FlowScrew2L": 17.2648
+      }
+    },
+    {
+      "dx": -10,
+      "dy": 0,
+      "clearance_mm": {
+        "FlowBranchL": 24.0702,
+        "FlowLidL": 10.2662,
+        "FlowSealL": 23.1296,
+        "FlowScrew2L": 15.2422
+      }
+    },
+    {
+      "dx": 10,
+      "dy": 0,
+      "clearance_mm": {
+        "FlowBranchL": 24.0702,
+        "FlowLidL": 14.9095,
+        "FlowSealL": 23.1319,
+        "FlowScrew2L": 19.0023
+      }
+    },
+    {
+      "dx": 0,
+      "dy": -4,
+      "clearance_mm": {
+        "FlowBranchL": 27.2883,
+        "FlowLidL": 15.3621,
+        "FlowSealL": 26.3839,
+        "FlowScrew2L": 19.5231
+      }
+    },
+    {
+      "dx": -5,
+      "dy": -4,
+      "clearance_mm": {
+        "FlowBranchL": 27.3555,
+        "FlowLidL": 14.5607,
+        "FlowSealL": 26.4516,
+        "FlowScrew2L": 18.9593
+      }
+    },
+    {
+      "dx": 5,
+      "dy": -4,
+      "clearance_mm": {
+        "FlowBranchL": 27.3555,
+        "FlowLidL": 16.5939,
+        "FlowSealL": 26.4516,
+        "FlowScrew2L": 20.6342
+      }
+    },
+    {
+      "dx": -10,
+      "dy": -4,
+      "clearance_mm": {
+        "FlowBranchL": 27.5616,
+        "FlowLidL": 14.1855,
+        "FlowSealL": 26.6592,
+        "FlowScrew2L": 18.9693
+      }
+    },
+    {
+      "dx": 10,
+      "dy": -4,
+      "clearance_mm": {
+        "FlowBranchL": 27.5616,
+        "FlowLidL": 18.2455,
+        "FlowSealL": 26.6594,
+        "FlowScrew2L": 22.216
+      }
+    },
+    {
+      "dx": 0,
+      "dy": 4,
+      "clearance_mm": {
+        "FlowBranchL": 20.1625,
+        "FlowLidL": 8.0567,
+        "FlowSealL": 19.1822,
+        "FlowScrew2L": 12.2914
+      }
+    },
+    {
+      "dx": -5,
+      "dy": 4,
+      "clearance_mm": {
+        "FlowBranchL": 20.2051,
+        "FlowLidL": 6.9086,
+        "FlowSealL": 19.225,
+        "FlowScrew2L": 11.4565
+      }
+    },
+    {
+      "dx": 5,
+      "dy": 4,
+      "clearance_mm": {
+        "FlowBranchL": 20.2051,
+        "FlowLidL": 9.6242,
+        "FlowSealL": 19.225,
+        "FlowScrew2L": 13.7534
+      }
+    },
+    {
+      "dx": -10,
+      "dy": 4,
+      "clearance_mm": {
+        "FlowBranchL": 20.3348,
+        "FlowLidL": 6.1878,
+        "FlowSealL": 19.3552,
+        "FlowScrew2L": 11.2725
+      }
+    },
+    {
+      "dx": 10,
+      "dy": 4,
+      "clearance_mm": {
+        "FlowBranchL": 20.3348,
+        "FlowLidL": 11.5798,
+        "FlowSealL": 19.3588,
+        "FlowScrew2L": 15.6925
+      }
+    }
+  ],
+  "common_mm3": {
+    "FlowReturn GAAirLid": 0,
+    "FlowReturn GAAirScrew1": 0,
+    "FlowReturn GAAirScrew2": 0,
+    "FlowReturn GAAirScrew3": 0,
+    "FlowReturn GAAirScrew4": 0,
+    "FlowReturn GAAirScrew5": 0,
+    "FlowReturn GAAirScrew6": 0,
+    "FlowReturn GAAirScrew7": 0,
+    "FlowReturn GAAirScrew8": 0,
+    "FlowReturn GAFanBolt1": 0,
+    "FlowReturn GAFanBolt2": 0,
+    "FlowReturn GAFanBolt3": 0,
+    "FlowReturn GAFanCenter": 0,
+    "FlowReturn GAFanHub": 0,
+    "FlowReturn GAFanLock1": 0,
+    "FlowReturn GAFanLock2": 0,
+    "FlowReturn GAFanLock3": 0,
+    "FlowReturn GAFanPlate": 0,
+    "FlowReturn GAFanRivet1": 0,
+    "FlowReturn GAFanRivet2": 0,
+    "FlowReturn GAFanRivet3": 0,
+    "FlowReturn GAFanRivet4": 0,
+    "FlowReturn GAFanSpacer": 0,
+    "FlowReturn GAFanWheel": 0,
+    "FlowReturn GAFilterBase": 0,
+    "FlowReturn GAFilterCan": 0,
+    "FlowReturn GAPumpBody": 0,
+    "FlowReturn GAPumpDrive": 0,
+    "FlowReturn GAPumpMount1": 0,
+    "FlowReturn GAPumpMount2": 0,
+    "FlowReturn GAPumpMount3": 0,
+    "FlowReturn GAPumpMount4": 0,
+    "FlowReturn GAPumpStud1": 0,
+    "FlowReturn GAPumpStud2": 0,
+    "FlowReturn GAPumpStud3": 0,
+    "FlowReturn GAPumpStud4": 0,
+    "FlowReturn GATinL": 0,
+    "FlowReturn GATinR": 0,
+    "FlowReturn HXElbowL": 0,
+    "FlowReturn HXElbowR": 0,
+    "FlowReturn LinkRod": 0,
+    "FlowReturn RegBracketL": 0,
+    "FlowReturn RegBracketR": 0,
+    "FlowReturn RegSpringL": 0,
+    "FlowReturn RegSpringR": 0,
+    "FlowReturn RegUpperL": 0,
+    "FlowReturn RegUpperR": 0,
+    "FlowReturn RouteTunnel": 0,
+    "FlowReturn SupportBar": 0,
+    "FlowReturn SupportCoreL": 0,
+    "FlowReturn SupportCoreR": 0,
+    "FlowReturn SupportUpperL": 0,
+    "FlowReturn SupportUpperR": 0,
+    "FlowHousing GAAirLid": 0,
+    "FlowHousing GAAirLock1": 0,
+    "FlowHousing GAAirLock2": 0,
+    "FlowHousing GAAirLock3": 0,
+    "FlowHousing GAAirLock4": 0,
+    "FlowHousing GAAirLock5": 0,
+    "FlowHousing GAAirLock6": 0,
+    "FlowHousing GAAirLock7": 0,
+    "FlowHousing GAAirLock8": 0,
+    "FlowHousing GAAirScrew1": 0,
+    "FlowHousing GAAirScrew2": 0,
+    "FlowHousing GAAirScrew3": 0,
+    "FlowHousing GAAirScrew4": 0,
+    "FlowHousing GAAirScrew5": 0,
+    "FlowHousing GAAirScrew6": 0,
+    "FlowHousing GAAirScrew7": 0,
+    "FlowHousing GAAirScrew8": 0,
+    "FlowHousing GAFanBolt1": 0,
+    "FlowHousing GAFanBolt2": 0,
+    "FlowHousing GAFanBolt3": 0,
+    "FlowHousing GAFanPulley": 0,
+    "FlowHousing GAFanRivet1": 0,
+    "FlowHousing GAFanRivet2": 0,
+    "FlowHousing GAFanRivet3": 0,
+    "FlowHousing GAFanRivet4": 0,
+    "FlowHousing GAFanWheel": 0,
+    "FlowHousing HXElbowL": 0,
+    "FlowHousing HXElbowR": 0,
+    "FlowHousing HeatVaneR": 0,
+    "FlowHousing HeatWireL": 0,
+    "FlowHousing HeatWireR": 0,
+    "FlowHousing LinkRod": 0,
+    "FlowHousing RouteTunnel": 0,
+    "FlowBranchL GAHeadL": 0,
+    "FlowBranchL GAStatBolt": 0,
+    "FlowBranchL GAStatWheel": 0,
+    "FlowBranchL GAStatWire": 0,
+    "FlowBranchL HeatWireL": 0,
+    "FlowBranchL LinkRod": 0,
+    "FlowBranchL RegCaseL": 0,
+    "FlowBranchL SupportBar": 0,
+    "FlowLidL HeatWireL": 0,
+    "FlowLidL LinkRod": 0,
+    "FlowSealL HeatWireL": 0,
+    "FlowSealL LinkRod": 0,
+    "FlowScrew2L LinkRod": 0,
+    "FlowPlateL HXElbowL": 0,
+    "FlowPlateL HXLowerL": 0,
+    "FlowPlateL HXUpperL": 0,
+    "FlowPipeL AuxHose": 0,
+    "FlowPipeL GAAirLock2": 0,
+    "FlowPipeL GAAirScrew2": 0,
+    "FlowPipeL GAFlapRod": 0,
+    "FlowPipeL GATinL": 0,
+    "FlowPipeL HXElbowL": 0,
+    "FlowPipeL HeatBoxL": 0,
+    "FlowPipeL R11L": 0,
+    "FlowBranchR GAFilterBase": 0,
+    "FlowBranchR GAFilterCan": 0,
+    "FlowBranchR GAFilterHead": 0,
+    "FlowBranchR GAFilterSeal": 0,
+    "FlowBranchR GAHeadR": 0,
+    "FlowBranchR GAPushEAR": 0,
+    "FlowBranchR GASealOuterEAR": 0,
+    "FlowBranchR GATubeEAR": 0,
+    "FlowBranchR HeatWireR": 0,
+    "FlowBranchR RegCaseR": 0,
+    "FlowBranchR RouteTunnel": 0,
+    "FlowBranchR SupportBar": 0,
+    "FlowLidR HeatWireR": 0,
+    "FlowLidR RouteTunnel": 0,
+    "FlowSealR HeatWireR": 0,
+    "FlowSealR RouteTunnel": 0,
+    "FlowScrew1R RouteTunnel": 0,
+    "FlowScrew2R RouteTunnel": 0,
+    "FlowPlateR HXElbowR": 0,
+    "FlowPlateR HXLowerR": 0,
+    "FlowPlateR HXUpperR": 0,
+    "FlowPipeR AuxCap": 0,
+    "FlowPipeR FuelRearSuction": 0,
+    "FlowPipeR GAAirScrew6": 0,
+    "FlowPipeR GAAirScrew7": 0,
+    "FlowPipeR GAFlapGuide": 0,
+    "FlowPipeR GATinR": 0,
+    "FlowPipeR HXElbowR": 0,
+    "FlowPipeR HeatBoxR": 0,
+    "FlowPipeR RoutePressure": 0,
+    "FlowPipeR RouteReturn": 0,
+    "FlowPipeR RouteTunnel": 0
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "PlugSeats-GASeatHeadR": {
+    "faces": 561,
+    "edges": [
+      1719,
+      1719
+    ],
+    "boundary_mm": 6.234291241432482e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.557398463599384,
+    "centroid_delta_mm": 3.099605515792897e-08,
+    "volume_mm3": 2414921.605809528,
+    "adaptive_delta_mm3": 0.00037222588434815407
+  },
+  "PlugSeats-GASeatTinL": {
+    "faces": 168,
+    "edges": [
+      495,
+      495
+    ],
+    "boundary_mm": 7.879936703448902e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.2562813770782668,
+    "centroid_delta_mm": 5.871429747490095e-07,
+    "volume_mm3": 83452.32482866671,
+    "adaptive_delta_mm3": 0.0016416140279034153
+  },
+  "PlugSeats-GASeatTinR": {
+    "faces": 176,
+    "edges": [
+      523,
+      523
+    ],
+    "boundary_mm": 6.395096363951666e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.3306181599618867,
+    "centroid_delta_mm": 4.683242101621479e-07,
+    "volume_mm3": 73597.97186503142,
+    "adaptive_delta_mm3": 0.00034847325878217816
+  }
+}

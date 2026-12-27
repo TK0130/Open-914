@@ -1,0 +1,90 @@
+{
+  "IAL": {
+    "cylinder": 1,
+    "piston": "LA",
+    "angle_deg": 367.814969375337,
+    "lift_mm": 2.7290256543863007,
+    "edge_mm": 206.0761774603984,
+    "sampled_plane_gap_mm": 2.1305435328802957,
+    "refined_plane_gap_mm": 2.130516839358819,
+    "solid_gap_mm": 2.136166268457482,
+    "overlap_mm3": 0
+  },
+  "EAL": {
+    "cylinder": 1,
+    "piston": "LA",
+    "angle_deg": 353.25238661852563,
+    "lift_mm": 1.6983638557135263,
+    "edge_mm": 206.72549630221275,
+    "sampled_plane_gap_mm": 3.6797084852110515,
+    "refined_plane_gap_mm": 3.679708450964256,
+    "solid_gap_mm": 3.7883485271467046,
+    "overlap_mm3": 0
+  },
+  "IAR": {
+    "cylinder": 4,
+    "piston": "RF",
+    "angle_deg": 547.814969375337,
+    "lift_mm": 2.7290256543863007,
+    "edge_mm": 206.07617746039855,
+    "sampled_plane_gap_mm": 2.130543532880438,
+    "refined_plane_gap_mm": 2.130516839358961,
+    "solid_gap_mm": 2.136166268457652,
+    "overlap_mm3": 0
+  },
+  "EAR": {
+    "cylinder": 4,
+    "piston": "RF",
+    "angle_deg": 533.2523866185256,
+    "lift_mm": 1.6983638557135263,
+    "edge_mm": 206.72549630221286,
+    "sampled_plane_gap_mm": 3.6797084852111652,
+    "refined_plane_gap_mm": 3.6797084509643696,
+    "solid_gap_mm": 3.7883485271468182,
+    "overlap_mm3": 0
+  },
+  "IBR": {
+    "cylinder": 3,
+    "piston": "RA",
+    "angle_deg": 7.796992069269095,
+    "lift_mm": 2.7166359561797737,
+    "edge_mm": 206.07617746039855,
+    "sampled_plane_gap_mm": 2.1407075304575187,
+    "refined_plane_gap_mm": 2.140693577272515,
+    "solid_gap_mm": 2.146311583528083,
+    "overlap_mm3": 0
+  },
+  "EBR": {
+    "cylinder": 3,
+    "piston": "RA",
+    "angle_deg": 713.1554930942983,
+    "lift_mm": 1.7397228046973066,
+    "edge_mm": 206.72549630221286,
+    "sampled_plane_gap_mm": 3.6484005590179436,
+    "refined_plane_gap_mm": 3.6483467346326393,
+    "solid_gap_mm": 3.757509267360184,
+    "overlap_mm3": 0
+  },
+  "IBL": {
+    "cylinder": 2,
+    "piston": "LF",
+    "angle_deg": 187.7969920692691,
+    "lift_mm": 2.7166359561797737,
+    "edge_mm": 206.07617746039838,
+    "sampled_plane_gap_mm": 2.140707530457348,
+    "refined_plane_gap_mm": 2.1406935772723443,
+    "solid_gap_mm": 2.1463115835279125,
+    "overlap_mm3": 0
+  },
+  "EBL": {
+    "cylinder": 2,
+    "piston": "LF",
+    "angle_deg": 173.15549309429832,
+    "lift_mm": 1.7397228046973066,
+    "edge_mm": 206.72549630221272,
+    "sampled_plane_gap_mm": 3.6484005590178015,
+    "refined_plane_gap_mm": 3.648346734632497,
+    "solid_gap_mm": 3.757509267360013,
+    "overlap_mm3": 0
+  }
+}

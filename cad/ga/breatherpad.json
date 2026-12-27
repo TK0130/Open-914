@@ -1,0 +1,200 @@
+{
+  "GAPadCaseR": [
+    "Crankcase with fan-end tower R",
+    "P077-08",
+    "#99988c",
+    [
+      0.0,
+      190.0,
+      0.0
+    ],
+    "GA fan-end crankcase"
+  ],
+  "GAPadCaseL": [
+    "Crankcase with fan-end tower L",
+    "P077-08",
+    "#99988c",
+    [
+      -0.0,
+      -190.0,
+      -0.0
+    ],
+    "GA fan-end crankcase"
+  ],
+  "GAPadCork": [
+    "105 x 62 x 3 breather gasket",
+    "P099-41",
+    "#ab8257",
+    [
+      0.0,
+      -0.0,
+      -35.00000000000001
+    ],
+    "GA forward breather"
+  ],
+  "GAPadBox": [
+    "Rolled breather housing with filler and PCV seats",
+    "P099-26",
+    "#444b50",
+    [
+      0.0,
+      -0.0,
+      -11.000000000000002
+    ],
+    "GA forward breather"
+  ],
+  "GAPadBaffle": [
+    "Separator baffle trial",
+    "P099-26",
+    "#a2a9aa",
+    [
+      0.0,
+      -0.0,
+      -22.000000000000004
+    ],
+    "GA forward breather"
+  ],
+  "GAPadBail": [
+    "Bent breather retaining wire",
+    "P099-44",
+    "#a2a9aa",
+    [
+      -52.000000000000014,
+      0.0,
+      0.0
+    ],
+    "GA forward breather"
+  ],
+  "GAPadNeck": [
+    "Hollow flared oil inlet with M6 lug",
+    "P099-13",
+    "#353737",
+    [
+      0.0,
+      0.0,
+      38.00000000000001
+    ],
+    "GA forward breather"
+  ],
+  "GAPadRing": [
+    "Inlet O-ring",
+    "P099-04",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      18.000000000000004
+    ],
+    "GA forward breather"
+  ],
+  "GAPadWasher": [
+    "Lug washer",
+    "P099-15",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      48.000000000000014
+    ],
+    "GA forward breather"
+  ],
+  "GAPadLock": [
+    "B6 split lock washer",
+    "P099-17",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      58.000000000000014
+    ],
+    "GA forward breather"
+  ],
+  "GAPadNut": [
+    "M6 retaining nut",
+    "P099-19",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      69.00000000000001
+    ],
+    "GA forward breather"
+  ],
+  "GAPadCap": [
+    "Ribbed oil cap",
+    "P099-05",
+    "#343638",
+    [
+      0.0,
+      0.0,
+      94.00000000000001
+    ],
+    "GA forward breather"
+  ],
+  "GAPadSeat": [
+    "Cap sealing liner",
+    "P099-05",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      74.00000000000001
+    ],
+    "GA forward breather"
+  ],
+  "GAPadPCV": [
+    "Crankcase metering valve",
+    "P099-47",
+    "#b99f75",
+    [
+      0.0,
+      0.0,
+      73.00000000000001
+    ],
+    "GA forward breather"
+  ],
+  "GAPadPoppet": [
+    "Tapered plunger",
+    "P099-47",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      22.000000000000004
+    ],
+    "GA forward breather"
+  ],
+  "GAPadSpring": [
+    "PCV spring envelope",
+    "P099-47",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      43.00000000000001
+    ],
+    "GA forward breather"
+  ],
+  "GAPadGasket": [
+    "Valve sealing ring",
+    "P099-35",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      78.00000000000001
+    ],
+    "GA forward breather"
+  ],
+  "GAPadRetainer": [
+    "Knurled valve collar",
+    "P099-52",
+    "#353737",
+    [
+      0.0,
+      0.0,
+      96.00000000000003
+    ],
+    "GA forward breather"
+  ]
+}

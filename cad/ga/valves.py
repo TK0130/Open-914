@@ -24,7 +24,7 @@ def seats_and_bores(head):
                          bore(u,230,3,od/2+.05,49)])
     return head.fuse(tuple(pads)).cut(tuple(cuts))
 
-def spring():
+def spring(height=height):
     # Reduced pitch at the two inactive end turns. Clip the wound solid
     # against the two contact planes to leave flat ground lands.
     turns=5.5

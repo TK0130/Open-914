@@ -1,0 +1,189 @@
+{
+  "VentCork": [
+    "105 x 62 x 3 breather gasket",
+    "P099-41",
+    "#ab8257",
+    [
+      -0.0,
+      -0.0,
+      -35.0
+    ],
+    "GA breather box"
+  ],
+  "VentBox": [
+    "Rolled breather housing with filler and PCV seats",
+    "P099-26",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -11.0
+    ],
+    "GA breather box"
+  ],
+  "VentBaffle": [
+    "Separator baffle trial",
+    "P099-26",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -22.0
+    ],
+    "GA breather box"
+  ],
+  "VentBail": [
+    "Bent breather retaining wire",
+    "P099-44",
+    "#a2a9aa",
+    [
+      0.0,
+      52.0,
+      0.0
+    ],
+    "GA breather box"
+  ],
+  "VentNeck": [
+    "Hollow flared oil inlet with M6 lug",
+    "P099-13",
+    "#353737",
+    [
+      0.0,
+      0.0,
+      38.0
+    ],
+    "GA oil filler"
+  ],
+  "VentRing": [
+    "Inlet O-ring",
+    "P099-04",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      18.0
+    ],
+    "GA oil filler"
+  ],
+  "VentWasher": [
+    "Lug washer",
+    "P099-15",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      48.0
+    ],
+    "GA oil filler"
+  ],
+  "VentLock": [
+    "B6 split lock washer",
+    "P099-17",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      58.0
+    ],
+    "GA oil filler"
+  ],
+  "VentNut": [
+    "M6 retaining nut",
+    "P099-19",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      69.0
+    ],
+    "GA oil filler"
+  ],
+  "VentCap": [
+    "Ribbed oil cap",
+    "P099-05",
+    "#343638",
+    [
+      0.0,
+      0.0,
+      94.0
+    ],
+    "GA oil filler"
+  ],
+  "VentSeat": [
+    "Cap sealing liner",
+    "P099-05",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      74.0
+    ],
+    "GA oil filler"
+  ],
+  "VentPCV": [
+    "Crankcase metering valve",
+    "P099-47",
+    "#b99f75",
+    [
+      0.0,
+      0.0,
+      73.0
+    ],
+    "GA crankcase valve"
+  ],
+  "VentPoppet": [
+    "Tapered plunger",
+    "P099-47",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      22.0
+    ],
+    "GA crankcase valve"
+  ],
+  "VentSpring": [
+    "PCV spring envelope",
+    "P099-47",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      43.0
+    ],
+    "GA crankcase valve"
+  ],
+  "VentGasket": [
+    "Valve sealing ring",
+    "P099-35",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      78.0
+    ],
+    "GA crankcase valve"
+  ],
+  "VentRetainer": [
+    "Knurled valve collar",
+    "P099-52",
+    "#353737",
+    [
+      0.0,
+      0.0,
+      96.0
+    ],
+    "GA crankcase valve"
+  ],
+  "VentHose": [
+    "9 PCV outlet 10 in",
+    "P099-63",
+    "#9c4938",
+    [
+      0.0,
+      0.0,
+      134.0
+    ],
+    "GA crankcase valve"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "GASeatTinL": [
+    "Angled access cover L",
+    "P107-28",
+    "#343638",
+    [
+      0.0,
+      -120.0,
+      220.0
+    ],
+    "GA plug seating"
+  ],
+  "GASeatHeadL": [
+    "GA head with inclined plug seats L",
+    "P089-46",
+    "#b0aea3",
+    [
+      -0.0,
+      -156.0,
+      -0.0
+    ],
+    "GA plug seating"
+  ],
+  "GASeatTinR": [
+    "Angled access cover R",
+    "P107-06",
+    "#343638",
+    [
+      0.0,
+      120.0,
+      220.0
+    ],
+    "GA plug seating"
+  ],
+  "GASeatHeadR": [
+    "GA head with inclined plug seats R",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      156.0,
+      0.0
+    ],
+    "GA plug seating"
+  ],
+  "GASeatReturn": [
+    "820 mm return around cap spring",
+    "P153-43",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      114.0
+    ],
+    "GA plug seating"
+  ]
+}

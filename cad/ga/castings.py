@@ -27,16 +27,18 @@ def barrels():
         nut=hexagon(17,end-12.4,10).cut(cyl(0,0,end-14,5.1,14))
         fix('Nut','M10 cylinder head nut','P090-30',along(nut),turned,520)
 
-def heads():
+def heads(bank_x=-20,half_pitch=62,rail=None,pattern=stud_grid,mounts=head_mounts,
+          bores=seats_and_bores,tracks=ways,exhaust_radius=15,neck=True,hinge_z=-9):
+    studs=pattern(half_pitch)
     # Working from the two-register face toward the rocker gasket plane.
     head=card(194,0,0,304,154,36,13)
     bosses=[card(204,0,-4,265,112,24,64),card(260,0,-9,272,119,32,48)]
-    for x in (-62,62):
+    for x in (-half_pitch,half_pitch):
         bosses.append(bore(x,205,0,54,62))
     for x,z in studs:
         bosses.append(bore(x,204,z,13,37 if z>0 else 86))
     # The pushrod tube entrances are below the rocker gallery.
-    runs=list(ways())
+    runs=list(tracks(bank_x))
     for key,x,p,n in runs:bosses.append(tunnel(p,n,149,92,18))
     for i in range(8):
         bosses.append(card(210+i*6.5,0,-1,303-i*2,154-i*2,36,2.65))
@@ -48,22 +50,31 @@ def heads():
                        slab(62,80,18,-102,8,exit_x,242)])
         # Valve bowls overlap the kidney-shaped pocket, then meet the
         # separate vertical inlet and underside exhaust drillings.
-        x=62*s
+        x=half_pitch*s
         tools.extend([bore(x,190,0,52.65,13.2),card(203,x,0,88,64,31,9.4),
-                      cyl(40*s,246,0,17.5,93),cyl(84*s,247,-43,15,49),cyl(exit_x,242,-104,14,80),
+                      cyl(40*s,246,0,17.5,93),cyl(84*s,247,-43,exhaust_radius,49),cyl(exit_x,242,-104,14,80),
                       cyl(exit_x,242,-105,17,9),bore(x,210,-19,7,66),
                       cyl(exit_x,215,-104,4.15,21),cyl(exit_x,269,-104,4.15,21)])
     tools.extend([cyl(x,y,56,4.15,36) for x,y in [(-65,238),(0,264),(65,238)]])
-    head=joined(head,bosses).cut(card(268,0,-9,258,105,27,50))
+    if rail is None:
+        head=joined(head,bosses).cut(card(268,0,-9,258,105,27,50))
+    else:
+        bosses[1],gallery=rail()
+        head=joined(head,bosses).cut(gallery)
     head=joined(head,[bore(x,267,z,12,23) for x,z in studs if z<0])
     # Counterbored upper row is accessible through the fin stack.
     tools.extend([bore(x,189,z,5.55,118) for x,z in studs])
-    tools.extend([bore(x,241 if z>0 else 290,z,11.4,78) for x,z in studs])
+    # The upper studs end at 255.5. Limit the counterbore before the
+    # offset rim, and stop tube clearance beyond the 232 mm tube end.
+    tools.extend([bore(x,241 if z>0 else 290,z,11.4,47 if rail and z>0 else 78) for x,z in studs])
     for key,x,p,n in runs:
-        tools.append(tunnel(p,n,134,148,15.65))
-    head=joined(head,[axle(-141,282,-9,8.5,10),axle(131,282,-9,8.5,10)])
-    head=head.cut(tuple(tools+[axle(-144,282,-9,2.65,18),axle(126,282,-9,2.65,18)]))
-    head=head_mounts(seats_and_bores(head))
+        tools.append(tunnel(p,n,134,108 if rail else 148,15.65))
+        if rail and neck:
+            # Beyond the tube socket only the moving rod needs a passage.
+            tools.append(tunnel(p,n,239,41,9.8))
+    head=joined(head,[axle(-141,282,hinge_z,8.5,10),axle(131,282,hinge_z,8.5,10)])
+    head=head.cut(tuple(tools+[axle(-144,282,hinge_z,2.65,18),axle(126,282,hinge_z,2.65,18)]))
+    head=mounts(bores(head))
     bank('Head','2.0 three-stud cylinder head','P089-46',head,alloy,V(0,395,0),'GA heads')
     gasket=card(308.1,0,-9,272,119,32,2.9).cut(card(308,0,-9,258,105,27,4))
     gasket=trim(gasket,[bore(x,307,-54,10.9,6) for x in (-102,-34,34,102)])

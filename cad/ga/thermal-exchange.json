@@ -1,0 +1,68 @@
+{
+  "PortJoints-GAThermHeadL": {
+    "faces": 702,
+    "edges": [
+      2116,
+      2116
+    ],
+    "boundary_mm": 6.000001266326062e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.5691704005002975,
+    "centroid_delta_mm": 3.4869250733941126e-07,
+    "raw_adaptive_delta_mm3": 0.00017596222460269928,
+    "raw_adaptive_centroid_mm": 3.5007919310107073e-07,
+    "method": "Gauss-Kronrod with knot spans",
+    "original_centroid_delta_mm": 4.411391252832475e-05,
+    "volume_mm3": 2648296.7533412245,
+    "adaptive_delta_mm3": 0.00017172377556562424
+  },
+  "PortJoints-GAThermHeadR": {
+    "faces": 700,
+    "edges": [
+      2110,
+      2110
+    ],
+    "boundary_mm": 6.000001229884321e-07,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.5598527672700584,
+    "centroid_delta_mm": 3.48137927503535e-07,
+    "raw_adaptive_delta_mm3": 0.0002247476950287819,
+    "raw_adaptive_centroid_mm": 3.4951723748455156e-07,
+    "method": "Gauss-Kronrod with knot spans",
+    "original_centroid_delta_mm": 4.3997415661775614e-05,
+    "volume_mm3": 2648296.753386857,
+    "adaptive_delta_mm3": 0.00022046128287911415
+  },
+  "HeatShell-GAThermElbowL": {
+    "faces": 33,
+    "edges": [
+      72,
+      72
+    ],
+    "boundary_mm": 5.180401993465059e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.10820767241239082,
+    "centroid_delta_mm": 1.0540727143625009e-09,
+    "raw_adaptive_delta_mm3": 1.2047530617564917e-06,
+    "raw_adaptive_centroid_mm": 1.0355986577635795e-09,
+    "method": "Gauss-Kronrod with knot spans",
+    "volume_mm3": 68588.30230150287,
+    "adaptive_delta_mm3": 1.0604417184367776e-06
+  },
+  "HeatShell-GAThermElbowR": {
+    "faces": 33,
+    "edges": [
+      72,
+      72
+    ],
+    "boundary_mm": 1.1222899645920616e-09,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.10820831573801115,
+    "centroid_delta_mm": 7.22417914212718e-10,
+    "raw_adaptive_delta_mm3": 5.621404852718115e-07,
+    "raw_adaptive_centroid_mm": 6.770599839105808e-10,
+    "method": "Gauss-Kronrod with knot spans",
+    "volume_mm3": 66138.09404539007,
+    "adaptive_delta_mm3": 3.798195393756032e-07
+  }
+}

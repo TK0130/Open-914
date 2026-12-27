@@ -85,15 +85,20 @@ template=(ROOT/"scripts/tracker.html").read_text(encoding="utf-8")
 emit("BOM.html",template.replace("/*DATA*/",payload))
 active=[a for a in items if a[6] not in ("supplement","outside")]
 c=Counter(a[6] for a in items)
+pending=[r for r in active if r[7]=='Unmodeled']
+modeled_numbers={r[3] for r in active if r[7] in ('Study','CAD on file','Measured','Verified') and r[3]}
+pending_numbers={r[3] for r in pending if r[3]}-modeled_numbers
+remaining=Counter(r[1][0] for r in pending)
 summary=["# 1974 US 914-4 · modeling register","",
     "Open [BOM.html](../BOM.html) from a local checkout to search numbers, model codes, plates and CAD status. Expand a row to see notes and its catalog page. This file is generated. See [the workflow](../docs/method.md) for edits.","",
     f"**{len(active):,} working lines** cover {len(set(a[3] for a in active if a[3])):,} distinct nonblank catalog numbers. {sum(not a[3] for a in active)} lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.","",
-    "| PET group | EC only | GA only | Both indicated | Review | Working lines | Outside |",
-    "|---|---:|---:|---:|---:|---:|---:|"]
+    f"**{len(pending):,} rows remain unmodeled.** Of the distinct Porsche part numbers, {len(pending_numbers):,} have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.","",
+    "| PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |",
+    "|---|---:|---:|---:|---:|---:|---:|---:|"]
 for i,title in enumerate(GROUPS):
     g=Counter(a[6] for a in items if a[1][0]==str(i) and a[6]!="supplement")
-    summary.append(f"| [{i} · {title}]({i}.jsonl) | {g['EC']} | {g['GA']} | {g['EC+GA']} | {g['review']} | {sum(g.values())-g['outside']} | {g['outside']} |")
-summary.extend([f"| **Total** | **{c['EC']}** | **{c['GA']}** | **{c['EC+GA']}** | **{c['review']}** | **{len(active)}** | **{c['outside']}** |","",
+    summary.append(f"| [{i} · {title}]({i}.jsonl) | {g['EC']} | {g['GA']} | {g['EC+GA']} | {g['review']} | {sum(g.values())-g['outside']} | **{remaining[str(i)]}** | {g['outside']} |")
+summary.extend([f"| **Total** | **{c['EC']}** | **{c['GA']}** | **{c['EC+GA']}** | **{c['review']}** | **{len(active)}** | **{len(pending)}** | **{c['outside']}** |","",
     "EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.","","## Work on file","",
     "| Row | Catalog number | Part or reference | State |","|---|---|---|---|"])
 for k,v in sorted(progress.items()):

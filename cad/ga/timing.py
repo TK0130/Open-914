@@ -8,14 +8,14 @@ ball=5.
 palm=50.
 stud_x=(23,101)
 # Half of a bank, paired intake and exhaust. The four lobes serve both banks.
-def ways():
+def ways(bank_x=-20,ball_z=cup_z):
     for s,letter in [(-1,'A'),(1,'B')]:
         for kind,cam,head,end in [('I',38,40,34),('E',86,84,102)]:
-            # bank() locates the right head at X -20 and rotates the left.
-            x=s*cam+20
+            # Cam lobes stay in the case frame as the head moves.
+            x=s*cam-bank_x
             p=V(x,palm,cam_z)
             dx=s*end-x
-            dz=cup_z-cam_z
+            dz=ball_z-cam_z
             d=V(dx,sqrt(260**2-dx**2-dz**2),dz)
             yield kind+letter,s*head,p,d/260
 def align(q,p,n):
@@ -24,11 +24,11 @@ def align(q,p,n):
     return b
 def tunnel(p,n,start,length,r):return Part.makeCylinder(r,length,p+n*start,n)
 def on_y(p,n,y):return p+n*((y-p.y)/n.y)
-def axes(s):
-    for k,x,p,n in ways():
-        pt=p-20*X
+def axes(s,bank_x=-20):
+    for k,x,p,n in ways(bank_x):
+        pt=p+bank_x*X
         yield V(s*pt.x,s*pt.y,pt.z),V(s*n.x,s*n.y,n.z)
-def follower_train():
+def follower_train(bank_x=-20,ball_z=cup_z):
     # Both pushrod ends share a 5 mm spherical radius. Drill the entire
     # 270 mm rod, including the noses, for the oil feed.
     tube=lathe([(9.5,0),(12,0),(12,1.2),(10.65,1.2),(10.65,4.6),
@@ -43,9 +43,9 @@ def follower_train():
                 (10.9,43.5),(10.9,46.5),(11.985,47.3),(11.985,63.8),
                 (11.2,64.65),(10.8,64.65),(9.95,63.4),(9.95,50.15),(0,50.15)],.22)
     shoe=trim(shoe,[Part.makeSphere(5.13,V(0,0,palm)),axle(-15,0,45,1.35,30)])
-    for key,x,p,n in ways():
+    for key,x,p,n in ways(bank_x,ball_z):
         def emit(k,title,row,q,color,delta):
-            bank(k+key,title+' '+key,row,q,color,delta,'GA pushrods')
+            bank(k+key,title+' '+key,row,q,color,delta,'GA pushrods',bank_x)
         emit('Tappet','Solid cam follower','P092-31',moved(along(shoe),V(p.x,0,cam_z)),iron,V(0,72,-85))
         emit('Push','Hollow pushrod','P092-30',align(rod_body,p,n),bright,V(0,315,-125))
         start=p+24*n
@@ -65,7 +65,7 @@ def gear_blank(n,pitch,phase):
                 pts.append(V(x,r*sin(a),r*cos(a)))
         return Part.makePolygon(pts+[pts[0]])
     return Part.makeLoft([end(-142.6),end(-134.4)],True,True)
-def camshaft():
+def camshaft(envelope=None):
     def emit(k,label,q,c,d,row='P092-15'):
         put(k,label,row,moved(q,cam_z*Z),c,d,'GA camshaft')
     spine=turn([(0,-142),(10,-142),(10,-133.8),(26,-133.8),(26,-131),
@@ -75,6 +75,9 @@ def camshaft():
     # No claim of stock duration, timing or simultaneous operating phase.
     lobes=[]
     for xc in (-86,-38,38,86):
+        if envelope is not None:
+            lobes.append(envelope(xc))
+            continue
         # Tangents from base circle to a round nose, with 7.5 mm radial rise.
         b=14.5;tip=7.3;ecc=22-tip
         a=(b-tip)/ecc;t=sqrt(1-a*a)
@@ -85,7 +88,7 @@ def camshaft():
         lobes.append(roll(roll(cam,.55,0,xc-10),.55,0,xc+10))
     shaft=joined(spine,lobes)
     holes=[axle(-146,19*cos(i*2*pi/5),19*sin(i*2*pi/5),3.13,16) for i in range(5)]
-    shaft=trim(shaft,holes+[box(-144,-2,-12,8,4,24)]+[cyl(x,0,-14,1.55,28) for x in (-119,0,121)])
+    shaft=trim(shaft,holes+[box(-144,-2,-12,8,4,24)]+[cyl(x,0,-14,1.55,28) for x in ((-119,0,121) if envelope is None else (-119,0))])
     emit('Cam','Four-lobe camshaft',shaft,iron,V(0,0,-138))
     wheel=gear_blank(56,98*2/3,0)
     wheel=trim(wheel,[axle(-145,0,0,10.18,15),axle(-145,0,0,54,4).cut(axle(-146,0,0,27,6)),

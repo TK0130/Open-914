@@ -1,0 +1,24 @@
+{
+  "GAGridCaseR": [
+    "Crankcase with offset outer lower bores R",
+    "P077-08",
+    "#99988c",
+    [
+      0.0,
+      245.0,
+      0.0
+    ],
+    "GA case grid"
+  ],
+  "GAGridCaseL": [
+    "Crankcase with offset outer lower bores L",
+    "P077-08",
+    "#99988c",
+    [
+      -0.0,
+      -245.0,
+      -0.0
+    ],
+    "GA case grid"
+  ]
+}

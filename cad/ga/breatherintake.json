@@ -1,0 +1,101 @@
+{
+  "GABreatheBox": [
+    "Staggered air distributor with PCV and bypass ports",
+    "P126-19",
+    "#424748",
+    [
+      -0.0,
+      -0.0,
+      -68.0
+    ],
+    "GA plenum trial"
+  ],
+  "GABreatheCup": [
+    "Heater cup and twin mounting ears",
+    "P123-48",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "GA forward idle air"
+  ],
+  "GABreatheUpper": [
+    "Auxiliary air valve head",
+    "P123-48",
+    "#b0aea3",
+    [
+      0.0,
+      0.0,
+      23.0
+    ],
+    "GA forward idle air"
+  ],
+  "GABreatheSlide": [
+    "Slotted rotary shutter and shaft",
+    "P123-48",
+    "#c5ac75",
+    [
+      0.0,
+      0.0,
+      41.0
+    ],
+    "GA forward idle air"
+  ],
+  "GABreatheBend": [
+    "Auxiliary air inlet elbow",
+    "P123-48",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      60.0
+    ],
+    "GA forward idle air"
+  ],
+  "GABreatheFeed": [
+    "7 Cleaner to auxiliary valve",
+    "P124-54",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      80.0
+    ],
+    "GA forward idle air"
+  ],
+  "GABreatheBypass": [
+    "8 Auxiliary valve to manifold",
+    "P124-54",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      54.0
+    ],
+    "GA forward idle air"
+  ],
+  "GABreathePCV": [
+    "9 Metered breather to manifold",
+    "P099-63",
+    "#994a37",
+    [
+      0.0,
+      0.0,
+      109.0
+    ],
+    "GA linked breather"
+  ],
+  "GABreatheVent": [
+    "10 Open distributor advance vent",
+    "P127-21",
+    "#31373a",
+    [
+      0.0,
+      48.0,
+      0.0
+    ],
+    "GA linked breather"
+  ]
+}

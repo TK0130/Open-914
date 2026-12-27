@@ -1,0 +1,168 @@
+{
+  "gap_mm": {
+    "GAOffsetHeadL GAPathBranchL": 16.037,
+    "FireTerminal2 GAPathTinL": 10.46,
+    "FireTerminal3 GAPathTinR": 10.46,
+    "InRunnerL GAPathTinL": 1.13354,
+    "InFlangeL GAPathTinL": 1.0,
+    "InRunnerR GAPathTinR": 1.5,
+    "InFlangeR GAPathTinR": 1.0,
+    "GAPathTinR GAOffsetCaseR": 2.0,
+    "GAPathTinL GAFlapRod": 1.3,
+    "GAPathPipeL GAOffsetHeadL": 6.74923,
+    "GAPathSignal GasRailR": 4.49237,
+    "GAPathSignal GAPathGasDelivery": 2.49237,
+    "GAPathBranchL SupportBar": 6.76227,
+    "GAPathPipeL GAPathBranchL": 0.25
+  },
+  "pushrods": {
+    "IAL": {
+      "center_length_mm": 260.0,
+      "misalignment_mm": 0.0,
+      "axial_run_mm": -29.0
+    },
+    "IAR": {
+      "center_length_mm": 260.0,
+      "misalignment_mm": 0.0,
+      "axial_run_mm": 29.0
+    },
+    "IBL": {
+      "center_length_mm": 260.0,
+      "misalignment_mm": 0.0,
+      "axial_run_mm": -21.0
+    },
+    "IBR": {
+      "center_length_mm": 260.0,
+      "misalignment_mm": 0.0,
+      "axial_run_mm": 21.0
+    },
+    "EAL": {
+      "center_length_mm": 260.0,
+      "misalignment_mm": 0.0,
+      "axial_run_mm": -9.0
+    },
+    "EAR": {
+      "center_length_mm": 260.0,
+      "misalignment_mm": 0.0,
+      "axial_run_mm": 9.0
+    },
+    "EBL": {
+      "center_length_mm": 260.0,
+      "misalignment_mm": 0.0,
+      "axial_run_mm": -41.0
+    },
+    "EBR": {
+      "center_length_mm": 260.0,
+      "misalignment_mm": 0.0,
+      "axial_run_mm": 41.0
+    }
+  },
+  "leads": {
+    "1": {
+      "water_cap_mm2": 173.7851,
+      "cap_wire_mm": 0.05,
+      "plug_wire_mm": 0.1
+    },
+    "2": {
+      "water_cap_mm2": 173.7851,
+      "cap_wire_mm": 0.05,
+      "plug_wire_mm": 0.1
+    },
+    "3": {
+      "water_cap_mm2": 173.7851,
+      "cap_wire_mm": 0.05,
+      "plug_wire_mm": 0.1
+    },
+    "4": {
+      "water_cap_mm2": 173.7851,
+      "cap_wire_mm": 0.05,
+      "plug_wire_mm": 0.1
+    }
+  },
+  "heater_contact_mm2": {
+    "FlowPlateL": 193.6022,
+    "FlowHousing": 2009.31
+  },
+  "blocked_mm3": {
+    "FlowPlateL": 0,
+    "FlowHousing": 0,
+    "GAPathPipeL": 0
+  },
+  "shift": [
+    {
+      "dx": 0,
+      "dy": 0,
+      "clearance_mm": 11.74505
+    },
+    {
+      "dx": -5,
+      "dy": 0,
+      "clearance_mm": 10.79252
+    },
+    {
+      "dx": 5,
+      "dy": 0,
+      "clearance_mm": 13.12384
+    },
+    {
+      "dx": -10,
+      "dy": 0,
+      "clearance_mm": 10.26623
+    },
+    {
+      "dx": 10,
+      "dy": 0,
+      "clearance_mm": 14.90953
+    },
+    {
+      "dx": 0,
+      "dy": -4,
+      "clearance_mm": 15.36205
+    },
+    {
+      "dx": -5,
+      "dy": -4,
+      "clearance_mm": 14.56067
+    },
+    {
+      "dx": 5,
+      "dy": -4,
+      "clearance_mm": 16.5939
+    },
+    {
+      "dx": -10,
+      "dy": -4,
+      "clearance_mm": 14.18553
+    },
+    {
+      "dx": 10,
+      "dy": -4,
+      "clearance_mm": 18.24549
+    },
+    {
+      "dx": 0,
+      "dy": 4,
+      "clearance_mm": 8.05673
+    },
+    {
+      "dx": -5,
+      "dy": 4,
+      "clearance_mm": 6.90864
+    },
+    {
+      "dx": 5,
+      "dy": 4,
+      "clearance_mm": 9.62423
+    },
+    {
+      "dx": -10,
+      "dy": 4,
+      "clearance_mm": 6.18782
+    },
+    {
+      "dx": 10,
+      "dy": 4,
+      "clearance_mm": 11.57977
+    }
+  ]
+}

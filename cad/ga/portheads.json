@@ -1,0 +1,112 @@
+{
+  "GAPortHeadR": [
+    "Three-stud head with through tube bores R",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      395.0,
+      0.0
+    ],
+    "GA service bores"
+  ],
+  "GAPortHeadL": [
+    "Three-stud head with through tube bores L",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      -395.0,
+      0.0
+    ],
+    "GA service bores"
+  ],
+  "GAPortGuideIAR": [
+    "Early GA inlet guide 12.11 mm OD IA R",
+    "P090-34",
+    "#c49a5d",
+    [
+      -38.4,
+      171.0,
+      0.0
+    ],
+    "GA service bores"
+  ],
+  "GAPortGuideIAL": [
+    "Early GA inlet guide 12.11 mm OD IA L",
+    "P090-34",
+    "#c49a5d",
+    [
+      38.4,
+      -171.0,
+      0.0
+    ],
+    "GA service bores"
+  ],
+  "GAPortGuideEAR": [
+    "914 2.0 exhaust guide 15.11 mm OD EA R",
+    "P090-49",
+    "#c49a5d",
+    [
+      -80.64,
+      171.0,
+      0.0
+    ],
+    "GA service bores"
+  ],
+  "GAPortGuideEAL": [
+    "914 2.0 exhaust guide 15.11 mm OD EA L",
+    "P090-49",
+    "#c49a5d",
+    [
+      80.64,
+      -171.0,
+      0.0
+    ],
+    "GA service bores"
+  ],
+  "GAPortGuideIBR": [
+    "Early GA inlet guide 12.11 mm OD IB R",
+    "P090-34",
+    "#c49a5d",
+    [
+      38.4,
+      171.0,
+      0.0
+    ],
+    "GA service bores"
+  ],
+  "GAPortGuideIBL": [
+    "Early GA inlet guide 12.11 mm OD IB L",
+    "P090-34",
+    "#c49a5d",
+    [
+      -38.4,
+      -171.0,
+      0.0
+    ],
+    "GA service bores"
+  ],
+  "GAPortGuideEBR": [
+    "914 2.0 exhaust guide 15.11 mm OD EB R",
+    "P090-49",
+    "#c49a5d",
+    [
+      80.64,
+      171.0,
+      0.0
+    ],
+    "GA service bores"
+  ],
+  "GAPortGuideEBL": [
+    "914 2.0 exhaust guide 15.11 mm OD EB L",
+    "P090-49",
+    "#c49a5d",
+    [
+      -80.64,
+      -171.0,
+      0.0
+    ],
+    "GA service bores"
+  ]
+}

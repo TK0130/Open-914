@@ -1,0 +1,78 @@
+{
+  "IA": {
+    "check_deg": [
+      347.96862,
+      582.03138
+    ],
+    "cold_deg": [
+      331.18328,
+      598.81672
+    ],
+    "peak_deg": 465.0,
+    "tappet_mm": 7.826744,
+    "rocker_deg": 16.273992,
+    "lift_mm": 9.827963,
+    "spring_height_mm": 29.772037,
+    "closest_deg": 368.020447,
+    "gap_mm": 6.489384,
+    "max_contact_offset_mm": 10.31985,
+    "min_curvature_radius_mm": 3.80719
+  },
+  "IB": {
+    "check_deg": [
+      348.03137,
+      581.96863
+    ],
+    "cold_deg": [
+      331.21258,
+      598.78742
+    ],
+    "peak_deg": 465.0,
+    "tappet_mm": 7.826744,
+    "rocker_deg": 16.267487,
+    "lift_mm": 9.823913,
+    "spring_height_mm": 29.776087,
+    "closest_deg": 368.002168,
+    "gap_mm": 6.499855,
+    "max_contact_offset_mm": 10.31985,
+    "min_curvature_radius_mm": 3.80719
+  },
+  "EA": {
+    "check_deg": [
+      137.12831,
+      363.87169
+    ],
+    "cold_deg": [
+      121.90315,
+      379.09685
+    ],
+    "peak_deg": 250.5,
+    "tappet_mm": 7.193494,
+    "rocker_deg": 15.011301,
+    "lift_mm": 9.126526,
+    "spring_height_mm": 30.473474,
+    "closest_deg": 353.065406,
+    "gap_mm": 7.413744,
+    "max_contact_offset_mm": 9.70127,
+    "min_curvature_radius_mm": 3.9117
+  },
+  "EB": {
+    "check_deg": [
+      136.87164,
+      364.12836
+    ],
+    "cold_deg": [
+      121.76989,
+      379.23011
+    ],
+    "peak_deg": 250.5,
+    "tappet_mm": 7.193494,
+    "rocker_deg": 15.054306,
+    "lift_mm": 9.153533,
+    "spring_height_mm": 30.446467,
+    "closest_deg": 352.966205,
+    "gap_mm": 7.381397,
+    "max_contact_offset_mm": 9.70127,
+    "min_curvature_radius_mm": 3.9117
+  }
+}

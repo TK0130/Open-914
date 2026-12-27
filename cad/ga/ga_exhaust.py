@@ -34,11 +34,11 @@ def flange(x,s,d,ri,clear):
     return trim(q,holes)
 pattern=[(-46,-20),(0,26),(46,-20)]
 
-def exchanger(s,h):
+def exchanger(s,h,xs=None):
     pet='P167-20' if s<0 else 'P167-30'
     def part(k,title,q,c,d,row=pet):
         add('HX'+k+h,title+' '+h,row,q,c,d,'Heat exchanger '+h)
-    xs=ports(s)
+    if xs is None:xs=ports(s)
     necks=[]
     for i,(x,id) in enumerate(zip(xs,'AB')):
         # Dog-leg the forward primary around the second exhaust port.

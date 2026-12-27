@@ -1,0 +1,167 @@
+{
+  "VaporDrum": [
+    "Canister tube with four pairs of locating tabs",
+    "P149-62",
+    "#333636",
+    [
+      0.0,
+      275.0,
+      0.0
+    ],
+    "GA carbon canister"
+  ],
+  "VaporBase": [
+    "Fan and fuel vapor ports",
+    "P149-62",
+    "#333636",
+    [
+      -0.0,
+      -55.0,
+      -0.0
+    ],
+    "GA carbon canister"
+  ],
+  "VaporLid": [
+    "Domed purge cap and outlet",
+    "P149-62",
+    "#333636",
+    [
+      0.0,
+      325.0,
+      0.0
+    ],
+    "GA carbon canister"
+  ],
+  "VaporPadIn": [
+    "Filter pad In",
+    "P149-62",
+    "#b3aa93",
+    [
+      -0.0,
+      -32.0,
+      -0.0
+    ],
+    "GA carbon canister"
+  ],
+  "VaporPadOut": [
+    "Filter pad Out",
+    "P149-62",
+    "#b3aa93",
+    [
+      0.0,
+      36.0,
+      0.0
+    ],
+    "GA carbon canister"
+  ],
+  "VaporBed": [
+    "Activated carbon volume",
+    "P149-62",
+    "#555755",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "GA carbon canister"
+  ],
+  "VaporLine1": [
+    "1 Fan feed 35 in",
+    "P117-08",
+    "#984639",
+    [
+      0.0,
+      0.0,
+      70.0
+    ],
+    "GA carbon canister"
+  ],
+  "VaporLine2": [
+    "2 Purge to cleaner 25 in",
+    "P117-08",
+    "#984639",
+    [
+      0.0,
+      0.0,
+      88.0
+    ],
+    "GA carbon canister"
+  ],
+  "VaporLine3": [
+    "3 Tank vapor coupling 4 in",
+    "P150-09",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      106.0
+    ],
+    "GA carbon canister"
+  ],
+  "FlashBase": [
+    "Twin cylinder head branches",
+    "P116-45",
+    "#444b50",
+    [
+      -0.0,
+      -0.0,
+      -41.0
+    ],
+    "GA flashback arrestor"
+  ],
+  "FlashMesh": [
+    "Perforated screen proxy",
+    "P116-45",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      19.0
+    ],
+    "GA flashback arrestor"
+  ],
+  "FlashTop": [
+    "Screen cover and clean air port",
+    "P116-45",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      49.0
+    ],
+    "GA flashback arrestor"
+  ],
+  "VaporLine4": [
+    "4 To air cleaner 14 in",
+    "P117-08",
+    "#984639",
+    [
+      0.0,
+      0.0,
+      124.0
+    ],
+    "GA flashback arrestor"
+  ],
+  "VaporLine5": [
+    "5 Left head vent 18 in",
+    "P117-08",
+    "#984639",
+    [
+      0.0,
+      0.0,
+      142.0
+    ],
+    "GA flashback arrestor"
+  ],
+  "VaporLine6": [
+    "6 Right head vent 30 in",
+    "P117-08",
+    "#984639",
+    [
+      0.0,
+      0.0,
+      160.0
+    ],
+    "GA flashback arrestor"
+  ]
+}

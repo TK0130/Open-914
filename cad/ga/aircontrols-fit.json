@@ -1,0 +1,20 @@
+{
+  "AuxGADistributor AuxGAValve": 0,
+  "AuxGADistributor GasStart": 0,
+  "AuxGADistributor AuxGAAirOut": 0,
+  "AuxGAValve AuxGAPlug": 0,
+  "AuxGAValve GasStart": 0,
+  "AuxGACup AuxGAUpper": 0,
+  "AuxGACup AuxGASlide": 0,
+  "AuxGACup AuxGAAirOut": 0,
+  "AuxGAUpper AuxGASlide": 0,
+  "AuxGAUpper AuxGABend": 0,
+  "AuxGAUpper AuxGAAirOut": 0,
+  "AuxGABend AuxGAAirIn": 0,
+  "AuxGAPin AuxGAWire": 0,
+  "AuxGAStand AuxGAWire": 0,
+  "AuxGAStand AuxGAStop": 0,
+  "AuxGAStand AuxGASpring": 0,
+  "AuxGAStand AuxGAHookA": 0,
+  "AuxGAWire AuxGAStop": 0
+}

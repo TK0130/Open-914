@@ -1,0 +1,22 @@
+{
+  "VaporDrum VaporBase": 0,
+  "VaporDrum VaporLid": 0,
+  "VaporDrum VaporPadIn": 0,
+  "VaporDrum VaporPadOut": 0,
+  "VaporDrum VaporBed": 0,
+  "VaporDrum VaporLine1": 0,
+  "VaporBase VaporLine1": 0,
+  "VaporBase VaporLine3": 0,
+  "VaporLid VaporLine2": 0,
+  "VaporPadIn VaporBed": 0,
+  "VaporPadIn VaporLine1": 0,
+  "VaporPadOut VaporBed": 0,
+  "VaporBed VaporLine1": 0,
+  "VaporLine1 VaporLine2": 0,
+  "FlashBase FlashMesh": 0,
+  "FlashBase FlashTop": 0,
+  "FlashBase VaporLine5": 0,
+  "FlashBase VaporLine6": 0,
+  "FlashMesh FlashTop": 0,
+  "FlashTop VaporLine4": 0
+}

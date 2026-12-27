@@ -1,0 +1,17 @@
+{
+  "clearance_mm": {
+    "CrashPad": 0.21618,
+    "U04": 0.15945,
+    "G01": 7.53632,
+    "G02": 1.85309
+  },
+  "common_mm3": {
+    "DashStrip CrashPad": 0,
+    "DashStrip G01": 0,
+    "DashStrip G02": 0,
+    "DashStrip U01": 0,
+    "DashStrip U03": 0,
+    "DashStrip U04": 0,
+    "DashStrip G04": 0
+  }
+}

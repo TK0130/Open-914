@@ -1,0 +1,178 @@
+{
+  "FlowReturn": [
+    "Fan outlet with RH pipe relief",
+    "P104-47",
+    "#99988c",
+    [
+      76.0,
+      0.0,
+      0.0
+    ],
+    "Heater supply"
+  ],
+  "FlowHousing": [
+    "Fan inlet casting with lower passages",
+    "P104-47",
+    "#99988c",
+    [
+      -96.0,
+      -0.0,
+      -0.0
+    ],
+    "Heater supply"
+  ],
+  "FlowBranchL": [
+    "S branch over engine carrier L",
+    "P169-14",
+    "#9a9b94",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Air path L"
+  ],
+  "FlowLidL": [
+    "Heater inspection cover L",
+    "P168-36",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      -109.0
+    ],
+    "Air path L"
+  ],
+  "FlowSealL": [
+    "Inspection cover gasket L",
+    "P168-49",
+    "#849ca2",
+    [
+      0.0,
+      0.0,
+      -85.0
+    ],
+    "Air path L"
+  ],
+  "FlowScrew1L": [
+    "Oval M6 x 12 screw 1 L",
+    "P168-52",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      -131.0
+    ],
+    "Air path L"
+  ],
+  "FlowScrew2L": [
+    "Oval M6 x 12 screw 2 L",
+    "P168-52",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      -131.0
+    ],
+    "Air path L"
+  ],
+  "FlowPlateL": [
+    "Exchanger end plate with supply window L",
+    "P167-20",
+    "#666b6c",
+    [
+      68.0,
+      0.0,
+      0.0
+    ],
+    "Air path L"
+  ],
+  "FlowPipeL": [
+    "Lowered J-pipe with socket engagement L",
+    "P168-54",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      105.0
+    ],
+    "Air path L"
+  ],
+  "FlowBranchR": [
+    "S branch over engine carrier R",
+    "P169-15",
+    "#9a9b94",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Air path R"
+  ],
+  "FlowLidR": [
+    "Heater inspection cover R",
+    "P168-26",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      -109.0
+    ],
+    "Air path R"
+  ],
+  "FlowSealR": [
+    "Inspection cover gasket R",
+    "P168-46",
+    "#849ca2",
+    [
+      0.0,
+      0.0,
+      -85.0
+    ],
+    "Air path R"
+  ],
+  "FlowScrew1R": [
+    "Oval M6 x 12 screw 1 R",
+    "P168-52",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      -131.0
+    ],
+    "Air path R"
+  ],
+  "FlowScrew2R": [
+    "Oval M6 x 12 screw 2 R",
+    "P168-52",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      -131.0
+    ],
+    "Air path R"
+  ],
+  "FlowPlateR": [
+    "Exchanger end plate with supply window R",
+    "P167-30",
+    "#666b6c",
+    [
+      68.0,
+      0.0,
+      0.0
+    ],
+    "Air path R"
+  ],
+  "FlowPipeR": [
+    "Lowered J-pipe with socket engagement R",
+    "P168-63",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      105.0
+    ],
+    "Air path R"
+  ]
+}

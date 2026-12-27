@@ -19,12 +19,14 @@ mag='#99988c'
 oxide='#494748'
 brass='#c49a5d'
 stations=[(-82,1,'RF'),(-42,-1,'LF'),(42,1,'RA'),(82,-1,'LA')]
-studs=[(x+dx,z) for x in (-62,62) for dx in (-48,48) for z in (-39,39)]
+def stud_grid(half_pitch):
+    return [(x+dx,z) for x in (-half_pitch,half_pitch) for dx in (-48,48) for z in (-39,39)]
+studs=stud_grid(62)
 def put(key,label,row,q,c,d,group):
     add('GA'+key,label,row,moved(q,datum),c,d,group)
-def bank(key,label,row,q,c,d,group):
+def bank(key,label,row,q,c,d,group,bank_x=-20):
     for s,side in [(1,'R'),(-1,'L')]:
-        a=moved(q,-20*X)
+        a=moved(q,bank_x*X)
         put(key+side,label+' '+side,row,a if s>0 else spun(a,Z,180),c,V(s*d.x,s*d.y,d.z),group)
 def along(q):
     return spun(q,X,-90)

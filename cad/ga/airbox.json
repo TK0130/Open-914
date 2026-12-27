@@ -1,0 +1,123 @@
+{
+  "BoxCover": [
+    "Beaded upper air cleaner",
+    "P115-44",
+    "#373b3d",
+    [
+      0.0,
+      0.0,
+      132.0
+    ],
+    "GA air cleaner"
+  ],
+  "BoxSeal": [
+    "Cartridge surround",
+    "P115-60",
+    "#bf6537",
+    [
+      0.0,
+      0.0,
+      51.0
+    ],
+    "GA air cleaner"
+  ],
+  "BoxPaper": [
+    "Pleated cartridge medium",
+    "P115-60",
+    "#ddc38a",
+    [
+      0.0,
+      0.0,
+      76.0
+    ],
+    "GA air cleaner"
+  ],
+  "BoxPan": [
+    "Lower filter tray and inlet",
+    "P115-44",
+    "#44494c",
+    [
+      -0.0,
+      0.0,
+      -58.0
+    ],
+    "GA air cleaner"
+  ],
+  "BoxBoot": [
+    "40 mm throttle coupling",
+    "P116-43",
+    "#25282c",
+    [
+      -0.0,
+      0.0,
+      -29.0
+    ],
+    "GA air cleaner"
+  ],
+  "BoxBand1": [
+    "Coupling clamp 1",
+    "P115-44",
+    "#a2a9aa",
+    [
+      4.862148974674051,
+      27.574617084341828,
+      0.0
+    ],
+    "GA air cleaner"
+  ],
+  "BoxBand2": [
+    "Coupling clamp 2",
+    "P115-44",
+    "#a2a9aa",
+    [
+      8.68240888334652,
+      49.24038765061041,
+      0.0
+    ],
+    "GA air cleaner"
+  ],
+  "BoxClipFI": [
+    "Lid spring FI",
+    "P115-44",
+    "#a2a9aa",
+    [
+      -46.285964391573785,
+      8.161464350345728,
+      -0.0
+    ],
+    "GA air cleaner"
+  ],
+  "BoxClipFO": [
+    "Lid spring FO",
+    "P115-44",
+    "#a2a9aa",
+    [
+      -46.285964391573785,
+      8.161464350345728,
+      -0.0
+    ],
+    "GA air cleaner"
+  ],
+  "BoxClipAI": [
+    "Lid spring AI",
+    "P115-44",
+    "#a2a9aa",
+    [
+      46.285964391573785,
+      -8.161464350345728,
+      0.0
+    ],
+    "GA air cleaner"
+  ],
+  "BoxClipAO": [
+    "Lid spring AO",
+    "P115-44",
+    "#a2a9aa",
+    [
+      46.285964391573785,
+      -8.161464350345728,
+      0.0
+    ],
+    "GA air cleaner"
+  ]
+}

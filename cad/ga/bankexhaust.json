@@ -1,0 +1,68 @@
+{
+  "GAOffsetHXPipeAL": [
+    "Revised exhaust primary AL",
+    "P167-20",
+    "#928575",
+    [
+      0.0,
+      -75.0,
+      -95.0
+    ],
+    "GA bank exhaust"
+  ],
+  "GAOffsetHXPipeBL": [
+    "Revised exhaust primary BL",
+    "P167-20",
+    "#928575",
+    [
+      0.0,
+      60.0,
+      -95.0
+    ],
+    "GA bank exhaust"
+  ],
+  "GAOffsetHXUpperL": [
+    "Revised heater jacket throat L",
+    "P167-20",
+    "#a8a499",
+    [
+      0.0,
+      0.0,
+      110.0
+    ],
+    "GA bank exhaust"
+  ],
+  "GAOffsetHXPipeAR": [
+    "Revised exhaust primary AR",
+    "P167-30",
+    "#928575",
+    [
+      0.0,
+      75.0,
+      -95.0
+    ],
+    "GA bank exhaust"
+  ],
+  "GAOffsetHXPipeBR": [
+    "Revised exhaust primary BR",
+    "P167-30",
+    "#928575",
+    [
+      0.0,
+      -60.0,
+      -95.0
+    ],
+    "GA bank exhaust"
+  ],
+  "GAOffsetHXUpperR": [
+    "Revised heater jacket throat R",
+    "P167-30",
+    "#a8a499",
+    [
+      0.0,
+      0.0,
+      110.0
+    ],
+    "GA bank exhaust"
+  ]
+}

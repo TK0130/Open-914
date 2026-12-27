@@ -77,6 +77,10 @@ def classify(plate, r):
     # the same part number. The earlier upper bound applies only to the first.
     if r["id"]=="P093-56" and r["number"]=="039 109 601 G" and "GA0 006 050>> M >>GA0 016 000" in detail:
         return "GA", "engine range"
+    # The USA 114-05 and 116-05 ventilation rows list 914-2,0 separately.
+    # Their W and EA lower limits qualify the companion 1.7 application.
+    if r["id"] in ("P099-35","P099-38","P099-47","P099-52","P099-55","P116-45") and "914-2,0" in model:
+        return "GA", "2.0 model alongside 1.7 range"
     limits = re.findall(r"\bM\s*(>>)?\s*([A-Z]{1,2})[0O]\s*(\d{3})\s*(\d{3})\s*(>>)?", detail)
     if limits:
         candidates = engines or {"EC","GA"}

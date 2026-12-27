@@ -1,11 +1,11 @@
 {
   "clearance_mm": {
-    "DialPlate CrashPad": 0.91382,
+    "DialPlate CrashPad": 0.89978,
     "DialPlate SwitchShell": 4.09703,
     "TachRim SwitchShell": 4.08648,
     "TachRubber SwitchShell": 6.78785,
     "TachLens SwitchShell": 7.26075,
-    "CrashPad G01": 15.07519,
+    "CrashPad G01": 4.69275,
     "GloveDoor DashCarrier": 1.0,
     "GloveBin DashShelf": 3.9,
     "DoorSkinL G34L": 0.55,

@@ -1,0 +1,618 @@
+{
+  "GASlopeValveIAR": [
+    "Inlet valve A R",
+    "P093-56",
+    "#c3caca",
+    [
+      -38.4,
+      -105.43996876895281,
+      23.37547830531511
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeValveIAL": [
+    "Inlet valve A L",
+    "P093-56",
+    "#c3caca",
+    [
+      38.4,
+      105.43996876895281,
+      23.37547830531511
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeInsertIAR": [
+    "Inlet valve seat insert A R",
+    "P089-46",
+    "#444b50",
+    [
+      -38.4,
+      72.24590452687508,
+      -16.01653143141961
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeInsertIAL": [
+    "Inlet valve seat insert A L",
+    "P089-46",
+    "#444b50",
+    [
+      38.4,
+      -72.24590452687508,
+      -16.01653143141961
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeSpringIAR": [
+    "Inlet valve spring A R",
+    "P094-05",
+    "#555e64",
+    [
+      -38.4,
+      248.95548181558303,
+      -55.19210155421624
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeSpringIAL": [
+    "Inlet valve spring A L",
+    "P094-05",
+    "#555e64",
+    [
+      38.4,
+      -248.95548181558303,
+      -55.19210155421624
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeRetainerIAR": [
+    "Inlet spring retainer A R",
+    "P094-06",
+    "#666b6c",
+    [
+      -38.4,
+      314.3673142926186,
+      -69.69355568806913
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeRetainerIAL": [
+    "Inlet spring retainer A L",
+    "P094-06",
+    "#666b6c",
+    [
+      38.4,
+      -314.3673142926186,
+      -69.69355568806913
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock1IAR": [
+    "Inlet split keeper 1 A R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -15.399999999999999,
+      347.1215460736247,
+      -65.17577963827108
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock1IAL": [
+    "Inlet split keeper 1 A L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      15.399999999999999,
+      -347.1215460736247,
+      -65.17577963827108
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock2IAR": [
+    "Inlet split keeper 2 A R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -61.4,
+      342.1434349530483,
+      -87.63058780202954
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock2IAL": [
+    "Inlet split keeper 2 A L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      61.4,
+      -342.1434349530483,
+      -87.63058780202954
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeValveIBR": [
+    "Inlet valve B R",
+    "P093-56",
+    "#c3caca",
+    [
+      38.4,
+      -105.43996876895281,
+      23.37547830531511
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeValveIBL": [
+    "Inlet valve B L",
+    "P093-56",
+    "#c3caca",
+    [
+      -38.4,
+      105.43996876895281,
+      23.37547830531511
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeInsertIBR": [
+    "Inlet valve seat insert B R",
+    "P089-46",
+    "#444b50",
+    [
+      38.4,
+      72.24590452687508,
+      -16.01653143141961
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeInsertIBL": [
+    "Inlet valve seat insert B L",
+    "P089-46",
+    "#444b50",
+    [
+      -38.4,
+      -72.24590452687508,
+      -16.01653143141961
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeSpringIBR": [
+    "Inlet valve spring B R",
+    "P094-05",
+    "#555e64",
+    [
+      38.4,
+      248.95548181558303,
+      -55.19210155421624
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeSpringIBL": [
+    "Inlet valve spring B L",
+    "P094-05",
+    "#555e64",
+    [
+      -38.4,
+      -248.95548181558303,
+      -55.19210155421624
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeRetainerIBR": [
+    "Inlet spring retainer B R",
+    "P094-06",
+    "#666b6c",
+    [
+      38.4,
+      314.3673142926186,
+      -69.69355568806913
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeRetainerIBL": [
+    "Inlet spring retainer B L",
+    "P094-06",
+    "#666b6c",
+    [
+      -38.4,
+      -314.3673142926186,
+      -69.69355568806913
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock1IBR": [
+    "Inlet split keeper 1 B R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      61.4,
+      347.1215460736247,
+      -65.17577963827108
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock1IBL": [
+    "Inlet split keeper 1 B L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -61.4,
+      -347.1215460736247,
+      -65.17577963827108
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock2IBR": [
+    "Inlet split keeper 2 B R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      15.399999999999999,
+      342.1434349530483,
+      -87.63058780202954
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock2IBL": [
+    "Inlet split keeper 2 B L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -15.399999999999999,
+      -342.1434349530483,
+      -87.63058780202954
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeValveEAR": [
+    "Exhaust valve A R",
+    "P094-03",
+    "#c3caca",
+    [
+      -80.64,
+      -105.43996876895281,
+      23.37547830531511
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeValveEAL": [
+    "Exhaust valve A L",
+    "P094-03",
+    "#c3caca",
+    [
+      80.64,
+      105.43996876895281,
+      23.37547830531511
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeInsertEAR": [
+    "Exhaust valve seat insert A R",
+    "P089-46",
+    "#444b50",
+    [
+      -80.64,
+      72.24590452687508,
+      -16.01653143141961
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeInsertEAL": [
+    "Exhaust valve seat insert A L",
+    "P089-46",
+    "#444b50",
+    [
+      80.64,
+      -72.24590452687508,
+      -16.01653143141961
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeSpringEAR": [
+    "Exhaust valve spring A R",
+    "P094-05",
+    "#555e64",
+    [
+      -80.64,
+      248.95548181558303,
+      -55.19210155421624
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeSpringEAL": [
+    "Exhaust valve spring A L",
+    "P094-05",
+    "#555e64",
+    [
+      80.64,
+      -248.95548181558303,
+      -55.19210155421624
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeRetainerEAR": [
+    "Exhaust spring retainer A R",
+    "P094-06",
+    "#666b6c",
+    [
+      -80.64,
+      314.3673142926186,
+      -69.69355568806913
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeRetainerEAL": [
+    "Exhaust spring retainer A L",
+    "P094-06",
+    "#666b6c",
+    [
+      80.64,
+      -314.3673142926186,
+      -69.69355568806913
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock1EAR": [
+    "Exhaust split keeper 1 A R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -57.64,
+      347.1215460736247,
+      -65.17577963827108
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock1EAL": [
+    "Exhaust split keeper 1 A L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      57.64,
+      -347.1215460736247,
+      -65.17577963827108
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock2EAR": [
+    "Exhaust split keeper 2 A R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -103.64,
+      342.1434349530483,
+      -87.63058780202954
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock2EAL": [
+    "Exhaust split keeper 2 A L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      103.64,
+      -342.1434349530483,
+      -87.63058780202954
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeValveEBR": [
+    "Exhaust valve B R",
+    "P094-03",
+    "#c3caca",
+    [
+      80.64,
+      -105.43996876895281,
+      23.37547830531511
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeValveEBL": [
+    "Exhaust valve B L",
+    "P094-03",
+    "#c3caca",
+    [
+      -80.64,
+      105.43996876895281,
+      23.37547830531511
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeInsertEBR": [
+    "Exhaust valve seat insert B R",
+    "P089-46",
+    "#444b50",
+    [
+      80.64,
+      72.24590452687508,
+      -16.01653143141961
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeInsertEBL": [
+    "Exhaust valve seat insert B L",
+    "P089-46",
+    "#444b50",
+    [
+      -80.64,
+      -72.24590452687508,
+      -16.01653143141961
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeSpringEBR": [
+    "Exhaust valve spring B R",
+    "P094-05",
+    "#555e64",
+    [
+      80.64,
+      248.95548181558303,
+      -55.19210155421624
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeSpringEBL": [
+    "Exhaust valve spring B L",
+    "P094-05",
+    "#555e64",
+    [
+      -80.64,
+      -248.95548181558303,
+      -55.19210155421624
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeRetainerEBR": [
+    "Exhaust spring retainer B R",
+    "P094-06",
+    "#666b6c",
+    [
+      80.64,
+      314.3673142926186,
+      -69.69355568806913
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeRetainerEBL": [
+    "Exhaust spring retainer B L",
+    "P094-06",
+    "#666b6c",
+    [
+      -80.64,
+      -314.3673142926186,
+      -69.69355568806913
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock1EBR": [
+    "Exhaust split keeper 1 B R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      103.64,
+      347.1215460736247,
+      -65.17577963827108
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock1EBL": [
+    "Exhaust split keeper 1 B L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -103.64,
+      -347.1215460736247,
+      -65.17577963827108
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock2EBR": [
+    "Exhaust split keeper 2 B R",
+    "P094-07",
+    "#a2a9aa",
+    [
+      57.64,
+      342.1434349530483,
+      -87.63058780202954
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopeLock2EBL": [
+    "Exhaust split keeper 2 B L",
+    "P094-07",
+    "#a2a9aa",
+    [
+      -57.64,
+      -342.1434349530483,
+      -87.63058780202954
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopePortGuideIAR": [
+    "Early GA inlet guide 12.11 mm OD IA R",
+    "P090-34",
+    "#c49a5d",
+    [
+      -38.4,
+      166.94661721750862,
+      -37.01117398341559
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopePortGuideIAL": [
+    "Early GA inlet guide 12.11 mm OD IA L",
+    "P090-34",
+    "#c49a5d",
+    [
+      38.4,
+      -166.94661721750862,
+      -37.01117398341559
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopePortGuideEAR": [
+    "914 2.0 exhaust guide 15.11 mm OD EA R",
+    "P090-49",
+    "#c49a5d",
+    [
+      -80.64,
+      166.94661721750862,
+      -37.01117398341559
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopePortGuideEAL": [
+    "914 2.0 exhaust guide 15.11 mm OD EA L",
+    "P090-49",
+    "#c49a5d",
+    [
+      80.64,
+      -166.94661721750862,
+      -37.01117398341559
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopePortGuideIBR": [
+    "Early GA inlet guide 12.11 mm OD IB R",
+    "P090-34",
+    "#c49a5d",
+    [
+      38.4,
+      166.94661721750862,
+      -37.01117398341559
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopePortGuideIBL": [
+    "Early GA inlet guide 12.11 mm OD IB L",
+    "P090-34",
+    "#c49a5d",
+    [
+      -38.4,
+      -166.94661721750862,
+      -37.01117398341559
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopePortGuideEBR": [
+    "914 2.0 exhaust guide 15.11 mm OD EB R",
+    "P090-49",
+    "#c49a5d",
+    [
+      80.64,
+      166.94661721750862,
+      -37.01117398341559
+    ],
+    "GA inclined valves"
+  ],
+  "GASlopePortGuideEBL": [
+    "914 2.0 exhaust guide 15.11 mm OD EB L",
+    "P090-49",
+    "#c49a5d",
+    [
+      -80.64,
+      -166.94661721750862,
+      -37.01117398341559
+    ],
+    "GA inclined valves"
+  ]
+}

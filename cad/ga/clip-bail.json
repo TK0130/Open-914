@@ -1,0 +1,138 @@
+{
+  "R": {
+    "contacts": [
+      {
+        "pin_mm": 0.19999999999979776,
+        "seat_mm": 0.0
+      },
+      {
+        "pin_mm": 0.19999999999981613,
+        "seat_mm": 0.0
+      }
+    ],
+    "poses": [
+      {
+        "deg": 0,
+        "cover_mm3": 0,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 1,
+        "cover_mm3": 230.69567,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 3,
+        "cover_mm3": 336.63176,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 8,
+        "cover_mm3": 406.52873,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 15,
+        "cover_mm3": 266.0829,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 25,
+        "cover_mm3": 54.61877,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 40,
+        "cover_mm3": 409.94263,
+        "seal_mm3": 15.06918,
+        "head_mm3": 0
+      },
+      {
+        "deg": 60,
+        "cover_mm3": 0,
+        "seal_mm3": 0,
+        "head_mm3": 1840.83518
+      },
+      {
+        "deg": 80,
+        "cover_mm3": 0,
+        "seal_mm3": 0,
+        "head_mm3": 652.02222
+      }
+    ]
+  },
+  "L": {
+    "contacts": [
+      {
+        "pin_mm": 0.19999999999995963,
+        "seat_mm": 0.0
+      },
+      {
+        "pin_mm": 0.19999999999997226,
+        "seat_mm": 0.0
+      }
+    ],
+    "poses": [
+      {
+        "deg": 0,
+        "cover_mm3": 0,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 1,
+        "cover_mm3": 230.69567,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 3,
+        "cover_mm3": 336.63176,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 8,
+        "cover_mm3": 406.52873,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 15,
+        "cover_mm3": 266.0829,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 25,
+        "cover_mm3": 54.61877,
+        "seal_mm3": 0,
+        "head_mm3": 0
+      },
+      {
+        "deg": 40,
+        "cover_mm3": 409.94263,
+        "seal_mm3": 15.06918,
+        "head_mm3": 0
+      },
+      {
+        "deg": 60,
+        "cover_mm3": 0,
+        "seal_mm3": 0,
+        "head_mm3": 1840.83518
+      },
+      {
+        "deg": 80,
+        "cover_mm3": 0,
+        "seal_mm3": 0,
+        "head_mm3": 652.02222
+      }
+    ]
+  }
+}

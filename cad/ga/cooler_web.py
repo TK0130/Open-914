@@ -7,6 +7,50 @@ root=here.parents[1]
 sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
 catalog={r['id']:r['number'] for f in ("1","2","3","5","6","7","8","9") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
+def thermal_data():
+    def read(name):return json.loads((here/('thermal-'+name+'.json')).read_text())
+    def export(name,items):return 'const '+name+'='+json.dumps(items,separators=(',',':'))+';\n'
+    crossing=read('crossing')
+    pulls={}
+    for tag,checks in crossing.items():
+        report=read(tag)
+        samples=report['samples']
+        rows=[dict(samples[r['sample']],hits=r['hits']) for r in report['witness']]
+        # The late ring crossing is inside the last straight leg. Use its
+        # exact rigid pose, not the nearest position on the original slider.
+        peak=max(checks,key=lambda r:r['overlap_mm3'])
+        if peak['overlap_mm3']>.001:
+            a,b=samples[64],samples[72]
+            u=(peak['mm']-a['mm'])/(b['mm']-a['mm'])
+            v=[x+(y-x)*u for x,y in zip(a['shift'],b['shift'])]
+            rows.insert(-2,dict(a,mm=peak['mm'],shift=v,ring=True,hits=['GASlopeSealInner'+tag,peak['seal']]))
+        pulls[tag]=rows
+    return (export('thermalPulls',pulls)+export('thermalBails',read('release'))+
+            export('thermalFixed',read('fit')['kept']))
+
+def pivot_data():
+    def read(name):return json.loads((here/(name+'.json')).read_text())
+    def export(name,items):return 'const '+name+'='+json.dumps(items,separators=(',',':'))+';\n'
+    poses=read('pivot-motion')['banks']['L']['poses']
+    meshes={}
+    for lift in sorted(set(row['lift_mm'] for row in poses)):
+        if not lift:continue
+        with np.load(root/'build'/'ga'/('pivot-'+str(lift)+'.npz')) as mesh:
+            v,f=split_creases(mesh['v'],mesh['f'])
+        low=v.min(0)
+        span=np.ptp(v,axis=0)
+        assert len(v)<65536
+        raw=np.rint((v-low)*65535/span).astype('<u2').tobytes()+f.astype('<u2').tobytes()
+        meshes[lift]=dict(count=len(v),faces=len(f),lo=low.tolist(),span=span.tolist(),
+                           payload=base64.b64encode(zlib.compress(raw,6)).decode())
+    paths={}
+    for tag,rows in read('access-witness').items():
+        samples=read('access-'+tag)['samples']
+        paths[tag]=[dict(samples[r['sample']],hits=sorted({k for pair,v in r['checks_mm3'].items()
+                       if v>.001 for k in pair.split()})) for r in rows]
+    return (export('pivotMeshes',meshes)+export('pivotPoses',poses)+export('accessTrials',paths)
+           +export('accessContext',read('pivot-fit')['context']))
+
 def publish(title):
     data=json.loads((here/(title+'.json')).read_text())
     rows=[];chunks=[]
@@ -49,10 +93,11 @@ def publish(title):
                 continue
         with np.load(root/'build'/'ga'/(k+'.npz')) as mesh:
             v,f=mesh['v'],mesh['f']
-            if title in ('gutter','boge') and len(f)>22000:
+            if title in ('gutter','boge','dashseal','inclinedgear') and len(f)>22000:
                 sys.path.insert(0,str(root/'build'/'viewer-deps'))
                 import fast_simplification as fs
-                v,f=fs.simplify(v,f,target_count=22000,agg=8)
+                target=84000 if title=='dashseal' else 14000 if title=='inclinedgear' else 22000
+                v,f=fs.simplify(v,f,target_count=target,agg=8)
                 assert np.isfinite(v).all() and len(f)>10000
             v,f=split_creases(v,f)
         low=v.min(0)
@@ -66,7 +111,7 @@ def publish(title):
             dx=(low[0]+span[0]/2+37.5)*1.3
             if k.startswith('CoolSeal'):dx=125
             offset=[dx,0,40 if 'Foam' in k else 0]
-        number='' if row in ('P104-09','P104-47','S24','S25','S26') else catalog[row]
+        number='' if k in ('AuxGAStand','VacLine11','VacLine13','VacLine14','VacLine15') or row in ('P104-09','P104-47','S24','S25','S26') else catalog[row]
         rows.append(dict(key=k,name=name,row=row,number=number,color=col,offset=offset,
                          group=group,base=False,scan=False,category='image reference CAD',evidence='cad/ga/README.md',
                          size=span.round(1).tolist(),lo=low.tolist(),span=span.tolist(),faces=len(f),count=len(v),wide=wide))
@@ -102,6 +147,41 @@ def publish(title):
                 offset=[0,158*n,0],turnZ=-n))
         script='catalog.push(...'+compact(rows)+');\nchunks.push(...'+compact(chunks)+');\n'
         script+="for(const side of ['R','L'])chunks.push(chunks[catalog.findIndex(o=>o.key==='ShockPin'+side)]);\n"
+    if title=='portjoints':script+=thermal_data()
+    if title=='pivotbox':script+=pivot_data()
+    if title=='clipset':
+        path=json.loads((here/'clip-path.json').read_text())['samples']
+        bail=json.loads((here/'clip-bail.json').read_text())['L']['poses']
+        for p in bail:
+            p['hits']=['GAClipBailL'] if any(p[k]>.001 for k in ('head_mm3','seal_mm3','cover_mm3')) else []
+        script+='const clipPath='+compact(path)+';\nconst clipBail='+compact(bail)+';\n'
+    if title=='railbox':
+        script+='const railPull='+compact(json.loads((here/'rail-service.json').read_text()))+';\n'
+    if title=='linkgear':
+        for var,name in [('linkTraces','traces'),('linkPull','service'),('linkContact','contact')]:
+            script+='const '+var+'='+compact(json.loads((here/('link-'+name+'.json')).read_text()))+';\n'
+    if title=='inclinedheads':
+        fit=json.loads((here/'inclined-fit.json').read_text())
+        dims={k:fit[k] for k in ('shaft_shift_mm','rail_shift_mm','angle_deg','face_z_mm')}
+        dims['pull']=json.loads((here/'inclined-service.json').read_text())
+        script+='const slopeData='+compact(dims)+';\n'
+    if title=='headfix':
+        travel=json.loads((here/'grid-travel.json').read_text())
+        script+='const gridPull='+compact(travel)+';\n'
+    if title=='portheads':
+        script+='const tubePull='+compact(json.loads((here/'port-pull.json').read_text()))+';\n'
+    if title=='boxcable':
+        omitted=json.loads((here/'box-context.json').read_text())['replaced']
+        script+='const priorBankParts='+compact(omitted)+';\n'
+    if title=='cyclecam':
+        for k,file in [('cycleKeys','keys'),('cycleTraces','traces'),('cycleCover','cover')]:
+            script+='const '+k+'='+compact(json.loads((here/('cycle-'+file+'.json')).read_text()))+';\n'
+    if title=='bankcooling':
+        offsets=json.loads((here/'bank-service-offsets.json').read_text())
+        script+='const serviceOffsets='+compact(offsets)+';\n'
+    if title=='bankcore':
+        offsets=json.loads((here/'bank-offsets.json').read_text())
+        script+='const bankOffsets='+compact(offsets)+';\n'
     if title=='skins':
         pose=json.loads((here/'body-pose.json').read_text())
         probes=json.loads((here/'returns-joints.json').read_text())['sections']
@@ -122,6 +202,18 @@ def publish(title):
         trial=json.loads((here/'carrier-space.json').read_text())
         rim=next(p for p in trial['probes'] if p['y']==110)
         script+='const carrierTravel='+compact(dict(dx=trial['trial_shift_x'],gap=rim['revised_gap']))+';\n'
+    if title in ('hungexhaust','pumphardware'):
+        check='hanger-check' if title=='hungexhaust' else 'pump-fitting-check'
+        mapping=json.loads((here/(check+'.json')).read_text())['replacements']
+        script+='const '+title+'Originals='+compact(list(mapping.values()))+';\n'
+    if title=='fuelloop':
+        report=json.loads((here/'loop-check.json').read_text())
+        script+='const fuelPose='+compact({k:report[k] for k in ['removed','regulator']})+';\n'
+    if title=='induction':
+        script+='const jetPose='+compact(json.loads((here/'intake-check.json').read_text())['poses'])+';\n'
+    if title=='heatguides':
+        fit=json.loads((here/'branch-check.json').read_text())
+        script+='const guidePose='+compact({h:d['shift_mm'] for h,d in fit.items()})+';\n'
     if title=='rearconnections':
         script+='const shiftMotion='+compact(json.loads((here/'shift-motion.json').read_text()))+';\n'
     if title=='supportdetails':
@@ -171,5 +263,54 @@ if __name__=='__main__':
     publish('engineservices')
     publish('gaexhaust')
     publish('rearconnections')
+    publish('hungexhaust')
+    publish('pumphardware')
+    publish('dashseal')
+    publish('fuelrails')
+    publish('injection')
+    publish('heatguides')
+    publish('heaterflow')
+    publish('induction')
+    publish('throttle')
+    publish('fuelloop')
+    publish('airbox')
+    publish('aircontrols')
+    publish('ignition')
+    publish('plugleads')
+    publish('vacuumunits')
+    publish('vacuumlines')
+    publish('plugseats')
+    publish('sparkplugs')
+    publish('oilfiller')
+    publish('vaporcontrol')
+    publish('breatherpad')
+    publish('breatherintake')
+    publish('bankcore')
+    publish('bankheads')
+    publish('bankintake')
+    publish('bankexhaust')
+    publish('bankcylinders')
+    publish('portjoints')
+    publish('heatshell')
+    publish('portsection')
+    publish('pivotbox')
+    publish('clipset')
+    publish('tubesection')
+    publish('railbox')
+    publish('railarms')
+    publish('linkgear')
+    for k in ('inclinedcase','inclinedgear','inclinedtubes','inclinedheads'):publish(k)
+    for k in ('gridcase','gridbarrels','gridheads','headfix'):publish(k)
+    publish('portheads')
+    publish('shaftbench')
+    publish('pressedbox')
+    publish('cuparms')
+    publish('rimheads')
+    publish('boxcable')
+    publish('cyclecam')
+    publish('bankcooling')
+    publish('bankrods')
+    publish('bankleads')
+    publish('bankfuel')
     publish('hingetrace')
     publish('boge')

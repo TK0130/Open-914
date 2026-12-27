@@ -1,0 +1,274 @@
+{
+  "IAL": {
+    "cylinder": 1,
+    "piston": "LA",
+    "closest_crank_deg": 368.020447,
+    "piston_valve_mm": 6.489384,
+    "cold_lash_mm": 0.15,
+    "retainer_guide_mm": 9.618763,
+    "tube_rod_mm": 0.709698,
+    "rocker_spring_mm": 6.769062,
+    "opening": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "maximum": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "closing": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 7.9e-05,
+      "cam_overlap_mm3": 0
+    }
+  },
+  "EAL": {
+    "cylinder": 1,
+    "piston": "LA",
+    "closest_crank_deg": 353.065406,
+    "piston_valve_mm": 7.413744,
+    "cold_lash_mm": 0.2,
+    "retainer_guide_mm": 10.2419,
+    "tube_rod_mm": 1.25907,
+    "rocker_spring_mm": 6.328757,
+    "opening": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "maximum": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "closing": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 4e-06,
+      "cam_overlap_mm3": 0
+    }
+  },
+  "IAR": {
+    "cylinder": 4,
+    "piston": "RF",
+    "closest_crank_deg": 548.020447,
+    "piston_valve_mm": 6.489384,
+    "cold_lash_mm": 0.15,
+    "retainer_guide_mm": 9.618763,
+    "tube_rod_mm": 0.709698,
+    "rocker_spring_mm": 6.769062,
+    "opening": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 2e-06,
+      "cam_overlap_mm3": 0
+    },
+    "maximum": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "closing": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    }
+  },
+  "EAR": {
+    "cylinder": 4,
+    "piston": "RF",
+    "closest_crank_deg": 533.065406,
+    "piston_valve_mm": 7.413744,
+    "cold_lash_mm": 0.2,
+    "retainer_guide_mm": 10.2419,
+    "tube_rod_mm": 1.25907,
+    "rocker_spring_mm": 6.328757,
+    "opening": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "maximum": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "closing": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.000291,
+      "cam_overlap_mm3": 0
+    }
+  },
+  "IBR": {
+    "cylinder": 3,
+    "piston": "RA",
+    "closest_crank_deg": 8.002168,
+    "piston_valve_mm": 6.499855,
+    "cold_lash_mm": 0.15,
+    "retainer_guide_mm": 9.622754,
+    "tube_rod_mm": 0.916199,
+    "rocker_spring_mm": 6.766481,
+    "opening": {
+      "adjuster_mm": 6e-05,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "maximum": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "closing": {
+      "adjuster_mm": 6e-05,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    }
+  },
+  "EBR": {
+    "cylinder": 3,
+    "piston": "RA",
+    "closest_crank_deg": 712.966205,
+    "piston_valve_mm": 7.381397,
+    "cold_lash_mm": 0.2,
+    "retainer_guide_mm": 10.215069,
+    "tube_rod_mm": 0.506493,
+    "rocker_spring_mm": 6.345462,
+    "opening": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "maximum": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "closing": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 7e-06,
+      "cam_overlap_mm3": 0
+    }
+  },
+  "IBL": {
+    "cylinder": 2,
+    "piston": "LF",
+    "closest_crank_deg": 188.002168,
+    "piston_valve_mm": 6.499855,
+    "cold_lash_mm": 0.15,
+    "retainer_guide_mm": 9.622754,
+    "tube_rod_mm": 0.916199,
+    "rocker_spring_mm": 6.766481,
+    "opening": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 1e-06,
+      "cam_overlap_mm3": 0
+    },
+    "maximum": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "closing": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 2e-06,
+      "cam_overlap_mm3": 0
+    }
+  },
+  "EBL": {
+    "cylinder": 2,
+    "piston": "LF",
+    "closest_crank_deg": 172.966205,
+    "piston_valve_mm": 7.381397,
+    "cold_lash_mm": 0.2,
+    "retainer_guide_mm": 10.215069,
+    "tube_rod_mm": 0.506493,
+    "rocker_spring_mm": 6.345462,
+    "opening": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "maximum": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    },
+    "closing": {
+      "adjuster_mm": 0.0,
+      "adjuster_overlap_mm3": 0,
+      "tappet_ball_mm": 0.13,
+      "cup_ball_mm": 0.13,
+      "cam_face_mm": 0.0,
+      "cam_overlap_mm3": 0
+    }
+  }
+}

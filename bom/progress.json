@@ -877,7 +877,7 @@
   "P359-35": {
     "state": "Study",
     "path": "cad/cabin/Cabin.step",
-    "note": "CrashPad. Upper dash pad with arched binnacle and ashtray recess. Image reference study. Shared assembly rows include detail geometry. See cad/cabin for evidence and fit limits."
+    "note": "CrashPad. Closed windshield face, blind instrument recess and rolled driver edge. See cad/cabin/sightlines.json and cad/ga/DashFit.FCStd for the windshield study. Profile and clearances are estimates."
   },
   "P359-11": {
     "state": "Study",
@@ -1257,7 +1257,7 @@
   "P184-07": {
     "state": "Study",
     "path": "cad/drive/Drivetrain.step",
-    "note": "TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits. ForkCover. See cad/ga/Transmission.step for the alternate forward-opening fork."
+    "note": "TailCase. Rear cover with forked transmission supports. Static study. Details may share a parent reference. See cad/drive for sources and limits. ForkCover. See cad/ga/Transmission.step for the alternate forward-opening fork. cad/ga/HungExhaust.step includes HungCover. Image reference CAD. Revised cover with cast seats for the muffler hanger. Boss locations estimated from photos."
   },
   "P194-30": {
     "state": "Study",
@@ -1407,12 +1407,12 @@
   "P077-08": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified."
+    "note": "GACaseR / GACaseL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. RegCaseL / RegCaseR. Alternative fit study in cad/ga/Datums.step. Body registration unverified. See cad/ga/BreatherPad.step for GAPadCaseR, GAPadCaseL. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine. See cad/ga/BankCore.step for GAOffsetCaseR, GAOffsetCaseL. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. cad/ga/GridCase.step GAGridCaseR, GAGridCaseL. Case drilling trial with offset lower outer studs. cad/ga/InclinedCase.step GASlopeCaseR, GASlopeCaseL. Tube socket directions from the Type 4 section trial. cad/ga/TubeSection.step GASectionCaseIAR. Cutaway of the right inlet tube register for inspection only."
   },
   "P083-04": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACrank. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GACrank. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/BankCore.step for GAOffsetCrank. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
   },
   "P084-10": {
     "state": "Study",
@@ -1487,87 +1487,87 @@
   "P139-57": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GABarrelAR / GABarrelAL / GABarrelBR / GABarrelBL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/BankCylinders.step for GAOffsetBarrelLF, GAOffsetBarrelRF, GAOffsetBarrelLA, GAOffsetBarrelRA. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. cad/ga/GridBarrels.step GAGridBarrelLF, GAGridBarrelRF, GAGridBarrelLA, GAGridBarrelRA. Lower stud slots extend 4 mm. Check fin breaks on an original barrel."
   },
   "P079-47": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAStud1R / GAStud1L / GAStud3R / GAStud3L / GAStud5R / GAStud5L / GAStud7R / GAStud7L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GAStud1R / GAStud1L / GAStud3R / GAStud3L / GAStud5R / GAStud5L / GAStud7R / GAStud7L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. cad/ga/HeadFix.step GAGridStud1R, GAGridStud1L, GAGridStud3R, GAGridStud3L, GAGridStud5R, GAGridStud5L, GAGridStud7R, GAGridStud7L. Stud, washer and nut trial. Check seat heights and exhaust tube clearance."
   },
   "P090-22": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAWasher1R / GAWasher1L / GAWasher2R / GAWasher2L / GAWasher3R / GAWasher3L / GAWasher4R / GAWasher4L / GAWasher5R / GAWasher5L / GAWasher6R / GAWasher6L / GAWasher7R / GAWasher7L / GAWasher8R / GAWasher8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GAWasher1R / GAWasher1L / GAWasher2R / GAWasher2L / GAWasher3R / GAWasher3L / GAWasher4R / GAWasher4L / GAWasher5R / GAWasher5L / GAWasher6R / GAWasher6L / GAWasher7R / GAWasher7L / GAWasher8R / GAWasher8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. cad/ga/HeadFix.step GAGridWasher1R, GAGridWasher1L, GAGridWasher2R, GAGridWasher2L, GAGridWasher3R, GAGridWasher3L, GAGridWasher4R, GAGridWasher4L, GAGridWasher5R, GAGridWasher5L, GAGridWasher6R, GAGridWasher6L, GAGridWasher7R, GAGridWasher7L, GAGridWasher8R, GAGridWasher8L. Stud, washer and nut trial. Check seat heights and exhaust tube clearance."
   },
   "P090-30": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GANut1R / GANut1L / GANut2R / GANut2L / GANut3R / GANut3L / GANut4R / GANut4L / GANut5R / GANut5L / GANut6R / GANut6L / GANut7R / GANut7L / GANut8R / GANut8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GANut1R / GANut1L / GANut2R / GANut2L / GANut3R / GANut3L / GANut4R / GANut4L / GANut5R / GANut5L / GANut6R / GANut6L / GANut7R / GANut7L / GANut8R / GANut8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. cad/ga/HeadFix.step GAGridNut1R, GAGridNut1L, GAGridNut2R, GAGridNut2L, GAGridNut3R, GAGridNut3L, GAGridNut4R, GAGridNut4L, GAGridNut5R, GAGridNut5L, GAGridNut6R, GAGridNut6L, GAGridNut7R, GAGridNut7L, GAGridNut8R, GAGridNut8L. Stud, washer and nut trial. Check seat heights and exhaust tube clearance."
   },
   "P079-36": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAStud2R / GAStud2L / GAStud4R / GAStud4L / GAStud6R / GAStud6L / GAStud8R / GAStud8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GAStud2R / GAStud2L / GAStud4R / GAStud4L / GAStud6R / GAStud6L / GAStud8R / GAStud8L. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. cad/ga/HeadFix.step GAGridStud2R, GAGridStud2L, GAGridStud4R, GAGridStud4L, GAGridStud6R, GAGridStud6L, GAGridStud8R, GAGridStud8L. Stud, washer and nut trial. Check seat heights and exhaust tube clearance."
   },
   "P089-46": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates."
+    "note": "GAHeadR / GAHeadL / GAInsertIAR / GAInsertIAL / GAInsertIBR / GAInsertIBL / GAInsertEAR / GAInsertEAL / GAInsertEBR / GAInsertEBL. GA 2.0 valve gear, image study. Seat inserts share the head number. See cad/ga for sources and estimates. See cad/ga/PlugSeats.step for GASeatHeadL, GASeatHeadR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankHeads.step for GAOffsetHeadL, GAOffsetHeadR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. See cad/ga/RimHeads.step for GAFormHeadL, GAFormHeadR. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/PortHeads.step includes GAPortHeadR, GAPortHeadL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions. cad/ga/GridHeads.step GAGridHeadL, GAGridHeadR. Offset head drilling and raised rocker pads. Trial shaft hits valve hardware at 360 degrees. cad/ga/InclinedHeads.step GASlopeHeadL, GASlopeHeadR. GA trial with inclined ports and a lower shaft row. Confirm valve axes and seal access. cad/ga/InclinedGear.step GASlopeInsertIAR, GASlopeInsertIAL, GASlopeInsertIBR, GASlopeInsertIBL, GASlopeInsertEAR, GASlopeInsertEAL, GASlopeInsertEBR, GASlopeInsertEBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head. cad/ga/RailBox.step GARailHeadL, GARailHeadR. GA housing trial with measured gasket proportions and a 9 mm shaft offset estimated by fit. Check the rail and cover on an original head. cad/ga/TubeSection.step GASectionHeadIAR. Cutaway of the head opening on the right forward inlet tube axis for inspection only. GAPivotHeadL / GAPivotHeadR in cad/ga/PivotBox.step. Aligned hinge bosses are a trial. Heat exchanger flanges interfere. GAThermHeadR / GAThermHeadL. See cad/ga/PortJoints.step. GA oval joint study. Copper land support remains incomplete. See thermal-seats.json. GAPortCutHeadR. See cad/ga/PortSection.step. Right front inspection section only."
   },
   "P090-53": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACorkR / GACorkL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GACorkR / GACorkL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/cycle-cover.json for predicted rocker interference with the gasket near the lower edge. See cad/ga/PressedBox.step for GAFormCorkR, GAFormCorkL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/RailBox.step GARailCorkR, GARailCorkL. GA housing trial with measured gasket proportions and a 9 mm shaft offset estimated by fit. Check the rail and cover on an original head."
   },
   "P090-52": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACoverR / GACoverL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GACoverR / GACoverL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/CycleCover.FCStd and cad/ga/cycle-cover.json. Both modeled lower lips intersect the rocker cups at peak lift. Verify the pressed profile. See cad/ga/PressedBox.step for GAFormCoverR, GAFormCoverL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/RailBox.step GARailCoverR, GARailCoverL. GA housing trial with measured gasket proportions and a 9 mm shaft offset estimated by fit. Check the rail and cover on an original head."
   },
   "P090-54": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GABailR / GABailL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits."
+    "note": "GABailR / GABailL. GA 2.0 image study. Kit and set numbers identify the parent only. See cad/ga for assumptions and variant limits. See cad/ga/PressedBox.step for GAFormBailR, GAFormBailL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/ClipSet.step GAClipBailR, GAClipBailL. Bowed bail at rest. Rigid rotation interferes. Check preload and hinge positions. GAPivotBailL / GAPivotBailR in cad/ga/PivotBox.step. See pivot-motion.json for imposed bending and heater contact. Preload and yield limits unknown. Repeat in cad/ga/ThermalFit.FCStd clears at rest. Contact during motion remains. See GA exhaust joints."
   },
   "P093-56": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAValveIAR / GAValveIAL / GAValveIBR / GAValveIBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+    "note": "GAValveIAR / GAValveIAL / GAValveIBR / GAValveIBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. See cad/ga/cycle-check.json for inlet lift and piston clearance in the trial cycle. cad/ga/InclinedGear.step GASlopeValveIAR, GASlopeValveIAL, GASlopeValveIBR, GASlopeValveIBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P090-34": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAGuideIAR / GAGuideIAL / GAGuideIBR / GAGuideIBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates."
+    "note": "GAGuideIAR / GAGuideIAL / GAGuideIBR / GAGuideIBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates. cad/ga/PortHeads.step includes GAPortGuideIAR, GAPortGuideIAL, GAPortGuideIBR, GAPortGuideIBL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions. cad/ga/InclinedGear.step GASlopePortGuideIAR, GASlopePortGuideIAL, GASlopePortGuideIBR, GASlopePortGuideIBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P094-05": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASpringIAR / GASpringIAL / GASpringIBR / GASpringIBL / GASpringEAR / GASpringEAL / GASpringEBR / GASpringEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+    "note": "GASpringIAR / GASpringIAL / GASpringIBR / GASpringIBL / GASpringEAR / GASpringEAL / GASpringEBR / GASpringEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. cad/ga/InclinedGear.step GASlopeSpringIAR, GASlopeSpringIAL, GASlopeSpringIBR, GASlopeSpringIBL, GASlopeSpringEAR, GASlopeSpringEAL, GASlopeSpringEBR, GASlopeSpringEBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P094-06": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GARetainerIAR / GARetainerIAL / GARetainerIBR / GARetainerIBL / GARetainerEAR / GARetainerEAL / GARetainerEBR / GARetainerEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+    "note": "GARetainerIAR / GARetainerIAL / GARetainerIBR / GARetainerIBL / GARetainerEAR / GARetainerEAL / GARetainerEBR / GARetainerEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. cad/ga/InclinedGear.step GASlopeRetainerIAR, GASlopeRetainerIAL, GASlopeRetainerIBR, GASlopeRetainerIBL, GASlopeRetainerEAR, GASlopeRetainerEAL, GASlopeRetainerEBR, GASlopeRetainerEBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P094-07": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALock1IAR / GALock1IAL / GALock2IAR / GALock2IAL / GALock1IBR / GALock1IBL / GALock2IBR / GALock2IBL / GALock1EAR / GALock1EAL / GALock2EAR / GALock2EAL / GALock1EBR / GALock1EBL / GALock2EBR / GALock2EBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+    "note": "GALock1IAR / GALock1IAL / GALock2IAR / GALock2IAL / GALock1IBR / GALock1IBL / GALock2IBR / GALock2IBL / GALock1EAR / GALock1EAL / GALock2EAR / GALock2EAL / GALock1EBR / GALock1EBL / GALock2EBR / GALock2EBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. cad/ga/InclinedGear.step GASlopeLock1IAR, GASlopeLock1IAL, GASlopeLock2IAR, GASlopeLock2IAL, GASlopeLock1IBR, GASlopeLock1IBL, GASlopeLock2IBR, GASlopeLock2IBL, GASlopeLock1EAR, GASlopeLock1EAL, GASlopeLock2EAR, GASlopeLock2EAL, GASlopeLock1EBR, GASlopeLock1EBL, GASlopeLock2EBR, GASlopeLock2EBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P094-03": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAValveEAR / GAValveEAL / GAValveEBR / GAValveEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates."
+    "note": "GAValveEAR / GAValveEAL / GAValveEBR / GAValveEBL. GA 2.0 valve gear, image study. See cad/ga for sources and estimates. See cad/ga/cycle-check.json for exhaust lift and piston clearance in the trial cycle. cad/ga/InclinedGear.step GASlopeValveEAR, GASlopeValveEAL, GASlopeValveEBR, GASlopeValveEBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P090-49": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAGuideEAR / GAGuideEAL / GAGuideEBR / GAGuideEBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates."
+    "note": "GAGuideEAR / GAGuideEAL / GAGuideEBR / GAGuideEBL. GA 2.0 valve gear, image study. Catalog repair guide listed as first oversize. Confirm actual shaft fit and OD. See cad/ga for sources and estimates. cad/ga/PortHeads.step includes GAPortGuideEAR, GAPortGuideEAL, GAPortGuideEBR, GAPortGuideEBL. GA 2.0 through tube bores and replacement guides. Confirm repair sizes and lower head fastener positions. cad/ga/InclinedGear.step GASlopePortGuideEAR, GASlopePortGuideEAL, GASlopePortGuideEBR, GASlopePortGuideEBL. Valve set at the 12.5 degree trial angle. Confirm on an original GA head."
   },
   "P092-15": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GACam / GACamGear / GACamFast1 / GACamFast2 / GACamFast3 / GACamFast4 / GACamFast5. GA 2.0 static valve drive study. Parent cam assembly. Gear grade and lobe timing unverified. See cad/ga for sources and limitations."
+    "note": "GACam / GACamGear / GACamFast1 / GACamFast2 / GACamFast3 / GACamFast4 / GACamFast5. GA 2.0 static valve drive study. Parent cam assembly. Gear grade and lobe timing unverified. See cad/ga for sources and limitations. See cad/ga/CycleCam.step for GACycleCam and cad/ga/ValveCycle.FCStd for the 720 degree motion study at overlap. Timing derived from manual data, lift shape estimated."
   },
   "P083-08": {
     "state": "Study",
@@ -1602,77 +1602,77 @@
   "P092-30": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAPushIAR / GAPushIAL / GAPushEAR / GAPushEAL / GAPushIBR / GAPushIBL / GAPushEBR / GAPushEBL. GA 2.0 static valve drive study. Hollow pushrod shown in plate 113-05. Length based on a replacement. See cad/ga for sources and limitations."
+    "note": "GAPushIAR / GAPushIAL / GAPushEAR / GAPushEAL / GAPushIBR / GAPushIBL / GAPushEBR / GAPushEBL. GA 2.0 static valve drive study. Hollow pushrod shown in plate 113-05. Length based on a replacement. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathPushIAR, GAPathPushIAL, GAPathPushEAR, GAPathPushEAL, GAPathPushIBR, GAPathPushIBL, GAPathPushEBR, GAPathPushEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. cad/ga/InclinedTubes.step GASlopePushIAR, GASlopePushIAL, GASlopePushEAR, GASlopePushEAL, GASlopePushIBR, GASlopePushIBL, GASlopePushEBR, GASlopePushEBL. Tube, rod and seal directions to the provisional rocker cups. Straight extraction hits the gasket ledge."
   },
   "P092-43": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GATubeIAR / GATubeIAL / GATubeEAR / GATubeEAL / GATubeIBR / GATubeIBL / GATubeEBR / GATubeEBL. GA 2.0 static valve drive study. Tube geometry follows a 208 mm replacement. Verify revision. See cad/ga for sources and limitations."
+    "note": "GATubeIAR / GATubeIAL / GATubeEAR / GATubeEAL / GATubeIBR / GATubeIBL / GATubeEBR / GATubeEBL. GA 2.0 static valve drive study. Tube geometry follows a 208 mm replacement. Verify revision. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathTubeIAR, GAPathTubeIAL, GAPathTubeEAR, GAPathTubeEAL, GAPathTubeIBR, GAPathTubeIBL, GAPathTubeEBR, GAPathTubeEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. cad/ga/InclinedTubes.step GASlopeTubeIAR, GASlopeTubeIAL, GASlopeTubeEAR, GASlopeTubeEAL, GASlopeTubeIBR, GASlopeTubeIBL, GASlopeTubeEBR, GASlopeTubeEBL. Tube, rod and seal directions to the provisional rocker cups. Straight extraction hits the gasket ledge. See cad/ga/TubeAccess.FCStd and access-witness.json. All eight trial routes have obstructions with the current head and exhaust geometry. Repeat in cad/ga/ThermalFit.FCStd clears at rest. Contact during motion remains. See GA exhaust joints."
   },
   "P092-53": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASealInnerIAR / GASealInnerIAL / GASealInnerEAR / GASealInnerEAL / GASealInnerIBR / GASealInnerIBL / GASealInnerEBR / GASealInnerEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GASealInnerIAR / GASealInnerIAL / GASealInnerEAR / GASealInnerEAL / GASealInnerIBR / GASealInnerIBL / GASealInnerEBR / GASealInnerEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathSealInnerIAR, GAPathSealInnerIAL, GAPathSealInnerEAR, GAPathSealInnerEAL, GAPathSealInnerIBR, GAPathSealInnerIBL, GAPathSealInnerEBR, GAPathSealInnerEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. cad/ga/InclinedTubes.step GASlopeSealInnerIAR, GASlopeSealInnerIAL, GASlopeSealInnerEAR, GASlopeSealInnerEAL, GASlopeSealInnerIBR, GASlopeSealInnerIBL, GASlopeSealInnerEBR, GASlopeSealInnerEBL. Tube, rod and seal directions to the provisional rocker cups. Straight extraction hits the gasket ledge."
   },
   "P093-01": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASealOuterIAR / GASealOuterIAL / GASealOuterEAR / GASealOuterEAL / GASealOuterIBR / GASealOuterIBL / GASealOuterEBR / GASealOuterEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GASealOuterIAR / GASealOuterIAL / GASealOuterEAR / GASealOuterEAL / GASealOuterIBR / GASealOuterIBL / GASealOuterEBR / GASealOuterEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathSealOuterIAR, GAPathSealOuterIAL, GAPathSealOuterEAR, GAPathSealOuterEAL, GAPathSealOuterIBR, GAPathSealOuterIBL, GAPathSealOuterEBR, GAPathSealOuterEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. cad/ga/InclinedTubes.step GASlopeSealOuterIAR, GASlopeSealOuterIAL, GASlopeSealOuterEAR, GASlopeSealOuterEAL, GASlopeSealOuterIBR, GASlopeSealOuterIBL, GASlopeSealOuterEBR, GASlopeSealOuterEBL. Tube, rod and seal directions to the provisional rocker cups. Straight extraction hits the gasket ledge."
   },
   "P093-12": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GARockerShaftAR / GARockerShaftAL / GARockerShaftBR / GARockerShaftBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GARockerShaftAR / GARockerShaftAL / GARockerShaftBR / GARockerShaftBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/ShaftBench.step includes GABenchShaftAR, GABenchShaftAL, GABenchShaftBR, GABenchShaftBL. Photographic rocker shaft spacing trial. The stepped studs intersect the lower head fasteners. Separate bench study only."
   },
   "P093-13": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASpreadAR / GASpreadAL / GASpreadBR / GASpreadBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GASpreadAR / GASpreadAL / GASpreadBR / GASpreadBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/LinkGear.step GALinkSpreadAR, GALinkSpreadAL, GALinkSpreadBR, GALinkSpreadBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions."
   },
   "P093-19": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GASideWasherA1R / GASideWasherA1L / GASideWasherA2R / GASideWasherA2L / GASideWasherB1R / GASideWasherB1L / GASideWasherB2R / GASideWasherB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GASideWasherA1R / GASideWasherA1L / GASideWasherA2R / GASideWasherA2L / GASideWasherB1R / GASideWasherB1L / GASideWasherB2R / GASideWasherB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/LinkGear.step GALinkThrustIAR, GALinkThrustIAL, GALinkThrustEAR, GALinkThrustEAL, GALinkThrustIBR, GALinkThrustIBL, GALinkThrustEBR, GALinkThrustEBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions."
   },
   "P093-16": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GABearingBlockA1R / GABearingBlockA1L / GABearingBlockA2R / GABearingBlockA2L / GABearingBlockB1R / GABearingBlockB1L / GABearingBlockB2R / GABearingBlockB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GABearingBlockA1R / GABearingBlockA1L / GABearingBlockA2R / GABearingBlockA2L / GABearingBlockB1R / GABearingBlockB1L / GABearingBlockB2R / GABearingBlockB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/ShaftBench.step includes GABenchBlockA1R, GABenchBlockA1L, GABenchBlockA2R, GABenchBlockA2L, GABenchBlockB1R, GABenchBlockB1L, GABenchBlockB2R, GABenchBlockB2L. Photographic rocker shaft spacing trial. The stepped studs intersect the lower head fasteners. Separate bench study only. cad/ga/ClipSet.step GAClipBlockA1R, GAClipBlockA1L, GAClipBlockA2R, GAClipBlockA2L, GAClipBlockB1R, GAClipBlockB1L, GAClipBlockB2R, GAClipBlockB2L. Slotted supports for the pushrod tube spring. Groove dimensions estimated."
   },
   "P090-15": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GARockerStudA1R / GARockerStudA1L / GARockerStudA2R / GARockerStudA2L / GARockerStudB1R / GARockerStudB1L / GARockerStudB2R / GARockerStudB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GARockerStudA1R / GARockerStudA1L / GARockerStudA2R / GARockerStudA2L / GARockerStudB1R / GARockerStudB1L / GARockerStudB2R / GARockerStudB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/ShaftBench.step includes GABenchStudA1R, GABenchStudA1L, GABenchStudA2R, GABenchStudA2L, GABenchStudB1R, GABenchStudB1L, GABenchStudB2R, GABenchStudB2L. Photographic rocker shaft spacing trial. The stepped studs intersect the lower head fasteners. Separate bench study only."
   },
   "P090-18": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GARockerRingA1R / GARockerRingA1L / GARockerRingA2R / GARockerRingA2L / GARockerRingB1R / GARockerRingB1L / GARockerRingB2R / GARockerRingB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GARockerRingA1R / GARockerRingA1L / GARockerRingA2R / GARockerRingA2L / GARockerRingB1R / GARockerRingB1L / GARockerRingB2R / GARockerRingB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/ShaftBench.step includes GABenchRingA1R, GABenchRingA1L, GABenchRingA2R, GABenchRingA2L, GABenchRingB1R, GABenchRingB1L, GABenchRingB2R, GABenchRingB2L. Photographic rocker shaft spacing trial. The stepped studs intersect the lower head fasteners. Separate bench study only."
   },
   "P090-20": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GARockerNutA1R / GARockerNutA1L / GARockerNutA2R / GARockerNutA2L / GARockerNutB1R / GARockerNutB1L / GARockerNutB2R / GARockerNutB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GARockerNutA1R / GARockerNutA1L / GARockerNutA2R / GARockerNutA2L / GARockerNutB1R / GARockerNutB1L / GARockerNutB2R / GARockerNutB2L. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/ShaftBench.step includes GABenchNutA1R, GABenchNutA1L, GABenchNutA2R, GABenchNutA2L, GABenchNutB1R, GABenchNutB1L, GABenchNutB2R, GABenchNutB2L. Photographic rocker shaft spacing trial. The stepped studs intersect the lower head fasteners. Separate bench study only."
   },
   "P093-22": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GALeverIAR / GALeverIAL / GALeverIBR / GALeverIBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverIAR, GAPathLeverIAL, GAPathLeverIBR, GAPathLeverIBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial inlet rocker contacts the cover before peak lift. See cad/ga/CupArms.step for GAFormLeverIAR, GAFormLeverIAL, GAFormLeverIBR, GAFormLeverIBL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/LinkGear.step GALinkArmIAR, GALinkArmIAL, GALinkArmIBR, GALinkArmIBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions. cad/ga/RailArms.step GARailArmIAR, GARailArmIAL, GARailArmIBR, GARailArmIBL. Barrel socket rocker trial. The cover clearance is sensitive to the shaft height. Confirm before use."
   },
   "P093-38": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GAAdjustIAR / GAAdjustIAL / GAAdjustEAR / GAAdjustEAL / GAAdjustIBR / GAAdjustIBL / GAAdjustEBR / GAAdjustEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GAAdjustIAR / GAAdjustIAL / GAAdjustEAR / GAAdjustEAL / GAAdjustIBR / GAAdjustIBL / GAAdjustEBR / GAAdjustEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/LinkGear.step GALinkScrewIAR, GALinkScrewIAL, GALinkScrewEAR, GALinkScrewEAL, GALinkScrewIBR, GALinkScrewIBL, GALinkScrewEBR, GALinkScrewEBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions."
   },
   "P093-47": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALocknutIAR / GALocknutIAL / GALocknutEAR / GALocknutEAL / GALocknutIBR / GALocknutIBL / GALocknutEBR / GALocknutEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GALocknutIAR / GALocknutIAL / GALocknutEAR / GALocknutEAL / GALocknutIBR / GALocknutIBL / GALocknutEBR / GALocknutEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. cad/ga/LinkGear.step GALinkNutIAR, GALinkNutIAL, GALinkNutEAR, GALinkNutEAL, GALinkNutIBR, GALinkNutIBL, GALinkNutEBR, GALinkNutEBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions."
   },
   "P093-29": {
     "state": "Study",
     "path": "cad/ga/GA20.step",
-    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations."
+    "note": "GALeverEAR / GALeverEAL / GALeverEBR / GALeverEBL. GA 2.0 static valve drive study. Fit and applicability need physical verification. See cad/ga for sources and limitations. See cad/ga/BankRods.step for GAPathLeverEAR, GAPathLeverEAL, GAPathLeverEBR, GAPathLeverEBL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts. See cad/ga/ValveCycle.FCStd and cad/ga/cycle-cover.json. Trial exhaust rocker contacts the cover before peak lift. See cad/ga/CupArms.step for GAFormLeverEAR, GAFormLeverEAL, GAFormLeverEBR, GAFormLeverEBL. BoxFit.FCStd is an alternate rocker-box assembly. Verify fit on original parts. cad/ga/LinkGear.step GALinkArmEAR, GALinkArmEAL, GALinkArmEBR, GALinkArmEBL. Inclined GA trial. Cup contact with the gasket and cover during lift. Verify the shaft and socket positions. cad/ga/RailArms.step GARailArmEAR, GARailArmEAL, GARailArmEBR, GARailArmEBL. Barrel socket rocker trial. The cover clearance is sensitive to the shaft height. Confirm before use."
   },
   "P096-05": {
     "state": "Study",
@@ -1927,7 +1927,7 @@
   "P104-47": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GAAirInlet / GAAirOutlet. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed."
+    "note": "GAAirInlet / GAAirOutlet. GA trial only. The catalog range names EC. GA number and EC fit unconfirmed. See cad/ga/HeaterFlow.step for FlowReturn, FlowHousing. Revised heater path in FlowDrive.FCStd. Verify on car."
   },
   "P105-05": {
     "state": "Study",
@@ -2007,32 +2007,32 @@
   "P111-47": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GAStatWheel. GA air cooling study. Geometry and installation unverified."
+    "note": "GAStatWheel. GA air cooling study. Geometry and installation unverified. See cad/ga/BoxCable.step for GAFormStatWheel. Pulley location is provisional. Confirm on an original GA case."
   },
   "P111-48": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GAStatBolt. GA air cooling study. Geometry and installation unverified."
+    "note": "GAStatBolt. GA air cooling study. Geometry and installation unverified. See cad/ga/BoxCable.step for GAFormStatBolt. Pulley location is provisional. Confirm on an original GA case."
   },
   "P111-50": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GAStatSeal. GA air cooling study. Geometry and installation unverified."
+    "note": "GAStatSeal. GA air cooling study. Geometry and installation unverified. See cad/ga/BoxCable.step for GAFormStatSeal. Pulley location is provisional. Confirm on an original GA case."
   },
   "P111-42": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GAStatWire. GA air cooling study. Geometry and installation unverified."
+    "note": "GAStatWire. GA air cooling study. Geometry and installation unverified. See cad/ga/BoxCable.step for GAFormStatWire. Pulley location is provisional. Confirm on an original GA case."
   },
   "P107-06": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GATinR. GA air cooling study. Geometry and installation unverified."
+    "note": "GATinR. GA air cooling study. Geometry and installation unverified. See cad/ga/PlugSeats.step for GASeatTinR. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankCooling.step for GAPathTinR. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P107-28": {
     "state": "Study",
     "path": "cad/ga/Cooling.step",
-    "note": "GATinL. Early GA through GA0 016 000. Pressing and plug centers unverified."
+    "note": "GATinL. Early GA through GA0 016 000. Pressing and plug centers unverified. See cad/ga/PlugSeats.step for GASeatTinL. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankCooling.step for GAPathTinL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P132-19": {
     "state": "Study",
@@ -3042,12 +3042,12 @@
   "P154-37": {
     "state": "Study",
     "path": "cad/ga/EngineServices.step",
-    "note": "PumpBuffer1, PumpBuffer2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+    "note": "PumpBuffer1, PumpBuffer2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation. cad/ga/PumpHardware.step includes StrapBuffer1, StrapBuffer2. Image reference CAD. Stud length revised for the washer and lock. Verify lower projection."
   },
   "P154-38": {
     "state": "Study",
     "path": "cad/ga/EngineServices.step",
-    "note": "PumpNut1, PumpNut2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation."
+    "note": "PumpNut1, PumpNut2. Image reference CAD. GA three-port pump installation study. Verify port order, mount centres and orientation. cad/ga/PumpHardware.step includes StrapNut1, StrapNut2. Image reference CAD. Lower nut position revised for lock and washer stack."
   },
   "P154-58": {
     "state": "Study",
@@ -3107,47 +3107,47 @@
   "P167-20": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger."
+    "note": "HXPipeAL, HXEarAL, HXPipeBL, HXEarBL, HXUpperL, HXLowerL, HXEndL, HXFrontL, HXRearL. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAL, HungHXPipeBL, HungHXRearL. Image reference CAD. Revised GA flange registration. Check X position and hook clearance. See cad/ga/HeaterFlow.step for FlowPlateL. Revised heater path in FlowDrive.FCStd. Verify on car. See cad/ga/BankExhaust.step for GAOffsetHXPipeAL, GAOffsetHXPipeBL, GAOffsetHXUpperL. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. See cad/ga/TubeAccess.FCStd. Left exchanger flange and elbow conflicts remain with the revised GA head. GAThermPipeAL / GAThermEarAL / GAThermPipeBL / GAThermEarBL. See cad/ga/PortJoints.step. GA oval joint study. Copper land support remains incomplete. See thermal-seats.json. GAThermUpperL / GAThermLowerL. See cad/ga/HeatShell.step. Revised pressed jacket and elbow study. Bail release interference remains."
   },
   "P168-08": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "HXSealAL, HXSealBL, HXSealAR, HXSealBR. Image reference CAD. Sealing rings fitted to the CAD head counterbores. Verify production dimensions."
+    "note": "HXSealAL, HXSealBL, HXSealAR, HXSealBR. Image reference CAD. Sealing rings fitted to the CAD head counterbores. Verify production dimensions. GAThermSealAR / GAThermSealBR / GAThermSealAL / GAThermSealBL. See cad/ga/PortJoints.step. GA oval joint study. Copper land support remains incomplete. See thermal-seats.json. GAPortCutSealAR. See cad/ga/PortSection.step. Right front inspection section only."
   },
   "P162-47": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "HXGasketL, HXGasketR. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+    "note": "HXGasketL, HXGasketR. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/HungExhaust.step includes HungHXGasketL, HungHXGasketR. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P167-43": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "HXElbowL, HXElbowR. Image reference CAD. Trial outlet covers to control boxes. Check elbow position and flange fit."
+    "note": "HXElbowL, HXElbowR. Image reference CAD. Trial outlet covers to control boxes. Check elbow position and flange fit. GAThermElbowL / GAThermElbowR. See cad/ga/HeatShell.step. Revised pressed jacket and elbow study. Bail release interference remains."
   },
   "P167-30": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger."
+    "note": "HXPipeAR, HXEarAR, HXPipeBR, HXEarBR, HXUpperR, HXLowerR, HXEndR, HXFrontR, HXRearR. Image reference CAD. GA twin pipes and split jacket. Verify against an original exchanger. cad/ga/HungExhaust.step includes HungHXPipeAR, HungHXPipeBR, HungHXRearR. Image reference CAD. Revised GA flange registration. Check X position and hook clearance. See cad/ga/HeaterFlow.step for FlowPlateR. Revised heater path in FlowDrive.FCStd. Verify on car. See cad/ga/BankExhaust.step for GAOffsetHXPipeAR, GAOffsetHXPipeBR, GAOffsetHXUpperR. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine. See cad/ga/TubeAccess.FCStd. Right exchanger flanges interfere with the revised GA head. GAThermPipeAR / GAThermEarAR / GAThermPipeBR / GAThermEarBR. See cad/ga/PortJoints.step. GA oval joint study. Copper land support remains incomplete. See thermal-seats.json. GAThermUpperR / GAThermLowerR. See cad/ga/HeatShell.step. Revised pressed jacket and elbow study. Bail release interference remains. GAPortCutPipeAR / GAPortCutEarAR. See cad/ga/PortSection.step. Right front inspection section only."
   },
   "P161-29": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "SilencerFlangeL, SilencerPortL1, SilencerPortL2, SilencerFlangeR, SilencerPortR1, SilencerPortR2, SilencerCan, SilencerLip, SilencerBend. Image reference CAD. GA transverse exterior and inlet tubes. No internal baffles or hanger."
+    "note": "SilencerFlangeL, SilencerPortL1, SilencerPortL2, SilencerFlangeR, SilencerPortR1, SilencerPortR2, SilencerCan, SilencerLip, SilencerBend. Image reference CAD. GA transverse exterior and inlet tubes. No internal baffles or hanger. cad/ga/HungExhaust.step includes HungSilencerFlangeL, HungSilencerPortL1, HungSilencerPortL2, HungSilencerFlangeR, HungSilencerPortR1, HungSilencerPortR2. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P161-42": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "JointStudL1, JointStudL2, JointStudL3, JointStudR1, JointStudR2, JointStudR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated."
+    "note": "JointStudL1, JointStudL2, JointStudL3, JointStudR1, JointStudR2, JointStudR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/HungExhaust.step includes HungJointStudL1, HungJointStudL2, HungJointStudL3, HungJointStudR1, HungJointStudR2, HungJointStudR3. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P161-13": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "JointWasherL1, JointWasherL2, JointWasherL3, JointWasherR1, JointWasherR2, JointWasherR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/RearConnections.step includes BraceWasherL3, BraceWasherR1. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
+    "note": "JointWasherL1, JointWasherL2, JointWasherL3, JointWasherR1, JointWasherR2, JointWasherR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/RearConnections.step includes BraceWasherL3, BraceWasherR1. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive. cad/ga/HungExhaust.step includes HungRingL, HungRingR, HungJointWasherL1, HungJointWasherL2, HungJointWasherL3, HungJointWasherR1, HungJointWasherR2, HungJointWasherR3. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P161-15": {
     "state": "Study",
     "path": "cad/ga/GAExhaust.step",
-    "note": "JointNutL1, JointNutL2, JointNutL3, JointNutR1, JointNutR2, JointNutR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/RearConnections.step includes BraceNutL3, BraceNutR1. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
+    "note": "JointNutL1, JointNutL2, JointNutL3, JointNutR1, JointNutR2, JointNutR3. Image reference CAD. GA three-bolt joints. Pattern and hardware placement estimated. cad/ga/RearConnections.step includes BraceNutL3, BraceNutR1. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive. cad/ga/HungExhaust.step includes HungLockL, HungLockR, HungJointNutL1, HungJointNutL2, HungJointNutL3, HungJointNutR1, HungJointNutR2, HungJointNutR3. Image reference CAD. Revised GA flange registration. Check X position and hook clearance."
   },
   "P161-41": {
     "state": "Study",
@@ -3186,8 +3186,8 @@
   },
   "P161-08": {
     "state": "Study",
-    "path": "cad/ga/RearConnections.step",
-    "note": "BraceTrial. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
+    "path": "cad/ga/HungExhaust.step",
+    "note": "HungBrace. Image reference CAD. Bracket B. Inside span 488.95 mm at M8 studs. Verify upper pitch, rib and axial station. Prior comparison in cad/ga/RearConnections.step includes BraceTrial. Image reference CAD. Comparison only. The bracket conflicts with ForkCover and is excluded from ConnectedDrive."
   },
   "P152-37": {
     "state": "Study",
@@ -3202,7 +3202,7 @@
   "P153-19": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "RoutePressure. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints."
+    "note": "RoutePressure. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. See cad/ga/FuelLoop.step for GasPressure. Revised pose in InductionDrive.FCStd. Check on car."
   },
   "P153-46": {
     "state": "Study",
@@ -3217,12 +3217,12 @@
   "P153-31": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "RouteRail. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 210 mm."
+    "note": "RouteRail. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 210 mm. See cad/ga/FuelLoop.step for GasDelivery. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/BankFuel.step for GAPathGasDelivery. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P153-43": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "RouteRegulator. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 820 mm."
+    "note": "RouteRegulator. Image reference CAD. PET routing study. Verify shelf holes, hose paths, connections and engine endpoints. PET cut length 820 mm. See cad/ga/FuelLoop.step for GasReturn. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/PlugSeats.step for GASeatReturn. Inclined plug comparison in PlugReview.FCStd. Verify on car."
   },
   "P169-56": {
     "state": "Study",
@@ -3252,11 +3252,426 @@
   "P168-54": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "AuxPipeL. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry."
+    "note": "AuxPipeL. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. See cad/ga/HeaterFlow.step for FlowPipeL. Revised heater path in FlowDrive.FCStd. Verify on car. See cad/ga/BankCooling.step for GAPathPipeL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
   },
   "P168-63": {
     "state": "Study",
     "path": "cad/ga/RearConnections.step",
-    "note": "AuxPipeR, AuxCap. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. Cap grouped with the pipe pending identification."
+    "note": "AuxPipeR, AuxCap. Image reference CAD. Single outlet GA blower study. Verify motor, duct and shelf geometry. Cap grouped with the pipe pending identification. See cad/ga/HeaterFlow.step for FlowPipeR. Revised heater path in FlowDrive.FCStd. Verify on car."
+  },
+  "P184-24": {
+    "state": "Study",
+    "path": "cad/ga/HungExhaust.step",
+    "note": "HungPostL, HungPostR. Image reference CAD. PET 302-05 item 11, M8 x 16. Provisional 12 mm engagement and 130 mm pitch."
+  },
+  "P153-53": {
+    "state": "Study",
+    "path": "cad/ga/PumpHardware.step",
+    "note": "ClipDBand, ClipDScrew, ClipDPlate, ClipRBand, ClipRScrew, ClipRPlate, ClipRailBand, ClipRailScrew, ClipRailPlate, ClipRegBand, ClipRegScrew, ClipRegPlate. Image reference CAD. Four S12/9 clips with slotted screws and plates. Fitting locations provisional. See cad/ga/FuelLoop.step for GasBand, GasPlate, GasScrew. Revised pose in InductionDrive.FCStd. Check on car."
+  },
+  "P154-33": {
+    "state": "Study",
+    "path": "cad/ga/PumpHardware.step",
+    "note": "StrapScrew1, StrapScrew2. Image reference CAD. M5 x 35, one per model strap. PET lists one screw, verify the two-strap installation."
+  },
+  "P154-35": {
+    "state": "Study",
+    "path": "cad/ga/PumpHardware.step",
+    "note": "StrapSquare1, StrapSquare2. Image reference CAD. M5 square nut per strap. PET lists one nut, verify the count on the car."
+  },
+  "P154-42": {
+    "state": "Study",
+    "path": "cad/ga/PumpHardware.step",
+    "note": "StrapLock1, StrapLock2. Image reference CAD. B6 split rings on lower pump hangers. Thickness estimated."
+  },
+  "P154-48": {
+    "state": "Study",
+    "path": "cad/ga/PumpHardware.step",
+    "note": "StrapWasher1, StrapWasher2. Image reference CAD. 6.4 mm bore on lower pump hangers. Check OD and thickness."
+  },
+  "P358-52": {
+    "state": "Study",
+    "path": "cad/ga/DashSeal.step",
+    "note": "DashStrip. Windshield to dash strip following U04. Crown, jaws and end cuts are photo estimates. No compression data."
+  },
+  "P122-62": {
+    "state": "Study",
+    "path": "cad/ga/FuelRails.step",
+    "note": "DJetRailL. Left distributor with test port, two injector branches and raised end. Bench study only. Pitch, bend and bore dimensions provisional. See cad/ga/FuelLoop.step for GasRailL. Revised pose in InductionDrive.FCStd. Check on car."
+  },
+  "P123-01": {
+    "state": "Study",
+    "path": "cad/ga/FuelRails.step",
+    "note": "DJetPlug and DJetSeal. M4 x 8 test port plug and separate sealing ring. Thread envelope only. Ring dimensions unverified."
+  },
+  "P123-05": {
+    "state": "Study",
+    "path": "cad/ga/FuelRails.step",
+    "note": "DJetRailR. Right two-branch distributor without a pressure port. Bench study only. Pitch, bend and bore dimensions provisional. See cad/ga/FuelLoop.step for GasRailR. Revised pose in InductionDrive.FCStd. Check on car."
+  },
+  "P123-16": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "JetCanLF, JetSocketLF, JetInletLF, JetPin1LF, JetPin2LF, JetCanLA, JetSocketLA, JetInletLA, JetPin1LA, JetPin2LA, JetCanRF, JetSocketRF, JetInletRF, JetPin1RF, JetPin2RF, JetCanRA, JetSocketRA, JetInletRA, JetPin1RA, JetPin2RA. Four GA green-top injectors. External case, connector, terminals and inlet share the injector number. No metering internals."
+  },
+  "P122-35": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "JetSeatLF, JetSeatLA, JetSeatRF, JetSeatRA. Inner seat, nominal 8.5 x 13.6 x 5.1 mm from a replacement listing. Compression unknown."
+  },
+  "P122-44": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "JetCushionLF, JetCushionLA, JetCushionRF, JetCushionRA. Outer cushion, 32 x 8 mm envelope from VW Classic Parts. ID and section estimated."
+  },
+  "P121-42": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "DRegCup, DRegCap, DRegTail, DRegInlet, DRegAdjust, DRegLock. Pressure regulator, external pressing, ports and adjuster. Proportioned from a DS 11194 replacement. No pressure calibration."
+  },
+  "P122-60": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "DRegInsulator. Insulator under the regulator. Profile and thickness need a sample."
+  },
+  "P122-58": {
+    "state": "Study",
+    "path": "cad/ga/Injection.step",
+    "note": "DRegNut. Axial stem retaining nut. Thread and wrench size are estimates."
+  },
+  "P169-14": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideDuctL. Left lower air guide. Bench study. BranchFit.FCStd records the earlier conflicts. See cad/ga/HeaterFlow.step for FlowBranchL. Revised heater path in FlowDrive.FCStd. Verify on car. See cad/ga/BankCooling.step for GAPathBranchL. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
+  },
+  "P168-36": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideLidL. Numbered left inspection lid through GA 012220. Mirrored estimate from the opposite VW cover. Check engine number. See cad/ga/HeaterFlow.step for FlowLidL. Revised heater path in FlowDrive.FCStd. Verify on car."
+  },
+  "P168-49": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideSealL. Left inspection gasket. Flange holes and section estimated. See cad/ga/HeaterFlow.step for FlowSealL. Revised heater path in FlowDrive.FCStd. Verify on car."
+  },
+  "P168-52": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideScrew1L, GuideScrew2L, GuideScrew1R, GuideScrew2R. Four AM6 x 12 oval screws. Smooth shanks and estimated countersinks. See cad/ga/HeaterFlow.step for FlowScrew1L, FlowScrew2L, FlowScrew1R, FlowScrew2R. Revised heater path in FlowDrive.FCStd. Verify on car."
+  },
+  "P169-15": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideDuctR. Right lower air guide. Bench study. BranchFit.FCStd records the earlier conflicts. See cad/ga/HeaterFlow.step for FlowBranchR. Revised heater path in FlowDrive.FCStd. Verify on car."
+  },
+  "P168-26": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideLidR. Numbered right inspection lid through GA 012220. VW 87 x 43 x 15 mm envelope. Porsche orientation per PET. See cad/ga/HeaterFlow.step for FlowLidR. Revised heater path in FlowDrive.FCStd. Verify on car."
+  },
+  "P168-46": {
+    "state": "Study",
+    "path": "cad/ga/HeatGuides.step",
+    "note": "GuideSealR. Right inspection gasket. Flange holes and section estimated. See cad/ga/HeaterFlow.step for FlowSealR. Revised heater path in FlowDrive.FCStd. Verify on car."
+  },
+  "P122-29": {
+    "state": "Study",
+    "path": "cad/ga/Induction.step",
+    "note": "InRunnerL, InRunnerR. GA paired runners. Nominal 39.7 mm OD and trial 36 mm bore. Check the port pitch, bend and injector angles."
+  },
+  "P121-08": {
+    "state": "Study",
+    "path": "cad/ga/Induction.step",
+    "note": "InFlangeL, InFlangeR. Three-stud gasket on the existing GA head. Outline and 5 mm section provisional."
+  },
+  "P122-31": {
+    "state": "Study",
+    "path": "cad/ga/Induction.step",
+    "note": "InBootAL, InBootFL, InBootFR, InBootAR. Four inlet sleeves. Trial 39.84 mm ID. Engagement and clamp locations need measurement."
+  },
+  "P122-46": {
+    "state": "Study",
+    "path": "cad/ga/Induction.step",
+    "note": "InPlateAL, InPlateFL, InPlateFR, InPlateAR. Four injector retainers. Ear offset and curled flange estimated."
+  },
+  "P122-49": {
+    "state": "Study",
+    "path": "cad/ga/Induction.step",
+    "note": "InLockAL, InLockFL, InLockFR, InLockAR. B6 spring washers. Split section simplified."
+  },
+  "P122-51": {
+    "state": "Study",
+    "path": "cad/ga/Induction.step",
+    "note": "InNutAL, InNutFL, InNutFR, InNutAR. M6 injector nuts. Smooth bore, threads omitted."
+  },
+  "P126-19": {
+    "state": "Study",
+    "path": "cad/ga/Induction.step",
+    "note": "InPlenum. GA 006766 to 016000 air distributor. Hollow shell with four outlets. The original regulator hose crossed this part. Verify engine number. See cad/ga/AirControls.step for AuxGADistributor. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/VacuumLines.step for VacPlenum. Alternate late 1974 vacuum routing. Verify hose stock and port locations. See cad/ga/BreatherIntake.step for GABreatheBox. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine. See cad/ga/BankIntake.step for GAOffsetBox. BankFit.FCStd uses a provisional 50 mm stagger and 124.5 mm pitch. Confirm on a GA engine."
+  },
+  "P122-12": {
+    "state": "Study",
+    "path": "cad/ga/Throttle.step",
+    "note": "TBSeal. Trial base gasket. Confirm outline and thickness on a GA part."
+  },
+  "P126-38": {
+    "state": "Study",
+    "path": "cad/ga/Throttle.step",
+    "note": "TBHousing, TBScrewL, TBScrewR, TBDisc, TBSpindle, TBLever, TBCoil. GA 006766 to 016000 throttle assembly. Nominal 45 mm butterfly. Components share the assembly number. Verify casting and engine number. See cad/ga/VacuumLines.step for VacNeck. Alternate late 1974 vacuum routing. Verify hose stock and port locations."
+  },
+  "P124-16": {
+    "state": "Study",
+    "path": "cad/ga/Throttle.step",
+    "note": "TBSwitch. GA throttle switch. External outline and socket only."
+  },
+  "P124-50": {
+    "state": "Study",
+    "path": "cad/ga/FuelLoop.step",
+    "note": "GasElbowLF, GasElbowLA, GasElbowRF, GasElbowRA, GasBridge, GasToReg. 7 x 2.5 fuel hose. Four 76.2 mm injector elbows, 863.6 mm crossover, estimated regulator connection and separate cold-start feed. See cad/ga/AirControls.step for GasStart. Revised pose in InductionDrive.FCStd. Check on car. See cad/ga/BankFuel.step for GAPathGasBridge, GAPathGasToReg, GAPathGasStart. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
+  },
+  "P115-44": {
+    "state": "Study",
+    "path": "cad/ga/AirBox.step",
+    "note": "BoxCover, BoxPan, BoxBand1, BoxBand2, BoxClipFI, BoxClipFO, BoxClipAI, BoxClipAO. GA housing through GA 016000. Stamped cover profile from photos. Lower tray, clips, bands and inlet estimated. Trial 10 degree rotation."
+  },
+  "P115-60": {
+    "state": "Study",
+    "path": "cad/ga/AirBox.step",
+    "note": "BoxSeal, BoxPaper. C 2290 replacement envelope 216 x 215 x 46 mm. Pleat count and frame section estimated."
+  },
+  "P116-43": {
+    "state": "Study",
+    "path": "cad/ga/AirBox.step",
+    "note": "BoxBoot. 40 mm throttle coupling. Shoulder and diameters provisional."
+  },
+  "P124-23": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGAValve, AuxGAPlug. External cold start valve, estimated flange, plug and nozzle. No metering internals."
+  },
+  "P123-48": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGACup, AuxGAUpper, AuxGASlide, AuxGABend. Auxiliary regulator from D-Jet sectional drawing. No thermal or electrical calibration. See cad/ga/BreatherIntake.step for GABreatheCup, GABreatheUpper, GABreatheSlide, GABreatheBend. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P124-54": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGAAirIn, AuxGAAirOut. Late 1974 trial. 12 x 3.3 hoses at 254 and 304.8 mm including engagement. See cad/ga/BreatherIntake.step for GABreatheFeed, GABreatheBypass. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P121-30": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGAPin. Lever trunnion. Check bore and attachment."
+  },
+  "P281-39": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGAStand, AuxGAWire, AuxGAStop. GA throttle end only. The trial support has no confirmed part number and is indexed here for context. Pedal run, sheath and adjustment travel outstanding."
+  },
+  "P121-17": {
+    "state": "Study",
+    "path": "cad/ga/AirControls.step",
+    "note": "AuxGASpring, AuxGAHookF, AuxGAHookA. 102 mm catalog spring. Wire section, hook form, pitch, eye spacing and load unverified."
+  },
+  "P394-60": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistBody, DistShaft, DistPlate, DistCam, DistRotor, DistStrip. GA 039 905 205 A. Housing, dog, shaft and rotor share the parent reference. Stem intersects the current RH tin. Verify drive axis and timing."
+  },
+  "P395-49": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistSeal. Trial sealing ring and groove. Verify cross section."
+  },
+  "P395-47": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistClamp. Split clamp with adjustment slot. Verify pivot location and angle."
+  },
+  "P396-34": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistTrigger, DistContact1, DistContact2, DistContact3. D-Jet sender outline and three contacts. Verify connector and cam clearance."
+  },
+  "P396-13": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistCell. Advance and retard ports on the dual unit. Check clocking and linkage. See cad/ga/VacuumLines.step for VacLine11. Alternate late 1974 vacuum routing. Verify hose stock and port locations."
+  },
+  "P396-19": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistCondenser. Trial condenser can and insulator. Verify the mounting tab and wire."
+  },
+  "P395-12": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistTower1, DistTower4, DistTower3, DistTower2, DistTower0, DistCap, DistBrush. Five towers on an estimated 65 mm cap. Check socket depth and rotor gap."
+  },
+  "P396-38": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "DistClipF, DistClipA. Formed cap clips. Check front clip against the fuel return."
+  },
+  "P394-05": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "SparkCan, SparkHead, SparkHT, SparkStud1, SparkNut1, SparkTab1, SparkStud15, SparkNut15, SparkTab15. GA 12 V coil study. Trial 55 mm can. Verify production range and bracket."
+  },
+  "P394-17": {
+    "state": "Study",
+    "path": "cad/ga/Ignition.step",
+    "note": "SparkBand. Split steel coil strap. Verify ear spacing and mounting face."
+  },
+  "P397-09": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTCap1, HTCap4, HTCap3, HTCap2, HTCap0. Distributor boot set. PET number blank. Verify the lip and cable grip."
+  },
+  "P397-02": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTPin1, HTPin4, HTPin3, HTPin2, HTPin0, HTEnd0. Six trial cable terminals. Confirm suppression type and crimp."
+  },
+  "P397-15": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTPlug1, HTPlug3. 62 mm connectors at cylinders 1 and 3. Verify plug axes and insertion. See cad/ga/SparkPlugs.step for FireEnd1, FireEnd3. Inclined plug comparison in PlugReview.FCStd. Verify on car."
+  },
+  "P397-12": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTSeal1, HTSeal4, HTSeal3, HTSeal2. Water caps at the cooling tin holes. Seat profiles await measurement. See cad/ga/SparkPlugs.step for FireSeal1, FireSeal2, FireSeal3, FireSeal4. Inclined plug comparison in PlugReview.FCStd. Verify on car."
+  },
+  "P396-59": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTCable1, HTCable4, HTCable3, HTCable2, HTCable0. Five leads in trial 7 mm stock. Do not use routed lengths to cut cable. See cad/ga/SparkPlugs.step for FireWire1, FireWire2, FireWire3, FireWire4. Inclined plug comparison in PlugReview.FCStd. Verify on car. See cad/ga/BankLeads.step for GAPathWire1, GAPathWire2, GAPathWire3, GAPathWire4. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
+  },
+  "P397-19": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTPlug4, HTPlug2. Unnumbered connector option shown at 2 and 4. Confirm length and application. See cad/ga/SparkPlugs.step for FireEnd2, FireEnd4. Inclined plug comparison in PlugReview.FCStd. Verify on car."
+  },
+  "P397-06": {
+    "state": "Study",
+    "path": "cad/ga/PlugLeads.step",
+    "note": "HTBoot0. Coil boot. Trial section on the high tension tower."
+  },
+  "P387-24": {
+    "state": "Study",
+    "path": "cad/ga/VacuumUnits.step",
+    "note": "MapBody, MapSocket, MapPin1, MapPin2, MapPin3, MapPin4, MapBobbin, MapWinding1, MapWinding2, MapCore, MapCell1, MapCell2, MapCover, MapPlate, MapDiaphragm, MapStop, MapRivet1, MapRivet2, MapRivet3, MapRivet4. Bosch 043 sensor. Internal assembly based on published cutaway. Mount location provisional."
+  },
+  "P127-08": {
+    "state": "Study",
+    "path": "cad/ga/VacuumUnits.step",
+    "note": "OverInlet, OverEnd, OverSeat, OverGuide, OverMembrane, OverPerch, OverSpring, OverWasher, OverCan, OverStem, OverLock. Three-port GA overrun valve. Spring, adjuster, diaphragm and poppet are illustrative. See cad/ga/VacuumLines.step for VacLine13, VacLine14, VacLine15. Alternate late 1974 vacuum routing. Verify hose stock and port locations."
+  },
+  "P127-21": {
+    "state": "Study",
+    "path": "cad/ga/VacuumLines.step",
+    "note": "VacLine10. 3.5 mm advance vent. Open end follows the late 1974 chart. See cad/ga/BreatherIntake.step for GABreatheVent. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P117-04": {
+    "state": "Study",
+    "path": "cad/ga/VacuumLines.step",
+    "note": "VacLine12. 7 x 2.5 mm hose stock reference for the 24 inch sensor line. Verify stock and application. See cad/ga/BankFuel.step for GAPathSignal. BankService.FCStd fits the revised cylinder banks. Verify against original GA parts."
+  },
+  "P396-56": {
+    "state": "Study",
+    "path": "cad/ga/SparkPlugs.step",
+    "note": "FireShell1, FireWasher1, FireInsulator1, FireCenter1, FireGround1, FireTerminal1, FireShell2, FireWasher2, FireInsulator2, FireCenter2, FireGround2, FireTerminal2, FireShell3, FireWasher3, FireInsulator3, FireCenter3, FireGround3, FireTerminal3, FireShell4, FireWasher4, FireInsulator4, FireCenter4, FireGround4, FireTerminal4. Four GA plug sections. M14 x 1.25 nominal, 19 mm reach, 20.8 hex. Verify plug type, terminal, bore axes and installed gap."
+  },
+  "P099-41": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentCork. 105 x 62 x 3 mm cork. Both halves contact the ring. Verify compressed section and inside cutout. See cad/ga/BreatherPad.step for GAPadCork. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-26": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentBox, VentBaffle. GA to 016000 breather box. Intake overlap in FillerFit. Baffle is illustrative. See cad/ga/BreatherPad.step for GAPadBox, GAPadBaffle. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-44": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentBail. Retaining wire. Verify pivot holes, bends and preload. See cad/ga/BreatherPad.step for GAPadBail. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-13": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentNeck. Upper oil inlet 021 115 317 A. Replacement envelope only. Intersects throttle and plenum in FillerFit. See cad/ga/BreatherPad.step for GAPadNeck. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-04": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentRing. Inlet sealing ring. Verify section and groove. See cad/ga/BreatherPad.step for GAPadRing. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-15": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentWasher. M6 lug washer. Check OD and gauge. See cad/ga/BreatherPad.step for GAPadWasher. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-17": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentLock. Split spring washer B6. Flattened trial. See cad/ga/BreatherPad.step for GAPadLock. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-19": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentNut. M6 securing nut. Smooth bore. See cad/ga/BreatherPad.step for GAPadNut. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-05": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentCap, VentSeat. Cap and sealing insert on the replacement filler study. Verify ribs, retention and liner. Intersects throttle and plenum in FillerFit. See cad/ga/BreatherPad.step for GAPadCap, GAPadSeat. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-47": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentPCV, VentPoppet, VentSpring. PCV shell, plunger and spring share the valve reference. Uncalibrated. Intake overlap in FillerFit. See cad/ga/BreatherPad.step for GAPadPCV, GAPadPoppet, GAPadSpring. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-35": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentGasket. Sealing ring at the PCV shoulder. Verify installed stack. See cad/ga/BreatherPad.step for GAPadGasket. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-52": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentRetainer. Knurled PCV collar. Thread omitted. See cad/ga/BreatherPad.step for GAPadRetainer. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P099-63": {
+    "state": "Study",
+    "path": "cad/ga/OilFiller.step",
+    "note": "VentHose. 10 inch PCV run, schematic intake end. Verify both port locations. Intake conflict in FillerFit. See cad/ga/BreatherIntake.step for GABreathePCV. Fan-end trial in BreatherFit.FCStd. Verify on a GA engine."
+  },
+  "P149-62": {
+    "state": "Study",
+    "path": "cad/ga/VaporControl.step",
+    "note": "VaporDrum, VaporBase, VaporLid, VaporPadIn, VaporPadOut, VaporBed. Replacement canister section. Verify original 1974 canister, bracket and port orientation."
+  },
+  "P117-08": {
+    "state": "Study",
+    "path": "cad/ga/VaporControl.step",
+    "note": "VaporLine1, VaporLine2, VaporLine4, VaporLine5, VaporLine6. 12 x 3.3 mm stock reference. Late 1974 vacuum diagram runs 1, 2 and 4-6. Free-end layout only."
+  },
+  "P150-09": {
+    "state": "Study",
+    "path": "cad/ga/VaporControl.step",
+    "note": "VaporLine3. 4 x 2.5 mm stock reference. 4 inch local vapor line from the late 1974 chart. Reconcile with PET hose lengths."
+  },
+  "P116-45": {
+    "state": "Study",
+    "path": "cad/ga/VaporControl.step",
+    "note": "FlashBase, FlashMesh, FlashTop. Three-way head breather junction on plate 116-05. Perforations represent the internal screen. Confirm original part."
+  },
+  "P092-50": {
+    "state": "Study",
+    "path": "cad/ga/ClipSet.step",
+    "note": "GAClipSpringR, GAClipSpringL. One formed spring per bank. Four fingers seat on the tube rims. Wire diameter and preload need measurement."
   }
 }

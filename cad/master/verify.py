@@ -1,5 +1,6 @@
 """Check shipped native, STEP and browser assets without a CAD installation."""
 import base64
+import math
 import csv
 import json
 from pathlib import Path
@@ -733,19 +734,22 @@ for side,n in [('R',1),('L',-1)]:
 trim_pet={r['id']:r for r in map(json.loads,(root/'bom/8.jsonl').read_text(encoding='utf8').splitlines())}
 aux={}
 study_pet={**trim_pet,**{r['id']:r for f in ('1','2','3','6','7','9') for r in map(json.loads,(root/'bom'/(f+'.jsonl')).read_text(encoding='utf8').splitlines())}}
-study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27}
+study_counts={'Gutter':16,'Boge':16,'HoodDetail':23,'Release':15,'NosePanel':20,'HingeTrace':2,'FrontBay':15,'LampMount':45,'SpareFit':10,'FuelTank':43,'CowlServices':41,'WiperSweep':12,'FrontCircuits':31,'SupportDetails':13,'EngineServices':47,'GAExhaust':62,'RearConnections':27,'HungExhaust':40,'PumpHardware':24,'DashSeal':1,'FuelRails':4,'Injection':36,'HeatGuides':10,'HeaterFlow':16,'Induction':21,'Throttle':9,'FuelLoop':14,'AirBox':11,'AirControls':17,'Ignition':33,'PlugLeads':25,'VacuumUnits':31,'VacuumLines':8,'PlugSeats':5,'SparkPlugs':36,'OilFiller':17,'VaporControl':15,'BreatherPad':18,'BreatherIntake':9,'BankCore':3,'BankHeads':2,'BankIntake':1,'BankExhaust':6,'BankCylinders':4,'BankCooling':4,'BankRods':40,'BankLeads':4,'BankFuel':5,'CycleCam':1,'PressedBox':6,'RimHeads':2,'CupArms':8,'BoxCable':4,'PortHeads':10,'ShaftBench':36,'GridCase':2,'GridBarrels':4,'GridHeads':2,'HeadFix':48,'InclinedCase':2,'InclinedHeads':2,'InclinedGear':56,'InclinedTubes':32,'LinkGear':36,'RailArms':8,'RailBox':6,'ClipSet':12,'TubeSection':2,'PivotBox':4,'PortJoints':14,'HeatShell':6,'PortSection':4}
 for title,count in study_counts.items():
     tag=title.lower()
     detail=read(ga_folder/(tag+'.json'))
     assert len(detail)==count and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in detail}
     pairs=read(ga_folder/(tag+'-fit.json'))
-    assert (pairs or title=='HingeTrace') and max(pairs.values(),default=0)<.001
-    assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())==[title.encode()]+[(k+'  '+v[0]).encode() for k,v in detail.items()]
+    assert (pairs or title in ('HingeTrace','DashSeal','BankHeads','BankIntake','BankCylinders','CycleCam','RimHeads','CupArms','GridHeads','GridBarrels','InclinedHeads','RailArms','TubeSection')) and max(pairs.values(),default=0)<.001
+    # FreeCAD writes a single product directly, with no assembly wrapper.
+    expected=[] if count==1 else [title.encode()]
+    expected.extend((k+'  '+v[0]).encode() for k,v in detail.items())
+    assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())==expected,title
     objects,chunks=[json.loads(line.split('push(...')[1][:-2]) for line in (root/'viewer'/(tag+'.js')).read_text().splitlines()[:2]]
     assert len(chunks)==len(objects)==len(detail) and [r['key'] for r in objects]==list(detail)
     for a,blob in zip(objects,chunks):
         supplement=title in ('FrontBay','SpareFit') and a['row']=='S24'
-        assert a['number']==('' if supplement else (kit_pet if title=='Boge' else study_pet)[a['row']]['number'])
+        assert a['number']==('' if supplement or a['key'] in ('AuxGAStand','VacLine11','VacLine13','VacLine14','VacLine15') or a['row']=='P104-47' else (kit_pet if title=='Boge' else study_pet)[a['row']]['number'])
         assert not a['base'] and a['category']=='image reference CAD'
         assert [a[k] for k in ('name','row','color','offset','group')]==detail[a['key']]
         if supplement:
@@ -756,7 +760,7 @@ for title,count in study_counts.items():
             assert record['state']=='Study' and a['key'] in record['note']
             alternate=a['key'].startswith(('Trough','AssistSeat','TraceArm','NosePanel','NoseSeat')) or a['row']=='P314-03'
             if title=='FrontBay':alternate=not a['key'].startswith('BayBrace')
-            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections'):
+            if title in ('LampMount','SpareFit','FrontCircuits','SupportDetails','EngineServices','RearConnections','HungExhaust','PumpHardware','HeaterFlow','FuelLoop','AirControls','Ignition','PlugLeads','VacuumUnits','VacuumLines','PlugSeats','SparkPlugs','OilFiller','VaporControl','BreatherPad','BreatherIntake','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','BankCooling','BankRods','BankLeads','BankFuel','CycleCam','PressedBox','RimHeads','CupArms','BoxCable','PortHeads','ShaftBench','GridCase','GridBarrels','GridHeads','HeadFix','InclinedCase','InclinedHeads','InclinedGear','InclinedTubes','LinkGear','RailArms','RailBox','ClipSet','TubeSection','PivotBox','PortJoints','HeatShell','PortSection'):
                 alternate=record['path']!='cad/ga/'+title+'.step'
                 if alternate:assert 'cad/ga/'+title+'.step' in record['note']
             if not alternate:assert record['path']=='cad/ga/'+title+'.step'
@@ -764,6 +768,714 @@ for title,count in study_counts.items():
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
     aux.update(detail)
+spark=read(ga_folder/'spark-check.json')
+spark_keys=set().union(*(read(ga_folder/(k+'.json')) for k in ('ignition','plugleads','vacuumunits','vacuumlines')))
+assert len(spark_keys)==97 and len(spark['context'])==11
+assert features(ga_folder/'SparkFit.FCStd')=={k:'Part::Feature' for k in spark_keys|set(spark['context'])}
+assert set(spark['replaced'])=={'TBHousing','AuxGADistributor'}
+assert max(spark['cross_mm3'].values())<.001
+assert spark['conflicts_mm3']=={k:v for k,v in spark['vehicle_mm3'].items() if v>.001}
+assert len(spark['vehicle_mm3'])==243
+assert set(spark['conflicts_mm3'])=={'DistBody GATinR','DistSeal GATinR','DistShaft GATinR','DistClipF GasReturn',
+                                      'HTPlug4 GAFlapGuide','HTSeal1 GATinL','HTSeal2 GATinL','HTSeal3 GATinR','HTSeal4 GATinR'}
+assert read(ga_folder/'vacuum-lengths.json')==dict(zip(map(str,range(10,16)),[203.2,609.6,609.6,533.4,431.8,457.2]))
+cables=read(ga_folder/'cable-lengths.json')
+assert set(cables)=={'coil','1','2','3','4'} and min(cables.values())>0
+vacuum=read(ga_folder/'vacuum-exchange.json')
+assert set(vacuum)=={'VacuumLines-VacNeck','VacuumLines-VacPlenum'}
+for row in vacuum.values():
+    assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
+# The second trial replaces the two blind heads, their covers and the
+# 820 mm return. No vertical boot or lead may survive the substitution.
+trial=read(ga_folder/'plug-check.json')
+drop={'GAHeadL','GAHeadR','GATinL','GATinR','GasReturn'}|{'HT'+k+str(i) for k in ['Cable','Seal','Plug'] for i in range(1,5)}
+assert set(trial['omitted'])==drop
+updated=((spark_keys|set(spark['context']))-drop)|set(read(ga_folder/'plugseats.json'))|set(read(ga_folder/'sparkplugs.json'))
+assert len(updated)==132 and features(ga_folder/'PlugReview.FCStd')=={k:'Part::Feature' for k in updated}
+assert not trial['conflicts_mm3'] and len(trial['trial_mm3'])==166 and len(trial['external_mm3'])==157
+assert max([*trial['trial_mm3'].values(),*trial['external_mm3'].values()])<.001
+assert min(trial['seats_mm2'].values())>148 and len(trial['seats_mm2'])==4
+assert min(trial['gap_mm'].values())>0 and all(trial['gap_mm'][str(i)]==.7 for i in range(1,5))
+assert set(read(ga_folder/'spark-lengths.json'))==set('1234')
+seat_audit=read(ga_folder/'plug-exchange.json')
+assert set(seat_audit)=={'PlugSeats-GASeat'+k for k in ['TinL','TinR','HeadR']}
+for row in seat_audit.values():
+    assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
+tower=read(ga_folder/'filler-check.json')
+assert len(tower['external_mm3'])==47 and min(tower['support_mm2'].values())>929
+assert tower['conflicts_mm3']=={k:v for k,v in tower['external_mm3'].items() if v>.001}
+assert len(tower['conflicts_mm3'])==13 and {k.split()[1] for k in tower['conflicts_mm3']}=={'AuxGADistributor','TBHousing','TBSeal'}
+filler=set(read(ga_folder/'oilfiller.json'))|{'RegCaseL','RegCaseR','AuxGADistributor','TBHousing','TBSeal'}
+assert features(ga_folder/'FillerFit.FCStd')=={k:'Part::Feature' for k in filler}
+assert read(ga_folder/'vapor-lengths.json')==dict(zip('123456',[889,635,101.6,355.6,457.2,762]))
+bank_keys=set().union(*(read(ga_folder/(t+'.json')) for t in ('bankcore','bankheads','bankcylinders','bankintake','bankexhaust')))
+offsets=read(ga_folder/'bank-offsets.json')
+assert len(bank_keys)==16 and len(offsets)==207 and not bank_keys.intersection(offsets)
+assert features(ga_folder/'BankFit.FCStd')=={k:'Part::Feature' for k in bank_keys|set(offsets)}
+assert offsets['InRunnerL']==-45 and offsets['InRunnerR']==45
+bank_script=(root/'viewer/bankcore.js').read_text().splitlines()[2]
+assert json.loads(bank_script.removeprefix('const bankOffsets=').removesuffix(';'))==offsets
+pairs=read(ga_folder/'bank-fit.json')
+assert len(pairs)==629 and max(pairs.values())<.001
+assert all(set(k.split())<=bank_keys|set(offsets) for k in pairs)
+integration=read(ga_folder/'bank-context.json')
+assert len(integration['external_mm3'])==94
+assert integration['overlaps_mm3']=={p:v for p,v in integration['external_mm3'].items() if v>.001}
+assert len(integration['overlaps_mm3'])==7 and {p.split()[1] for p in integration['overlaps_mm3']}=={'GASeatTinL','GASeatTinR','FlowBranchL'}
+bank=read(ga_folder/'bank-check.json')
+for k,x in [('LF',1470.75),('RF',1520.75),('LA',1595.25),('RA',1645.25)]:
+    assert bank['cylinder_axes_mm'][k]==dict.fromkeys(('pin','case','piston','barrel','head'),x)
+    assert bank['runner_axes_mm'][k]==[x+(22.25 if k[-1]=='F' else -22.25)]*4
+assert len(bank['seats_mm2'])==14 and min(bank['seats_mm2'].values())>189
+assert len(bank['obstruction_mm3'])==11 and not any(bank['obstruction_mm3'].values())
+exch=read(ga_folder/'bank-exchange.json')
+assert len(exch)==9
+for row in exch.values():
+    assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
+service_parts=set().union(*(read(ga_folder/(t+'.json')) for t in ('bankcooling','bankrods','bankleads','bankfuel')))
+service_dx=read(ga_folder/'bank-service-offsets.json')
+service_keys=bank_keys|set(offsets)|service_parts|set(service_dx)
+assert len(service_parts)==53 and len(service_keys)==582
+assert not service_keys.intersection(('FlowBranchL','FlowPipeL','GASeatTinL','GASeatTinR','GasBridge','VacLine12'))
+assert features(ga_folder/'BankService.FCStd')=={k:'Part::Feature' for k in service_keys}
+script=(root/'viewer/bankcooling.js').read_text().splitlines()[2]
+assert json.loads(script.removeprefix('const serviceOffsets=').removesuffix(';'))==service_dx
+fit=read(ga_folder/'bank-service-fit.json')
+assert len(fit['pairs_mm3'])==1790 and max(fit['pairs_mm3'].values())<.001 and not fit['conflicts_mm3']
+assert all(set(k.split())<=service_keys for k in fit['pairs_mm3'])
+service=read(ga_folder/'bank-service-check.json')
+assert len(service['gap_mm'])==14 and min(service['gap_mm'].values())>=.25
+assert len(service['pushrods'])==8 and all(r['center_length_mm']==260 and r['misalignment_mm']<.001 for r in service['pushrods'].values())
+assert len(service['leads'])==4 and all(r['water_cap_mm2']>173 and r['cap_wire_mm']<=.05 and r['plug_wire_mm']<=.1 for r in service['leads'].values())
+assert len(service['heater_contact_mm2'])==2 and min(service['heater_contact_mm2'].values())>193
+assert len(service['blocked_mm3'])==3 and not any(service['blocked_mm3'].values())
+assert len(service['shift'])==15 and min(r['clearance_mm'] for r in service['shift'])>6
+assert read(ga_folder/'bank-fuel-lengths.json')=={'Bridge':863.6,'Delivery':210,'ToReg':166.5348,'Start':431.8,'Signal':609.6}
+assert set(read(ga_folder/'bank-wire-lengths.json'))==set('1234')
+exchange=read(ga_folder/'bank-service-exchange.json')
+assert set(exchange)=={'BankCooling-GAPathTinR'}
+for row in exchange.values():
+    assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
+# Motion inputs and the two different FreeCAD inspection poses.
+import runpy
+cycle_math=runpy.run_path(str(ga_folder/'cycle.py'))
+cycle_keys=read(ga_folder/'cycle-keys.json')
+assert len(set(cycle_keys))==200 and set(cycle_keys)-service_keys=={'GACycleCam'} and 'GACam' not in cycle_keys
+assert features(ga_folder/'ValveCycle.FCStd')==dict.fromkeys(cycle_keys,'Part::Feature')
+cover_keys={k for k in service_keys if re.fullmatch(r'GA((PathLever|Adjust|Locknut)[IE]AL|RockerShaftAL|CoverL|CorkL)',k)}
+assert len(cover_keys)==9 and features(ga_folder/'CycleCover.FCStd')==dict.fromkeys(cover_keys,'Part::Feature')
+curves=read(ga_folder/'cycle-traces.json')
+events=read(ga_folder/'cycle-events.json')
+contacts=read(ga_folder/'cycle-check.json')
+cover_hits=read(ga_folder/'cycle-cover.json')
+motion_lines=(root/'viewer/cyclecam.js').read_text().splitlines()[2:]
+assert len(motion_lines)==3
+for line,(var,value) in zip(motion_lines,[('cycleKeys',cycle_keys),('cycleTraces',curves),('cycleCover',cover_hits)]):
+    assert json.loads(line.removeprefix('const '+var+'=').removesuffix(';'))==value
+assert set(curves)==set(events)=={'IA','IB','EA','EB'}
+assert set(contacts)==set(cover_hits)=={k+hand for k in events for hand in 'LR'}
+for tag,evt in events.items():
+    intake=tag[0]=='I'
+    trace=curves[tag]
+    assert len(trace)==721 and trace[0]==trace[-1]==[0]*4
+    limits=(348,582) if intake else (137,364)
+    assert max(abs(a-b) for a,b in zip(limits,evt['check_deg']))<.14
+    assert evt['cold_deg'][0]<limits[0]<evt['peak_deg']<limits[1]<evt['cold_deg'][1]
+    assert 0<evt['max_contact_offset_mm']<11.6 and evt['min_curvature_radius_mm']>3
+    assert abs(max(v[3] for v in trace)-evt['lift_mm'])<.002
+    assert 15<evt['rocker_deg']<16.3 and evt['spring_height_mm']>29
+    assert 6.48<evt['gap_mm']<7.42
+for tag,row in contacts.items():
+    # Check the actual slider grid against the independent continuous
+    # evaluation, including cylinder phase, the wrap and both lash ramps.
+    _,phase,number=cycle_math['order'][tag[1:]]
+    assert row['cylinder']==number
+    trace=curves[tag[:2]]
+    for deg in range(720):
+        i=(deg-phase)%720
+        exact=cycle_math['lift'](tag,deg+.5)
+        interp=[(a+b)/2 for a,b in zip(trace[i],trace[i+1])]
+        for a,b,tol in zip(exact,interp,(.0003,.00002,.000001,.004)):
+            assert abs(a-b)<tol,(tag,deg,a,b)
+    mirror=contacts[tag[:2]+('L' if tag[-1]=='R' else 'R')]
+    assert abs(row['rocker_spring_mm']-mirror['rocker_spring_mm'])<.001
+    assert abs(events[tag[:2]]['gap_mm']-row['piston_valve_mm'])<.001
+    assert row['cold_lash_mm']==(.15 if tag[0]=='I' else .20)
+    assert row['retainer_guide_mm']>9 and row['tube_rod_mm']>.5 and row['rocker_spring_mm']>6
+    for step in ('opening','maximum','closing'):
+        m=row[step]
+        assert max(m['adjuster_mm'],m['cam_face_mm'],m['adjuster_overlap_mm3'],m['cam_overlap_mm3'])<.001
+        assert abs(m['cup_ball_mm']-.13)<.001 and abs(m['tappet_ball_mm']-.13)<.001
+    hit=cover_hits[tag]
+    assert hit['cylinder']==row['cylinder'] and hit['peak_overlap_mm3']>14
+    lo,hi=hit['first_contact_deg']
+    assert 0<hi-lo<.04 and hi<events[tag[:2]]['peak_deg']
+fit=read(ga_folder/'cycle-fit.json')
+assert len(fit['overlap'])==370 and max(fit['overlap'].values())<.001
+for tag in ('IAL','IBL','EAL','EBL'):
+    clashes={k:v for k,v in fit[tag].items() if v>.001}
+    assert len(clashes)==1 and abs(clashes['GAPathLever'+tag+' GACoverL']-cover_hits[tag]['peak_overlap_mm3'])<.001
+box_parts=set().union(*(read(ga_folder/(t+'.json')) for t in ('pressedbox','cuparms','rimheads')))
+def replaced_box(k):
+    return k.replace('FormLever','PathLever').replace('FormHead','OffsetHead').replace('Form','')
+stock_box={replaced_box(k) for k in box_parts}
+assert len(box_parts)==16 and stock_box<=service_keys
+box_keys=service_keys-stock_box-{'GACam'}|box_parts|{'GACycleCam'}
+assert len(box_keys)==582 and features(ga_folder/'BoxFit.FCStd')==dict.fromkeys(box_keys,'Part::Feature')
+seating=read(ga_folder/'box-fit.json')
+assert len(seating['pairs_mm3'])==588 and max(seating['pairs_mm3'].values())<.001
+for hand in 'LR':
+    area=seating['contact_mm2']
+    assert abs(area['Head'+hand]-area['land'+hand])<.001 and area['Cover'+hand]>5497
+    assert area['Head'+hand+'_unsupported']==area['Cover'+hand+'_unsupported']==0
+for table in ['box-valves','box-motion']:
+    limits=read(ga_folder/(table+'.json'))
+    assert set(limits)==set(contacts)
+    for tag,m in limits.items():
+        assert abs(m['max_rad']*180/3.14159265359-events[tag[:2]]['rocker_deg'])<.00001
+        last=0
+        for a,b,mid,gap,low in m['intervals']:
+            assert a==last and b>a and mid==(a+b)/2
+            assert abs(low-(gap-m['speed_bound']*(b-a)/2))<1.e-8 and low>.001
+            last=b
+        assert last==m['max_rad'] and min(r[-1] for r in m['intervals'])==m['lower_mm']
+        if table=='box-motion':
+            samples={row['angle_rad']:row['gap_mm'] for row in m['samples']}
+            assert min(samples[0.]['Head'],samples[last]['Head'])>.06
+            for _,_,mid,gap,_ in m['intervals']:
+                assert min(samples[mid].values())==gap
+            assert min(g['Cover'] for g in samples.values())>2.9 and min(g['Cork'] for g in samples.values())>2.7
+witness=read(ga_folder/'box-witness.json')
+motion=read(ga_folder/'box-motion.json')
+assert set(witness)==set(motion)
+for tag,distances in witness.items():
+    assert set(distances)=={'Cover','Cork','Head'}
+    for key,w in distances.items():
+        near=min(motion[tag]['samples'],key=lambda row:row['gap_mm'][key])
+        assert w['angle_rad']==near['angle_rad'] and abs(w['gap_mm']-near['gap_mm'][key])<1e-6
+        assert w['moving'].endswith(tag) and len(w['moving_xyz_mm'])==len(w['fixed_xyz_mm'])==3
+        assert abs(sum((x-y)**2 for x,y in zip(w['moving_xyz_mm'],w['fixed_xyz_mm']))**.5-w['gap_mm'])<1e-6
+    if tag.startswith('EB'):
+        assert distances['Head']['moving']=='GAPathPush'+tag
+        assert all(distances[k]['moving']=='GAFormLever'+tag for k in ('Cover','Cork'))
+box_check=read(ga_folder/'box-check.json')
+assert set(box_check)==set(contacts)
+for tag,d in box_check.items():
+    assert d['piston_valve_mm']==contacts[tag]['piston_valve_mm'] and d['tube_rod_mm']>.5
+    for mark in ('opening','maximum','closing'):
+        rec=d[mark]
+        assert abs(rec['cup_ball_mm']-.13)<.001 and max(rec['cam_face_mm'],rec['adjuster_mm'],rec['adjuster_overlap_mm3'],rec['cam_overlap_mm3'])<.001
+checks=read(ga_folder/'box-train.json')
+assert len(checks)==144 and min(v[0] for v in checks.values())>.069 and not any(v[1] for v in checks.values())
+rim_step=read(ga_folder/'box-exchange.json')
+assert set(rim_step)=={'RimHeads-GAFormHeadR'}
+for audit in rim_step.values():
+    assert audit['adaptive_delta_mm3']<.1 and audit['centroid_delta_mm']<.001 and audit['boundary_mm']<.001
+context=read(ga_folder/'box-context.json')
+assert len(context['replaced'])==72 and len(context['pairs_mm3'])==242 and len(context['conflicts_mm3'])==6
+prior_line=(root/'viewer/boxcable.js').read_text().splitlines()[2]
+assert prior_line=='const priorBankParts='+json.dumps(context['replaced'],separators=(',',':'))+';'
+discard=service_keys|set(context['replaced'])|{'GAStatWire','GAStatWheel','GAStatBolt','GAStatSeal'}
+retained=set(features(ga_folder/'InductionDrive.FCStd'))-discard
+installed=retained|box_keys|set(read(ga_folder/'boxcable.json'))
+assert len(retained)==634 and len(installed)==1220 and features(ga_folder/'BoxDrive.FCStd')==dict.fromkeys(installed,'Part::Feature')
+parked=read(ga_folder/'box-installed.json')
+assert parked['crank_deg']==180 and parked['gaps_mm']['GAOffsetBarrelLF']>1.2
+assert parked['unphased_mm3']==read(ga_folder/'box-drive-check.json')['conflicts_mm3']
+assert set(parked['unphased_mm3'])=={'GACycleCam GAPumpDrive'} and min(parked['pump_clearances_mm'].values())>=.13
+assert not parked['conflicts_mm3'] and len(parked['pairs_mm3'])==67 and max(parked['pairs_mm3'].values())<.001
+port_parts=set(read(ga_folder/'portheads.json'))
+port_keys=(box_keys-{k.replace('PortHead','FormHead').replace('PortGuide','Guide') for k in port_parts})|port_parts
+assert len(port_keys)==582 and features(ga_folder/'PortFit.FCStd')==dict.fromkeys(port_keys,'Part::Feature')
+port_exchange=read(ga_folder/'port-exchange.json')
+assert set(port_exchange)=={'PortHeads-GAPortHead'+s for s in 'LR'}
+for r in port_exchange.values():
+    assert r['adaptive_delta_mm3']<.1 and r['centroid_delta_mm']<.001 and r['boundary_mm']<.001
+port_fit=read(ga_folder/'port-fit.json')
+assert len(port_fit['pairs_mm3'])==214 and max(port_fit['pairs_mm3'].values())<.001
+assert all(v['contact_mm2']>5481 and not v['unbacked_band_mm2'] for v in port_fit['seats'].values())
+port_pull=read(ga_folder/'port-pull.json')
+assert (root/'viewer/portheads.js').read_text().splitlines()[2]=='const tubePull='+json.dumps(port_pull,separators=(',',':'))+';'
+port_motion=read(ga_folder/'port-motion.json')
+port_witness=read(ga_folder/'port-witness.json')
+port_rods=read(ga_folder/'port-rods.json')
+port_check=read(ga_folder/'port-check.json')
+assert set(port_fit['gauges'])==set(port_pull)==set(port_motion)==set(port_witness)==set(port_check)==set(port_rods)==set(contacts)
+for tag,r in port_motion.items():
+    g=port_fit['gauges'][tag]
+    assert g['gap_mm']>.139 and g['old_mm3']>1600 and g['new_mm3']<.001
+    assert bool(g['installed_obstructions_mm3'])==(tag[0]=='E')
+    a=port_pull[tag]
+    assert abs(sum(t*t for t in a['axis'])-1)<1.e-8 and a['axis'][1]*(1 if tag[2]=='R' else -1)>.97
+    assert not a['conflicts_mm3']['0']
+    for delta in ['65','75']:
+        hits=a['conflicts_mm3'][delta]
+        assert len(hits)==int(tag[0]=='E')
+        if hits:assert next(iter(hits))=='GAPathTube'+tag+' GANut'+('1' if tag[1]=='A' else '7')+tag[2]
+    assert port_check[tag]['piston_valve_mm']==box_check[tag]['piston_valve_mm']
+    assert port_check[tag]['retainer_guide_mm']>9.5
+    if tag.startswith('EB'):assert abs(port_rods[tag]['peak']['gap_mm']-5.82221)<.0001
+    assert r['max_rad']==motion[tag]['max_rad'] and r['lower_mm']>.001
+    samples={v['angle_rad']:v['gap_mm'] for v in r['samples']}
+    prev=0
+    for lo,hi,mid,d,lower in r['intervals']:
+        assert prev==lo and mid==(lo+hi)/2 and d==min(samples[mid].values())
+        assert abs(lower-(d-r['speed_bound']*(hi-lo)/2))<1.e-8 and lower>.001
+        prev=hi
+    assert prev==r['max_rad'] and r['lower_mm']==min(row[-1] for row in r['intervals'])
+    for name,threshold in [('Head',.5),('Cover',2.9),('Cork',2.7)]:
+        d=min(v[name] for v in samples.values())
+        assert d>threshold and abs(port_witness[tag][name]['gap_mm']-d)<1.e-6
+shaft_trial=read(ga_folder/'shaft-position.json')
+assert shaft_trial['trial_pitch_mm']==round(shaft_trial['estimated_pitch_mm'])==89
+assert shaft_trial['two_px_range_mm'][0]>86 and shaft_trial['two_px_range_mm'][1]<92
+assert len(shaft_trial['pairs_mm3'])==156 and len(shaft_trial['conflicts_mm3'])==16
+assert {k:v for k,v in shaft_trial['pairs_mm3'].items() if v>.001}==shaft_trial['conflicts_mm3']
+assert all(re.fullmatch(r'GABenchStud[AB][12][LR] GA(Nut|Washer)[1357][LR]',k) for k in shaft_trial['conflicts_mm3'])
+# Alternate head grid. Keep the static reference separate from the timed engine.
+grid_parts=set().union(*(read(ga_folder/(k+'.json')) for k in ('gridcase','gridbarrels','gridheads','headfix','shaftbench')))
+grid_parts.update(k for k in port_parts if 'Guide' in k)
+grid_parts.update(k for k in read(ga_folder/'bankrods.json') if k.startswith(('GAPathTube','GAPathSeal')))
+grid=read(ga_folder/'grid-fit.json')
+assert grid['parts']==len(grid_parts)==124 and grid['shift_mm']==9
+assert features(ga_folder/'GridFit.FCStd')=={k:'Part::Feature' for k in grid_parts}
+assert len(grid['pairs_mm3'])==152 and max(grid['pairs_mm3'].values())<.001
+assert len(grid['bearing'])==40
+for k,r in grid['bearing'].items():
+    ratio=r['bearing_mm2']/r['face_mm2']
+    assert (.999 if 'Nut' in k else .83 if 'Washer' in k else .62)<ratio<1.001
+clashes=[k for k,v in grid['valve_pairs_mm3'].items() if v>.001]
+assert len(clashes)==14 and all(re.fullmatch(r'GA(Spring|Retainer)[IE][AB][LR] GABenchShaft[AB][LR]',k) for k in clashes)
+limits=read(ga_folder/'grid-limits.json')
+assert -.009<limits['interval_mm']==limits['max_z_from_retainer_mm']-limits['min_z_from_washer_mm']<0
+cap_trace=read(ga_folder/'grid-cycle.json')
+assert set(cap_trace)==set(port_pull)
+for tag,row in cap_trace.items():
+    assert row['witness_at_360'] and 609<=row['overlap_samples']<=624
+    assert row['overlap_samples']==sum(hi-lo+1 for lo,hi in row['witness_spans_deg'])
+    assert any(lo<=360<=hi for lo,hi in row['witness_spans_deg'])
+grid_exchange=read(ga_folder/'grid-exchange.json')
+assert {'GridHeads-GAGridHead'+s for s in 'LR'}<=set(grid_exchange)
+for r in grid_exchange.values():
+    assert r['adaptive_delta_mm3']<.1 and r['centroid_delta_mm']<.001 and r['boundary_mm']<.001
+photo=read(ga_folder/'grid-photo.json')
+assert len(photo)==3 and all(len(r['centers_px'])==8 and r['offset_rms_px']<r['rectangular_rms_px'] for r in photo.values())
+gauge=read(ga_folder/'grid-gauge.json')
+service_grid=read(ga_folder/'grid-service.json')
+assert len(service_grid['bench'])==16 and len(service_grid['old'])==4
+travel_grid=read(ga_folder/'grid-travel.json')
+assert set(gauge)==set(service_grid['pull'])==set(travel_grid)==set(port_pull)
+assert (root/'viewer/headfix.js').read_text().splitlines()[2]=='const gridPull='+json.dumps(travel_grid,separators=(',',':'))+';'
+for tag,row in travel_grid.items():
+    assert gauge[tag]['casting_mm']>.139 and gauge[tag]['studs_mm']>.34
+    assert abs(row['axis_distance_mm']-15.51-row['outer_bound_mm'])<1e-6
+    assert abs(row['axis_distance_mm']-14.1-row['metal_bound_mm'])<1e-6
+    sample=row['poses_mm3']
+    assert all(sample[k]==v=={} for k,v in service_grid['pull'][tag]['positions_mm3'].items())
+    assert set(map(str,[*range(0,70,5),75,269]))<=set(sample)
+    if tag.startswith('E'):
+        assert row['metal_bound_mm']<0 and service_grid['pull'][tag]['gauge_mm3']>83
+        assert all(any(k.startswith('GAPath'+stem+tag) for k in sample['25']) for stem in ('Tube','SealOuter'))
+    else:
+        assert row['outer_bound_mm']>1.1 and not any(sample.values())
+# Inclined Type 4 section trial. Do not count alternate assemblies as new PET rows.
+sloped_parts=set().union(*(read(ga_folder/(k+'.json')) for k in
+    ('inclinedheads','inclinedcase','inclinedgear','inclinedtubes','shaftbench','headfix','gridbarrels')))
+sloped_parts.update(k for k in read(ga_folder/'pressedbox.json') if 'Bail' not in k)
+sloped=read(ga_folder/'inclined-fit.json')
+assert sloped['parts']==len(sloped_parts)==184
+assert features(ga_folder/'InclinedFit.FCStd')=={k:'Part::Feature' for k in sloped_parts}
+assert sloped['pivot_z_mm']==-64 and sloped['ball_z_mm']==-91 and sloped['angle_deg']==12.5
+assert len(sloped['pairs_mm3'])==346 and max(sloped['pairs_mm3'].values())<.001
+assert len(sloped['bearing'])==26
+for k,r in sloped['bearing'].items():
+    assert (.99999 if 'Cork' in k else .88 if 'Washer' in k else .76)<r['bearing_mm2']/r['face_mm2']<1.001
+tilt_exchange=read(ga_folder/'inclined-exchange.json')
+assert {'InclinedHeads-GASlopeHead'+s for s in 'LR'}<=set(tilt_exchange)
+for r in tilt_exchange.values():
+    assert r['adaptive_delta_mm3']<.1 and r['centroid_delta_mm']<.001 and r['boundary_mm']<.001
+trace=read(ga_folder/'inclined-trace.json')
+assert set(trace)=={'left','right'}
+for sign,key in [(-1,'left'),(1,'right')]:
+    pts=trace[key]['trace_px']
+    assert len(pts)==40 and 12.6<trace[key]['down_deg']<12.8
+    mean=sum(x for x,y in pts)/len(pts)
+    gradient=sum((x-mean)*y for x,y in pts)/sum((x-mean)**2 for x,y in pts)
+    assert abs(math.degrees(math.atan(sign*gradient))-trace[key]['down_deg'])<1e-7
+sloped_pull=read(ga_folder/'inclined-service.json')
+sloped_cycle=read(ga_folder/'inclined-cycle.json')
+sloped_piston=read(ga_folder/'inclined-piston.json')
+sloped_stroke=read(ga_folder/'inclined-stroke.json')
+assert set(sloped_stroke)==set(sloped_piston)
+for r in sloped_stroke.values():
+    assert r['disc_head_mm3']==r['disc_barrel_mm3']==0
+    for point in (r['half'],r['peak']):
+        assert point['retainer_guide_mm']>9.6 and point['head_mm3']==point['seat_mm3']==point['guide_mm3']==0
+assert set(sloped_cycle)==set(sloped_pull)==set(sloped_piston)==set(port_pull)
+display={k:sloped[k] for k in ('shaft_shift_mm','rail_shift_mm','angle_deg','face_z_mm')}
+display['pull']=sloped_pull
+assert (root/'viewer/inclinedheads.js').read_text().splitlines()[2]=='const slopeData='+json.dumps(display,separators=(',',':'))+';'
+for tag,r in sloped_cycle.items():
+    assert r['angles']==720 and 9<r['peak_mm']<10 and r['radius_mm']==17.1
+    assert r['support']['radial_margin_mm']>8.24 and r['head_hardware']['radial_margin_mm']>3.09
+    assert len(r['retainer_to_shaft_mm'])==3 and min(r['retainer_to_shaft_mm'].values())>11.36
+    p=sloped_piston[tag]
+    assert p['overlap_mm3']==0 and 2.13<p['refined_plane_gap_mm']<=p['solid_gap_mm']
+    assert abs(p['sampled_plane_gap_mm']-p['refined_plane_gap_mm'])<.001
+    t=sloped_pull[tag]
+    assert t['fastener_bound_mm']>27.7 and t['gauge_mm3']>1600
+    assert t['Tube']['overlap_mm3']>300 and t['SealOuter']['overlap_mm3']>120
+    assert abs((t['SealOuter']['pull_mm']-t['Tube']['pull_mm'])-2.55)<1e-6
+linked_set=read(ga_folder/'linkgear.json')
+assert len(linked_set)==36 and not set(linked_set)&sloped_parts
+assert features(ga_folder/'LinkFit.FCStd')=={k:'Part::Feature' for k in sloped_parts|set(linked_set)}
+link_exchange=read(ga_folder/'link-exchange.json')
+assert set(link_exchange)==set(linked_set)
+assert all(v['valid'] and v['volume_delta_mm3']<.1 and v['centroid_delta_mm']<.001 for v in link_exchange.values())
+rail_test=read(ga_folder/'link-rail.json')
+assert [r['drop_mm'] for r in rail_test]==[0,1,2,3]
+for i,r in enumerate(rail_test):
+    assert len(r['checks'])==12 and abs(r['bearing_mm2']/r['face_mm2']-(1-.09656*i))<.0001
+    if i:assert all(gap>.18 and overlap==0 for gap,overlap in r['checks'].values())
+    else:assert max(v[1] for v in r['checks'].values())>10
+link_fit=read(ga_folder/'link-fit.json')
+assert len(link_fit)==170 and max(link_fit.values())<.001
+events=read(ga_folder/'link-events.json')
+linked_traces=read(ga_folder/'link-traces.json')
+contacts=read(ga_folder/'link-contact.json')
+assert set(events)==set(linked_traces)==set(contacts)=={'IA','IB','EA','EB'}
+for key,event in events.items():
+    curve=linked_traces[key]
+    assert event['samples']==2881 and len(curve)==721 and curve[0]==curve[-1]==[0]*4
+    assert max(event['max_stem_offset_mm'],event['max_crown_offset_mm'])<1.75
+    assert abs(max(p[3] for p in curve)-event['lift_mm'])<.001 and 9<event['lift_mm']<10.25
+    assert len(contacts[key])==17 and not contacts[key][0][1]
+    assert all(0<=p[1]<=math.radians(event['rock_deg'])+1.e-8 and p[3]>=0 for p in curve)
+link_motion=read(ga_folder/'link-check.json')
+link_stroke=read(ga_folder/'link-stroke.json')
+link_sweep=read(ga_folder/'link-sweep.json')
+assert set(link_motion)==set(link_stroke)==set(link_sweep)==set(sloped_stroke)
+for tag,r in link_motion.items():
+    assert r['piston_mm3']==0 and r['piston_gap_mm']>=r['plane_gap_mm']>2.19
+    for phase in ('rest','opening','peak','closing'):
+        d=r[phase]
+        assert all(v[1]==0 for v in d.values()) and d['tube'][0]>1.89 and d['guide'][0]>9.3
+        assert abs(d['cup'][0]-.13)<.0001
+        assert abs(d['contact'][0]-(events[tag[:2]]['cold_mm'] if phase=='rest' else 0))<.0001
+    sweep=link_sweep[tag]
+    assert sweep['samples'][0][1]>0 and sweep['samples'][-1][2]>0
+    assert abs(sweep['samples'][-1][2]-contacts[tag[:2]][-1][1]['Cover'])<.0001
+    study=link_stroke[tag]
+    assert study['disc_barrel_mm3']==study['disc_head_mm3']==0
+    for pose in (study['half'],study['peak']):
+        assert pose['guide_mm3']==pose['seat_mm3']==pose['head_mm3']==0 and pose['retainer_guide_mm']>9.3
+link_pull=read(ga_folder/'link-service.json')
+assert [r['mm'] for r in link_pull if not r['hits']]==[0,15,70,104]
+assert [r['mm'] for r in link_pull if r['hits']]==[19,22,26,30,40]
+for r in link_pull:
+    assert abs(math.hypot(*r['shift'])-r['mm'])<1.e-7
+    assert abs(r['joint'][1]-math.sin(math.radians(r['deg'])))<1.e-8
+    assert set(r['hits'])=={k.split()[0] for k,v in r['checks'].items() if v[1]>1.e-5}
+rail_castings=read(ga_folder/'railbox.json')
+rail_arms=read(ga_folder/'railarms.json')
+rail_original={k for k in sloped_parts|set(linked_set) if not k.startswith(('GASlopeHead','GAForm','GALinkArm'))}
+rail_parts=rail_original|set(rail_castings)|set(rail_arms)
+assert len(rail_parts)==220
+assert features(ga_folder/'RailFit.FCStd')=={k:'Part::Feature' for k in rail_parts}
+rail_fit=read(ga_folder/'rail-fit.json')
+assert len(rail_fit['pairs_mm3'])==442 and max(rail_fit['pairs_mm3'].values())<.001
+for row in rail_fit['support'].values():
+    assert all(.96<r['bearing_mm2']/r['face_mm2']<.98 for r in row.values())
+rail_trace=read(ga_folder/'rail-trace.json')
+assert 7.84<rail_trace['gasket']['band_mm'][1]<7.85
+assert 1.7<rail_trace['heads']['AA']['mean_mm']<1.9 and 3<rail_trace['heads']['AMC']['mean_mm']<3.2
+rail_export=read(ga_folder/'rail-exchange.json')
+assert set(rail_export)=={'RailBox-GARailHeadL','RailBox-GARailHeadR'}
+for r in rail_export.values():
+    assert r['adaptive_delta_mm3']<.001 and r['boundary_mm']<.001 and r['centroid_delta_mm']<.001
+rail_motion=read(ga_folder/'rail-sweep.json')
+rail_limits=read(ga_folder/'rail-limits.json')
+assert set(rail_motion)==set(rail_limits)==set(link_motion)
+assert read(ga_folder/'rail-check.json')==link_motion
+for tag,r in rail_motion.items():
+    assert abs(r['peak_rad']-link_sweep[tag]['peak_rad'])<1.e-9
+    assert all(v[1]>.31 and v[2]==0 for v in r['samples'])
+    bounds=r['bounds']
+    assert bounds[0][0]==0 and bounds[-1][1]==r['peak_rad']
+    assert all(a[1]==b[0] for a,b in zip(bounds,bounds[1:]))
+    assert min(x[-1] for x in bounds)==r['lower_mm']>.04
+    distances={angle:d for angle,d,overlap in r['samples']}
+    for lo,hi,mid,d,lower in bounds:
+        assert mid==(lo+hi)/2 and distances[mid]==d and abs(d-r['radius_mm']*(hi-lo)/2-lower)<1.e-8
+    assert rail_limits[tag]['Cork'][0]>.24 and rail_limits[tag]['Cover'][0]>1.3
+    assert all(gap>.09 and overlap==0 for gap,overlap in rail_limits[tag].values())
+rail_service=read(ga_folder/'rail-service.json')
+assert [r['mm'] for r in rail_service if r['hits']]==[22,26,30,40]
+assert len(rail_service)==len(link_pull)
+for new,old in zip(rail_service,link_pull):
+    assert new['joint']==old['joint'] and new['shift']==old['shift']
+    assert set(new['hits'])=={k.split()[0] for k,v in new['checks'].items() if v[1]>1.e-5}
+rail_detail=read(ga_folder/'rail-detail.json')
+assert .31<rail_detail['EB'][-1]['arm_cover_mm']<.32 and min(rail_detail['projected'].values())>0
+for k in ('GASlopeHeadR','GAFormCoverR'):
+    assert abs(rail_detail['strip'][k]-rail_detail['strip']['area_mm2'])<.001
+# GA retainer contacts, complete stroke ranges and tube service path.
+clip_set=read(ga_folder/'clipset.json')
+clip_parts={k for k in rail_parts if not k.startswith('GABenchBlock')}|set(clip_set)
+assert len(clip_parts)==224 and features(ga_folder/'ClipFit.FCStd')=={k:'Part::Feature' for k in clip_parts}
+clip_fit=read(ga_folder/'clip-fit.json')
+assert len(clip_fit['pairs_mm3'])==202 and max(clip_fit['pairs_mm3'].values())<.001
+clip_bail=read(ga_folder/'clip-bail.json')
+for hand in 'RL':
+    fit=clip_fit['contact'][hand]
+    contacts={k for k in clip_parts if k.endswith(hand) and k.startswith(('GAClipBlock','GASlopeTube'))}
+    assert set(fit['spring_mm'])==contacts and len(contacts)==8 and max(fit['spring_mm'].values())<1.e-6
+    assert abs(fit['pin_radial_mm']-.2)<1.e-6 and fit['bail_mm']<1.e-6
+    seats=clip_bail[hand]['contacts']
+    assert len(seats)==2 and all(abs(c['pin_mm']-.2)<1.e-6 and c['seat_mm']<1.e-6 for c in seats)
+    poses=clip_bail[hand]['poses']
+    assert [p['deg'] for p in poses]==[0,1,3,8,15,25,40,60,80]
+    assert poses[1]['cover_mm3']>230 and all(max(v for k,v in p.items() if k.endswith('_mm3'))>.001 for p in poses[1:])
+    assert not any(poses[0].values())
+clip_sweep=read(ga_folder/'clip-sweep.json')
+assert set(clip_sweep)==set(rail_motion)
+for tag,results in clip_sweep.items():
+    for kind in ('arm','rod'):
+        r=results[kind]
+        speed=rail_motion[tag]['radius_mm'] if kind=='arm' else 55
+        intervals=r['intervals']
+        assert abs(speed-r['speed'])<1.e-8 and intervals[0][0]==0
+        assert abs(intervals[-1][1]-rail_motion[tag]['peak_rad'])<1.e-9
+        assert all(a[1]==b[0] for a,b in zip(intervals,intervals[1:]))
+        assert min(row[-1] for row in intervals)==r['lower_mm']>0
+        assert all(a<b and abs(d-speed*(b-a)/2-lower)<1.e-8 for a,b,d,lower in intervals)
+clip_path=read(ga_folder/'clip-path.json')
+assert clip_path['tube']=='IAR' and clip_path['outside_mm3']==dict(Tube=0,SealInner=0,SealOuter=0)
+obstacles=set(clip_path['obstacles'])
+assert len(obstacles)==65 and {'GASlopeCaseR','GARailHeadR'}<=obstacles<=clip_parts
+assert len(clip_path['bands'])==7 and len(clip_path['samples'])==73
+steps=clip_path['stages']
+assert len(steps)==9 and steps[0]['start'][0]==0 and steps[-1]['end'][0]==245
+assert all(a['end']==b['start'] for a,b in zip(steps,steps[1:]))
+for i,step in enumerate(steps):
+    assert step['axial']==(step['start'][1:]==step['end'][1:])
+    assert min(t[-1] for t in step['checks'])==step['lower_mm']>0
+    clip_interval_ends={}
+    for j,k,a,b,speed,d,lower in step['checks']:
+        assert 0<=j<7 and k in obstacles and clip_interval_ends.get((j,k),0)==a<b<=1
+        assert abs(d-speed*(b-a)/2-lower)<1.e-9 and (speed==0)==step['axial']
+        clip_interval_ends[j,k]=b
+    assert set(clip_interval_ends.values())=={1}
+    for offset,end in enumerate(('start','end')):
+        p=clip_path['samples'][(i+offset)*8]
+        assert [p['mm'],p['deg'],p['dx']]==[step[end][j] for j in (0,1,3)]
+clip_js=(root/'viewer/clipset.js').read_text(encoding='utf8').splitlines()
+for var,values in [('clipPath',clip_path['samples']),('clipBail',clip_bail['L']['poses'])]:
+    if var=='clipBail':values=[dict(p,hits=['GAClipBailL'] if p['deg'] else []) for p in values]
+    assert 'const '+var+'='+json.dumps(values,separators=(',',':'))+';' in clip_js
+# Revised wire pivots and service interference. Keep the failed cases reproducible.
+pivot_box=read(ga_folder/'pivotbox.json')
+pivot_items={k for k in clip_parts if not k.startswith(('GAClipBail','GARailHead'))}|set(pivot_box)
+pivot_fit=read(ga_folder/'pivot-fit.json')
+assert len(pivot_items)==224 and features(ga_folder/'PivotFit.FCStd')=={k:'Part::Feature' for k in pivot_items}
+assert len(pivot_fit['seated_mm3'])==192 and max(pivot_fit['seated_mm3'].values())<.001
+assert len(pivot_fit['service_mm3'])==139
+conflicts={k for k,v in pivot_fit['service_mm3'].items() if v>.001}
+assert len(conflicts)==19 and 'GAPivotBailL HXElbowL' in conflicts
+access_parts=set(pivot_fit['context'])|{k for k in pivot_items if k.startswith(('GAPivotHead','GASlopeCase','GASlopeTube','GASlopeSeal'))}
+assert len(access_parts)==60 and features(ga_folder/'TubeAccess.FCStd')=={k:'Part::Feature' for k in access_parts}
+exchange=read(ga_folder/'pivot-exchange.json')
+assert set(exchange)=={'PivotBox-GAPivotHeadL','PivotBox-GAPivotHeadR'}
+assert all(max(r[k] for k in ('boundary_mm','adaptive_delta_mm3','centroid_delta_mm'))<.001 for r in exchange.values())
+pivot_motion=read(ga_folder/'pivot-motion.json')
+assert pivot_motion['metrics']['convergence_mm_per_mm']<1.e-5
+for h,report in pivot_motion['banks'].items():
+    assert len(report['contacts'])==2 and all(c['seat_mm']<1.e-6 and abs(c['pin_mm']-.2)<1.e-6 for c in report['contacts'])
+    poses=report['poses']
+    assert len(poses)==20 and poses[0]['deg']==0 and poses[-1]['deg']==90
+    assert max(p['lift_mm'] for p in poses)==10.5 and poses[1]['rigid_cover_mm3']>86
+    assert max(max(p['overlap_mm3'].values()) for p in poses)==0
+    assert all(abs(p['pin_slide_mm'])<1 and abs(p['length_change_mm'])<1.e-6 for p in poses)
+    assert min(p['deg'] for p in poses if p['service_mm3'].get('GAOffsetHXUpper'+h,0)>.001)==55
+    assert (poses[0]['service_mm3'].get('HXElbow'+h,0)>.001)==(h=='L')
+assert set(pivot_motion['banks'])=={'R','L'}
+pivot_browser=(root/'viewer/pivotbox.js').read_text(encoding='utf8').splitlines()
+def pivot_variable(name):
+    prefix='const '+name+'='
+    return json.loads(next(line[len(prefix):-1] for line in pivot_browser if line.startswith(prefix)))
+assert pivot_variable('pivotPoses')==pivot_motion['banks']['L']['poses']
+assert pivot_variable('accessContext')==pivot_fit['context']
+flex_meshes=pivot_variable('pivotMeshes')
+assert {float(k) for k in flex_meshes}=={p['lift_mm'] for p in poses if p['lift_mm']}
+for mesh in flex_meshes.values():
+    raw=zlib.decompress(base64.b64decode(mesh['payload'],validate=True))
+    assert len(raw)==6*(mesh['count']+mesh['faces']) and min(mesh['span'])>0
+    assert max(i for i, in struct.iter_unpack('<H',raw[6*mesh['count']:]))<mesh['count']
+witness=read(ga_folder/'access-witness.json')
+access_browser=pivot_variable('accessTrials')
+assert set(witness)==set(access_browser)==set(clip_sweep)
+for tag,samples in witness.items():
+    route=read(ga_folder/('access-'+tag+'.json'))
+    assert route['tube']==tag and route['outside_mm3']==clip_path['outside_mm3']
+    assert len(route['samples'])==73 and len(route['stages'])==9 and route['samples'][-1]['mm']==245
+    assert len(set(route['obstacles']))==81 and set(route['obstacles'])<=pivot_items|access_parts
+    assert {k for k in pivot_fit['context'] if k.endswith(tag[-1])}<=set(route['obstacles'])
+    assert len(samples)==len(access_browser[tag])==11 and samples[0]['sample']==0 and samples[-1]['sample']==72
+    assert (max(samples[0]['checks_mm3'].values())>.001)==(tag[1]=='B')
+    assert any(p['hits'] for p in access_browser[tag])
+    for r,b in zip(samples,access_browser[tag]):
+        hits={k for pair,v in r['checks_mm3'].items() if v>.001 for k in pair.split()}
+        assert b==dict(route['samples'][r['sample']],hits=sorted(hits))
+        assert all('GASlope'+stem+tag+' GAPivotHead'+tag[-1] in r['checks_mm3'] for stem in ('Tube','SealInner','SealOuter'))
+    for step in route['stages']:
+        assert min(r[-1] for r in step['checks'])==step['lower_mm']
+        for j,k,a,b,speed,d,bound in step['checks']:
+            assert 0<=j<7 and k in route['obstacles'] and 0<=a<b<=1 and abs(d-speed*(b-a)/2-bound)<1.e-8
+# The thermal fixture is a comparison in the GA frame. No old flanges or bails
+# from the installed engine should be counted a second time.
+thermal_fit=read(ga_folder/'thermal-fit.json')
+thermal_new=set(read(ga_folder/'portjoints.json'))|set(read(ga_folder/'heatshell.json'))
+thermal_items={k for k in pivot_items if not k.startswith('GAPivotHead')}|thermal_new|set(thermal_fit['kept'])
+assert len(thermal_items)==258 and features(ga_folder/'ThermalFit.FCStd')=={k:'Part::Feature' for k in thermal_items}
+assert len(thermal_fit['pairs_mm3'])==324 and not thermal_fit['conflicts_mm3']
+assert max(thermal_fit['pairs_mm3'].values())<.001
+thermal_seats=read(ga_folder/'thermal-seats.json')
+assert set(thermal_seats)==set(thermal_fit['seats'])=={'AL','AR','BL','BR'}
+for pos,r in thermal_seats.items():
+    seat=thermal_fit['seats'][pos]
+    assert seat['size_mm']==[37,43,2] and abs(r['ring_mm2']-math.pi*(18.5*21.5-15*18))<.001
+    assert abs(seat['head_mm2']-r['land_mm2'])<.001 and abs(seat['pipe_mm2']-r['pipe_mm2'])<.001
+    assert 210<r['backed_mm2']<215<r['pipe_mm2']<r['land_mm2']<r['ring_mm2']
+    assert len(r['tracks_mm'])==9 and all(0<c<b-1 for a,b,c in r['tracks_mm'])
+thermal_exchange=read(ga_folder/'thermal-exchange.json')
+assert set(thermal_exchange)=={k+h for k in ('PortJoints-GAThermHead','HeatShell-GAThermElbow') for h in 'LR'}
+assert all(max(r[k] for k in ('boundary_mm','adaptive_delta_mm3','centroid_delta_mm'))<.001 for r in thermal_exchange.values())
+thermal_js=(root/'viewer/portjoints.js').read_text(encoding='utf8').splitlines()
+def thermal_variable(name):
+    prefix='const '+name+'='
+    return json.loads(next(line[len(prefix):-1] for line in thermal_js if line.startswith(prefix)))
+thermal_bails=read(ga_folder/'thermal-release.json')
+assert thermal_variable('thermalBails')==thermal_bails and thermal_variable('thermalFixed')==thermal_fit['kept']
+for h,angle in [('L',26),('R',60)]:
+    poses=thermal_bails[h]
+    assert len(poses)==20 and next(p['deg'] for p in poses if p['hits'])==angle
+    # Detach the heater elbow and connecting pipe without changing the prescribed motion.
+    loose={'GAThermElbow'+h,'GAPathPipe'+h,'FlowPipe'+h}
+    first=next(p for p in poses if set(p['hits'])-loose)
+    assert first['deg']==(55 if h=='L' else 60) and set(first['hits'])-loose=={'GAThermUpper'+h}
+    assert next(p['deg'] for p in poses if 'GAThermPipeA'+h in p['hits'])==80
+    for p,old in zip(poses,pivot_motion['banks'][h]['poses']):
+        assert (p['deg'],p['lift_mm'])==(old['deg'],old['lift_mm'])
+        assert set(p['checks_mm3'])<=thermal_items and p['hits']==[k for k,v in p['checks_mm3'].items() if v>.001]
+        assert not any(k.startswith(('GARail','GAThermHead')) for k in p['hits'])
+thermal_stroke=read(ga_folder/'thermal-stroke.json')
+thermal_cross=read(ga_folder/'thermal-crossing.json')
+thermal_moves=thermal_variable('thermalPulls')
+assert set(thermal_stroke)==set(thermal_cross)==set(thermal_moves)==set(rail_motion)
+for tag,r in thermal_stroke.items():
+    assert r['peak_rad']==rail_motion[tag]['peak_rad'] and min(a[-1] for a in r['bounds'])==r['lower_mm']>.04
+    assert r['bounds'][0][0]==0 and r['bounds'][-1][1]==r['peak_rad']
+    assert all(a[1]==b[0] for a,b in zip(r['bounds'],r['bounds'][1:]))
+    assert all(d>.31 and v==0 for a,d,v in r['samples'])
+    route=read(ga_folder/('thermal-'+tag+'.json'))
+    assert route['outside_mm3']==clip_path['outside_mm3'] and route['tube']==tag
+    assert len(set(route['obstacles']))==82 and set(route['obstacles'])<=thermal_items
+    assert len(route['stages'])==9 and route['samples']==read(ga_folder/('access-'+tag+'.json'))['samples']
+    for step in route['stages']:
+        assert min(v[-1] for v in step['checks'])==step['lower_mm']
+        for j,k,a,b,speed,d,bound in step['checks']:
+            assert k in route['obstacles'] and abs(d-speed*(b-a)/2-bound)<1.e-8
+    assert len(route['witness'])==11 and not route['witness'][0]['hits']
+    browser=thermal_moves[tag]
+    assert any(p['hits'] for p in browser)
+    assert [p for p in browser if not p.get('ring')]==[dict(route['samples'][t['sample']],hits=t['hits']) for t in route['witness']]
+    for t in route['witness']:
+        assert t['hits']==sorted({k for pair,v in t['checks_mm3'].items() if v>.001 for k in pair.split()})
+    assert len(thermal_cross[tag])==17
+    peak=max(thermal_cross[tag],key=lambda x:x['overlap_mm3'])
+    assert (peak['overlap_mm3']>.001)==(tag[:2] in ('IA','EB'))
+    if peak['overlap_mm3']>.001:
+        p=next(p for p in browser if p.get('ring'))
+        assert p['hits']==['GASlopeSealInner'+tag,peak['seal']] and p['mm']==peak['mm']
+        a,b=route['samples'][64::8]
+        u=(p['mm']-a['mm'])/(b['mm']-a['mm'])
+        assert all(abs(x+(y-x)*u-z)<1.e-8 for x,y,z in zip(a['shift'],b['shift'],p['shift']))
+breather=read(ga_folder/'breather-check.json')
+revised=(updated-{'VacPlenum','VacLine10'})|set(breather['context'])|set(read(ga_folder/'breatherpad.json'))|set(read(ga_folder/'breatherintake.json'))
+assert len(revised)==192 and not set(breather['replaced']).intersection(revised)
+assert features(ga_folder/'BreatherFit.FCStd')=={k:'Part::Feature' for k in revised}
+assert not breather['conflicts_mm3']
+for group,n in [('obstruction_mm3',11),('lift40_mm3',6),('trial_mm3',89),('external_mm3',34)]:
+    assert len(breather[group])==n and max(breather[group].values())<.001
+assert len(breather['previous_gap_mm'])==13 and min(breather['previous_gap_mm'].values())>0
+assert set(breather['seats_mm2'])=={'L','R','TBSeal','AuxGAValve'} and min(breather['seats_mm2'].values())>900
+assert min(breather['service_gap_mm'].values())>=3 and breather['service_gap_mm']['GASeatReturn']>6
+assert read(ga_folder/'breather-lengths.json')==dict(Feed=254,Bypass=304.8,PCV=254,Vent=203.2)
+flow=read(ga_folder/'heater-flow-check.json')
+assert len(flow['common_mm3'])==142 and max(flow['common_mm3'].values())<.001
+assert len(flow['travel'])==15 and min(min(p['clearance_mm'].values()) for p in flow['travel'])>6
+for h in 'LR':
+    side=flow['sides'][h]
+    assert min(side['port_contacts_mm2'])>0 and side['blocked_mm3']==[0,0,0]
+    assert side['clearance_mm']['carrier']>6 and side['clearance_mm']['socket']==.25
+flow_parts=set(read(ga_folder/'heaterflow.json'))
+flow_refs=set('SupportBar HXElbowL HXElbowR LinkRod AuxHose AuxCap'.split())
+assert features(ga_folder/'FlowFit.FCStd')=={k:'Part::Feature' for k in flow_parts|flow_refs}
+intake=read(ga_folder/'intake-check.json')
+assert min(intake['contacts_mm2'].values())>0 and len(intake['contacts_mm2'])==14
+assert max(intake['common_mm3'].values())<.001
+assert {k for k,v in intake['external_mm3'].items() if v>.001}=={k+' RouteRegulator' for k in ['InRunnerL','InBootAL','InPlenum']}
+assert intake['poses']==json.loads((root/'viewer/induction.js').read_text().split('const jetPose=')[1].strip()[:-1])
+jets={k for k in read(ga_folder/'injection.json') if k.startswith('Jet')}
+fitted=set(read(ga_folder/'induction.json'))|jets|set(read(ga_folder/'throttle.json'))|{'GAHeadL','GAHeadR'}
+assert len(fitted)==60 and features(ga_folder/'IntakeFit.FCStd')=={k:'Part::Feature' for k in fitted}
+for title,keys in [('flow',['HeaterFlow-FlowReturn']),('induction',['Induction-InRunnerL','Induction-InRunnerR','Induction-InPlenum']),('throttle',['Throttle-TBHousing'])]:
+    audit=read(ga_folder/(title+'-exchange.json'))
+    assert set(audit)==set(keys)
+    for a in audit.values():
+        assert a['adaptive_delta_mm3']<.1 and a['centroid_delta_mm']<.001 and a['boundary_mm']<.001
+loop_fit=read(ga_folder/'loop-check.json')
+air_fit=read(ga_folder/'induction-fit-check.json')
+for report in [loop_fit,air_fit]:
+    for kind in ['local_mm3','external_mm3']:
+        assert report[kind] and max(report[kind].values())<.001
+assert min(loop_fit['clearance_mm'].values())>41
+assert all(v<.001 or k.split()[-1] in loop_fit['removed'] for k,v in intake['external_mm3'].items())
+assert len(air_fit['contact_mm2'])==4 and min(air_fit['contact_mm2'].values())>0
+assert air_fit['clock_deg']==-10 and air_fit['tray']['BoxCover']['straight_mm3']>0
+assert min(r['clearance_mm'] for r in air_fit['tray'].values())>10
+length=read(ga_folder/'fuel-lengths.json')
+assert length['Bridge']==863.6 and length['Delivery']==210 and length['Return']==820
+assert all(length['Elbow'+k]==76.2 for k in ['LA','LF','RA','RF'])
+assert read(ga_folder/'control-lengths.json')=={'AirIn':254,'AirOut':304.8,'Start':431.8}
+extra=read(ga_folder/'controls-exchange.json')
+assert set(extra)=={'AirControls-AuxGA'+k for k in ['Pin','Spring','Distributor']}
+for row in extra.values():
+    assert row['boundary_mm']<.001 and row['centroid_delta_mm']<.001 and row['adaptive_delta_mm3']<.1
+pose=json.loads((root/'viewer/fuelloop.js').read_text().split('const fuelPose=')[1].strip()[:-1])
+assert pose=={k:loop_fit[k] for k in ['regulator','removed']}
+gas_parts=fitted|set(read(ga_folder/'fuelloop.json'))|{k for k in read(ga_folder/'injection.json') if k.startswith('DReg')}
+induct=(gas_parts-{'InPlenum'})|set(read(ga_folder/'airbox.json'))|set(read(ga_folder/'aircontrols.json'))
+for title,keys,expected in [('LoopFit',gas_parts,82),('BreathingFit',induct,109)]:
+    assert len(keys)==expected and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in keys}
+jet_fit=read(ga_folder/'injection-check.json')
+assert set(jet_fit['open_inlet_gaps_mm'])=={'LF','LA','RF','RA'}
+assert set(jet_fit['open_inlet_gaps_mm'].values())=={24.7}
+assert len(jet_fit['contacts_mm2'])==20 and min(jet_fit['contacts_mm2'].values())>0
+assert max(jet_fit['common_mm3'].values(),default=0)<.001
+jet_keys=set(read(ga_folder/'injection.json'))|set(read(ga_folder/'fuelrails.json'))
+assert len(jet_keys)==40 and features(ga_folder/'InjectionFit.FCStd')=={k:'Part::Feature' for k in jet_keys}
+branches=read(ga_folder/'branch-check.json')
+guide_keys=set(read(ga_folder/'heatguides.json'))|set('SupportBar GAAirInlet GAAirOutlet AuxPipeL AuxPipeR HXElbowL HXElbowR HXFrontL HXFrontR'.split())
+assert len(guide_keys)==19 and features(ga_folder/'BranchFit.FCStd')=={k:'Part::Feature' for k in guide_keys}
+pose=json.loads((root/'viewer/heatguides.js').read_text().split('const guidePose=')[1].strip()[:-1])
+assert set(branches)=={'L','R'} and pose=={k:v['shift_mm'] for k,v in branches.items()}
+for h,r in branches.items():
+    assert r['lid_mm']==[43,87,15] and len(r['seats_mm2'])==4 and min(r['seats_mm2'])>0
+    # This trial has unresolved gaps and overlaps, and must stay off the installed car.
+    assert r['solid_inside_probe_mm3']==960 and r['end_contact_mm2']>0 and r['fan_gap_mm']>0
+    assert r['comparison_mm3']['GuideDuct'+h+' SupportBar']>0
+    assert r['comparison_mm3']['GuideDuct'+h+' HXElbow'+h]>0
 hood=read(ga_folder/'hooddetail.json')
 tubes={k for k,r in hood.items() if r[4]=='Headlamp drains'}
 assert len(tubes)==4
@@ -912,7 +1624,6 @@ assert travel['poses'][0]['angle']==0 and travel['poses'][-1]['angle']==60
 assert all(a['angle']<b['angle'] for a,b in zip(travel['poses'],travel['poses'][1:]))
 assert not any(p['mesh_contacts'] for p in travel['poses'])
 assert {'LiftNose','LiftWellL','LiftWellR','F05L','F05R','BrowL','BrowR'}<=set(travel['fixed'])
-import math
 def pivot_transform(x,z,params):
     a,dx,dz=params
     c,s=math.cos(math.radians(a)),math.sin(math.radians(a))
@@ -1113,6 +1824,46 @@ for p in poses:
     assert p['gap_mm']['TrialSocket ShiftBall']>=.119 and p['gap_mm']['LinkRod SupportBar']>13.7
     assert min(p['gap_mm']['LinkRod HX'+s+'L'] for s in ('Upper','Lower'))>11.39
 
+# The later hanger and pump hardware supersede only the occurrences named by the audits.
+updated=set(installed_connections)
+for study,report,old,contacts,pairs in [('hungexhaust','hanger-check',33,27,83),
+                                        ('pumphardware','pump-fitting-check',4,26,38)]:
+    fields=read(ga_folder/(study+'.json'))
+    fit=read(ga_folder/(report+'.json'))
+    replaced=fit['replacements']
+    assert len(set(replaced.values()))==old and set(replaced)<=set(fields)
+    assert set(replaced.values())<=updated and not updated.intersection(fields)
+    updated.difference_update(replaced.values())
+    updated.update(fields)
+    assert len(fit['contacts_mm2'])==contacts and min(fit['contacts_mm2'].values())>0
+    assert len(fit['tested_mm3'])>=pairs and max(fit['tested_mm3'].values())<.001
+    js=(root/'viewer'/(study+'.js')).read_text()
+    assert json.loads(js.split('const '+study+'Originals=')[1].split(';')[0])==list(replaced.values())
+assert updated=={k for k,v in features(ga_folder/'HangerDrive.FCStd').items() if v=='Part::Feature'}
+assert len(updated)==973 and 'BraceTrial' not in updated
+old_flow=set('GAAirInlet GAAirOutlet HXFrontL HXFrontR AuxPipeL AuxPipeR'.split())
+assert old_flow<=updated
+registered=(updated-old_flow)|flow_parts
+assert set(loop_fit['removed'])<=registered and registered&induct=={'GAHeadL','GAHeadR'}
+registered=(registered-set(loop_fit['removed']))|induct
+assert len(registered)==1084 and registered=={k for k,v in features(ga_folder/'InductionDrive.FCStd').items() if v=='Part::Feature'}
+assert (updated-old_flow)|flow_parts=={k for k,v in features(ga_folder/'FlowDrive.FCStd').items() if v=='Part::Feature'}
+hanger=read(ga_folder/'hanger-check.json')
+gaps=hanger['gaps_mm']
+assert abs(gaps['inside_studs']-19.25*25.4)<.001 and min(gaps.values())>1
+assert abs(2*hanger['inner_bolt_centres_y'][1]-8-gaps['inside_studs'])<.001
+assert abs(gaps['upper_studs']+8-2*hanger['boss_x_y_z'][1])<.001
+for side in 'LR':
+    assert gaps['hook_to_pipe_'+side]>1 and gaps['pipe_to_pipe_'+side]>2
+sweep=read(ga_folder/'hanger-clearance.json')
+assert [(p['dx'],p['dy']) for p in sweep['travel']]==[(p['dx'],p['dy']) for p in poses]
+assert all(len(p['gaps_mm'])==4 and min(p['gaps_mm'].values())>27 for p in sweep['travel'])
+assert set(sweep['heater'])=={'L','R'}
+assert all(min(h['end_gaps_mm'].values())>0 for h in sweep['heater'].values())
+assert (ga_folder/'hanger.svg').is_file()
+case_check=read(ga_folder/'hanger-exchange.json')['HungExhaust-HungCover']
+assert case_check['adaptive_delta_mm3']<.1 and case_check['centroid_delta_mm']<.001 and case_check['boundary_mm']<.001
+
 # Separate static body trial. Keep old and new positions independently inspectable.
 body_pose=read(ga_folder/'body-pose.json')
 body_check=read(ga_folder/'body-fit.json')
@@ -1306,6 +2057,18 @@ gaps=dimensions["clearance_mm"]
 assert {"DoorSkinL G34L","DoorSkinR G34R","GloveBin DashShelf"} <= set(gaps)
 assert len(gaps)==14 and min(gaps.values())>0
 assert gaps["DialPlate CrashPad"]<1.0 and gaps["TachRim SwitchShell"]>4
+assert gaps["CrashPad G01"]>4
+sightlines=read(cabin/"sightlines.json")
+assert len(sightlines)==len({tuple(r['eye_mm']) for r in sightlines})==15
+for r in sightlines:
+    shot=r['through_glass_and_blocked']
+    assert set(shot)=={'Combi','Tach','Speed'} and all(a==b and a>0 for a,b in shot.values())
+trim_check=read(ga_folder/'dash-glass.json')
+assert set(trim_check['clearance_mm'])=={'CrashPad','G01','G02','U04'}
+assert min(trim_check['clearance_mm'].values())>0 and max(trim_check['common_mm3'].values())<.001
+dash_keys={k for k,v in fittings.items() if v[4]!='Door furniture'}
+dash_keys.update('G01 G02 U01 U03 U04 G03L G03R G04 G05L G05R G06 DashStrip'.split())
+assert features(ga_folder/'DashFit.FCStd')=={k:'Part::Feature' for k in dash_keys}
 tail_pairs = 0
 for name, count, pairs in [("Hatch", 24, 49), ("Bumper", 6, 25)]:
     keys = groups[name]

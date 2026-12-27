@@ -1,0 +1,24 @@
+{
+  "GAGridHeadL": [
+    "Offset stud casting with trial rocker pads L",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      -235.0,
+      0.0
+    ],
+    "GA head grid"
+  ],
+  "GAGridHeadR": [
+    "Offset stud casting with trial rocker pads R",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      235.0,
+      0.0
+    ],
+    "GA head grid"
+  ]
+}

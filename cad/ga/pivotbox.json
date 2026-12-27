@@ -1,0 +1,46 @@
+{
+  "GAPivotHeadL": [
+    "Three-stud head with aligned hinge bosses L",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      -235.0,
+      0.0
+    ],
+    "GA pivot study"
+  ],
+  "GAPivotHeadR": [
+    "Three-stud head with aligned hinge bosses R",
+    "P089-46",
+    "#b0aea3",
+    [
+      0.0,
+      235.0,
+      0.0
+    ],
+    "GA pivot study"
+  ],
+  "GAPivotBailR": [
+    "Aligned valve cover bail R",
+    "P090-54",
+    "#a2a9aa",
+    [
+      0.0,
+      330.0,
+      0.0
+    ],
+    "GA pivot study"
+  ],
+  "GAPivotBailL": [
+    "Aligned valve cover bail L",
+    "P090-54",
+    "#a2a9aa",
+    [
+      -0.0,
+      -330.0,
+      0.0
+    ],
+    "GA pivot study"
+  ]
+}

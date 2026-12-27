@@ -1,0 +1,320 @@
+{
+  "IAL": {
+    "nearest": "GAGridWasher3L",
+    "axis_distance_mm": 18.102441283146767,
+    "axis_station_mm": 250.0712175396098,
+    "metal_bound_mm": 4.0024412831467675,
+    "outer_bound_mm": 2.5924412831467674,
+    "inner_bound_mm": 4.492441283146768,
+    "candidates": [],
+    "poses_mm3": {
+      "0": {},
+      "5": {},
+      "10": {},
+      "15": {},
+      "20": {},
+      "23.82": {},
+      "25": {},
+      "26.32": {},
+      "30": {},
+      "35": {},
+      "40": {},
+      "45": {},
+      "50": {},
+      "55": {},
+      "60": {},
+      "65": {},
+      "75": {},
+      "269": {}
+    }
+  },
+  "EAL": {
+    "nearest": "GAGridWasher1L",
+    "axis_distance_mm": 12.488818394210089,
+    "axis_station_mm": 246.64597184419023,
+    "metal_bound_mm": -1.6111816057899109,
+    "outer_bound_mm": -3.021181605789911,
+    "inner_bound_mm": -1.1211816057899107,
+    "candidates": [
+      "GAGridWasher1L",
+      "GAGridNut1L"
+    ],
+    "poses_mm3": {
+      "0": {},
+      "5": {},
+      "10": {},
+      "15": {
+        "GAPathTubeEAL GAGridWasher1L": 2.64448
+      },
+      "20": {
+        "GAPathTubeEAL GAGridWasher1L": 0.01711,
+        "GAPathTubeEAL GAGridNut1L": 0.00604,
+        "GAPathSealOuterEAL GAGridWasher1L": 40.29506
+      },
+      "20.4": {
+        "GAPathTubeEAL GAGridWasher1L": 0.59146,
+        "GAPathTubeEAL GAGridNut1L": 0.01855,
+        "GAPathSealOuterEAL GAGridWasher1L": 34.6898,
+        "GAPathSealOuterEAL GAGridNut1L": 0.46013
+      },
+      "22.9": {
+        "GAPathTubeEAL GAGridNut1L": 0.3617,
+        "GAPathSealOuterEAL GAGridNut1L": 6.77014
+      },
+      "25": {
+        "GAPathTubeEAL GAGridNut1L": 1.0227,
+        "GAPathSealOuterEAL GAGridNut1L": 9.62664
+      },
+      "30": {
+        "GAPathTubeEAL GAGridNut1L": 0.86559,
+        "GAPathSealOuterEAL GAGridNut1L": 14.02298
+      },
+      "35": {},
+      "40": {},
+      "45": {},
+      "50": {},
+      "55": {},
+      "60": {},
+      "65": {},
+      "75": {},
+      "269": {}
+    }
+  },
+  "IBL": {
+    "nearest": "GAGridWasher5L",
+    "axis_distance_mm": 16.612700431707562,
+    "axis_station_mm": 246.82523949085675,
+    "metal_bound_mm": 2.5127004317075627,
+    "outer_bound_mm": 1.1027004317075626,
+    "inner_bound_mm": 3.002700431707563,
+    "candidates": [],
+    "poses_mm3": {
+      "0": {},
+      "5": {},
+      "10": {},
+      "15": {},
+      "20": {},
+      "20.58": {},
+      "23.08": {},
+      "25": {},
+      "30": {},
+      "35": {},
+      "40": {},
+      "45": {},
+      "50": {},
+      "55": {},
+      "60": {},
+      "65": {},
+      "75": {},
+      "269": {}
+    }
+  },
+  "EBL": {
+    "nearest": "GAGridNut7L",
+    "axis_distance_mm": 12.911337024645293,
+    "axis_station_mm": 260.76373841291536,
+    "metal_bound_mm": -1.1886629753547062,
+    "outer_bound_mm": -2.5986629753547064,
+    "inner_bound_mm": -0.698662975354706,
+    "candidates": [
+      "GAGridWasher7L",
+      "GAGridNut7L"
+    ],
+    "poses_mm3": {
+      "0": {},
+      "5": {},
+      "10": {},
+      "15": {},
+      "20": {
+        "GAPathTubeEBL GAGridWasher7L": 0.47877
+      },
+      "25": {
+        "GAPathTubeEBL GAGridWasher7L": 0.0855,
+        "GAPathSealOuterEBL GAGridWasher7L": 23.52927
+      },
+      "30": {
+        "GAPathTubeEBL GAGridNut7L": 1.71144,
+        "GAPathSealOuterEBL GAGridNut7L": 8.29028
+      },
+      "34.51": {
+        "GAPathTubeEBL GAGridNut7L": 0.99925,
+        "GAPathSealOuterEBL GAGridNut7L": 20.71588
+      },
+      "35": {
+        "GAPathTubeEBL GAGridNut7L": 1.37741,
+        "GAPathSealOuterEBL GAGridNut7L": 18.01849
+      },
+      "37.01": {
+        "GAPathTubeEBL GAGridNut7L": 3.07873,
+        "GAPathSealOuterEBL GAGridNut7L": 0.15622
+      },
+      "40": {},
+      "45": {},
+      "50": {},
+      "55": {},
+      "60": {},
+      "65": {},
+      "75": {},
+      "269": {}
+    }
+  },
+  "IAR": {
+    "nearest": "GAGridWasher3R",
+    "axis_distance_mm": 18.102441283146767,
+    "axis_station_mm": 250.0712175396098,
+    "metal_bound_mm": 4.0024412831467675,
+    "outer_bound_mm": 2.5924412831467674,
+    "inner_bound_mm": 4.492441283146768,
+    "candidates": [],
+    "poses_mm3": {
+      "0": {},
+      "5": {},
+      "10": {},
+      "15": {},
+      "20": {},
+      "23.82": {},
+      "25": {},
+      "26.32": {},
+      "30": {},
+      "35": {},
+      "40": {},
+      "45": {},
+      "50": {},
+      "55": {},
+      "60": {},
+      "65": {},
+      "75": {},
+      "269": {}
+    }
+  },
+  "EAR": {
+    "nearest": "GAGridWasher1R",
+    "axis_distance_mm": 12.488818394210089,
+    "axis_station_mm": 246.64597184419023,
+    "metal_bound_mm": -1.6111816057899109,
+    "outer_bound_mm": -3.021181605789911,
+    "inner_bound_mm": -1.1211816057899107,
+    "candidates": [
+      "GAGridWasher1R",
+      "GAGridNut1R"
+    ],
+    "poses_mm3": {
+      "0": {},
+      "5": {},
+      "10": {},
+      "15": {
+        "GAPathTubeEAR GAGridWasher1R": 2.64448
+      },
+      "20": {
+        "GAPathTubeEAR GAGridWasher1R": 0.01711,
+        "GAPathTubeEAR GAGridNut1R": 0.00604,
+        "GAPathSealOuterEAR GAGridWasher1R": 40.29506
+      },
+      "20.4": {
+        "GAPathTubeEAR GAGridWasher1R": 0.59146,
+        "GAPathTubeEAR GAGridNut1R": 0.01855,
+        "GAPathSealOuterEAR GAGridWasher1R": 34.6898,
+        "GAPathSealOuterEAR GAGridNut1R": 0.46013
+      },
+      "22.9": {
+        "GAPathTubeEAR GAGridNut1R": 0.3617,
+        "GAPathSealOuterEAR GAGridNut1R": 6.77014
+      },
+      "25": {
+        "GAPathTubeEAR GAGridNut1R": 1.0227,
+        "GAPathSealOuterEAR GAGridNut1R": 9.62664
+      },
+      "30": {
+        "GAPathTubeEAR GAGridNut1R": 0.86559,
+        "GAPathSealOuterEAR GAGridNut1R": 14.02298
+      },
+      "35": {},
+      "40": {},
+      "45": {},
+      "50": {},
+      "55": {},
+      "60": {},
+      "65": {},
+      "75": {},
+      "269": {}
+    }
+  },
+  "IBR": {
+    "nearest": "GAGridWasher5R",
+    "axis_distance_mm": 16.612700431707562,
+    "axis_station_mm": 246.82523949085675,
+    "metal_bound_mm": 2.5127004317075627,
+    "outer_bound_mm": 1.1027004317075626,
+    "inner_bound_mm": 3.002700431707563,
+    "candidates": [],
+    "poses_mm3": {
+      "0": {},
+      "5": {},
+      "10": {},
+      "15": {},
+      "20": {},
+      "20.58": {},
+      "23.08": {},
+      "25": {},
+      "30": {},
+      "35": {},
+      "40": {},
+      "45": {},
+      "50": {},
+      "55": {},
+      "60": {},
+      "65": {},
+      "75": {},
+      "269": {}
+    }
+  },
+  "EBR": {
+    "nearest": "GAGridNut7R",
+    "axis_distance_mm": 12.911337024645293,
+    "axis_station_mm": 260.76373841291536,
+    "metal_bound_mm": -1.1886629753547062,
+    "outer_bound_mm": -2.5986629753547064,
+    "inner_bound_mm": -0.698662975354706,
+    "candidates": [
+      "GAGridWasher7R",
+      "GAGridNut7R"
+    ],
+    "poses_mm3": {
+      "0": {},
+      "5": {},
+      "10": {},
+      "15": {},
+      "20": {
+        "GAPathTubeEBR GAGridWasher7R": 0.47877
+      },
+      "25": {
+        "GAPathTubeEBR GAGridWasher7R": 0.0855,
+        "GAPathSealOuterEBR GAGridWasher7R": 23.52932
+      },
+      "30": {
+        "GAPathTubeEBR GAGridNut7R": 1.71144,
+        "GAPathSealOuterEBR GAGridNut7R": 8.29028
+      },
+      "34.51": {
+        "GAPathTubeEBR GAGridNut7R": 0.99925,
+        "GAPathSealOuterEBR GAGridNut7R": 20.71588
+      },
+      "35": {
+        "GAPathTubeEBR GAGridNut7R": 1.37741,
+        "GAPathSealOuterEBR GAGridNut7R": 18.01849
+      },
+      "37.01": {
+        "GAPathTubeEBR GAGridNut7R": 3.07873,
+        "GAPathSealOuterEBR GAGridNut7R": 0.15622
+      },
+      "40": {},
+      "45": {},
+      "50": {},
+      "55": {},
+      "60": {},
+      "65": {},
+      "75": {},
+      "269": {}
+    }
+  }
+}

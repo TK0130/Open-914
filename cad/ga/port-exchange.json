@@ -1,0 +1,36 @@
+{
+  "PortHeads-GAPortHeadL": {
+    "faces": 603,
+    "edges": [
+      1930,
+      1930
+    ],
+    "boundary_mm": 8.486233565580459e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.14906932227313519,
+    "centroid_delta_mm": 3.304903224644325e-08,
+    "raw_adaptive_delta_mm3": 0.002994298469275236,
+    "raw_adaptive_centroid_mm": 3.0724068564459824e-08,
+    "method": "Gauss-Kronrod with knot spans",
+    "original_centroid_delta_mm": 2.1404052554324774e-05,
+    "volume_mm3": 2437214.2919197464,
+    "adaptive_delta_mm3": 0.0027613365091383457
+  },
+  "PortHeads-GAPortHeadR": {
+    "faces": 603,
+    "edges": [
+      1930,
+      1930
+    ],
+    "boundary_mm": 8.486233565580459e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.14906932087615132,
+    "centroid_delta_mm": 3.305429666279969e-08,
+    "raw_adaptive_delta_mm3": 0.0029943007975816727,
+    "raw_adaptive_centroid_mm": 3.072655913141818e-08,
+    "method": "Gauss-Kronrod with knot spans",
+    "original_centroid_delta_mm": 2.1404051248078583e-05,
+    "volume_mm3": 2437214.2919197525,
+    "adaptive_delta_mm3": 0.0027613434940576553
+  }
+}

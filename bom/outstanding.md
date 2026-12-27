@@ -2,9 +2,9 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,606 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,594 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,364 open rows, 1,921 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,351 open rows, 1,908 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
@@ -16,8 +16,8 @@ Of 2,364 open rows, 1,921 belong to these numbers, 296 [share a number with exis
 | [5 · Rear axle](#group-5) | 7 | 7 |
 | [6 · Wheels & brakes](#group-6) | 99 | 116 |
 | [7 · Controls & pedals](#group-7) | 87 | 106 |
-| [8 · Body, trim & ventilation](#group-8) | 400 | 469 |
-| [9 · Electrical & accessories](#group-9) | 361 | 394 |
+| [8 · Body, trim & ventilation](#group-8) | 389 | 457 |
+| [9 · Electrical & accessories](#group-9) | 360 | 393 |
 
 ## Group 0
 
@@ -959,7 +959,6 @@ Body, trim & ventilation
 | N 014 750 13 | 2 | 804-00 · Pan-head screw · M 6 X 10 · [P325-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=325)<br>905-00 · Pan-head screw · M 6 X 10 · [P444-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=444) |
 | 151 837 036 C | 2 | 804-00 · Door lock striker · [P325-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=325), [P325-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=325) |
 | N 033 165 1 | 2 | 805-00 · Countersunk-head screw · AM 4 X 8 · [P334-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=334)<br>811-00 · Countersunk-head screw · AM 4 X 8 · [P368-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=368) |
-| 900 145 006 02 | 2 | 807-05 · Rais. counters. h. tap. s. · B 3,5 X 19 · [P342-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=342), [P343-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=343) |
 | 999 507 317 02 | 2 | 807-05 · Nut lock clip · [P343-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=343), [P343-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=343) |
 | 914 555 129 10 | 2 | 807-05 · Stopper · [P343-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=343)<br>809-00 · Stopper · [P359-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
 | 999 591 011 12 | 2 | 808-00 · Washer · [P350-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=350), [P356-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
@@ -1045,7 +1044,6 @@ Body, trim & ventilation
 | 914 512 029 10 | 1 | 803-05 · Lid lock · [P317-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=317) |
 | 914 512 159 10 | 1 | 803-05 · Retainer plate · [P317-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=317) |
 | 914 512 105 10 | 1 | 803-05 · Bearing · [P318-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318) |
-| 900 145 016 01 | 1 | 803-05 · Rais. counters. h. tap. s. · B 4,2 X 19 · [P318-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318) |
 | 900 224 009 00 | 1 | 803-05 · Clinch pin · A 6H 9 X 48 · [P318-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318) |
 | 914 504 319 00 | 1 | 803-05 · Grommet · [P318-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318) |
 | 914 512 182 10 | 1 | 803-05 · Bush · [P318-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318) |
@@ -1141,7 +1139,6 @@ Body, trim & ventilation
 | 914 551 505 10 | 1 | 807-00 · Cover · for Loudspeaker · [P338-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=338) |
 | 914 551 506 10 | 1 | 807-00 · Cover · for Loudspeaker · [P339-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
 | 900 145 053 07 | 1 | 807-00 · Tapping screw · B 4,8 X 22 · [P339-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
-| 900 145 030 02 | 1 | 807-00 · Rais. counters. h. tap. s. · B 4,8 X 16 · [P339-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
 | 999 507 002 02 | 1 | 807-00 · Speed nut · [P339-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
 | 999 507 002 0B | 1 | 807-00 · Speed nut · [P339-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
 | 914 551 655 10 | 1 | 807-00 · Rubber moulding · 40 MM · [P339-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
@@ -1150,9 +1147,6 @@ Body, trim & ventilation
 | 914 551 187 11 | 1 | 807-00 · Lining · for Cross panel Needled felt · [P339-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
 | 914 551 029 12 | 1 | 807-00 · Luggage compartment cover · for Emergency wheel · [P339-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
 | 914 551 419 11 | 1 | 807-00 · Cover strip · Inner Aluminium F &gt;&gt;47329 18918 · [P339-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
-| 900 145 041 00 | 1 | 807-00 · Rais. counters. h. tap. s. · B 3,5 X 16 F &gt;&gt;47329 18918 · [P339-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
-| N 014 087 5 | 1 | 807-00 · Oval-head sheetmetal screw · B 3,5 X 16 Black F 47329 18919&gt;&gt; · [P339-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339) |
-| 900 145 104 01 | 1 | 807-00 · Rais. counters. h. tap. s. · B 3,5 X 16 Black F 47329 18919&gt;&gt; · [P340-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=340) |
 | 914 551 137 11 | 1 | 807-00 · Scuff plate · Aluminium Not available 914.551.137.11 Use F &gt;&gt;47329 18918 · [P340-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=340) |
 | 914 555 047 12 | 1 | 807-00 · Padding · Upper · [P340-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=340) |
 | 914 555 013 12 | 1 | 807-00 · Padding · Lateral · [P340-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=340) |
@@ -1187,7 +1181,6 @@ Body, trim & ventilation
 | 914 556 135 10 | 1 | 807-10 · Insulation · [P347-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347) |
 | 914 559 377 10 | 1 | 807-10 · Stopper · [P348-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=348) |
 | 914 521 251 10 | 1 | 808-00 · Cup · [P350-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=350) |
-| 900 145 023 02 | 1 | 808-00 · Rais. counters. h. tap. s. · B 3,9 X 13 · [P350-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=350) |
 | 914 521 010 12 | 1 | 808-00 · Comfort seat · Driver's side Leatherette Please state the colour · [P350-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=350) |
 | 914 521 384 10 | 1 | 808-00 · Comfort seat · Driver's side Leatherette/ Cloth for Seat belt Warning contact Please state the colour · [P350-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=350) |
 | 914 521 061 12 | 1 | 808-00 · Comfort seat · Passenger's side Leatherette Beige Please state the colour · [P351-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=351) |
@@ -1207,10 +1200,8 @@ Body, trim & ventilation
 | 914 521 284 10 | 1 | 808-00 · Spring · for Bellcrank Front seat Passenger's side · [P356-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
 | 914 521 205 10 | 1 | 808-00 · Bush · [P356-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
 | 914 559 035 10 | 1 | 808-00 · Support · for Package box · [P356-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
-| 900 145 062 02 | 1 | 808-00 · Rais. counters. h. tap. s. · B 3,5 X 25 · [P356-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
 | 914 521 556 10 | 1 | 808-00 · Cup · with Back seat · [P356-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
 | 914 521 556 12 | 1 | 808-00 · Package box · with Back seat · [P356-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
-| 900 145 022 02 | 1 | 808-00 · Rais. counters. h. tap. s. · B 3,9 X 19 · [P356-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
 | 914 559 402 10 | 1 | 808-00 · Centre console · [P356-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
 | 914 552 111 11 | 1 | 809-00 · Cover · F 47529 00011&gt;&gt; · [P358-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=358) |
 | 914 552 113 11 | 1 | 809-00 · Cover · F 47529 00011&gt;&gt; · [P358-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=358) |
@@ -1224,7 +1215,6 @@ Body, trim & ventilation
 | 999 507 314 12 | 1 | 809-00 · Captive nut · [P359-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
 | 914 552 087 10 | 1 | 809-00 · Retaining bracket · for Ashtray · [P359-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
 | 900 076 026 40 | 1 | 809-00 · Plastic nut · M 8 · [P359-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
-| 900 145 060 02 | 1 | 809-00 · Rais. counters. h. tap. s. · B 4,2 X 13 · [P359-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
 | 914 731 014 11 | 1 | 809-05 · Interior mirror · Inner · [P361-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 914 731 014 12 | 1 | 809-05 · Interior mirror · Inner · [P361-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
 | 901 731 133 20 | 1 | 809-05 · Adhesive plate · for Mirror base · [P361-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
@@ -1255,7 +1245,6 @@ Body, trim & ventilation
 | 914 559 108 10 | 1 | 810-00 · Moulding · Prime coated · [P364-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364) |
 | 914 559 011 10 | 1 | 810-00 · Clamping screw · [P364-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364) |
 | 914 559 225 10 | 1 | 810-00 · Spacer · [P364-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364) |
-| 900 145 050 00 | 1 | 810-00 · Rais. counters. h. tap. s. · B 2,9 X 19 · [P364-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364) |
 | 914 559 121 10 | 1 | 810-00 · Adhesive tape · 9 X 1,6 X25 · [P364-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364) |
 | 914 559 017 10 | 1 | 810-00 · Covering plate · [P364-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364) |
 | 914 559 018 10 | 1 | 810-00 · Covering plate · [P364-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364) |
@@ -1600,7 +1589,6 @@ Electrical & accessories
 | 999 591 460 01 | 1 | 905-00 · Speed nut · [P444-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=444) |
 | 901 631 123 01 | 1 | 905-00 · Cap · [P445-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |
 | 341 941 183 A | 1 | 905-00 · Pan-head screw · [P445-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |
-| 900 145 004 02 | 1 | 905-00 · Rais. counters. h. tap. s. · B 3,5 X 13 · [P445-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |
 | 914 750 193 10 | 1 | 905-00 · Stop screw · [P445-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |
 | 914 750 265 10 | 1 | 905-00 · Sealing cap · [P445-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |
 | 914 750 266 10 | 1 | 905-00 · Sealing cap · [P445-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |

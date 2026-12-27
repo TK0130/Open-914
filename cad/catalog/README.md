@@ -88,6 +88,19 @@ The [heater control](https://files.porsche.com/f/332100/837641e74f/kat570-usa-91
 
 **Headlamp fit is unresolved.** The 8 groove calls for a 9–12 shaft, 1.05 groove width and 1.8 minimum end land. Both modeled carriers and both cranks in [lighting.FCStd](../lighting.FCStd) have straight 7.90 pins inside 8.00 sleeve bores. They extend only 1.50 and 1.00 beyond the sleeves, leaving deficits of 1.35 and 1.85 even before washer 914 750 191 10. Check an original pin, sleeve, washer and clip as a set before changing diameters or interpreting the PET 8 as a shaft size. No installed geometry changed.
 
+### Raised countersunk tapping screws
+
+[Inspect the screws](https://tk0130.github.io/Open-914/#pettrimscrews) · [Twelve numbers, dimensions and PDF positions](index.md#raised-countersunk-tapping-screws)
+
+![Sill and trim screw details](trim-review.png)
+
+The 914 parts book specifies **B** followed by thread size and length. Here the length runs from the tip to the head rim, **including the 80° seat and excluding the dome**. The upper thread diameters and pitches follow the [1970 DIN 7970 sheet](https://pichgostaran.com/wp-content/uploads/2024/04/DIN-7970.pdf#page=1). The [DIN 7983 H drawing](https://itgcontrol.com/pdfs/din7983_h.pdf) establishes the seat angle and length planes. The [Wegertseder table](https://www.wegertseder.com/Download/techdat/DIN-7983-Linsen-SENK-Blechschrauben-Phillips-Kreuzschlitz-H-C-mit-Spitze.pdf) supplies the head, rise and recess mouth. For 2.9 the latter gives 5.5 over the head where ITG gives 5.6. The tray uses 5.5. The [IPS comparison](https://www.ips-kts.com/imported-assets/PDF/1066262-datenblatt1.pdf) shows further differences from modern ISO parts.
+
+* [P339 and P340](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=339) show a change at chassis 47329 18919. Keep [900 145 041 00](https://www.boutiqueporscheparis.fr/produit/90014504100/) separate from [900 145 104 01](https://www.boutiqueporschepoitiers.fr/produit/90014510401/) and N 014 087 5. Both later numbers list black. Their equal 3.5 × 16 envelope does not imply two sets of ten are required. [VW's period list, page N-7](https://www.thesamba.com/vw/archives/manuals/type3_parts_book/Type_3_Parts_Book_Group_N_Standard_Parts.pdf#page=8) identifies the chrome N 014 087 3 as DIN 7983. [Porsche's 924 catalog](https://www.924gt.com/docs/924petcatalogue.pdf#page=252) calls N 014 087 5 raised countersunk.
+* [900 145 006 02](https://www.mavment.com/en/interior-spare-parts-porsche-356/3705-countersunk-head-screw-b35x19-90014500602.html) independently confirms the 3.5 × 19 countersunk version. [Another 900 145 screw](https://sierramadrecollection.com/products/porsche-screw-3-9-x-9-5-900-145-043-00) shows the oval Phillips form. The H drive is a family assumption. Verify original drive, color and head dimensions. The 4.8 × 22 with unspecified head, the 900 140 series and the inconsistent 900 143 description on P364 remain open.
+
+The spherical cap is calculated through the rim and uncut crown. Penetration estimates use the same size pan screw gauges. The wing rake, corner relief, runout and tip flat remain estimates. Probes check both sides of the cone at three radii, the recess, crest, root and pitch before and after STEP. The twelve STEP screws passed 741 ridge and valley pairs. An 80° seat needs its matching countersink. No body hole size or installed fit is implied.
+
 ### Panel tapping screws
 
 [Compare the 21 part numbers](https://tk0130.github.io/Open-914/#petpanelscrews) · [Callouts and downloads](index.md#panel-tapping-screws)

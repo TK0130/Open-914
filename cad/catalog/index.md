@@ -64,6 +64,27 @@ Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Curr
 | 900 116 003 09 | E clip for 4 groove, throat 3.34, thickness 0.7 | [P167-58](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=167) |
 | N 012 432 1 | E clip for 2.3 groove, throat 1.94, thickness 0.6 | [P181-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=181) |
 
+## Raised countersunk tapping screws
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#pettrimscrews) · [STEP](TrimScrews.step) · [FreeCAD](TrimScrews.FCStd) · [Dimensions and exchange checks](TrimScrews.json)
+
+80 degree seats. The PET length includes the taper and excludes the crown. Check the cross recess and the sill trim production split before using.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 145 062 02 | Raised countersunk B 3.5 x 25, 80 deg, PH2 | [P356-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=356) |
+| 900 145 016 01 | Raised countersunk B 4.2 x 19, 80 deg, PH2 | [P318-12](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=318) |
+| 900 145 022 02 | Raised countersunk B 3.9 x 19, 80 deg, PH2 | [P356-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=356) |
+| 900 145 006 02 | Raised countersunk B 3.5 x 19, 80 deg, PH2 | [P342-60](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=342) · [P343-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=343) |
+| 900 145 050 00 | Raised countersunk B 2.9 x 19, 80 deg, PH1 | [P364-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=364) |
+| 900 145 030 02 | Raised countersunk B 4.8 x 16, 80 deg, PH2 | [P339-07](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=339) |
+| 900 145 041 00 | Raised countersunk B 3.5 x 16, 80 deg, PH2 | [P339-59](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=339) |
+| 900 145 104 01 | Raised countersunk B 3.5 x 16, 80 deg, PH2 black | [P340-03](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=340) |
+| N 014 087 5 | Raised countersunk B 3.5 x 16, 80 deg, PH2 black | [P339-62](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=339) |
+| 900 145 060 02 | Raised countersunk B 4.2 x 13, 80 deg, PH2 | [P359-51](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=359) |
+| 900 145 023 02 | Raised countersunk B 3.9 x 13, 80 deg, PH2 | [P350-03](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=350) |
+| 900 145 004 02 | Raised countersunk B 3.5 x 13, 80 deg, PH2 | [P445-21](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=445) |
+
 ## Panel tapping screws
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petpanelscrews) · [STEP](PanelScrews.step) · [FreeCAD](PanelScrews.FCStd) · [Dimensions and exchange checks](PanelScrews.json)

@@ -1,6 +1,6 @@
 """FreeCAD Python. Build independent review trays in millimetres, never vehicle placements."""
 from records import *
-from math import pi, sqrt, cos, sin, ceil
+from math import pi, sqrt, cos, sin, ceil, tan
 import itertools, sys
 sys.path.insert(0,str(here.parent))
 from body_tools import App, Part, v, X, Y, Z, cyl, prism, export_checked
@@ -311,6 +311,9 @@ def tapping_head(s):
     edges=[Part.makeLine(a,b),Part.makeLine(b,c),Part.Arc(c,ax+(n+X).normalize()*fillet,d).toShape(),
            Part.Arc(d,center+(n+Z).normalize()*rf,e).toShape(),Part.makeLine(e,a)]
     head=Part.Face(Part.Wire(edges)).revolve(v(),Z,360)
+    return cross_cut(head,l+k,rf,depth,m)
+
+def cross_cut(head,apex,rf,depth,m):
     def cross(z,L,t):
         pts=[]
         for i in range(4):
@@ -320,10 +323,10 @@ def tapping_head(s):
         return Part.makePolygon(pts+[pts[0]])
     # Depth is the nominal penetration of a gauge. Wing rake, root relief,
     # slot width and drill bottom are estimates, not a PH driver specification.
-    rim=l+k-rf+sqrt(rf*rf-(m/2)**2)
-    base=l+k-depth
+    rim=apex-rf+sqrt(rf*rf-(m/2)**2)
+    base=apex-depth
     tool=Part.makeLoft([cross(z,m/2+(z-rim)*.62,m*.105+(z-rim)*.05)
-                        for z in (base,l+k+.12)],True,True)
+                        for z in (base,apex+.12)],True,True)
     q=head.cut(tool).cut(Part.makeCone(m*.151,0,m*.086,Z*base,-Z))
     assert q.isValid() and len(q.Solids)==1
     return q
@@ -333,6 +336,15 @@ def check_tapping(q,s):
     p,l,r,R,y=(s[k] for k in ('pitch','length','minor','major','lead'))
     start=.46*p
     zero=v(bb.Center.x,bb.YMax,bb.Center.z)
+    if 'seatDepth' in s:
+        # Probe the 80 degree cone, not an arbitrary head bounding box.
+        l=s['threadLength']
+        for frac in (.12,.5,.86):
+            d=frac*(s['head']-R)/2
+            h=l+d/tan(s['angle']*pi/360)
+            probe=zero-Y*h+X*(R/2+d)
+            assert q.isInside(probe-.01*X,.00001,False)
+            assert not q.isInside(probe+.01*X,.00001,False)
     assert q.isInside(zero-Y*(l+.1),.00001,False)
     assert not q.isInside(zero-Y*(l+s['height']-.4*s['gauge']),.00001,False)
     if s['pilot']:
@@ -359,6 +371,28 @@ def check_tapping(q,s):
         count+=1
     assert count>=8
     return count
+
+def trim_shape(s):
+    # The thread ends k below the rim. The cap rises f above it.
+    l=s['length']
+    z=s['threadLength']
+    r,R,rf=s['major']/2,s['head']/2,s['crown']
+    slope=tan(s['angle']*pi/360)
+    land=l-z-(R-r)/slope
+    assert 0<land<.3
+    a,b,c,d,e=Z*z,v(r,0,z),v(R,0,l-land),v(R,0,l),Z*(l+s['rise'])
+    center=e-rf*Z
+    edges=[Part.makeLine(t,u) for t,u in ((a,b),(b,c),(c,d),(e,a))]
+    edges.insert(3,Part.Arc(d,center+((d-center).normalize()+Z).normalize()*rf,e).toShape())
+    head=Part.Face(Part.Wire(edges)).revolve(v(),Z,360)
+    head=cross_cut(head,e.z,rf,s['gauge'],s['mouth'])
+    q=head.fuse(rolled_ridge(dict(s,length=z)))
+    q.rotate(v(),X,90)
+    assert q.isValid() and len(q.Solids)==1
+    q.check(True)
+    check_tapping(q,s)
+    name='Raised countersunk B {nominal:g} x {length:g}, 80 deg, PH{drive}'.format(**s)
+    return q,name+(' black' if s['black'] else ''),'#363839' if s['black'] else steel
 
 def tapping_shape(s):
     shank=rolled_ridge(s)
@@ -466,6 +500,7 @@ def shape(item):
     if title=='Cotters':return cotter_shape(spec)
     if title=='Retainers':return e_clip_shape(spec)
     if title=='PanelScrews':return tapping_shape(spec)
+    if title=='TrimScrews':return trim_shape(spec)
     if title=='SocketHeads':return socket_shape(**spec)
     if title=='Pins':return pin_shape(**spec)
     if title=='ShaftSeals':return shaft_seal(**spec)
@@ -500,7 +535,7 @@ def layout(items):
     packed=[]
     cache={}
     for key,item in items:
-        if item['group']=='PanelScrews':
+        if item['group'] in ('PanelScrews','TrimScrews'):
             signature=json.dumps(item['dimensions'])
             if signature not in cache:cache[signature]=shape(item)
             q,name,color=cache[signature]
@@ -551,7 +586,7 @@ def build(title,items):
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
         if title=='SignalLamps':check_lamp(b,result[key]['dimensions'])
         if title=='RoadLamps':check_road(b,result[key]['dimensions'])
-        if title=='PanelScrews':
+        if title in ('PanelScrews','TrimScrews'):
             result[key]['leadSamples']=check_tapping(b,result[key]['dimensions'])
         result[key]['exchange']=[dv,dc]
         return False

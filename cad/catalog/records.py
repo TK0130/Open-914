@@ -207,6 +207,24 @@ def tapping(r):
                 pilot=0 if pointed else pilot,crest=c,lead=y1 if pointed else y2,
                 head=head,height=k,crown=rf,drive=ph,mouth=width,gauge=depth)
 
+# DIN 7983 H. The nominal length ends at the rim plane, excluding the dome.
+# Diameter over rim, cone depth limit, crown rise, cross opening.
+trim_sizes={2.9:(5.5,1.7,.9,3.4),3.5:(6.8,2.1,1.2,4.6),3.9:(7.5,2.3,1.3,4.7),
+            4.2:(8.1,2.5,1.4,4.9),4.8:(9.5,3.,1.5,5.4)}
+trim_numbers="""N0140875 90014501601 90014503002 90014504100 90014510401 90014500602
+90014502302 90014506202 90014502202 90014506002 90014505000 90014500402"""
+def trim_tap(r):
+    assert r['name']=='Rais. counters. h. tap. s.' or (compact(r)=='N0140875' and r['id']=='P339-62')
+    m=re.fullmatch(r'B (\d,\d) X (\d+)( Black)?(?: F .*)?',r['detail'])
+    assert m,r
+    d,l=float(m[1].replace(',','.')),int(m[2])
+    p,major,minor,_,c,y,_,_,_,_,ph,_,depth=tapping_data[d]
+    head,k,f,mouth=trim_sizes[d]
+    return dict(nominal=d,length=l,threadLength=l-k,form='B',pitch=p,major=major,
+                minor=minor,pilot=0,crest=c,lead=y,head=head,angle=80,seatDepth=k,rise=f,
+                height=k+f,crown=((head/2)**2+f*f)/(2*f),drive=ph,mouth=mouth,
+                gauge=depth,black=bool(m[3]))
+
 clip_numbers='N0124321 90011600302 90011600309 N0124351 90011600701 N0124391 N0124392'
 def e_clip(r):
     assert r['name']=='Lock washer'
@@ -298,6 +316,7 @@ def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('SignalLamps',' '.join(signal_bulbs),signal_lamp),
             **family('Cotters',cotters,cotter),**family('Retainers',clip_numbers,e_clip),
+            **family('TrimScrews',trim_numbers,trim_tap),
             **family('PanelScrews',pan_taps,tapping),
             **family('SplitRings',split_numbers,spring),**family('WaveRings',wave_numbers,spring),
             **family('HexNuts',nut_numbers,nut),**family('HexBolts',bolts,bolt),**family('Washers',washers,washer),

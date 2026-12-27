@@ -126,10 +126,16 @@ for o,blob in zip(meta,data):
         assert isclose(c['entryInterference'],d['groove']-d['throat'])
         assert isclose(c['massGrams'],r['volume']*.00785,abs_tol=.000001)
         assert isclose(c['massGrams'],d['referenceGrams'],rel_tol=.03)
-    elif o['tray']=='PanelScrews':
+    elif o['tray'] in ('PanelScrews','TrimScrews'):
         # Intersect the nearest diagonal of the tapered cross with the sphere.
         # The recess removes the pole so the actual height is smaller than k.
         rf,m,p,l,y=d['crown'],d['mouth'],d['pitch'],d['length'],d['lead']
+        if o['tray']=='TrimScrews':
+            assert d['angle']==80 and d['black']==(k in ('PET90014510401','PETN0140875'))
+            assert isclose(d['rise'],rf-sqrt(rf**2-(d['head']/2)**2))
+            assert isclose(d['height'],d['rise']+d['seatDepth'])
+            assert isclose(l,d['threadLength']+d['seatDepth'])
+            l=d['threadLength']
         assert (d['form']=='BZ')==(0<d['pilot']<d['minor'])
         assert d['minor']<d['major']<d['head'] and d['gauge']<d['height']
         sag=0

@@ -524,8 +524,9 @@ def shape(item):
         d,h=spec['outside'],spec['height']
         q=cyl(0,0,0,d/2,h).cut(cyl(0,0,-1,bore/2,h+2))
         ideal=pi*(d*d-bore*bore)*h/4
-        name=('Washer' if title=='Washers' else 'Seal')+f' {bore:g} x {d:g} x {h:g}'
-        color=steel if title=='Washers' or d>90 else '#bd8864'
+        name=('Washer' if title in ('WideWashers','Washers') else 'Seal')+f' {bore:g} x {d:g} x {h:g}'
+        color=steel if title in ('WideWashers','Washers') or d>90 else '#bd8864'
+        if title=='WideWashers':name='Wide washer'+name[6:]
         if title=='EndFloat':
             name=f'End float shim {bore:g} x {d:g} x {h:.2f}'
             color=steel

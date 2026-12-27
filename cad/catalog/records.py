@@ -343,10 +343,19 @@ def metric_screw(r):
         return dict(**s,head=head,height=h,drive=drive,mouth=mouth,gauge=depth,crown=head*.8)
     return dict(**s,head=head,height=h,slot=slot,depth=depth)
 
+wide_sizes={'N0116631':(3.7,11,.8),'90015102802':(4.3,12,1),'90015102801':(4.3,12,1),
+            '90015102702':(5.3,15,1.2),'90015102703':(5.3,15,1.2),'90015100802':(8.4,24,2)}
+def wide_washer(r):
+    bore,d,h=wide_sizes[compact(r)]
+    assert r['name']=='Washer' and re.fullmatch(r'(?:[AB] )?\d,\d',r['detail'])
+    assert float(r['detail'].split()[-1].replace(',','.'))==bore
+    return dict(bore=bore,outside=d,height=h,bevel=0)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('SignalLamps',' '.join(signal_bulbs),signal_lamp),
             **family('Cotters',cotters,cotter),**family('Retainers',clip_numbers,e_clip),
+            **family('WideWashers',' '.join(wide_sizes),wide_washer),
             **family('MachineScrews',machine_numbers,metric_screw),
             **family('TrimScrews',trim_numbers,trim_tap),
             **family('PanelScrews',pan_taps,tapping),

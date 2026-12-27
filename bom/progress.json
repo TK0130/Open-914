@@ -6033,5 +6033,75 @@
     "state": "Study",
     "path": "cad/catalog/MachineScrews.step",
     "note": "PETN0108022. DIN85 slotted M3 x 6, pitch 0.5. Dimensions in mm. Loose part only. Right hand threads with rounded roots. Inspect the straight slots and cross drives. Head standards and thread limits are references. Verify original fasteners before use. See cad/catalog/README.md."
+  },
+  "P305-24": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015100802. Wide washer 8.4 x 24 x 2. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P306-13": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015100802. Wide washer 8.4 x 24 x 2. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P322-02": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015100802. Wide washer 8.4 x 24 x 2. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P305-53": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015102702. Wide washer 5.3 x 15 x 1.2. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P365-43": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015102702. Wide washer 5.3 x 15 x 1.2. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P305-55": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015102703. Wide washer 5.3 x 15 x 1.2. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P365-45": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015102703. Wide washer 5.3 x 15 x 1.2. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P261-18": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015102801. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P356-29": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015102801. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P356-51": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015102801. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P261-16": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015102802. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P356-27": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015102802. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P356-49": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PET90015102802. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+  },
+  "P383-34": {
+    "state": "Study",
+    "path": "cad/catalog/WideWashers.step",
+    "note": "PETN0116631. Wide washer 3.7 x 11 x 0.8. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
   }
 }

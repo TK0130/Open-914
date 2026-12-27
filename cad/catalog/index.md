@@ -2,6 +2,21 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Wide washers
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petwidewashers) · [STEP](WideWashers.step) · [FreeCAD](WideWashers.FCStd) · [Dimensions and exchange checks](WideWashers.json)
+
+Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 900 151 008 02 | Wide washer 8.4 x 24 x 2 | [P305-24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=305) · [P306-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=306) · [P322-02](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=322) |
+| 900 151 027 02 | Wide washer 5.3 x 15 x 1.2 | [P305-53](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=305) · [P365-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=365) |
+| 900 151 027 03 | Wide washer 5.3 x 15 x 1.2 | [P305-55](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=305) · [P365-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=365) |
+| 900 151 028 01 | Wide washer 4.3 x 12 x 1 | [P261-18](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=261) · [P356-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=356) · [P356-51](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=356) |
+| 900 151 028 02 | Wide washer 4.3 x 12 x 1 | [P261-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=261) · [P356-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=356) · [P356-49](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=356) |
+| N 011 663 1 | Wide washer 3.7 x 11 x 0.8 | [P383-34](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=383) |
+
 ## Metric machine screws
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petmachinescrews) · [STEP](MachineScrews.step) · [FreeCAD](MachineScrews.FCStd) · [Dimensions and exchange checks](MachineScrews.json)

@@ -192,7 +192,7 @@ for o,blob in zip(meta,data):
     elif o['tray']=='ShaftSeals':
         extent=[d['outside']]*2+[d['height']]
         assert d['dust']==(k=='PET021105247A') and d['outside']-d['bore']==20
-    elif o['tray'] in ('SealRings','Washers','EndFloat'):
+    elif o['tray'] in ('SealRings','Washers','WideWashers','EndFloat'):
         extent=[d['outside']]*2+[d['height']]
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['height']/4)
     else:raise ValueError(o['tray'])
@@ -202,6 +202,18 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+washers=read(here/'washer-check.json')
+assert {'PET'+k for k in washers}=={k for k,t in expected.items() if t['group']=='WideWashers'}
+assert sum(map(len,washers.values()))==8
+for number,tests in washers.items():
+    ws=expected['PET'+number]['dimensions']
+    for bolt,t in tests.items():
+        b=expected['PET'+bolt]['dimensions']
+        gap=(ws['bore']-b.get('major',b.get('diameter')))/2
+        rad=b.get('rootRadius',0)
+        lift=rad-sqrt(rad**2-(rad-gap)**2) if rad>gap else 0
+        assert isclose(t['radial'],gap) and isclose(t['axialLift'],lift,abs_tol=1e-7)
+        assert (t['flushMm3']>0)==(lift>0)
 pairs=read(here/'machine-check.json')
 assert {p['diameter'] for p in pairs.values()}=={4,5,6} and len(pairs)==3
 for key,pair in pairs.items():

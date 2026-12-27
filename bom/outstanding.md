@@ -2,9 +2,9 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,576 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,570 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,322 open rows, 1,879 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,308 open rows, 1,865 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
@@ -14,10 +14,10 @@ Of 2,322 open rows, 1,879 belong to these numbers, 296 [share a number with exis
 | [3 · Clutch & transaxle](#group-3) | 180 | 222 |
 | [4 · Front axle & steering](#group-4) | 81 | 83 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
-| [6 · Wheels & brakes](#group-6) | 99 | 116 |
+| [6 · Wheels & brakes](#group-6) | 97 | 110 |
 | [7 · Controls & pedals](#group-7) | 86 | 104 |
-| [8 · Body, trim & ventilation](#group-8) | 384 | 451 |
-| [9 · Electrical & accessories](#group-9) | 356 | 389 |
+| [8 · Body, trim & ventilation](#group-8) | 381 | 444 |
+| [9 · Electrical & accessories](#group-9) | 355 | 388 |
 
 ## Group 0
 
@@ -721,8 +721,6 @@ Wheels & brakes
 | 901 351 955 10 | 4 | 603-00 · Safety clip · [P258-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258), [P259-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=259), [P259-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=259)<br>698-00 · Safety clip · [P268-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268) |
 | N 015 429 2 | 3 | 604-00 · Speed nut · B 4,2 · [P261-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261)<br>809-00 · Speed nut · [P359-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359), [P359-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
 | N 015 429 6 | 3 | 604-00 · Speed nut · B 4,2 · [P261-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261)<br>809-00 · Speed nut · [P359-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359), [P359-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
-| 900 151 028 02 | 3 | 604-00 · Washer · A 4,3 · [P261-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261)<br>808-00 · Washer · 4,3 · [P356-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356)<br>808-00 · Washer · B 4,3 · [P356-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
-| 900 151 028 01 | 3 | 604-00 · Washer · A 4,3 · [P261-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261)<br>808-00 · Washer · 4,3 · [P356-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356)<br>808-00 · Washer · B 4,3 · [P356-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356) |
 | 901 351 913 14 | 2 | 603-00 · Retaining pin · [P258-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258), [P258-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 914 352 925 00 | 2 | 603-00 · Retaining pin · [P258-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258), [P258-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 311 615 269 | 2 | 603-00 · Expanding spring · [P258-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258), [P258-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
@@ -920,7 +918,6 @@ Body, trim & ventilation
 | PCG 556 902 00 | 12 | 807-10 · Damping mat · 1000X500X2,6 It is necessary to rework · [P347-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347), [P347-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=347) |
 | N 042 121 3 | 5 | 807-00 · Shake-proof washer · A 6,4 · [P339-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=339)<br>808-00 · Shake-proof washer · A 6,4 · [P354-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=354), [P354-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=354)<br>811-00 · Shake-proof washer · A 6,4 · [P368-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=368)<br>902-00 · Shake-proof washer · A 6,4 · [P399-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=399) |
 | 900 027 004 03 | 4 | 803-00 · Lock ring · A 6 · [P314-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=314)<br>803-10 · Lock ring · A 6 · [P320-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320), [P320-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320)<br>905-00 · Lock ring · A 6 · [P446-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |
-| 900 151 008 02 | 3 | 802-00 · Washer · B 8,4 · [P305-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=305), [P306-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=306)<br>803-10 · Washer · B 8,4 · [P322-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=322) |
 | 999 703 036 50 | 3 | 803-00 · Rubber stop · [P314-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=314)<br>803-05 · Rubber stop · [P317-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=317)<br>803-10 · Rubber stop · [P321-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321) |
 | 900 027 003 01 | 3 | 803-00 · Lock ring · A 5 · [P315-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=315)<br>810-00 · Lock ring · A 5 · [P364-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364)<br>813-00 · Lock ring · B 5 · [P376-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=376) |
 | 914 531 637 10 | 3 | 803-10 · Main key · State lock number · [P320-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320)<br>804-00 · Main key · State lock number · [P325-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=325)<br>809-05 · Main key · State lock number · [P361-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=361) |
@@ -938,8 +935,6 @@ Body, trim & ventilation
 | 900 114 021 01 | 2 | 802-00 · Shake-proof washer · J 8,2 · [P305-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=305), [P306-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=306) |
 | 914 559 127 11 | 2 | 802-00 · Spacer · [P305-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=305), [P305-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=305) |
 | 914 559 253 10 | 2 | 802-00 · Buffer · [P305-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=305)<br>803-05 · Buffer · [P317-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=317) |
-| 900 151 027 02 | 2 | 802-00 · Washer · 5,3 · [P305-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=305)<br>810-00 · Washer · B 5,3 · [P365-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=365) |
-| 900 151 027 03 | 2 | 802-00 · Washer · 5,3 · [P305-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=305)<br>810-00 · Washer · B 5,3 · [P365-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=365) |
 | 914 531 903 11 | 2 | 803-00 · Blank key · for Secondary key · [P314-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=314)<br>804-00 · Blank key · for Secondary key · [P325-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=325) |
 | N 013 968 7 | 2 | 803-00 · Tapping screw · BZ 4,8 X 13 · [P315-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=315)<br>901-00 · Tapping screw · B 4,8 X 13 · [P383-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383) |
 | 900 143 097 01 | 2 | 803-00 · Tapping screw · BZ 4,8 X 13 · [P315-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=315)<br>901-00 · Tapping screw · B 4,8 X 13 · [P383-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383) |
@@ -1342,7 +1337,6 @@ Electrical & accessories
 | 999 701 445 40 | 1 | 901-00 · Round seal · for Cap 914.610.111.13 · [P383-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383) |
 | 914 610 106 10 | 1 | 901-00 · Stud · F &gt;&gt;47529 00924 · [P383-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383) |
 | 900 241 011 02 | 1 | 901-00 · Knurled nut · M 5 F &gt;&gt;47529 00924 · [P383-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383) |
-| N 011 663 1 | 1 | 901-00 · Washer · B 3,7 · [P383-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383) |
 | N 017 121 5 | 1 | 901-00 · Lock · 25 AMP. Not for TYP 914-6 · [P383-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383) |
 | 914 610 107 00 | 1 | 901-00 · Clip · [P383-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383) |
 | 901 612 110 00 | 1 | 901-00 · Ground strap · Housing Engine Generator · [P383-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383) |

@@ -10,6 +10,32 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Clutch cable clevis
+
+[Inspect the forks and folding pin](https://tk0130.github.io/Open-914/#petclevisforks) · [STEP, FreeCAD and PET references](index.md#clutch-cable-clevis) · [Pin engagement checks](fork-check.json)
+
+![Cable fork, folding pin and timing key in the inspection viewer](fork-review.png)
+
+[Porsche 702-00](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=280) shows the fork, folding pin and control lever separately. PET 283 specifies G 6 × 24 at position 55 for both 900 166 002 02 and 900 166 002 01. [Partswise](https://www.parts-wise.com/knowledge-base/workshop-guides/clutch-cable-replacement-porsche-911/) lists both previous numbers and [the 02 replacement](https://replicaparts.co.uk/collections/cables-pedals-levers/products/porsche-356-all-911-930-912-1950-1989-clutch-cable-clevis-replaces-90016600202) gives 6 × 24. The two studies share one nominal shape.
+
+The [Jäger G6×24 drawing](https://ftp.nw-eshop.com/eshop/s-jaeger/mimes/Downloads/Internationaler_Katalog_2025_digital.pdf#page=473) and [JW Winco long fork](https://live-catalog.jwwinco.com/pdf/winco/US/751.pdf#page=1) give the 12 square body, 6 slot, 6 pin, 36 pin station, 24 from web to pin, 10 × 9 stem and M6 thread. The construction takes 43 to the virtual 120° cone apex. The slot leaves 41.268 overall at the inner ear tips. Check this interpretation, the shoulder radii, 10 mm full tap and relief against an original. The tapped hole uses the same basic right-hand helix as the nut studies.
+
+For position 56, [Sierra Madre](https://sierramadrecollection.com/products/porsche-clutch-cable-clevis-pin-356-356a-356b-356c-911-914-999-166-001-02) lists 999 166 001 02 as 6 × 24. [FVD](https://www.fvd.net/en-us/shop/clutch-cable-clevis-pin-at-pedal-assembly-99916600102~p239515) gives a 40 × 17 × 13 overall envelope. The [Jäger FKB 6×24](https://ftp.nw-eshop.com/eshop/s-jaeger/mimes/Downloads/Internationaler_Katalog_2025_digital.pdf#page=483) and [Gebert](https://www.gebert-kg.de/de/produkte/federklappbolzen-es-bolzen.php) identify 24 as the fork dimension. These references support 40 overall, 35 to the pin, 14 grip, 16 over the head and a 6.5 wide curl. The 40 × 16 × 11.7 model is smaller than FVD's envelope. The curl angle, 0.8 spring stock, 0.05 radial allowance, round head and strap transition are trial dimensions. The swaged parts form one solid.
+
+The two imported forks each passed 59 thread profile samples. A 6 mm pin gauge and 6 mm flat blade fit, while both 6.1 gauges hit. The [assembly check](fork_check.py) measures zero overlap at nominal alignment and 5.03 mm³ for 0.10 lateral offset in either direction. Pulling the folded assembly 1 mm without flex creates 6.71 mm³ interference. No allowance for pin tolerances, spring stress, pedal bush wear or actuation is included. Native topology, closed meshes and STEP checks passed. The optional full Boolean diagnostic on the threaded fork did not finish. Verify the thread before machining.
+
+### Woodruff keys
+
+[Both keys in 3D](https://tk0130.github.io/Open-914/#petwoodruffkeys) · [Dimensions and downloads](index.md#woodruff-keys) · [All six trial positions](key-seats.json)
+
+![Two solid sections through the crank, showing separate bearing and seal overlaps](key-section.svg)
+
+[ISP West 111 105 213](https://vwispwest.com/crank-timing-gear-woodruff-key-111105213/) specifies 8 × 13 × 32 for the timing key. [AASE N 012 708 2](https://www.aasesales.com/products/noloc-new-woodruff-key-4x5mm) agrees with both 4 × 5 entries. The [Jäger DIN 6888 drawing, p. 424](https://ftp.nw-eshop.com/eshop/s-jaeger/mimes/Downloads/Internationaler_Katalog_2025_digital.pdf#page=424) explains the length variation in listings. The 32 and 13 dimensions are cutter diameters. True circular segments give flat lengths of 31.43 and 12.65 mm. Both native and STEP preserve these arcs.
+
+[Standard key-seat depths](https://normtorial.com/keys-and-pins/din-6888/) of 10.2 and 3.5 mm set the trial radii. The shaft and gear do not yet have keyways. [The check](key_check.py) tries both limits and the midpoint where the center-plane contact chord stays on each cylindrical land. It compares the original and revised GA crank, two main bearings, drive gear, fan hub and seal. Hub and crank overlaps indicate where slots would be needed.
+
+The 29.823 mm contact chord leaves only 0.177 mm to move along the 30 mm timing land. At all three trial positions the key crosses the fourth main bearing by **280.86 mm³**. At the 32 mm nose the smaller key crosses the fan hub O-ring by **9.71 mm³**. The flat faces point up in this study. Axial and angular location, exact seat depths and the bearing, gear and sealing stack need measurement on an original crank. Cutting the current crank alone would leave both conflicts. The alternator shares the small key number and was not included in this test.
+
 ### Hose stock and developed lengths
 
 [Compare sections in 3D](https://tk0130.github.io/Open-914/#pethosestock) · [Stock models](index.md#hose-cross-sections) · [Editable straight lengths](index.md#straight-hose-lengths) · [Route measurements](hose-check.json)
@@ -373,6 +399,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py), [hose_check.py](hose_check.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py), [fork_check.py](fork_check.py), [key_check.py](key_check.py), [hose_check.py](hose_check.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

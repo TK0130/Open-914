@@ -6843,5 +6843,40 @@
     "state": "Study",
     "path": "cad/catalog/HoseLengths.step",
     "note": "HoseP15014Section. 99918130840 cut to 3550 mm. Straight study only. Check variant, vent tube bore and routing. See cad/catalog/README.md."
+  },
+  "P083-09": {
+    "state": "Study",
+    "path": "cad/catalog/WoodruffKeys.step",
+    "note": "PET111105213. Woodruff key 8 x 13 D32. Dimensions in mm. Loose part only. Both DIN 6888 sizes. The timing key crosses the No. 4 bearing in a trial on the smooth 40 mm journal. See the seat checks before positioning. See cad/catalog/README.md."
+  },
+  "P083-28": {
+    "state": "Study",
+    "path": "cad/catalog/WoodruffKeys.step",
+    "note": "PETN0127082. Woodruff key 4 x 5 D13. Dimensions in mm. Loose part only. Both DIN 6888 sizes. The timing key crosses the No. 4 bearing in a trial on the smooth 40 mm journal. See the seat checks before positioning. See cad/catalog/README.md."
+  },
+  "P402-56": {
+    "state": "Study",
+    "path": "cad/catalog/WoodruffKeys.step",
+    "note": "PETN0127082. Woodruff key 4 x 5 D13. Dimensions in mm. Loose part only. Both DIN 6888 sizes. The timing key crosses the No. 4 bearing in a trial on the smooth 40 mm journal. See the seat checks before positioning. See cad/catalog/README.md."
+  },
+  "P281-12": {
+    "state": "Study",
+    "path": "cad/catalog/ClevisForks.step",
+    "note": "PET99916600102. Clutch fork pin and spring 6 x 24. Dimensions in mm. Loose part only. Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate. See cad/catalog/README.md."
+  },
+  "P283-24": {
+    "state": "Study",
+    "path": "cad/catalog/ClevisForks.step",
+    "note": "PET99916600102. Clutch fork pin and spring 6 x 24. Dimensions in mm. Loose part only. Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate. See cad/catalog/README.md."
+  },
+  "P283-22": {
+    "state": "Study",
+    "path": "cad/catalog/ClevisForks.step",
+    "note": "PET90016600201. Clutch cable fork G 6 x 24 M6. Dimensions in mm. Loose part only. Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate. See cad/catalog/README.md."
+  },
+  "P283-20": {
+    "state": "Study",
+    "path": "cad/catalog/ClevisForks.step",
+    "note": "PET90016600202. Clutch cable fork G 6 x 24 M6. Dimensions in mm. Loose part only. Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate. See cad/catalog/README.md."
   }
 }

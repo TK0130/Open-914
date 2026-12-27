@@ -73,6 +73,22 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='ClevisForks':
+        if 'clipRadius' in d:
+            extent=[2*(d['clipRadius']+d['stock']),d['height'],d['overall']]
+            assert isclose(d['arm']+d['strap']/2,d['overall'])
+        else:
+            extent=[d['body'],d['body'],d['apex']-d['slot']/2/sqrt(3)]
+            g=r['checks']['gauges']
+            assert max(g[::2])<1.e-5 and min(g[1::2])>1 and r['checks']['leadSamples']==59
+    elif o['tray']=='WoodruffKeys':
+        radius=d['cutter']/2
+        half=sqrt(d['height']*(2*radius-d['height']))
+        offset=radius-d['height']
+        extent=[2*half,d['width'],d['height']]
+        assert abs(2*half-d['chord'])<.005 and abs(radius-r['stepRadius'])<1.e-6
+        assert isclose(r['volume'],d['width']*(radius**2*atan2(half,offset)-half*offset))
+        assert isclose(d['shaftDepth']+d['hubDepth']-d['height'],.2,abs_tol=1.e-5)
     elif o['tray']=='HoseStock':
         extent=[d['outside']]*2+[d['sample']]
         assert r['stepDiameters']==[d['bore'],d['outside']]
@@ -385,6 +401,28 @@ for k,pairs in fixture['trials'].items():
     overlap=pi*(60**2-d['bore']**2)*d['height']/4
     assert all(abs(pairs[key]-overlap)<.001 for key in ('GACrank','GAOffsetCrank'))
     assert pairs['GAMain1']==pairs['GAFlywheel']==0
+forks=read(here/'fork-check.json')
+assert set(forks)=={'PET90016600201','PET90016600202'}
+for fit in forks.values():
+    assert fit['nominal']<1.e-5 and all(5<t<5.1 for t in fit['offset']) and 6.6<fit['rigidPull']<6.8
+key_checks=read(here/'key-seats.json')
+assert set(key_checks)=={k for k,v in expected.items() if v['group']=='WoodruffKeys'}
+for k,test in key_checks.items():
+    d=expected[k]['dimensions']
+    t=d['shaftDepth']
+    assert isclose(test['contactChord'],2*sqrt(t*(d['cutter']-t)))
+    assert isclose(test['flatRadius'],test['radius']+d['height']-t)
+    lo,hi=test['journal']
+    margin=test['contactChord']/2
+    assert lo+margin<hi-margin and len(test['trial'])==3
+    small=k=='PETN0127082'
+    for s,x in zip(test['trial'],(lo+margin,(lo+hi)/2,hi-margin)):
+        assert isclose(s['station'],x)
+        a=s['overlap']
+        assert a['GACrank']==a['GAOffsetCrank']>0 and a['GAMain3']==0
+        assert (a['GAFanHub']>0)==small and (a['GATimingPinion']>0)!=small
+        assert round(a['GAFanSeal'],2)==(9.71 if small else 0)
+        assert round(a['GAMain4'],2)==(0 if small else 280.86)
 hose=read(here/'hose-check.json')
 assert {s['row'] for s in hose['lengths'].values()}==set(hose_lengths)
 with zipfile.ZipFile(here/'HoseLengths.FCStd') as doc:

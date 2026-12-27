@@ -24,6 +24,8 @@ titles={
     'PanelScrews':('Panel tapping screws','B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use.'),
     'SocketHeads':('Socket head screws','Length under head and key width in mm. Inspect the recessed drive by rotating the head toward the camera. Smooth major diameter.'),
     'EndFloat':('Flywheel shims','Six separate thickness options. The 58.6 bore intersects the 60 journal at the trial thrust face on both crank studies.'),
+    'ClevisForks':('Clutch cable clevis','Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate.'),
+    'WoodruffKeys':('Woodruff keys','Both DIN 6888 sizes. The timing key crosses the No. 4 bearing in a trial on the smooth 40 mm journal. See the seat checks before positioning.'),
     'HoseStock':('Hose cross sections','32 mm samples, shown at one scale. ID and OD in mm. See the guide for editable full lengths and comparisons with the existing routed lines. Verify vent tube ID.'),
     'RadialSeals':('Radial shaft seals','Select one seal and explode it to inspect the insert and spring envelope. Positive Z faces the oil. Sections are estimates. Check engine, gearbox and hub variant.'),
     'KitRings':('Engine kit O-rings','The two 50 x 4 rings share a service cross-reference. The red pushrod ring is an early option. Verify engine serial and actual tube ends.'),

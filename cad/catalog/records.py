@@ -543,9 +543,31 @@ def cut_info(rid):
     return dict(stock=pn,position=r['pos'],bore=a,outside=b,length=length,
                 quantity=int(r['qty']),row=rid)
 
+# DIN 6888. Width, segment height, cutter OD, chord, shaft and hub depths.
+def woodruff(r):
+    assert r['name']=='Woodruff key'
+    if compact(r)=='111105213':
+        assert r['detail']=='for Gear wheel'
+        return dict(width=8,height=13,cutter=32,chord=31.43,shaftDepth=10.2,hubDepth=3)
+    assert r['detail']=='4 X 5'
+    return dict(width=4,height=5,cutter=13,chord=12.65,shaftDepth=3.5,hubDepth=1.7)
+
+def fork(r):
+    assert r['name']=='Clevis' and r['detail']=='G 6 X 24'
+    return dict(body=12,pin=6,slot=6,apex=43,gap=24,axis=36,shank=10,neck=9,
+                face=.5,diameter=6,pitch=1,minor=6-5*3**.5/8,fullThread=10)
+
+def spring_pin(r):
+    assert r['name']=='Bolt' and r['pos'] in ('56','-')
+    return dict(pin=6,gap=24,grip=14,height=16,overall=40,arm=35,
+                clipWidth=6.5,strap=10,stock=.8,clipRadius=5.05,halfAngle=124)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('RepairStuds',' '.join(repair_studs),repair_stud),
+            **family('ClevisForks','99916600102',spring_pin),
+            **family('ClevisForks','90016600202 90016600201',fork),
+            **family('WoodruffKeys','111105213 N0127082',woodruff),
             **family('HoseStock',' '.join(hose_sections),hose),
             **family('RadialSeals',' '.join(radials),radial),
             **family('KitRings','021109349 90017404140 90017406840',kit_ring),

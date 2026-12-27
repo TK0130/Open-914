@@ -142,8 +142,8 @@ def shaft_seal(bore,outside,height,dust):
     name=('Fan seal with dust lip' if dust else 'Flywheel seal')+f' {bore} x {outside} x {height}'
     return q,name,'#905747' if dust else '#584039'
 
-def check_thread(q,d,p,h,minor):
-    center=q.optimalBoundingBox(False).Center
+def check_thread(q,d,p,h,minor,center=None):
+    if center is None:center=q.optimalBoundingBox(False).Center
     k=0
     for turn in range(1,12):
         for i in range(8):
@@ -159,14 +159,7 @@ def check_thread(q,d,p,h,minor):
     assert k>=15
     return k
 
-def nut_shape(diameter,pitch,flats,height,minor):
-    # Right hand basic metric internal profile. Each flank spans 5/16 pitch.
-    d,p,f,h=diameter,pitch,flats,height
-    r=minor/2
-    a=f/sqrt(3)
-    q=prism([(a*cos(i*pi/3),a*sin(i*pi/3),0) for i in range(6)],h*Z)
-    for z,axis in [(0,Z),(h,-Z)]:
-        q=q.common(Part.makeCone(f*.455,f*.455+h*sqrt(3),h,z*Z,axis))
+def internal_tool(d,p,r,h):
     z=-p*1.22
     wire=Part.makeHelix(p,h+3*p,r)
     wire.translate(z*Z)
@@ -181,6 +174,17 @@ def nut_shape(diameter,pitch,flats,height,minor):
     core=cyl(0,0,-2*p,r,h+5*p)
     full=core.fuse(tool)
     assert len(full.Solids)==1 and full.isValid() and full.Volume>core.Volume+tool.Volume*.65
+    return full
+
+def nut_shape(diameter,pitch,flats,height,minor):
+    # Right hand basic metric internal profile. Each flank spans 5/16 pitch.
+    d,p,f,h=diameter,pitch,flats,height
+    r=minor/2
+    a=f/sqrt(3)
+    q=prism([(a*cos(i*pi/3),a*sin(i*pi/3),0) for i in range(6)],h*Z)
+    for z,axis in [(0,Z),(h,-Z)]:
+        q=q.common(Part.makeCone(f*.455,f*.455+h*sqrt(3),h,z*Z,axis))
+    full=internal_tool(d,p,r,h)
     q=q.cut(full)
     for z0,axis in [(0,Z),(h,-Z)]:
         q=q.cut(Part.makeCone(.54*d,0,.54*d,z0*Z,axis))
@@ -539,6 +543,90 @@ def check_formed(q,s):
             assert q.isInside(p+Z*(high-.005),1.e-6,False) and not q.isInside(p+Z*(high+.005),1.e-6,False)
     return 48
 
+def latch(d):
+    # Installed trial coordinates. Z=0 is the back of the threaded fork.
+    p=d['pin']/2
+    b=d['strap']/2
+    w=d['stock']
+    A=36
+    foot=A-d['arm']
+    y=6.15
+    # Riveted pin and its round-ended spring steel tab.
+    tip=y-d['grip']
+    peg=Part.makeCone(p-.45,p,.7,v(0,tip,A),Y).fuse(Part.makeCylinder(p,d['grip']-.7+w,v(0,tip+.7,A),Y))
+    boss=Part.makeCylinder(3.85,d['height']-d['grip']-w,v(0,y+w,A),Y)
+    boss=boss.makeFillet(.36,[e for e in boss.Edges if isinstance(e.Curve,Part.Circle) and e.Curve.Center.y>y+w+.5])
+    peg=peg.fuse(boss)
+    blade=Part.makeBox(2*b,w,d['gap'],v(-b,y,A-d['gap'])).fuse(
+        Part.makeCylinder(b,w,v(0,y,A),Y)).removeSplitter()
+    blade=blade.makeFillet(.65,[e for e in blade.Edges if abs(e.CenterOfMass.z-(A-d['gap']))<1e-5 and e.Length<w+.01])
+    # Curled spring grips the cylindrical tail. Opening faces away from the tab.
+    r=d['clipRadius']
+    a=d['halfAngle']*pi/180
+    def point(t,angle):
+        return v(t*sin(angle),t*cos(angle),foot)
+    c=[point(t,ang) for t,ang in [(r,-a),(r,a),(r+w,a),(r+w,-a)]]
+    wire=Part.Wire([Part.Arc(c[0],point(r,0),c[1]).toShape(),Part.makeLine(c[1],c[2]),
+                    Part.Arc(c[2],point(r+w,0),c[3]).toShape(),Part.makeLine(c[3],c[0])])
+    clip=Part.Face(wire).extrude(d['clipWidth']*Z)
+    # Rounded jog narrower than the tab. It clears the fork shoulder.
+    jog=prism([(-2.6,u,t) for u,t in [(r,6.45),(r,7.65),(y,9.0),(y,12.5),
+        (y+w,12.5),(y+w,8.71),(r+w,7.36),(r+w,6.45)]],5.2*X)
+    jog=jog.makeFillet(.68,[e for e in jog.Edges if abs(e.Length-5.2)<1.e-5 and 7<e.CenterOfMass.z<10])
+    q=clip.fuse(jog).fuse(blade).fuse(peg).removeSplitter()
+    assert q.isValid() and len(q.Solids)==1
+    return q,'Clutch fork pin and spring 6 x 24','#91a0a5'
+
+def clevis(d):
+    # Z runs from the tapped end to the virtual cone apex. The pin runs along Y.
+    a,b,j,L,g,pin,shank,neck=[d[k] for k in ('body','pin','slot','apex','gap','axis','shank','neck')]
+    web=pin-g
+    head=Part.makeBox(a,a,L-neck,v(-a/2,-a/2,neck))
+    head=head.common(Part.makeCone(a/2,a/2+L*sqrt(3),L,neck*Z))
+    head=head.common(Part.makeCone(0,L*sqrt(3),L,L*Z,-Z))
+    q=head.fuse(Part.makeCylinder(shank/2,neck))
+    def circle(z,r):
+        return [e for e in q.Edges if isinstance(e.Curve,Part.Circle)
+            and abs(e.Curve.Center.z-z)<1e-6 and abs(e.Curve.Radius-r)<1e-6]
+    q=q.makeFillet(.45,circle(neck,shank/2))
+    q=q.makeChamfer(.4,circle(0,shank/2))
+    slot=[(-j/2,L+1),(-j/2,web+1),(1-j/2,web),(j/2-1,web),(j/2,web+1),(j/2,L+1)]
+    q=q.cut(prism([(-a,y,z) for y,z in slot],2*a*X))
+    q=q.cut(Part.makeCylinder(b/2,2*a,v(0,-a,pin),Y))
+    for sign in (-1,1):
+        q=q.cut(Part.makeCone(b/2+d['face'],0,b/2+d['face'],v(0,sign*a/2,pin),-sign*Y))
+    # Stop the tap inside a short estimated relief. Avoid cutting tangent
+    # helix traces down the parallel inner faces of the open slot.
+    diameter,p,minor=d['diameter'],d['pitch'],d['minor']
+    end=d['fullThread']
+    q=q.cut(Part.makeCylinder(diameter/2+.12,web-end+1,end*Z))
+    tap=internal_tool(diameter,p,minor/2,web)
+    tap=tap.common(Part.makeCylinder(diameter,3+end,-2*Z))
+    q=q.cut(tap)
+    q=q.cut(Part.makeCone(.54*diameter,0,.54*diameter))
+    assert q.isValid() and len(q.Solids)==1
+    return q,'Clutch cable fork G 6 x 24 M6','#b79e6b'
+
+def check_fork(s,d):
+    box=s.optimalBoundingBox(False)
+    q=s.copy()
+    q.translate(v(-box.Center.x,-box.Center.y,-box.ZMin))
+    ears=[f for f in q.Faces if isinstance(f.Surface,Part.Cylinder) and abs(f.Surface.Axis.y)>.99999]
+    assert len(ears)==2
+    for f in ears:
+        assert abs(f.Surface.Center.z-d['axis'])<1.e-5 and abs(f.Surface.Radius-d['pin']/2)<1.e-5
+    gauges=[]
+    for size in (d['pin'],d['pin']+.1):
+        gauge=Part.makeCylinder(size/2,20,v(0,-10,d['axis']),Y)
+        gauges.append(q.common(gauge).Volume)
+    for size in (d['slot'],d['slot']+.1):
+        gauge=Part.makeBox(8,size,10,v(-4,-size/2,19))
+        gauges.append(q.common(gauge).Volume)
+    assert max(gauges[0::2])<1.e-5 and min(gauges[1::2])>1,gauges
+    assert abs(box.ZLength-(d['apex']-d['slot']/2/sqrt(3)))<1.e-5
+    samples=check_thread(q,6,1,d['fullThread'],d['minor'],d['fullThread']*.5*Z)
+    return dict(gauges=gauges,leadSamples=samples)
+
 def shape(item):
     spec=item['dimensions']
     title=item['group']
@@ -554,6 +642,13 @@ def shape(item):
     if title in ('EngineStuds','RepairStuds'):return stud_shape(spec)
     if title=='MachineScrews':return machine_shape(spec,tapping_head,steel)
     if title=='SocketHeads':return socket_shape(**spec)
+    if title=='ClevisForks':return latch(spec) if 'clipRadius' in spec else clevis(spec)
+    if title=='WoodruffKeys':
+        w,h,d=spec['width'],spec['height'],spec['cutter']
+        x=sqrt(h*(d-h))
+        a,b=v(-x,0,h),v(x,0,h)
+        face=Part.Face(Part.Wire([Part.Arc(a,v(),b).toShape(),Part.makeLine(b,a)]))
+        return face.extrude(w*Y),f'Woodruff key {w} x {h} D{d}',steel
     if title=='HoseStock':
         a,b,h=spec['bore'],spec['outside'],spec['sample']
         q=Part.makeCylinder(b/2,h).cut(Part.makeCylinder(a/2,h+2,-Z))
@@ -599,7 +694,7 @@ def layout(items):
     packed=[]
     cache={}
     for key,item in items:
-        if item['group'] in ('PanelScrews','TrimScrews','MachineScrews','ToothedWashers','EngineStuds','RepairStuds'):
+        if item['group'] in ('PanelScrews','TrimScrews','MachineScrews','ToothedWashers','EngineStuds','RepairStuds','ClevisForks'):
             signature=json.dumps(item['dimensions'])
             if signature not in cache:cache[signature]=shape(item)
             q,name,color=cache[signature]
@@ -652,6 +747,19 @@ def build(title,items):
         if title=='HexNuts':
             spec=result[key]['dimensions']
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
+        if title=='ClevisForks':
+            d=result[key]['dimensions']
+            if 'clipRadius' in d:
+                b.check(True)
+                assert any(isinstance(f.Surface,Part.Cylinder) and abs(f.Surface.Radius-d['pin']/2)<1.e-6
+                    and abs(f.Surface.Axis.y)>.99999 for f in b.Faces)
+            else:result[key]['checks']=check_fork(b,d)
+        if title=='WoodruffKeys':
+            d=result[key]['dimensions']
+            arc,=[f.Surface for f in b.Faces if isinstance(f.Surface,Part.Cylinder)]
+            assert abs(arc.Radius*2-d['cutter'])<1.e-6 and abs(arc.Axis.y)>.999999
+            assert abs(b.optimalBoundingBox(False).XLength-d['chord'])<.005
+            result[key]['stepRadius']=arc.Radius
         if title=='HoseStock':
             d=result[key]['dimensions']
             sizes=sorted(2*f.Surface.Radius for f in b.Faces if isinstance(f.Surface,Part.Cylinder))

@@ -331,6 +331,29 @@ Six separate thickness options. The 58.6 bore intersects the 60 journal at the t
 | 021 105 289 | End float shim 58.6 x 75.4 x 0.38 | [P083-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 | 021 105 291 | End float shim 58.6 x 75.4 x 0.24 | [P083-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 
+## Clutch cable clevis
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petclevisforks) · [STEP](ClevisForks.step) · [FreeCAD](ClevisForks.FCStd) · [Dimensions and exchange checks](ClevisForks.json)
+
+Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 999 166 001 02 | Clutch fork pin and spring 6 x 24 | [P281-12](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=281) · [P283-24](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=283) |
+| 900 166 002 01 | Clutch cable fork G 6 x 24 M6 | [P283-22](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=283) |
+| 900 166 002 02 | Clutch cable fork G 6 x 24 M6 | [P283-20](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=283) |
+
+## Woodruff keys
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petwoodruffkeys) · [STEP](WoodruffKeys.step) · [FreeCAD](WoodruffKeys.FCStd) · [Dimensions and exchange checks](WoodruffKeys.json)
+
+Both DIN 6888 sizes. The timing key crosses the No. 4 bearing in a trial on the smooth 40 mm journal. See the seat checks before positioning.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 111 105 213 | Woodruff key 8 x 13 D32 | [P083-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
+| N 012 708 2 | Woodruff key 4 x 5 D13 | [P083-28](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) · [P402-56](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=402) |
+
 ## Hose cross sections
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#pethosestock) · [STEP](HoseStock.step) · [FreeCAD](HoseStock.FCStd) · [Dimensions and exchange checks](HoseStock.json)

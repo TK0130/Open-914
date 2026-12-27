@@ -2,20 +2,20 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,479 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,474 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,160 open rows, 1,724 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,153 open rows, 1,717 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 272 | 360 |
+| [1 · Engine](#group-1) | 270 | 357 |
 | [2 · Fuel, exhaust & heat](#group-2) | 38 | 49 |
 | [3 · Clutch & transaxle](#group-3) | 157 | 179 |
 | [4 · Front axle & steering](#group-4) | 78 | 80 |
 | [5 · Rear axle](#group-5) | 7 | 7 |
 | [6 · Wheels & brakes](#group-6) | 96 | 109 |
-| [7 · Controls & pedals](#group-7) | 85 | 102 |
+| [7 · Controls & pedals](#group-7) | 82 | 98 |
 | [8 · Body, trim & ventilation](#group-8) | 375 | 433 |
 | [9 · Electrical & accessories](#group-9) | 350 | 380 |
 
@@ -64,7 +64,6 @@ Engine
 | 021 101 173 | 2 | 111-05 · Sealing ring · for Oil tube · [P080-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80)<br>198-00 · Sealing ring · for Oil tube · [P137-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 021 101 189 | 2 | 111-05 · Sealing ring · 8,2 X 16 · [P080-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80)<br>198-00 · Sealing ring · for Hexagon-head bolt · [P137-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 021 101 269 A | 2 | 111-05 · Sealing ring · for Lid · [P080-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80)<br>198-00 · Sealing ring · for Lid Oil pan · [P137-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
-| N 012 708 2 | 2 | 112-00 · Woodruff key · 4 X 5 · [P083-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83)<br>902-05 · Woodruff key · 4 X 5 · [P402-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=402) |
 | 113 105 427 | 2 | 112-00 · Hexagon nut · [P084-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84), [P084-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84) |
 | 056 105 427 | 2 | 112-00 · Hexagon nut · [P084-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84), [P084-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84) |
 | 021 105 507 B | 2 | 112-00 · Crankshaft bearing · 1 Outer $ 70 MM Undersize 0.25 mm · [P084-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=84)<br>198-00 · Crankshaft bearing · 1 · [P141-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
@@ -133,7 +132,6 @@ Engine
 | 022 101 559 | 1 | 111-05 · Gasket · for Heat shield M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;GA0 016 000 · [P081-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=81) |
 | 021 105 101 | 1 | 112-00 · Crankshaft · [P083-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
 | 022 105 159 | 1 | 112-00 · Spacer sleeve · [P083-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
-| 111 105 213 | 1 | 112-00 · Woodruff key · for Gear wheel · [P083-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
 | 113 105 219 | 1 | 112-00 · Intermediate ring · [P083-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
 | 901 102 115 00 | 1 | 112-00 · Drive wheel · [P083-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
 | 901 102 115 01 | 1 | 112-00 · Drive wheel · [P083-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
@@ -748,7 +746,6 @@ Controls & pedals
 | 999 513 002 40 | 2 | 701-05 · Tie-wrap · [P275-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=275)<br>902-10 · Tie-wrap · for Headlamp Housing · [P410-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=410) |
 | N 020 910 4 | 2 | 701-05 · Tie-wrap · [P275-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=275)<br>902-10 · Tie-wrap · for Headlamp Housing · [P410-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=410) |
 | 999 513 003 40 | 2 | 701-05 · Tie-wrap · [P275-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=275)<br>902-10 · Tie-wrap · for Headlamp Housing · [P410-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=410) |
-| 999 166 001 02 | 2 | 702-00 · Bolt · [P281-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281), [P283-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 901 423 193 00 | 2 | 702-00 · Rubber stop · [P281-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281), [P282-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
 | 901 423 253 00 | 2 | 702-00 · Bearing sleeve · [P281-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281), [P282-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
 | 901 423 343 00 | 2 | 702-00 · Bush · [P281-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281), [P282-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
@@ -816,8 +813,6 @@ Controls & pedals
 | 914 423 401 05 | 1 | 702-00 · Clutch cable · [P283-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 914 423 283 00 | 1 | 702-00 · Tab washer · [P283-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 914 423 922 02 | 1 | 702-00 · Sealing sleeve · [P283-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
-| 900 166 002 02 | 1 | 702-00 · Clevis · G 6 X 24 · [P283-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
-| 900 166 002 01 | 1 | 702-00 · Clevis · G 6 X 24 · [P283-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 914 423 030 02 | 1 | 702-00 · Bearing bracket · [P283-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 914 423 273 00 | 1 | 702-00 · Spacer sleeve · [P283-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 914 423 255 02 | 1 | 702-00 · Deflection roller · [P283-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |

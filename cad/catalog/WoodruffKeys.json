@@ -1,0 +1,69 @@
+{
+  "PET111105213": {
+    "number": "111 105 213",
+    "group": "WoodruffKeys",
+    "dimensions": {
+      "width": 8,
+      "height": 13,
+      "cutter": 32,
+      "chord": 31.43,
+      "shaftDepth": 10.2,
+      "hubDepth": 3
+    },
+    "rows": [
+      "P083-09"
+    ],
+    "name": "Woodruff key 8 x 13 D32",
+    "color": "#a3a8a9",
+    "volume": 2453.514910896679,
+    "lo": [
+      0.0,
+      -8.0,
+      -6.499999999999998
+    ],
+    "hi": [
+      31.432467291003423,
+      0.0,
+      6.499999999999998
+    ],
+    "stepRadius": 16.0,
+    "exchange": [
+      2.1373125491663814e-11,
+      2.1984524088795043e-13
+    ]
+  },
+  "PETN0127082": {
+    "number": "N 012 708 2",
+    "group": "WoodruffKeys",
+    "dimensions": {
+      "width": 4,
+      "height": 5,
+      "cutter": 13,
+      "chord": 12.65,
+      "shaftDepth": 3.5,
+      "hubDepth": 1.7
+    },
+    "rows": [
+      "P083-28",
+      "P402-56"
+    ],
+    "name": "Woodruff key 4 x 5 D13",
+    "color": "#a3a8a9",
+    "volume": 188.16252518070107,
+    "lo": [
+      0.0,
+      -18.0,
+      -2.500000000000001
+    ],
+    "hi": [
+      12.649110640673518,
+      -14.0,
+      2.5
+    ],
+    "stepRadius": 6.5,
+    "exchange": [
+      1.1937117960769683e-11,
+      1.3792312744324565e-13
+    ]
+  }
+}

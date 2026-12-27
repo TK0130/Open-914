@@ -204,6 +204,17 @@ for o,blob in zip(meta,data):
         extent=[d['head'],l+d['height']-sag,d['head']]
         assert r['leadSamples']==sum(y+.05*p<=.46*p+p*i/8<=l-1.05*p for i in range(1,128))
         assert r['leadSamples']>=8
+    elif o['tray'] in ('EngineStuds','RepairStuds'):
+        a,b=d['tap'],d['nutEnd']
+        D=a['diameter']
+        assert d['threadLengthsEstimated'] and r['profileSamples']==40
+        assert (D>b['diameter'])==(o['tray']=='RepairStuds')
+        assert d['length']-a['length']-b['length']>=2
+        for t in (a,b):
+            p={6:1,8:1.25,10:1.5,12:1.5,14:1.5}[t['diameter']]
+            assert p==t['pitch'] and t['length']>5*p
+            assert isclose(t['diameter']-t['major'],{1:.026,1.25:.028,1.5:.032}[p])
+        extent=[D,d['length'],D]
     elif o['tray']=='MachineScrews':
         D,p=d['diameter'],d['pitch']
         assert d['major']=={3:2.98,4:3.978,5:4.976,6:5.974}[D]
@@ -261,6 +272,35 @@ for o,blob in zip(meta,data):
     raw=zlib.decompress(base64.b64decode(blob,validate=True))
     assert len(raw)==6*o['count']+o['faces']*(12 if o['wide'] else 6)
     assert max(memoryview(raw)[o['count']*6:].cast('I' if o['wide'] else 'H'))<o['count']
+stud_pairs=read(here/'stud-pairs.json')
+assert set(stud_pairs)=={'PETN0145452','PETN0143979'}
+for k,checks in stud_pairs.items():
+    assert set(checks)=={'tap','nutEnd'}
+    for end,t in checks.items():
+        s=expected[k]['dimensions'][end]
+        n=expected[t['nut']]['dimensions']
+        for field in ('diameter','pitch'):assert s[field]==n[field]==t[field]
+        assert t['rays']==64 and t['halfPitchHits']==8
+        assert isclose(t['minimumNominalRadial'],(s['diameter']-s['major'])/2)
+ports=read(here/'stud-ports.json')
+assert len(ports)==len({tuple(t['axis']) for t in ports})==8
+assert sorted(t['ear'] for t in ports)==['AL','AL','AR','AR','BL','BL','BR','BR']
+stud=expected['PETN0143979']['dimensions']
+for trial in ports:
+    assert trial['tip']==trial['tapStart']+stud['tap']['length']-stud['length']
+    assert trial['threadTop']==trial['tip']+stud['nutEnd']['length']
+    assert trial['sleeve']==[74,93] and trial['head']==trial['flange']==trial['pipe']==0
+    assert isclose(trial['threadRadialGap'],(8.3-stud['tap']['major'])/2)
+    hit=trial['ear'][0]=='A' and abs(trial['axis'][1])==269
+    assert (trial['circumscribed']>0)==hit and trial['inscribed']==0
+    for shape in ('oldHex','reducedHex'):
+        assert (trial[shape]>0)==hit
+        if hit:
+            phase=trial[shape+'Mm3ByDegree']
+            assert len(phase)==60 and min(phase)==0 and 0<max(phase)<trial[shape]
+for shape in ('oldHex','reducedHex'):
+    left,right=[t[shape+'Mm3ByDegree'] for t in ports if t[shape]>0]
+    assert max(abs(a-right[-i]) for i,a in enumerate(left))<1.e-5
 carrier=read(here/'carrier-check.json')
 assert set(carrier)=={k for k,t in expected.items() if t['group']=='CarrierBearings'}
 for bearing in carrier.values():

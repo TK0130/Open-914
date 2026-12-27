@@ -6,6 +6,8 @@ sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
 
 titles={
+    'EngineStuds':('Engine studs','Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud.'),
+    'RepairStuds':('Oversize repair studs','The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates.'),
     'GeneratorBearings':('Generator ball bearings','Explode the sealed 6201 and 6203 studies to inspect the retainers, stepped seals and balls. This is a component illustration. Confirm alternator and bearing markings.'),
     'CarrierBearings':('Differential side bearings','Explode to separate the cone and cup from the 23 rollers and cage. Both numbers use the same Timken reference. Check original bearing markings and shim stack.'),
     'CarrierRings':('Differential adjusting rings','The 0.25 ring and fourteen thickness choices are shown separately. Trial OD 62 throughout. The 51 bore is documented only for the thin ring. No preload is specified.'),

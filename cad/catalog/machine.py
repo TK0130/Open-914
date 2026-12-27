@@ -94,7 +94,7 @@ def machine_shape(s,tapping_head,steel):
     name=f"{s['standard']} {drive} M{d} x {l}, pitch {p:g}"
     return q,name,steel
 
-def check_machine(q,s):
+def check_profile(q,s):
     # Sweep in 45 degree steps through a complete turn near mid-grip.
     bb=q.optimalBoundingBox(False)
     base=v(bb.Center.x,bb.YMax,bb.Center.z)
@@ -118,7 +118,13 @@ def check_machine(q,s):
             x,rad=(.25,r-3*H/8) if i in (0,4) else (1/12,valley+H/6*(1-sqrt(2/3)))
             pt=base-Y*(axial+x*p)+normal*rad
             assert q.isInside(pt-.006*normal,1e-6,False) and not q.isInside(pt+.006*normal,1e-6,False),(s,t,x,rad)
-    top=base-Y*(l+s['height'])
+    return 20
+
+def check_machine(q,s):
+    check_profile(q,s)
+    bb=q.optimalBoundingBox(False)
+    base=v(bb.Center.x,bb.YMax,bb.Center.z)
+    top=base-Y*(s['length']+s['height'])
     if 'slot' in s:
         # Slot runs along X after the rotation.
         probe=top+s['depth']*Y

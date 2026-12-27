@@ -8,6 +8,7 @@ import MeshPart
 from lamps import lamp_shape,check_lamp
 from road_lamps import road_shape,check_road
 from machine import machine_shape,check_machine
+from studs import stud_shape,check_stud
 from toothed import teeth_shape,check_teeth
 import numpy as np
 stage=root/'build/catalog'
@@ -550,6 +551,7 @@ def shape(item):
     if title=='Retainers':return e_clip_shape(spec)
     if title=='PanelScrews':return tapping_shape(spec)
     if title=='TrimScrews':return trim_shape(spec)
+    if title in ('EngineStuds','RepairStuds'):return stud_shape(spec)
     if title=='MachineScrews':return machine_shape(spec,tapping_head,steel)
     if title=='SocketHeads':return socket_shape(**spec)
     if title=='Pins':return pin_shape(**spec)
@@ -589,7 +591,7 @@ def layout(items):
     packed=[]
     cache={}
     for key,item in items:
-        if item['group'] in ('PanelScrews','TrimScrews','MachineScrews','ToothedWashers'):
+        if item['group'] in ('PanelScrews','TrimScrews','MachineScrews','ToothedWashers','EngineStuds','RepairStuds'):
             signature=json.dumps(item['dimensions'])
             if signature not in cache:cache[signature]=shape(item)
             q,name,color=cache[signature]
@@ -627,7 +629,8 @@ def build(title,items):
                             DimensionsMM=json.dumps(item['dimensions'])).items():
             obj.addProperty('App::PropertyString',key,'Open914')
             setattr(obj,key,val)
-        mesh=MeshPart.meshFromShape(Shape=q,LinearDeflection=.015,AngularDeflection=.16,Relative=False)
+        lin,ang=(.035,.35) if title in ('EngineStuds','RepairStuds') else (.015,.16)
+        mesh=MeshPart.meshFromShape(Shape=q,LinearDeflection=lin,AngularDeflection=ang,Relative=False)
         assert mesh.isSolid(),k
         verts,faces=mesh.Topology
         np.savez(stage/(k+'.npz'),v=np.asarray(verts),f=np.array(faces,dtype=np.int32))
@@ -645,6 +648,8 @@ def build(title,items):
             result[key]['checkedTeeth']=check_teeth(b,result[key]['dimensions'])
         if title=='FormedWashers':
             result[key]['sections']=check_formed(b,result[key]['dimensions'])
+        if title in ('EngineStuds','RepairStuds'):
+            result[key]['profileSamples']=check_stud(b,result[key]['dimensions'])
         if title=='MachineScrews':
             result[key]['profileSamples']=check_machine(b,result[key]['dimensions'])
         if title=='SignalLamps':check_lamp(b,result[key]['dimensions'])

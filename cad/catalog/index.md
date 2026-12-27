@@ -2,6 +2,52 @@
 
 One row per distinct number. Each page link points to the original US Porsche catalog. Dimensions in mm. All parts are separate studies. See [sources and limits](README.md).
 
+## Engine studs
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petenginestuds) · [STEP](EngineStuds.step) · [FreeCAD](EngineStuds.FCStd) · [Dimensions and exchange checks](EngineStuds.json)
+
+Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| N 014 556 1 | M8 stud, 121 overall, ends 16 and 22 estimated | [P077-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 536 1 | M6 stud, 105 overall, ends 12 and 18 estimated | [P078-07](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=78) |
+| N 014 557 1 | M10 stud, 92 overall, ends 20 and 26 estimated | [P080-53](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=80) |
+| N 014 417 4 | M8 stud, 81 overall, ends 16 and 22 estimated | [P077-46](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 394 2 | M8 stud, 65 overall, ends 16 and 22 estimated | [P077-09](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 397 9 | M8 stud, 56 overall, ends 16 and 22 estimated | [P090-04](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=90) |
+| N 014 539 1 | M6 stud, 56 overall, ends 12 and 18 estimated | [P078-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=78) |
+| N 014 428 5 | M8 stud, 48 overall, ends 16 and 22 estimated | [P077-36](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 555 1 | M8 stud, 44 overall, ends 16 and 22 estimated | [P077-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 395 3 | M8 stud, 42 overall, ends 16 and 20 estimated | [P077-26](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) · [P078-35](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=78) |
+| N 014 443 4 | M8 stud, 38 overall, ends 16 and 16 estimated | [P089-55](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=89) |
+| N 014 545 2 | M6 stud, 36 overall, ends 12 and 18 estimated | [P079-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=79) |
+| N 014 398 3 | M8 stud, 27 overall, ends 12 and 12 estimated | [P078-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=78) |
+| N 014 542 1 | M6 stud, 21 overall, ends 9 and 10 estimated | [P078-62](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=78) |
+
+## Oversize repair studs
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petrepairstuds) · [STEP](RepairStuds.step) · [FreeCAD](RepairStuds.FCStd) · [Dimensions and exchange checks](RepairStuds.json)
+
+The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| N 021 574 1 | M14 to M10 stud, 222 overall, ends 20 and 45 estimated | [P079-52](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=79) |
+| N 021 570 1 | M14 to M10 stud, 173 overall, ends 20 and 32 estimated | [P079-41](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=79) |
+| N 014 486 2 | M10 to M8 stud, 125 overall, ends 16 and 22 estimated | [P077-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 585 1 | M8 to M6 stud, 105 overall, ends 12 and 18 estimated | [P078-11](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=78) |
+| N 014 588 1 | M12 to M10 stud, 92 overall, ends 20 and 26 estimated | [P080-57](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=80) |
+| N 014 589 1 | M10 to M8 stud, 78 overall, ends 16 and 22 estimated | [P077-48](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 577 1 | M10 to M8 stud, 65 overall, ends 16 and 22 estimated | [P077-11](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 565 1 | M8 to M6 stud, 56 overall, ends 12 and 18 estimated | [P078-20](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=78) |
+| N 014 484 5 | M10 to M8 stud, 48 overall, ends 16 and 22 estimated | [P077-38](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 580 1 | M10 to M8 stud, 44 overall, ends 16 and 22 estimated | [P077-33](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 584 1 | M10 to M8 stud, 43 overall, ends 16 and 20 estimated | [P078-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=78) |
+| N 014 560 1 | M10 to M8 stud, 42 overall, ends 16 and 20 estimated | [P077-28](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=77) |
+| N 014 591 1 | M8 to M6 stud, 34 overall, ends 12 and 18 estimated | [P079-18](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=79) |
+| N 014 478 1 | M8 to M6 stud, 21 overall, ends 9 and 10 estimated | [P079-04](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=79) |
+
 ## Generator ball bearings
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petgeneratorbearings) · [STEP](GeneratorBearings.step) · [FreeCAD](GeneratorBearings.FCStd) · [Dimensions and exchange checks](GeneratorBearings.json)

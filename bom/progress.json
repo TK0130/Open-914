@@ -6408,5 +6408,150 @@
     "state": "Study",
     "path": "cad/catalog/GeneratorBearings.step",
     "note": "PET021903221A. Generator bearing 6203 sealed reference. Dimensions in mm. Loose part only. Explode the sealed 6201 and 6203 studies to inspect the retainers, stepped seals and balls. This is a component illustration. Confirm alternator and bearing markings. See cad/catalog/README.md."
+  },
+  "P077-41": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0145561. M8 stud, 121 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P078-07": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0145361. M6 stud, 105 overall, ends 12 and 18 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P080-53": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0145571. M10 stud, 92 overall, ends 20 and 26 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P077-46": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0144174. M8 stud, 81 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P077-09": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0143942. M8 stud, 65 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P090-04": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0143979. M8 stud, 56 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P078-16": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0145391. M6 stud, 56 overall, ends 12 and 18 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P077-36": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0144285. M8 stud, 48 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P077-31": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0145551. M8 stud, 44 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P077-26": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0143953. M8 stud, 42 overall, ends 16 and 20 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P078-35": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0143953. M8 stud, 42 overall, ends 16 and 20 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P089-55": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0144434. M8 stud, 38 overall, ends 16 and 16 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P079-16": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0145452. M6 stud, 36 overall, ends 12 and 18 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P078-44": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0143983. M8 stud, 27 overall, ends 12 and 12 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P078-62": {
+    "state": "Study",
+    "path": "cad/catalog/EngineStuds.step",
+    "note": "PETN0145421. M6 stud, 21 overall, ends 9 and 10 estimated. Dimensions in mm. Loose part only. Overall catalog lengths. Both thread lengths and engagement are provisional. The GA exhaust pad holes are too large to engage an M8 stud. See cad/catalog/README.md."
+  },
+  "P079-52": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0215741. M14 to M10 stud, 222 overall, ends 20 and 45 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P079-41": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0215701. M14 to M10 stud, 173 overall, ends 20 and 32 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P077-43": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0144862. M10 to M8 stud, 125 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P078-11": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0145851. M8 to M6 stud, 105 overall, ends 12 and 18 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P080-57": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0145881. M12 to M10 stud, 92 overall, ends 20 and 26 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P077-48": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0145891. M10 to M8 stud, 78 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P077-11": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0145771. M10 to M8 stud, 65 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P078-20": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0145651. M8 to M6 stud, 56 overall, ends 12 and 18 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P077-38": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0144845. M10 to M8 stud, 48 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P077-33": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0145801. M10 to M8 stud, 44 overall, ends 16 and 22 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P078-39": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0145841. M10 to M8 stud, 43 overall, ends 16 and 20 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P077-28": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0145601. M10 to M8 stud, 42 overall, ends 16 and 20 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P079-18": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0145911. M8 to M6 stud, 34 overall, ends 12 and 18 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
+  },
+  "P079-04": {
+    "state": "Study",
+    "path": "cad/catalog/RepairStuds.step",
+    "note": "PETN0144781. M8 to M6 stud, 21 overall, ends 9 and 10 estimated. Dimensions in mm. Loose part only. The large thread faces the repaired casting. Check both pitches and the shoulder against the actual repair. Threaded lengths are estimates. See cad/catalog/README.md."
   }
 }

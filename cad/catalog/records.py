@@ -421,8 +421,48 @@ def alternator_bearing(r):
                 count=n,ball=ball,pitch=(d+D)/2,referenceGrams=mass,
                 osculation=.52,cageStock=.3 if n==7 else .35,pocketGap=.09)
 
+# Per-number trial end lengths. The VW AM callout is taken as the full
+# end-to-end length, not the projecting length in a DIN 835 designation.
+ordinary_studs={
+    'N0143942':(16,22),'N0143953':(16,20),'N0145551':(16,22),
+    'N0144285':(16,22),'N0145561':(16,22),'N0144174':(16,22),
+    'N0145361':(12,18),'N0145391':(12,18),'N0143983':(12,12),
+    'N0145421':(9,10),'N0145452':(12,18),'N0145571':(20,26),
+    'N0144434':(16,16),'N0143979':(16,22)}
+
+def stud_end(d,l):
+    p={6:1,8:1.25,10:1.5,12:1.5,14:1.5}[d]
+    return dict(diameter=d,major=d-{1:.026,1.25:.028,1.5:.032}[p],pitch=p,length=l)
+
+def ordinary_stud(r):
+    a,b=ordinary_studs[compact(r)]
+    m=re.fullmatch(r'AM (6|8|10)(?: A)? X (\d+)(?: .*)?',r['detail'])
+    assert r['name']=='Stud' and m,r
+    d,l=map(int,m.groups())
+    assert l-a-b>=2
+    return dict(tap=stud_end(d,a),nutEnd=stud_end(d,b),length=l,threadLengthsEstimated=True)
+
+# Oversize replacements are alternatives to the standard studs, not added
+# fasteners. Leave P077-61 (12 mm total?) and P078-52 (pitch conflict) open.
+repair_studs={
+    'N0145771':(16,22),'N0145601':(16,20),'N0145801':(16,22),
+    'N0144845':(16,22),'N0144862':(16,22),'N0145891':(16,22),
+    'N0145851':(12,18),'N0145651':(12,18),'N0145841':(16,20),
+    'N0144781':(9,10),'N0145911':(12,18),
+    'N0215701':(20,32),'N0215741':(20,45),'N0145881':(20,26)}
+
+def repair_stud(r):
+    a,b=repair_studs[compact(r)]
+    m=re.fullmatch(r'CM (8|10|12|14)( X 1,5)? A/M (6|8|10) X (\d+) Oversize(?: .*)?',r['detail'])
+    assert r['name']=='Stud' and m,r
+    tap,end,l=[int(m[i]) for i in (1,3,4)]
+    assert bool(m[2])==(tap>=12) and l-a-b>(tap-end)/2+.24
+    return dict(tap=stud_end(tap,a),nutEnd=stud_end(end,b),length=l,threadLengthsEstimated=True)
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
+            **family('RepairStuds',' '.join(repair_studs),repair_stud),
+            **family('EngineStuds',' '.join(ordinary_studs),ordinary_stud),
             **family('GeneratorBearings','021903221 021903221A',alternator_bearing),
             **family('CarrierBearings','99905902700 99905902702',taper),
             **family('CarrierRings',' '.join(ring_options),diff_ring),

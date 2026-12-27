@@ -1,0 +1,577 @@
+{
+  "PETN0145561": {
+    "number": "N 014 556 1",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 16
+      },
+      "nutEnd": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 22
+      },
+      "length": 121,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P077-41"
+    ],
+    "name": "M8 stud, 121 overall, ends 16 and 22 estimated",
+    "color": "#a3a8a9",
+    "volume": 5668.725361100322,
+    "lo": [
+      2.804313271330991e-16,
+      -121.00000019999999,
+      -4.000000100000005
+    ],
+    "hi": [
+      8.0000002,
+      0.0,
+      4.000000100000005
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      4.547473508864641e-11,
+      5.2963199252660316e-14
+    ]
+  },
+  "PETN0145361": {
+    "number": "N 014 536 1",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 6,
+        "major": 5.974,
+        "pitch": 1,
+        "length": 12
+      },
+      "nutEnd": {
+        "diameter": 6,
+        "major": 5.974,
+        "pitch": 1,
+        "length": 18
+      },
+      "length": 105,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P078-07"
+    ],
+    "name": "M6 stud, 105 overall, ends 12 and 18 estimated",
+    "color": "#a3a8a9",
+    "volume": 2772.9023849575547,
+    "lo": [
+      14.0000002,
+      -105.00000019999999,
+      -3.0000001000000043
+    ],
+    "hi": [
+      20.0000004,
+      0.0,
+      3.000000100000004
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      5.9117155615240335e-12,
+      3.7664318960093265e-13
+    ]
+  },
+  "PETN0145571": {
+    "number": "N 014 557 1",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 10,
+        "major": 9.968,
+        "pitch": 1.5,
+        "length": 20
+      },
+      "nutEnd": {
+        "diameter": 10,
+        "major": 9.968,
+        "pitch": 1.5,
+        "length": 26
+      },
+      "length": 92,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P080-53"
+    ],
+    "name": "M10 stud, 92 overall, ends 20 and 26 estimated",
+    "color": "#a3a8a9",
+    "volume": 6474.260178006586,
+    "lo": [
+      26.000000399999998,
+      -92.00000019999999,
+      -5.000000100000002
+    ],
+    "hi": [
+      36.0000006,
+      0.0,
+      5.000000100000003
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      4.001776687800884e-11,
+      1.0752513790396695e-13
+    ]
+  },
+  "PETN0144174": {
+    "number": "N 014 417 4",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 16
+      },
+      "nutEnd": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 22
+      },
+      "length": 81,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P077-46"
+    ],
+    "name": "M8 stud, 81 overall, ends 16 and 22 estimated",
+    "color": "#a3a8a9",
+    "volume": 3658.1060156263525,
+    "lo": [
+      42.0000006,
+      -81.00000019999999,
+      -4.000000100000002
+    ],
+    "hi": [
+      50.0000008,
+      0.0,
+      4.000000100000003
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      4.001776687800884e-11,
+      1.7167271089300642e-13
+    ]
+  },
+  "PETN0143942": {
+    "number": "N 014 394 2",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 16
+      },
+      "nutEnd": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 22
+      },
+      "length": 65,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P077-09"
+    ],
+    "name": "M8 stud, 65 overall, ends 16 and 22 estimated",
+    "color": "#a3a8a9",
+    "volume": 2853.8582774367624,
+    "lo": [
+      56.0000008,
+      -65.00000019999999,
+      -4.000000100000002
+    ],
+    "hi": [
+      64.000001,
+      0.0,
+      4.000000100000002
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      2.1827872842550278e-11,
+      8.681056606851255e-14
+    ]
+  },
+  "PETN0143979": {
+    "number": "N 014 397 9",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 16
+      },
+      "nutEnd": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 22
+      },
+      "length": 56,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P090-04"
+    ],
+    "name": "M8 stud, 56 overall, ends 16 and 22 estimated",
+    "color": "#a3a8a9",
+    "volume": 2401.4689247051197,
+    "lo": [
+      70.000001,
+      -56.0000002,
+      -4.000000100000001
+    ],
+    "hi": [
+      78.00000119999999,
+      0.0,
+      4.000000100000001
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      2.2282620193436742e-11,
+      1.0802434168983637e-13
+    ]
+  },
+  "PETN0145391": {
+    "number": "N 014 539 1",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 6,
+        "major": 5.974,
+        "pitch": 1,
+        "length": 12
+      },
+      "nutEnd": {
+        "diameter": 6,
+        "major": 5.974,
+        "pitch": 1,
+        "length": 18
+      },
+      "length": 56,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P078-16"
+    ],
+    "name": "M6 stud, 56 overall, ends 12 and 18 estimated",
+    "color": "#a3a8a9",
+    "volume": 1387.4600008347766,
+    "lo": [
+      84.0000012,
+      -56.0000002,
+      -3.0000001000000016
+    ],
+    "hi": [
+      90.00000139999999,
+      0.0,
+      3.000000100000001
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      7.048583938740194e-12,
+      3.199458331070014e-14
+    ]
+  },
+  "PETN0144285": {
+    "number": "N 014 428 5",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 16
+      },
+      "nutEnd": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 22
+      },
+      "length": 48,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P077-36"
+    ],
+    "name": "M8 stud, 48 overall, ends 16 and 22 estimated",
+    "color": "#a3a8a9",
+    "volume": 1999.3450556103253,
+    "lo": [
+      96.0000014,
+      -48.0000002,
+      -4.0000001
+    ],
+    "hi": [
+      104.00000159999999,
+      0.0,
+      4.000000100000001
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      2.2282620193436742e-11,
+      6.314574252333689e-14
+    ]
+  },
+  "PETN0145551": {
+    "number": "N 014 555 1",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 16
+      },
+      "nutEnd": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 22
+      },
+      "length": 44,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P077-31"
+    ],
+    "name": "M8 stud, 44 overall, ends 16 and 22 estimated",
+    "color": "#a3a8a9",
+    "volume": 1798.283121062926,
+    "lo": [
+      110.0000016,
+      -44.0000002,
+      -4.0000001
+    ],
+    "hi": [
+      118.00000179999999,
+      0.0,
+      4.0000001
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      2.2964741219766438e-11,
+      7.388329883128671e-14
+    ]
+  },
+  "PETN0143953": {
+    "number": "N 014 395 3",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 16
+      },
+      "nutEnd": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 20
+      },
+      "length": 42,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P077-26",
+      "P078-35"
+    ],
+    "name": "M8 stud, 42 overall, ends 16 and 20 estimated",
+    "color": "#a3a8a9",
+    "volume": 1716.8561863232555,
+    "lo": [
+      124.0000018,
+      -42.0000002,
+      -4.0000001
+    ],
+    "hi": [
+      132.000002,
+      0.0,
+      4.0000001
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      8.185452315956354e-12,
+      6.998105793494702e-14
+    ]
+  },
+  "PETN0144434": {
+    "number": "N 014 443 4",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 16
+      },
+      "nutEnd": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 16
+      },
+      "length": 38,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P089-55"
+    ],
+    "name": "M8 stud, 38 overall, ends 16 and 16 estimated",
+    "color": "#a3a8a9",
+    "volume": 1554.0022719272104,
+    "lo": [
+      2.804313271330991e-16,
+      -165.00000039999998,
+      -4.0000001
+    ],
+    "hi": [
+      8.0000002,
+      -127.00000019999999,
+      4.0000001
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      8.185452315956354e-12,
+      3.6086702314752404e-14
+    ]
+  },
+  "PETN0145452": {
+    "number": "N 014 545 2",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 6,
+        "major": 5.974,
+        "pitch": 1,
+        "length": 12
+      },
+      "nutEnd": {
+        "diameter": 6,
+        "major": 5.974,
+        "pitch": 1,
+        "length": 18
+      },
+      "length": 36,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P079-16"
+    ],
+    "name": "M6 stud, 36 overall, ends 12 and 18 estimated",
+    "color": "#a3a8a9",
+    "volume": 821.9733134377218,
+    "lo": [
+      14.0000002,
+      -163.00000039999998,
+      -3.0000001
+    ],
+    "hi": [
+      20.0000004,
+      -127.00000019999999,
+      3.0000001000000003
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      8.29913915367797e-12,
+      2.8509289088545994e-14
+    ]
+  },
+  "PETN0143983": {
+    "number": "N 014 398 3",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 12
+      },
+      "nutEnd": {
+        "diameter": 8,
+        "major": 7.972,
+        "pitch": 1.25,
+        "length": 12
+      },
+      "length": 27,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P078-44"
+    ],
+    "name": "M8 stud, 27 overall, ends 12 and 12 estimated",
+    "color": "#a3a8a9",
+    "volume": 1077.5033898600775,
+    "lo": [
+      26.000000399999998,
+      -154.00000039999998,
+      -4.0000001
+    ],
+    "hi": [
+      34.0000006,
+      -127.00000019999999,
+      4.0000001
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      2.0236257114447653e-11,
+      1.0658187063960175e-14
+    ]
+  },
+  "PETN0145421": {
+    "number": "N 014 542 1",
+    "group": "EngineStuds",
+    "dimensions": {
+      "tap": {
+        "diameter": 6,
+        "major": 5.974,
+        "pitch": 1,
+        "length": 9
+      },
+      "nutEnd": {
+        "diameter": 6,
+        "major": 5.974,
+        "pitch": 1,
+        "length": 10
+      },
+      "length": 21,
+      "threadLengthsEstimated": true
+    },
+    "rows": [
+      "P078-62"
+    ],
+    "name": "M6 stud, 21 overall, ends 9 and 10 estimated",
+    "color": "#a3a8a9",
+    "volume": 460.8986431167835,
+    "lo": [
+      40.0000006,
+      -148.00000039999998,
+      -3.0000001
+    ],
+    "hi": [
+      46.0000008,
+      -127.00000019999999,
+      3.0000001
+    ],
+    "profileSamples": 40,
+    "exchange": [
+      5.4001247917767614e-12,
+      5.684344539595768e-14
+    ]
+  }
+}

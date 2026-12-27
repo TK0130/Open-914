@@ -2,14 +2,14 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,536 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,508 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,247 open rows, 1,804 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,218 open rows, 1,775 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 147 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 317 | 410 |
+| [1 · Engine](#group-1) | 289 | 381 |
 | [2 · Fuel, exhaust & heat](#group-2) | 43 | 69 |
 | [3 · Clutch & transaxle](#group-3) | 163 | 188 |
 | [4 · Front axle & steering](#group-4) | 79 | 81 |
@@ -61,7 +61,6 @@ Engine
 | 021 107 351 B | 3 | 198-00 · Piston ring · Upper · [P139-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
 | 021 107 361 | 3 | 198-00 · Piston ring · Lower Oil scraper ring · [P139-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
 | 021 107 371 | 3 | 198-00 · Oil scraper ring · [P139-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| N 014 395 3 | 2 | 111-05 · Stud · AM 8 A X 42 · [P077-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77)<br>111-05 · Stud · AM 8 A X 42 for Fan housing · [P078-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=78) |
 | 021 101 173 | 2 | 111-05 · Sealing ring · for Oil tube · [P080-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80)<br>198-00 · Sealing ring · for Oil tube · [P137-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 021 101 189 | 2 | 111-05 · Sealing ring · 8,2 X 16 · [P080-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80)<br>198-00 · Sealing ring · for Hexagon-head bolt · [P137-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 021 101 269 A | 2 | 111-05 · Sealing ring · for Lid · [P080-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80)<br>198-00 · Sealing ring · for Lid Oil pan · [P137-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
@@ -121,35 +120,12 @@ Engine
 | 039 100 175 | 1 | 111-00 · Sticker · Valve clearance M &gt;&gt;GA0 016 000 · [P075-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=75) |
 | 022 100 173 B | 1 | 111-00 · Sticker · [P075-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=75) |
 | 022 100 173 C | 1 | 111-00 · Sticker · [P075-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=75) |
-| N 014 394 2 | 1 | 111-05 · Stud · AM 8 A X 65 · [P077-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 577 1 | 1 | 111-05 · Stud · CM 10 A/M 8 X 65 Oversize · [P077-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 560 1 | 1 | 111-05 · Stud · CM 10 A/M 8 X 42 Oversize · [P077-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 555 1 | 1 | 111-05 · Stud · AM 8 A X 44 · [P077-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 580 1 | 1 | 111-05 · Stud · CM 10 A/M 8 X 44 Oversize · [P077-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 428 5 | 1 | 111-05 · Stud · AM 8 A X 48 · [P077-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 484 5 | 1 | 111-05 · Stud · CM 10 A/M 8 X 48 Oversize · [P077-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 556 1 | 1 | 111-05 · Stud · AM 8 A X 121 · [P077-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 486 2 | 1 | 111-05 · Stud · CM 10 A/M 8 X 125 Oversize · [P077-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 417 4 | 1 | 111-05 · Stud · AM 8 A X 81 · [P077-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 589 1 | 1 | 111-05 · Stud · CM 10 A/M 8 X 78 Oversize · [P077-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
 | N 014 562 3 | 1 | 111-05 · Stud · CM 10 A/M 8 X 12 Oversize for Oil pump · [P077-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77) |
-| N 014 536 1 | 1 | 111-05 · Stud · AM 6 A X 105 for Oil cooler · [P078-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=78) |
-| N 014 585 1 | 1 | 111-05 · Stud · CM 8 A/M 6 X 105 Oversize for Oil cooler · [P078-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=78) |
-| N 014 539 1 | 1 | 111-05 · Stud · AM 6 A X 56 for Oil cooler · [P078-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=78) |
-| N 014 565 1 | 1 | 111-05 · Stud · CM 8 A/M 6 X 56 Oversize for Oil cooler · [P078-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=78) |
-| N 014 584 1 | 1 | 111-05 · Stud · CM 10 A/M 8 X 43 Oversize for Fan housing · [P078-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=78) |
-| N 014 398 3 | 1 | 111-05 · Stud · AM 8 A X 27 F.ignition distributor · [P078-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=78) |
 | N 014 483 2 | 1 | 111-05 · Stud · CM 10 A/M 8 X 38 Oversize for Oil filter Intermediate flange · [P078-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=78) |
-| N 014 542 1 | 1 | 111-05 · Stud · AM 6 A X 21 for Thermostat Support · [P078-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=78) |
-| N 014 478 1 | 1 | 111-05 · Stud · CM 8 A/M 6 X 21 Oversize for Thermostat Support · [P079-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
-| N 014 545 2 | 1 | 111-05 · Stud · AM 6 A X 36 · [P079-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
-| N 014 591 1 | 1 | 111-05 · Stud · CM 8 A/M 6 X 34 Oversize · [P079-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
 | 021 101 107 | 1 | 111-05 · Vibration damper · [P079-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
 | 021 101 109 | 1 | 111-05 · Cap · [P079-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
 | 021 101 109 A | 1 | 111-05 · Stopper · Timing mark sender · [P079-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
 | 111 101 123 | 1 | 111-05 · Straight pin · for Crankshaft bearing · [P079-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
-| N 021 570 1 | 1 | 111-05 · Stud · CM 14 X 1,5 A/M 10 X 173 Oversize Upper for Cylinder head · [P079-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
-| N 021 574 1 | 1 | 111-05 · Stud · CM 14 X 1,5 A/M 10 X 222 Oversize Lower for Cylinder head · [P079-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
 | 021 101 149 A | 1 | 111-05 · Oil tube · with Heat shield M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;GA0 016 000 · [P079-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=79) |
 | 113 101 157 C | 1 | 111-05 · Lid · for Camshaft · [P080-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80) |
 | 021 101 187 | 1 | 111-05 · Hexagon-head bolt · M 8 X 113 · [P080-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80) |
@@ -158,8 +134,6 @@ Engine
 | 021 101 145 B | 1 | 111-05 · Hexagon-head bolt · M 10 X 125 X 113 · [P080-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80) |
 | 021 101 129 | 1 | 111-05 · Washer · 10,2 X 22 · [P080-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80) |
 | 021 101 131 E | 1 | 111-05 · Hexagon nut · M 10 X 1,25 · [P080-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80) |
-| N 014 557 1 | 1 | 111-05 · Stud · AM 10 A X 92 for Engine suspension · [P080-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80) |
-| N 014 588 1 | 1 | 111-05 · Stud · CM 12 X 1,5 A/M 10 X 92 Oversize for Engine suspension · [P080-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80) |
 | 022 101 559 | 1 | 111-05 · Gasket · for Heat shield M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;GA0 016 000 · [P081-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=81) |
 | 021 105 101 | 1 | 112-00 · Crankshaft · [P083-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
 | 022 105 159 | 1 | 112-00 · Spacer sleeve · [P083-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=83) |
@@ -188,8 +162,6 @@ Engine
 | 022 107 111 A | 1 | 113-00 · Cylinder head · [P089-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
 | 022 101 351 C | 1 | 113-00 · Cylinder head · [P089-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
 | PCG 101 351 CX | 1 | 113-00 · Cylinder head · [P089-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
-| N 014 443 4 | 1 | 113-00 · Stud · AM 8 A X 38 for Intake manifold · [P089-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
-| N 014 397 9 | 1 | 113-00 · Stud · AM 8 X 56 for Heat exchanger · [P090-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) |
 | N 014 684 1 | 1 | 113-00 · Stud · [P090-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) |
 | 039 256 297 | 1 | 113-00 · Mid-grip nut · M 8 Self-locking · [P090-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) |
 | 021 101 417 A | 1 | 113-00 · Valve guide · Exhaust 1st oversize · [P090-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90) |

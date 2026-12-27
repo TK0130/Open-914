@@ -73,6 +73,28 @@ for o,blob in zip(meta,data):
         angle=1-d.get('gapDegrees',0)/360
         assert 0<d['thickness']<d['height'] and d['nominal']<d['bore']<d['outside']
         assert isclose(r['volume'],pi*(d['outside']**2-d['bore']**2)*d['thickness']*angle/4,rel_tol=1.e-4)
+    elif o['tray']=='CompressionRings':
+        D=d['outside']
+        extent=[D/2+sqrt((D/2)**2-(d['gap']/2)**2),D,d['height']]
+        assert r['measuredGap']==d['gap'] and d['taperMinutes']==30
+    elif o['tray'] in ('OilControl','RingPack'):
+        chk=r['stepCheck']
+        assert r['bearingFaces']==o['bearingFaces'] and sum(o['bearingFaces'])==o['faces']
+        assert min(o['bearingFaces'])>0 and len(o['bearingFaces'])==len(r['components'])
+        if o['tray']=='RingPack':
+            assert d['contents']==list(ring_lines[93])
+            assert len(chk)==4 and len(r['components'])==20
+            assert all(t['Top']==t['Second']==.4 and t['waves']==48 for t in chk)
+            extent=[d['standPitch']+93]*2+[d['levels'][0]+2]
+        else:
+            if d['form']=='712':
+                assert len(r['components'])==3 and chk['waves']==d['waves']
+                assert max(map(abs,chk['railContacts']))<1.e-5
+            else:
+                assert len(r['components'])==2 and chk['slots']==24
+                assert isclose(chk['gap'],d['gap']) and max(chk['coilOverlap'],chk['coilGap'])<1.e-5
+            D=d['outside']
+            extent=[D if d['form']=='712' else D/2+sqrt((D/2)**2-(d['gap']/2)**2),D,d['height']]
     elif o['tray']=='ClevisForks':
         if 'clipRadius' in d:
             extent=[2*(d['clipRadius']+d['stock']),d['height'],d['overall']]
@@ -401,6 +423,15 @@ for k,pairs in fixture['trials'].items():
     overlap=pi*(60**2-d['bore']**2)*d['height']/4
     assert all(abs(pairs[key]-overlap)<.001 for key in ('GACrank','GAOffsetCrank'))
     assert pairs['GAMain1']==pairs['GAFlywheel']==0
+grooves=read(here/'piston-check.json')
+assert set(grooves)=={'RF','LF','RA','LA'}
+for group in grooves.values():
+    assert [s['key'][3:] for s in group]==list(ring_lines[94])
+    for q,limits in zip(group,([.40,.15],[.40,.15],[.15,.15])):
+        assert q['sidePlay']==limits and min(limits)>q['upperReference']
+        assert q['centerOffset']<1.e-5 and q['pistonOverlap']<1.e-5
+        assert q['heights'][0]==expected[q['key']]['dimensions']['height']
+        assert all(isclose(q['width']-h,g) for h,g in zip(q['heights'],limits))
 forks=read(here/'fork-check.json')
 assert set(forks)=={'PET90016600201','PET90016600202'}
 for fit in forks.values():

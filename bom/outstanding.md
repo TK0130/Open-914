@@ -2,14 +2,14 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,474 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,458 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,153 open rows, 1,717 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,124 open rows, 1,688 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
-| [1 · Engine](#group-1) | 270 | 357 |
+| [1 · Engine](#group-1) | 254 | 328 |
 | [2 · Fuel, exhaust & heat](#group-2) | 38 | 49 |
 | [3 · Clutch & transaxle](#group-3) | 157 | 179 |
 | [4 · Front axle & steering](#group-4) | 78 | 80 |
@@ -58,9 +58,6 @@ Engine
 | N 012 301 1 | 6 | 112-05 · Circlip · [P087-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87)<br>198-00 · Circlip · 24 · [P139-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140), [P140-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
 | 900 075 105 02 | 5 | 117-10 · Screw · M 5 X 10 · [P121-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121)<br>701-10 · Screw · M 5 X 10 · [P279-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=279)<br>702-00 · Screw · M 5 X 10 · [P282-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282)<br>813-00 · Screw · M 5 X 10 · [P376-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=376)<br>998-00 · Screw · M 5 X 10 · [P459-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |
 | 022 129 637 | 3 | 114-05 · Elbow · M W0 129 582 &gt;&gt; · [P099-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=99)<br>116-05 · Elbow · Connecting hose · [P116-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116)<br>117-10 · Elbow · [P123-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) |
-| 021 107 351 B | 3 | 198-00 · Piston ring · Upper · [P139-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 107 361 | 3 | 198-00 · Piston ring · Lower Oil scraper ring · [P139-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 107 371 | 3 | 198-00 · Oil scraper ring · [P139-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
 | 021 101 173 | 2 | 111-05 · Sealing ring · for Oil tube · [P080-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80)<br>198-00 · Sealing ring · for Oil tube · [P137-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 021 101 189 | 2 | 111-05 · Sealing ring · 8,2 X 16 · [P080-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80)<br>198-00 · Sealing ring · for Hexagon-head bolt · [P137-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
 | 021 101 269 A | 2 | 111-05 · Sealing ring · for Lid · [P080-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=80)<br>198-00 · Sealing ring · for Lid Oil pan · [P137-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=137) |
@@ -79,7 +76,6 @@ Engine
 | 021 105 603 | 2 | 112-00 · Crankshaft bearing · 4 Outer $ 50 MM Undersize 0.50 mm · [P085-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85)<br>198-00 · Crankshaft bearing · 4 · [P141-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 | 021 105 609 | 2 | 112-00 · Crankshaft bearing · 4 Outer $ 50 MM Undersize 0,75 MM · [P085-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=85)<br>198-00 · Crankshaft bearing · 4 · [P141-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 | 039 198 075 A | 2 | 112-05 · Cylinder with piston · [P087-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87)<br>198-00 · Cylinder with piston · $ 94 MM with Ring And Bolt Comprising: · [P140-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 198 175 A | 2 | 112-05 · Piston ring · Piston rings Comprising: Piston ring Oil scraper ring Oil scraper ring · [P087-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=87)<br>198-00 · Piston ring · $ 93 MM Comprising: · [P140-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
 | 311 906 041 A | 2 | 113-00 · Temperature sensor · [P090-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=90)<br>117-10 · Temperature sensor · for Cylinder head M EC0 000 001&gt;&gt; M GC0 000 001&gt;&gt; M GA0 006 766&gt;&gt; M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt;GA0 016 000 M &gt;&gt; W0 250 000 · [P123-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=123) |
 | N 020 902 1 | 2 | 114-00 · Tie-wrap · 6,5 X 210 · [P097-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=97)<br>901-05 · Tie-wrap · [P389-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
 | N 020 902 A | 2 | 114-00 · Tie-wrap · 6,5 X 210 · [P097-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=97)<br>901-05 · Tie-wrap · [P389-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
@@ -103,12 +99,6 @@ Engine
 | 025 251 261 | 2 | 198-00 · Gasket · for Heat exchanger And Exhaust silencer · [P138-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=138)<br>202-05 · Gasket · M &gt;&gt;EC0 037 551 M &gt;&gt;EA0 098 793 M &gt;&gt;EB0 010 020 M &gt;&gt; W0 250 000 · [P162-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=162) |
 | 021 101 301 A | 2 | 198-00 · Cylinder · [P139-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139) |
 | 021 107 411 A | 2 | 198-00 · Piston pin · [P139-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P139-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139) |
-| 021 107 351 F | 2 | 198-00 · Piston ring · Upper · [P139-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 107 361 A | 2 | 198-00 · Piston ring · Lower Oil scraper ring · [P139-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 107 371 B | 2 | 198-00 · Oil scraper ring · [P139-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 039 107 351 C | 2 | 198-00 · Piston ring · Upper · [P139-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139), [P140-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 039 107 361 A | 2 | 198-00 · Piston ring · Lower Oil scraper ring · [P139-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139)<br>198-00 · Piston ring · Lower · [P140-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 022 107 371 A | 2 | 198-00 · Oil scraper ring · [P140-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140), [P140-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
 | 022 100 057 R | 1 | 111-00 · Engine · 76 PS M &gt;&gt;EC0 037 551 · [P074-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=74) |
 | 022 100 061 B | 1 | 111-00 · Engine · 76 PS M &gt;&gt;EC0 037 551 · [P074-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=74) |
 | 039 100 053 A | 1 | 111-00 · Engine · 95 PS M &gt;&gt;GA0 016 000 · [P074-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=74) |
@@ -312,12 +302,6 @@ Engine
 | 021 107 111 M | 1 | 198-00 · Piston · [P139-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139) |
 | 039 107 111 | 1 | 198-00 · Piston · [P139-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=139) |
 | 039 107 112 | 1 | 198-00 · Piston · [P140-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 107 355 B | 1 | 198-00 · Piston ring · Upper · [P140-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 107 365 | 1 | 198-00 · Piston ring · Lower Oil scraper ring · [P140-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 107 375 | 1 | 198-00 · Oil scraper ring · [P140-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 107 359 B | 1 | 198-00 · Piston ring · Upper · [P140-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 107 369 | 1 | 198-00 · Piston ring · Lower with · [P140-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
-| 021 107 379 | 1 | 198-00 · Oil scraper ring · [P140-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
 | 021 198 481 A | 1 | 198-00 · Set of crankshaft bearings · Outer $ 70 MM Comprising: · [P140-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=140) |
 | 021 198 483 A | 1 | 198-00 · Set of crankshaft bearings · Undersize 0.25 mm Outer $ 70 MM Comprising: · [P141-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 | 021 198 485 A | 1 | 198-00 · Set of crankshaft bearings · Undersize 0.50 mm Outer $ 70 MM Comprising: · [P141-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |

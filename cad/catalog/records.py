@@ -562,11 +562,44 @@ def spring_pin(r):
     return dict(pin=6,gap=24,grip=14,height=16,overall=40,arm=35,
                 clipWidth=6.5,strap=10,stock=.8,clipRadius=5.05,halfAngle=124)
 
+# PET 139-140 lists the components separately from the complete sets.
+ring_lines={
+    90:('021107351B','021107361','021107371'),
+    90.5:('021107355B','021107365','021107375'),
+    91:('021107359B','021107369','021107379'),
+    93:('021107351F','021107361A','021107371B'),
+    94:('039107351C','039107361A','022107371A')}
+def ring_spec(bore,i):
+    h,code={
+        90:((2,2,5),('005 IF','026','236')),
+        93:((2,2,4),('005 IF','026','712')),
+        94:((1.5,1.75,4),('005 IW','005 IW','231'))
+    }[bore if bore>=93 else 90]
+    spec=dict(outside=bore,height=h[i],form=code[i],gap=.4,wall=3.26 if i<2 else 3.86,
+              location=('Top','Second','Oil')[i],sectionEstimated=True,oversizeTrial=bore in (90.5,91))
+    if i<2:spec.update(taperMinutes=30)
+    elif bore==93:spec.update(rail=.46,waves=48,strip=.28)
+    else:spec.update(slots=24,springRadius=.96 if bore==94 else 1.14)
+    return spec
+
+def piston_ring(r):
+    (b,i),=[(b,ids.index(compact(r))) for b,ids in ring_lines.items() if compact(r) in ids]
+    assert r['name']==('Oil scraper ring' if i==2 else 'Piston ring')
+    if i<2:assert r['detail'].startswith(('Upper','Lower')[i])
+    return ring_spec(b,i)
+def piston_set(r):
+    assert r['name']=='Piston ring' and r['id'] in ('P087-15','P140-31')
+    return dict(contents=list(ring_lines[93]),count=4,standPitch=103,
+                levels=[12,7,0],pieces=[ring_spec(93,i) for i in range(3)])
+
 def register():
     return {**family('RoadLamps',' '.join(road_bulbs),road_lamp),
             **family('RepairStuds',' '.join(repair_studs),repair_stud),
             **family('ClevisForks','99916600102',spring_pin),
             **family('ClevisForks','90016600202 90016600201',fork),
+            **family('CompressionRings',' '.join(n for seq in ring_lines.values() for n in seq[:2]),piston_ring),
+            **family('OilControl',' '.join(seq[2] for seq in ring_lines.values()),piston_ring),
+            **family('RingPack','021198175A',piston_set),
             **family('WoodruffKeys','111105213 N0127082',woodruff),
             **family('HoseStock',' '.join(hose_sections),hose),
             **family('RadialSeals',' '.join(radials),radial),

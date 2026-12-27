@@ -1,0 +1,163 @@
+{
+  "PET021198175A": {
+    "number": "021 198 175 A",
+    "group": "RingPack",
+    "dimensions": {
+      "contents": [
+        "021107351F",
+        "021107361A",
+        "021107371B"
+      ],
+      "count": 4,
+      "standPitch": 103,
+      "levels": [
+        12,
+        7,
+        0
+      ],
+      "pieces": [
+        {
+          "outside": 93,
+          "height": 2,
+          "form": "005 IF",
+          "gap": 0.4,
+          "wall": 3.26,
+          "location": "Top",
+          "sectionEstimated": true,
+          "oversizeTrial": false,
+          "taperMinutes": 30
+        },
+        {
+          "outside": 93,
+          "height": 2,
+          "form": "026",
+          "gap": 0.4,
+          "wall": 3.26,
+          "location": "Second",
+          "sectionEstimated": true,
+          "oversizeTrial": false,
+          "taperMinutes": 30
+        },
+        {
+          "outside": 93,
+          "height": 4,
+          "form": "712",
+          "gap": 0.4,
+          "wall": 3.86,
+          "location": "Oil",
+          "sectionEstimated": true,
+          "oversizeTrial": false,
+          "rail": 0.46,
+          "waves": 48,
+          "strip": 0.28
+        }
+      ]
+    },
+    "rows": [
+      "P087-15",
+      "P140-31"
+    ],
+    "name": "93 mm ring set for four pistons",
+    "color": "#67727a",
+    "volume": 19117.83134582666,
+    "lo": [
+      -46.5000001,
+      -46.5000001,
+      -3.7539416020138106e-15
+    ],
+    "hi": [
+      149.5,
+      149.5000001,
+      14.000000100000006
+    ],
+    "components": [
+      "Top1",
+      "Second1",
+      "LowerRail1",
+      "Spacer1",
+      "UpperRail1",
+      "Top2",
+      "Second2",
+      "LowerRail2",
+      "Spacer2",
+      "UpperRail2",
+      "Top3",
+      "Second3",
+      "LowerRail3",
+      "Spacer3",
+      "UpperRail3",
+      "Top4",
+      "Second4",
+      "LowerRail4",
+      "Spacer4",
+      "UpperRail4"
+    ],
+    "bearingFaces": [
+      1272,
+      1528,
+      7716,
+      1924,
+      7716,
+      1272,
+      1528,
+      7716,
+      1924,
+      7716,
+      1272,
+      1528,
+      7716,
+      1924,
+      7716,
+      1272,
+      1528,
+      7716,
+      1924,
+      7716
+    ],
+    "audit": {
+      "sectionEstimated": true
+    },
+    "exchange": [
+      1.9378148863324896e-07,
+      5.135398433016124e-10
+    ],
+    "stepCheck": [
+      {
+        "waves": 48,
+        "railContacts": [
+          -1.0000000999488279e-07,
+          -1.0000000960630473e-07
+        ],
+        "Top": 0.4,
+        "Second": 0.4
+      },
+      {
+        "waves": 48,
+        "railContacts": [
+          -1.0000000999488279e-07,
+          -1.0000000960630473e-07
+        ],
+        "Top": 0.4,
+        "Second": 0.4
+      },
+      {
+        "waves": 48,
+        "railContacts": [
+          -1.0000000999488279e-07,
+          -2.0000000988673605e-07
+        ],
+        "Top": 0.4,
+        "Second": 0.4
+      },
+      {
+        "waves": 48,
+        "railContacts": [
+          -1.0000000999488279e-07,
+          -2.0000000988673605e-07
+        ],
+        "Top": 0.4,
+        "Second": 0.4
+      }
+    ]
+  }
+}

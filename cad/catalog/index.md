@@ -331,6 +331,49 @@ Six separate thickness options. The 58.6 bore intersects the 60 journal at the t
 | 021 105 289 | End float shim 58.6 x 75.4 x 0.38 | [P083-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 | 021 105 291 | End float shim 58.6 x 75.4 x 0.24 | [P083-45](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=83) |
 
+## Compression rings
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petcompressionrings) · [STEP](CompressionRings.step) · [FreeCAD](CompressionRings.FCStd) · [Dimensions and exchange checks](CompressionRings.json)
+
+Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 039 107 351 C | Top ring 94 x 1.5 005 IW | [P139-59](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P140-14](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 039 107 361 A | Second ring 94 x 1.75 005 IW | [P139-61](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P140-16](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 351 F | Top ring 93 x 2 005 IF | [P139-38](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P140-34](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 361 A | Second ring 93 x 2 026 | [P139-40](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P140-36](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 359 B | Top ring 91 x 2 005 IF | [P140-54](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 369 | Second ring 91 x 2 026 | [P140-56](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 355 B | Top ring 90.5 x 2 005 IF | [P140-44](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 365 | Second ring 90.5 x 2 026 | [P140-46](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 351 B | Top ring 90 x 2 005 IF | [P139-08](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P139-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P140-25](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 361 | Second ring 90 x 2 026 | [P139-10](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P139-29](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P140-27](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+
+## Oil control rings
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petoilcontrol) · [STEP](OilControl.step) · [FreeCAD](OilControl.FCStd) · [Dimensions and exchange checks](OilControl.json)
+
+Explode to separate slotted scrapers from their spring envelope or the 93 mm steel rails from the spacer. Spring rates and drain patterns are estimates.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 021 107 371 | Oil control 90 x 5 type 236 | [P139-13](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P139-32](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P140-30](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 371 B | Oil control 93 x 4 type 712 | [P139-43](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=139) · [P140-39](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 022 107 371 A | Oil control 94 x 4 type 231 | [P140-01](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) · [P140-18](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 375 | Oil control 90.5 x 5 type 236 | [P140-49](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+| 021 107 379 | Oil control 91 x 5 type 236 | [P140-59](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+
+## 93 mm piston ring set
+
+[Inspect in 3D](https://tk0130.github.io/Open-914/#petringpack) · [STEP](RingPack.step) · [FreeCAD](RingPack.FCStd) · [Dimensions and exchange checks](RingPack.json)
+
+Four packs for one engine. Explode to separate the two compression rings, spacer and rails. Pitch and spacing are display dimensions.
+
+| Number | Study | Catalog occurrences |
+| --- | --- | --- |
+| 021 198 175 A | 93 mm ring set for four pistons | [P087-15](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=87) · [P140-31](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) |
+
 ## Clutch cable clevis
 
 [Inspect in 3D](https://tk0130.github.io/Open-914/#petclevisforks) · [STEP](ClevisForks.step) · [FreeCAD](ClevisForks.FCStd) · [Dimensions and exchange checks](ClevisForks.json)

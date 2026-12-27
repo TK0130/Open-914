@@ -642,6 +642,9 @@ def shape(item):
     if title in ('EngineStuds','RepairStuds'):return stud_shape(spec)
     if title=='MachineScrews':return machine_shape(spec,tapping_head,steel)
     if title=='SocketHeads':return socket_shape(**spec)
+    if title=='CompressionRings':
+        from carrier import ring_parts
+        return ring_parts.compression(spec)
     if title=='ClevisForks':return latch(spec) if 'clipRadius' in spec else clevis(spec)
     if title=='WoodruffKeys':
         w,h,d=spec['width'],spec['height'],spec['cutter']
@@ -718,7 +721,7 @@ def layout(items):
         yield key,item,q,name,color
 
 def build(title,items):
-    if title in ('GeneratorBearings','CarrierBearings','RadialSeals'):
+    if title in ('GeneratorBearings','CarrierBearings','RadialSeals','OilControl','RingPack'):
         from carrier import export_bearings
         return export_bearings(title,items)
     doc=App.newDocument(title)
@@ -747,6 +750,9 @@ def build(title,items):
         if title=='HexNuts':
             spec=result[key]['dimensions']
             result[key]['leadSamples']=check_thread(b,spec['diameter'],spec['pitch'],spec['height'],spec['minor'])
+        if title=='CompressionRings':
+            from carrier import ring_parts
+            result[key]['measuredGap']=ring_parts.check_compression(b,result[key]['dimensions'])
         if title=='ClevisForks':
             d=result[key]['dimensions']
             if 'clipRadius' in d:

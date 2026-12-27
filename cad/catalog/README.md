@@ -10,6 +10,33 @@
 
 On 27 December 2026 the [online Porsche US PET 570](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf) matched the pinned 24 July 2017 edition by SHA-256. Re-extraction from the download reproduced all 6,707 records across ten groups after normalizing line endings. [Each occurrence](index.md) links to its own PDF page. The model inputs use the number and dimension callout together. Dimensions are in mm.
 
+### Piston rings
+
+[Compression rings](https://tk0130.github.io/Open-914/#petcompressionrings) · [Oil rings](https://tk0130.github.io/Open-914/#petoilcontrol) · [93 mm engine set](https://tk0130.github.io/Open-914/#petringpack) · [Editable dimensions](records.py) · [Component numbers and downloads](index.md#compression-rings)
+
+![Slotted oil control ring, steel rails with spacer and the ring pack for four pistons](ring-review.png)
+
+**Hold installation.** The [groove inspection](piston_check.py) extracted all twelve groove widths from the cylindrical surfaces on the four GA pistons, checked the barrel axes and centered the thinner 94 mm set in the grooves. [All four pistons](piston-check.json) gave the same result. The solids clear the piston, but the side play exceeds the [914 workshop manual, chapter 1, page 12](https://www.scribd.com/document/968307588/Porsche-914-Owners-Workshop-Manual) even with the thicker Goetze alternative.
+
+| GA study | Groove width | Modeled height | Side play | Other listed height | Other side play | Manual upper value |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Top | 1.90 | 1.50 | 0.40 | 1.75 | 0.15 | 0.12 |
+| Second | 2.15 | 1.75 | 0.40 | 2.00 | 0.15 | 0.10 |
+| Oil | 4.15 | 4.00 | 0.15 | 4.00 | 0.15 | 0.10 |
+
+The [PET component lists](https://files.porsche.com/f/332100/837641e74f/kat570-usa-914-76-katalog.pdf#page=140) identify each number within its bore family. [Goetze's section drawings](https://www.drivparts.com/content/dam/marketing/emea/fmmp/brands/catalogues/goetze-catalogue-2015-2016.pdf#page=7) distinguish taper, upper inside chamfer, inside step, scraper hook, slotted oil control and the VF spacer. Use the individual numbers to compare options. A kit shown in the viewer reuses the same component definitions.
+
+| Bore | Top / second / oil heights | Basis and limits |
+| --- | --- | --- |
+| 90 | 2 / 2 / 5 | [NE 120050002700](https://www.kmotorshop.com/en/article-detail/view/91131/piston-ring-set-120050002700-ne-021107351b-021107361-021107371) lists all three numbers. The [Goetze 08-397900-00 VW W-engine drawing codes](https://www.drivparts.com/content/dam/marketing/emea/fmmp/brands/catalogues/goetze-catalogue-2015-2016.pdf#page=1260) supply the equivalent 005 IF, 026 and 236 sections. |
+| 90.5 and 91 | 2 / 2 / 5 trial | [PET 198-00](https://www.autoatlanta.com/pages/914-70-76-parts/198-00r) lists the six separate repair numbers and oversize bores. Heights and sections carried over from 90 mm require a repair piston or ring measurement. |
+| 93 | 2 / 2 / 4 | [NE 120050002800](https://www.kmotorshop.com/en/article-detail/view/91133/piston-ring-set-120050002800-ne-021107351f-021107361a-021107371b) and [Goetze 08-398800-00](https://www.drivparts.com/content/dam/marketing/emea/fmmp/brands/catalogues/goetze-catalogue-2015-2016.pdf#page=863). Three-piece 712 oil ring. The 021 198 175 A tray shows the four-cylinder contents on PET 140 at display spacing. |
+| 94 | 1.5 / 1.75 / 4 | [Goetze 08-318600-10 and 08-399100-00](https://www.drivparts.com/content/dam/marketing/emea/fmmp/brands/catalogues/goetze-catalogue-2015-2016.pdf#page=864) both appear under GB. [FCP Euro](https://www.fcpeuro.com/products/porsche-engine-piston-ring-set-912-914-06143004292) confirms the first set's heights. [Volkswagen](https://www.volkswagen-classic-parts.com/catalog/en_de/part/022107371A) confirms the 94 × 4 oil ring. The thinner 005 IW pair and 231 scraper are trial references for the GA comparison. Identify the original piston and measure its grooves before choosing between the two sets. |
+
+[The generator](ring_parts.py) preserves the project's preliminary 3.26 and 3.86 radial sections. The taper uses a trial M2 value of 30 arcminutes from [ISO/DIS 6622-1, table 3](https://cdn.standards.iteh.ai/samples/73248/cc655430c9494fb6ac188c1f982fea5e/ISO-DIS-6622-1.pdf#page=12). The 0.40 gap is a bore-constrained comparison value within both the inch and metric ranges in the workshop manual transcription. The printed upper bounds disagree. Widths of hooks and rebates, 24 drains, spring envelope, 48 corrugations, rail gauge, bend shapes and clocking remain estimates. No free tension, bedding, expansion or running performance is modeled.
+
+STEP checks measure split faces and tapers, probe drains and bridges and test the coil envelopes for contact and overlap. The three-piece rings use axial bounds for rail contact. Their spacers use straight transitions between flat crests. Check the expander against an original before interpreting contact pressures.
+
 ### Clutch cable clevis
 
 [Inspect the forks and folding pin](https://tk0130.github.io/Open-914/#petclevisforks) · [STEP, FreeCAD and PET references](index.md#clutch-cable-clevis) · [Pin engagement checks](fork-check.json)
@@ -399,6 +426,6 @@ The two dimensions denote free bore and round section, following [Trelleborg's m
 
 ## Reproduction and review
 
-Run [build.py](build.py), [fork_check.py](fork_check.py), [key_check.py](key_check.py), [hose_check.py](hose_check.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
+Run [build.py](build.py), [piston_check.py](piston_check.py), [fork_check.py](fork_check.py), [key_check.py](key_check.py), [hose_check.py](hose_check.py), [cylinder_check.py](cylinder_check.py), [cylinder_section.py](cylinder_section.py), [stud_ports.py](stud_ports.py), [stud_pairs.py](stud_pairs.py), [carrier_check.py](carrier_check.py), [bumper_washers.py](bumper_washers.py), [column_washer.py](column_washer.py), [washer_check.py](washer_check.py), [machine_check.py](machine_check.py), [lamp_check.py](lamp_check.py), [clip_check.py](clip_check.py) and [shaft_check.py](shaft_check.py) under FreeCAD Python from the checkout, then [publish.py](publish.py) under project Python with NumPy, followed by `python scripts/tracker.py` and `python scripts/verify.py`. The [number selection and dimensions](records.py) are editable. Rebuild a single tray by passing its filename stem to the builder. Publishing uses the mesh cache from all trays.
 
 Each build checks closed meshes, reopens the native document and STEP, compares solid volume and centroid and checks tray spacing. [The offline audit](verify.py) compares the dimensions and analytic ring volumes to the saved reports, checks every PET mapping, and validates the browser payload. A small file transfer error says nothing about tolerances on the original part. Include measurements of the bore, outer diameter, section, wrench size or grip along with the part markings in a review.

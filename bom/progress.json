@@ -6878,5 +6878,150 @@
     "state": "Study",
     "path": "cad/catalog/ClevisForks.step",
     "note": "PET90016600202. Clutch cable fork G 6 x 24 M6. Dimensions in mm. Loose part only. Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate. See cad/catalog/README.md."
+  },
+  "P139-59": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET039107351C. Top ring 94 x 1.5 005 IW. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P140-14": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET039107351C. Top ring 94 x 1.5 005 IW. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P139-61": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET039107361A. Second ring 94 x 1.75 005 IW. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P140-16": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET039107361A. Second ring 94 x 1.75 005 IW. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P139-38": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107351F. Top ring 93 x 2 005 IF. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P140-34": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107351F. Top ring 93 x 2 005 IF. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P139-40": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107361A. Second ring 93 x 2 026. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P140-36": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107361A. Second ring 93 x 2 026. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P140-54": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107359B. Top ring 91 x 2 005 IF. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P140-56": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107369. Second ring 91 x 2 026. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P140-44": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107355B. Top ring 90.5 x 2 005 IF. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P140-46": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107365. Second ring 90.5 x 2 026. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P139-08": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107351B. Top ring 90 x 2 005 IF. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P139-27": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107351B. Top ring 90 x 2 005 IF. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P140-25": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107351B. Top ring 90 x 2 005 IF. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P139-10": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107361. Second ring 90 x 2 026. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P139-29": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107361. Second ring 90 x 2 026. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P140-27": {
+    "state": "Study",
+    "path": "cad/catalog/CompressionRings.step",
+    "note": "PET021107361. Second ring 90 x 2 026. Dimensions in mm. Loose part only. Installed diameter trials with a 0.40 mm gap. Verify groove heights first. The 94 mm studies use the thinner of two listed 2.0 sets. Oversize 1.7 profiles are inferred. See cad/catalog/README.md."
+  },
+  "P139-13": {
+    "state": "Study",
+    "path": "cad/catalog/OilControl.step",
+    "note": "PET021107371. Oil control 90 x 5 type 236. Dimensions in mm. Loose part only. Explode to separate slotted scrapers from their spring envelope or the 93 mm steel rails from the spacer. Spring rates and drain patterns are estimates. See cad/catalog/README.md."
+  },
+  "P139-32": {
+    "state": "Study",
+    "path": "cad/catalog/OilControl.step",
+    "note": "PET021107371. Oil control 90 x 5 type 236. Dimensions in mm. Loose part only. Explode to separate slotted scrapers from their spring envelope or the 93 mm steel rails from the spacer. Spring rates and drain patterns are estimates. See cad/catalog/README.md."
+  },
+  "P140-30": {
+    "state": "Study",
+    "path": "cad/catalog/OilControl.step",
+    "note": "PET021107371. Oil control 90 x 5 type 236. Dimensions in mm. Loose part only. Explode to separate slotted scrapers from their spring envelope or the 93 mm steel rails from the spacer. Spring rates and drain patterns are estimates. See cad/catalog/README.md."
+  },
+  "P139-43": {
+    "state": "Study",
+    "path": "cad/catalog/OilControl.step",
+    "note": "PET021107371B. Oil control 93 x 4 type 712. Dimensions in mm. Loose part only. Explode to separate slotted scrapers from their spring envelope or the 93 mm steel rails from the spacer. Spring rates and drain patterns are estimates. See cad/catalog/README.md."
+  },
+  "P140-39": {
+    "state": "Study",
+    "path": "cad/catalog/OilControl.step",
+    "note": "PET021107371B. Oil control 93 x 4 type 712. Dimensions in mm. Loose part only. Explode to separate slotted scrapers from their spring envelope or the 93 mm steel rails from the spacer. Spring rates and drain patterns are estimates. See cad/catalog/README.md."
+  },
+  "P140-01": {
+    "state": "Study",
+    "path": "cad/catalog/OilControl.step",
+    "note": "PET022107371A. Oil control 94 x 4 type 231. Dimensions in mm. Loose part only. Explode to separate slotted scrapers from their spring envelope or the 93 mm steel rails from the spacer. Spring rates and drain patterns are estimates. See cad/catalog/README.md."
+  },
+  "P140-18": {
+    "state": "Study",
+    "path": "cad/catalog/OilControl.step",
+    "note": "PET022107371A. Oil control 94 x 4 type 231. Dimensions in mm. Loose part only. Explode to separate slotted scrapers from their spring envelope or the 93 mm steel rails from the spacer. Spring rates and drain patterns are estimates. See cad/catalog/README.md."
+  },
+  "P140-49": {
+    "state": "Study",
+    "path": "cad/catalog/OilControl.step",
+    "note": "PET021107375. Oil control 90.5 x 5 type 236. Dimensions in mm. Loose part only. Explode to separate slotted scrapers from their spring envelope or the 93 mm steel rails from the spacer. Spring rates and drain patterns are estimates. See cad/catalog/README.md."
+  },
+  "P140-59": {
+    "state": "Study",
+    "path": "cad/catalog/OilControl.step",
+    "note": "PET021107379. Oil control 91 x 5 type 236. Dimensions in mm. Loose part only. Explode to separate slotted scrapers from their spring envelope or the 93 mm steel rails from the spacer. Spring rates and drain patterns are estimates. See cad/catalog/README.md."
+  },
+  "P087-15": {
+    "state": "Study",
+    "path": "cad/catalog/RingPack.step",
+    "note": "PET021198175A. 93 mm ring set for four pistons. Dimensions in mm. Loose part only. Four packs for one engine. Explode to separate the two compression rings, spacer and rails. Pitch and spacing are display dimensions. See cad/catalog/README.md."
+  },
+  "P140-31": {
+    "state": "Study",
+    "path": "cad/catalog/RingPack.step",
+    "note": "PET021198175A. 93 mm ring set for four pistons. Dimensions in mm. Loose part only. Four packs for one engine. Explode to separate the two compression rings, spacer and rails. Pitch and spacing are display dimensions. See cad/catalog/README.md."
   }
 }

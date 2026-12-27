@@ -5,6 +5,7 @@ import MeshPart,sys
 import numpy as np
 sys.path.insert(0,str(here.parent/'front-bearings'))
 from build_parts import bearing
+import ring_parts
 from deep import deep_groove,audit_deep
 
 def export_bearings(title,items):
@@ -15,7 +16,11 @@ def export_bearings(title,items):
         p=item['dimensions']
         deep=title=='GeneratorBearings'
         radial=title=='RadialSeals'
-        if radial:
+        rings=title in ('OilControl','RingPack')
+        if rings:
+            bodies,name=ring_parts.assembly(p)
+            audit=dict(sectionEstimated=True)
+        elif radial:
             from radial import make_seal,audit_seal
             bodies,audit=make_seal(p)
             name=p['application']+' seal %d x %d x %d'%(p['bore'],p['outside'],p['height'])
@@ -30,7 +35,7 @@ def export_bearings(title,items):
         labels=[]
         for role,s,color,_ in bodies:
             label=key+'  '+role
-            s.translate(v(i*94,0,0) if radial else v(i*48,0,0) if deep else v(i*90,0,-8.75))
+            s.translate(v((i%3)*104,-(i//3)*104,0) if rings else v(i*94,0,0) if radial else v(i*48,0,0) if deep else v(i*90,0,-8.75))
             obj=doc.addObject('Part::Feature',key+role)
             obj.Label=label
             obj.Shape=s
@@ -40,7 +45,7 @@ def export_bearings(title,items):
                               EvidencePath='cad/catalog/README.md',DimensionsMM=json.dumps(p)).items():
                 obj.addProperty('App::PropertyString',k,'Open914')
                 setattr(obj,k,val)
-            linear,angular=(.035,.35) if radial else (.015,.16)
+            linear,angular=(.028,.26) if rings else (.035,.35) if radial else (.015,.16)
             m=MeshPart.meshFromShape(Shape=s,LinearDeflection=linear,AngularDeflection=angular,Relative=False)
             assert m.isSolid()
             vs,fs=m.Topology
@@ -51,12 +56,12 @@ def export_bearings(title,items):
             mapped[obj.Name]=(key,role)
         bb=Part.makeCompound(shapes).optimalBoundingBox(False)
         counts=list(map(len,faces))
-        if radial:zones=counts
+        if radial or rings:zones=counts
         elif deep:
             n=p['count']
             zones=counts[:6]+[sum(counts[6:6+n]),sum(counts[6+n:])]
         else:zones=counts[:3]+[sum(counts[3:])]
-        result[key]=dict(**item,name=name,color=bodies[0][2] if radial else '#a7b5c1',volume=sum(s.Volume for s in shapes),
+        result[key]=dict(**item,name=name,color=bodies[0][2] if radial or rings else '#a7b5c1',volume=sum(s.Volume for s in shapes),
                          lo=[bb.XMin,bb.YMin,bb.ZMin],hi=[bb.XMax,bb.YMax,bb.ZMax],
                          components=labels,bearingFaces=zones,
                          audit=audit,exchange=[0,0])
@@ -80,6 +85,10 @@ def export_bearings(title,items):
     App.closeDocument(doc.Name)
     for key,parts in imported.items():
         assert set(parts)==set(result[key]['components'])
+        if title in ('OilControl','RingPack'):
+            result[key]['stepCheck']=ring_parts.audit(parts,result[key]['dimensions'])
+            print(key,result[key]['stepCheck'],flush=True)
+            continue
         if title=='RadialSeals':
             result[key]['stepCheck']=audit_seal(parts,result[key]['dimensions'])
             print(key,result[key]['stepCheck'],flush=True)

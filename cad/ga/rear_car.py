@@ -9,7 +9,7 @@ def use(k,g=None):
 def module():
     return {k:q for src in files for k,q in read_set(dest/(src+'.FCStd')).items() if use(k)}
 
-def vehicle():
+def service_bounds():
     # Browser catalog and pose from rear_car.cjs. InductionDrive applies
     # cabin shifts. Master-only members receive their pose in original().
     scene=data(build/'rearservice.json')
@@ -34,6 +34,10 @@ def vehicle():
         b=a.BoundBox
         ext[k]=([b.XMin,b.YMin,b.ZMin],[b.XMax,b.YMax,b.ZMax])
     print('Native car bounds ready',flush=True)
+    return ext,get
+
+def vehicle():
+    ext,get=service_bounds()
     trial=module()
     pairs={};hits={}
     for k,q in sorted(trial.items(),key=lambda it: not it[0].startswith(("Fit","JigR06"))):

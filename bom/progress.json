@@ -7348,5 +7348,45 @@
     "state": "Study",
     "path": "cad/catalog/RearSupport.step",
     "note": "PET90133379304. Split rear stabilizer support / 16 mm mounted trial. Dimensions in mm. Loose part only. 16 mm split rubber support, alternate 04 reference. Profile estimated from the existing bar and strap. No allowance for rubber compression. Check the bar diameter first. See cad/catalog/README.md."
+  },
+  "P258-57": {
+    "state": "Study",
+    "path": "cad/ga/RearBrakes.step",
+    "note": "RBPlateInR RBPlateInL RBPadInR RBPadInL RBPlateOutR RBPlateOutL RBPadOutR RBPadOutL RBEqual. Four replacement pads, separate grooved linings and backing plates. RBEqual is an extra AP30 comparison only. Larger hole estimated for the 914-4 stepped pin. No caliper fit claim. See cad/ga/README.md."
+  },
+  "P258-35": {
+    "state": "Study",
+    "path": "cad/ga/RearBrakes.step",
+    "note": "RBSlimR RBSlimL. Two plain retaining pins with headed ends and cross drillings. Length, diameters and assignment to the thin pin are estimates. See cad/ga/README.md."
+  },
+  "P258-36": {
+    "state": "Study",
+    "path": "cad/ga/RearBrakes.step",
+    "note": "RBHeavyR RBHeavyL. Two stepped pins with wide pad lands. Estimated profile, orientation and assignment to the thicker pin. See cad/ga/README.md."
+  },
+  "P258-48": {
+    "state": "Study",
+    "path": "cad/ga/RearBrakes.step",
+    "note": "RBLeafR RBLeafL RBSaddleR RBSaddleL RBRivetR RBRivetL. Two expanding springs, each with two formed leaves and a rivet. Static contact trial only. Thickness and bends need measurement. See cad/ga/README.md."
+  },
+  "P259-01": {
+    "state": "Study",
+    "path": "cad/ga/RearBrakes.step",
+    "note": "RBClipHeavyR RBClipHeavyL RBClipSlimR RBClipSlimL. Four continuous bent wire clips in the rear pad pins. Trial profile from kit photograph. No retention or preload test. See cad/ga/README.md."
+  },
+  "P258-61": {
+    "state": "Study",
+    "path": "cad/ga/RearBrakes.step",
+    "note": "Same 914-4 rear kit hardware as P258-48. RBLeafR RBLeafL RBSaddleR RBSaddleL RBRivetR RBRivetL. Two expanding springs, each with two formed leaves and a rivet. Static contact trial only. Thickness and bends need measurement. See cad/ga/README.md."
+  },
+  "P258-62": {
+    "state": "Study",
+    "path": "cad/ga/RearBrakes.step",
+    "note": "Same 914-4 rear kit hardware as P258-35. RBSlimR RBSlimL. Two plain retaining pins with headed ends and cross drillings. Length, diameters and assignment to the thin pin are estimates. See cad/ga/README.md."
+  },
+  "P258-63": {
+    "state": "Study",
+    "path": "cad/ga/RearBrakes.step",
+    "note": "Same 914-4 rear kit hardware as P258-36. RBHeavyR RBHeavyL. Two stepped pins with wide pad lands. Estimated profile, orientation and assignment to the thicker pin. See cad/ga/README.md."
   }
 }

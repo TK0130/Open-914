@@ -249,6 +249,7 @@ if __name__=='__main__':
     publish('axlepivots')
     publish('outermounts')
     publish('crownends')
+    publish('rearbrakes')
     publish('rearhardware')
     publish('rearsway')
     publish('gutter')

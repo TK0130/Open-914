@@ -688,7 +688,9 @@ for a,blob in zip(pivot_rows,pivot_blobs):
 # Rear suspension trial in the service car. Count installed occurrences
 # separately from the published alternatives in the browser catalog.
 rear_new={}
-for title,total in [('OuterMounts',17),('CrownEnds',2)]:
+brake_pet={r['id']:r for r in map(json.loads,(root/'bom/6.jsonl').read_text(encoding='utf8').splitlines())}
+for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23)]:
+    pet_index=brake_pet if title=='RearBrakes' else jig_pet
     stem=title.lower()
     meta=read(ga_folder/(stem+'.json'))
     assert len(meta)==total and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in meta}
@@ -698,13 +700,34 @@ for title,total in [('OuterMounts',17),('CrownEnds',2)]:
     info,blobs=[json.loads(line.split('push(...')[1][:-2]) for line in lines]
     assert [a['key'] for a in info]==list(meta) and len(blobs)==total
     for a,blob in zip(info,blobs):
-        assert a['number']==jig_pet[a['row']]['number'] and a['key'] in progress[a['row']]['note']
+        assert a['number']==pet_index[a['row']]['number'] and a['key'] in progress[a['row']]['note']
         assert [a[k] for k in ('name','row','color','offset','group')]==meta[a['key']]
         assert not a['base'] and a['category']=='image reference CAD'
         raw=zlib.decompress(base64.b64decode(blob,validate=True))
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
-    rear_new.update(meta)
+    if title=='RearBrakes':brakes=meta
+    else:rear_new.update(meta)
+assert len([k for k in brakes if k.startswith('RBPad')])==4
+assert {k for k,v in brakes.items() if v[-1]!='Rear brake hardware'}=={'RBEqual'}
+for kit,ref in [('P258-61','P258-48'),('P258-62','P258-35'),('P258-63','P258-36')]:
+    assert brake_pet[kit]['number']==brake_pet[ref]['number'] and ref in progress[kit]['note']
+for prefix,row in [('RBHeavy','P258-36'),('RBSlim','P258-35'),('RBLeaf','P258-48'),('RBClip','P259-01')]:
+    assert sum(k.startswith(prefix) and v[1]==row for k,v in brakes.items())==int(brake_pet[row]['qty'])
+test=read(ga_folder/'rearbrakes-check.json')
+assert test['vehicle_pairs']==22*1860 and len(test['common_mm3'])>=60 and max(test['common_mm3'].values())<.001
+assert test['equal_holes_mm3']['RBHeavyR']>20 and test['equal_holes_mm3']['RBSlimR']==0
+assert test['distances_mm']['L']==test['distances_mm']['R']
+for side,values in test['distances_mm'].items():
+    for k in ('Leaf Heavy','Leaf Slim','Leaf Saddle','Rivet Saddle','Rivet Leaf'):
+        assert values[k]==0
+    for end in ('In','Out'):
+        assert values[end+' disc']==.2 and values[end+' alternate']==.1
+        assert values[end+' contact_mm2']>1800 and abs(values[end+' outside_mm2'])<.001
+        assert values[end+' carrier']>1.5 and values['Plate'+end+' Saddle']==0
+        assert values['Plate'+end+' Heavy']==.5 and values['Plate'+end+' Slim']==.6
+        assert values['Plate'+end+' Pad'+end]==0
+    for pin in ('Slim','Heavy'):assert values['Clip'+pin+' '+pin]>.18
 module_keys={k for k,v in features(ga_folder/'RearModule.FCStd').items() if v=='Part::Feature'}
 expected={k for k in assembly_keys if k!='JigR07R' and not k.startswith(('JigR08','TALink'))}
 expected.update(k for name in ['returns','arches','wheelends'] for k in read(ga_folder/(name+'.json'))
@@ -2448,7 +2471,21 @@ for row, entry, chunk in zip(parts, catalog, chunks):
         for dim in range(3):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
-pet_script=(root/'viewer/pet.js').read_text(encoding='utf8').splitlines()
-pet_count=len(json.loads(pet_script[1].removeprefix('catalog.push(...').removesuffix(');')))
+# Count actual occurrences loaded by the page. Shared meshes and alternate
+# studies make a sum of independent assembly dictionaries unreliable.
+viewer=root/'viewer'
+browser_keys=[]
+for script in re.findall(r'<script src="([^"?]+)',(viewer/'index.html').read_text(encoding='utf8')):
+    if script in ('app.js','engine.js'):continue  # UI and payload continuation
+    with (viewer/script).open(encoding='utf8') as stream:
+        if script=='pet.js':next(stream)
+        header=next(stream)
+    prefix='const catalog=' if script=='model.js' else 'catalog.push(...'
+    assert header.startswith(prefix),script
+    entries,_=json.JSONDecoder().raw_decode(header[len(prefix):])
+    browser_keys.extend(entry['key'] for entry in entries)
+assert len(browser_keys)==len(set(browser_keys))
+assert set(brakes)<=set(browser_keys)
+assert f'{len(browser_keys):,} entries' in (here/'README.md').read_text(encoding='utf8')
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)+len(pivots)+len(rear_new)+len(hardware)+len(sway_rows)+len(aux)+pet_count} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(browser_keys)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

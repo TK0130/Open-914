@@ -6,7 +6,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,059 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,418 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**2,051 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,413 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -16,11 +16,11 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **200** | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **94** | 114 |
 | [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **7** | 17 |
-| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **147** | 137 |
+| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **139** | 137 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **124** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **546** | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **484** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2059** | **3105** |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2051** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -874,6 +874,14 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P258-06 | 914 352 401 10 | [Rear solid rotor, 282 x 9.5 mm. The master shows the Sebro 72.5 mm height. A separate 79.5 mm catalog alternative needs verification.](../cad/discs/README.md) | Study |
 | P258-07 | 900 013 037 02 | [Rear rotor countersunk screw, M6 x 12. Four occurrences. Head and drive estimated, simplified thread envelope.](../cad/discs/Retainer.step) | Study |
 | P258-19 | 900 028 014 01 | [PET90002801401. Wave washer M12, 13 x 24, free H 3.75. Dimensions in mm. Loose part only. Free height shown. A is curved about a single axis. B has three estimated waves. Check the 19 mm bore on the upper steering shaft before assembly. See cad/catalog/README.md.](../cad/catalog/FormedWashers.step) | Study |
+| P258-35 | 901 351 913 14 | [RBSlimR RBSlimL. Two plain retaining pins with headed ends and cross drillings. Length, diameters and assignment to the thin pin are estimates. See cad/ga/README.md.](../cad/ga/RearBrakes.step) | Study |
+| P258-36 | 914 352 925 00 | [RBHeavyR RBHeavyL. Two stepped pins with wide pad lands. Estimated profile, orientation and assignment to the thicker pin. See cad/ga/README.md.](../cad/ga/RearBrakes.step) | Study |
+| P258-48 | 311 615 269 | [RBLeafR RBLeafL RBSaddleR RBSaddleL RBRivetR RBRivetL. Two expanding springs, each with two formed leaves and a rivet. Static contact trial only. Thickness and bends need measurement. See cad/ga/README.md.](../cad/ga/RearBrakes.step) | Study |
+| P258-57 | 914 352 923 01 | [RBPlateInR RBPlateInL RBPadInR RBPadInL RBPlateOutR RBPlateOutL RBPadOutR RBPadOutL RBEqual. Four replacement pads, separate grooved linings and backing plates. RBEqual is an extra AP30 comparison only. Larger hole estimated for the 914-4 stepped pin. No caliper fit claim. See cad/ga/README.md.](../cad/ga/RearBrakes.step) | Study |
+| P258-61 | 311 615 269 | [Same 914-4 rear kit hardware as P258-48. RBLeafR RBLeafL RBSaddleR RBSaddleL RBRivetR RBRivetL. Two expanding springs, each with two formed leaves and a rivet. Static contact trial only. Thickness and bends need measurement. See cad/ga/README.md.](../cad/ga/RearBrakes.step) | Study |
+| P258-62 | 901 351 913 14 | [Same 914-4 rear kit hardware as P258-35. RBSlimR RBSlimL. Two plain retaining pins with headed ends and cross drillings. Length, diameters and assignment to the thin pin are estimates. See cad/ga/README.md.](../cad/ga/RearBrakes.step) | Study |
+| P258-63 | 914 352 925 00 | [Same 914-4 rear kit hardware as P258-36. RBHeavyR RBHeavyL. Two stepped pins with wide pad lands. Estimated profile, orientation and assignment to the thicker pin. See cad/ga/README.md.](../cad/ga/RearBrakes.step) | Study |
+| P259-01 | 901 351 955 10 | [RBClipHeavyR RBClipHeavyL RBClipSlimR RBClipSlimL. Four continuous bent wire clips in the rear pad pins. Trial profile from kit photograph. No retention or preload test. See cad/ga/README.md.](../cad/ga/RearBrakes.step) | Study |
 | P261-16 | 900 151 028 02 | [PET90015102802. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md.](../cad/catalog/WideWashers.step) | Study |
 | P261-18 | 900 151 028 01 | [PET90015102801. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md.](../cad/catalog/WideWashers.step) | Study |
 | P261-20 | 900 143 007 02 | [PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2. Dimensions in mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md.](../cad/catalog/PanelScrews.step) | Study |

@@ -1430,6 +1430,41 @@ The pivot nut sections reproduce the earlier 0.5 inner allowance and 2 mm outer 
 2. Use FreeCAD Python for [rear_hardware.py](rear_hardware.py) and [hardware_check.py](hardware_check.py) after building the arms and mount study. [Bench interferences](rearhardware-fit.json) are checked on reopened solids. The thread checks compare successive flank locations in FreeCAD and STEP and test one indexed M18 pair per side.
 3. Run `python cad/fitments/exchange.py RearHardware` with OCP. Direct volume integration differed by 0.535 mm³ per pin. The [independent audit](hardware-exchange.json) checks trimmed boundaries and reduces the volume difference to 0.0053 mm³ or less. Run [hardware_sheet.py](hardware_sheet.py) with Pillow and publish rearhardware using [cooler_web.py](cooler_web.py).
 
+## Rear brake hardware
+
+[Right brake](https://tk0130.github.io/Open-914/#rearbrakes) · [Left brake](https://tk0130.github.io/Open-914/#padleft) · [Friction face](https://tk0130.github.io/Open-914/#padface) · [Pin and spring detail](https://tk0130.github.io/Open-914/#padpins) · [Compare openings](https://tk0130.github.io/Open-914/#padcompare) · [Right disc](https://tk0130.github.io/Open-914/#padright) · [Left disc](https://tk0130.github.io/Open-914/#paddisc) · [Vehicle trial](https://tk0130.github.io/Open-914/#brakecar)
+
+[FreeCAD](RearBrakes.FCStd) · [STEP](RearBrakes.step) · [Part list](rearbrakes.json) · [Internal checks](rearbrakes-fit.json) · [Contact and vehicle checks](rearbrakes-check.json)
+
+**Image reference CAD.** This is a 914-4 replacement study. The calipers, piston positions and parking brake mechanism remain open. The downloads contain 11 solids per side plus one comparison backing plate. The 1,882-piece vehicle trial uses the 22 fitted solids and the previous [rear suspension trial](#outer-mount-fit). The default car is unchanged. The positions and clearances below are CAD assumptions, unsuitable for brake service or manufacture.
+
+![Sections of the grooved pad, backing, stepped pin and right rear disc](pad-section.svg)
+
+### Evidence and limits
+
+The [US PET 603-00 drawing and parts list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=257) establish the parts and quantities. [PMB's application notes](https://pmbperformance.com/pages/frequently-asked-questions-faqs) distinguish D30 on the four-cylinder car from D31 on the six and explain the unequal pin sizes and the original directional bevel. This study uses a replacement lining without that bevel.
+
+| PET number | Qty on car | Geometry and source |
+| --- | ---: | --- |
+| 914 352 923 01 | 1 set | Four separate pairs of steel plates and linings. [Porterfield AP30](https://porterfield-brakes.com/product/ap30/) gives 55.7 × 53 × 15 mm in its [drawing](https://porterfield-brakes.com/wp-content/uploads/2022/01/302008_03_19_03_55_56.JPG). The 4.7 mm backing, 35.8 mm pin pitch, shoulder radii, lining crown and 2.6 mm groove are scaled or inferred. [Mecatechnic](https://www.mecatechnic.com/en-GB/p/rear-brake-pads-for-porsche-914-4_RS90033) lists a different 55.5 × 53.5 × 14.2 mm replacement. |
+| 901 351 913 14 | 2 | Plain pin with a larger head and transverse hole. [PMB kit photographs](https://pmbperformance.com/products/new-pmb-rear-pad-hardware-kits-for-porsche-914-4-1970-76) show two regular pin types and two optional substitutes. Only the regular pair per side is represented. |
+| 914 352 925 00 | 2 | Two wide lands and a reduced center span. Both pins use trial 80 mm overall length and 5.3 mm shanks. The stepped lands use 8 mm diameter against the 9 mm opening suggested by the PMB replacement example. The upper stepped pin follows [one owner’s observation](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/767613-some-stupid-questions-really-smart-guy-2.html). Confirm the number assignments and orientation on original calipers. |
+| 311 615 269 | 2 | Two formed 0.5 mm leaves and a headed rivet per spring, estimated from the PMB kit close-up. The saddle touches both backings. The other leaf touches both pins. The study omits preload and elastic response. |
+| 901 351 955 10 | 4 | Swept 1.2 mm wire through estimated 1.7 mm transverse bores, with the return leg curved around the pin. Shape inferred from the same kit. No retention test. |
+
+The BOM links the individual pins and spring to their repeated positions P258-61 through P258-63 without adding a second set. Only P259-01 is covered for the safety clip. Other kit applications still need review.
+
+### Fit checks
+
+* The right rotor has friction planes at Y = 659 and 668.5 mm. The left is mirrored. This uses the [72.5 mm disc study](../discs/README.md) only. The pad foot is 100.4 mm forward of the axle with its center at axle height. This is a trial station relative to the existing carrier ears.
+* All four linings have 0.20 mm model separation from the parked rotor. Translating the linings by 0.10 mm gives 0.10 mm separation. Translating each working face into contact places both lobes, totaling 1,839.67 mm² per pad, on the flat disc. The nearest backing-to-carrier distance is 1.62 mm. No wear, heat, runout or suspension motion is included.
+* The equal-opening comparison plate uses two rounded 8 × 6.5 mm apertures estimated from the drawing. Substituting it into the outboard position gives 23.74 mm³ of interference with the modeled thick pin and none with the slim pin. The keyed study has 0.50 and 0.60 mm minimum gaps respectively. These results depend on estimated hole and pin sections.
+* Reopened solids passed the internal checks. Screening 22 new occurrences against 1,860 existing occurrences gave 40,920 pairs. The 94 bounding-box candidates returned zero common solid volume. This check covers new-to-existing pairs only. The earlier vehicle study documents its own remaining conflicts.
+
+Before moving the study into the default car, measure both caliper halves relative to the mounting pads, pin centerlines, installed direction, pad thickness and spring shape on an identified original 914-4 rear brake. Check the bearing carrier, disc offset and rim again with the caliper present.
+
+Rebuild after the rear suspension study. Run [rear_pads.py](rear_pads.py) in FreeCAD Python, publish `rearbrakes` via [cooler_web.py](cooler_web.py), refresh `node cad/ga/rear_car.cjs`, then run [brake_check.py](brake_check.py) and [pad_section.py](pad_section.py) in FreeCAD Python.
+
 ## Outer mount fit
 
 [Complete car with revised rear suspension](https://tk0130.github.io/Open-914/#rearcar) · [Rear module](https://tk0130.github.io/Open-914/#rearmodule) · [Right mount](https://tk0130.github.io/Open-914/#outerstack) · [Left mount](https://tk0130.github.io/Open-914/#outerleft) · [Pump clearance](https://tk0130.github.io/Open-914/#pumpclear)

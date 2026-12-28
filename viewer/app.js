@@ -124,6 +124,8 @@ const hardwareViews=['rearhardware','shockpin','pinball','shocknut','pivotlocks'
 const hardwarePart=o=>['Lower shock hardware','Pivot hardware'].includes(o.group);
 const jigViews=['mountcheck','mountleft','mountprofile','mountpad','mountboss','mountpair'];
 const mountStudy=o=>o.group==='Rear mount trial';
+const rearBrake=o=>o.group==='Rear brake hardware';
+const padCorner=o=>rearBrake(o)||/^(RearDisc|WESeat)[LR]$/.test(o.key);
 const outerPart=o=>o.group==='Outer mount fit';
 const crownFit=o=>o.group==='Rear crown fit';
 const rearModule=o=>outerPart(o)||wheelEnd(o)||crownFit(o)||/^Fit(R1[234]|U15)[LR]$/.test(o.key)||
@@ -316,6 +318,8 @@ const breatherExtras=new Set(('AuxGAHookA AuxGAHookF AuxGAPin AuxGAPlug AuxGASpr
  'InBootAL InBootAR InBootFL InBootFR TBCoil TBDisc TBLever TBScrewL TBScrewR TBSeal TBSpindle TBSwitch').split(' '));
 const breatherFit=o=>breatherGroups.includes(o.group)||breatherExtras.has(o.key)||(plugReview(o)&&!['VacPlenum','VacLine10'].includes(o.key));
 const serviceStudies={
+ ...Object.fromEntries(['rearbrakes','padface','padleft','padpins','padcompare','padright','paddisc','brakecar'].map(k=>[k,
+   ['RearBrakes','RearBrakes','rear-brake-hardware']])),
  ...Object.fromEntries(['rearcar','rearmodule','outerstack','outerleft','outerbolt','pumpclear'].map(k=>[k,
    ['RearModule','OuterMounts','outer-mount-fit']])),
  ...Object.fromEntries(['axlepivots','axlepivotleft','axleinner','axleouter','pivotthreads'].map(k=>[k,
@@ -439,6 +443,14 @@ function cabinPrints(gl,prints){
 const movingUnit=o=>gaPart(o)||airPart(o)||gearbox(o)||o.group==='Clutch';
 const views={
  service:['Complete car',assembled,'Choose Entire vehicle or a subassembly beside Explode. Reassemble resets the slider. Pick a part to inspect below. FreeCAD includes the GA induction and fuel system. STEP contains the fuel loop.'],
+ rearbrakes:['Rear brake pads · right',o=>rearBrake(o)&&o.key.endsWith('R'),'914-4 replacement study. Explode the grooved pads, two different pins, shaped clips and riveted cross spring. Caliper geometry is still missing.'],
+ padface:['Grooved pad · friction face',o=>['RBPadOutR','RBPlateOutR'].includes(o.key),'AP30 outline with the trial 914-4 stepped-pin opening. Explode to see the friction block and its steel backing separately.'],
+ padleft:['Rear brake pads · left',o=>rearBrake(o)&&o.key.endsWith('L'),'Eleven solids on the left. The larger pin position and pad openings are estimates. No physical fit test.'],
+ padpins:['Pad pins and spring',o=>rearBrake(o)&&o.key.endsWith('R')&&!/^RB(Plate|Pad)/.test(o.key),'The bowed saddle sits on the backing plates. Its lower leaf bears against both retaining pins. Spring preload is unknown.'],
+ padcompare:['Pad backing · hole comparison',o=>['RBPlateOutR','RBEqual'].includes(o.key),'AP30 equal holes and a trial keyed opening. The equal openings foul the modeled stepped pin. Hole sections are estimated.'],
+ padright:['Rear brake and disc · right',o=>padCorner(o)&&o.key.endsWith('R'),'Carrier and disc shown for context. The pad station and pin lengths need verification with a caliper. Downloads cover the brake hardware and comparison plate.'],
+ paddisc:['Rear brake and disc · left',o=>padCorner(o)&&o.key.endsWith('L'),'Left rear brake study with the 282 mm rotor and carrier. The rotor is shown at its parked position. Downloads cover the brake study only.'],
+ brakecar:['Complete car · rear pad study',o=>rearBrake(o)||rearCar(o),'Adds four pads and their hardware to the rear suspension trial. Calipers are still missing. FreeCAD and STEP cover the brake study only.'],
  rearcar:['Complete car · rear suspension trial',rearCar,'Static comparison with both arms, revised mounts, wheel carriers and rear structure. Verify the trial clearances on a car before use. FreeCAD contains the rear module and STEP the mount changes.'],
  ...Object.fromEntries(Object.entries(petTrays).map(([tray,[name,hint]])=>
   ['pet'+tray.toLowerCase(),['PET · '+name,o=>o.tray===tray,hint]])),
@@ -902,7 +914,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study','GA cable trial','GA inclined rockers','GA revised rocker boxes','GA barrel rockers','GA heat exchanger trial','GA exhaust sections','GA pivot study','GA tube sections','GA retaining wires','GA slotted bearings',...slopeGroups,...gridGroups,'GA service bores','GA shaft fixture',...formedGroups,...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear crown fit','Outer mount fit','Rear pivot fit','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study','GA cable trial','GA inclined rockers','GA revised rocker boxes','GA barrel rockers','GA heat exchanger trial','GA exhaust sections','GA pivot study','GA tube sections','GA retaining wires','GA slotted bearings',...slopeGroups,...gridGroups,'GA service bores','GA shaft fixture',...formedGroups,...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Rear brake hardware','Rear brake comparison','Rear crown fit','Outer mount fit','Rear pivot fit','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -1125,7 +1137,7 @@ function updateScopes(){
  if(off){if(motion)scope.value='';return;}
  const previous=scopeView===G.value?scope.value:'';
  scopeView=G.value;
- scope.replaceChildren(new Option(['service','rearcar','boxcar','portcar','baseline'].includes(G.value)&&!category.value&&!hidden.size?'Entire vehicle':'All visible parts',''));
+ scope.replaceChildren(new Option(['service','brakecar','rearcar','boxcar','portcar','baseline'].includes(G.value)&&!category.value&&!hidden.size?'Entire vehicle':'All visible parts',''));
  explodeSets.clear();
  function section(title,entries){
   const list=document.createElement('optgroup');
@@ -1143,6 +1155,7 @@ function updateScopes(){
   ['Front suspension and steering',axlePart],['Cabin trim',o=>cabinPart(o)||o.key==='DashStrip'],['Cabin controls',controlsPart],
   ['Wiper system',o=>wipePart(o)||bladePart(o)],['Front air system',o=>intakePart(o)||ductPart(o)],
   ['Right rear module',o=>rearModule(o)&&o.key.endsWith('R')],['Left rear module',o=>rearModule(o)&&o.key.endsWith('L')],
+  ['Right rear brake',o=>rearBrake(o)&&o.key.endsWith('R')],['Left rear brake',o=>rearBrake(o)&&o.key.endsWith('L')],
   ['Outer console mounts',outerStack],['Rear suspension arms',trailingPart],['Fuel tank assembly',fuelPart]
  ].map(([label,test])=>[label,active.filter(test)]));
  const groups=new Map();
@@ -1351,7 +1364,7 @@ function renderScene({gl,canvas,program,prints,active,az,el,zoom,pan,G,solo,pick
  if(bankServiceViews.includes(G.value))o.shift[0]+=serviceOffsets[o.key]||0;
  if(G.value==='branchfit'&&heatGuide(o))o.shift=o.shift.map((v,i)=>v+guidePose[o.key.slice(-1)][i]);
  if(!group&&corrected(G)&&bodyPose[o.key])o.shift[0]+=bodyPose[o.key];
- if((tubViews.includes(G.value)||['service','rearcar','boxcar','portcar','supportdrive','servicedrive','exhaustdrive','connections','hangerdrive'].includes(G.value))&&cabinPose[o.key])o.shift[0]+=cabinPose[o.key][0];
+ if((tubViews.includes(G.value)||['service','brakecar','rearcar','boxcar','portcar','supportdrive','servicedrive','exhaustdrive','connections','hangerdrive'].includes(G.value))&&cabinPose[o.key])o.shift[0]+=cabinPose[o.key][0];
  const [co,si,dy,dz]=o.joint;
  for(let i=0;i<3;i++){
  const u=rot[i],v=rot[i+3],w=rot[i+6],y=v*co+w*si,z=w*co-v*si;
@@ -1514,6 +1527,8 @@ function viewFor(o){
  if(bogePart(o))return 'boge';
  if(swayPart(o))return 'sway';
  if(crownFit(o))return 'rearmodule';
+ if(rearBrake(o))return o.key.endsWith('R')?'rearbrakes':'padleft';
+ if(o.key==='RBEqual')return 'padcompare';
  if(outerPart(o))return o.key==='OCInnerR'?'pumpclear':o.key.endsWith('R')?'outerstack':'outerleft';
  if(pivotFitPart(o))return o.key.endsWith('R')?'axlepivots':'axlepivotleft';
  if(hardwarePart(o))return o.group==='Pivot hardware'?'pivotlocks':'rearhardware';
@@ -1683,7 +1698,12 @@ function change(){
  else if(['axlepivots','axlepivotleft'].includes(G.value))pose(G.value==='axlepivots'?-.48:2.7,-.36);
  else if(['outerstack','outerleft'].includes(G.value))pose(G.value==='outerstack'?2.58:.56,-.59);
  else if(G.value==='outerbolt')pose(.46,-.24);
- else if(G.value==='rearcar')pose(2.42,-.36);
+ else if(['rearbrakes','padpins'].includes(G.value))pose(-1.02,-.52);
+ else if(G.value==='padleft')pose(-2.18,.45);
+ else if(G.value==='padface')pose(-.36,-.22);
+ else if(G.value==='padcompare')pose(-.91,.27);
+ else if(['padright','paddisc'].includes(G.value))pose(G.value==='padright'?-.58:-2.56,-.39);
+ else if(['brakecar','rearcar'].includes(G.value))pose(2.42,-.36);
  else if(G.value==='rearmodule')pose(-.63,-.6);
  else if(G.value==='pumpclear')pose(-.46,-.23);
  else if(serviceStudies[G.value])pose(-.91,.36);

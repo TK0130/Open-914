@@ -23,6 +23,7 @@ viewer/mounts.js binary
 viewer/axlepivots.js binary
 viewer/outermounts.js binary
 viewer/crownends.js binary
+viewer/rearbrakes.js binary
 viewer/rearhardware.js binary
 viewer/rearsway.js binary
 viewer/gutter.js binary

@@ -1,0 +1,16 @@
+{
+  "KDF": {
+    "extended_mm": 622,
+    "compressed_mm": 446,
+    "stroke_mm": 176,
+    "guide_top_mm": 399,
+    "tip_to_blind_end_mm": 148
+  },
+  "KDR": {
+    "extended_mm": 545,
+    "compressed_mm": 335,
+    "stroke_mm": 210,
+    "guide_top_mm": 306,
+    "tip_to_blind_end_mm": 37
+  }
+}

@@ -6,7 +6,7 @@ here=Path(__file__).resolve().parent
 root=here.parents[1]
 sys.path.insert(0,str(here.parent/'master'))
 from webmesh import split_creases
-catalog={r['id']:r['number'] for f in ("1","2","3","5","6","7","8","9") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
+catalog={r['id']:r['number'] for f in ("1","2","3","4","5","6","7","8","9") for r in map(json.loads,(root/"bom"/(f+".jsonl")).read_text(encoding='utf8').splitlines())}
 def thermal_data():
     def read(name):return json.loads((here/('thermal-'+name+'.json')).read_text())
     def export(name,items):return 'const '+name+'='+json.dumps(items,separators=(',',':'))+';\n'
@@ -258,6 +258,7 @@ if __name__=='__main__':
     publish('handrelease')
     publish('brakehydraulics')
     publish('brakecircuit')
+    publish('koni')
     publish('rearhardware')
     publish('rearsway')
     publish('gutter')

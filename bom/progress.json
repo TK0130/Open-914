@@ -7793,5 +7793,15 @@
     "state": "Study",
     "path": "cad/ga/BrakeCircuit.step",
     "note": "HPRRArchA HPRRArchB HPRRArch. Right rear caliper hard line with return arch. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P226-20": {
+    "state": "Study",
+    "path": "cad/ga/Koni.step",
+    "note": "KDFTubeL KDFGlandL KDFWiperL KDFStopL KDFRodL KDFTabL KDFTubeR KDFGlandR KDFWiperR KDFStopR KDFRodR KDFTabR. Pair of front inserts with pilot, gland, wiper, three-lobe stop, rod and adjuster. Sport comparison lengths only. PCG fit unverified. Image reference CAD."
+  },
+  "P245-15": {
+    "state": "Study",
+    "path": "cad/ga/Koni.step",
+    "note": "KDRTubeL KDRBushL KDRSleeveL KDRGlandL KDRWiperL KDRRingL KDRSeatL KDRRodL KDRTabL KDRTubeR KDRBushR KDRSleeveR KDRGlandR KDRWiperR KDRRingR KDRSeatR KDRRodR KDRTabR. Pair of rear dampers with lower bush and sleeve, split support ring, spring seat, gland, wiper and adjuster. Sport comparison lengths only. PCG fit unverified. Image reference CAD."
   }
 }

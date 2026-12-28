@@ -1430,6 +1430,21 @@ The pivot nut sections reproduce the earlier 0.5 inner allowance and 2 mm outer 
 2. Use FreeCAD Python for [rear_hardware.py](rear_hardware.py) and [hardware_check.py](hardware_check.py) after building the arms and mount study. [Bench interferences](rearhardware-fit.json) are checked on reopened solids. The thread checks compare successive flank locations in FreeCAD and STEP and test one indexed M18 pair per side.
 3. Run `python cad/fitments/exchange.py RearHardware` with OCP. Direct volume integration differed by 0.535 mm³ per pin. The [independent audit](hardware-exchange.json) checks trimmed boundaries and reduces the volume difference to 0.0053 mm³ or less. Run [hardware_sheet.py](hardware_sheet.py) with Pillow and publish rearhardware using [cooler_web.py](cooler_web.py).
 
+## Koni dampers
+
+[Matched set](https://tk0130.github.io/Open-914/#koni) · [Front inserts](https://tk0130.github.io/Open-914/#konifront) · [Rear dampers](https://tk0130.github.io/Open-914/#konirear) · [FreeCAD](Koni.FCStd) · [STEP](Koni.step) · [Generator](koni.py) · [Pair checks](koni-fit.json) · [Comparison lengths](koni-lengths.json)
+
+**Image reference CAD.** US PET [402-00, position 4](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) and [502-00, position 1](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) list two PCG 341 903 50 front cartridges and two PCG 333 051 50 rear dampers, each calling for the other axle. The [service listing](https://www.parts-wise.com/914-porsche-parts/service-parts-914/) also identifies the replacement set. This bench study leaves the installed car unchanged. It makes no claim that these replacements were fitted in 1974.
+
+| Assembly | Evidence | What the drawing assumes |
+|---|---|---|
+| Front | [Koni 8641-1077SPORT photo](https://www.koni-online.com/Porsche-914-stossdaempfer-SPORT-8641-1077SPORT) and [446–622 mm comparison lengths](https://www.autodoc24.fr/koni/8110419) | Pilot base to upper rod shoulder. 42 mm barrel, 22 mm rod, four gland recesses, three-lobe stop and two-flat adjuster. |
+| Rear | [Porsche Classic PCG 333 051 50 photo and application](https://assets-v2.porsche.com/int/-/media/Project/PCOM/SharedSite/PorscheClassic/ORIGINALE/Editions---EN/originale-06-ww.pdf#page=37), [Koni 8241-1050SPORT photo](https://www.koni-online.com/Porsche-914-stossdaempfer-SPORT-8241-1050SPORT) and [335–545 mm comparison lengths](https://www.autodoc24.fr/car-parts/oem/91433305102) | Eye center to upper shoulder. 44 mm barrel, 14 mm rod, 18.2 mm sleeve bore and 15 mm groove spacing. The split ring occupies the middle of three grooves. |
+
+The Sport lengths provide comparison strokes of 176 and 210 mm. Neither endpoint datum has been verified on a PCG unit. Diameters, seat height, hole pattern, finishes and internal recess depths are estimates. The restored model uses the dark Porsche replacement finish. The rear seat, adjusters and rubber parts are separate inspection solids. Mounting threads are plain envelopes. Oil, valving, pistons and installed loading are omitted.
+
+The generator tests rod clearance against the barrel and guide at both endpoints, then checks all 30 solids at the displayed extended position after native and STEP export. Measure the two actual PCG units, attachment datums, compressed stop, eye sleeve and loaded spring seat before using the model for travel or fit.
+
 ## Brake circuit
 
 [All lines](https://tk0130.github.io/Open-914/#brakecircuit) · [Regulator](https://tk0130.github.io/Open-914/#proportioning) · [Master outlet](https://tk0130.github.io/Open-914/#banjo) · [Front](https://tk0130.github.io/Open-914/#frontlines) · [Tunnel](https://tk0130.github.io/Open-914/#tunnelpipe) · [Rear](https://tk0130.github.io/Open-914/#rearlines) · [Coupling](https://tk0130.github.io/Open-914/#brakeunion) · [Hose end](https://tk0130.github.io/Open-914/#hoseend)

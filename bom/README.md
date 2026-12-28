@@ -6,7 +6,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**1,970 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,346 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**1,968 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,344 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -14,13 +14,13 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [1 · Engine](1.jsonl) | 99 | 114 | 40 | 509 | 762 | **355** | 1046 |
 | [2 · Fuel, exhaust & heat](2.jsonl) | 13 | 33 | 79 | 102 | 227 | **79** | 287 |
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **200** | 367 |
-| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **94** | 114 |
-| [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **7** | 17 |
+| [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **93** | 114 |
+| [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **6** | 17 |
 | [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **80** | 137 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **102** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **546** | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **484** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **1970** | **3105** |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **1968** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -724,6 +724,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P226-10 | 914 341 081 05 | [StrutL Left late wedge-pin strut with spindle, steering arm and 76 mm caliper ear spacing.](../cad/axle/FrontAxle.step) | Study |
 | P226-12 | 914 341 082 05 | [StrutR Right late wedge-pin strut with spindle, steering arm and 76 mm caliper ear spacing.](../cad/axle/FrontAxle.step) | Study |
 | P226-17 | 914 341 903 00 | [InsertR / InsertL Boge insert and gland. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
+| P226-20 | PCG 341 903 50 | [KDFTubeL KDFGlandL KDFWiperL KDFStopL KDFRodL KDFTabL KDFTubeR KDFGlandR KDFWiperR KDFStopR KDFRodR KDFTabR. Pair of front inserts with pilot, gland, wiper, three-lobe stop, rod and adjuster. Sport comparison lengths only. PCG fit unverified. Image reference CAD.](../cad/ga/Koni.step) | Study |
 | P226-27 | 901 343 301 00 | [BufferR / BufferL Damper compression stop. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P226-29 | 914 341 086 00 | [ShieldR / ShieldL Telescoping dust shield. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
 | P226-32 | 911 341 018 00 | [TopMountR / TopMountL Three-hole strut top mount. Static model. Check dimensions and application.](../cad/axle/FrontAxle.step) | Study |
@@ -821,6 +822,7 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P243-18 | N 911 082 01 | [CVScrew1InL / CVScrew1InR / CVScrew1OutL / CVScrew1OutR / CVScrew2InL / CVScrew2InR / CVScrew2OutL / CVScrew2OutR / CVScrew3InL / CVScrew3InR / CVScrew3OutL / CVScrew3OutR / CVScrew4InL / CVScrew4InR / CVScrew4OutL / CVScrew4OutR. Inner M8 x 45 multiple tooth screw 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P243-24 | 901 332 191 00 | [CVBridge1InL / CVBridge1InR / CVBridge1OutL / CVBridge1OutR / CVBridge2InL / CVBridge2InR / CVBridge2OutL / CVBridge2OutR. Inner paired bolt plate 1 L. Static study. Details may share a parent reference. See cad/drive for sources and limits.](../cad/drive/Drivetrain.step) | Study |
 | P245-12 | 914 333 051 02 | [BogeTubeR BogeTubeL BogeEyeR BogeEyeL BogeBushR BogeBushL BogeSleeveR BogeSleeveL BogeGuideR BogeGuideL BogeWiperR BogeWiperL BogeRodR BogeRodL. Boge pair, exterior studies only. Lower eye exceeds trial pin stack. No travel inference.](../cad/ga/Boge.step) | Study |
+| P245-15 | PCG 333 051 50 | [KDRTubeL KDRBushL KDRSleeveL KDRGlandL KDRWiperL KDRRingL KDRSeatL KDRRodL KDRTabL KDRTubeR KDRBushR KDRSleeveR KDRGlandR KDRWiperR KDRRingR KDRSeatR KDRRodR KDRTabR. Pair of rear dampers with lower bush and sleeve, split support ring, spring seat, gland, wiper and adjuster. Sport comparison lengths only. PCG fit unverified. Image reference CAD.](../cad/ga/Koni.step) | Study |
 | P245-22 | 914 333 521 01 | [StrutCup Lower spring seat, Boge. PET 502-00. Lower plate for the Boge study. Confirm section and drain holes.](../cad/ga/Strut.step) | Study |
 | P245-31 | 914 333 503 00 | [BogeCapR BogeCapL. Stepped caps under the buffer washers. Profile estimated from 502-00.](../cad/ga/Boge.step) | Study |
 | P245-33 | 901 333 511 00 | [StrutStopDisc Bump stop backing washer. PET 502-00. Right rear tower interface study. Measure the original before using this geometry.](../cad/ga/Strut.step) | Study |

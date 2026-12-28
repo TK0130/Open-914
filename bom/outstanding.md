@@ -2,9 +2,9 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,346 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,344 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 1,970 open rows, 1,540 belong to these numbers, 298 [share a number with existing CAD](#shared-numbers), and 132 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 1,968 open rows, 1,538 belong to these numbers, 298 [share a number with existing CAD](#shared-numbers), and 132 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
@@ -12,8 +12,8 @@ Of 1,970 open rows, 1,540 belong to these numbers, 298 [share a number with exis
 | [1 · Engine](#group-1) | 228 | 290 |
 | [2 · Fuel, exhaust & heat](#group-2) | 38 | 49 |
 | [3 · Clutch & transaxle](#group-3) | 151 | 170 |
-| [4 · Front axle & steering](#group-4) | 78 | 80 |
-| [5 · Rear axle](#group-5) | 3 | 3 |
+| [4 · Front axle & steering](#group-4) | 77 | 79 |
+| [5 · Rear axle](#group-5) | 2 | 2 |
 | [6 · Wheels & brakes](#group-6) | 47 | 50 |
 | [7 · Controls & pedals](#group-7) | 59 | 75 |
 | [8 · Body, trim & ventilation](#group-8) | 374 | 421 |
@@ -509,7 +509,6 @@ Front axle & steering
 | 901 343 737 00 | 1 | 401-00 · Spacer tube · [P224-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=224) |
 | 901 343 783 00 | 1 | 401-00 · Rubber mounting · [P224-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=224) |
 | 914 341 804 00 | 1 | 402-00 · Hexagon-head bolt · [P226-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) |
-| PCG 341 903 50 | 1 | 402-00 · Vibration damper · Insert - koni - Only together with Shock absorber Rear PCG.333.051.50 · [P226-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) |
 | 901 341 629 00 | 1 | 402-00 · Support washer · [P226-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) |
 | 900 038 002 01 | 1 | 402-00 · Tab washer · 14 · [P226-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) |
 | 911 501 933 00 | 1 | 402-00 · Double-bore pressure plate · [P226-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226) |
@@ -576,7 +575,6 @@ Rear axle
 
 | Number | Open rows | Plate, description and source |
 | --- | ---: | --- |
-| PCG 333 051 50 | 1 | 502-00 · Vibration damper · - koni - Only together with Shock absorber Insert Front PCG.341.903.50 · [P245-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) |
 | 914 333 521 04 | 1 | 502-00 · Concave washer · - bilstein - Lower · [P245-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) |
 | 914 333 533 01 | 1 | 502-00 · Support ring · - bilstein - · [P245-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245) |
 

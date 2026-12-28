@@ -1,0 +1,332 @@
+{
+  "KDFTubeL": [
+    "Strut insert with stepped pilot L",
+    "P226-20",
+    "#363e44",
+    [
+      -0.0,
+      -0.0,
+      -58.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDFGlandL": [
+    "Four pin gland L",
+    "P226-20",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDFWiperL": [
+    "Recessed rod wiper L",
+    "P226-20",
+    "#252a30",
+    [
+      0.0,
+      0.0,
+      74.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDFStopL": [
+    "Three convolution stop L",
+    "P226-20",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      107.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDFRodL": [
+    "Piston rod and plain mounting stem L",
+    "P226-20",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      148.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDFTabL": [
+    "Twin flat adjuster L",
+    "P226-20",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      184.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDRTubeL": [
+    "Grooved body and lower eye L",
+    "P245-15",
+    "#363e44",
+    [
+      -0.0,
+      -0.0,
+      -65.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRBushL": [
+    "Flanged lower eye bush L",
+    "P245-15",
+    "#25282c",
+    [
+      0.0,
+      61.0,
+      -65.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRSleeveL": [
+    "Lower mounting sleeve L",
+    "P245-15",
+    "#a2a9aa",
+    [
+      -0.0,
+      -60.0,
+      -65.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRGlandL": [
+    "Swaged upper guide L",
+    "P245-15",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRWiperL": [
+    "Recessed rod wiper L",
+    "P245-15",
+    "#252a30",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRRingL": [
+    "Split seat support ring L",
+    "P245-15",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -43.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRSeatL": [
+    "Dished spring support with rolled rim L",
+    "P245-15",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRRodL": [
+    "Piston rod and plain mounting stem L",
+    "P245-15",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      148.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRTabL": [
+    "Twin flat adjuster L",
+    "P245-15",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      184.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDFTubeR": [
+    "Strut insert with stepped pilot R",
+    "P226-20",
+    "#363e44",
+    [
+      -0.0,
+      -0.0,
+      -58.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDFGlandR": [
+    "Four pin gland R",
+    "P226-20",
+    "#666b6c",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDFWiperR": [
+    "Recessed rod wiper R",
+    "P226-20",
+    "#252a30",
+    [
+      0.0,
+      0.0,
+      74.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDFStopR": [
+    "Three convolution stop R",
+    "P226-20",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      107.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDFRodR": [
+    "Piston rod and plain mounting stem R",
+    "P226-20",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      148.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDFTabR": [
+    "Twin flat adjuster R",
+    "P226-20",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      184.0
+    ],
+    "Koni front inserts"
+  ],
+  "KDRTubeR": [
+    "Grooved body and lower eye R",
+    "P245-15",
+    "#363e44",
+    [
+      -0.0,
+      -0.0,
+      -65.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRBushR": [
+    "Flanged lower eye bush R",
+    "P245-15",
+    "#25282c",
+    [
+      0.0,
+      61.0,
+      -65.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRSleeveR": [
+    "Lower mounting sleeve R",
+    "P245-15",
+    "#a2a9aa",
+    [
+      -0.0,
+      -60.0,
+      -65.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRGlandR": [
+    "Swaged upper guide R",
+    "P245-15",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRWiperR": [
+    "Recessed rod wiper R",
+    "P245-15",
+    "#252a30",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRRingR": [
+    "Split seat support ring R",
+    "P245-15",
+    "#a2a9aa",
+    [
+      -0.0,
+      -0.0,
+      -43.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRSeatR": [
+    "Dished spring support with rolled rim R",
+    "P245-15",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRRodR": [
+    "Piston rod and plain mounting stem R",
+    "P245-15",
+    "#c3caca",
+    [
+      0.0,
+      0.0,
+      148.0
+    ],
+    "Koni rear dampers"
+  ],
+  "KDRTabR": [
+    "Twin flat adjuster R",
+    "P245-15",
+    "#c49a5d",
+    [
+      0.0,
+      0.0,
+      184.0
+    ],
+    "Koni rear dampers"
+  ]
+}

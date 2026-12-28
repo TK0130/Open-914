@@ -2,9 +2,9 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,413 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,409 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,051 open rows, 1,612 belong to these numbers, 299 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,047 open rows, 1,608 belong to these numbers, 299 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ Of 2,051 open rows, 1,612 belong to these numbers, 299 [share a number with exis
 | [3 · Clutch & transaxle](#group-3) | 152 | 172 |
 | [4 · Front axle & steering](#group-4) | 78 | 80 |
 | [5 · Rear axle](#group-5) | 3 | 3 |
-| [6 · Wheels & brakes](#group-6) | 91 | 98 |
+| [6 · Wheels & brakes](#group-6) | 87 | 94 |
 | [7 · Controls & pedals](#group-7) | 81 | 97 |
 | [8 · Body, trim & ventilation](#group-8) | 374 | 421 |
 | [9 · Electrical & accessories](#group-9) | 347 | 377 |
@@ -620,10 +620,6 @@ Wheels & brakes
 | 311 615 277 | 1 | 602-00 · Sealing ring · [P255-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=255) |
 | 911 352 950 06 | 1 | 602-00 · Brake pad repair set · without asbestos without Installation parts F 47229 19033&gt;&gt; · [P256-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=256) |
 | 914 352 801 00 | 1 | 603-00 · Protective plate · [P258-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
-| 914 352 423 00 | 1 | 603-00 · Fixed calliper · without Brake pad · [P258-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
-| 914 352 424 00 | 1 | 603-00 · Fixed calliper · without Brake pad · [P258-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
-| 901 352 937 10 | 1 | 603-00 · Protection cap · [P258-38](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
-| 914 352 926 00 | 1 | 603-00 · Retaining ring · [P258-40](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 901 351 916 16 | 1 | 603-00 · Expanding spring · [P258-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 914 352 921 00 | 1 | 603-00 · Retaining pin · [P258-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 914 352 922 00 | 1 | 603-00 · Retaining pin · [P258-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |

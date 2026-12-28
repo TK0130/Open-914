@@ -1,0 +1,54 @@
+{
+  "RearCalipers-RCBodyInL": {
+    "faces": 317,
+    "edges": [
+      847,
+      847
+    ],
+    "boundary_mm": 4.690787128078958e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.002354439377086237,
+    "centroid_delta_mm": 1.4443549689007035e-08,
+    "volume_mm3": 157673.88192024524,
+    "adaptive_delta_mm3": 0.0001536346971988678
+  },
+  "RearCalipers-RCBodyInR": {
+    "faces": 317,
+    "edges": [
+      847,
+      847
+    ],
+    "boundary_mm": 6.643602393057142e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.04350260764476843,
+    "centroid_delta_mm": 1.4094921566141593e-08,
+    "volume_mm3": 157673.88192024504,
+    "adaptive_delta_mm3": 0.00015176768647506833
+  },
+  "RearCalipers-RCBodyOutL": {
+    "faces": 262,
+    "edges": [
+      688,
+      688
+    ],
+    "boundary_mm": 4.686241815117717e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.358896557983826,
+    "centroid_delta_mm": 7.271634622721993e-09,
+    "volume_mm3": 125260.23833358035,
+    "adaptive_delta_mm3": 4.6785426093265414e-05
+  },
+  "RearCalipers-RCBodyOutR": {
+    "faces": 262,
+    "edges": [
+      688,
+      688
+    ],
+    "boundary_mm": 1.3713408531775394e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.3600417421985185,
+    "centroid_delta_mm": 7.268615340333886e-09,
+    "volume_mm3": 125260.23833358006,
+    "adaptive_delta_mm3": 4.660862032324076e-05
+  }
+}

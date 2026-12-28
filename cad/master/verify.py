@@ -689,8 +689,8 @@ for a,blob in zip(pivot_rows,pivot_blobs):
 # separately from the published alternatives in the browser catalog.
 rear_new={}
 brake_pet={r['id']:r for r in map(json.loads,(root/'bom/6.jsonl').read_text(encoding='utf8').splitlines())}
-for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23)]:
-    pet_index=brake_pet if title=='RearBrakes' else jig_pet
+for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23),('RearCalipers',24)]:
+    pet_index=brake_pet if title in ('RearBrakes','RearCalipers') else jig_pet
     stem=title.lower()
     meta=read(ga_folder/(stem+'.json'))
     assert len(meta)==total and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in meta}
@@ -706,8 +706,40 @@ for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23)]:
         raw=zlib.decompress(base64.b64decode(blob,validate=True))
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
-    if title=='RearBrakes':brakes=meta
+    if title=='RearCalipers':calipers=meta
+    elif title=='RearBrakes':brakes=meta
     else:rear_new.update(meta)
+# The wheel overlap is a measured failure of the static comparison.
+# Do not admit this study to the assembled car or drop other conflicts.
+cal_test=read(ga_folder/'rearcalipers-check.json')
+cal_exchange=read(ga_folder/'rearcalipers-exchange.json')
+probes=read(ga_folder/'rearcalipers-rays.json')
+assert len(probes)==48
+for key,radius,gap in [('RCBodyOutR',129.7,-11.19737),('RCPistonOutR',135,-3.00021)]:
+    samples=[r for r in probes if r['key']==key]
+    assert [r['degrees'] for r in samples]==list(range(0,360,15))
+    for sample in samples:
+        assert sample['radius_mm']==radius and abs(sample['axial_gap_mm']-gap)<.001
+        assert abs(sample['wheel_inside_y_mm']-sample['part_outside_y_mm']-sample['axial_gap_mm'])<.00002
+assert {k for k in cal_exchange}=={'RearCalipers-'+k for k in calipers if k.startswith('RCBody')}
+for row in cal_exchange.values():
+    assert row['boundary_mm']<.001 and row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001
+assert cal_test['vehicle_pairs']==24*1882 and len(cal_test['common_mm3'])>=100
+bad={k:v for k,v in cal_test['common_mm3'].items() if v>.001}
+assert bad==cal_test['conflicts_mm3']
+assert set(bad)=={'RC'+k+s+' SportR'+s for k in ('BodyOut','PistonOut') for s in 'RL'}
+for side,row in [('R','P258-30'),('L','P258-27')]:
+    face=cal_test['interfaces_mm'][side]
+    assert abs(face['mount_pitch']-76.2)<.001 and face['seat']==0
+    for end in ('In','Out'):
+        assert face['piston_'+end]==[33,30,33] and face['backing_'+end]==0
+        for key in ('Body','Piston','Seal'):assert calipers['RC'+key+end+side][1]==row
+        for key,ref in [('Boot','P258-38'),('Ring','P258-40')]:assert calipers['RC'+key+end+side][1]==ref
+    height=cal_test['height_trial'][side]
+    assert height['mount_face_delta_mm']==7 and height['PistonOut'][1]==0
+    assert height['BodyOut'][0]>height['BodyOut'][1]>1900
+    for key in ('BodyOut','PistonOut'):
+        assert abs(height[key][0]-bad['RC'+key+side+' SportR'+side])<.001
 assert len([k for k in brakes if k.startswith('RBPad')])==4
 assert {k for k,v in brakes.items() if v[-1]!='Rear brake hardware'}=={'RBEqual'}
 for kit,ref in [('P258-61','P258-48'),('P258-62','P258-35'),('P258-63','P258-36')]:
@@ -2485,7 +2517,7 @@ for script in re.findall(r'<script src="([^"?]+)',(viewer/'index.html').read_tex
     entries,_=json.JSONDecoder().raw_decode(header[len(prefix):])
     browser_keys.extend(entry['key'] for entry in entries)
 assert len(browser_keys)==len(set(browser_keys))
-assert set(brakes)<=set(browser_keys)
+assert set(brakes)|set(calipers)<=set(browser_keys)
 assert f'{len(browser_keys):,} entries' in (here/'README.md').read_text(encoding='utf8')
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
       f"{len(browser_keys)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

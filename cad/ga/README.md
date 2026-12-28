@@ -1430,13 +1430,54 @@ The pivot nut sections reproduce the earlier 0.5 inner allowance and 2 mm outer 
 2. Use FreeCAD Python for [rear_hardware.py](rear_hardware.py) and [hardware_check.py](hardware_check.py) after building the arms and mount study. [Bench interferences](rearhardware-fit.json) are checked on reopened solids. The thread checks compare successive flank locations in FreeCAD and STEP and test one indexed M18 pair per side.
 3. Run `python cad/fitments/exchange.py RearHardware` with OCP. Direct volume integration differed by 0.535 mm³ per pin. The [independent audit](hardware-exchange.json) checks trimmed boundaries and reduces the volume difference to 0.0053 mm³ or less. Run [hardware_sheet.py](hardware_sheet.py) with Pillow and publish rearhardware using [cooler_web.py](cooler_web.py).
 
+## Rear caliper trial
+
+[Right caliper and pads](https://tk0130.github.io/Open-914/#rearcaliper) · [Left caliper](https://tk0130.github.io/Open-914/#calleft) · [Castings](https://tk0130.github.io/Open-914/#calbody) · [Piston and seals](https://tk0130.github.io/Open-914/#calpiston) · [Inside half](https://tk0130.github.io/Open-914/#calbore) · [Carrier and disc](https://tk0130.github.io/Open-914/#caldisc) · [Wheel interference](https://tk0130.github.io/Open-914/#calrim)
+
+[FreeCAD](RearCalipers.FCStd) · [STEP](RearCalipers.step) · [24 solids](rearcalipers.json) · [Internal pairs](rearcalipers-fit.json) · [STEP comparison](rearcalipers-exchange.json) · [Vehicle checks](rearcalipers-check.json)
+
+**Both sides fail wheel clearance.** The outboard casting and piston overlap the center of the current steel wheel. The browser keeps the calipers separate from the car and shows the rim translucent in the interference view. The section below uses the intersection of the actual solids. No wheel, pad, disc or carrier dimensions were changed to clear the overlap.
+
+![Right caliper, piston, pad, disc and wheel with overlapping material shaded red](caliper-section.svg)
+
+### What the study includes
+
+The [US PET 603-00 illustration](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=257) identifies the handed fixed calipers, four boots and four retaining rings. The calipers are partial assemblies. The viewer shows their PET numbers for internal parts without a separate callout on this plate. The prior [pad study](#rear-brake-hardware) supplies the 11 additional pieces visible at each corner. The caliper downloads contain only the 24 new solids.
+
+| Reference | Evidence | Interpretation |
+| --- | --- | --- |
+| 914 352 423 00 left, 914 352 424 00 right | [PMB late 914-4 photographs](https://pmbperformance.com/products/late-914-rear-caliper-73-76) and [rebuild photographs and discussion](https://pmbperformance.com/pages/diy-guide-rebuilding-your-porsche-914s-rear-brake-calipers) | The two bridges straddle the disc. Separate halves have a tapered nose, split-face seal recesses, pin seats, a relieved pad opening and a transverse handbrake housing. Cast contours, transfer recesses, fixing holes and lever bore are estimates. The left housing is mirrored pending independent handed measurements. |
+| Piston, under each parent | [Design911 replacement dimensions](https://www.design911.co.uk/p/brake-caliper-piston-size-33mm-diameter-x-30mm-height/) and [late replacement cup photograph](https://autobrakesolutions.com/products/porsche-914-rear-brake-caliper-piston-late-73-76) | Four 33 × 30 mm cups. The late listing confirms 33 mm diameter and a 10 mm adjuster application. Verify the 30 mm height on a late original. The closed stepped pad face, annular lands, groove and internal recesses follow the replacement photo. Their exact sections are unknown. The supplier cross-reference does not establish a separate PET piston number. |
+| 901 352 937 10 and 914 352 926 00 | [ATE rear seal kit photograph](https://pmbperformance.com/products/ate-brake-caliper-seal-kit) | Each piston gets a boot with a turned lip, skirt and wire seat, a split retaining wire and a square bore seal. Each casting pair has two further transfer seals. Elastomer sections and installed shape are estimates. No pressure, motion or spring preload analysis. |
+
+This **image reference CAD** does not model the handbrake shaft, lever, adjuster train, bleed screws, all fluid galleries, casting bolts or hydraulic threads. Machined openings are comparison envelopes. Do not use it for machining, brake service or ordering parts without checking the actual car.
+
+### Static results
+
+The two mounting axes coincide with the [carrier study](#rear-brake-hardware) at a 76.2 mm pitch from [PMB's 3-inch reference](https://pmbperformance.com/products/930-erx-brake-calipers-for-porsche-911-912-914-65-89). The mounting faces meet. Both piston faces on each side touch their respective backing plates. The 119.7 mm forward piston station is inferred from the lining. Registration uses the existing 282 × 9.5 mm disc and 15 mm pads.
+
+| Parked right corner | Piston overlap with wheel | Outer casting overlap with wheel | Mount face separation |
+| --- | ---: | ---: | ---: |
+| Existing 72.5 mm disc study | 359 mm³ | 4,220 mm³ | 0 mm |
+| Brake stack translated 7 mm inboard | 0 mm³ | 1,974 mm³ | 7 mm |
+
+[Two axial probes on the right](rearcalipers-rays.json) show how far the modeled parts project beyond the inside wheel surface. At radius 129.7 mm, the outer nose reaches Y = 722.15 mm while the wheel starts at 710.95 mm, a difference of **11.20 mm**. At radius 135 mm, the piston reaches Y = 713.70 mm against 710.70 mm, a difference of **3.00 mm**. Both differences persist at all 24 wheel positions sampled every 15°. These are local axial differences across a thin wheel pressing. They do not give the volume of interference, a required offset, or minimum clearance over a continuous rotation. The [5½J × 15 ET40 wheel](../fitments/README.md) has a documented offset but the dish section is an estimate.
+
+The 7 mm translation tests the difference between the two published [disc heights](../discs/README.md) with the wheel fixed. Only the outer piston and casting were retested against the wheel for that translation. It is not a second installed assembly. Results on the left agree at the precision shown.
+
+Screening 24 new parts against 1,882 parked occurrences covers 45,168 candidate pairs. Bounding boxes and conservative envelope tests left 132 exact pair checks. The only four positive overlaps were the wheel contacts above, two per side. This is a static test of new parts only. The original car's outstanding checks remain separate.
+
+To resolve the discrepancy, measure the inner wheel surface relative to its mounting face between radii 100 and 155 mm, the rotor working planes from that same face, and the caliper mounting face to the outer nose and adjuster. Record the wheel stamping and caliper version. Those measurements can distinguish a wheel profile error from a brake offset error.
+
+Rebuild the pad and suspension studies first. Run [rear_calipers.py](rear_calipers.py) in FreeCAD Python, then `python cad/fitments/exchange.py RearCalipers` in the OCP environment. All four casting boundary comparisons and adaptive mass checks must pass. Publish `rearcalipers` with [cooler_web.py](cooler_web.py), refresh `node cad/ga/rear_car.cjs`, then run [caliper_check.py](caliper_check.py), [caliper_rays.py](caliper_rays.py) and [caliper_section.py](caliper_section.py) in FreeCAD Python.
+
 ## Rear brake hardware
 
 [Right brake](https://tk0130.github.io/Open-914/#rearbrakes) · [Left brake](https://tk0130.github.io/Open-914/#padleft) · [Friction face](https://tk0130.github.io/Open-914/#padface) · [Pin and spring detail](https://tk0130.github.io/Open-914/#padpins) · [Compare openings](https://tk0130.github.io/Open-914/#padcompare) · [Right disc](https://tk0130.github.io/Open-914/#padright) · [Left disc](https://tk0130.github.io/Open-914/#paddisc) · [Vehicle trial](https://tk0130.github.io/Open-914/#brakecar)
 
 [FreeCAD](RearBrakes.FCStd) · [STEP](RearBrakes.step) · [Part list](rearbrakes.json) · [Internal checks](rearbrakes-fit.json) · [Contact and vehicle checks](rearbrakes-check.json)
 
-**Image reference CAD.** This is a 914-4 replacement study. The calipers, piston positions and parking brake mechanism remain open. The downloads contain 11 solids per side plus one comparison backing plate. The 1,882-piece vehicle trial uses the 22 fitted solids and the previous [rear suspension trial](#outer-mount-fit). The default car is unchanged. The positions and clearances below are CAD assumptions, unsuitable for brake service or manufacture.
+**Image reference CAD.** This is a 914-4 replacement study. The separate [caliper trial](#rear-caliper-trial) tests an estimated piston position and finds a wheel conflict. The parking brake mechanism remains open. The downloads contain 11 solids per side plus one comparison backing plate. The 1,882-piece vehicle trial uses the 22 fitted solids and the previous [rear suspension trial](#outer-mount-fit). The default car is unchanged. The positions and clearances below are CAD assumptions, unsuitable for brake service or manufacture.
 
 ![Sections of the grooved pad, backing, stepped pin and right rear disc](pad-section.svg)
 

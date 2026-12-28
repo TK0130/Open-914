@@ -1,6 +1,6 @@
 # Disc brakes · 1974 US 914-4
 
-[Inspect the front hub and bearings](https://tk0130.github.io/Open-914/#front) · [Inspect the rear disc and screws](https://tk0130.github.io/Open-914/#rear) · [Check results](checks.json) · [Rear pads and retaining hardware](../ga/README.md#rear-brake-hardware)
+[Inspect the front hub and bearings](https://tk0130.github.io/Open-914/#front) · [Inspect the rear disc and screws](https://tk0130.github.io/Open-914/#rear) · [Check results](checks.json) · [Rear pads and retaining hardware](../ga/README.md#rear-brake-hardware) · [Caliper and wheel conflict](../ga/README.md#rear-caliper-trial)
 
 | PET row | Reference | Model | Files |
 | --- | --- | --- | --- |

@@ -1,0 +1,266 @@
+{
+  "RCBodyInR": [
+    "Rear caliper casting In R",
+    "P258-30",
+    "#ba955b",
+    [
+      0.0,
+      -117.0,
+      -0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCBodyInL": [
+    "Rear caliper casting In L",
+    "P258-27",
+    "#ba955b",
+    [
+      0.0,
+      117.0,
+      -0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCPistonInR": [
+    "33 x 30 piston In R",
+    "P258-30",
+    "#bac6cc",
+    [
+      0.0,
+      -40.0,
+      -0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCPistonInL": [
+    "33 x 30 piston In L",
+    "P258-27",
+    "#bac6cc",
+    [
+      0.0,
+      40.0,
+      -0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCSealInR": [
+    "Square bore seal In R",
+    "P258-30",
+    "#464345",
+    [
+      0.0,
+      -74.0,
+      -0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCSealInL": [
+    "Square bore seal In L",
+    "P258-27",
+    "#464345",
+    [
+      0.0,
+      74.0,
+      -0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCBootInR": [
+    "Piston dust boot In R",
+    "P258-38",
+    "#333b43",
+    [
+      0.0,
+      -20.0,
+      -0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCBootInL": [
+    "Piston dust boot In L",
+    "P258-38",
+    "#333b43",
+    [
+      0.0,
+      20.0,
+      -0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCRingInR": [
+    "Dust boot retaining wire In R",
+    "P258-40",
+    "#b5bcc1",
+    [
+      0.0,
+      -54.0,
+      -0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCRingInL": [
+    "Dust boot retaining wire In L",
+    "P258-40",
+    "#b5bcc1",
+    [
+      0.0,
+      54.0,
+      -0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCBodyOutR": [
+    "Rear caliper casting Out R",
+    "P258-30",
+    "#ba955b",
+    [
+      -0.0,
+      117.0,
+      0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCBodyOutL": [
+    "Rear caliper casting Out L",
+    "P258-27",
+    "#ba955b",
+    [
+      -0.0,
+      -117.0,
+      0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCPistonOutR": [
+    "33 x 30 piston Out R",
+    "P258-30",
+    "#bac6cc",
+    [
+      -0.0,
+      40.0,
+      0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCPistonOutL": [
+    "33 x 30 piston Out L",
+    "P258-27",
+    "#bac6cc",
+    [
+      -0.0,
+      -40.0,
+      0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCSealOutR": [
+    "Square bore seal Out R",
+    "P258-30",
+    "#464345",
+    [
+      -0.0,
+      74.0,
+      0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCSealOutL": [
+    "Square bore seal Out L",
+    "P258-27",
+    "#464345",
+    [
+      -0.0,
+      -74.0,
+      0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCBootOutR": [
+    "Piston dust boot Out R",
+    "P258-38",
+    "#333b43",
+    [
+      -0.0,
+      20.0,
+      0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCBootOutL": [
+    "Piston dust boot Out L",
+    "P258-38",
+    "#333b43",
+    [
+      -0.0,
+      -20.0,
+      0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCRingOutR": [
+    "Dust boot retaining wire Out R",
+    "P258-40",
+    "#b5bcc1",
+    [
+      -0.0,
+      54.0,
+      0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCRingOutL": [
+    "Dust boot retaining wire Out L",
+    "P258-40",
+    "#b5bcc1",
+    [
+      -0.0,
+      -54.0,
+      0.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCPortHighR": [
+    "Half seal High R",
+    "P258-30",
+    "#373d42",
+    [
+      -0.0,
+      0.0,
+      25.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCPortHighL": [
+    "Half seal High L",
+    "P258-27",
+    "#373d42",
+    [
+      -0.0,
+      -0.0,
+      25.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCPortLowR": [
+    "Half seal Low R",
+    "P258-30",
+    "#373d42",
+    [
+      0.0,
+      -0.0,
+      -25.0
+    ],
+    "Rear caliper trial"
+  ],
+  "RCPortLowL": [
+    "Half seal Low L",
+    "P258-27",
+    "#373d42",
+    [
+      0.0,
+      0.0,
+      -25.0
+    ],
+    "Rear caliper trial"
+  ]
+}

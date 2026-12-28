@@ -7388,5 +7388,25 @@
     "state": "Study",
     "path": "cad/ga/RearBrakes.step",
     "note": "Same 914-4 rear kit hardware as P258-36. RBHeavyR RBHeavyL. Two stepped pins with wide pad lands. Estimated profile, orientation and assignment to the thicker pin. See cad/ga/README.md."
+  },
+  "P258-27": {
+    "state": "Study",
+    "path": "cad/ga/RearCalipers.step",
+    "note": "RCBodyInL RCPistonInL RCSealInL RCBodyOutL RCPistonOutL RCSealOutL RCPortHighL RCPortLowL. Partial left 914-4 fixed caliper. Split body, 33 x 30 replacement cups, bore and transfer seals. Missing adjusters, lever and fluid hardware. Outer piston and casting intersect the modeled wheel. See cad/ga/README.md."
+  },
+  "P258-30": {
+    "state": "Study",
+    "path": "cad/ga/RearCalipers.step",
+    "note": "RCBodyInR RCPistonInR RCSealInR RCBodyOutR RCPistonOutR RCSealOutR RCPortHighR RCPortLowR. Partial right 914-4 fixed caliper. Split body, 33 x 30 replacement cups, bore and transfer seals. Missing adjusters, lever and fluid hardware. Outer piston and casting intersect the modeled wheel. See cad/ga/README.md."
+  },
+  "P258-38": {
+    "state": "Study",
+    "path": "cad/ga/RearCalipers.step",
+    "note": "RCBootInR RCBootInL RCBootOutR RCBootOutL. Four rear piston dust boots with recessed beads, a folded lip and clip seat. Installed profile estimated from replacement kit photos. No preload or material test. See cad/ga/README.md."
+  },
+  "P258-40": {
+    "state": "Study",
+    "path": "cad/ga/RearCalipers.step",
+    "note": "RCRingInR RCRingInL RCRingOutR RCRingOutL. Four rear dust boot retaining wires, open ends and circular section. Trial installed shape from ATE kit photos. Free diameter and wire gauge need measurement. See cad/ga/README.md."
   }
 }

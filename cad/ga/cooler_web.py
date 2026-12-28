@@ -250,6 +250,7 @@ if __name__=='__main__':
     publish('outermounts')
     publish('crownends')
     publish('rearbrakes')
+    publish('rearcalipers')
     publish('rearhardware')
     publish('rearsway')
     publish('gutter')

@@ -2,7 +2,11 @@
 
 Open-914 is a community-built CAD model of the **1974 US Porsche 914-4**. Explore how the car fits together, identify parts for a repair, or help document an original component.
 
-**[Open the live 3D viewer](https://tk0130.github.io/Open-914/#service)** · [Browse the parts register](https://github.com/TK0130/Open-914/blob/codex/1974-us-bom-chassis/bom/README.md) · [Download CAD files](https://github.com/TK0130/Open-914/tree/codex/1974-us-bom-chassis/cad)
+**[Open the live 3D viewer](https://tk0130.github.io/Open-914/#service)** · [Browse the parts register](bom/README.md)
+
+**STEP downloads** · [Complete car (190 MiB)](https://github.com/TK0130/Open-914/releases/download/1974-us-2026-12-28/Open914-complete.step) · [Car without drivetrain (123 MiB)](https://github.com/TK0130/Open-914/releases/download/1974-us-2026-12-28/Open914-without-drivetrain.step)
+
+The complete file contains the 1,782 solids shown in the viewer’s starting view. The 937-solid version keeps the body, cabin, brakes, wheels, hubs and chassis mounting points. [See what was removed](cad/master/README.md#step-downloads).
 
 [![Explore the assembled Porsche 914 in the browser](cad/master/review.png)](https://tk0130.github.io/Open-914/#service)
 

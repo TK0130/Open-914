@@ -11,7 +11,7 @@ test = """<script>
  check(active.some(o=>o.key==='DashStrip'&&o.number==='914 552 263 10')&&!active.some(o=>o.group===railGroup),'installed trim, bench rails');
  check(active.filter(lateSupport).length===72&&active.some(o=>o.key==='HungCover')&&!active.some(o=>supportSet.omitted.includes(o.key)||['TailCase','GACaseL','GACaseR'].includes(o.key)),'no old supports');
  check(active.every(o=>!cabinPose[o.key]||o.shift[0]===cabinPose[o.key][0]),'service cabin placement');
- check($('native').href.endsWith('/InductionDrive.FCStd')&&$('step').href.endsWith('/FuelLoop.step')&&active.filter(flowPart).length===16&&!active.some(o=>oldFlow.has(o.key)),'installed heater');
+ check($('native').href.endsWith('/InductionDrive.FCStd')&&$('step').href.endsWith('/Open914-complete.step')&&active.filter(flowPart).length===16&&!active.some(o=>oldFlow.has(o.key)),'installed heater');
  check(active.find(o=>o.key==='SupportBar').number==='914 375 161 05'&&active.find(o=>o.key==='SupportHousingR').number==='914 375 025 00','mount numbers');
  check(active.filter(djetInstalled).length===107&&!active.some(o=>earlierGas.has(o.key)||o.key==='InPlenum'),'installed GA intake');
  const restPose=new Map(active.map(o=>[o.key,o.shift.slice()]));

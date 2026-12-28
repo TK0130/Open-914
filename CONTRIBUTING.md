@@ -23,7 +23,7 @@ Start with inspection or a non-load-bearing template. Do not road-test an unveri
 
 ## Propose a CAD change
 
-1. Branch from the [working CAD branch](https://github.com/TK0130/Open-914/tree/codex/1974-us-bom-chassis). Identify the affected keys and link the evidence.
+1. Branch from the [main branch](https://github.com/TK0130/Open-914/tree/main). Identify the affected keys and link the evidence.
 2. Keep the source editable and the original units clear. Master coordinates use millimeters, X aft, Y toward the vehicle's right and Z up. Document any scan alignment or mirroring.
 3. Update the relevant generator, CAD exports, evidence notes and [BOM progress](bom/progress.json). Follow the [master build instructions](cad/master/README.md) for affected assemblies. Run `python scripts/verify.py` and include matched views or sections in your pull request.
 4. Request a category change only for the exact revision and features the evidence supports. Record the contributor, date, method, discrepancies and remaining limits in a repository file. Link that file from [categories.json](cad/master/categories.json) and list each affected occurrence key once. Preserve earlier evidence when the category changes. Revisit the classification when the geometry changes.

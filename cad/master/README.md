@@ -4,7 +4,17 @@
 
 [![Assembled car with transparent glass and installed road wheels](review.png)](https://tk0130.github.io/Open-914/)
 
-The browser opens with the [GA fuel and induction study](../ga/README.md#ga-air-cleaner-and-controls). Its FreeCAD link opens the [1,084-part cabin and drivetrain subset](../ga/InductionDrive.FCStd). Its STEP link opens the [14 fuel loop parts](../ga/FuelLoop.step). See the [heater study](../ga/FlowDrive.FCStd) for the earlier registration. The [earlier exhaust assembly](../ga/HangerDrive.FCStd) and [40 revised exhaust solids](../ga/HungExhaust.step) remain available. The [pump hardware STEP](../ga/PumpHardware.step) is also available from the rear plumbing views. The original master downloads above correspond to the **Original master assembly** view.
+The browser opens with the [GA fuel and induction study](../ga/README.md#ga-air-cleaner-and-controls). Its FreeCAD link opens the [1,084-part cabin and drivetrain subset](../ga/InductionDrive.FCStd). The STEP button in this view downloads the complete car. The [14 fuel loop parts](../ga/FuelLoop.step) remain available separately. See the [heater study](../ga/FlowDrive.FCStd) for the earlier registration. The [earlier exhaust assembly](../ga/HangerDrive.FCStd) and [40 revised exhaust solids](../ga/HungExhaust.step) remain available. The [pump hardware STEP](../ga/PumpHardware.step) is also available from the rear plumbing views. The original master downloads above correspond to the **Original master assembly** view.
+
+### STEP downloads
+
+[Complete 914](<https://github.com/TK0130/Open-914/releases/download/1974-us-2026-12-28/Open914-complete.step>) · [Without drivetrain](<https://github.com/TK0130/Open-914/releases/download/1974-us-2026-12-28/Open914-without-drivetrain.step>) · [File sizes, SHA-256 digests and selection](step-release.json)
+
+The complete download contains 1,782 installed occurrences. It combines 1,084 registered solids from InductionDrive, 697 from Open914 and the lower windshield strip from DashSeal. The original master above is an earlier assembly. Separate comparison studies, alternative configurations and loose service parts are excluded from both downloads.
+
+The 937-solid variant omits the GA engine and its accessories, engine bar, clutch, gearbox, half-shafts and CV joints, side-shift linkage, engine fuel and exhaust systems, blower and heater ducts. It keeps the cabin controls, tunnel lines, rear hubs and wheel bearings, body-mounted support hardware, pressed shelves and firewall. Both models use millimetres and the same coordinate frame. The [selection code](release_step.py) specifies each exception. Reimport and count checks verify file contents only. Inherited geometry discrepancies and interference remain.
+
+To reproduce the files from the release revision, run `node --max-old-space-size=4096 cad/master/step-inventory.cjs` and use FreeCAD Python to run `cad/master/release_step.py complete` and `cad/master/release_step.py roller`. Run each again with `--check` to verify the product keys and reimport all solids. Outputs go to `build/`.
 
 ### Explode one assembly
 

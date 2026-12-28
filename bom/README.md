@@ -6,7 +6,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**1,996 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,366 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**1,970 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,346 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -16,11 +16,11 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **200** | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **94** | 114 |
 | [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **7** | 17 |
-| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **106** | 137 |
+| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **80** | 137 |
 | [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **102** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **546** | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **484** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **1996** | **3105** |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **1970** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -917,12 +917,38 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P261-44 | 901 355 929 00 | [HMPlug1 HMPlug2. Two 6.5 / 14 / 17 mm plugs. Groove and length estimated. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
 | P261-49 | 900 076 025 02 | [PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
 | P261-51 | 900 076 064 02 | [PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
-| P261-57 | 914 355 012 00 | [HMHousing. 17.46 mm 914-4 with warning contact. ATE 010039 L1 44, L2 136. Housing only. No internal piston kit. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-57 | 914 355 012 00 | [HMHousing. 17.46 mm 914-4 with warning contact. ATE 010039 L1 44, L2 136. Housing only. No internal piston kit. Image reference CAD. See cad/ga/BrakeCircuit.step for HPMaster. Repeated external housing to check the outlet stack. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
 | P261-63 | 914 613 116 00 | [HMContact HMPin HMInsulator HMBlade. Single-pole 1974-on contact. Shell, plunger, insulation and terminal are one catalog item. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
 | P262-02 | 999 701 343 40 | [PET99970134340. O-ring 12.42 ID x 1.78 section. Dimensions in mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md. See cad/ga/BrakeHydraulics.step for HMORing. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/catalog/ORings.step) | Study |
 | P262-04 | 914 613 491 00 | [HMHood. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
-| P265-45 | 900 076 025 02 | [PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
+| P264-04 |  | [HPEye. 1972-on radial distribution eye. Number blank in US PET. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-05 | 695 351 534 00 | [HPBanjo. 34 mm hollow bolt with 8 mm M10 end, cross bore and axial flare socket. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-12 |  | [HPSeal10. One front 10 mm metal ring. Other applications open. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-21 |  | [HPSeal12. One front 12 mm metal ring. Other applications open. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-26 | 914 355 617 00 | [HPLeftA HPLeftB HPLeft. Left supply from axial banjo socket. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-27 | 914 355 618 00 | [HPRightA HPRightB HPRight. Right supply from radial eye. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-32 | 211 611 775 A | [HPFLFlex HPFLEndA HPFLCrimpA HPFLEndB HPFLCrimpB HPFRFlex HPFREndA HPFRCrimpA HPFREndB HPFRCrimpB. Pair of 340 mm nominal front hoses including sockets and ferrules. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-40 | 914 355 665 00 | [HPFLClipA HPFLClipB HPRLClipA HPRLClipB HPFRClipA HPFRClipB HPRRClipA HPRRClipB. Eight retaining springs. Clip geometry estimated from photos. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-51 |  | [HPFLArchA HPFLArchB HPFLArch. Later left front caliper pipe. No number assigned in this PET row. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-57 |  | [HPFRArchA HPFRArchB HPFRArch. Later right front caliper pipe. No number assigned in this PET row. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-61 | 914 355 691 00 | [HPGuard1 HPGuard2 HPGuard3 HPGuard4 HPGuard5 HPGuard6 HPGuard7 HPGuard8 HPGuard9 HPGuard10. Ten protective hose pieces, trial positions and lengths. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P264-62 | 914 355 611 00 | [HPSupplyA HPSupplyB HPSupply. Rear circuit from master, reduced lead diameter at deep port. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P265-03 | 901 355 615 00 | [HPElbow. Right angle female connector. One for 1.8 / 2.0. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P265-07 | 914 355 613 00 | [HPTunnelA HPTunnelB HPTunnel. Long centre pipe with offset bends. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P265-10 | 914 355 661 00 | [HPUnion. 24 mm overall, 14 mm AF, 8.5 mm waist length. Socket depths estimated. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P265-17 | 914 355 614 01 | [HPInletA HPInletB HPInlet. Late inlet pipe from in-line union. Earlier routing open. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P265-20 | 914 355 651 00 | [HPGrommet1 HPGrommet2. Two double-groove grommets. Installed stations unknown. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P265-21 | 914 355 652 00 | [HPBand1 HPBand2. Two separate retaining bands, section inferred. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P265-26 | 914 355 065 01 | [HPRegValve HPRegPlug HPRegMount HPRegCase HPRegScrew1 HPRegScrew2 HPRegScrew3 HPRegScrew4 HPRegAdjust HPRegLock. External three-port regulator from 47429 15752. No hydraulic internals. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P265-35 | 900 027 015 02 | [HPRegWasher1 HPRegWasher2. A8 split rings in seated pose. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P265-45 | 900 076 025 02 | [PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md. See cad/ga/BrakeCircuit.step for HPRegNut1 HPRegNut2. Regulator bracket pair. Body studs outside scope. Late 1974 bench routing only. Image reference CAD.](../cad/catalog/HexNuts.step) | Study |
 | P265-48 | 900 076 064 02 | [PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
+| P265-60 | 914 355 635 02 | [HPLateLA HPLateLB HPLateL. Late left rear circuit. Upper port assignment inferred. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P266-03 | 914 355 636 03 | [HPLateRA HPLateRB HPLateR. Late right rear circuit. Side port assignment inferred. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P266-06 | 999 507 235 40 | [HPPipeClip1 HPPipeClip2. Two waisted clip envelopes from PET 31. Attachment unverified. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P266-11 | 211 611 775 B | [HPRLFlex HPRLEndA HPRLCrimpA HPRLEndB HPRLCrimpB HPRRFlex HPRREndA HPRRCrimpA HPRREndB HPRRCrimpB. Pair of 270 mm nominal rear hoses including sockets and ferrules. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P266-12 | 914 355 621 01 | [HPRLArchA HPRLArchB HPRLArch. Left rear caliper hard line with return arch. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
+| P266-13 | 914 355 622 01 | [HPRRArchA HPRRArchB HPRRArch. Right rear caliper hard line with return arch. Late 1974 bench routing only. Image reference CAD.](../cad/ga/BrakeCircuit.step) | Study |
 | P269-04 | 901 355 924 00 | [HMBellows. Shared occurrence at P261-42, same 901 355 924 00. The remaining master cylinder rebuild kit is open. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
 | P274-02 | 914 424 019 02 | [ShiftHousing. Drawn shift tower with rolled collar. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P274-06 | N 012 435 1 | [PETN0124351. E clip for 5 groove, throat 4.11, thickness 0.7. Dimensions in mm. Loose part only. Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware. See cad/catalog/README.md.](../cad/catalog/Retainers.step) | Study |

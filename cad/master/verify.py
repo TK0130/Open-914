@@ -692,7 +692,7 @@ brake_pet={r['id']:r for r in map(json.loads,(root/'bom/6.jsonl').read_text(enco
 corner_meta={}
 corner_counts={'RimTrial':2,'BrakeShields':18,'BrakeControls':70,'ParkingCables':36,'HandRelease':6}
 pet_index={**jig_pet,**brake_pet,**{r['id']:r for r in map(json.loads,(root/'bom/7.jsonl').read_text(encoding='utf8').splitlines())}}
-for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23),('RearCalipers',24),('BrakeHydraulics',41),*corner_counts.items()]:
+for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23),('RearCalipers',24),('BrakeHydraulics',41),('BrakeCircuit',98),*corner_counts.items()]:
     stem=title.lower()
     meta=read(ga_folder/(stem+'.json'))
     assert len(meta)==total and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in meta}
@@ -715,6 +715,15 @@ for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23),('RearC
             assert set(exchange)=={title+'-'+k for k in meta if k.startswith(('BWCenter','BCInside','BCSpring','BSCarrier','BSPlate'))}
             for row in exchange.values():
                 assert row['boundary_mm']<.001 and row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001
+    elif title=='BrakeCircuit':
+        circuit=meta
+        assert len({v[1] for v in meta.values()})==28 and meta['HPRegValve'][1]=='P265-26'
+        h=read(ga_folder/'brakecircuit-dimensions.json')
+        lengths=read(ga_folder/'brakecircuit-lengths.json')
+        assert h['bolt_overall']==34 and h['coupling_overall']==24
+        assert len(lengths)==11 and all(abs(h[k+'_sweep']-v)<.001 for k,v in lengths.items())
+        assert [h[k+'_hose_length'] for k in ('FL','FR','RL','RR')]==[340,340,270,270]
+        assert sum(' ' in k for k in h)==48 and all(v==0 for k,v in h.items() if ' ' in k)
     elif title=='BrakeHydraulics':
         hydraulics=meta
         exchange=read(ga_folder/'brakehydraulics-exchange.json')
@@ -2570,7 +2579,7 @@ for script in re.findall(r'<script src="([^"?]+)',(viewer/'index.html').read_tex
     entries,_=json.JSONDecoder().raw_decode(header[len(prefix):])
     browser_keys.extend(entry['key'] for entry in entries)
 assert len(browser_keys)==len(set(browser_keys))
-assert set(brakes)|set(calipers)|set(corner_meta)|set(hydraulics)<=set(browser_keys)
+assert set(brakes)|set(calipers)|set(corner_meta)|set(hydraulics)|set(circuit)<=set(browser_keys)
 assert f'{len(browser_keys):,} entries' in (here/'README.md').read_text(encoding='utf8')
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
       f"{len(browser_keys)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

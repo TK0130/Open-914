@@ -29,6 +29,7 @@ viewer/brakecontrols.js binary
 viewer/parkingcables.js binary
 viewer/handrelease.js binary
 viewer/brakehydraulics.js binary
+viewer/brakecircuit.js binary
 viewer/brakeshields.js binary
 viewer/rimtrial.js binary
 viewer/rearhardware.js binary

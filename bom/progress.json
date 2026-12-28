@@ -4762,7 +4762,7 @@
   "P265-45": {
     "state": "Study",
     "path": "cad/catalog/HexNuts.step",
-    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md."
+    "note": "PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md. See cad/ga/BrakeCircuit.step for HPRegNut1 HPRegNut2. Regulator bracket pair. Body studs outside scope. Late 1974 bench routing only. Image reference CAD."
   },
   "P274-27": {
     "state": "Study",
@@ -7627,7 +7627,7 @@
   "P261-57": {
     "state": "Study",
     "path": "cad/ga/BrakeHydraulics.step",
-    "note": "HMHousing. 17.46 mm 914-4 with warning contact. ATE 010039 L1 44, L2 136. Housing only. No internal piston kit. Image reference CAD."
+    "note": "HMHousing. 17.46 mm 914-4 with warning contact. ATE 010039 L1 44, L2 136. Housing only. No internal piston kit. Image reference CAD. See cad/ga/BrakeCircuit.step for HPMaster. Repeated external housing to check the outlet stack. Late 1974 bench routing only. Image reference CAD."
   },
   "P261-63": {
     "state": "Study",
@@ -7663,5 +7663,135 @@
     "state": "Study",
     "path": "cad/ga/BrakeHydraulics.step",
     "note": "HMBellows. Shared occurrence at P261-42, same 901 355 924 00. The remaining master cylinder rebuild kit is open. Image reference CAD."
+  },
+  "P264-04": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPEye. 1972-on radial distribution eye. Number blank in US PET. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-05": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPBanjo. 34 mm hollow bolt with 8 mm M10 end, cross bore and axial flare socket. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-12": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPSeal10. One front 10 mm metal ring. Other applications open. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-21": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPSeal12. One front 12 mm metal ring. Other applications open. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-26": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPLeftA HPLeftB HPLeft. Left supply from axial banjo socket. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-27": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPRightA HPRightB HPRight. Right supply from radial eye. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-32": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPFLFlex HPFLEndA HPFLCrimpA HPFLEndB HPFLCrimpB HPFRFlex HPFREndA HPFRCrimpA HPFREndB HPFRCrimpB. Pair of 340 mm nominal front hoses including sockets and ferrules. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-40": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPFLClipA HPFLClipB HPRLClipA HPRLClipB HPFRClipA HPFRClipB HPRRClipA HPRRClipB. Eight retaining springs. Clip geometry estimated from photos. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-51": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPFLArchA HPFLArchB HPFLArch. Later left front caliper pipe. No number assigned in this PET row. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-57": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPFRArchA HPFRArchB HPFRArch. Later right front caliper pipe. No number assigned in this PET row. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-61": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPGuard1 HPGuard2 HPGuard3 HPGuard4 HPGuard5 HPGuard6 HPGuard7 HPGuard8 HPGuard9 HPGuard10. Ten protective hose pieces, trial positions and lengths. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P264-62": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPSupplyA HPSupplyB HPSupply. Rear circuit from master, reduced lead diameter at deep port. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P265-03": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPElbow. Right angle female connector. One for 1.8 / 2.0. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P265-07": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPTunnelA HPTunnelB HPTunnel. Long centre pipe with offset bends. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P265-10": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPUnion. 24 mm overall, 14 mm AF, 8.5 mm waist length. Socket depths estimated. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P265-17": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPInletA HPInletB HPInlet. Late inlet pipe from in-line union. Earlier routing open. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P265-20": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPGrommet1 HPGrommet2. Two double-groove grommets. Installed stations unknown. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P265-21": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPBand1 HPBand2. Two separate retaining bands, section inferred. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P265-26": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPRegValve HPRegPlug HPRegMount HPRegCase HPRegScrew1 HPRegScrew2 HPRegScrew3 HPRegScrew4 HPRegAdjust HPRegLock. External three-port regulator from 47429 15752. No hydraulic internals. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P265-35": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPRegWasher1 HPRegWasher2. A8 split rings in seated pose. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P265-60": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPLateLA HPLateLB HPLateL. Late left rear circuit. Upper port assignment inferred. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P266-03": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPLateRA HPLateRB HPLateR. Late right rear circuit. Side port assignment inferred. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P266-06": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPPipeClip1 HPPipeClip2. Two waisted clip envelopes from PET 31. Attachment unverified. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P266-11": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPRLFlex HPRLEndA HPRLCrimpA HPRLEndB HPRLCrimpB HPRRFlex HPRREndA HPRRCrimpA HPRREndB HPRRCrimpB. Pair of 270 mm nominal rear hoses including sockets and ferrules. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P266-12": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPRLArchA HPRLArchB HPRLArch. Left rear caliper hard line with return arch. Late 1974 bench routing only. Image reference CAD."
+  },
+  "P266-13": {
+    "state": "Study",
+    "path": "cad/ga/BrakeCircuit.step",
+    "note": "HPRRArchA HPRRArchB HPRRArch. Right rear caliper hard line with return arch. Late 1974 bench routing only. Image reference CAD."
   }
 }

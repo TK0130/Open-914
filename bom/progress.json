@@ -4172,7 +4172,7 @@
   "P262-02": {
     "state": "Study",
     "path": "cad/catalog/ORings.step",
-    "note": "PET99970134340. O-ring 12.42 ID x 1.78 section. Dimensions in mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md."
+    "note": "PET99970134340. O-ring 12.42 ID x 1.78 section. Dimensions in mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md. See cad/ga/BrakeHydraulics.step for HMORing. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD."
   },
   "P240-44": {
     "state": "Study",
@@ -5582,7 +5582,7 @@
   "P261-20": {
     "state": "Study",
     "path": "cad/catalog/PanelScrews.step",
-    "note": "PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2. Dimensions in mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md."
+    "note": "PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2. Dimensions in mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md. See cad/ga/BrakeHydraulics.step for HFFix1 HFFix2. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD."
   },
   "P359-38": {
     "state": "Study",
@@ -6087,7 +6087,7 @@
   "P261-16": {
     "state": "Study",
     "path": "cad/catalog/WideWashers.step",
-    "note": "PET90015102802. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md."
+    "note": "PET90015102802. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md. See cad/ga/BrakeHydraulics.step for HFWasher1 HFWasher2. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD."
   },
   "P356-27": {
     "state": "Study",
@@ -7553,5 +7553,115 @@
     "state": "Study",
     "path": "cad/ga/HandRelease.step",
     "note": "HRBolt. Pawl shoulder pin. Static late hand lever, PET 701-10. Image reference CAD."
+  },
+  "P261-03": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HFBottle. Sloping dual-well shell with vent and two outlets. Wall and baffle estimated. Image reference CAD."
+  },
+  "P261-06": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HFCap. Scalloped 51 x 14 mm cap. Thread envelope only. Image reference CAD."
+  },
+  "P261-07": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HFGasket. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD."
+  },
+  "P261-08": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HFBasket. Tapered removable basket. Mesh approximated by perforations. Image reference CAD."
+  },
+  "P261-09": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HFHose1 HFHose2. Pair of 50 mm reservoir hose pieces. Trial compressed ends. Image reference CAD."
+  },
+  "P261-11": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HFStrap. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD."
+  },
+  "P261-12": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HFSpeed1 HFSpeed2. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD."
+  },
+  "P261-29": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HTInlet1 HTTube1. Front feed tube and separate inlet end. Bench routing only. Alternative P261-28 open. Image reference CAD."
+  },
+  "P261-31": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HTInlet2 HTTube2. Rear feed tube and separate inlet end. Bench routing only. PCG alternatives remain open. Image reference CAD."
+  },
+  "P261-33": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HFBand1 HFBolt1 HFNut1 HFBand2 HFBolt2 HFNut2. Two clamps at the 12 mm end of the replacement range. Band, screw and nut per side. Image reference CAD."
+  },
+  "P261-36": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HTSleeve1 HTSleeve2. Two 45-degree boots. Panel seats estimated. Image reference CAD."
+  },
+  "P261-42": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMBellows. Pushrod dust bellows. Also listed in service set P269-04. Image reference CAD."
+  },
+  "P261-43": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMSeat1 HMSeat2. Pair of 7.5 x 14 mm inlet support washers. Thickness estimated. Image reference CAD."
+  },
+  "P261-44": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMPlug1 HMPlug2. Two 6.5 / 14 / 17 mm plugs. Groove and length estimated. Image reference CAD."
+  },
+  "P261-57": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMHousing. 17.46 mm 914-4 with warning contact. ATE 010039 L1 44, L2 136. Housing only. No internal piston kit. Image reference CAD."
+  },
+  "P261-63": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMContact HMPin HMInsulator HMBlade. Single-pole 1974-on contact. Shell, plunger, insulation and terminal are one catalog item. Image reference CAD."
+  },
+  "P262-04": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMHood. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD."
+  },
+  "P283-06": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMRod. 95.2 mm overall. M10 pitch, end radii and insertion estimated. Image reference CAD."
+  },
+  "P283-07": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMNut. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD."
+  },
+  "P283-09": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMStop. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD."
+  },
+  "P283-10": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMEye. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD."
+  },
+  "P269-04": {
+    "state": "Study",
+    "path": "cad/ga/BrakeHydraulics.step",
+    "note": "HMBellows. Shared occurrence at P261-42, same 901 355 924 00. The remaining master cylinder rebuild kit is open. Image reference CAD."
   }
 }

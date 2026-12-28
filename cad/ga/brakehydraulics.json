@@ -1,0 +1,453 @@
+{
+  "HMRod": [
+    "Ball-ended piston rod 95.2 mm",
+    "P283-06",
+    "#b69a63",
+    [
+      72.0,
+      0.0,
+      0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMNut": [
+    "M10 pushrod locknut",
+    "P283-07",
+    "#c3caca",
+    [
+      101.0,
+      0.0,
+      0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMStop": [
+    "Pedal stop washer",
+    "P283-09",
+    "#a2a9aa",
+    [
+      126.0,
+      0.0,
+      0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMEye": [
+    "Pedal pivot eye",
+    "P283-10",
+    "#53595b",
+    [
+      155.0,
+      0.0,
+      0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMHousing": [
+    "ATE 17.46 mm warning-contact housing",
+    "P261-57",
+    "#53595b",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMBellows": [
+    "Pushrod protection bellows",
+    "P261-42",
+    "#292d32",
+    [
+      54.0,
+      0.0,
+      0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMSeat1": [
+    "Inlet support washer 1",
+    "P261-43",
+    "#b69a63",
+    [
+      0.0,
+      0.0,
+      27.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMPlug1": [
+    "Feed grommet 6.5 / 14 / 17 mm 1",
+    "P261-44",
+    "#292d32",
+    [
+      0.0,
+      0.0,
+      54.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMSeat2": [
+    "Inlet support washer 2",
+    "P261-43",
+    "#b69a63",
+    [
+      0.0,
+      0.0,
+      27.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMPlug2": [
+    "Feed grommet 6.5 / 14 / 17 mm 2",
+    "P261-44",
+    "#292d32",
+    [
+      0.0,
+      0.0,
+      54.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMContact": [
+    "Single-pole warning switch shell",
+    "P261-63",
+    "#b69a63",
+    [
+      -0.0,
+      -45.0,
+      -0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMORing": [
+    "Contact seal 12.42 x 1.78 mm",
+    "P262-02",
+    "#292d32",
+    [
+      -0.0,
+      -22.0,
+      -0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMPin": [
+    "Warning switch plunger",
+    "P261-63",
+    "#a2a9aa",
+    [
+      -0.0,
+      -33.0,
+      -0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMInsulator": [
+    "Warning contact insulator",
+    "P261-63",
+    "#eee5c9",
+    [
+      -0.0,
+      -64.0,
+      -0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMBlade": [
+    "Single spade with pierced tab",
+    "P261-63",
+    "#c3caca",
+    [
+      -0.0,
+      -82.0,
+      -0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HMHood": [
+    "Warning contact rubber hood",
+    "P262-04",
+    "#292d32",
+    [
+      -0.0,
+      -111.0,
+      -0.0
+    ],
+    "Brake master cylinder"
+  ],
+  "HFBottle": [
+    "Twin-outlet reservoir with overflow",
+    "P261-03",
+    "#e1dfce",
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFCap": [
+    "Scalloped filler cap 51 x 14 mm",
+    "P261-06",
+    "#303336",
+    [
+      0.0,
+      0.0,
+      93.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFGasket": [
+    "Filler cap gasket",
+    "P261-07",
+    "#745546",
+    [
+      0.0,
+      0.0,
+      63.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFBasket": [
+    "Removable filler strainer",
+    "P261-08",
+    "#ccaf66",
+    [
+      0.0,
+      0.0,
+      38.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFStrap": [
+    "Folded reservoir retaining strap",
+    "P261-11",
+    "#666b6c",
+    [
+      -0.0,
+      -63.0,
+      -0.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFHose1": [
+    "Blue supply hose 50 mm 1",
+    "P261-09",
+    "#355276",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFBand1": [
+    "12 mm hose clamp 1",
+    "P261-33",
+    "#b29661",
+    [
+      -0.0,
+      -0.0,
+      -72.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFBolt1": [
+    "Band pinch screw 1",
+    "P261-33",
+    "#c3caca",
+    [
+      -21.0,
+      -0.0,
+      -72.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFNut1": [
+    "Band nut 1",
+    "P261-33",
+    "#c3caca",
+    [
+      22.0,
+      0.0,
+      -72.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFSpeed1": [
+    "B4.2 spring nut 1",
+    "P261-12",
+    "#444b50",
+    [
+      0.0,
+      59.0,
+      0.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFWasher1": [
+    "Strap washer A4.3 1",
+    "P261-16",
+    "#c3caca",
+    [
+      -0.0,
+      -88.0,
+      -0.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFFix1": [
+    "B4.2 x 13 strap screw 1",
+    "P261-20",
+    "#b9a16c",
+    [
+      -0.0,
+      -118.0,
+      -0.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFHose2": [
+    "Blue supply hose 50 mm 2",
+    "P261-09",
+    "#355276",
+    [
+      -0.0,
+      -0.0,
+      -45.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFBand2": [
+    "12 mm hose clamp 2",
+    "P261-33",
+    "#b29661",
+    [
+      -0.0,
+      -0.0,
+      -72.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFBolt2": [
+    "Band pinch screw 2",
+    "P261-33",
+    "#c3caca",
+    [
+      21.0,
+      0.0,
+      -72.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFNut2": [
+    "Band nut 2",
+    "P261-33",
+    "#c3caca",
+    [
+      -22.0,
+      -0.0,
+      -72.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFSpeed2": [
+    "B4.2 spring nut 2",
+    "P261-12",
+    "#444b50",
+    [
+      0.0,
+      59.0,
+      0.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFWasher2": [
+    "Strap washer A4.3 2",
+    "P261-16",
+    "#c3caca",
+    [
+      -0.0,
+      -88.0,
+      -0.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HFFix2": [
+    "B4.2 x 13 strap screw 2",
+    "P261-20",
+    "#b9a16c",
+    [
+      -0.0,
+      -118.0,
+      -0.0
+    ],
+    "Brake fluid reservoir"
+  ],
+  "HTInlet1": [
+    "Beaded lower inlet end 1",
+    "P261-29",
+    "#b9a16c",
+    [
+      -22.0,
+      0.0,
+      38.0
+    ],
+    "Reservoir connecting lines"
+  ],
+  "HTTube1": [
+    "Bent reservoir supply tube 1",
+    "P261-29",
+    "#c8b68e",
+    [
+      -45.0,
+      28.0,
+      0.0
+    ],
+    "Reservoir connecting lines"
+  ],
+  "HTSleeve1": [
+    "45 degree line sleeve 1",
+    "P261-36",
+    "#25282c",
+    [
+      -52.0,
+      -39.0,
+      -0.0
+    ],
+    "Reservoir connecting lines"
+  ],
+  "HTInlet2": [
+    "Beaded lower inlet end 2",
+    "P261-31",
+    "#b9a16c",
+    [
+      22.0,
+      0.0,
+      38.0
+    ],
+    "Reservoir connecting lines"
+  ],
+  "HTTube2": [
+    "Bent reservoir supply tube 2",
+    "P261-31",
+    "#c8b68e",
+    [
+      45.0,
+      28.0,
+      0.0
+    ],
+    "Reservoir connecting lines"
+  ],
+  "HTSleeve2": [
+    "45 degree line sleeve 2",
+    "P261-36",
+    "#25282c",
+    [
+      52.0,
+      -39.0,
+      0.0
+    ],
+    "Reservoir connecting lines"
+  ]
+}

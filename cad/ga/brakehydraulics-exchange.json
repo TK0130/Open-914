@@ -1,0 +1,166 @@
+{
+  "HMRod": {
+    "volume_delta_mm3": 0.00872989610888908,
+    "centroid_delta_mm": 3.536451148695922e-05
+  },
+  "HMNut": {
+    "volume_delta_mm3": 9.605376476429228e-06,
+    "centroid_delta_mm": 2.323929253665573e-08
+  },
+  "HMStop": {
+    "volume_delta_mm3": 9.094947017729282e-13,
+    "centroid_delta_mm": 3.02443228072687e-14
+  },
+  "HMEye": {
+    "volume_delta_mm3": 0.003980069367571559,
+    "centroid_delta_mm": 4.688430394430132e-06
+  },
+  "HMHousing": {
+    "volume_delta_mm3": 0.011965274316025898,
+    "centroid_delta_mm": 1.2326577346122423e-06
+  },
+  "HMBellows": {
+    "volume_delta_mm3": 4.829416866414249e-10,
+    "centroid_delta_mm": 2.9622282392051036e-13
+  },
+  "HMSeat1": {
+    "volume_delta_mm3": 5.684341886080802e-14,
+    "centroid_delta_mm": 1.7806661196938893e-15
+  },
+  "HMPlug1": {
+    "volume_delta_mm3": 7.09405867382884e-11,
+    "centroid_delta_mm": 4.703020201767918e-13
+  },
+  "HMSeat2": {
+    "volume_delta_mm3": 5.684341886080802e-14,
+    "centroid_delta_mm": 6.302217949590347e-17
+  },
+  "HMPlug2": {
+    "volume_delta_mm3": 7.048583938740194e-11,
+    "centroid_delta_mm": 4.665025743372771e-13
+  },
+  "HMContact": {
+    "volume_delta_mm3": 1.0127064342668746e-06,
+    "centroid_delta_mm": 1.954375923455714e-09
+  },
+  "HMORing": {
+    "volume_delta_mm3": 0.0,
+    "centroid_delta_mm": 5.718370811152911e-15
+  },
+  "HMPin": {
+    "volume_delta_mm3": 3.069544618483633e-12,
+    "centroid_delta_mm": 1.9241266826982853e-13
+  },
+  "HMInsulator": {
+    "volume_delta_mm3": 7.73070496506989e-12,
+    "centroid_delta_mm": 2.152801436772187e-14
+  },
+  "HMBlade": {
+    "volume_delta_mm3": 1.5774048733874224e-12,
+    "centroid_delta_mm": 1.1414105554906653e-13
+  },
+  "HMHood": {
+    "volume_delta_mm3": 3.651621227618307e-10,
+    "centroid_delta_mm": 1.1757784375579773e-12
+  },
+  "HFBottle": {
+    "volume_delta_mm3": 0.0023692507966188714,
+    "centroid_delta_mm": 7.744908147737369e-07
+  },
+  "HFCap": {
+    "volume_delta_mm3": 0.006769373230781639,
+    "centroid_delta_mm": 4.103262437737014e-06
+  },
+  "HFGasket": {
+    "volume_delta_mm3": 2.9558577807620168e-12,
+    "centroid_delta_mm": 2.842170943040401e-14
+  },
+  "HFBasket": {
+    "volume_delta_mm3": 3.754311046577641e-05,
+    "centroid_delta_mm": 2.2060127466072203e-07
+  },
+  "HFStrap": {
+    "volume_delta_mm3": 1.2732925824820995e-11,
+    "centroid_delta_mm": 1.1718571004216928e-13
+  },
+  "HFHose1": {
+    "volume_delta_mm3": 2.34194885706529e-10,
+    "centroid_delta_mm": 6.915300366811402e-13
+  },
+  "HFBand1": {
+    "volume_delta_mm3": 5.525248374738112e-05,
+    "centroid_delta_mm": 1.0619438364389432e-06
+  },
+  "HFBolt1": {
+    "volume_delta_mm3": 9.565422359969489e-06,
+    "centroid_delta_mm": 2.8618589490652206e-07
+  },
+  "HFNut1": {
+    "volume_delta_mm3": 4.547473508864641e-12,
+    "centroid_delta_mm": 1.4210854715202004e-14
+  },
+  "HFSpeed1": {
+    "volume_delta_mm3": 7.555627234978601e-10,
+    "centroid_delta_mm": 1.1154470928037418e-11
+  },
+  "HFWasher1": {
+    "volume_delta_mm3": 2.842170943040401e-14,
+    "centroid_delta_mm": 1.4210854715202004e-14
+  },
+  "HFFix1": {
+    "volume_delta_mm3": 7.702752242266797e-05,
+    "centroid_delta_mm": 1.0907650973758352e-06
+  },
+  "HFHose2": {
+    "volume_delta_mm3": 2.355591277591884e-10,
+    "centroid_delta_mm": 6.915300366811402e-13
+  },
+  "HFBand2": {
+    "volume_delta_mm3": 5.5252483974754796e-05,
+    "centroid_delta_mm": 1.0619438316571991e-06
+  },
+  "HFBolt2": {
+    "volume_delta_mm3": 9.565422345758634e-06,
+    "centroid_delta_mm": 2.8618589515849965e-07
+  },
+  "HFNut2": {
+    "volume_delta_mm3": 4.547473508864641e-12,
+    "centroid_delta_mm": 1.4210854715202004e-14
+  },
+  "HFSpeed2": {
+    "volume_delta_mm3": 7.361222742474638e-10,
+    "centroid_delta_mm": 1.0830221414708953e-11
+  },
+  "HFWasher2": {
+    "volume_delta_mm3": 1.4210854715202004e-14,
+    "centroid_delta_mm": 7.105427357601002e-15
+  },
+  "HFFix2": {
+    "volume_delta_mm3": 7.702752253635481e-05,
+    "centroid_delta_mm": 1.0907650761180118e-06
+  },
+  "HTInlet1": {
+    "volume_delta_mm3": 2.546585164964199e-10,
+    "centroid_delta_mm": 2.9580432855697256e-12
+  },
+  "HTTube1": {
+    "volume_delta_mm3": 1.5861587598919868e-09,
+    "centroid_delta_mm": 1.9431097754684624e-11
+  },
+  "HTSleeve1": {
+    "volume_delta_mm3": 0.0001991849849218852,
+    "centroid_delta_mm": 1.1616181870132387e-07
+  },
+  "HTInlet2": {
+    "volume_delta_mm3": 2.546585164964199e-10,
+    "centroid_delta_mm": 2.9652120878024917e-12
+  },
+  "HTTube2": {
+    "volume_delta_mm3": 3.5688572097569704e-09,
+    "centroid_delta_mm": 3.052227278008588e-11
+  },
+  "HTSleeve2": {
+    "volume_delta_mm3": 0.0001991849858313799,
+    "centroid_delta_mm": 1.1616182141598491e-07
+  }
+}

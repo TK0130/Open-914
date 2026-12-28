@@ -256,6 +256,7 @@ if __name__=='__main__':
     publish('brakecontrols')
     publish('parkingcables')
     publish('handrelease')
+    publish('brakehydraulics')
     publish('rearhardware')
     publish('rearsway')
     publish('gutter')

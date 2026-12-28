@@ -1430,6 +1430,36 @@ The pivot nut sections reproduce the earlier 0.5 inner allowance and 2 mm outer 
 2. Use FreeCAD Python for [rear_hardware.py](rear_hardware.py) and [hardware_check.py](hardware_check.py) after building the arms and mount study. [Bench interferences](rearhardware-fit.json) are checked on reopened solids. The thread checks compare successive flank locations in FreeCAD and STEP and test one indexed M18 pair per side.
 3. Run `python cad/fitments/exchange.py RearHardware` with OCP. Direct volume integration differed by 0.535 mm³ per pin. The [independent audit](hardware-exchange.json) checks trimmed boundaries and reduces the volume difference to 0.0053 mm³ or less. Run [hardware_sheet.py](hardware_sheet.py) with Pillow and publish rearhardware using [cooler_web.py](cooler_web.py).
 
+## Brake hydraulics
+
+[Complete bench assembly](https://tk0130.github.io/Open-914/#brakesupply) · [Cylinder](https://tk0130.github.io/Open-914/#brakemaster) · [Switch](https://tk0130.github.io/Open-914/#warningcontact) · [Pushrod](https://tk0130.github.io/Open-914/#pushrod) · [Reservoir](https://tk0130.github.io/Open-914/#brakejar) · [Strainer](https://tk0130.github.io/Open-914/#fillerbasket) · [Strap](https://tk0130.github.io/Open-914/#jarstrap) · [Lines](https://tk0130.github.io/Open-914/#brakefeed) · [Inlets](https://tk0130.github.io/Open-914/#inletseats)
+
+[FreeCAD](BrakeHydraulics.FCStd) · [STEP](BrakeHydraulics.step) · [41 solids](brakehydraulics.json) · [Geometry checks](brakehydraulics-dimensions.json) · [Intersections](brakehydraulics-fit.json) · [STEP comparison](brakehydraulics-exchange.json)
+
+**Image reference CAD pending physical verification.** The [US PET 604-00 drawing and list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=260) identify the 17.46 mm four-cylinder master with warning contact, 914 355 012 00. Position 23 changes to the single-pole 914 613 116 00 for 1974. The bench layout keeps the earlier switch, unswitched cylinder and 19.05 mm alternatives out of the assembly. It does not establish installed clearances or suitability for brake service.
+
+![Longitudinal section of the brake cylinder, dual reservoir and inlet detail](hydraulic-section.svg)
+
+### What controls the geometry
+
+| Interface | Published dimensions and evidence | Estimated features |
+|---|---|---|
+| Master cylinder | [ATE hydraulic catalog, printed page 916, item 010039](https://www.ate-brakes.com/media/1795/ate_k23_h_hydraulische_teile_2016.pdf#page=918) shows 03.2117-1601.3, 17.46 mm bore, two M10 × 1 outlets and 44 / 136 mm on either side of the mounting plane. | Boss and port centers scaled from ATE's photograph. The flange pitch of 60 mm, drill depths, small feed passages and mounting reliefs need measurement. The bore is empty. |
+| Feed seats | [6.5 / 14 / 17 mm rubber plugs](https://www.heritagepartscentre.com/eu/90135592900-brake-master-cylinder-plug-6-5-14mm.html) above [7.5 × 14 mm washers](https://old.stoddard.com/90135593600.html). | Washer thickness, retention bead, socket depth and compression. |
+| Warning contact | [Single terminal application](https://914rubber.com/master-cylinder-warning-contact-single-pole-for-911s-912e-and-914) and [PET page 262](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=262) specify the switch family and 12.42 × 1.78 mm O-ring. | Terminal, plunger, insulator, retaining shoulder, seat and rubber hood. Seal shown free. |
+| Pedal linkage | [PET 702-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=280), [95.2 mm pushrod](https://www.design911.co.uk/p/brake-piston-rod-master-cylinder-porsche-911-914-90142305704/) and [FVD photograph](https://www.fvd.net/en/shop/piston-rod-for-brake-pedal-911-68-77-930-turbo-75-77-912-914-90142305704~p312970). PET calls out the M10 nut. | Ball radius, steps, 1.5 mm trial pitch, stop disc, eye dimensions and insertion. No adjustment or pedal free-play specification. |
+| Filler | [Replacement tank photo](https://www.design911.com/p/brake-master-cylinder-fluid-bottle-porsche-911-914-91135501313/) and [51 × 14 mm lid](https://partworks.de/Brake-fluid-reservoir-cap-for-PORSCHE-356-911-914-924-944-928-477611361). | Cavity, slope, baffle, seam, overflow spigot and neck. The scalloped cap uses the nominal diameter across its uncut lands. The strainer uses perforations to represent mesh. |
+| Retainer | PET lists the strap, B4.2 spring nuts, A4.3 washers and 4.2 × 13 screws. The screws reuse the [catalog solids](../catalog/PanelScrews.FCStd). | Ear spacing, bends and body panel gap. The panel is omitted. |
+| Gravity feed | PET gives two 50 mm hose pieces. [Blue hose](https://sierramadrecollection.com/products/porsche-brake-hose-braided-911-912-930-914-914-6-924-944-968-356-356a-356c-999-181-021-50), [9.5–12 mm clamps](https://sierramadrecollection.com/products/porsche-hose-clamp-9-5mm-12mm-999-512-055-02), [rear connecting line](https://partworks.de/Verbindungsleitung-HBZ-Ausgleichsbehaelter-fuer-PORSCHE-911-F-G-912-914-PCG35506300) and [45° sleeves](https://914rubber.com/angled-rubber-grommet) guide the interfaces. | The hose uses a 7.5 mm bore, 12.5 mm outside and 12 mm clamp seat. Route, handed assignment, tube stock, ferrules, clamp construction and bulkhead angles require confirmation. Catalog alternatives remain open. |
+
+### Inspection and reproduction
+
+The flange is at X = 0 with positive X toward the driver. The reservoir uses an estimated neck datum of (−190, −64, 545) mm to show the path in the catalog illustration. The two tubes have different bends, hollow bores, and separate beaded ends. Their developed lengths are consequences of this layout. Do not cut tubing from this model. Only the pushrod has a swept external thread. Other new threaded interfaces use nominal envelopes or the existing catalog geometry.
+
+The [checks](hydraulic_check.py) reopen the two exports and compare every solid against the project limits of 0.1 mm³ volume difference and 0.001 mm centroid shift. They also inspect feed axes, open drillings, joint insertion and seating. The [fit report](brakehydraulics-fit.json) covers bounding-box candidates within this bench assembly. There is no piston travel, pressure, sealing, vehicle fit or functional test. In particular, the shared bellows at P269-04 does not complete the master cylinder repair kit.
+
+After generating the catalog screws, run `cad/ga/brake_hydraulics.py`, `cad/ga/hydraulic_check.py` and `cad/ga/hydraulic_section.py` with FreeCAD Python. The [cylinder and rod](master_cylinder.py) and [reservoir](brake_reservoir.py) are built in the same file set. Use `publish('brakehydraulics')` in [cooler_web.py](cooler_web.py) to rebuild the browser payload.
+
 ## Rear brake installation
 
 [Right rear corner](https://tk0130.github.io/Open-914/#brakefit) · [Left](https://tk0130.github.io/Open-914/#brakeleft) · [Wheel removed](https://tk0130.github.io/Open-914/#brakemodule) · [Parked car](https://tk0130.github.io/Open-914/#fittedcar) · [Both corners in FreeCAD](BrakeCorner.FCStd)

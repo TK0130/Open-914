@@ -2,20 +2,20 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,386 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,366 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,018 open rows, 1,585 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 137 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 1,996 open rows, 1,561 belong to these numbers, 298 [share a number with existing CAD](#shared-numbers), and 137 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
 | [0 · Tools & labels](#group-0) | 21 | 25 |
 | [1 · Engine](#group-1) | 228 | 290 |
 | [2 · Fuel, exhaust & heat](#group-2) | 38 | 49 |
-| [3 · Clutch & transaxle](#group-3) | 152 | 172 |
+| [3 · Clutch & transaxle](#group-3) | 151 | 170 |
 | [4 · Front axle & steering](#group-4) | 78 | 80 |
 | [5 · Rear axle](#group-5) | 3 | 3 |
-| [6 · Wheels & brakes](#group-6) | 82 | 89 |
-| [7 · Controls & pedals](#group-7) | 63 | 79 |
+| [6 · Wheels & brakes](#group-6) | 67 | 71 |
+| [7 · Controls & pedals](#group-7) | 59 | 75 |
 | [8 · Body, trim & ventilation](#group-8) | 374 | 421 |
 | [9 · Electrical & accessories](#group-9) | 347 | 377 |
 
@@ -339,7 +339,6 @@ Clutch & transaxle
 | 901 301 191 21 | 2 | 302-00 · Gasket · for Transmission case 0,1 MM · [P181-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181)<br>398-00 · Gasket · for Transmission case 0,1 MM · [P220-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 901 301 191 22 | 2 | 302-00 · Gasket · for Transmission case 0,15 MM · [P181-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181)<br>398-00 · Gasket · for Transmission case 0,15 MM · [P220-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 901 301 191 23 | 2 | 302-00 · Gasket · for Transmission case 0,2 MM · [P181-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181)<br>398-00 · Gasket · for Transmission case 0,2 MM · [P220-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
-| 914 613 491 00 | 2 | 302-00 · Protection cap · [P181-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181)<br>604-00 · Protection cap · [P262-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=262) |
 | 113 301 185 A | 2 | 302-00 · O-ring · for Transmission cover Lateral · [P182-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=182)<br>398-00 · O-ring · for Transmission cover Lateral · [P220-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 901 301 392 12 | 2 | 302-05 · Gasket · for Transmission cover · [P185-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=185)<br>398-00 · Gasket · for Transmission cover Front · [P220-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 999 611 919 20 | 2 | 302-05 · Ground strap · [P185-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=185)<br>902-10 · Ground strap · Transmission suspension · [P408-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=408) |
@@ -587,10 +586,8 @@ Wheels & brakes
 
 | Number | Open rows | Plate, description and source |
 | --- | ---: | --- |
-| N 015 429 2 | 3 | 604-00 · Speed nut · B 4,2 · [P261-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261)<br>809-00 · Speed nut · [P359-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359), [P359-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
 | N 015 429 6 | 3 | 604-00 · Speed nut · B 4,2 · [P261-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261)<br>809-00 · Speed nut · [P359-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359), [P359-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
 | PCG 355 063 10 | 2 | 604-00 · Connecting line · [P261-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261), [P261-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 901 355 924 00 | 2 | 604-00 · Protection cap · [P261-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261)<br>698-00 · Protection cap · [P269-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=269) |
 | 914 355 614 01 | 2 | 604-05 · Brake line · Tunnel F &gt;&gt;47429 15751 · [P265-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=265)<br>604-05 · Brake line · Centre F 47429 15752&gt;&gt; · [P265-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=265) |
 | 911 361 056 X0 | 1 | 601-05 · Hose · [P251-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=251) |
 | 900 265 001 50 | 1 | 601-05 · Rubber valve · for Tyre without Hose · [P251-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=251) |
@@ -622,21 +619,8 @@ Wheels & brakes
 | 901 351 916 16 | 1 | 603-00 · Expanding spring · [P258-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 914 352 921 00 | 1 | 603-00 · Retaining pin · [P258-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 914 352 922 00 | 1 | 603-00 · Retaining pin · [P258-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
-| 911 355 013 13 | 1 | 604-00 · Brake fluid reservoir · [P261-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 477 611 361 | 1 | 604-00 · Lid · [P261-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 901 355 908 00 | 1 | 604-00 · Gasket · [P261-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 211 611 381 B | 1 | 604-00 · Strainer · [P261-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 901 355 927 02 | 1 | 604-00 · Hose piece · 50 MM · [P261-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 914 355 907 00 | 1 | 604-00 · Retaining strap · [P261-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
 | PCG 355 061 10 | 1 | 604-00 · Connecting line · [P261-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| PCG 355 061 00 | 1 | 604-00 · Connecting line · [P261-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 914 355 063 00 | 1 | 604-00 · Connecting line · [P261-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 111 957 861 | 1 | 604-00 · Rubber sleeve · [P261-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
 | 914 355 011 00 | 1 | 604-00 · Brake master cylinder · $ 17,46 · [P261-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 901 355 936 00 | 1 | 604-00 · Washer · [P261-43](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 901 355 929 00 | 1 | 604-00 · Stopper · [P261-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 914 355 012 00 | 1 | 604-00 · Brake master cylinder · $ 17,46 with Warning contact · [P261-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
-| 914 613 116 00 | 1 | 604-00 · Warning contact · Single pole · [P261-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
 | 695 351 534 00 | 1 | 604-05 · Banjo bolt · [P264-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=264) |
 | 914 355 617 00 | 1 | 604-05 · Brake line · [P264-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=264) |
 | 914 355 618 00 | 1 | 604-05 · Brake line · [P264-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=264) |
@@ -721,10 +705,6 @@ Controls & pedals
 | 901 423 317 00 | 1 | 702-00 · Steering knuckle spring · [P282-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
 | 900 183 002 02 | 1 | 702-00 · Hexagon nut · M 14 X 1,5 · [P282-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282) |
 | 901 423 531 00 | 1 | 702-00 · Return spring · [P283-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
-| 901 423 057 04 | 1 | 702-00 · Piston rod · [P283-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
-| 900 158 003 02 | 1 | 702-00 · Hexagon nut · M 10 · [P283-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
-| 901 423 157 00 | 1 | 702-00 · Stop washer · [P283-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
-| 901 423 507 02 | 1 | 702-00 · Intermediate piece · [P283-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | N 011 564 2 | 1 | 702-00 · Washer · [P283-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | N 011 564 4 | 1 | 702-00 · Washer · [P283-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
 | 914 423 401 05 | 1 | 702-00 · Clutch cable · [P283-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=283) |
@@ -1516,6 +1496,7 @@ A different occurrence has a model. Check conflicting sizes, variants and scope 
 | 901 351 955 10 | 2 | 603-00 · Safety clip · [P258-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258)<br>698-00 · Safety clip · [P268-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268) |
 | 411 615 291 | 2 | 698-00 · Tab washer · [P268-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268)<br>698-00 · Tab washer · without · [P268-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268) |
 | N 010 207 6 | 2 | 801-05 · Hexagon-head bolt · M 5 X 12 · [P292-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=292)<br>810-00 · Hexagon-head bolt · M 5 X 12 · [P365-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=365) |
+| N 015 429 2 | 2 | 809-00 · Speed nut · [P359-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359), [P359-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359) |
 | N 014 400 3 | 1 | 113-00 · Stud · AM 8 A X 35 for Intake manifold · [P089-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
 | N 014 532 3 | 1 | 115-00 · Stud · AM 8 A X 32 · [P104-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=104) |
 | 900 076 010 0B | 1 | 116-05 · Nut · M 4 · [P116-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=116) |
@@ -1544,6 +1525,7 @@ A different occurrence has a model. Check conflicting sizes, variants and scope 
 | 021 105 561 A | 1 | 198-00 · Crankshaft bearing · 3 · [P141-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 | 021 105 591 | 1 | 198-00 · Crankshaft bearing · 4 · [P141-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 | 311 101 463 | 1 | 202-15 · Hexagon nut · M 8 · [P167-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=167) |
+| 914 613 491 00 | 1 | 302-00 · Protection cap · [P181-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=181) |
 | N 010 235 3 | 1 | 302-00 · Hexagon-head bolt · M 8 X 10 · [P182-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=182) |
 | 914 332 261 00 | 1 | 305-05 · Washer · [P200-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
 | 901 332 275 12 | 1 | 305-05 · Elastic bolt · [P200-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
@@ -1552,7 +1534,6 @@ A different occurrence has a model. Check conflicting sizes, variants and scope 
 | 900 075 079 02 | 1 | 402-00 · Hexagon-head bolt · [P227-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | 900 076 064 02 | 1 | 402-00 · Hexagon nut · [P227-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
 | N 021 195 1 | 1 | 403-15 · Nut · M 10 · [P240-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=240) |
-| 999 512 055 02 | 1 | 604-00 · Hose clamp · [P261-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
 | 411 698 471 A | 1 | 698-00 · Gasket set · F 47229 19033&gt;&gt; 1 set Comprising: · [P268-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268) |
 | 914 423 210 00 | 1 | 702-00 · Rubber pad · [P281-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281) |
 | 911 423 341 01 | 1 | 702-00 · Bush · [P281-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281) |

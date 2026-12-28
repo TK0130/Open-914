@@ -6,7 +6,7 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 
 **3,602 working lines** cover 2,531 distinct nonblank catalog numbers. 192 lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.
 
-**2,018 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,386 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
+**1,996 rows remain unmodeled.** Of the distinct Porsche part numbers, 1,366 have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.
 
 | PET group | EC only | GA only | Both indicated | Review | Working lines | Remaining | Outside |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -16,11 +16,11 @@ Open [BOM.html](../BOM.html) from a local checkout to search numbers, model code
 | [3 · Clutch & transaxle](3.jsonl) | 2 | 2 | 15 | 289 | 308 | **200** | 367 |
 | [4 · Front axle & steering](4.jsonl) | 0 | 0 | 18 | 170 | 188 | **94** | 114 |
 | [5 · Rear axle](5.jsonl) | 0 | 0 | 12 | 60 | 72 | **7** | 17 |
-| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **124** | 137 |
-| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **106** | 209 |
+| [6 · Wheels & brakes](6.jsonl) | 0 | 11 | 43 | 126 | 180 | **106** | 137 |
+| [7 · Controls & pedals](7.jsonl) | 0 | 4 | 11 | 186 | 201 | **102** | 209 |
 | [8 · Body, trim & ventilation](8.jsonl) | 5 | 12 | 165 | 770 | 952 | **546** | 403 |
 | [9 · Electrical & accessories](9.jsonl) | 43 | 70 | 90 | 486 | 689 | **484** | 400 |
-| **Total** | **162** | **248** | **482** | **2710** | **3602** | **2018** | **3105** |
+| **Total** | **162** | **248** | **482** | **2710** | **3602** | **1996** | **3105** |
 
 EC and GA columns show preliminary catalog signals. Review includes shared hardware with no engine printed. Outside rows remain searchable for auditing. The [supplement](supplement.json) adds repair sections and survey tasks without double-counting them as new PET positions.
 
@@ -897,15 +897,33 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P259-06 | 901 351 955 10 | [P259-01 uses the same 901 351 955 10 clips. Shared four occurrences in stopper kit P259-02. Image reference CAD.](../cad/ga/RearBrakes.step) | Study |
 | P259-07 | 914 352 919 00 | [BCCapR BCCapL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD.](../cad/ga/BrakeControls.step) | Study |
 | P259-08 | 900 123 003 20 | [BCCopperR BCCopperL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD.](../cad/ga/BrakeControls.step) | Study |
-| P261-16 | 900 151 028 02 | [PET90015102802. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md.](../cad/catalog/WideWashers.step) | Study |
+| P261-03 | 911 355 013 13 | [HFBottle. Sloping dual-well shell with vent and two outlets. Wall and baffle estimated. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-06 | 477 611 361 | [HFCap. Scalloped 51 x 14 mm cap. Thread envelope only. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-07 | 901 355 908 00 | [HFGasket. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-08 | 211 611 381 B | [HFBasket. Tapered removable basket. Mesh approximated by perforations. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-09 | 901 355 927 02 | [HFHose1 HFHose2. Pair of 50 mm reservoir hose pieces. Trial compressed ends. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-11 | 914 355 907 00 | [HFStrap. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-12 | N 015 429 2 | [HFSpeed1 HFSpeed2. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-16 | 900 151 028 02 | [PET90015102802. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md. See cad/ga/BrakeHydraulics.step for HFWasher1 HFWasher2. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/catalog/WideWashers.step) | Study |
 | P261-18 | 900 151 028 01 | [PET90015102801. Wide washer 4.3 x 12 x 1. Dimensions in mm. Loose part only. Flat wide series. Inspect the 24 mm bumper washer and check square bore edges against the bolt fillets. The M5 and M8 seating trials show local contact. See cad/catalog/README.md.](../cad/catalog/WideWashers.step) | Study |
-| P261-20 | 900 143 007 02 | [PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2. Dimensions in mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md.](../cad/catalog/PanelScrews.step) | Study |
+| P261-20 | 900 143 007 02 | [PET90014300702. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2. Dimensions in mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md. See cad/ga/BrakeHydraulics.step for HFFix1 HFFix2. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/catalog/PanelScrews.step) | Study |
 | P261-22 | 900 073 507 01 | [PET90007350701. Pan tapping screw B 4.2 x 13, pitch 1.41, PH2. Dimensions in mm. Loose part only. B is pointed and BZ has a flat pilot. Compare 1970 thread pitches, head forms and drive recesses. Confirm original tips and drive before use. See cad/catalog/README.md.](../cad/catalog/PanelScrews.step) | Study |
+| P261-29 | PCG 355 061 00 | [HTInlet1 HTTube1. Front feed tube and separate inlet end. Bench routing only. Alternative P261-28 open. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-31 | 914 355 063 00 | [HTInlet2 HTTube2. Rear feed tube and separate inlet end. Bench routing only. PCG alternatives remain open. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-33 | 999 512 055 02 | [HFBand1 HFBolt1 HFNut1 HFBand2 HFBolt2 HFNut2. Two clamps at the 12 mm end of the replacement range. Band, screw and nut per side. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-36 | 111 957 861 | [HTSleeve1 HTSleeve2. Two 45-degree boots. Panel seats estimated. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-42 | 901 355 924 00 | [HMBellows. Pushrod dust bellows. Also listed in service set P269-04. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-43 | 901 355 936 00 | [HMSeat1 HMSeat2. Pair of 7.5 x 14 mm inlet support washers. Thickness estimated. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-44 | 901 355 929 00 | [HMPlug1 HMPlug2. Two 6.5 / 14 / 17 mm plugs. Groove and length estimated. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
 | P261-49 | 900 076 025 02 | [PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
 | P261-51 | 900 076 064 02 | [PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
-| P262-02 | 999 701 343 40 | [PET99970134340. O-ring 12.42 ID x 1.78 section. Dimensions in mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md.](../cad/catalog/ORings.step) | Study |
+| P261-57 | 914 355 012 00 | [HMHousing. 17.46 mm 914-4 with warning contact. ATE 010039 L1 44, L2 136. Housing only. No internal piston kit. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P261-63 | 914 613 116 00 | [HMContact HMPin HMInsulator HMBlade. Single-pole 1974-on contact. Shell, plunger, insulation and terminal are one catalog item. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P262-02 | 999 701 343 40 | [PET99970134340. O-ring 12.42 ID x 1.78 section. Dimensions in mm. Loose part only. Free circular sections. First dimension is the bore. Verify compound, groove and squeeze before use. See cad/catalog/README.md. See cad/ga/BrakeHydraulics.step for HMORing. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/catalog/ORings.step) | Study |
+| P262-04 | 914 613 491 00 | [HMHood. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
 | P265-45 | 900 076 025 02 | [PET90007602502. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
 | P265-48 | 900 076 064 02 | [PET90007606402. Hex nut M8 x 1.25, AF 13, height 6.5. Dimensions in mm. Loose part only. M4 to M8 right hand basic profiles. Zoom in to inspect the thread, entrances and head chamfers. Grades and tolerances remain open. See cad/catalog/README.md.](../cad/catalog/HexNuts.step) | Study |
+| P269-04 | 901 355 924 00 | [HMBellows. Shared occurrence at P261-42, same 901 355 924 00. The remaining master cylinder rebuild kit is open. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
 | P274-02 | 914 424 019 02 | [ShiftHousing. Drawn shift tower with rolled collar. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P274-06 | N 012 435 1 | [PETN0124351. E clip for 5 groove, throat 4.11, thickness 0.7. Dimensions in mm. Loose part only. Size is the groove diameter. Headlamp size 8 would need a 9 to 12 mm shaft. Current 7.90 pins are ungrooved. Verify original hardware. See cad/catalog/README.md.](../cad/catalog/Retainers.step) | Study |
 | P274-15 | 901 424 132 00 | [LeverGuide. Shift lever guide bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
@@ -993,6 +1011,10 @@ EC and GA columns show preliminary catalog signals. Review includes shared hardw
 | P283-02 | 914 423 210 00 | [ClutchPad / BrakePad. Chevron tread sleeve for clutch. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P283-03 | 901 423 053 02 | [BrakeArm. Brake pedal arm and pivot boss. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
 | P283-04 | 911 423 542 00 | [BrakeSleeve. Brake pedal bushing. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits.](../cad/controls/Controls.step) | Study |
+| P283-06 | 901 423 057 04 | [HMRod. 95.2 mm overall. M10 pitch, end radii and insertion estimated. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P283-07 | 900 158 003 02 | [HMNut. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P283-09 | 901 423 157 00 | [HMStop. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
+| P283-10 | 901 423 507 02 | [HMEye. Static hydraulic supply bench assembly. Dimensions pending measurement. Image reference CAD.](../cad/ga/BrakeHydraulics.step) | Study |
 | P283-13 | 900 021 015 00 | [PET90002101500. Split cotter 3 x 20, closed width 2.8. Dimensions in mm. Loose part only. Nominal hole by short leg length. Measure from under the loop. Straight legs before spreading. Inspect slot and end style before use. See cad/catalog/README.md.](../cad/catalog/Cotters.step) | Study |
 | P283-20 | 900 166 002 02 | [PET90016600202. Clutch cable fork G 6 x 24 M6. Dimensions in mm. Loose part only. Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate. See cad/catalog/README.md.](../cad/catalog/ClevisForks.step) | Study |
 | P283-22 | 900 166 002 01 | [PET90016600201. Clutch cable fork G 6 x 24 M6. Dimensions in mm. Loose part only. Compare two G 6 x 24 fork numbers with a folding spring pin. The same fork geometry is shown twice. The pin profile is a standard-based estimate. See cad/catalog/README.md.](../cad/catalog/ClevisForks.step) | Study |

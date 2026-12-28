@@ -1,0 +1,247 @@
+{
+  "PET90011600701": {
+    "number": "900 116 007 01",
+    "group": "Retainers",
+    "dimensions": {
+      "groove": 8.0,
+      "throat": 6.52,
+      "outside": 16.3,
+      "thickness": 1.0,
+      "grooveWidth": 1.05,
+      "endLand": 1.8,
+      "shaftMin": 9,
+      "shaftMax": 12,
+      "referenceGrams": 0.66
+    },
+    "rows": [
+      "P445-35"
+    ],
+    "name": "E clip for 8 groove, throat 6.52, thickness 1",
+    "color": "#81888a",
+    "volume": 84.83799180663368,
+    "lo": [
+      0.0,
+      -14.473592084285594,
+      -0.5
+    ],
+    "hi": [
+      16.3,
+      0.0,
+      0.5
+    ],
+    "exchange": [
+      3.737454790098127e-12,
+      2.4151270703214203e-13
+    ]
+  },
+  "PETN0124391": {
+    "number": "N 012 439 1",
+    "group": "Retainers",
+    "dimensions": {
+      "groove": 8.0,
+      "throat": 6.52,
+      "outside": 16.3,
+      "thickness": 1.0,
+      "grooveWidth": 1.05,
+      "endLand": 1.8,
+      "shaftMin": 9,
+      "shaftMax": 12,
+      "referenceGrams": 0.66
+    },
+    "rows": [
+      "P445-37"
+    ],
+    "name": "E clip for 8 groove, throat 6.52, thickness 1",
+    "color": "#81888a",
+    "volume": 84.83799180663368,
+    "lo": [
+      22.300000000000004,
+      -14.473592084285594,
+      -0.5
+    ],
+    "hi": [
+      38.6,
+      0.0,
+      0.5
+    ],
+    "exchange": [
+      3.780087354243733e-12,
+      2.434986192544105e-13
+    ]
+  },
+  "PETN0124392": {
+    "number": "N 012 439 2",
+    "group": "Retainers",
+    "dimensions": {
+      "groove": 8.0,
+      "throat": 6.52,
+      "outside": 16.3,
+      "thickness": 1.0,
+      "grooveWidth": 1.05,
+      "endLand": 1.8,
+      "shaftMin": 9,
+      "shaftMax": 12,
+      "referenceGrams": 0.66
+    },
+    "rows": [
+      "P445-39"
+    ],
+    "name": "E clip for 8 groove, throat 6.52, thickness 1",
+    "color": "#81888a",
+    "volume": 84.83799180663368,
+    "lo": [
+      0.0,
+      -34.947184168571184,
+      -0.5
+    ],
+    "hi": [
+      16.3,
+      -20.473592084285592,
+      0.5
+    ],
+    "exchange": [
+      3.780087354243733e-12,
+      5.706155055140763e-12
+    ]
+  },
+  "PETN0124351": {
+    "number": "N 012 435 1",
+    "group": "Retainers",
+    "dimensions": {
+      "groove": 5.0,
+      "throat": 4.11,
+      "outside": 11.3,
+      "thickness": 0.7,
+      "grooveWidth": 0.74,
+      "endLand": 1.2,
+      "shaftMin": 6,
+      "shaftMax": 8,
+      "referenceGrams": 0.236
+    },
+    "rows": [
+      "P274-06"
+    ],
+    "name": "E clip for 5 groove, throat 4.11, thickness 0.7",
+    "color": "#81888a",
+    "volume": 30.191535101786208,
+    "lo": [
+      22.3,
+      -30.588867225445252,
+      -0.35
+    ],
+    "hi": [
+      33.6,
+      -20.473592084285592,
+      0.35
+    ],
+    "exchange": [
+      1.8545165403338615e-12,
+      5.655991587529813e-12
+    ]
+  },
+  "PET90011600302": {
+    "number": "900 116 003 02",
+    "group": "Retainers",
+    "dimensions": {
+      "groove": 4.0,
+      "throat": 3.34,
+      "outside": 9.3,
+      "thickness": 0.7,
+      "grooveWidth": 0.74,
+      "endLand": 1.2,
+      "shaftMin": 5,
+      "shaftMax": 7,
+      "referenceGrams": 0.158
+    },
+    "rows": [
+      "P167-56"
+    ],
+    "name": "E clip for 4 groove, throat 3.34, thickness 0.7",
+    "color": "#81888a",
+    "volume": 20.59609935179094,
+    "lo": [
+      39.60000000000001,
+      -28.793891436465998,
+      -0.35
+    ],
+    "hi": [
+      48.900000000000006,
+      -20.473592084285592,
+      0.35
+    ],
+    "exchange": [
+      3.339550858072471e-12,
+      5.976378288381406e-12
+    ]
+  },
+  "PET90011600309": {
+    "number": "900 116 003 09",
+    "group": "Retainers",
+    "dimensions": {
+      "groove": 4.0,
+      "throat": 3.34,
+      "outside": 9.3,
+      "thickness": 0.7,
+      "grooveWidth": 0.74,
+      "endLand": 1.2,
+      "shaftMin": 5,
+      "shaftMax": 7,
+      "referenceGrams": 0.158
+    },
+    "rows": [
+      "P167-58"
+    ],
+    "name": "E clip for 4 groove, throat 3.34, thickness 0.7",
+    "color": "#81888a",
+    "volume": 20.596099351790944,
+    "lo": [
+      0.0,
+      -49.26748352075159,
+      -0.35
+    ],
+    "hi": [
+      9.3,
+      -40.947184168571184,
+      0.35
+    ],
+    "exchange": [
+      3.3502089991088724e-12,
+      1.5653282271505861e-12
+    ]
+  },
+  "PETN0124321": {
+    "number": "N 012 432 1",
+    "group": "Retainers",
+    "dimensions": {
+      "groove": 2.3,
+      "throat": 1.94,
+      "outside": 6.3,
+      "thickness": 0.6,
+      "grooveWidth": 0.64,
+      "endLand": 1.0,
+      "shaftMin": 3,
+      "shaftMax": 4,
+      "referenceGrams": 0.069
+    },
+    "rows": [
+      "P181-32"
+    ],
+    "name": "E clip for 2.3 groove, throat 1.94, thickness 0.6",
+    "color": "#81888a",
+    "volume": 8.672989263499277,
+    "lo": [
+      15.300000000000002,
+      -46.64879370684876,
+      -0.3
+    ],
+    "hi": [
+      21.6,
+      -40.947184168571184,
+      0.3
+    ],
+    "exchange": [
+      1.7248424910576432e-12,
+      1.5989737767733954e-12
+    ]
+  }
+}

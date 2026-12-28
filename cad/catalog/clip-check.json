@@ -1,0 +1,94 @@
+{
+  "headlampAlternatives": [
+    "PET90011600701",
+    "PETN0124391",
+    "PETN0124392"
+  ],
+  "headlamp": {
+    "L05L": {
+      "bush": "L09L",
+      "axisXZ": [
+        -1056.0,
+        415.0
+      ],
+      "pinOD": 7.9,
+      "bushBore": 8.0,
+      "overhang": 1.5,
+      "shaftShortfall": 1.1,
+      "landShortfallBeforeWasher": 1.35
+    },
+    "L06L": {
+      "bush": "L08L",
+      "axisXZ": [
+        -1061.35393,
+        262.41298
+      ],
+      "pinOD": 7.9,
+      "bushBore": 8.0,
+      "overhang": 1.0,
+      "shaftShortfall": 1.1,
+      "landShortfallBeforeWasher": 1.85
+    },
+    "L05R": {
+      "bush": "L09R",
+      "axisXZ": [
+        -1056.0,
+        415.0
+      ],
+      "pinOD": 7.9,
+      "bushBore": 8.0,
+      "overhang": 1.5,
+      "shaftShortfall": 1.1,
+      "landShortfallBeforeWasher": 1.35
+    },
+    "L06R": {
+      "bush": "L08R",
+      "axisXZ": [
+        -1061.35393,
+        262.41298
+      ],
+      "pinOD": 7.9,
+      "bushBore": 8.0,
+      "overhang": 1.0,
+      "shaftShortfall": 1.1,
+      "landShortfallBeforeWasher": 1.85
+    }
+  },
+  "grooves": {
+    "PET90011600701": {
+      "axialPlay": 0.05,
+      "entryInterference": 1.48,
+      "massGrams": 0.665978
+    },
+    "PETN0124391": {
+      "axialPlay": 0.05,
+      "entryInterference": 1.48,
+      "massGrams": 0.665978
+    },
+    "PETN0124392": {
+      "axialPlay": 0.05,
+      "entryInterference": 1.48,
+      "massGrams": 0.665978
+    },
+    "PETN0124351": {
+      "axialPlay": 0.04,
+      "entryInterference": 0.89,
+      "massGrams": 0.237004
+    },
+    "PET90011600302": {
+      "axialPlay": 0.04,
+      "entryInterference": 0.66,
+      "massGrams": 0.161679
+    },
+    "PET90011600309": {
+      "axialPlay": 0.04,
+      "entryInterference": 0.66,
+      "massGrams": 0.161679
+    },
+    "PETN0124321": {
+      "axialPlay": 0.04,
+      "entryInterference": 0.36,
+      "massGrams": 0.068083
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "PET90133379304": {
+    "number": "901 333 793 04",
+    "group": "RearSupport",
+    "dimensions": {
+      "bore": 16,
+      "length": 37,
+      "waist": 30.4,
+      "flat": 12,
+      "radius": 14,
+      "flange": 17,
+      "corner": 3.4,
+      "endCorner": 4.7,
+      "gap": 0.2,
+      "mouth": 0.86,
+      "profileEstimated": true
+    },
+    "rows": [
+      "P246-05"
+    ],
+    "name": "Split rear stabilizer support / 16 mm mounted trial",
+    "color": "#47535b",
+    "volume": 17461.26551322325,
+    "lo": [
+      -17.0000001,
+      -18.500000100000005,
+      -17.0000001
+    ],
+    "hi": [
+      17.0000001,
+      18.500000100000005,
+      12.000000000000002
+    ],
+    "checks": {
+      "split": [
+        0.273333,
+        0.566667
+      ],
+      "L": {
+        "contact": {
+          "Bar": 0.0,
+          "Bow": 0.0,
+          "Base": 0.0,
+          "Bolt1": 5.49445,
+          "Bolt2": 5.49445
+        },
+        "shoulder": 0.2
+      },
+      "R": {
+        "contact": {
+          "Bar": 0.0,
+          "Bow": 0.0,
+          "Base": 0.0,
+          "Bolt1": 5.49445,
+          "Bolt2": 5.49445
+        },
+        "shoulder": 0.2
+      }
+    },
+    "exchange": [
+      0.00025431628091610037,
+      1.614499304560184e-07
+    ]
+  }
+}

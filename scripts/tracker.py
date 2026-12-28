@@ -89,7 +89,50 @@ pending=[r for r in active if r[7]=='Unmodeled']
 modeled_numbers={r[3] for r in active if r[7] in ('Study','CAD on file','Measured','Verified') and r[3]}
 pending_numbers={r[3] for r in pending if r[3]}-modeled_numbers
 remaining=Counter(r[1][0] for r in pending)
+# Count complete part numbers separately from open occurrences and unnumbered sublines.
+# This is a review queue, not a declaration of applicability or quantity.
+queue=defaultdict(list)
+anonymous=[]
+for record in pending:
+    if record[3]:queue[record[3]].append(record)
+    else:anonymous.append(record)
+shared=set(queue)&modeled_numbers
+assert set(queue)==shared|pending_numbers and not shared&pending_numbers
+assert len(anonymous)+sum(map(len,queue.values()))==len(pending)
+grouped=defaultdict(list)
+for n in pending_numbers:
+    grouped[int(queue[n][0][1][0])].append(n)
+def field(value):
+    return value.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;").replace("|","&#124;")
+def occurrence(r):
+    page=int(r[0][1:4])
+    return f"[{r[0]}](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page={page})"
+def part_line(values):
+    # Keep each distinct description and callout tied to the affected occurrences.
+    calls=defaultdict(list)
+    for r in values:calls[(r[4],r[10],r[1])].append(occurrence(r))
+    return '<br>'.join(f"{plate} · {field(name)}"+(" · "+field(detail) if detail else "")+" · "+", ".join(ids)
+                       for (name,detail,plate),ids in calls.items())
+work=["# Outstanding catalog numbers","",
+      "[BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)","",
+      f"**{len(pending_numbers):,} numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.","",
+      f"Of {len(pending):,} open rows, {sum(len(queue[k]) for k in pending_numbers):,} belong to these numbers, {sum(len(queue[k]) for k in shared):,} [share a number with existing CAD](#shared-numbers), and {len(anonymous):,} [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.","",
+      "| First PET group | Distinct numbers without CAD | Open rows for those numbers |","| --- | ---: | ---: |"]
+for i,title in enumerate(GROUPS):
+    work.append(f"| [{i} · {title}](#group-{i}) | {len(grouped[i])} | {sum(len(queue[k]) for k in grouped[i])} |")
+for i in range(11):
+    keys=grouped[i] if i<10 else shared
+    work+=["",f"## Group {i}" if i<10 else "## Shared numbers","",GROUPS[i] if i<10 else
+           "A different occurrence has a model. Check conflicting sizes, variants and scope before sharing geometry.","",
+           "| Number | Open rows | Plate, description and source |","| --- | ---: | --- |"]
+    for n in sorted(keys,key=lambda k:(-len(queue[k]),queue[k][0][0],k)):
+        work.append(f"| {field(n)} | {len(queue[n])} | {part_line(queue[n])} |")
+work+=["","## Unnumbered positions","","Inspect parent assemblies and kit contents before assigning an identity.",""]
+work.extend("* "+part_line([r]) for r in anonymous)
+emit("bom/outstanding.md","\n".join(work)+"\n")
+
 summary=["# 1974 US 914-4 · modeling register","",
+    "[Review outstanding part numbers and their source pages](outstanding.md) · [Browse the new CAD studies](../cad/catalog/index.md)","",
     "Open [BOM.html](../BOM.html) from a local checkout to search numbers, model codes, plates and CAD status. Expand a row to see notes and its catalog page. This file is generated. See [the workflow](../docs/method.md) for edits.","",
     f"**{len(active):,} working lines** cover {len(set(a[3] for a in active if a[3])):,} distinct nonblank catalog numbers. {sum(not a[3] for a in active)} lines lack a dedicated number. Quantities belong to a catalog position and can include alternatives, kits and service replacements. Never sum these columns for a vehicle order.","",
     f"**{len(pending):,} rows remain unmodeled.** Of the distinct Porsche part numbers, {len(pending_numbers):,} have no CAD study or model recorded on any working row. The remaining column counts catalog rows, including alternatives and rows without a number. A study may be incomplete or unverified.","",

@@ -1,0 +1,475 @@
+{
+  "PETN0203491": {
+    "number": "N 020 349 1",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 21,
+      "outside": 26,
+      "wall": 2.5,
+      "sample": 32,
+      "usage": "Breather"
+    },
+    "rows": [
+      "P099-61"
+    ],
+    "name": "Breather section 21 ID x 26 OD",
+    "color": "#485059",
+    "volume": 5906.194188748813,
+    "lo": [
+      0.0,
+      -26.0,
+      -16.0
+    ],
+    "hi": [
+      26.0,
+      0.0,
+      16.0
+    ],
+    "stepDiameters": [
+      21.0,
+      26.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0203441": {
+    "number": "N 020 344 1",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 20,
+      "outside": 25,
+      "wall": 2.5,
+      "sample": 32,
+      "usage": "Breather"
+    },
+    "rows": [
+      "P100-05"
+    ],
+    "name": "Breather section 20 ID x 25 OD",
+    "color": "#485059",
+    "volume": 5654.866776461628,
+    "lo": [
+      32.0,
+      -25.0,
+      -16.0
+    ],
+    "hi": [
+      57.0,
+      0.0,
+      16.0
+    ],
+    "stepDiameters": [
+      20.0,
+      25.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0203431": {
+    "number": "N 020 343 1",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 18,
+      "outside": 23,
+      "wall": 2.5,
+      "sample": 32,
+      "usage": "Breather"
+    },
+    "rows": [
+      "P100-03",
+      "P117-10"
+    ],
+    "name": "Breather section 18 ID x 23 OD",
+    "color": "#485059",
+    "volume": 5152.211951887259,
+    "lo": [
+      63.0,
+      -23.0,
+      -16.0
+    ],
+    "hi": [
+      86.0,
+      0.0,
+      16.0
+    ],
+    "stepDiameters": [
+      18.0,
+      23.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET99918114540": {
+    "number": "999 181 145 40",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 15,
+      "outside": 19,
+      "wall": 2.0,
+      "sample": 32,
+      "usage": "PVC overflow"
+    },
+    "rows": [
+      "P149-44",
+      "P149-52",
+      "P149-57"
+    ],
+    "name": "PVC overflow section 15 ID x 19 OD",
+    "color": "#9bafa7",
+    "volume": 3418.0528071056924,
+    "lo": [
+      0.0,
+      -51.0,
+      -16.0
+    ],
+    "hi": [
+      19.0,
+      -32.0,
+      16.0
+    ],
+    "stepDiameters": [
+      15.0,
+      19.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0203711": {
+    "number": "N 020 371 1",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 14,
+      "outside": 19,
+      "wall": 2.5,
+      "sample": 32,
+      "usage": "Air"
+    },
+    "rows": [
+      "P124-52",
+      "P127-27"
+    ],
+    "name": "Air section 14 ID x 19 OD",
+    "color": "#485059",
+    "volume": 4146.902302738525,
+    "lo": [
+      25.0,
+      -51.0,
+      -16.0
+    ],
+    "hi": [
+      44.0,
+      -32.0,
+      16.0
+    ],
+    "stepDiameters": [
+      14.0,
+      19.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0203591": {
+    "number": "N 020 359 1",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 9,
+      "outside": 15,
+      "wall": 3.0,
+      "sample": 32,
+      "usage": "Intake"
+    },
+    "rows": [
+      "P152-02",
+      "P152-43"
+    ],
+    "name": "Intake section 9 ID x 15 OD",
+    "color": "#485059",
+    "volume": 3619.1147369354408,
+    "lo": [
+      50.0,
+      -47.0,
+      -16.0
+    ],
+    "hi": [
+      65.0,
+      -32.0,
+      16.0
+    ],
+    "stepDiameters": [
+      9.0,
+      15.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0203761": {
+    "number": "N 020 376 1",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 9,
+      "outside": 15,
+      "wall": 3.0,
+      "sample": 32,
+      "usage": "Hose"
+    },
+    "rows": [
+      "P127-33"
+    ],
+    "name": "Hose section 9 ID x 15 OD",
+    "color": "#485059",
+    "volume": 3619.1147369354408,
+    "lo": [
+      71.0,
+      -47.0,
+      -16.0
+    ],
+    "hi": [
+      86.0,
+      -32.0,
+      16.0
+    ],
+    "stepDiameters": [
+      9.0,
+      15.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0203592": {
+    "number": "N 020 359 2",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 9,
+      "outside": 14,
+      "wall": 2.5,
+      "sample": 32,
+      "usage": "Air"
+    },
+    "rows": [
+      "P127-25"
+    ],
+    "name": "Air section 9 ID x 14 OD",
+    "color": "#485059",
+    "volume": 2890.26524130261,
+    "lo": [
+      0.0,
+      -71.0,
+      -16.0
+    ],
+    "hi": [
+      14.0,
+      -57.0,
+      16.0
+    ],
+    "stepDiameters": [
+      9.0,
+      14.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET99918003050": {
+    "number": "999 180 030 50",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 7,
+      "outside": 12,
+      "wall": 2.5,
+      "sample": 32,
+      "usage": "Fuel"
+    },
+    "rows": [
+      "P152-06",
+      "P152-30",
+      "P152-52",
+      "P152-62",
+      "P153-25",
+      "P153-37",
+      "P154-19"
+    ],
+    "name": "Fuel section 7 ID x 12 OD",
+    "color": "#393838",
+    "volume": 2387.610416728243,
+    "lo": [
+      20.0,
+      -69.0,
+      -16.0
+    ],
+    "hi": [
+      32.0,
+      -57.0,
+      16.0
+    ],
+    "stepDiameters": [
+      7.0,
+      12.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET9991800305A": {
+    "number": "999 180 030 5A",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 7,
+      "outside": 12,
+      "wall": 2.5,
+      "sample": 32,
+      "usage": "Fuel"
+    },
+    "rows": [
+      "P152-08",
+      "P152-32",
+      "P152-54",
+      "P153-02",
+      "P153-28",
+      "P153-40",
+      "P154-21"
+    ],
+    "name": "Fuel section 7 ID x 12 OD",
+    "color": "#393838",
+    "volume": 2387.610416728243,
+    "lo": [
+      38.0,
+      -69.0,
+      -16.0
+    ],
+    "hi": [
+      50.0,
+      -57.0,
+      16.0
+    ],
+    "stepDiameters": [
+      7.0,
+      12.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0203751": {
+    "number": "N 020 375 1",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 4.5,
+      "outside": 9.5,
+      "wall": 2.5,
+      "sample": 32,
+      "usage": "Vacuum"
+    },
+    "rows": [
+      "P127-31"
+    ],
+    "name": "Vacuum section 4.5 ID x 9.5 OD",
+    "color": "#485059",
+    "volume": 1759.2918860102843,
+    "lo": [
+      56.0,
+      -66.5,
+      -16.0
+    ],
+    "hi": [
+      65.5,
+      -57.0,
+      16.0
+    ],
+    "stepDiameters": [
+      4.5,
+      9.5
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETPCG0203535": {
+    "number": "PCG 020 353 5",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 3.5,
+      "outside": 7.5,
+      "wall": 2.0,
+      "sample": 32,
+      "usage": "Vacuum"
+    },
+    "rows": [
+      "P124-48",
+      "P127-23"
+    ],
+    "name": "Vacuum section 3.5 ID x 7.5 OD",
+    "color": "#485059",
+    "volume": 1105.8406140636073,
+    "lo": [
+      71.5,
+      -64.5,
+      -16.0
+    ],
+    "hi": [
+      79.0,
+      -57.0,
+      16.0
+    ],
+    "stepDiameters": [
+      3.5,
+      7.5
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET99918130840": {
+    "number": "999 181 308 40",
+    "group": "HoseStock",
+    "dimensions": {
+      "bore": 3.15,
+      "outside": 5,
+      "wall": 0.925,
+      "sample": 32,
+      "usage": "Vent tube trial"
+    },
+    "rows": [
+      "P150-12"
+    ],
+    "name": "Vent tube trial section 3.15 ID x 5 OD",
+    "color": "#c79f72",
+    "volume": 378.93890587600094,
+    "lo": [
+      85.0,
+      -62.0,
+      -16.0
+    ],
+    "hi": [
+      90.0,
+      -57.0,
+      16.0
+    ],
+    "stepDiameters": [
+      3.15,
+      5.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  }
+}

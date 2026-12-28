@@ -1,0 +1,370 @@
+{
+  "PET039107351C": {
+    "number": "039 107 351 C",
+    "group": "CompressionRings",
+    "dimensions": {
+      "outside": 94,
+      "height": 1.5,
+      "form": "005 IW",
+      "gap": 0.4,
+      "wall": 3.26,
+      "location": "Top",
+      "sectionEstimated": true,
+      "oversizeTrial": false,
+      "taperMinutes": 30
+    },
+    "rows": [
+      "P139-59",
+      "P140-14"
+    ],
+    "name": "Top ring 94 x 1.5 005 IW",
+    "color": "#67727a",
+    "volume": 1320.5911848262886,
+    "lo": [
+      1.1686097468332243e-15,
+      -94.00000019999999,
+      -0.7500001000000001
+    ],
+    "hi": [
+      93.99957466615874,
+      -1.1686097468332243e-15,
+      0.7500001000000001
+    ],
+    "measuredGap": 0.4,
+    "exchange": [
+      1.0710755304899067e-07,
+      3.4574988731882656e-08
+    ]
+  },
+  "PET039107361A": {
+    "number": "039 107 361 A",
+    "group": "CompressionRings",
+    "dimensions": {
+      "outside": 94,
+      "height": 1.75,
+      "form": "005 IW",
+      "gap": 0.4,
+      "wall": 3.26,
+      "location": "Second",
+      "sectionEstimated": true,
+      "oversizeTrial": false,
+      "taperMinutes": 30
+    },
+    "rows": [
+      "P139-61",
+      "P140-16"
+    ],
+    "name": "Second ring 94 x 1.75 005 IW",
+    "color": "#67727a",
+    "volume": 1551.5503172472713,
+    "lo": [
+      99.99957466615874,
+      -94.00000019999999,
+      -0.8750001000000002
+    ],
+    "hi": [
+      193.99914933231744,
+      -1.1686097468332243e-15,
+      0.8750001000000002
+    ],
+    "measuredGap": 0.4,
+    "exchange": [
+      3.4977551877091173e-07,
+      3.863024594963396e-08
+    ]
+  },
+  "PET021107351F": {
+    "number": "021 107 351 F",
+    "group": "CompressionRings",
+    "dimensions": {
+      "outside": 93,
+      "height": 2,
+      "form": "005 IF",
+      "gap": 0.4,
+      "wall": 3.26,
+      "location": "Top",
+      "sectionEstimated": true,
+      "oversizeTrial": false,
+      "taperMinutes": 30
+    },
+    "rows": [
+      "P139-38",
+      "P140-34"
+    ],
+    "name": "Top ring 93 x 2 005 IF",
+    "color": "#67727a",
+    "volume": 1789.255053747544,
+    "lo": [
+      199.99914933231747,
+      -93.00000019999999,
+      -1.0000001000000038
+    ],
+    "hi": [
+      292.9987194228014,
+      -1.1686097468332243e-15,
+      1.0000001000000072
+    ],
+    "measuredGap": 0.4,
+    "exchange": [
+      1.1636984709184617e-08,
+      3.0502180069007315e-10
+    ]
+  },
+  "PET021107361A": {
+    "number": "021 107 361 A",
+    "group": "CompressionRings",
+    "dimensions": {
+      "outside": 93,
+      "height": 2,
+      "form": "026",
+      "gap": 0.4,
+      "wall": 3.26,
+      "location": "Second",
+      "sectionEstimated": true,
+      "oversizeTrial": false,
+      "taperMinutes": 30
+    },
+    "rows": [
+      "P139-40",
+      "P140-36"
+    ],
+    "name": "Second ring 93 x 2 026",
+    "color": "#67727a",
+    "volume": 1760.4801148889255,
+    "lo": [
+      1.1686097468332243e-15,
+      -193.0000004,
+      -1.0000001
+    ],
+    "hi": [
+      92.99957009048393,
+      -100.00000020000002,
+      1.0000001
+    ],
+    "measuredGap": 0.4,
+    "exchange": [
+      1.937869456014596e-07,
+      5.133947479267213e-10
+    ]
+  },
+  "PET021107359B": {
+    "number": "021 107 359 B",
+    "group": "CompressionRings",
+    "dimensions": {
+      "outside": 91,
+      "height": 2,
+      "form": "005 IF",
+      "gap": 0.4,
+      "wall": 3.26,
+      "location": "Top",
+      "sectionEstimated": true,
+      "oversizeTrial": true,
+      "taperMinutes": 30
+    },
+    "rows": [
+      "P140-54"
+    ],
+    "name": "Top ring 91 x 2 005 IF",
+    "color": "#67727a",
+    "volume": 1749.3486819893524,
+    "lo": [
+      98.99957009048393,
+      -191.0000004,
+      -1.0000001000000074
+    ],
+    "hi": [
+      189.9991307279211,
+      -100.00000020000002,
+      1.0000001000000072
+    ],
+    "measuredGap": 0.4,
+    "exchange": [
+      1.2040118235745467e-08,
+      3.151683853552902e-10
+    ]
+  },
+  "PET021107369": {
+    "number": "021 107 369",
+    "group": "CompressionRings",
+    "dimensions": {
+      "outside": 91,
+      "height": 2,
+      "form": "026",
+      "gap": 0.4,
+      "wall": 3.26,
+      "location": "Second",
+      "sectionEstimated": true,
+      "oversizeTrial": true,
+      "taperMinutes": 30
+    },
+    "rows": [
+      "P140-56"
+    ],
+    "name": "Second ring 91 x 2 026",
+    "color": "#67727a",
+    "volume": 1721.139509942659,
+    "lo": [
+      195.9991307279211,
+      -191.0000004,
+      -1.0000001
+    ],
+    "hi": [
+      286.9986913653583,
+      -100.00000020000002,
+      1.0000001
+    ],
+    "measuredGap": 0.4,
+    "exchange": [
+      1.8584250938147306e-07,
+      4.824197166613434e-10
+    ]
+  },
+  "PET021107355B": {
+    "number": "021 107 355 B",
+    "group": "CompressionRings",
+    "dimensions": {
+      "outside": 90.5,
+      "height": 2,
+      "form": "005 IF",
+      "gap": 0.4,
+      "wall": 3.26,
+      "location": "Top",
+      "sectionEstimated": true,
+      "oversizeTrial": true,
+      "taperMinutes": 30
+    },
+    "rows": [
+      "P140-44"
+    ],
+    "name": "Top ring 90.5 x 2 005 IF",
+    "color": "#67727a",
+    "volume": 1739.3720890455897,
+    "lo": [
+      292.9986913653583,
+      -190.5000004,
+      -1.0000001000000074
+    ],
+    "hi": [
+      383.4982495742494,
+      -100.00000020000002,
+      1.0000001000000072
+    ],
+    "measuredGap": 0.4,
+    "exchange": [
+      1.3022599887335673e-08,
+      3.2002900829866305e-10
+    ]
+  },
+  "PET021107365": {
+    "number": "021 107 365",
+    "group": "CompressionRings",
+    "dimensions": {
+      "outside": 90.5,
+      "height": 2,
+      "form": "026",
+      "gap": 0.4,
+      "wall": 3.26,
+      "location": "Second",
+      "sectionEstimated": true,
+      "oversizeTrial": true,
+      "taperMinutes": 30
+    },
+    "rows": [
+      "P140-46"
+    ],
+    "name": "Second ring 90.5 x 2 026",
+    "color": "#67727a",
+    "volume": 1711.3043587019183,
+    "lo": [
+      1.1686097468332243e-15,
+      -289.5000006,
+      -1.0000001
+    ],
+    "hi": [
+      90.49955820889109,
+      -199.0000004,
+      1.0000001
+    ],
+    "measuredGap": 0.4,
+    "exchange": [
+      1.838998286984861e-07,
+      4.762385425472781e-10
+    ]
+  },
+  "PET021107351B": {
+    "number": "021 107 351 B",
+    "group": "CompressionRings",
+    "dimensions": {
+      "outside": 90,
+      "height": 2,
+      "form": "005 IF",
+      "gap": 0.4,
+      "wall": 3.26,
+      "location": "Top",
+      "sectionEstimated": true,
+      "oversizeTrial": false,
+      "taperMinutes": 30
+    },
+    "rows": [
+      "P139-08",
+      "P139-27",
+      "P140-25"
+    ],
+    "name": "Top ring 90 x 2 005 IF",
+    "color": "#67727a",
+    "volume": 1729.3954960999654,
+    "lo": [
+      96.4995582088911,
+      -289.0000006,
+      -1.000000100000011
+    ],
+    "hi": [
+      186.49911396225184,
+      -199.0000004,
+      1.0000001000000143
+    ],
+    "measuredGap": 0.4,
+    "exchange": [
+      1.3495991879608482e-08,
+      3.1576549680350057e-10
+    ]
+  },
+  "PET021107361": {
+    "number": "021 107 361",
+    "group": "CompressionRings",
+    "dimensions": {
+      "outside": 90,
+      "height": 2,
+      "form": "026",
+      "gap": 0.4,
+      "wall": 3.26,
+      "location": "Second",
+      "sectionEstimated": true,
+      "oversizeTrial": false,
+      "taperMinutes": 30
+    },
+    "rows": [
+      "P139-10",
+      "P139-29",
+      "P140-27"
+    ],
+    "name": "Second ring 90 x 2 026",
+    "color": "#67727a",
+    "volume": 1701.469207459435,
+    "lo": [
+      192.49911396225184,
+      -289.0000006,
+      -1.0000001
+    ],
+    "hi": [
+      282.4986697156126,
+      -199.0000004,
+      1.0000001
+    ],
+    "measuredGap": 0.4,
+    "exchange": [
+      1.623611751710996e-07,
+      1.7906945524503333e-08
+    ]
+  }
+}

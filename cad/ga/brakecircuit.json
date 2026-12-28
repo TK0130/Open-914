@@ -1,0 +1,1080 @@
+{
+  "HPRegValve": [
+    "Three-port regulator body",
+    "P265-26",
+    "#a08b65",
+    [
+      -0.0,
+      -28.0,
+      -0.0
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegPlug": [
+    "End plug",
+    "P265-26",
+    "#bba371",
+    [
+      -0.0,
+      -52.0,
+      -0.0
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegMount": [
+    "Folded firewall bracket",
+    "P265-26",
+    "#bba371",
+    [
+      0.0,
+      0.0,
+      22.0
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegCase": [
+    "Spring housing",
+    "P265-26",
+    "#33383b",
+    [
+      0.0,
+      40.0,
+      0.0
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegScrew1": [
+    "Housing cap screw 1",
+    "P265-26",
+    "#a2a9aa",
+    [
+      -15.8,
+      65.0,
+      -15.8
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegScrew2": [
+    "Housing cap screw 2",
+    "P265-26",
+    "#a2a9aa",
+    [
+      -15.8,
+      65.0,
+      15.8
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegScrew3": [
+    "Housing cap screw 3",
+    "P265-26",
+    "#a2a9aa",
+    [
+      15.8,
+      65.0,
+      -15.8
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegScrew4": [
+    "Housing cap screw 4",
+    "P265-26",
+    "#a2a9aa",
+    [
+      15.8,
+      65.0,
+      15.8
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegAdjust": [
+    "Recessed adjuster",
+    "P265-26",
+    "#666b6c",
+    [
+      0.0,
+      89.0,
+      0.0
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegLock": [
+    "Adjuster locknut",
+    "P265-26",
+    "#bba371",
+    [
+      0.0,
+      66.0,
+      0.0
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegWasher1": [
+    "A8 split lock ring 1",
+    "P265-35",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      40.0
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegNut1": [
+    "M8 firewall nut 1",
+    "P265-45",
+    "#bba371",
+    [
+      0.0,
+      0.0,
+      57.0
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegWasher2": [
+    "A8 split lock ring 2",
+    "P265-35",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      40.0
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPRegNut2": [
+    "M8 firewall nut 2",
+    "P265-45",
+    "#bba371",
+    [
+      0.0,
+      0.0,
+      57.0
+    ],
+    "Brake pressure regulator"
+  ],
+  "HPMaster": [
+    "17.46 mm master casting at outlets",
+    "P261-57",
+    "#53595b",
+    [
+      -39.0,
+      -0.0,
+      -0.0
+    ],
+    "Front distribution"
+  ],
+  "HPBanjo": [
+    "Cross-drilled distribution bolt",
+    "P264-05",
+    "#a2a9aa",
+    [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "Front distribution"
+  ],
+  "HPSeal10": [
+    "10 mm inner sealing ring",
+    "P264-12",
+    "#a56947",
+    [
+      10.0,
+      0.0,
+      0.0
+    ],
+    "Front distribution"
+  ],
+  "HPSeal12": [
+    "12 mm outer sealing ring",
+    "P264-21",
+    "#a56947",
+    [
+      37.0,
+      0.0,
+      0.0
+    ],
+    "Front distribution"
+  ],
+  "HPEye": [
+    "Radial distribution eye",
+    "P264-04",
+    "#bba371",
+    [
+      24.0,
+      0.0,
+      18.0
+    ],
+    "Front distribution"
+  ],
+  "HPElbow": [
+    "Right-angle tunnel connector",
+    "P265-03",
+    "#c49a5d",
+    [
+      -0.0,
+      -38.0,
+      -0.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPUnion": [
+    "24 mm in-line connector",
+    "P265-10",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      32.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPSupplyA": [
+    "Rear circuit from master - union A",
+    "P264-62",
+    "#bba371",
+    [
+      32.0,
+      0.0,
+      -43.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPSupplyB": [
+    "Rear circuit from master - union B",
+    "P264-62",
+    "#bba371",
+    [
+      32.0,
+      0.0,
+      -43.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPSupply": [
+    "Rear circuit from master",
+    "P264-62",
+    "#849785",
+    [
+      -0.0,
+      -0.0,
+      -43.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPTunnelA": [
+    "Centre tunnel pipe - union A",
+    "P265-07",
+    "#bba371",
+    [
+      38.0,
+      32.0,
+      0.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPTunnelB": [
+    "Centre tunnel pipe - union B",
+    "P265-07",
+    "#bba371",
+    [
+      38.0,
+      -32.0,
+      0.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPTunnel": [
+    "Centre tunnel pipe",
+    "P265-07",
+    "#849785",
+    [
+      38.0,
+      0.0,
+      0.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPInletA": [
+    "Late regulator inlet - union A",
+    "P265-17",
+    "#bba371",
+    [
+      0.0,
+      0.0,
+      -72.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPInletB": [
+    "Late regulator inlet - union B",
+    "P265-17",
+    "#bba371",
+    [
+      0.0,
+      32.0,
+      -40.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPInlet": [
+    "Late regulator inlet",
+    "P265-17",
+    "#849785",
+    [
+      -0.0,
+      -0.0,
+      -40.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPGrommet1": [
+    "Split bulkhead sleeve 1",
+    "P265-20",
+    "#25282c",
+    [
+      30.0,
+      0.0,
+      0.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPBand1": [
+    "Sleeve clamp 1",
+    "P265-21",
+    "#a2a9aa",
+    [
+      -30.0,
+      -0.0,
+      -0.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPGrommet2": [
+    "Split bulkhead sleeve 2",
+    "P265-20",
+    "#25282c",
+    [
+      30.0,
+      0.0,
+      0.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPBand2": [
+    "Sleeve clamp 2",
+    "P265-21",
+    "#a2a9aa",
+    [
+      -30.0,
+      -0.0,
+      -0.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPLeftA": [
+    "Left front supply - union A",
+    "P264-26",
+    "#bba371",
+    [
+      68.0,
+      0.0,
+      0.0
+    ],
+    "Front distribution"
+  ],
+  "HPLeftB": [
+    "Left front supply - union B",
+    "P264-26",
+    "#bba371",
+    [
+      36.0,
+      0.0,
+      32.0
+    ],
+    "Front distribution"
+  ],
+  "HPLeft": [
+    "Left front supply",
+    "P264-26",
+    "#849785",
+    [
+      36.0,
+      0.0,
+      0.0
+    ],
+    "Front distribution"
+  ],
+  "HPRightA": [
+    "Right front supply - union A",
+    "P264-27",
+    "#bba371",
+    [
+      0.0,
+      0.0,
+      77.0
+    ],
+    "Front distribution"
+  ],
+  "HPRightB": [
+    "Right front supply - union B",
+    "P264-27",
+    "#bba371",
+    [
+      0.0,
+      0.0,
+      77.0
+    ],
+    "Front distribution"
+  ],
+  "HPRight": [
+    "Right front supply",
+    "P264-27",
+    "#849785",
+    [
+      0.0,
+      0.0,
+      45.0
+    ],
+    "Front distribution"
+  ],
+  "HPLateLA": [
+    "Left rear supply - union A",
+    "P265-60",
+    "#bba371",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Rear distribution"
+  ],
+  "HPLateLB": [
+    "Left rear supply - union B",
+    "P265-60",
+    "#bba371",
+    [
+      0.0,
+      0.0,
+      75.0
+    ],
+    "Rear distribution"
+  ],
+  "HPLateL": [
+    "Left rear supply",
+    "P265-60",
+    "#849785",
+    [
+      0.0,
+      0.0,
+      43.0
+    ],
+    "Rear distribution"
+  ],
+  "HPLateRA": [
+    "Right rear supply - union A",
+    "P266-03",
+    "#bba371",
+    [
+      -75.0,
+      0.0,
+      0.0
+    ],
+    "Rear distribution"
+  ],
+  "HPLateRB": [
+    "Right rear supply - union B",
+    "P266-03",
+    "#bba371",
+    [
+      -43.0,
+      0.0,
+      32.0
+    ],
+    "Rear distribution"
+  ],
+  "HPLateR": [
+    "Right rear supply",
+    "P266-03",
+    "#849785",
+    [
+      -43.0,
+      -0.0,
+      -0.0
+    ],
+    "Rear distribution"
+  ],
+  "HPGuard1": [
+    "Protective tube 1",
+    "P264-61",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Front distribution"
+  ],
+  "HPGuard2": [
+    "Protective tube 2",
+    "P264-61",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Front distribution"
+  ],
+  "HPGuard3": [
+    "Protective tube 3",
+    "P264-61",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Front distribution"
+  ],
+  "HPGuard4": [
+    "Protective tube 4",
+    "P264-61",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Front distribution"
+  ],
+  "HPGuard5": [
+    "Protective tube 5",
+    "P264-61",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Front distribution"
+  ],
+  "HPGuard6": [
+    "Protective tube 6",
+    "P264-61",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPGuard7": [
+    "Protective tube 7",
+    "P264-61",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPGuard8": [
+    "Protective tube 8",
+    "P264-61",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPGuard9": [
+    "Protective tube 9",
+    "P264-61",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPGuard10": [
+    "Protective tube 10",
+    "P264-61",
+    "#25282c",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Brake tunnel line"
+  ],
+  "HPPipeClip1": [
+    "Late pipe clip 1",
+    "P266-06",
+    "#444b50",
+    [
+      0.0,
+      32.0,
+      0.0
+    ],
+    "Rear distribution"
+  ],
+  "HPPipeClip2": [
+    "Late pipe clip 2",
+    "P266-06",
+    "#444b50",
+    [
+      0.0,
+      32.0,
+      0.0
+    ],
+    "Rear distribution"
+  ],
+  "HPFLFlex": [
+    "Front L - rubber hose",
+    "P264-32",
+    "#25282c",
+    [
+      33.0,
+      0.0,
+      0.0
+    ],
+    "Front L brake hose"
+  ],
+  "HPFLEndA": [
+    "Front L - socket A",
+    "P264-32",
+    "#bba371",
+    [
+      33.0,
+      0.0,
+      35.0
+    ],
+    "Front L brake hose"
+  ],
+  "HPFLCrimpA": [
+    "Front L - swaged ferrule A",
+    "P264-32",
+    "#a2a9aa",
+    [
+      33.0,
+      0.0,
+      18.0
+    ],
+    "Front L brake hose"
+  ],
+  "HPFLClipA": [
+    "Front L - retaining spring A",
+    "P264-40",
+    "#c8b77b",
+    [
+      69.0,
+      0.0,
+      20.0
+    ],
+    "Front L brake hose"
+  ],
+  "HPFLEndB": [
+    "Front L - socket B",
+    "P264-32",
+    "#bba371",
+    [
+      33.0,
+      35.0,
+      0.0
+    ],
+    "Front L brake hose"
+  ],
+  "HPFLCrimpB": [
+    "Front L - swaged ferrule B",
+    "P264-32",
+    "#a2a9aa",
+    [
+      33.0,
+      18.0,
+      0.0
+    ],
+    "Front L brake hose"
+  ],
+  "HPFLClipB": [
+    "Front L - retaining spring B",
+    "P264-40",
+    "#c8b77b",
+    [
+      69.0,
+      20.0,
+      0.0
+    ],
+    "Front L brake hose"
+  ],
+  "HPFLArchA": [
+    "Front L caliper line - union A",
+    "P264-51",
+    "#bba371",
+    [
+      51.0,
+      72.0,
+      0.0
+    ],
+    "Front L brake hose"
+  ],
+  "HPFLArchB": [
+    "Front L caliper line - union B",
+    "P264-51",
+    "#bba371",
+    [
+      51.0,
+      40.0,
+      32.0
+    ],
+    "Front L brake hose"
+  ],
+  "HPFLArch": [
+    "Front L caliper line",
+    "P264-51",
+    "#849785",
+    [
+      51.0,
+      40.0,
+      0.0
+    ],
+    "Front L brake hose"
+  ],
+  "HPRLFlex": [
+    "Rear L - rubber hose",
+    "P266-11",
+    "#25282c",
+    [
+      33.0,
+      0.0,
+      0.0
+    ],
+    "Rear L brake hose"
+  ],
+  "HPRLEndA": [
+    "Rear L - socket A",
+    "P266-11",
+    "#bba371",
+    [
+      33.0,
+      0.0,
+      35.0
+    ],
+    "Rear L brake hose"
+  ],
+  "HPRLCrimpA": [
+    "Rear L - swaged ferrule A",
+    "P266-11",
+    "#a2a9aa",
+    [
+      33.0,
+      0.0,
+      18.0
+    ],
+    "Rear L brake hose"
+  ],
+  "HPRLClipA": [
+    "Rear L - retaining spring A",
+    "P264-40",
+    "#c8b77b",
+    [
+      69.0,
+      0.0,
+      20.0
+    ],
+    "Rear L brake hose"
+  ],
+  "HPRLEndB": [
+    "Rear L - socket B",
+    "P266-11",
+    "#bba371",
+    [
+      33.0,
+      35.0,
+      0.0
+    ],
+    "Rear L brake hose"
+  ],
+  "HPRLCrimpB": [
+    "Rear L - swaged ferrule B",
+    "P266-11",
+    "#a2a9aa",
+    [
+      33.0,
+      18.0,
+      0.0
+    ],
+    "Rear L brake hose"
+  ],
+  "HPRLClipB": [
+    "Rear L - retaining spring B",
+    "P264-40",
+    "#c8b77b",
+    [
+      69.0,
+      20.0,
+      0.0
+    ],
+    "Rear L brake hose"
+  ],
+  "HPRLArchA": [
+    "Rear L caliper line - union A",
+    "P266-12",
+    "#bba371",
+    [
+      51.0,
+      72.0,
+      0.0
+    ],
+    "Rear L brake hose"
+  ],
+  "HPRLArchB": [
+    "Rear L caliper line - union B",
+    "P266-12",
+    "#bba371",
+    [
+      51.0,
+      33.43312498248679,
+      31.31894239121687
+    ],
+    "Rear L brake hose"
+  ],
+  "HPRLArch": [
+    "Rear L caliper line",
+    "P266-12",
+    "#849785",
+    [
+      51.0,
+      40.0,
+      0.0
+    ],
+    "Rear L brake hose"
+  ],
+  "HPFRFlex": [
+    "Front R - rubber hose",
+    "P264-32",
+    "#25282c",
+    [
+      -33.0,
+      0.0,
+      0.0
+    ],
+    "Front R brake hose"
+  ],
+  "HPFREndA": [
+    "Front R - socket A",
+    "P264-32",
+    "#bba371",
+    [
+      -33.0,
+      0.0,
+      35.0
+    ],
+    "Front R brake hose"
+  ],
+  "HPFRCrimpA": [
+    "Front R - swaged ferrule A",
+    "P264-32",
+    "#a2a9aa",
+    [
+      -33.0,
+      0.0,
+      18.0
+    ],
+    "Front R brake hose"
+  ],
+  "HPFRClipA": [
+    "Front R - retaining spring A",
+    "P264-40",
+    "#c8b77b",
+    [
+      3.0,
+      0.0,
+      20.0
+    ],
+    "Front R brake hose"
+  ],
+  "HPFREndB": [
+    "Front R - socket B",
+    "P264-32",
+    "#bba371",
+    [
+      -33.0,
+      35.0,
+      0.0
+    ],
+    "Front R brake hose"
+  ],
+  "HPFRCrimpB": [
+    "Front R - swaged ferrule B",
+    "P264-32",
+    "#a2a9aa",
+    [
+      -33.0,
+      18.0,
+      0.0
+    ],
+    "Front R brake hose"
+  ],
+  "HPFRClipB": [
+    "Front R - retaining spring B",
+    "P264-40",
+    "#c8b77b",
+    [
+      3.0,
+      20.0,
+      0.0
+    ],
+    "Front R brake hose"
+  ],
+  "HPFRArchA": [
+    "Front R caliper line - union A",
+    "P264-57",
+    "#bba371",
+    [
+      -51.0,
+      72.0,
+      0.0
+    ],
+    "Front R brake hose"
+  ],
+  "HPFRArchB": [
+    "Front R caliper line - union B",
+    "P264-57",
+    "#bba371",
+    [
+      -51.0,
+      40.0,
+      32.0
+    ],
+    "Front R brake hose"
+  ],
+  "HPFRArch": [
+    "Front R caliper line",
+    "P264-57",
+    "#849785",
+    [
+      -51.0,
+      40.0,
+      0.0
+    ],
+    "Front R brake hose"
+  ],
+  "HPRRFlex": [
+    "Rear R - rubber hose",
+    "P266-11",
+    "#25282c",
+    [
+      -33.0,
+      0.0,
+      0.0
+    ],
+    "Rear R brake hose"
+  ],
+  "HPRREndA": [
+    "Rear R - socket A",
+    "P266-11",
+    "#bba371",
+    [
+      -33.0,
+      0.0,
+      35.0
+    ],
+    "Rear R brake hose"
+  ],
+  "HPRRCrimpA": [
+    "Rear R - swaged ferrule A",
+    "P266-11",
+    "#a2a9aa",
+    [
+      -33.0,
+      0.0,
+      18.0
+    ],
+    "Rear R brake hose"
+  ],
+  "HPRRClipA": [
+    "Rear R - retaining spring A",
+    "P264-40",
+    "#c8b77b",
+    [
+      3.0,
+      0.0,
+      20.0
+    ],
+    "Rear R brake hose"
+  ],
+  "HPRREndB": [
+    "Rear R - socket B",
+    "P266-11",
+    "#bba371",
+    [
+      -33.0,
+      35.0,
+      0.0
+    ],
+    "Rear R brake hose"
+  ],
+  "HPRRCrimpB": [
+    "Rear R - swaged ferrule B",
+    "P266-11",
+    "#a2a9aa",
+    [
+      -33.0,
+      18.0,
+      0.0
+    ],
+    "Rear R brake hose"
+  ],
+  "HPRRClipB": [
+    "Rear R - retaining spring B",
+    "P264-40",
+    "#c8b77b",
+    [
+      3.0,
+      20.0,
+      0.0
+    ],
+    "Rear R brake hose"
+  ],
+  "HPRRArchA": [
+    "Rear R caliper line - union A",
+    "P266-13",
+    "#bba371",
+    [
+      -51.0,
+      72.0,
+      0.0
+    ],
+    "Rear R brake hose"
+  ],
+  "HPRRArchB": [
+    "Rear R caliper line - union B",
+    "P266-13",
+    "#bba371",
+    [
+      -51.0,
+      33.43312498248679,
+      31.31894239121687
+    ],
+    "Rear R brake hose"
+  ],
+  "HPRRArch": [
+    "Rear R caliper line",
+    "P266-13",
+    "#849785",
+    [
+      -51.0,
+      40.0,
+      0.0
+    ],
+    "Rear R brake hose"
+  ]
+}

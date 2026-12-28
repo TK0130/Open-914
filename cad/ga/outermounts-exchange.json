@@ -1,0 +1,30 @@
+{
+  "OuterMounts-OCPadL": {
+    "faces": 197,
+    "edges": [
+      537,
+      537
+    ],
+    "boundary_mm": 2.5371136320111996e-06,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.04057801573071629,
+    "centroid_delta_mm": 1.06279180815239e-07,
+    "original_centroid_delta_mm": 3.404913158925754e-05,
+    "volume_mm3": 66615.75702962029,
+    "adaptive_delta_mm3": 0.001064426833181642
+  },
+  "OuterMounts-OCPadR": {
+    "faces": 197,
+    "edges": [
+      537,
+      537
+    ],
+    "boundary_mm": 2.5371440232052127e-06,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.04077923629665747,
+    "centroid_delta_mm": 8.730059585151596e-08,
+    "original_centroid_delta_mm": 3.4205291531231375e-05,
+    "volume_mm3": 66626.26280668512,
+    "adaptive_delta_mm3": 0.001090842197299935
+  }
+}

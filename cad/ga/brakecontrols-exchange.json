@@ -1,0 +1,106 @@
+{
+  "BrakeControls-BCInsideL": {
+    "faces": 356,
+    "edges": [
+      953,
+      953
+    ],
+    "boundary_mm": 4.927189063356752e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.10689463050221093,
+    "centroid_delta_mm": 1.2950122232460894e-08,
+    "volume_mm3": 155787.38172670006,
+    "adaptive_delta_mm3": 0.00010252429638057947
+  },
+  "BrakeControls-BCInsideR": {
+    "faces": 356,
+    "edges": [
+      953,
+      953
+    ],
+    "boundary_mm": 6.643602393057142e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.1526784049347043,
+    "centroid_delta_mm": 1.2454854694804609e-08,
+    "volume_mm3": 155787.3817266997,
+    "adaptive_delta_mm3": 9.843579027801752e-05
+  },
+  "BrakeControls-BCSpringInL": {
+    "faces": 3,
+    "edges": [
+      3,
+      3
+    ],
+    "boundary_mm": 1.7575985111761838e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.0462834982026834e-08,
+    "centroid_delta_mm": 3.1501669344761016e-10,
+    "volume_mm3": 449.5557187992216,
+    "adaptive_delta_mm3": 2.0402296740940074e-08
+  },
+  "BrakeControls-BCSpringInR": {
+    "faces": 3,
+    "edges": [
+      3,
+      3
+    ],
+    "boundary_mm": 8.284526095198614e-12,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.2164491636212915e-10,
+    "centroid_delta_mm": 4.1194814302783556e-12,
+    "volume_mm3": 449.5557187991045,
+    "adaptive_delta_mm3": 1.2431655704858713e-10
+  },
+  "BrakeControls-BCSpringLeverL": {
+    "faces": 5,
+    "edges": [
+      7,
+      7
+    ],
+    "boundary_mm": 3.0650005184695797e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 7.461962923116516e-07,
+    "centroid_delta_mm": 1.7812879374529796e-10,
+    "volume_mm3": 1724.955287478205,
+    "adaptive_delta_mm3": 3.556237970769871e-08
+  },
+  "BrakeControls-BCSpringLeverR": {
+    "faces": 5,
+    "edges": [
+      7,
+      7
+    ],
+    "boundary_mm": 9.147552678877285e-12,
+    "face_probes": 0,
+    "volume_delta_mm3": 7.096573426679242e-07,
+    "centroid_delta_mm": 4.992603138169754e-12,
+    "volume_mm3": 1724.955287478247,
+    "adaptive_delta_mm3": 4.806679498869926e-10
+  },
+  "BrakeControls-BCSpringOutL": {
+    "faces": 3,
+    "edges": [
+      3,
+      3
+    ],
+    "boundary_mm": 1.737134880386293e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 2.08528945222497e-08,
+    "centroid_delta_mm": 3.1264795151536145e-10,
+    "volume_mm3": 449.55571879897207,
+    "adaptive_delta_mm3": 2.0767004116351018e-08
+  },
+  "BrakeControls-BCSpringOutR": {
+    "faces": 3,
+    "edges": [
+      3,
+      3
+    ],
+    "boundary_mm": 4.701967900119452e-12,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.0254552762489766e-10,
+    "centroid_delta_mm": 3.394580273390099e-12,
+    "volume_mm3": 449.5557187991186,
+    "adaptive_delta_mm3": 1.0459189070388675e-10
+  }
+}

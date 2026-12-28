@@ -1,0 +1,192 @@
+{
+  "PET99905902700": {
+    "trials": {
+      "PET91533226300": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992
+      },
+      "PET91533226500": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 2.65
+      },
+      "PET91533226501": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 2.75
+      },
+      "PET91533226502": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 2.85
+      },
+      "PET91533226503": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 2.95
+      },
+      "PET91533226504": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.05
+      },
+      "PET91533226505": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.15
+      },
+      "PET91533226506": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.25
+      },
+      "PET91533226507": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.35
+      },
+      "PET91533226508": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.45
+      },
+      "PET91533226509": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.55
+      },
+      "PET91533226510": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.65
+      },
+      "PET91533226511": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.75
+      },
+      "PET91533226512": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.85
+      },
+      "PET91533226513": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.95
+      }
+    },
+    "reversedCageOverlap": 473.39981,
+    "cageSetback": 0.5
+  },
+  "PET99905902702": {
+    "trials": {
+      "PET91533226300": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992
+      },
+      "PET91533226500": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 2.65
+      },
+      "PET91533226501": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 2.75
+      },
+      "PET91533226502": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 2.85
+      },
+      "PET91533226503": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 2.95
+      },
+      "PET91533226504": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.05
+      },
+      "PET91533226505": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.15
+      },
+      "PET91533226506": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.25
+      },
+      "PET91533226507": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.35
+      },
+      "PET91533226508": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.45
+      },
+      "PET91533226509": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.55
+      },
+      "PET91533226510": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.65
+      },
+      "PET91533226511": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.75
+      },
+      "PET91533226512": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.85
+      },
+      "PET91533226513": {
+        "journalGap": 0.5,
+        "contact": 892.08539,
+        "ringFace": 976.24992,
+        "bothOrders": 3.95
+      }
+    },
+    "reversedCageOverlap": 473.39981,
+    "cageSetback": 0.5
+  }
+}

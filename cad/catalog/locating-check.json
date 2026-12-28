@@ -1,0 +1,57 @@
+{
+  "plate": {
+    "thickness": 37.3,
+    "landOverhang": 12.7,
+    "axialDiameters": [
+      8.8,
+      16.0,
+      54.0,
+      60.0,
+      76.0,
+      80.0,
+      138.0
+    ]
+  },
+  "bearing": {
+    "Main1": {
+      "original": [
+        4.8
+      ],
+      "kit": [
+        4.0
+      ]
+    },
+    "Main2": {
+      "original": [
+        4.8
+      ],
+      "kit": [
+        4.0
+      ]
+    },
+    "Main2B": {
+      "original": [
+        4.8
+      ],
+      "kit": [
+        4.0
+      ]
+    },
+    "Main3": {
+      "original": [
+        4.8
+      ],
+      "kit": [
+        4.0
+      ]
+    },
+    "Main4": {
+      "original": [
+        4.8
+      ],
+      "kit": [
+        4.0
+      ]
+    }
+  }
+}

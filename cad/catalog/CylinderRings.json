@@ -1,0 +1,139 @@
+{
+  "PET021101341A": {
+    "number": "021 101 341 A",
+    "group": "CylinderRings",
+    "dimensions": {
+      "bore": 100,
+      "outside": 109,
+      "height": 0.14,
+      "catalog": [
+        100,
+        109
+      ],
+      "location": "base"
+    },
+    "rows": [
+      "P089-05",
+      "P137-18"
+    ],
+    "name": "Cylinder base seal 100 x 109 x 0.14",
+    "color": "#aab2b7",
+    "volume": 206.8267523490831,
+    "lo": [
+      0.0,
+      -109.0,
+      -0.07000000000000006
+    ],
+    "hi": [
+      109.0,
+      0.0,
+      0.07000000000000006
+    ],
+    "exchange": [
+      2.2737367544323206e-13,
+      5.024302767603717e-14
+    ]
+  },
+  "PET021101343A": {
+    "number": "021 101 343 A",
+    "group": "CylinderRings",
+    "dimensions": {
+      "bore": 93.4,
+      "outside": 104.6,
+      "height": 0.7,
+      "catalog": [
+        93,
+        104
+      ],
+      "location": "head"
+    },
+    "rows": [
+      "P089-13"
+    ],
+    "name": "Cylinder head seal 93.4 x 104.6 x 0.7",
+    "color": "#aab2b7",
+    "volume": 1219.1892770051245,
+    "lo": [
+      115.00000000000001,
+      -104.6,
+      -0.3500000000000001
+    ],
+    "hi": [
+      219.60000000000002,
+      0.0,
+      0.35
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET039101343B": {
+    "number": "039 101 343 B",
+    "group": "CylinderRings",
+    "dimensions": {
+      "bore": 94.4,
+      "outside": 104.6,
+      "height": 0.7,
+      "catalog": [
+        94,
+        105
+      ],
+      "location": "head"
+    },
+    "rows": [
+      "P089-29"
+    ],
+    "name": "Cylinder head seal 94.4 x 104.6 x 0.7",
+    "color": "#aab2b7",
+    "volume": 1115.9408344448989,
+    "lo": [
+      0.0,
+      -219.60000000000002,
+      -0.3500000000000001
+    ],
+    "hi": [
+      104.6,
+      -115.00000000000001,
+      0.35
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET021101343": {
+    "number": "021 101 343",
+    "group": "CylinderRings",
+    "dimensions": {
+      "bore": 90.4,
+      "outside": 99.6,
+      "height": 0.7,
+      "catalog": [
+        90,
+        99
+      ],
+      "location": "head"
+    },
+    "rows": [
+      "P137-24"
+    ],
+    "name": "Cylinder head seal 90.4 x 99.6 x 0.7",
+    "color": "#aab2b7",
+    "volume": 961.0131927331158,
+    "lo": [
+      110.59999999999998,
+      -214.60000000000002,
+      -0.3500000000000001
+    ],
+    "hi": [
+      210.2,
+      -115.00000000000001,
+      0.35
+    ],
+    "exchange": [
+      9.094947017729282e-13,
+      2.842192627001133e-14
+    ]
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "PET021107371": {
+    "number": "021 107 371",
+    "group": "OilControl",
+    "dimensions": {
+      "outside": 90,
+      "height": 5,
+      "form": "236",
+      "gap": 0.4,
+      "wall": 3.86,
+      "location": "Oil",
+      "sectionEstimated": true,
+      "oversizeTrial": false,
+      "slots": 24,
+      "springRadius": 1.14
+    },
+    "rows": [
+      "P139-13",
+      "P139-32",
+      "P140-30"
+    ],
+    "name": "Oil control 90 x 5 type 236",
+    "color": "#64727d",
+    "volume": 3736.034464970847,
+    "lo": [
+      -45.0,
+      -45.0,
+      0.0
+    ],
+    "hi": [
+      44.99955555336076,
+      45.0,
+      5.0
+    ],
+    "components": [
+      "Scraper",
+      "Spring"
+    ],
+    "bearingFaces": [
+      18906,
+      12246
+    ],
+    "audit": {
+      "sectionEstimated": true
+    },
+    "exchange": [
+      7.930793799459934e-10,
+      2.885108154507061e-11
+    ],
+    "stepCheck": {
+      "slots": 24,
+      "gap": 0.39999999999996666,
+      "coilOverlap": 0.0,
+      "coilGap": 1.4155343563970746e-15
+    }
+  },
+  "PET021107371B": {
+    "number": "021 107 371 B",
+    "group": "OilControl",
+    "dimensions": {
+      "outside": 93,
+      "height": 4,
+      "form": "712",
+      "gap": 0.4,
+      "wall": 3.86,
+      "location": "Oil",
+      "sectionEstimated": true,
+      "oversizeTrial": false,
+      "rail": 0.46,
+      "waves": 48,
+      "strip": 0.28
+    },
+    "rows": [
+      "P139-43",
+      "P140-39"
+    ],
+    "name": "Oil control 93 x 4 type 712",
+    "color": "#adb9c3",
+    "volume": 1229.7226678201955,
+    "lo": [
+      57.4999999,
+      -46.5000001,
+      -3.7539416020138106e-15
+    ],
+    "hi": [
+      150.5,
+      46.5000001,
+      4.0000000000000036
+    ],
+    "components": [
+      "LowerRail",
+      "Spacer",
+      "UpperRail"
+    ],
+    "bearingFaces": [
+      7716,
+      1924,
+      7716
+    ],
+    "audit": {
+      "sectionEstimated": true
+    },
+    "exchange": [
+      2.4289192879223265e-10,
+      5.9911872792248376e-12
+    ],
+    "stepCheck": {
+      "waves": 48,
+      "railContacts": [
+        -1.0000000999488279e-07,
+        -1.0000000960630473e-07
+      ]
+    }
+  },
+  "PET022107371A": {
+    "number": "022 107 371 A",
+    "group": "OilControl",
+    "dimensions": {
+      "outside": 94,
+      "height": 4,
+      "form": "231",
+      "gap": 0.4,
+      "wall": 3.86,
+      "location": "Oil",
+      "sectionEstimated": true,
+      "oversizeTrial": false,
+      "slots": 24,
+      "springRadius": 0.96
+    },
+    "rows": [
+      "P140-01",
+      "P140-18"
+    ],
+    "name": "Oil control 94 x 4 type 231",
+    "color": "#64727d",
+    "volume": 3082.08215977874,
+    "lo": [
+      161.0,
+      -47.0,
+      -7.105427357601002e-15
+    ],
+    "hi": [
+      254.99957446615875,
+      47.0,
+      4.000000000000007
+    ],
+    "components": [
+      "Scraper",
+      "Spring"
+    ],
+    "bearingFaces": [
+      21786,
+      12442
+    ],
+    "audit": {
+      "sectionEstimated": true
+    },
+    "exchange": [
+      1.0494659363757819e-08,
+      7.597526306543794e-11
+    ],
+    "stepCheck": {
+      "slots": 24,
+      "gap": 0.4000000000001775,
+      "coilOverlap": 0.0,
+      "coilGap": 0.0
+    }
+  },
+  "PET021107375": {
+    "number": "021 107 375",
+    "group": "OilControl",
+    "dimensions": {
+      "outside": 90.5,
+      "height": 5,
+      "form": "236",
+      "gap": 0.4,
+      "wall": 3.86,
+      "location": "Oil",
+      "sectionEstimated": true,
+      "oversizeTrial": true,
+      "slots": 24,
+      "springRadius": 1.14
+    },
+    "rows": [
+      "P140-49"
+    ],
+    "name": "Oil control 90.5 x 5 type 236",
+    "color": "#64727d",
+    "volume": 3758.4323347662494,
+    "lo": [
+      -45.25,
+      -149.25,
+      0.0
+    ],
+    "hi": [
+      45.24955800889109,
+      -58.75,
+      5.0
+    ],
+    "components": [
+      "Scraper",
+      "Spring"
+    ],
+    "bearingFaces": [
+      19046,
+      12246
+    ],
+    "audit": {
+      "sectionEstimated": true
+    },
+    "exchange": [
+      1.0317307896912098e-08,
+      7.537486845142216e-11
+    ],
+    "stepCheck": {
+      "slots": 24,
+      "gap": 0.3999999999998359,
+      "coilOverlap": 0.0,
+      "coilGap": 0.0
+    }
+  },
+  "PET021107379": {
+    "number": "021 107 379",
+    "group": "OilControl",
+    "dimensions": {
+      "outside": 91,
+      "height": 5,
+      "form": "236",
+      "gap": 0.4,
+      "wall": 3.86,
+      "location": "Oil",
+      "sectionEstimated": true,
+      "oversizeTrial": true,
+      "slots": 24,
+      "springRadius": 1.14
+    },
+    "rows": [
+      "P140-59"
+    ],
+    "name": "Oil control 91 x 5 type 236",
+    "color": "#64727d",
+    "volume": 3780.8302286019934,
+    "lo": [
+      58.5,
+      -149.5,
+      0.0
+    ],
+    "hi": [
+      149.4995604374372,
+      -58.5,
+      5.000000000000001
+    ],
+    "components": [
+      "Scraper",
+      "Spring"
+    ],
+    "bearingFaces": [
+      18834,
+      12344
+    ],
+    "audit": {
+      "sectionEstimated": true
+    },
+    "exchange": [
+      5.543370207305998e-09,
+      5.4274260746406026e-11
+    ],
+    "stepCheck": {
+      "slots": 24,
+      "gap": 0.40000000000009756,
+      "coilOverlap": 0.0,
+      "coilGap": 0.0
+    }
+  }
+}

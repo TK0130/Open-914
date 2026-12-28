@@ -1,0 +1,214 @@
+{
+  "RF": [
+    {
+      "key": "PET039107351C",
+      "width": 1.9,
+      "grooveRadius": 43.6,
+      "heights": [
+        1.5,
+        1.75
+      ],
+      "sidePlay": [
+        0.4,
+        0.15
+      ],
+      "upperReference": 0.12,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    },
+    {
+      "key": "PET039107361A",
+      "width": 2.15,
+      "grooveRadius": 43.6,
+      "heights": [
+        1.75,
+        2
+      ],
+      "sidePlay": [
+        0.4,
+        0.15
+      ],
+      "upperReference": 0.1,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    },
+    {
+      "key": "PET022107371A",
+      "width": 4.15,
+      "grooveRadius": 43.0,
+      "heights": [
+        4,
+        4
+      ],
+      "sidePlay": [
+        0.15,
+        0.15
+      ],
+      "upperReference": 0.1,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    }
+  ],
+  "LF": [
+    {
+      "key": "PET039107351C",
+      "width": 1.9,
+      "grooveRadius": 43.6,
+      "heights": [
+        1.5,
+        1.75
+      ],
+      "sidePlay": [
+        0.4,
+        0.15
+      ],
+      "upperReference": 0.12,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    },
+    {
+      "key": "PET039107361A",
+      "width": 2.15,
+      "grooveRadius": 43.6,
+      "heights": [
+        1.75,
+        2
+      ],
+      "sidePlay": [
+        0.4,
+        0.15
+      ],
+      "upperReference": 0.1,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    },
+    {
+      "key": "PET022107371A",
+      "width": 4.15,
+      "grooveRadius": 43.0,
+      "heights": [
+        4,
+        4
+      ],
+      "sidePlay": [
+        0.15,
+        0.15
+      ],
+      "upperReference": 0.1,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    }
+  ],
+  "RA": [
+    {
+      "key": "PET039107351C",
+      "width": 1.9,
+      "grooveRadius": 43.6,
+      "heights": [
+        1.5,
+        1.75
+      ],
+      "sidePlay": [
+        0.4,
+        0.15
+      ],
+      "upperReference": 0.12,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    },
+    {
+      "key": "PET039107361A",
+      "width": 2.15,
+      "grooveRadius": 43.6,
+      "heights": [
+        1.75,
+        2
+      ],
+      "sidePlay": [
+        0.4,
+        0.15
+      ],
+      "upperReference": 0.1,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    },
+    {
+      "key": "PET022107371A",
+      "width": 4.15,
+      "grooveRadius": 43.0,
+      "heights": [
+        4,
+        4
+      ],
+      "sidePlay": [
+        0.15,
+        0.15
+      ],
+      "upperReference": 0.1,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    }
+  ],
+  "LA": [
+    {
+      "key": "PET039107351C",
+      "width": 1.9,
+      "grooveRadius": 43.6,
+      "heights": [
+        1.5,
+        1.75
+      ],
+      "sidePlay": [
+        0.4,
+        0.15
+      ],
+      "upperReference": 0.12,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    },
+    {
+      "key": "PET039107361A",
+      "width": 2.15,
+      "grooveRadius": 43.6,
+      "heights": [
+        1.75,
+        2
+      ],
+      "sidePlay": [
+        0.4,
+        0.15
+      ],
+      "upperReference": 0.1,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    },
+    {
+      "key": "PET022107371A",
+      "width": 4.15,
+      "grooveRadius": 43.0,
+      "heights": [
+        4,
+        4
+      ],
+      "sidePlay": [
+        0.15,
+        0.15
+      ],
+      "upperReference": 0.1,
+      "pistonOverlap": 0,
+      "centerOffset": 0.0,
+      "nominalBackSpace": 0.14
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "start_x": 1691.0000001,
+  "flywheel_x": 1721.1,
+  "trials": {
+    "PET021105281": {
+      "GACrank": 39.12225331506596,
+      "GAMain1": 0,
+      "GAFlywheel": 0,
+      "GAOffsetCrank": 39.12225331506596
+    },
+    "PET021105283": {
+      "GACrank": 41.730403536040996,
+      "GAMain1": 0,
+      "GAFlywheel": 0,
+      "GAOffsetCrank": 41.730403536040996
+    },
+    "PET021105285": {
+      "GACrank": 44.33855375701614,
+      "GAMain1": 0,
+      "GAFlywheel": 0,
+      "GAOffsetCrank": 44.33855375701614
+    },
+    "PET021105287": {
+      "GACrank": 46.94670397799129,
+      "GAMain1": 0,
+      "GAFlywheel": 0,
+      "GAOffsetCrank": 46.94670397799129
+    },
+    "PET021105289": {
+      "GACrank": 49.55485419940533,
+      "GAMain1": 0,
+      "GAFlywheel": 0,
+      "GAOffsetCrank": 49.55485419940533
+    },
+    "PET021105291": {
+      "GACrank": 31.29780265214049,
+      "GAMain1": 0,
+      "GAFlywheel": 0,
+      "GAOffsetCrank": 31.29780265214049
+    }
+  }
+}

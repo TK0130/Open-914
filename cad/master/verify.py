@@ -654,6 +654,198 @@ for a,blob in zip(jig_rows,jig_meshes):
     assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
     assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
 
+# Separate mounted comparison. Do not mix the four prior smooth end caps
+# into the thread and locknut study.
+pivots=read(ga_folder/'axlepivots.json')
+assembly_keys=(set(arms)|set(mounts)|set(pivots))-{k for k in arms if k.startswith('TAEnd')}
+assert len(pivots)==14 and len(assembly_keys)==52
+assert features(ga_folder/'AxlePivots.FCStd')=={k:'Part::Feature' for k in pivots}
+assert {k for k,v in features(ga_folder/'PivotAssembly.FCStd').items() if v=='Part::Feature'}==assembly_keys
+assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/'AxlePivots.step').read_bytes())==[b'AxlePivots']+[(k+'  '+v[0]).encode() for k,v in pivots.items()]
+pair_report=read(ga_folder/'axlepivots-check.json')
+assert max(read(ga_folder/'axlepivots-fit.json').values())<.001
+assert pair_report['external_pairs']==644 and len(pair_report['common_mm3'])>=24
+assert max(pair_report['common_mm3'].values())<.001
+for side in 'RL':
+    for end,shoulder,prev,after in [('In',420,.5,5.5),('Out',736,-2,3)]:
+        joint=pair_report['stacks'][end+side]
+        assert joint['shoulder_abs_y']==shoulder and joint['stud_length_mm']==26
+        assert joint['old_projection_past_nut_mm']==prev and joint['projection_past_nut_mm']==after
+        assert max(joint['seat_gaps_mm'])<.001 and joint['flanks']>=64
+        lo,hi=joint['axial_clearance_mm']
+        assert .035<lo<=hi<.065
+lines=(root/'viewer/axlepivots.js').read_text(encoding='utf8').splitlines()
+pivot_rows,pivot_blobs=[json.loads(line.split('push(...')[1][:-2]) for line in lines]
+assert [r['key'] for r in pivot_rows]==list(pivots) and len(pivot_blobs)==14
+for a,blob in zip(pivot_rows,pivot_blobs):
+    assert a['number']==jig_pet[a['row']]['number'] and a['key'] in progress[a['row']]['note']
+    assert [a[k] for k in ('name','row','color','offset','group')]==pivots[a['key']]
+    assert not a['base'] and a['category']=='image reference CAD'
+    raw=zlib.decompress(base64.b64decode(blob,validate=True))
+    assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+    assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+
+# Rear suspension trial in the service car. Count installed occurrences
+# separately from the published alternatives in the browser catalog.
+rear_new={}
+brake_pet={r['id']:r for r in map(json.loads,(root/'bom/6.jsonl').read_text(encoding='utf8').splitlines())}
+corner_meta={}
+corner_counts={'RimTrial':2,'BrakeShields':18,'BrakeControls':70,'ParkingCables':36,'HandRelease':6}
+pet_index={**jig_pet,**brake_pet,**{r['id']:r for r in map(json.loads,(root/'bom/7.jsonl').read_text(encoding='utf8').splitlines())}}
+for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23),('RearCalipers',24),('BrakeHydraulics',41),('BrakeCircuit',98),*corner_counts.items()]:
+    stem=title.lower()
+    meta=read(ga_folder/(stem+'.json'))
+    assert len(meta)==total and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in meta}
+    assert re.findall(rb" = PRODUCT\(\s*'([^']*)'",(ga_folder/(title+'.step')).read_bytes())==[title.encode()]+[(k+'  '+v[0]).encode() for k,v in meta.items()]
+    assert max(read(ga_folder/(stem+'-fit.json')).values(),default=0)<.001
+    lines=(root/('viewer/'+stem+'.js')).read_text(encoding='utf8').splitlines()
+    info,blobs=[json.loads(line.split('push(...')[1][:-2]) for line in lines]
+    assert [a['key'] for a in info]==list(meta) and len(blobs)==total
+    for a,blob in zip(info,blobs):
+        assert a['number']==pet_index[a['row']]['number'] and a['key'] in progress[a['row']]['note']
+        assert [a[k] for k in ('name','row','color','offset','group')]==meta[a['key']]
+        assert not a['base'] and a['category']=='image reference CAD'
+        raw=zlib.decompress(base64.b64decode(blob,validate=True))
+        assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
+        assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
+    if title in corner_counts:
+        corner_meta.update(meta)
+        if title not in ('ParkingCables','HandRelease'):
+            exchange=read(ga_folder/(stem+'-exchange.json'))
+            assert set(exchange)=={title+'-'+k for k in meta if k.startswith(('BWCenter','BCInside','BCSpring','BSCarrier','BSPlate'))}
+            for row in exchange.values():
+                assert row['boundary_mm']<.001 and row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001
+    elif title=='BrakeCircuit':
+        circuit=meta
+        assert len({v[1] for v in meta.values()})==28 and meta['HPRegValve'][1]=='P265-26'
+        h=read(ga_folder/'brakecircuit-dimensions.json')
+        lengths=read(ga_folder/'brakecircuit-lengths.json')
+        assert h['bolt_overall']==34 and h['coupling_overall']==24
+        assert len(lengths)==11 and all(abs(h[k+'_sweep']-v)<.001 for k,v in lengths.items())
+        assert [h[k+'_hose_length'] for k in ('FL','FR','RL','RR')]==[340,340,270,270]
+        assert sum(' ' in k for k in h)==48 and all(v==0 for k,v in h.items() if ' ' in k)
+    elif title=='BrakeHydraulics':
+        hydraulics=meta
+        exchange=read(ga_folder/'brakehydraulics-exchange.json')
+        assert exchange.keys()==meta.keys()
+        for record in exchange.values():
+            assert record['volume_delta_mm3']<.1 and record['centroid_delta_mm']<.001
+        h=read(ga_folder/'brakehydraulics-dimensions.json')
+        assert len(h)==23 and [h[k] for k in ('L1','L2','pushrod_length','cap_height','seal_id','seal_section')]==[44,136,95.2,14,12.42,1.78]
+        assert meta['HMHousing'][1]=='P261-57' and meta['HMContact'][1]=='P261-63'
+        assert pet_index['P269-04']['number']==pet_index['P261-42']['number'] and 'P261-42' in progress['P269-04']['note']
+        fit=read(ga_folder/'brakehydraulics-fit.json')
+        for i in '12':
+            assert h['hose_length_'+i]==50 and h['top_insertion_'+i]==18 and h['bottom_insertion_'+i]==8.6
+            for a,b in [('HTInlet','HTTube'),('HFBand','HFNut'),('HFHose','HTTube')]:
+                assert fit[a+i+' '+b+i]==0
+            assert fit['HFStrap HFWasher'+i]==0
+    elif title=='RearCalipers':calipers=meta
+    elif title=='RearBrakes':brakes=meta
+    else:rear_new.update(meta)
+assert read(ga_folder/'parkingcables-fit.json')['PKTab PKReturn']==0
+release_fit=read(ga_folder/'handrelease-lever.json')
+assert len(release_fit)==13 and max(release_fit.values())<.001
+assert {'HRPawl ParkSector','HRRod ParkLever','HRBolt ParkLever'}<=set(release_fit)
+# The straight cable layout shares the rear fork geometry. Only the seated
+# terminals belong in the car. Exclude the original carriers and inner halves.
+expected={k for k in [*corner_meta,*brakes,*calipers,'RearDiscR','RearDiscL']
+          if not k.startswith(('PK','HR','RCBodyIn','RBEqual'))}
+assert len(expected)==136 and {k for k,t in features(ga_folder/'BrakeCorner.FCStd').items() if t=='Part::Feature'}==expected
+park=read(ga_folder/'brakecorner-check.json')
+assert park['parked_count']==1990 and park['retained']==1856 and park['new_parts']==90
+assert len(park['common_mm3'])>=578 and not park['conflicts_mm3'] and max(park['common_mm3'].values())<.001
+sweep=read(ga_folder/'brakecorner-sweep.json')
+assert len(sweep)>=108 and all(len(v)==2 and max(v)<.001 for v in sweep.values())
+for side in 'RL':
+    assert all(key+side in sweep for key in ['BCInside','BCCap','RCPistonOut','RCBodyOut','BSPlate'])
+    assert all('BSCarrier'+side+' '+key+side in park['common_mm3'] for key in ['RearStub','CVDowel1Out','CVScrew2Out','CVScrew3Out'])
+    for a,b in [('BCFork','PKFork'),('BCBolt','PKBolt'),('BCKL','PKClip')]:
+        assert corner_meta[a+side][1]==corner_meta[b+side][1]
+samples_new=read(ga_folder/'brakecorner-rays.json')
+for k,radius,gap in [('RCBodyOutR',129.7,16.64091),('RCPistonOutR',135,23.16364),('BCCapR',119.7,6.01875)]:
+    readings=[s for s in samples_new if s['key']==k]
+    assert [s['degrees'] for s in readings]==list(range(0,360,15))
+    for s in readings:
+        assert s['radius_mm']==radius and abs(s['axial_gap_mm']-gap)<.001
+        assert abs(s['wheel_inside_y_mm']-s['part_outside_y_mm']-s['axial_gap_mm'])<.00002
+mesh_roll=read(ga_folder/'brakecorner-gears.json')
+assert len(mesh_roll)==13 and max(mesh_roll)<.001
+# The wheel overlap is a measured failure of the static comparison.
+# Do not admit this study to the assembled car or drop other conflicts.
+cal_test=read(ga_folder/'rearcalipers-check.json')
+cal_exchange=read(ga_folder/'rearcalipers-exchange.json')
+probes=read(ga_folder/'rearcalipers-rays.json')
+assert len(probes)==48
+for key,radius,gap in [('RCBodyOutR',129.7,-11.19737),('RCPistonOutR',135,-3.00021)]:
+    samples=[r for r in probes if r['key']==key]
+    assert [r['degrees'] for r in samples]==list(range(0,360,15))
+    for sample in samples:
+        assert sample['radius_mm']==radius and abs(sample['axial_gap_mm']-gap)<.001
+        assert abs(sample['wheel_inside_y_mm']-sample['part_outside_y_mm']-sample['axial_gap_mm'])<.00002
+assert {k for k in cal_exchange}=={'RearCalipers-'+k for k in calipers if k.startswith('RCBody')}
+for row in cal_exchange.values():
+    assert row['boundary_mm']<.001 and row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001
+assert cal_test['vehicle_pairs']==24*1882 and len(cal_test['common_mm3'])>=100
+bad={k:v for k,v in cal_test['common_mm3'].items() if v>.001}
+assert bad==cal_test['conflicts_mm3']
+assert set(bad)=={'RC'+k+s+' SportR'+s for k in ('BodyOut','PistonOut') for s in 'RL'}
+for side,row in [('R','P258-30'),('L','P258-27')]:
+    face=cal_test['interfaces_mm'][side]
+    assert abs(face['mount_pitch']-76.2)<.001 and face['seat']==0
+    for end in ('In','Out'):
+        assert face['piston_'+end]==[33,30,33] and face['backing_'+end]==0
+        for key in ('Body','Piston','Seal'):assert calipers['RC'+key+end+side][1]==row
+        for key,ref in [('Boot','P258-38'),('Ring','P258-40')]:assert calipers['RC'+key+end+side][1]==ref
+    height=cal_test['height_trial'][side]
+    assert height['mount_face_delta_mm']==7 and height['PistonOut'][1]==0
+    assert height['BodyOut'][0]>height['BodyOut'][1]>1900
+    for key in ('BodyOut','PistonOut'):
+        assert abs(height[key][0]-bad['RC'+key+side+' SportR'+side])<.001
+assert len([k for k in brakes if k.startswith('RBPad')])==4
+assert {k for k,v in brakes.items() if v[-1]!='Rear brake hardware'}=={'RBEqual'}
+for kit,ref in [('P258-61','P258-48'),('P258-62','P258-35'),('P258-63','P258-36')]:
+    assert brake_pet[kit]['number']==brake_pet[ref]['number'] and ref in progress[kit]['note']
+for prefix,row in [('RBHeavy','P258-36'),('RBSlim','P258-35'),('RBLeaf','P258-48'),('RBClip','P259-01')]:
+    assert sum(k.startswith(prefix) and v[1]==row for k,v in brakes.items())==int(brake_pet[row]['qty'])
+test=read(ga_folder/'rearbrakes-check.json')
+assert test['vehicle_pairs']==22*1860 and len(test['common_mm3'])>=60 and max(test['common_mm3'].values())<.001
+assert test['equal_holes_mm3']['RBHeavyR']>20 and test['equal_holes_mm3']['RBSlimR']==0
+assert test['distances_mm']['L']==test['distances_mm']['R']
+for side,values in test['distances_mm'].items():
+    for k in ('Leaf Heavy','Leaf Slim','Leaf Saddle','Rivet Saddle','Rivet Leaf'):
+        assert values[k]==0
+    for end in ('In','Out'):
+        assert values[end+' disc']==.2 and values[end+' alternate']==.1
+        assert values[end+' contact_mm2']>1800 and abs(values[end+' outside_mm2'])<.001
+        assert values[end+' carrier']>1.5 and values['Plate'+end+' Saddle']==0
+        assert values['Plate'+end+' Heavy']==.5 and values['Plate'+end+' Slim']==.6
+        assert values['Plate'+end+' Pad'+end]==0
+    for pin in ('Slim','Heavy'):assert values['Clip'+pin+' '+pin]>.18
+module_keys={k for k,v in features(ga_folder/'RearModule.FCStd').items() if v=='Part::Feature'}
+expected={k for k in assembly_keys if k!='JigR07R' and not k.startswith(('JigR08','TALink'))}
+expected.update(k for name in ['returns','arches','wheelends'] for k in read(ga_folder/(name+'.json'))
+                if not k.startswith(('FitR06','FitR07','FitR08','FitU14')))
+assert len(module_keys)==94 and module_keys==expected|set(rear_new)
+car_fit=read(ga_folder/'rear-car.json')
+assert (car_fit['new_count'],car_fit['car_count'],car_fit['external_pairs'])==(94,1860,166004)
+assert len(car_fit['omitted'])==16 and len(car_fit['common_mm3'])>=650
+assert {k:v for k,v in car_fit['common_mm3'].items() if v>.001}==car_fit['conflicts_mm3']
+assert set(car_fit['conflicts_mm3'])=={'FitU14R B11R','FitU14L B11L'}
+for side,row in read(ga_folder/'crownends-check.json').items():
+    assert row['new_material_mm3']<.001 and row['rocker_gap_mm']==2 and max(row['common_mm3'].values())<.001
+assert max(read(ga_folder/'rear-module-fit.json').values())<.001
+outer=read(ga_folder/'outermounts-check.json')
+assert len(outer['bolts'])==6 and max(outer['internal_neighbors_mm3'].values())<.001
+for k,row in outer['bolts'].items():
+    assert max(row['seat_gaps_mm'])<.001 and row['head_to_tube_mm']>1 and row['tip_above_boss_mm']==24.6
+    for fmt in ('native','step'):
+        lo,hi=row[fmt]['axial_mm']
+        assert .03<lo<=hi<.055 and row[fmt]['samples']>=120
+assert min(row['gap_mm'] for row in outer['pump'].values())>2
+for row in read(ga_folder/'outermounts-exchange.json').values():
+    assert row['boundary_mm']<.001 and row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001
+
 # Rear hardware bench. The stabilizer callout is the same pair of service pins.
 hardware=read(ga_folder/'rearhardware.json')
 assert len(hardware)==18 and features(ga_folder/'RearHardware.FCStd')=={k:'Part::Feature' for k in hardware}
@@ -1984,12 +2176,37 @@ assert interfaces==dict(rear_axle_X=1940,rear_axle_Z=150,metal_output_span=236,i
                         input_above_output=66,disc_diameter=215,wheel_bearing_width=37,wheel_bearing_od=75)
 assert len(ElementTree.parse(drive/"section.svg").findall(".//{*}title"))>60
 drive_tests=read(drive/"interference.json")
-assert len(drive_tests)==1190 and all(0<=v<.001 for v in drive_tests.values())
+assert len(drive_tests)==1210 and all(0<=v<.001 for v in drive_tests.values())
 for pair in ("GearCase DiffCover","InputEnd ClutchDisc","HalfShaftR CVStarInR","CVStarInR CVCageInR",
              "RearDiscL RearHubL","RetainerL2 RearHubL","Lug1RL RearHubL","RearStubR RBInner2R"):
     assert pair in drive_tests,pair
 drive_gaps=read(drive/"dimensions.json")
-assert len(drive_gaps)==23 and min(drive_gaps.values())>0
+assert len(drive_gaps)==73 and min(drive_gaps.values())==0
+required_seats=set()
+for side in 'LR':
+    for first,second in [('RearStub','RBInner1'),('RBInner1','RBInner2'),('RBInner2','RearHub'),
+                         ('RearHub','RBInner1'),('RearHub','StubWasher'),('StubWasher','StubNut')]:
+        required_seats.add(first+side+' '+second+side)
+    for end,mate in [('In','DriveFlange'),('Out','RearStub')]:
+        prefix='CV'
+        suffix=end+side
+        required_seats.add(mate+side+' CVSeal'+suffix)
+        for first,second in [('Seal','Race'),('Race','Liner'),('Liner','Cap'),('Cap','Bridge1'),('Cap','Bridge2')]:
+            required_seats.add(prefix+first+suffix+' CV'+second+suffix)
+        for index in range(4):
+            required_seats.add('CVBridge'+str(1+index//2)+suffix+' CVScrew'+str(index+1)+suffix)
+assert {key for key,mm in drive_gaps.items() if mm==0}==required_seats
+for pair in required_seats:
+    assert pair in drive_tests or ' '.join(reversed(pair.split())) in drive_tests
+fit_keys=set(features(drive/'RearAxleFit.FCStd'))
+assert len(fit_keys)==44 and {'RearStubR','StubPinR','StubWasherR','RearHubR','WEPlateR','WESeatR',
+                               'PET90133280600','PET99905303500InnerA','PET99905303500InnerB'}<=fit_keys
+fit_products=re.findall(rb" = PRODUCT\(\s*'([^']*)'",(drive/'RearAxleFit.step').read_bytes())
+assert len(fit_products)==45 and {v.split()[0].decode() for v in fit_products[1:]}==fit_keys
+seats=read(drive/'axle-seats.json')
+assert len(seats['native'])==5 and set(seats['native'])==set(seats['step'])
+for k,area in seats['native'].items():
+    assert area>25 and abs(area-seats['step'][k])<.001
 for side in "LR":
     assert abs(drive_gaps["RearHub"+side+" RearDisc"+side]-.1)<1e-4
     assert abs(drive_gaps["CVRaceIn"+side+" DriveFlange"+side]-.5)<1e-4
@@ -2348,5 +2565,21 @@ for row, entry, chunk in zip(parts, catalog, chunks):
         for dim in range(3):
             assert abs(entry["span"][dim] - entry["size"][dim]) < .01
     assert max(memoryview(data)[n * 6:end].cast("I" if entry["wide"] else "H")) < n
+# Count actual occurrences loaded by the page. Shared meshes and alternate
+# studies make a sum of independent assembly dictionaries unreliable.
+viewer=root/'viewer'
+browser_keys=[]
+for script in re.findall(r'<script src="([^"?]+)',(viewer/'index.html').read_text(encoding='utf8')):
+    if script in ('app.js','engine.js'):continue  # UI and payload continuation
+    with (viewer/script).open(encoding='utf8') as stream:
+        if script=='pet.js':next(stream)
+        header=next(stream)
+    prefix='const catalog=' if script=='model.js' else 'catalog.push(...'
+    assert header.startswith(prefix),script
+    entries,_=json.JSONDecoder().raw_decode(header[len(prefix):])
+    browser_keys.extend(entry['key'] for entry in entries)
+assert len(browser_keys)==len(set(browser_keys))
+assert set(brakes)|set(calipers)|set(corner_meta)|set(hydraulics)|set(circuit)<=set(browser_keys)
+assert f'{len(browser_keys):,} entries' in (here/'README.md').read_text(encoding='utf8')
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
-      f"{len(parts)+len(bench)+len(air)+len(carrier)+len(rear_set)+len(reg)+len(tub)+len(spring)+len(body_keys)-len(body_pose)+len(kit)+len(ends)+len(arms)+len(mounts)+len(hardware)+len(sway_rows)+len(aux)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")
+      f"{len(browser_keys)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

@@ -1,0 +1,139 @@
+{
+  "mains": {
+    "Main1": {
+      "x": 1679.0,
+      "oldBore": 60.12,
+      "newBore": 60.09,
+      "GACrank": 0,
+      "GACaseL": 0,
+      "GACaseR": 0
+    },
+    "Main2": {
+      "x": 1558.0,
+      "oldBore": 60.12,
+      "newBore": 60.09,
+      "GACrank": 0,
+      "GACaseL": 0,
+      "GACaseR": 0
+    },
+    "Main2B": {
+      "x": 1558.0,
+      "oldBore": 60.12,
+      "newBore": 60.09,
+      "GACrank": 0,
+      "GACaseL": 0,
+      "GACaseR": 0
+    },
+    "Main3": {
+      "x": 1439.0,
+      "oldBore": 60.12,
+      "newBore": 60.09,
+      "GACrank": 0,
+      "GACaseL": 0,
+      "GACaseR": 0
+    },
+    "Main4": {
+      "x": 1404.0,
+      "oldBore": 40.12,
+      "newBore": 40.09,
+      "GACrank": 0,
+      "GACaseL": 0,
+      "GACaseR": 0
+    }
+  },
+  "rods": {
+    "RF": {
+      "eye": 54.0,
+      "oldShell": 53.94,
+      "target": 52.8,
+      "bush": 24.08,
+      "pin": 24.0,
+      "excess": 1.2
+    },
+    "RA": {
+      "eye": 54.0,
+      "oldShell": 53.94,
+      "target": 52.8,
+      "bush": 24.08,
+      "pin": 24.0,
+      "excess": 1.2
+    },
+    "LF": {
+      "eye": 54.0,
+      "oldShell": 53.94,
+      "target": 52.8,
+      "bush": 24.08,
+      "pin": 24.0,
+      "excess": 1.2
+    },
+    "LA": {
+      "eye": 54.0,
+      "oldShell": 53.94,
+      "target": 52.8,
+      "bush": 24.08,
+      "pin": 24.0,
+      "excess": 1.2
+    }
+  },
+  "repair": {
+    "PET021105701A": {
+      "nominal": 55.0,
+      "radialOnStandard": 0.03
+    },
+    "PET021105707A": {
+      "nominal": 55.0,
+      "radialOnStandard": -0.095
+    },
+    "PET021105713A": {
+      "nominal": 55.0,
+      "radialOnStandard": -0.22
+    },
+    "PET021105719A": {
+      "nominal": 55.0,
+      "radialOnStandard": -0.345
+    },
+    "PET039105707": {
+      "nominal": 50.0,
+      "radialOnStandard": -0.095
+    },
+    "PET039105713": {
+      "nominal": 50.0,
+      "radialOnStandard": -0.22
+    },
+    "PET039105719": {
+      "nominal": 50.0,
+      "radialOnStandard": -0.345
+    }
+  },
+  "kitTrials": {
+    "PET021198481A": {
+      "Main1": 0.045,
+      "Main2": 0.045,
+      "Main2B": 0.045,
+      "Main3": 0.045,
+      "Main4": 0.045
+    },
+    "PET021198483A": {
+      "Main1": -0.08,
+      "Main2": -0.08,
+      "Main2B": -0.08,
+      "Main3": -0.08,
+      "Main4": -0.08
+    },
+    "PET021198485A": {
+      "Main1": -0.205,
+      "Main2": -0.205,
+      "Main2B": -0.205,
+      "Main3": -0.205,
+      "Main4": -0.205
+    },
+    "PET021198487A": {
+      "Main1": -0.33,
+      "Main2": -0.33,
+      "Main2B": -0.33,
+      "Main3": -0.33,
+      "Main4": -0.33
+    }
+  },
+  "originalThrust": 20.0
+}

@@ -1,0 +1,548 @@
+{
+  "PET021105507B": {
+    "number": "021 105 507 B",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 1,
+      "journal": 59.75,
+      "housing": 70,
+      "undersize": 0.25,
+      "bore": 59.84,
+      "width": 26.1,
+      "split": false,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05,
+      "flange": 78,
+      "thrust": 22.1
+    },
+    "rows": [
+      "P084-14",
+      "P141-16"
+    ],
+    "name": "Main 1 bearing / 59.75 journal",
+    "color": "#a4adb2",
+    "volume": 29589.124316515507,
+    "lo": [
+      0.0,
+      -78.0,
+      -13.05
+    ],
+    "hi": [
+      78.0,
+      0.0,
+      13.05
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.0299999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.021143542922800407,
+      9.945956382669977e-06
+    ]
+  },
+  "PET021105513B": {
+    "number": "021 105 513 B",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 1,
+      "journal": 59.5,
+      "housing": 70,
+      "undersize": 0.5,
+      "bore": 59.59,
+      "width": 26.1,
+      "split": false,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05,
+      "flange": 78,
+      "thrust": 22.1
+    },
+    "rows": [
+      "P084-19",
+      "P141-31"
+    ],
+    "name": "Main 1 bearing / 59.5 journal",
+    "color": "#a4adb2",
+    "volume": 30202.314682063614,
+    "lo": [
+      84.0,
+      -78.0,
+      -13.05
+    ],
+    "hi": [
+      162.0,
+      0.0,
+      13.05
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.1549999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.021247054941341048,
+      9.809276536022585e-06
+    ]
+  },
+  "PET021105519A": {
+    "number": "021 105 519 A",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 1,
+      "journal": 59.25,
+      "housing": 70,
+      "undersize": 0.75,
+      "bore": 59.34,
+      "width": 26.1,
+      "split": false,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05,
+      "flange": 78,
+      "thrust": 22.1
+    },
+    "rows": [
+      "P084-24",
+      "P141-47"
+    ],
+    "name": "Main 1 bearing / 59.25 journal",
+    "color": "#a4adb2",
+    "volume": 30812.94267358737,
+    "lo": [
+      168.0,
+      -78.0,
+      -13.05
+    ],
+    "hi": [
+      246.0,
+      0.0,
+      13.05
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.2799999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.02134977718742448,
+      9.6782790444657e-06
+    ]
+  },
+  "PET021105567A": {
+    "number": "021 105 567 A",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 3,
+      "journal": 59.75,
+      "housing": 70,
+      "undersize": 0.25,
+      "bore": 59.84,
+      "width": 22,
+      "split": false,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05
+    },
+    "rows": [
+      "P084-62",
+      "P141-22"
+    ],
+    "name": "Main 3 bearing / 59.75 journal",
+    "color": "#a4adb2",
+    "volume": 21631.565516883948,
+    "lo": [
+      1.1686097468332243e-15,
+      -154.0000002,
+      -11.0
+    ],
+    "hi": [
+      70.00000019999999,
+      -84.0,
+      11.0
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.0299999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.020262286569050048,
+      1.3681121898387607e-05
+    ]
+  },
+  "PET021105573A": {
+    "number": "021 105 573 A",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 3,
+      "journal": 59.5,
+      "housing": 70,
+      "undersize": 0.5,
+      "bore": 59.59,
+      "width": 22,
+      "split": false,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05
+    },
+    "rows": [
+      "P085-04",
+      "P141-37"
+    ],
+    "name": "Main 3 bearing / 59.5 journal",
+    "color": "#a4adb2",
+    "volume": 22148.610783119846,
+    "lo": [
+      76.00000020000002,
+      -154.0000002,
+      -11.0
+    ],
+    "hi": [
+      146.0000004,
+      -84.0,
+      11.0
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.1549999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.02036061194667127,
+      1.344985362950512e-05
+    ]
+  },
+  "PET021105579A": {
+    "number": "021 105 579 A",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 3,
+      "journal": 59.25,
+      "housing": 70,
+      "undersize": 0.75,
+      "bore": 59.34,
+      "width": 22,
+      "split": false,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05
+    },
+    "rows": [
+      "P085-09",
+      "P141-53"
+    ],
+    "name": "Main 3 bearing / 59.25 journal",
+    "color": "#a4adb2",
+    "volume": 22663.4961918968,
+    "lo": [
+      152.0000004,
+      -154.0000002,
+      -11.0
+    ],
+    "hi": [
+      222.0000006,
+      -84.0,
+      11.0
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.2799999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.020458143142604968,
+      1.3229626831050583e-05
+    ]
+  },
+  "PET021105597": {
+    "number": "021 105 597",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 4,
+      "journal": 39.75,
+      "housing": 50,
+      "undersize": 0.25,
+      "bore": 39.84,
+      "width": 15,
+      "split": false,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05
+    },
+    "rows": [
+      "P085-19",
+      "P141-24"
+    ],
+    "name": "Main 4 bearing / 39.75 journal",
+    "color": "#a4adb2",
+    "volume": 9939.199920968675,
+    "lo": [
+      228.00000060000002,
+      -134.0000002,
+      -7.5
+    ],
+    "hi": [
+      278.0000008,
+      -84.0,
+      7.5
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.0299999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.019495848906444735,
+      1.3795532173671925e-05
+    ]
+  },
+  "PET021105603": {
+    "number": "021 105 603",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 4,
+      "journal": 39.5,
+      "housing": 50,
+      "undersize": 0.5,
+      "bore": 39.59,
+      "width": 15,
+      "split": false,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05
+    },
+    "rows": [
+      "P085-24",
+      "P141-39"
+    ],
+    "name": "Main 4 bearing / 39.5 journal",
+    "color": "#a4adb2",
+    "volume": 10174.283115566695,
+    "lo": [
+      1.1686097468332243e-15,
+      -210.00000039999998,
+      -7.5
+    ],
+    "hi": [
+      50.0000002,
+      -160.0000002,
+      7.5
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.1549999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.019187506684829714,
+      1.3160976743836415e-05
+    ]
+  },
+  "PET021105609": {
+    "number": "021 105 609",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 4,
+      "journal": 39.25,
+      "housing": 50,
+      "undersize": 0.75,
+      "bore": 39.34,
+      "width": 15,
+      "split": false,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05
+    },
+    "rows": [
+      "P085-29",
+      "P141-55"
+    ],
+    "name": "Main 4 bearing / 39.25 journal",
+    "color": "#a4adb2",
+    "volume": 10407.893646737986,
+    "lo": [
+      56.00000020000001,
+      -210.00000039999998,
+      -7.5
+    ],
+    "hi": [
+      106.0000004,
+      -160.0000002,
+      7.5
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.2799999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.01888083681660646,
+      1.256236913551209e-05
+    ]
+  },
+  "PET021105537E": {
+    "number": "021 105 537 E",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 2,
+      "journal": 59.75,
+      "housing": 70,
+      "undersize": 0.25,
+      "bore": 59.84,
+      "width": 24,
+      "split": true,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05
+    },
+    "rows": [
+      "P084-36",
+      "P141-18"
+    ],
+    "name": "Main 2 half shell / 59.75 journal",
+    "color": "#a4adb2",
+    "volume": 11851.877918537595,
+    "lo": [
+      112.0000004,
+      -195.00000039999998,
+      -12.0
+    ],
+    "hi": [
+      182.0000006,
+      -160.0000002,
+      12.000000000000002
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.0299999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.00964735543493589,
+      1.105881887678753e-05
+    ]
+  },
+  "PET021105543E": {
+    "number": "021 105 543 E",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 2,
+      "journal": 59.5,
+      "housing": 70,
+      "undersize": 0.5,
+      "bore": 59.59,
+      "width": 24,
+      "split": true,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05
+    },
+    "rows": [
+      "P084-43",
+      "P141-33"
+    ],
+    "name": "Main 2 half shell / 59.5 journal",
+    "color": "#a4adb2",
+    "volume": 12133.850676677945,
+    "lo": [
+      188.00000060000002,
+      -195.00000039999998,
+      -12.0
+    ],
+    "hi": [
+      258.0000008,
+      -160.0000002,
+      12.0
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.1549999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.009679717310064007,
+      1.0870176085517513e-05
+    ]
+  },
+  "PET021105549E": {
+    "number": "021 105 549 E",
+    "group": "MainJournals",
+    "dimensions": {
+      "position": 2,
+      "journal": 59.25,
+      "housing": 70,
+      "undersize": 0.75,
+      "bore": 59.34,
+      "width": 24,
+      "split": true,
+      "feed": 4.0,
+      "grooveWidth": 5.4,
+      "grooveDepth": 1.05
+    },
+    "rows": [
+      "P084-50",
+      "P141-49"
+    ],
+    "name": "Main 2 half shell / 59.25 journal",
+    "color": "#a4adb2",
+    "volume": 12414.645330630552,
+    "lo": [
+      1.1686097468332243e-15,
+      -251.00000059999996,
+      -12.0
+    ],
+    "hi": [
+      70.00000019999999,
+      -216.00000039999995,
+      12.0
+    ],
+    "checks": {
+      "diametral": 0.09000000000000341,
+      "minimumWall": 4.2799999999999985
+    },
+    "difference": [
+      0,
+      0
+    ],
+    "exchange": [
+      0.009711885011711274,
+      1.0690660712171263e-05
+    ]
+  }
+}

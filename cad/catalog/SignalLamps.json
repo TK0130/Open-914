@@ -1,0 +1,320 @@
+{
+  "PET90063112790": {
+    "number": "900 631 127 90",
+    "group": "SignalLamps",
+    "dimensions": {
+      "series": "P21W",
+      "osram": "7506",
+      "volts": 12,
+      "base": "BA15s",
+      "length": 52.5,
+      "diameter": 26.5,
+      "capLength": 19,
+      "wall": 0.65,
+      "capDiameter": 15.05,
+      "lipDiameter": 16.25,
+      "pinDiameter": 2.0,
+      "pinProjection": 0.7,
+      "stagger": 0,
+      "reference": 7.5,
+      "lightCenter": 31.8,
+      "span": 6.0,
+      "solder": 1.5,
+      "contacts": 1,
+      "secondary": null
+    },
+    "rows": [
+      "P450-06",
+      "P450-35",
+      "P450-47"
+    ],
+    "name": "Lamp 12 V P21W, BA15s, 26.5 x 52.5",
+    "color": "#a7a69f",
+    "volume": 4900.873162543908,
+    "lo": [
+      -6.077470925670262e-16,
+      -52.5,
+      -13.2500001
+    ],
+    "hi": [
+      26.500000200000002,
+      -1.7763568394002505e-15,
+      13.2500001
+    ],
+    "exchange": [
+      0.0007433058544847881,
+      2.018463107479689e-06
+    ]
+  },
+  "PET90063112890": {
+    "number": "900 631 128 90",
+    "group": "SignalLamps",
+    "dimensions": {
+      "series": "P21/5W",
+      "osram": "7528",
+      "volts": 12,
+      "base": "BAY15d",
+      "length": 52.5,
+      "diameter": 26.5,
+      "capLength": 19,
+      "wall": 0.65,
+      "capDiameter": 15.05,
+      "lipDiameter": 16.25,
+      "pinDiameter": 2.0,
+      "pinProjection": 0.7,
+      "stagger": 3.2,
+      "reference": 7.5,
+      "lightCenter": 31.8,
+      "span": 7.0,
+      "solder": 1.5,
+      "contacts": 2,
+      "secondary": [
+        2.8,
+        2.8
+      ]
+    },
+    "rows": [
+      "P450-08",
+      "P450-39"
+    ],
+    "name": "Lamp 12 V P21/5W, BAY15d, 26.5 x 52.5",
+    "color": "#a7a69f",
+    "volume": 4906.4801084321525,
+    "lo": [
+      32.5000002,
+      -52.5,
+      -13.2500001
+    ],
+    "hi": [
+      59.000000400000005,
+      -1.7763568394002505e-15,
+      13.2500001
+    ],
+    "exchange": [
+      0.0007463459587597754,
+      1.5456957946442595e-06
+    ]
+  },
+  "PET99963111590": {
+    "number": "999 631 115 90",
+    "group": "SignalLamps",
+    "dimensions": {
+      "series": "32/3 CP",
+      "cec": "1157",
+      "volts": 12,
+      "base": "BAY15d",
+      "diameter": 26.5,
+      "length": 50.8,
+      "capDiameter": 15.24,
+      "lipDiameter": 16.25,
+      "capLength": 19.0,
+      "pinDiameter": 2.0,
+      "pinProjection": 0.7,
+      "stagger": 3.2,
+      "reference": 7.5,
+      "lightCenter": 31.75,
+      "span": 7.0,
+      "solder": 1.5,
+      "contacts": 2,
+      "contactPitch": 7.5,
+      "button": 4.75,
+      "secondary": [
+        2.8,
+        2.8
+      ],
+      "wall": 0.65
+    },
+    "rows": [
+      "P450-10",
+      "P450-41"
+    ],
+    "name": "Lamp 12 V 32/3 CP, BAY15d, 26.5 x 50.8",
+    "color": "#a7a69f",
+    "volume": 4941.831125165217,
+    "lo": [
+      65.0000004,
+      -50.8,
+      -13.2500001
+    ],
+    "hi": [
+      91.50000059999999,
+      -1.7763568394002505e-15,
+      13.2500001
+    ],
+    "exchange": [
+      0.0007684112051720149,
+      1.5855862211190475e-06
+    ]
+  },
+  "PET90063110690": {
+    "number": "900 631 106 90",
+    "group": "SignalLamps",
+    "dimensions": {
+      "series": "10W",
+      "osram": "6411",
+      "volts": 12,
+      "base": "SV8.5-8",
+      "length": 41.0,
+      "diameter": 11.0,
+      "capLength": 8.0,
+      "wall": 0.45,
+      "capDiameter": 8.5,
+      "tipAngle": 82.5
+    },
+    "rows": [
+      "P451-34"
+    ],
+    "name": "Lamp 12 V 10W, SV8.5-8, 11 x 41",
+    "color": "#a7a69f",
+    "volume": 1038.5022572255675,
+    "lo": [
+      97.5000006,
+      -41.0,
+      -5.500000000000001
+    ],
+    "hi": [
+      108.5000006,
+      7.993605777301127e-17,
+      5.500000000000001
+    ],
+    "exchange": [
+      2.326032699784264e-10,
+      3.1637608669272717e-12
+    ]
+  },
+  "PET90063110490": {
+    "number": "900 631 104 90",
+    "group": "SignalLamps",
+    "dimensions": {
+      "series": "R5W",
+      "osram": "5007",
+      "volts": 12,
+      "base": "BA15s",
+      "length": 37.5,
+      "diameter": 16.0,
+      "capLength": 19,
+      "wall": 0.65,
+      "capDiameter": 15.05,
+      "lipDiameter": 16.25,
+      "pinDiameter": 2.0,
+      "pinProjection": 0.7,
+      "stagger": 0,
+      "reference": 7.5,
+      "lightCenter": 19.0,
+      "span": 4.0,
+      "solder": 1.5,
+      "contacts": 1,
+      "secondary": null
+    },
+    "rows": [
+      "P450-12"
+    ],
+    "name": "Lamp 12 V R5W, BA15s, 16 x 37.5",
+    "color": "#a7a69f",
+    "volume": 3885.8323227605665,
+    "lo": [
+      -1.0518363024170888e-15,
+      -96.0,
+      -8.125
+    ],
+    "hi": [
+      16.4500002,
+      -58.5,
+      8.125
+    ],
+    "exchange": [
+      0.0007333632179324923,
+      2.105788261746208e-06
+    ]
+  },
+  "PET90063110390": {
+    "number": "900 631 103 90",
+    "group": "SignalLamps",
+    "dimensions": {
+      "series": "T4W",
+      "osram": "3893",
+      "volts": 12,
+      "base": "BA9s",
+      "length": 27.4,
+      "diameter": 8.8,
+      "capLength": 13.1,
+      "wall": 0.45,
+      "capDiameter": 9.2,
+      "lipDiameter": 9.5,
+      "pinDiameter": 1.6,
+      "pinProjection": 0.7,
+      "stagger": 0,
+      "reference": 5.9,
+      "lightCenter": 15.0,
+      "span": 3.6,
+      "solder": 1.6,
+      "contacts": 1,
+      "secondary": null
+    },
+    "rows": [
+      "P450-53",
+      "P451-30",
+      "P451-44"
+    ],
+    "name": "Lamp 12 V T4W, BA9s, 8.8 x 27.4",
+    "color": "#a7a69f",
+    "volume": 1010.9306555353182,
+    "lo": [
+      22.450000199999995,
+      -85.9,
+      -4.75
+    ],
+    "hi": [
+      33.050000399999995,
+      -58.50000000000001,
+      4.75
+    ],
+    "exchange": [
+      1.4017697594681522e-05,
+      2.801563593525794e-07
+    ]
+  },
+  "PET90063112990": {
+    "number": "900 631 129 90",
+    "group": "SignalLamps",
+    "dimensions": {
+      "series": "1.2W",
+      "osram": null,
+      "cec": "2721",
+      "volts": 12,
+      "base": "W2x4.6d",
+      "diameter": 5.0,
+      "length": 19.1,
+      "reference": 4.3,
+      "lightCenter": 10.2,
+      "wire": 0.3,
+      "pressWidth": 4.6,
+      "pressThickness": 1.48,
+      "capLength": 5.95,
+      "wall": 0.32
+    },
+    "rows": [
+      "P377-27",
+      "P416-54",
+      "P451-62",
+      "P452-04"
+    ],
+    "name": "Lamp 12 V 1.2W, W2x4.6d, 5 x 19.1",
+    "color": "#a7a69f",
+    "volume": 115.73779400220026,
+    "lo": [
+      39.050000399999995,
+      -77.6,
+      -2.5000001
+    ],
+    "hi": [
+      44.0500006,
+      -58.49999999999999,
+      2.5000001
+    ],
+    "exchange": [
+      8.682300745022076e-07,
+      1.7773123837697767e-08
+    ]
+  }
+}

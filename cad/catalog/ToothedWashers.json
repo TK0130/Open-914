@@ -1,0 +1,307 @@
+{
+  "PETN0121322": {
+    "number": "N 012 132 2",
+    "group": "ToothedWashers",
+    "dimensions": {
+      "form": "A",
+      "bore": 8.4,
+      "outside": 15,
+      "thickness": 0.8,
+      "teeth": 8,
+      "rFraction": 0.57,
+      "fill": 0.47,
+      "tipRise": 0.8,
+      "cone": 0,
+      "referenceGrams": 0.45
+    },
+    "rows": [
+      "P420-50"
+    ],
+    "name": "Tooth washer A 8.4 x 15, 8 teeth",
+    "color": "#979b98",
+    "volume": 64.16709366878206,
+    "lo": [
+      2.804313271330991e-16,
+      -15.000000199999999,
+      -0.8000001
+    ],
+    "hi": [
+      15.0000002,
+      -2.804313271330991e-16,
+      0.8000001
+    ],
+    "checkedTeeth": 8,
+    "exchange": [
+      7.607070529047633e-11,
+      3.452071874268588e-14
+    ]
+  },
+  "PET90011402101": {
+    "number": "900 114 021 01",
+    "group": "ToothedWashers",
+    "dimensions": {
+      "form": "J",
+      "bore": 8.2,
+      "outside": 14,
+      "thickness": 0.8,
+      "teeth": 8,
+      "rFraction": 0.5,
+      "fill": 0.51,
+      "tipRise": 0.8,
+      "cone": 0,
+      "referenceGrams": 0.55
+    },
+    "rows": [
+      "P305-22",
+      "P306-11"
+    ],
+    "name": "Tooth washer J 8.2 x 14, 8 teeth",
+    "color": "#979b98",
+    "volume": 63.67047020420396,
+    "lo": [
+      21.000000200000002,
+      -14.0000002,
+      -0.8000001000000002
+    ],
+    "hi": [
+      35.000000400000005,
+      6.077470925670262e-16,
+      0.8000001000000002
+    ],
+    "checkedTeeth": 8,
+    "exchange": [
+      2.573585788923083e-11,
+      2.2968789065381924e-14
+    ]
+  },
+  "PETN0421213": {
+    "number": "N 042 121 3",
+    "group": "ToothedWashers",
+    "dimensions": {
+      "form": "A",
+      "bore": 6.4,
+      "outside": 11,
+      "thickness": 0.7,
+      "teeth": 8,
+      "rFraction": 0.57,
+      "fill": 0.47,
+      "tipRise": 0.7,
+      "cone": 0,
+      "referenceGrams": 0.217
+    },
+    "rows": [
+      "P339-23",
+      "P354-03",
+      "P354-33",
+      "P368-49",
+      "P399-47"
+    ],
+    "name": "Tooth washer A 6.4 x 11, 8 teeth",
+    "color": "#979b98",
+    "volume": 29.199389971699333,
+    "lo": [
+      41.000000400000005,
+      -11.0000002,
+      -0.7000001000000009
+    ],
+    "hi": [
+      52.00000060000001,
+      -2.804313271330991e-16,
+      0.7000001000000008
+    ],
+    "checkedTeeth": 8,
+    "exchange": [
+      3.986144747614162e-12,
+      3.9417268422528943e-14
+    ]
+  },
+  "PETN0421211": {
+    "number": "N 042 121 1",
+    "group": "ToothedWashers",
+    "dimensions": {
+      "form": "J",
+      "bore": 6.4,
+      "outside": 11,
+      "thickness": 0.7,
+      "teeth": 8,
+      "rFraction": 0.5,
+      "fill": 0.51,
+      "tipRise": 0.7,
+      "cone": 0,
+      "referenceGrams": 0.25
+    },
+    "rows": [
+      "P436-01",
+      "P450-17",
+      "P450-57",
+      "P451-19"
+    ],
+    "name": "Tooth washer J 6.4 x 11, 8 teeth",
+    "color": "#979b98",
+    "volume": 34.648319281947515,
+    "lo": [
+      2.804313271330991e-16,
+      -32.000000400000005,
+      -0.7000000999999999
+    ],
+    "hi": [
+      11.000000199999999,
+      -21.0000002,
+      0.7000000999999999
+    ],
+    "checkedTeeth": 8,
+    "exchange": [
+      1.624300693947589e-11,
+      1.0280804378441014e-14
+    ]
+  },
+  "PET90011501101": {
+    "number": "900 115 011 01",
+    "group": "ToothedWashers",
+    "dimensions": {
+      "form": "V",
+      "bore": 5.3,
+      "outside": 9.8,
+      "thickness": 0.3,
+      "teeth": 14,
+      "rFraction": 0.44,
+      "fill": 0.92,
+      "tipRise": 0.22,
+      "cone": 90,
+      "referenceGrams": 0.142
+    },
+    "rows": [
+      "P369-41"
+    ],
+    "name": "Tooth washer V 5.3 x 9.8, 14 teeth",
+    "color": "#979b98",
+    "volume": 21.712032986750533,
+    "lo": [
+      17.000000200000002,
+      -30.79842130570477,
+      -1.3921321343559647
+    ],
+    "hi": [
+      26.800000400000005,
+      -21.000000199999995,
+      1.3921321343559645
+    ],
+    "checkedTeeth": 14,
+    "exchange": [
+      2.233591089861875e-11,
+      2.754202326533216e-12
+    ]
+  },
+  "PET90011400601": {
+    "number": "900 114 006 01",
+    "group": "ToothedWashers",
+    "dimensions": {
+      "form": "A",
+      "bore": 4.3,
+      "outside": 8,
+      "thickness": 0.5,
+      "teeth": 8,
+      "rFraction": 0.57,
+      "fill": 0.47,
+      "tipRise": 0.5,
+      "cone": 0,
+      "referenceGrams": 0.095
+    },
+    "rows": [
+      "P368-34"
+    ],
+    "name": "Tooth washer A 4.3 x 8, 8 teeth",
+    "color": "#979b98",
+    "volume": 11.774318934563073,
+    "lo": [
+      32.8000004,
+      -29.0000004,
+      -0.5000001000000002
+    ],
+    "hi": [
+      40.800000600000004,
+      -21.0000002,
+      0.5000001000000001
+    ],
+    "checkedTeeth": 8,
+    "exchange": [
+      2.509992214072554e-12,
+      8.881837735818988e-14
+    ]
+  },
+  "PET90011401401": {
+    "number": "900 114 014 01",
+    "group": "ToothedWashers",
+    "dimensions": {
+      "form": "A",
+      "bore": 4.3,
+      "outside": 8,
+      "thickness": 0.5,
+      "teeth": 8,
+      "rFraction": 0.57,
+      "fill": 0.47,
+      "tipRise": 0.5,
+      "cone": 0,
+      "referenceGrams": 0.095
+    },
+    "rows": [
+      "P282-28",
+      "P442-09"
+    ],
+    "name": "Tooth washer A 4.3 x 8, 8 teeth",
+    "color": "#979b98",
+    "volume": 11.774318934563075,
+    "lo": [
+      46.800000600000004,
+      -29.0000004,
+      -0.5000001000000002
+    ],
+    "hi": [
+      54.80000080000001,
+      -21.0000002,
+      0.5000001000000001
+    ],
+    "checkedTeeth": 8,
+    "exchange": [
+      2.504663143554353e-12,
+      9.56602641274595e-14
+    ]
+  },
+  "PETN0121212": {
+    "number": "N 012 121 2",
+    "group": "ToothedWashers",
+    "dimensions": {
+      "form": "A",
+      "bore": 4.3,
+      "outside": 8,
+      "thickness": 0.5,
+      "teeth": 8,
+      "rFraction": 0.57,
+      "fill": 0.47,
+      "tipRise": 0.5,
+      "cone": 0,
+      "referenceGrams": 0.095
+    },
+    "rows": [
+      "P124-17"
+    ],
+    "name": "Tooth washer A 4.3 x 8, 8 teeth",
+    "color": "#979b98",
+    "volume": 11.774318934563077,
+    "lo": [
+      -1.6365788271696354e-16,
+      -46.0000006,
+      -0.5000001000000002
+    ],
+    "hi": [
+      8.000000199999999,
+      -38.0000004,
+      0.5000001000000001
+    ],
+    "checkedTeeth": 8,
+    "exchange": [
+      2.511768570911954e-12,
+      8.702841701128962e-14
+    ]
+  }
+}

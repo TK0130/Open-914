@@ -1,0 +1,188 @@
+{
+  "PET021903221": {
+    "number": "021 903 221",
+    "group": "GeneratorBearings",
+    "dimensions": {
+      "series": "6201",
+      "bore": 12,
+      "outside": 32,
+      "width": 10,
+      "recesses": [
+        16.2,
+        27.34
+      ],
+      "corner": 0.6,
+      "count": 7,
+      "ball": 5.953,
+      "pitch": 22.0,
+      "referenceGrams": 37,
+      "osculation": 0.52,
+      "cageStock": 0.3,
+      "pocketGap": 0.09
+    },
+    "rows": [
+      "P403-10"
+    ],
+    "name": "Generator bearing 6201 sealed reference",
+    "color": "#a7b5c1",
+    "volume": 4896.298856131659,
+    "lo": [
+      -16.0,
+      -16.0,
+      -5.000000000000001
+    ],
+    "hi": [
+      16.0000001,
+      16.0,
+      5.0
+    ],
+    "components": [
+      "Inner",
+      "Outer",
+      "Front",
+      "Back",
+      "Upper",
+      "Lower",
+      "Rivet01",
+      "Rivet02",
+      "Rivet03",
+      "Rivet04",
+      "Rivet05",
+      "Rivet06",
+      "Rivet07",
+      "Ball01",
+      "Ball02",
+      "Ball03",
+      "Ball04",
+      "Ball05",
+      "Ball06",
+      "Ball07"
+    ],
+    "bearingFaces": [
+      30494,
+      44042,
+      14456,
+      14456,
+      12650,
+      12650,
+      95088,
+      22694
+    ],
+    "audit": {
+      "ballDiameter": 5.953,
+      "pitchDiameter": 22.0,
+      "raceRadius": 3.0955600000000003
+    },
+    "exchange": [
+      1.6436308825973356e-05,
+      8.43882273781958e-08
+    ],
+    "stepCheck": {
+      "balls": 7,
+      "maxRaceGap": 6.802759515951444e-10,
+      "minPocket": 0.08999995880095425,
+      "maxPocket": 0.08999995880164363,
+      "cageToSeal": 0.6458573400465191,
+      "cageToRings": [
+        0.41670997184608444,
+        0.4167099858076082
+      ],
+      "rivetToBall": 1.3616631564256247,
+      "neighbor": 3.592442260629776
+    }
+  },
+  "PET021903221A": {
+    "number": "021 903 221 A",
+    "group": "GeneratorBearings",
+    "dimensions": {
+      "series": "6203",
+      "bore": 17,
+      "outside": 40,
+      "width": 12,
+      "recesses": [
+        21.75,
+        34.98
+      ],
+      "corner": 0.6,
+      "count": 8,
+      "ball": 6.747,
+      "pitch": 28.5,
+      "referenceGrams": 67,
+      "osculation": 0.52,
+      "cageStock": 0.35,
+      "pocketGap": 0.09
+    },
+    "rows": [
+      "P403-14"
+    ],
+    "name": "Generator bearing 6203 sealed reference",
+    "color": "#a7b5c1",
+    "volume": 8721.66028406363,
+    "lo": [
+      28.0,
+      -20.0,
+      -6.000000099999999
+    ],
+    "hi": [
+      68.0000001,
+      20.0,
+      6.000000099999999
+    ],
+    "components": [
+      "Inner",
+      "Outer",
+      "Front",
+      "Back",
+      "Upper",
+      "Lower",
+      "Rivet01",
+      "Rivet02",
+      "Rivet03",
+      "Rivet04",
+      "Rivet05",
+      "Rivet06",
+      "Rivet07",
+      "Rivet08",
+      "Ball01",
+      "Ball02",
+      "Ball03",
+      "Ball04",
+      "Ball05",
+      "Ball06",
+      "Ball07",
+      "Ball08"
+    ],
+    "bearingFaces": [
+      33884,
+      48328,
+      17280,
+      17280,
+      14664,
+      14664,
+      108672,
+      25936
+    ],
+    "audit": {
+      "ballDiameter": 6.747,
+      "pitchDiameter": 28.5,
+      "raceRadius": 3.5084400000000002
+    },
+    "exchange": [
+      1.589232027754406e-05,
+      1.770203733128629e-07
+    ],
+    "stepCheck": {
+      "balls": 8,
+      "maxRaceGap": 3.280268555001315e-11,
+      "minPocket": 0.08999995695780205,
+      "maxPocket": 0.0899999569610907,
+      "cageToSeal": 1.1993127828144567,
+      "cageToRings": [
+        0.4722899712532855,
+        0.4722899849425263
+      ],
+      "rivetToBall": 1.5368469782870589,
+      "neighbor": 4.1594778224048214
+    }
+  }
+}

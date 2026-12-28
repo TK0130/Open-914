@@ -1,0 +1,42 @@
+{
+  "PETN0145452": {
+    "tap": {
+      "nut": "PET9000760100B",
+      "diameter": 6,
+      "pitch": 1,
+      "probe": 0.003,
+      "rays": 64,
+      "minimumNominalRadial": 0.013,
+      "halfPitchHits": 8
+    },
+    "nutEnd": {
+      "nut": "PET9000760100B",
+      "diameter": 6,
+      "pitch": 1,
+      "probe": 0.003,
+      "rays": 64,
+      "minimumNominalRadial": 0.013,
+      "halfPitchHits": 8
+    }
+  },
+  "PETN0143979": {
+    "tap": {
+      "nut": "PET90007602502",
+      "diameter": 8,
+      "pitch": 1.25,
+      "probe": 0.003,
+      "rays": 64,
+      "minimumNominalRadial": 0.014,
+      "halfPitchHits": 8
+    },
+    "nutEnd": {
+      "nut": "PET90007602502",
+      "diameter": 8,
+      "pitch": 1.25,
+      "probe": 0.003,
+      "rays": 64,
+      "minimumNominalRadial": 0.014,
+      "halfPitchHits": 8
+    }
+  }
+}

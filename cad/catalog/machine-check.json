@@ -1,0 +1,29 @@
+{
+  "PETN0106971": {
+    "nut": "PETN0110046",
+    "diameter": 4,
+    "pitch": 0.7,
+    "probe": 0.003,
+    "rays": 64,
+    "minimumNominalRadial": 0.011,
+    "halfPitchHits": 8
+  },
+  "PETN0107042": {
+    "nut": "PET90007602702",
+    "diameter": 5,
+    "pitch": 0.8,
+    "probe": 0.003,
+    "rays": 64,
+    "minimumNominalRadial": 0.012,
+    "halfPitchHits": 8
+  },
+  "PETN0107108": {
+    "nut": "PET9000760100B",
+    "diameter": 6,
+    "pitch": 1.0,
+    "probe": 0.003,
+    "rays": 64,
+    "minimumNominalRadial": 0.013,
+    "halfPitchHits": 8
+  }
+}

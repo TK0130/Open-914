@@ -1430,6 +1430,226 @@ The pivot nut sections reproduce the earlier 0.5 inner allowance and 2 mm outer 
 2. Use FreeCAD Python for [rear_hardware.py](rear_hardware.py) and [hardware_check.py](hardware_check.py) after building the arms and mount study. [Bench interferences](rearhardware-fit.json) are checked on reopened solids. The thread checks compare successive flank locations in FreeCAD and STEP and test one indexed M18 pair per side.
 3. Run `python cad/fitments/exchange.py RearHardware` with OCP. Direct volume integration differed by 0.535 mm³ per pin. The [independent audit](hardware-exchange.json) checks trimmed boundaries and reduces the volume difference to 0.0053 mm³ or less. Run [hardware_sheet.py](hardware_sheet.py) with Pillow and publish rearhardware using [cooler_web.py](cooler_web.py).
 
+## Brake circuit
+
+[All lines](https://tk0130.github.io/Open-914/#brakecircuit) · [Regulator](https://tk0130.github.io/Open-914/#proportioning) · [Master outlet](https://tk0130.github.io/Open-914/#banjo) · [Front](https://tk0130.github.io/Open-914/#frontlines) · [Tunnel](https://tk0130.github.io/Open-914/#tunnelpipe) · [Rear](https://tk0130.github.io/Open-914/#rearlines) · [Coupling](https://tk0130.github.io/Open-914/#brakeunion) · [Hose end](https://tk0130.github.io/Open-914/#hoseend)
+
+[FreeCAD](BrakeCircuit.FCStd) · [STEP](BrakeCircuit.step) · [98 solids](brakecircuit.json) · [Dimensions and contacts](brakecircuit-dimensions.json) · [Intersections](brakecircuit-fit.json) · [Bench sweep lengths](brakecircuit-lengths.json)
+
+**Image reference CAD pending physical verification.** This bench assembly follows the [US PET 604-05 illustration and list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=263) for a 1974 four-cylinder car from chassis **47429 15752**. The project car's serial number is unknown. The earlier 065 00 valve uses a separate ring fitting and bolt, with different pipes. The two layouts must be reviewed separately. All four caliper ends are free. The placement, hose travel and pressure behaviour are unverified. Do not fabricate or service brake parts from this study.
+
+![Sections through the master outlet, tunnel coupling and rear hose](brake-circuit-section.svg)
+
+### Evidence and limits
+
+* **Regulator and mount**. [PMB identifies the late valve](https://pmbperformance.com/products/porsche-914-late-brake-pressure-regulator-restoration-vin-47429-15751) as 914 355 065 01. PET 22/1 controls the port arrangement. The [overhauled 914 unit](https://www.sportwagen-eckert.com/product_info.php?info=p6283_no-22-brake-force-regulator-for-porsche-914-4--all-models--overhauled-in-exchange--deposit-416-50-incl--vat-.html&language=en) shows the dark spring housing, plated angle bracket, stepped body and hex end plug. Its listing covers multiple years. The flange pattern, 54 mm bracket pitch and adjuster are estimates from proportions, with PET A8 rings and M8 nuts. No chassis studs, valve internals, spring rate or pressure setting are claimed.
+* **Front outlet**. The [695 351 534 00 bolt listing](https://www.autodoc.co.uk/car-parts/oem/69535153400) gives M10 × 1, 34 mm overall and lengths of 19 and 8 mm. The [cross-drilled bolt photo](https://www.aircooledshop.com/porsche/porsche-356-ersatzteile-zubehoer/Porsche-356-Banjo-bolt-for-brake-line--For-dual-circuit-master-cylinders--2-pieces-needed-per-car.html?language=en) and PET positions 1–4 inform the assembly. The axial and radial delivery paths, eye width and gasket thicknesses are inferred. One each of the 10 and 12 mm rings is shown here. The PET quantities also cover other connections. Blank 1972-on part numbers remain blank. The reused master is the 17.46 mm casting below.
+* **Pipes**. [Porsche tube and flare discussion](https://forums.pelicanparts.com/porsche-911-technical-forum/654931-brake-line-flare.html) and [914 fitting data](https://www.mhteile.com/en/porsche-914-braking-system) support 4.75 mm OD, DIN F bubble ends and M10 × 1 unions. ATE 24.3516-0010.1 lists 16.7 mm overall, 5.2 mm bore and 11 mm across flats. Wall thickness of 0.70 mm, seat cones, nut shoulders and smooth thread envelopes are estimates. A reduced nose reaches the existing master seat. Eleven swept pipes have formed ends and independently selectable nuts. PET 6, 7, 12, 14, 16, 19/1, 29/1, 30/1 and [33](https://pmbperformance.com/products/33-rear-caliper-to-soft-line-porsche-914-914-6-pair) guide the bends. Left and right regulator outlet assignments and all bend stations still need checking. Sweep lengths exclude the formed ends and are unsuitable as cut lengths.
+* **Tunnel**. [The brass elbow](https://www.rogerbrayrestoration.com/shop/angled-brake-line-connector/) informs the square body and two raised sockets. [Partworks](https://partworks.de/Brake-line-adapter-for-PORSCHE-356-BC-911-F-G-914-944-964-993-91435566100) and [ATE 03.3511-0800.1](https://www.intercars24.ee/products/a88040-brake-hose-element-03-3511-0800-1) give 24 mm overall, 14 mm across flats and a secondary 8.5 mm dimension interpreted here as the hex length. The [grommet photo](https://autoobsession.com/images/product/91435565100.jpg) shows the two grooves. The [sleeve bands](https://en.hoffmann-speedster.com/clamp-grommet-brake-line-356-911-914), PET 13 protection pieces and PET 31 split clip envelopes use estimated sections and locations. No attachment to the shell is assumed.
+* **Hoses**. [Front 211 611 775 A](https://classicparts.eu/brake-hose-340mm-front-porsche-914-vw-beetle-transporter-t2) and [rear 211 611 775 B](https://www.volkswagen-classic-parts.com/catalog/en_global/part/211611775B) use 340 and 270 mm nominally, measured here between fitting faces along the path. VW also lists 275 mm under physical length. ATE cross-references [front](https://www.amcarparts.co.uk/ate/605486-brake-hose-ate-245224-02953-for-porsche-vw-oe-211611775a-4006633387392) and [rear](https://www.amcarparts.co.uk/ate/605217-brake-hose-ate-245224-02403-for-porsche-vw-oe-211611775b-4006633387378) give 295 and 240 mm. The measurement endpoints and possible aftermarket differences need resolving. The fixed 62 mm bend radius is a display pose. [Retaining spring photo](https://www.rogerbrayrestoration.com/shop/356-911-912-914-brake-hose-clip/) informs the open throat, turned edge and pressed legs. Clip thickness, crimp lands, inner construction and socket depths are inferred.
+
+### How to check the model
+
+Run `brake_circuit.py`, `brake_circuit_check.py` and `circuit_section.py` with FreeCAD Python, then publish `brakecircuit` with `cooler_web.py`. The generator reimports STEP and checks all bounding-box candidates on the reopened native solids. The independent audit checks axes through the bracket, seals, ports and clips, 48 contact distances, the bolt and coupling, and developed lengths recovered from the swept surfaces. These tests measure CAD consistency only.
+
+For a physical check, record chassis range, bracket hole centres, the three port axes relative to the mounting face, both hose lengths with end faces identified, and tubing bend centres relative to the firewall and suspension tabs. Record steering and suspension positions with any clearance measurements.
+
+## Brake hydraulics
+
+[Complete bench assembly](https://tk0130.github.io/Open-914/#brakesupply) · [Cylinder](https://tk0130.github.io/Open-914/#brakemaster) · [Switch](https://tk0130.github.io/Open-914/#warningcontact) · [Pushrod](https://tk0130.github.io/Open-914/#pushrod) · [Reservoir](https://tk0130.github.io/Open-914/#brakejar) · [Strainer](https://tk0130.github.io/Open-914/#fillerbasket) · [Strap](https://tk0130.github.io/Open-914/#jarstrap) · [Lines](https://tk0130.github.io/Open-914/#brakefeed) · [Inlets](https://tk0130.github.io/Open-914/#inletseats)
+
+[FreeCAD](BrakeHydraulics.FCStd) · [STEP](BrakeHydraulics.step) · [41 solids](brakehydraulics.json) · [Geometry checks](brakehydraulics-dimensions.json) · [Intersections](brakehydraulics-fit.json) · [STEP comparison](brakehydraulics-exchange.json)
+
+**Image reference CAD pending physical verification.** The [US PET 604-00 drawing and list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=260) identify the 17.46 mm four-cylinder master with warning contact, 914 355 012 00. Position 23 changes to the single-pole 914 613 116 00 for 1974. The bench layout keeps the earlier switch, unswitched cylinder and 19.05 mm alternatives out of the assembly. It does not establish installed clearances or suitability for brake service.
+
+![Longitudinal section of the brake cylinder, dual reservoir and inlet detail](hydraulic-section.svg)
+
+### What controls the geometry
+
+| Interface | Published dimensions and evidence | Estimated features |
+|---|---|---|
+| Master cylinder | [ATE hydraulic catalog, printed page 916, item 010039](https://www.ate-brakes.com/media/1795/ate_k23_h_hydraulische_teile_2016.pdf#page=918) shows 03.2117-1601.3, 17.46 mm bore, two M10 × 1 outlets and 44 / 136 mm on either side of the mounting plane. | Boss and port centers scaled from ATE's photograph. The flange pitch of 60 mm, drill depths, small feed passages and mounting reliefs need measurement. The bore is empty. |
+| Feed seats | [6.5 / 14 / 17 mm rubber plugs](https://www.heritagepartscentre.com/eu/90135592900-brake-master-cylinder-plug-6-5-14mm.html) above [7.5 × 14 mm washers](https://old.stoddard.com/90135593600.html). | Washer thickness, retention bead, socket depth and compression. |
+| Warning contact | [Single terminal application](https://914rubber.com/master-cylinder-warning-contact-single-pole-for-911s-912e-and-914) and [PET page 262](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=262) specify the switch family and 12.42 × 1.78 mm O-ring. | Terminal, plunger, insulator, retaining shoulder, seat and rubber hood. Seal shown free. |
+| Pedal linkage | [PET 702-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=280), [95.2 mm pushrod](https://www.design911.co.uk/p/brake-piston-rod-master-cylinder-porsche-911-914-90142305704/) and [FVD photograph](https://www.fvd.net/en/shop/piston-rod-for-brake-pedal-911-68-77-930-turbo-75-77-912-914-90142305704~p312970). PET calls out the M10 nut. | Ball radius, steps, 1.5 mm trial pitch, stop disc, eye dimensions and insertion. No adjustment or pedal free-play specification. |
+| Filler | [Replacement tank photo](https://www.design911.com/p/brake-master-cylinder-fluid-bottle-porsche-911-914-91135501313/) and [51 × 14 mm lid](https://partworks.de/Brake-fluid-reservoir-cap-for-PORSCHE-356-911-914-924-944-928-477611361). | Cavity, slope, baffle, seam, overflow spigot and neck. The scalloped cap uses the nominal diameter across its uncut lands. The strainer uses perforations to represent mesh. |
+| Retainer | PET lists the strap, B4.2 spring nuts, A4.3 washers and 4.2 × 13 screws. The screws reuse the [catalog solids](../catalog/PanelScrews.FCStd). | Ear spacing, bends and body panel gap. The panel is omitted. |
+| Gravity feed | PET gives two 50 mm hose pieces. [Blue hose](https://sierramadrecollection.com/products/porsche-brake-hose-braided-911-912-930-914-914-6-924-944-968-356-356a-356c-999-181-021-50), [9.5–12 mm clamps](https://sierramadrecollection.com/products/porsche-hose-clamp-9-5mm-12mm-999-512-055-02), [rear connecting line](https://partworks.de/Verbindungsleitung-HBZ-Ausgleichsbehaelter-fuer-PORSCHE-911-F-G-912-914-PCG35506300) and [45° sleeves](https://914rubber.com/angled-rubber-grommet) guide the interfaces. | The hose uses a 7.5 mm bore, 12.5 mm outside and 12 mm clamp seat. Route, handed assignment, tube stock, ferrules, clamp construction and bulkhead angles require confirmation. Catalog alternatives remain open. |
+
+### Inspection and reproduction
+
+The flange is at X = 0 with positive X toward the driver. The reservoir uses an estimated neck datum of (−190, −64, 545) mm to show the path in the catalog illustration. The two tubes have different bends, hollow bores, and separate beaded ends. Their developed lengths are consequences of this layout. Do not cut tubing from this model. Only the pushrod has a swept external thread. Other new threaded interfaces use nominal envelopes or the existing catalog geometry.
+
+The [checks](hydraulic_check.py) reopen the two exports and compare every solid against the project limits of 0.1 mm³ volume difference and 0.001 mm centroid shift. They also inspect feed axes, open drillings, joint insertion and seating. The [fit report](brakehydraulics-fit.json) covers bounding-box candidates within this bench assembly. There is no piston travel, pressure, sealing, vehicle fit or functional test. In particular, the shared bellows at P269-04 does not complete the master cylinder repair kit.
+
+After generating the catalog screws, run `cad/ga/brake_hydraulics.py`, `cad/ga/hydraulic_check.py` and `cad/ga/hydraulic_section.py` with FreeCAD Python. The [cylinder and rod](master_cylinder.py) and [reservoir](brake_reservoir.py) are built in the same file set. Use `publish('brakehydraulics')` in [cooler_web.py](cooler_web.py) to rebuild the browser payload.
+
+## Rear brake installation
+
+[Right rear corner](https://tk0130.github.io/Open-914/#brakefit) · [Left](https://tk0130.github.io/Open-914/#brakeleft) · [Wheel removed](https://tk0130.github.io/Open-914/#brakemodule) · [Parked car](https://tk0130.github.io/Open-914/#fittedcar) · [Both corners in FreeCAD](BrakeCorner.FCStd)
+
+**Image reference CAD pending physical verification.** The revised wheel clears the rear caliper in this static installation. The [earlier recessed wheel](#rear-caliper-trial) still fails and remains available for comparison. Use the dedicated parked-car view to inspect the revised pair. The baseline car and the earlier comparison views retain their original parts.
+
+![Section through the right rear pistons, parking shaft, adjusters, pads and crowned wheel](brake-section.svg)
+
+### Wheel and disc
+
+The [US PET wheel plate](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=251) and [wheel study](../fitments/README.md) identify the 5½J × 15 ET40 wheel, 914 361 016 00. The [mounted wheel photograph](https://forums.pelicanparts.com/uploads22/20131029_1241001383164904.jpg) and [loose wheel photograph](https://i.ebayimg.com/images/g/9z8AAOSwFHNlLdmc/s-l960.jpg) show the raised center, four reinforcing ribs and eight openings. The new section rises from the bolt land to a crown and returns to the vent band. The tooling radii, thickness and depth are estimates. The wheel center planes remain at ±691.5 mm and the mounting planes at ±731.5 mm. The barrel, bolt seats, 1,383 mm track, [282 × 9.5 mm rotor with 72.5 mm overall height](../discs/README.md), caliper ears, pad faces and piston positions retain their earlier datums.
+
+| Right-hand axial probe | Radius from axle | Recessed center | Crowned center |
+|---|---:|---:|---:|
+| Outer casting | 129.7 mm | −11.20 mm | +16.64 mm |
+| Outer piston | 135.0 mm | −3.00 mm | +23.16 mm |
+| Adjuster cover | 119.7 mm | Absent | +6.02 mm |
+
+These [axial readings](brakecorner-rays.json) cover 24 wheel angles at 15° increments. They do not establish minimum clearance. A separate [rotation check](brakecorner-sweep.json) tests a solid web with the cutouts filled and a second revolved envelope that bounds all four trimmed ribs against nearby brake parts on both sides. The [parked comparison](brakecorner-check.json) screens 1,990 occurrences and records 578 solid intersection tests. It checks new components against adjacent brake groups and the remaining vehicle using bounding boxes followed by solid intersections. It excludes superseded variants, the alternative pad and the straight cable layout. The pass limit is 0.001 mm³ of common volume. Existing vehicle-to-vehicle conflicts outside this comparison remain open.
+
+### Inspect the operating parts
+
+| Group | Geometry and checks |
+|---|---|
+| [Rear wheel](https://tk0130.github.io/Open-914/#steelrear) | [FreeCAD](RimTrial.FCStd) · [STEP](RimTrial.step) · [Exchange](rimtrial-exchange.json) |
+| [Complete caliper](https://tk0130.github.io/Open-914/#newcal) · [Parking lever](https://tk0130.github.io/Open-914/#parkbrake) · [Adjusters](https://tk0130.github.io/Open-914/#adjusters) · [Bleeders](https://tk0130.github.io/Open-914/#bleeders) | [Controls in FreeCAD](BrakeControls.FCStd) · [Controls STEP](BrakeControls.step) · [Internal fits](brakecontrols-fit.json) · [Exchange](brakecontrols-exchange.json) |
+| [Shield and carrier](https://tk0130.github.io/Open-914/#shields) | [FreeCAD](BrakeShields.FCStd) · [STEP](BrakeShields.step) · [Fits](brakeshields-fit.json) · [Exchange](brakeshields-exchange.json) |
+| [Cabin lever](https://tk0130.github.io/Open-914/#handrelease) · [Pawl](https://tk0130.github.io/Open-914/#ratchet) · [Button](https://tk0130.github.io/Open-914/#pushbutton) | [FreeCAD](HandRelease.FCStd) · [STEP](HandRelease.step) · [Internal fits](handrelease-fit.json) · [Lever checks](handrelease-lever.json) |
+| [Cables](https://tk0130.github.io/Open-914/#parkcables) · [Equalizer](https://tk0130.github.io/Open-914/#parkyoke) · [Front boots](https://tk0130.github.io/Open-914/#parkboots) · [Rear fork](https://tk0130.github.io/Open-914/#parkfork) | [Straight layout in FreeCAD](ParkingCables.FCStd) · [STEP](ParkingCables.step) · [Fits](parkingcables-fit.json) |
+
+* **Operating mechanism.** The [Porsche brake plate and parts list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=257) and [PMB teardown photographs](https://pmbperformance.com/pages/diy-guide-rebuilding-your-porsche-914s-rear-brake-calipers) guide the shaft, seal, retainer, end closure, lever, stop, spring, cam flat and thrust button. The terminal fork straddles the 4.8 mm lever in a 5.4 mm slot. A nominal 6 mm grooved pin passes through the 6.2 mm holes. Orientation is provisional. The original caliper halves, pads and pins are shared where unchanged.
+* **Adjusters.** The [late 10 mm screw](https://www.autoatlanta.com/collections/brakes-wheels/products/rear-caliper-large-10mm-outer-brake-adjuster-914-late-cars) and PMB guide inform the shaft, 4 mm socket, outer M8 stem and 13 mm locknut. Each piston has an insert, coil, pressure cup and clip. The offset inner pinion, access plug, [10 × 14 × 1 mm copper washer](https://shop.wm.de/de/artikel/dichtringe-kupfer-10-x-14-x-1-f-s-kp10-din-7603-100625331) and outer cover are separate. The estimated 20/12 tooth pair on 11 mm centers has [13 interference samples](brakecorner-gears.json) through one tooth pitch. The stopper kit shares the existing four pad-pin clips.
+* **Bleeders.** [Late M7 × 1 application](https://pmbperformance.com/products/m7x1-bleeder-valves-for-late-porsche-914-73-76-quad-front-or-rear) gives two valves per rear caliper. The [dimensional comparator](https://partworks.de/Brake-caliper-bleed-screw-for-PORSCHE-911-F-G-930-914-944-924-928-90135297710) supplies the 7 mm wrench size, 16.5 mm reach and 33 mm overall trial length. The late four-cylinder rows have no printed number. The earlier comparator number is excluded. Cross drillings, cone seats, housing passages and rubber caps are visible in isolation.
+* **Shields.** Porsche lists two 914 352 801 00 plates, two bars, six M8 × 10 screws and six B8 × 15 washers. The 1 mm section, 84° caliper opening, 146 mm outer radius, rolled edge, twelve drawn pockets and three fastening locations per side approximate the illustration. The bosses end outside the bearing throat. The initial webs extended into the stub axle, dowel and CV screws. The corrected model preserves the original bore.
+* **Cabin release.** [PET 701-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=276) shows the late bent rod 3/1 with pawl 5, bolt 6, washer 10, spring 11 and ring 12. The new rod replaces the straight section in the dedicated lever view. Its hook passes through the pawl between the cheeks. The pawl uses the existing forward cheek hole. Seat spacing, spring turns, hook bend and tooth clearance remain estimates. The parked car retains its earlier cabin lever.
+* **Cable linkage.** The [Porsche controls plate](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=276), [914Rubber kit](https://914rubber.com/parking-brake-cable-kit-for-914) and [PMB clevis set](https://pmbperformance.com/products/handbrake-cable-grooved-clevis-pin-and-clip-for-porsche-914-4-914-6) guide the equalizer, forward pull, two sheaths, ferrules, nuts, bellows, clevises and locks. [Gemo replacement lengths](https://www.mhteile.com/p/6400-bremsanlage-gemo-handbremsseil-set-links-rechts-passend-fuer-alle-porsche-914-914650010s) of approximately 910 mm left and 1,770 mm right are assumed to be pin spans for this layout. The 168 mm forward pull is estimated. PET alternatives at positions 23 and 35 remain separate. Only the rear forks, pins and locks appear on the installed levers. The layout reuses these parts for inspection.
+
+**Physical checks still needed.** Measure the inner wheel face at the three probe radii, installed cap projection, disc offset, shield bolt pattern, lever clocking, cable reference lengths, bulkhead exits and spring anchors. The yoke pivots use concentric envelopes. One spring hook passes through the clip. The body-side anchor, cable route, clamp locations and preload remain unresolved. The CAD covers a static pose. It does not establish actuation, braking force, fluid sealing, thermal clearance, thread engagement, suspension travel or safe service fit.
+
+### Reproduce the comparison
+
+Run the generators in `cad/ga` with the project FreeCAD Python environment after generating the preceding rear brake and vehicle studies. Use `rim_trial.py`, `brake_shields.py`, `brake_controls.py`, `parking_cables.py` and `hand_release.py`. Run `cad/fitments/exchange.py` separately with each of `RimTrial`, `BrakeShields` and `BrakeControls` in the OCP environment. Refresh the registered service list with `node cad/ga/rear_car.cjs`. Run `brake_assembly.py`, `brake_corner.py`, `brake_rays.py` and `brake_section.py` with FreeCAD. The five new lowercase study names are registered in `cooler_web.py` for the browser export.
+
+## Rear caliper trial
+
+[Right caliper and pads](https://tk0130.github.io/Open-914/#rearcaliper) · [Left caliper](https://tk0130.github.io/Open-914/#calleft) · [Castings](https://tk0130.github.io/Open-914/#calbody) · [Piston and seals](https://tk0130.github.io/Open-914/#calpiston) · [Inside half](https://tk0130.github.io/Open-914/#calbore) · [Carrier and disc](https://tk0130.github.io/Open-914/#caldisc) · [Wheel interference](https://tk0130.github.io/Open-914/#calrim)
+
+[FreeCAD](RearCalipers.FCStd) · [STEP](RearCalipers.step) · [24 solids](rearcalipers.json) · [Internal pairs](rearcalipers-fit.json) · [STEP comparison](rearcalipers-exchange.json) · [Vehicle checks](rearcalipers-check.json)
+
+**Earlier comparison.** Both sides fail with the original wheel. See the [revised installation](#rear-brake-installation) for the crowned pressing. The outboard casting and piston overlap the center of the current steel wheel. The original interference view shows the rim translucent. The section below uses the intersection of the actual solids. No wheel, pad, disc or carrier dimensions were changed to clear the overlap.
+
+![Right caliper, piston, pad, disc and wheel with overlapping material shaded red](caliper-section.svg)
+
+### What the study includes
+
+The [US PET 603-00 illustration](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=257) identifies the handed fixed calipers, four boots and four retaining rings. The calipers are partial assemblies. The viewer shows their PET numbers for internal parts without a separate callout on this plate. The prior [pad study](#rear-brake-hardware) supplies the 11 additional pieces visible at each corner. The caliper downloads contain only the 24 new solids.
+
+| Reference | Evidence | Interpretation |
+| --- | --- | --- |
+| 914 352 423 00 left, 914 352 424 00 right | [PMB late 914-4 photographs](https://pmbperformance.com/products/late-914-rear-caliper-73-76) and [rebuild photographs and discussion](https://pmbperformance.com/pages/diy-guide-rebuilding-your-porsche-914s-rear-brake-calipers) | The two bridges straddle the disc. Separate halves have a tapered nose, split-face seal recesses, pin seats, a relieved pad opening and a transverse handbrake housing. Cast contours, transfer recesses, fixing holes and lever bore are estimates. The left housing is mirrored pending independent handed measurements. |
+| Piston, under each parent | [Design911 replacement dimensions](https://www.design911.co.uk/p/brake-caliper-piston-size-33mm-diameter-x-30mm-height/) and [late replacement cup photograph](https://autobrakesolutions.com/products/porsche-914-rear-brake-caliper-piston-late-73-76) | Four 33 × 30 mm cups. The late listing confirms 33 mm diameter and a 10 mm adjuster application. Verify the 30 mm height on a late original. The closed stepped pad face, annular lands, groove and internal recesses follow the replacement photo. Their exact sections are unknown. The supplier cross-reference does not establish a separate PET piston number. |
+| 901 352 937 10 and 914 352 926 00 | [ATE rear seal kit photograph](https://pmbperformance.com/products/ate-brake-caliper-seal-kit) | Each piston gets a boot with a turned lip, skirt and wire seat, a split retaining wire and a square bore seal. Each casting pair has two further transfer seals. Elastomer sections and installed shape are estimates. No pressure, motion or spring preload analysis. |
+
+This **image reference CAD** does not model the handbrake shaft, lever, adjuster train, bleed screws, all fluid galleries, casting bolts or hydraulic threads. Machined openings are comparison envelopes. Do not use it for machining, brake service or ordering parts without checking the actual car.
+
+### Static results
+
+The two mounting axes coincide with the [carrier study](#rear-brake-hardware) at a 76.2 mm pitch from [PMB's 3-inch reference](https://pmbperformance.com/products/930-erx-brake-calipers-for-porsche-911-912-914-65-89). The mounting faces meet. Both piston faces on each side touch their respective backing plates. The 119.7 mm forward piston station is inferred from the lining. Registration uses the existing 282 × 9.5 mm disc and 15 mm pads.
+
+| Parked right corner | Piston overlap with wheel | Outer casting overlap with wheel | Mount face separation |
+| --- | ---: | ---: | ---: |
+| Existing 72.5 mm disc study | 359 mm³ | 4,220 mm³ | 0 mm |
+| Brake stack translated 7 mm inboard | 0 mm³ | 1,974 mm³ | 7 mm |
+
+[Two axial probes on the right](rearcalipers-rays.json) show how far the modeled parts project beyond the inside wheel surface. At radius 129.7 mm, the outer nose reaches Y = 722.15 mm while the wheel starts at 710.95 mm, a difference of **11.20 mm**. At radius 135 mm, the piston reaches Y = 713.70 mm against 710.70 mm, a difference of **3.00 mm**. Both differences persist at all 24 wheel positions sampled every 15°. These are local axial differences across a thin wheel pressing. They do not give the volume of interference, a required offset, or minimum clearance over a continuous rotation. The [5½J × 15 ET40 wheel](../fitments/README.md) has a documented offset but the dish section is an estimate.
+
+The 7 mm translation tests the difference between the two published [disc heights](../discs/README.md) with the wheel fixed. Only the outer piston and casting were retested against the wheel for that translation. It is not a second installed assembly. Results on the left agree at the precision shown.
+
+Screening 24 new parts against 1,882 parked occurrences covers 45,168 candidate pairs. Bounding boxes and conservative envelope tests left 132 exact pair checks. The only four positive overlaps were the wheel contacts above, two per side. This is a static test of new parts only. The original car's outstanding checks remain separate.
+
+To resolve the discrepancy, measure the inner wheel surface relative to its mounting face between radii 100 and 155 mm, the rotor working planes from that same face, and the caliper mounting face to the outer nose and adjuster. Record the wheel stamping and caliper version. Those measurements can distinguish a wheel profile error from a brake offset error.
+
+Rebuild the pad and suspension studies first. Run [rear_calipers.py](rear_calipers.py) in FreeCAD Python, then `python cad/fitments/exchange.py RearCalipers` in the OCP environment. All four casting boundary comparisons and adaptive mass checks must pass. Publish `rearcalipers` with [cooler_web.py](cooler_web.py), refresh `node cad/ga/rear_car.cjs`, then run [caliper_check.py](caliper_check.py), [caliper_rays.py](caliper_rays.py) and [caliper_section.py](caliper_section.py) in FreeCAD Python.
+
+## Rear brake hardware
+
+[Right brake](https://tk0130.github.io/Open-914/#rearbrakes) · [Left brake](https://tk0130.github.io/Open-914/#padleft) · [Friction face](https://tk0130.github.io/Open-914/#padface) · [Pin and spring detail](https://tk0130.github.io/Open-914/#padpins) · [Compare openings](https://tk0130.github.io/Open-914/#padcompare) · [Right disc](https://tk0130.github.io/Open-914/#padright) · [Left disc](https://tk0130.github.io/Open-914/#paddisc) · [Vehicle trial](https://tk0130.github.io/Open-914/#brakecar)
+
+[FreeCAD](RearBrakes.FCStd) · [STEP](RearBrakes.step) · [Part list](rearbrakes.json) · [Internal checks](rearbrakes-fit.json) · [Contact and vehicle checks](rearbrakes-check.json)
+
+**Image reference CAD.** This is a 914-4 replacement study. The separate [caliper trial](#rear-caliper-trial) tests an estimated piston position and finds a wheel conflict. The parking brake mechanism remains open. The downloads contain 11 solids per side plus one comparison backing plate. The 1,882-piece vehicle trial uses the 22 fitted solids and the previous [rear suspension trial](#outer-mount-fit). The default car is unchanged. The positions and clearances below are CAD assumptions, unsuitable for brake service or manufacture.
+
+![Sections of the grooved pad, backing, stepped pin and right rear disc](pad-section.svg)
+
+### Evidence and limits
+
+The [US PET 603-00 drawing and parts list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=257) establish the parts and quantities. [PMB's application notes](https://pmbperformance.com/pages/frequently-asked-questions-faqs) distinguish D30 on the four-cylinder car from D31 on the six and explain the unequal pin sizes and the original directional bevel. This study uses a replacement lining without that bevel.
+
+| PET number | Qty on car | Geometry and source |
+| --- | ---: | --- |
+| 914 352 923 01 | 1 set | Four separate pairs of steel plates and linings. [Porterfield AP30](https://porterfield-brakes.com/product/ap30/) gives 55.7 × 53 × 15 mm in its [drawing](https://porterfield-brakes.com/wp-content/uploads/2022/01/302008_03_19_03_55_56.JPG). The 4.7 mm backing, 35.8 mm pin pitch, shoulder radii, lining crown and 2.6 mm groove are scaled or inferred. [Mecatechnic](https://www.mecatechnic.com/en-GB/p/rear-brake-pads-for-porsche-914-4_RS90033) lists a different 55.5 × 53.5 × 14.2 mm replacement. |
+| 901 351 913 14 | 2 | Plain pin with a larger head and transverse hole. [PMB kit photographs](https://pmbperformance.com/products/new-pmb-rear-pad-hardware-kits-for-porsche-914-4-1970-76) show two regular pin types and two optional substitutes. Only the regular pair per side is represented. |
+| 914 352 925 00 | 2 | Two wide lands and a reduced center span. Both pins use trial 80 mm overall length and 5.3 mm shanks. The stepped lands use 8 mm diameter against the 9 mm opening suggested by the PMB replacement example. The upper stepped pin follows [one owner’s observation](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/767613-some-stupid-questions-really-smart-guy-2.html). Confirm the number assignments and orientation on original calipers. |
+| 311 615 269 | 2 | Two formed 0.5 mm leaves and a headed rivet per spring, estimated from the PMB kit close-up. The saddle touches both backings. The other leaf touches both pins. The study omits preload and elastic response. |
+| 901 351 955 10 | 4 | Swept 1.2 mm wire through estimated 1.7 mm transverse bores, with the return leg curved around the pin. Shape inferred from the same kit. No retention test. |
+
+The BOM links the individual pins and spring to their repeated positions P258-61 through P258-63 without adding a second set. Only P259-01 is covered for the safety clip. Other kit applications still need review.
+
+### Fit checks
+
+* The right rotor has friction planes at Y = 659 and 668.5 mm. The left is mirrored. This uses the [72.5 mm disc study](../discs/README.md) only. The pad foot is 100.4 mm forward of the axle with its center at axle height. This is a trial station relative to the existing carrier ears.
+* All four linings have 0.20 mm model separation from the parked rotor. Translating the linings by 0.10 mm gives 0.10 mm separation. Translating each working face into contact places both lobes, totaling 1,839.67 mm² per pad, on the flat disc. The nearest backing-to-carrier distance is 1.62 mm. No wear, heat, runout or suspension motion is included.
+* The equal-opening comparison plate uses two rounded 8 × 6.5 mm apertures estimated from the drawing. Substituting it into the outboard position gives 23.74 mm³ of interference with the modeled thick pin and none with the slim pin. The keyed study has 0.50 and 0.60 mm minimum gaps respectively. These results depend on estimated hole and pin sections.
+* Reopened solids passed the internal checks. Screening 22 new occurrences against 1,860 existing occurrences gave 40,920 pairs. The 94 bounding-box candidates returned zero common solid volume. This check covers new-to-existing pairs only. The earlier vehicle study documents its own remaining conflicts.
+
+Before moving the study into the default car, measure both caliper halves relative to the mounting pads, pin centerlines, installed direction, pad thickness and spring shape on an identified original 914-4 rear brake. Check the bearing carrier, disc offset and rim again with the caliper present.
+
+Rebuild after the rear suspension study. Run [rear_pads.py](rear_pads.py) in FreeCAD Python, publish `rearbrakes` via [cooler_web.py](cooler_web.py), refresh `node cad/ga/rear_car.cjs`, then run [brake_check.py](brake_check.py) and [pad_section.py](pad_section.py) in FreeCAD Python.
+
+## Outer mount fit
+
+[Complete car with revised rear suspension](https://tk0130.github.io/Open-914/#rearcar) · [Rear module](https://tk0130.github.io/Open-914/#rearmodule) · [Right mount](https://tk0130.github.io/Open-914/#outerstack) · [Left mount](https://tk0130.github.io/Open-914/#outerleft) · [Pump clearance](https://tk0130.github.io/Open-914/#pumpclear)
+
+[94-part FreeCAD assembly](RearModule.FCStd) · [17 mount solids](OuterMounts.FCStd) · [Mount STEP](OuterMounts.step) · [Crown ends](CrownEnds.FCStd) · [Crown STEP](CrownEnds.step)
+
+**Image reference CAD.** The vehicle view substitutes 94 components for 16 earlier parts in the parked car, giving 1,860 visible occurrences. It combines the existing rails, pivot brackets, threaded ends, arms, bearing carriers, wheelhouse and rear structure studies with the 19 changed pieces. The default complete car remains available as the comparison. The native download covers the rear module. Do not use the trial as a drilling, welding or suspension repair specification.
+
+![Right outer mount section showing the plate, carrier, camber shim and fully threaded bolt](outer-stack.svg)
+
+### Why the fastener changed
+
+[US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) gives six 900 074 192 01 screws, M10 × 55, and six N 015 375 1 washers. The [replacement kit](https://914rubber.com/914-trailing-arm-shim-hw-kit) shows split washers and the open shim pattern. [PP318IL](https://www.restoration-design.com/store/product/PP318IL) and [PP318IR](https://www.restoration-design.com/store/product/PP318IR) show three raised circular seats on a drawn tray. Neither the catalog nor those photos establishes the internal thread length.
+
+The 2.2 mm seated washer, 3 mm plate, 6 mm carrier and example 3 mm shim give 14.2 mm from the underside of the head to the console. The [earlier DIN 931 comparison](#rear-alignment-hardware) has a nominal 29 mm plain grip. That shank would enter the Ø8.5 pilot by 14.8 mm. The [DIN 933 full-thread comparison](https://eshop.wuerth.de/-/009110%2055.sku/en/US/EUR/) retains 55 mm under the head, 17 across flats and a 6.4 mm head. Both sides use right-hand 1.5 mm pitch. The modeled tip projects **24.6 mm above the 16.2 mm boss**. Verify the actual bolt, thread start, any counterbore, washer, installed shim stack, upper cavity and plug location on a car. The plugs are excluded.
+
+The forward carrier rib originally intercepted the rotating hex corners. Its estimated longitudinal offset from the pivot changes from 31 to 24 mm. The closest circular head sweep to the pivot tube is 1.06 mm. This measures the seated head. Socket access, installation path, strength and suspension travel remain open. [Native and STEP checks](outermounts-check.json) sample 130 opposing flanks at four angles and two radii per screw in each format. Approximately 0.04 mm axial flank clearance is a modeling allowance. [Independent STEP integration](outermounts-exchange.json) checks both tapped pads. The section drawing uses the construction solids before fusion, so the thin line through the boss is a construction boundary.
+
+### Fit in the car
+
+* The right inner console previously crossed the pump and first strap by 1,086.25 and 181.50 mm³. A rounded recess in the forward cheek leaves 9.39 mm to the pump, 6.08 mm to the band and 2.20 mm to its screw. Pump, pivot, mounting web and rail returns stay fixed. The relief follows the CAD envelopes and needs verification against the original pressing.
+* The [initial 166,004 module-to-car comparisons](rear-car.json) produced two conflicts in 659 overlapping bounding boxes. The revised wheelhouse crowns crossed the rocker covers by 59.61 mm³ each. The 372 mm arch stays centred at Z150. Restoring its front edge to the earlier Z160 station leaves 2 mm to the modeled Z158 rocker tops. [Reopened crown checks](crownends-check.json) verify that the trims add no material and repeat the rocker, tire and rim tests. The original comparison report retains the two positive volumes for traceability.
+* The [module audit](rear-module-fit.json) covers the parked rear assembly. The vehicle check uses the native unflexed driveline and the service assembly membership. The browser-only dash strip is excluded by its forward position. This comparison does not retest pairs wholly within the unchanged car, simulate a compressed suspension or certify original tolerances.
+
+Rebuild the prior body, pivot, arm, wheel end and service studies first. Run [console_bolts.py](console_bolts.py), [console_check.py](console_check.py), [outer_section.py](outer_section.py) and [crown_ends.py](crown_ends.py) in FreeCAD Python. Run `python cad/fitments/exchange.py OuterMounts` with the OCP environment. Publish outermounts and crownends with [cooler_web.py](cooler_web.py). Run `node cad/ga/rear_car.cjs` at the root. Then run [rear_car.py](rear_car.py), `crown_ends.py assemble` and [rear_module_check.py](rear_module_check.py) in FreeCAD Python.
+
+## Rear pivot fit
+
+[Right arm](https://tk0130.github.io/Open-914/#axlepivots) · [Left arm](https://tk0130.github.io/Open-914/#axlepivotleft) · [Inner hardware](https://tk0130.github.io/Open-914/#axleinner) · [Outer hardware](https://tk0130.github.io/Open-914/#axleouter) · [Carrier and nut](https://tk0130.github.io/Open-914/#pivotthreads) · [52-part FreeCAD assembly](PivotAssembly.FCStd) · [14 hardware solids](AxlePivots.FCStd) · [Hardware STEP](AxlePivots.step)
+
+**Image reference CAD.** This variant keeps the [rear mount study](#rear-mount-study), bearing centres, arms, hollow shaft, bushes and X/Z 1540/74 pivot fixed. It replaces the four 21 mm smooth stud envelopes with trial threaded ends, nuts, inserts and two washers. The complete car and earlier comparisons remain separate.
+
+![Section through both pivot ends and the old tip stations](axle-pivots.svg)
+
+| Right and left | Mount thickness | Washer | Nut | Previous projection | Trial projection |
+|---|---:|---:|---:|---:|---:|
+| Inner | 4 mm | 2.5 mm | 14 mm | +0.5 mm | +5.5 mm |
+| Outer | 9 mm | — | 14 mm | −2 mm | +3 mm |
+
+Projection includes the 1 mm chamfer. [US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) shows four 999 084 029 02 nuts and two N 011 534 4 washers. The drawing places item 8 at the end opposite the outer carrier. The inboard position remains a hypothesis. [Porsche Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) gives M14 × 1.5. The [914Rubber description](https://914rubber.com/solid-stainless-steel-trailing-arm-pivot-shaft-set) identifies the original hollow shaft with welded ends. An [owner describing removal](https://forums.pelicanparts.com/porsche-914-914-6-technical-forum/61413-rear-suspension-bushing-replacement.html) estimated about an inch of thread. The trial uses 26 mm from shoulder to tip including relief and chamfer. That is an envelope estimate. No factory end length or tolerance was found.
+
+The [hardware comparison](#rear-suspension-hardware) supplies the 14 mm nut and 2.5 mm washer. The installed insert uses a Ø14.04 displaced bore in place of the free Ø13.36 bore. The simplified annulus omits material displacement into the thread roots. The study does not establish locking action, preload or strength. Measure both end projections, full thread length, original hardware, boss and bracket gauges on an unmodified arm before using this for fit decisions.
+
+[Reopened fit results](axlepivots-check.json) cover 644 hardware-to-neighbor pairs, including the two wheels, tires and cabin splices. Exact common volumes are recorded for overlapping bounds and [within the hardware](axlepivots-fit.json). Every mounting face seats within 0.001 mm. Eight axial probes per nut sample 67 adjacent thread flanks at radii 6.45 and 6.88 mm over four angles. The roughly 0.05 mm axial gap is modeled clearance. It cannot establish an actual thread fit. The study covers a single pose.
+
+After building Arms, Mounts and RearHardware, run [axle_pivots.py](axle_pivots.py), [axle_check.py](axle_check.py) and [axle_sections.py](axle_sections.py) in FreeCAD Python. Use [cooler_web.py](cooler_web.py) to publish the lighter browser meshes. Use the native solids for inspection.
+
 ## Rear mount study
 
 [Right in 3D](https://tk0130.github.io/Open-914/#mountcheck) · [Left](https://tk0130.github.io/Open-914/#mountleft) · [Rails and seats](https://tk0130.github.io/Open-914/#mountpair) · [42-part FreeCAD comparison](MountComparison.FCStd) · [Eight body and shim variants in FreeCAD](Mounts.FCStd) · [STEP](Mounts.step)
@@ -1454,7 +1674,7 @@ X increases aft, Y right, Z up, in mm. Trial C is the aft member of the two more
 
 The [photo check](mount-photo.json) uses the 350 × 350 left pad image and [914Rubber shim](https://914rubber.com/914-trailing-arm-shim-hw-kit). With the remote boss assigned to the toe fork A, the upper and lower near bosses are compared to pairs drawn from top fork B, large hole C and small hole D. Under weak perspective the smaller/larger singular value ratio of the planar mapping should resemble the apparent axis ratio of a circular shoulder, about 31/39 = 0.795. ABC gives 0.802, ABD 0.480 and ACD 0.699. Varying each picked coordinate by −2, 0 or +2 pixels gives overlapping ranges for ABC and ACD. Three points fully determine this mapping. This is a plausibility check with no independent scale. Both the carrier and console use ABC by construction.
 
-**Fastener check remains open.** [Porsche Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) and [US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) distinguish the three M10 × 55 body screws per side from M14 × 1.5 pivot nuts. For comparison a [DIN 985 nut](https://docs.rs-online.com/4365/A700000011075154.pdf#page=1) is 14 mm high and a [15 × 28 washer](https://www.pgb-europe.com/en-gb/9770/flat-washer-din-125a-m14-a2-15-28-25) is 2.5 mm thick. The inner trial leaves only 0.5 mm beyond that example stack before chamfer and runout. The 9 mm outer cheek leaves 12 mm of stud, **2 mm short of the example nut alone**. Original locknut height, stud lengths, effective threads, washer placement and bracket thickness need direct measurement. No stud was extended to hide this discrepancy.
+**Original 21 mm envelopes.** See the [threaded pivot comparison](#rear-pivot-fit) for the revised fit. [Porsche Group 5](https://www.ifixit.com/Document/NQBvv3AFBOJrXwDD/Group-5-Rear-Axle.pdf) and [US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) distinguish the three M10 × 55 body screws per side from M14 × 1.5 pivot nuts. For comparison a [DIN 985 nut](https://docs.rs-online.com/4365/A700000011075154.pdf#page=1) is 14 mm high and a [15 × 28 washer](https://www.pgb-europe.com/en-gb/9770/flat-washer-din-125a-m14-a2-15-28-25) is 2.5 mm thick. The inner trial leaves only 0.5 mm beyond that example stack before chamfer and runout. The 9 mm outer cheek leaves 12 mm of stud, **2 mm short of the example nut alone**. Original locknut height, stud lengths, effective threads, washer placement and bracket thickness need direct measurement. This earlier study preserves the initial discrepancy.
 
 ### Reproduction
 

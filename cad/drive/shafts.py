@@ -49,8 +49,8 @@ def axles():
     def punched(z,t,ri,ro=47):
         return trim(ring(ro,ri,z,t),holes if z<=32 else
                  orbit(cyl(39,0,31,4.3,6),bolts)+orbit(cyl(39,0,31,5.08,6),pins))
-    atjoint('Seal','flange paper gasket','P243-12',punched(-.46,.42,34,46.45),fiber,-147*Z)
-    atjoint('Liner','boot joint seal','P243-03',punched(32.05,.32,31.5,46.45),fiber,165*Z)
+    atjoint('Seal','flange paper gasket','P243-12',punched(-.5,.5,34,46.45),fiber,-147*Z)
+    atjoint('Liner','boot joint seal','P243-03',punched(32,.43,31.5,46.45),fiber,165*Z)
     cap=lathe([(30.7,32.43),(47,32.43),(47,34.15),(32.1,34.15),(30.6,40),
                (30.6,47),(31.6,48.4),(31.6,50.4),(29.2,50.4),(29.2,40)],[.2,.35,.35,.6,.8,.5,.5,.5,.35,.8])
     cap=trim(cap,orbit(cyl(39,0,31,4.3,6),bolts)+orbit(cyl(39,0,31,5.08,6),pins))
@@ -73,13 +73,22 @@ def axles():
     for j,a in enumerate(pins):
         v=point(a,39)
         atjoint('Dowel'+str(j+1),'split locating pin '+str(j+1),'P243-10',moved(radial(pin,a),v),turned,-185*Z)
-    plate=ring(46.2,32.25,34.24,2.25).common(box(-26.5,22,33,53,30,6))
-    plate=trim(plate,orbit(cyl(39,0,33,4.28,6),[60,120]))
+    # Use the cap face, not a display gap. Relieve the bolt-head edge
+    # to Ø9.2 at 45 degrees while keeping the Ø8.56 through passage.
+    cap_face=34.15
+    top=cap_face+2.25
+    # The cap flares into the boot neck with a 0.6 blend. Relieve only
+    # the inside lower corner, retaining the full bolt seat above it.
+    plate=lathe([(32.70,cap_face),(46.2,cap_face),(46.2,top),
+                 (32.25,top),(32.25,cap_face+.45)]).common(box(-26.5,22,33,53,30,6))
+    mouth=lathe([(0,33),(4.28,33),(4.28,top-.32),(5.2,top+.6),(0,top+.6)])
+    plate=trim(plate,orbit(moved(mouth,39*X),[60,120]))
     for j,a in enumerate([0,180]):
         atjoint('Bridge'+str(j+1),'paired bolt plate '+str(j+1),'P243-24',radial(plate,a),iron,210*Z)
-    screw=lathe([(0,-8.4),(3.5,-8.4),(3.95,-7.95),(3.95,36.6),
-                 (6.4,36.6),(6.4,43.8),(5.75,44.4),(0,44.4)])
-    socket=teeth(12,3.31,4.05,39.85,6)
+    screw=lathe([(0,top-45),(3.5,top-45),(3.95,top-44.55),(3.95,top),
+                 (6.4,top),(6.4,top+7.2),(5.75,top+7.8),(0,top+7.8)],
+                [0,0,0,.35,0,0,0,0])
+    socket=teeth(12,3.31,4.05,top+3.25,6)
     screw=screw.cut(socket)
     for j,a in enumerate(bolts):
         atjoint('Screw'+str(j+1),'M8 x 45 multiple tooth screw '+str(j+1),'P243-18',

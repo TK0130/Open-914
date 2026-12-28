@@ -1,0 +1,255 @@
+{
+  "RBPlateInR": [
+    "Keyed backing plate In R",
+    "P258-57",
+    "#485161",
+    [
+      0.0,
+      -48.0,
+      0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBPlateInL": [
+    "Keyed backing plate In L",
+    "P258-57",
+    "#485161",
+    [
+      0.0,
+      48.0,
+      0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBPadInR": [
+    "D30 grooved lining In R",
+    "P258-57",
+    "#998777",
+    [
+      0.0,
+      -22.0,
+      0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBPadInL": [
+    "D30 grooved lining In L",
+    "P258-57",
+    "#998777",
+    [
+      0.0,
+      22.0,
+      0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBPlateOutR": [
+    "Keyed backing plate Out R",
+    "P258-57",
+    "#485161",
+    [
+      -0.0,
+      48.0,
+      -0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBPlateOutL": [
+    "Keyed backing plate Out L",
+    "P258-57",
+    "#485161",
+    [
+      -0.0,
+      -48.0,
+      -0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBPadOutR": [
+    "D30 grooved lining Out R",
+    "P258-57",
+    "#998777",
+    [
+      -0.0,
+      22.0,
+      -0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBPadOutL": [
+    "D30 grooved lining Out L",
+    "P258-57",
+    "#998777",
+    [
+      -0.0,
+      -22.0,
+      -0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBHeavyR": [
+    "Heavy retaining pin, trial R",
+    "P258-36",
+    "#c59849",
+    [
+      -0.0,
+      86.0,
+      24.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBHeavyL": [
+    "Heavy retaining pin, trial L",
+    "P258-36",
+    "#c59849",
+    [
+      -0.0,
+      -86.0,
+      24.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBClipHeavyR": [
+    "Safety clip, Heavy pin R",
+    "P259-01",
+    "#bfc8c8",
+    [
+      -35.0,
+      -42.0,
+      25.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBClipHeavyL": [
+    "Safety clip, Heavy pin L",
+    "P259-01",
+    "#bfc8c8",
+    [
+      -35.0,
+      42.0,
+      25.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBSlimR": [
+    "Slim retaining pin, trial R",
+    "P258-35",
+    "#c59849",
+    [
+      -0.0,
+      86.0,
+      -24.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBSlimL": [
+    "Slim retaining pin, trial L",
+    "P258-35",
+    "#c59849",
+    [
+      -0.0,
+      -86.0,
+      -24.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBClipSlimR": [
+    "Safety clip, Slim pin R",
+    "P259-01",
+    "#bfc8c8",
+    [
+      -35.0,
+      -42.0,
+      -25.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBClipSlimL": [
+    "Safety clip, Slim pin L",
+    "P259-01",
+    "#bfc8c8",
+    [
+      -35.0,
+      42.0,
+      -25.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBLeafR": [
+    "Pad spring leaf R",
+    "P258-48",
+    "#e4b660",
+    [
+      -28.0,
+      0.0,
+      -0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBLeafL": [
+    "Pad spring leaf L",
+    "P258-48",
+    "#e4b660",
+    [
+      -28.0,
+      -0.0,
+      -0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBSaddleR": [
+    "Pad spring saddle R",
+    "P258-48",
+    "#e4b660",
+    [
+      -47.0,
+      0.0,
+      -0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBSaddleL": [
+    "Pad spring saddle L",
+    "P258-48",
+    "#e4b660",
+    [
+      -47.0,
+      -0.0,
+      -0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBRivetR": [
+    "Pad spring rivet R",
+    "P258-48",
+    "#997346",
+    [
+      -65.0,
+      0.0,
+      -0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBRivetL": [
+    "Pad spring rivet L",
+    "P258-48",
+    "#997346",
+    [
+      -65.0,
+      -0.0,
+      -0.0
+    ],
+    "Rear brake hardware"
+  ],
+  "RBEqual": [
+    "AP30 equal-hole backing comparison",
+    "P258-57",
+    "#657788",
+    [
+      0.0,
+      0.0,
+      28.0
+    ],
+    "Rear brake comparison"
+  ]
+}

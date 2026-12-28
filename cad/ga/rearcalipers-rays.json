@@ -1,0 +1,386 @@
+[
+  {
+    "degrees": 0,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 0,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 15,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 15,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 30,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 30,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 45,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 45,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 60,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 60,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 75,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 75,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 90,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 90,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 105,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 105,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 120,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 120,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 135,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 135,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 150,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 150,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 165,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 165,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 180,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 180,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 195,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 195,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 210,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 210,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 225,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 225,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 240,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 240,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 255,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 255,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 270,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 270,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 285,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 285,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 300,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 300,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 315,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 315,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 330,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 330,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  },
+  {
+    "degrees": 345,
+    "key": "RCBodyOutR",
+    "radius_mm": 129.7,
+    "wheel_inside_y_mm": 710.95263,
+    "part_outside_y_mm": 722.15,
+    "axial_gap_mm": -11.19737
+  },
+  {
+    "degrees": 345,
+    "key": "RCPistonOutR",
+    "radius_mm": 135,
+    "wheel_inside_y_mm": 710.69979,
+    "part_outside_y_mm": 713.7,
+    "axial_gap_mm": -3.00021
+  }
+]

@@ -1,0 +1,189 @@
+{
+  "OCCarrierR": [
+    "Outer pivot carrier, revised rib R",
+    "P242-14",
+    "#52636b",
+    [
+      0.0,
+      110.0,
+      0.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCBolt1R": [
+    "M10 x 55 full thread trial 1 R",
+    "P242-08",
+    "#c7a564",
+    [
+      -0.0,
+      -0.0,
+      -125.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCLock1R": [
+    "Split washer, seated 1 R",
+    "P242-10",
+    "#8997a5",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCBolt2R": [
+    "M10 x 55 full thread trial 2 R",
+    "P242-08",
+    "#c7a564",
+    [
+      -0.0,
+      -0.0,
+      -125.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCLock2R": [
+    "Split washer, seated 2 R",
+    "P242-10",
+    "#8997a5",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCBolt3R": [
+    "M10 x 55 full thread trial 3 R",
+    "P242-08",
+    "#c7a564",
+    [
+      -0.0,
+      -0.0,
+      -125.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCLock3R": [
+    "Split washer, seated 3 R",
+    "P242-10",
+    "#8997a5",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCInnerR": [
+    "Inner bracket, pump clearance trial R",
+    "P294-19",
+    "#849399",
+    [
+      -0.0,
+      -80.0,
+      -0.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCPadR": [
+    "Three tapped outer seats R",
+    "P294-19",
+    "#859497",
+    [
+      0.0,
+      0.0,
+      85.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCCarrierL": [
+    "Outer pivot carrier, revised rib L",
+    "P242-13",
+    "#52636b",
+    [
+      -0.0,
+      -110.0,
+      -0.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCBolt1L": [
+    "M10 x 55 full thread trial 1 L",
+    "P242-08",
+    "#c7a564",
+    [
+      -0.0,
+      -0.0,
+      -125.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCLock1L": [
+    "Split washer, seated 1 L",
+    "P242-10",
+    "#8997a5",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCBolt2L": [
+    "M10 x 55 full thread trial 2 L",
+    "P242-08",
+    "#c7a564",
+    [
+      -0.0,
+      -0.0,
+      -125.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCLock2L": [
+    "Split washer, seated 2 L",
+    "P242-10",
+    "#8997a5",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCBolt3L": [
+    "M10 x 55 full thread trial 3 L",
+    "P242-08",
+    "#c7a564",
+    [
+      -0.0,
+      -0.0,
+      -125.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCLock3L": [
+    "Split washer, seated 3 L",
+    "P242-10",
+    "#8997a5",
+    [
+      -0.0,
+      -0.0,
+      -55.0
+    ],
+    "Outer mount fit"
+  ],
+  "OCPadL": [
+    "Three tapped outer seats L",
+    "P294-23",
+    "#859497",
+    [
+      0.0,
+      0.0,
+      85.0
+    ],
+    "Outer mount fit"
+  ]
+}

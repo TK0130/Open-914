@@ -93,7 +93,7 @@ def clips():
         out.append(moved(spun(tab,Y,-math.degrees(math.atan2(6,173))),V(x,y+w/2-inset,-24+6*x/173)))
     return out
 
-def mount():
+def mount(front_rib=31):
     # Correspondence hypothesis A, B and C in the shim report. Three
     # slots in the bracket, circular holes in the stepped retaining plate.
     abc=[local(*picks[k]) for k in ('toe','top','large')]
@@ -106,7 +106,7 @@ def mount():
              [6,6,20,16,17,15],6)
     q=platform.fuse(cheek)
     for s in [-1,1]:
-        rib=profile([V(31*s,y,z) for y,z in [(706,40),(738,40),(738,7),(730,12)]],
+        rib=profile([V((front_rib if s<0 else 31)*s,y,z) for y,z in [(706,40),(738,40),(738,7),(730,12)]],
                     [2,0,2,5],s*3.2*X)
         q=q.fuse(rib)
     q=q.fuse(bore(0,736,0,16.5,9)).cut(bore(0,730,0,7.6,22)).removeSplitter()

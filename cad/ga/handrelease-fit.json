@@ -1,0 +1,9 @@
+{
+  "HRRing HRCoil": 0,
+  "HRRing HRRod": 0,
+  "HRCoil HRWasher": 0,
+  "HRCoil HRRod": 0,
+  "HRWasher HRRod": 0,
+  "HRRod HRPawl": 0,
+  "HRPawl HRBolt": 0
+}

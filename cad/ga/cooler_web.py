@@ -93,10 +93,10 @@ def publish(title):
                 continue
         with np.load(root/'build'/'ga'/(k+'.npz')) as mesh:
             v,f=mesh['v'],mesh['f']
-            if title in ('gutter','boge','dashseal','inclinedgear') and len(f)>22000:
+            if title in ('gutter','boge','dashseal','inclinedgear','axlepivots') and len(f)>22000:
                 sys.path.insert(0,str(root/'build'/'viewer-deps'))
                 import fast_simplification as fs
-                target=84000 if title=='dashseal' else 14000 if title=='inclinedgear' else 22000
+                target=36000 if title=='axlepivots' else 84000 if title=='dashseal' else 14000 if title=='inclinedgear' else 22000
                 v,f=fs.simplify(v,f,target_count=target,agg=8)
                 assert np.isfinite(v).all() and len(f)>10000
             v,f=split_creases(v,f)
@@ -246,6 +246,18 @@ if __name__=='__main__':
     publish('wheelends')
     publish('arms')
     publish('mounts')
+    publish('axlepivots')
+    publish('outermounts')
+    publish('crownends')
+    publish('rearbrakes')
+    publish('rearcalipers')
+    publish('rimtrial')
+    publish('brakeshields')
+    publish('brakecontrols')
+    publish('parkingcables')
+    publish('handrelease')
+    publish('brakehydraulics')
+    publish('brakecircuit')
     publish('rearhardware')
     publish('rearsway')
     publish('gutter')

@@ -1,0 +1,82 @@
+{
+  "IAR": {
+    "adjuster": 10.0,
+    "oldBore": 10.12,
+    "center": [
+      1543.0,
+      345.7,
+      219.0
+    ],
+    "minimumOverlap": 103.3961
+  },
+  "IAL": {
+    "adjuster": 10.0,
+    "oldBore": 10.12,
+    "center": [
+      1573.0,
+      -345.7,
+      219.0
+    ],
+    "minimumOverlap": 103.3961
+  },
+  "IBR": {
+    "adjuster": 10.0,
+    "oldBore": 10.12,
+    "center": [
+      1623.0,
+      345.7,
+      219.0
+    ],
+    "minimumOverlap": 103.3961
+  },
+  "IBL": {
+    "adjuster": 10.0,
+    "oldBore": 10.12,
+    "center": [
+      1493.0,
+      -345.7,
+      219.0
+    ],
+    "minimumOverlap": 103.3961
+  },
+  "EAR": {
+    "adjuster": 10.0,
+    "oldBore": 10.12,
+    "center": [
+      1499.0,
+      345.7,
+      219.0
+    ],
+    "minimumOverlap": 103.3961
+  },
+  "EAL": {
+    "adjuster": 10.0,
+    "oldBore": 10.12,
+    "center": [
+      1617.0,
+      -345.7,
+      219.0
+    ],
+    "minimumOverlap": 103.3961
+  },
+  "EBR": {
+    "adjuster": 10.0,
+    "oldBore": 10.12,
+    "center": [
+      1667.0,
+      345.7,
+      219.0
+    ],
+    "minimumOverlap": 103.3961
+  },
+  "EBL": {
+    "adjuster": 10.0,
+    "oldBore": 10.12,
+    "center": [
+      1449.0,
+      -345.7,
+      219.0
+    ],
+    "minimumOverlap": 103.3961
+  }
+}

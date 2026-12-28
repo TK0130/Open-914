@@ -1,0 +1,190 @@
+{
+  "PET90015100802": {
+    "number": "900 151 008 02",
+    "group": "WideWashers",
+    "dimensions": {
+      "bore": 8.4,
+      "outside": 24,
+      "height": 2,
+      "bevel": 0
+    },
+    "rows": [
+      "P305-24",
+      "P306-13",
+      "P322-02"
+    ],
+    "name": "Wide washer 8.4 x 24 x 2",
+    "color": "#a3a8a9",
+    "volume": 793.9432954152124,
+    "lo": [
+      0.0,
+      -24.0,
+      -1.0
+    ],
+    "hi": [
+      24.0,
+      0.0,
+      1.0
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET90015102702": {
+    "number": "900 151 027 02",
+    "group": "WideWashers",
+    "dimensions": {
+      "bore": 5.3,
+      "outside": 15,
+      "height": 1.2,
+      "bevel": 0
+    },
+    "rows": [
+      "P305-53",
+      "P365-43"
+    ],
+    "name": "Wide washer 5.3 x 15 x 1.2",
+    "color": "#a3a8a9",
+    "volume": 185.5833028255098,
+    "lo": [
+      30.0,
+      -15.0,
+      -0.6000000000000001
+    ],
+    "hi": [
+      45.0,
+      0.0,
+      0.6000000000000001
+    ],
+    "exchange": [
+      2.842170943040401e-14,
+      0.0
+    ]
+  },
+  "PET90015102703": {
+    "number": "900 151 027 03",
+    "group": "WideWashers",
+    "dimensions": {
+      "bore": 5.3,
+      "outside": 15,
+      "height": 1.2,
+      "bevel": 0
+    },
+    "rows": [
+      "P305-55",
+      "P365-45"
+    ],
+    "name": "Wide washer 5.3 x 15 x 1.2",
+    "color": "#a3a8a9",
+    "volume": 185.5833028255098,
+    "lo": [
+      0.0,
+      -45.0,
+      -0.6000000000000001
+    ],
+    "hi": [
+      15.0,
+      -30.0,
+      0.6000000000000001
+    ],
+    "exchange": [
+      2.842170943040401e-14,
+      0.0
+    ]
+  },
+  "PET90015102801": {
+    "number": "900 151 028 01",
+    "group": "WideWashers",
+    "dimensions": {
+      "bore": 4.3,
+      "outside": 12,
+      "height": 1,
+      "bevel": 0
+    },
+    "rows": [
+      "P261-18",
+      "P356-29",
+      "P356-51"
+    ],
+    "name": "Wide washer 4.3 x 12 x 1",
+    "color": "#a3a8a9",
+    "volume": 98.57532348801372,
+    "lo": [
+      21.0,
+      -42.0,
+      -0.5
+    ],
+    "hi": [
+      33.0,
+      -30.0,
+      0.5
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PET90015102802": {
+    "number": "900 151 028 02",
+    "group": "WideWashers",
+    "dimensions": {
+      "bore": 4.3,
+      "outside": 12,
+      "height": 1,
+      "bevel": 0
+    },
+    "rows": [
+      "P261-16",
+      "P356-27",
+      "P356-49"
+    ],
+    "name": "Wide washer 4.3 x 12 x 1",
+    "color": "#a3a8a9",
+    "volume": 98.57532348801372,
+    "lo": [
+      39.0,
+      -42.0,
+      -0.5
+    ],
+    "hi": [
+      51.0,
+      -30.0,
+      0.5
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  },
+  "PETN0116631": {
+    "number": "N 011 663 1",
+    "group": "WideWashers",
+    "dimensions": {
+      "bore": 3.7,
+      "outside": 11,
+      "height": 0.8,
+      "bevel": 0
+    },
+    "rows": [
+      "P383-34"
+    ],
+    "name": "Wide washer 3.7 x 11 x 0.8",
+    "color": "#a3a8a9",
+    "volume": 67.42486153134413,
+    "lo": [
+      0.0,
+      -62.0,
+      -0.4
+    ],
+    "hi": [
+      11.0,
+      -51.0,
+      0.40000000000000013
+    ],
+    "exchange": [
+      0.0,
+      0.0
+    ]
+  }
+}

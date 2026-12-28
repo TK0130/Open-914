@@ -1,0 +1,156 @@
+{
+  "APEndInR": [
+    "Threaded pivot end, trial In R",
+    "P242-05",
+    "#a3afb5",
+    [
+      -0.0,
+      -32.0,
+      -0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APNutInR": [
+    "M14 x 1.5 locknut In R",
+    "P242-17",
+    "#be9757",
+    [
+      -0.0,
+      -98.0,
+      -0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APRingInR": [
+    "Locking insert, displaced bore In R",
+    "P242-17",
+    "#437f9e",
+    [
+      -0.0,
+      -118.0,
+      -0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APFlatInR": [
+    "A15 washer In R",
+    "P242-19",
+    "#879aa5",
+    [
+      -0.0,
+      -68.0,
+      -0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APEndOutR": [
+    "Threaded pivot end, trial Out R",
+    "P242-05",
+    "#a3afb5",
+    [
+      0.0,
+      32.0,
+      0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APNutOutR": [
+    "M14 x 1.5 locknut Out R",
+    "P242-17",
+    "#be9757",
+    [
+      0.0,
+      98.0,
+      0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APRingOutR": [
+    "Locking insert, displaced bore Out R",
+    "P242-17",
+    "#437f9e",
+    [
+      0.0,
+      118.0,
+      0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APEndInL": [
+    "Threaded pivot end, trial In L",
+    "P242-02",
+    "#a3afb5",
+    [
+      0.0,
+      32.0,
+      0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APNutInL": [
+    "M14 x 1.5 locknut In L",
+    "P242-17",
+    "#be9757",
+    [
+      0.0,
+      98.0,
+      0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APRingInL": [
+    "Locking insert, displaced bore In L",
+    "P242-17",
+    "#437f9e",
+    [
+      0.0,
+      118.0,
+      0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APFlatInL": [
+    "A15 washer In L",
+    "P242-19",
+    "#879aa5",
+    [
+      0.0,
+      68.0,
+      0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APEndOutL": [
+    "Threaded pivot end, trial Out L",
+    "P242-02",
+    "#a3afb5",
+    [
+      -0.0,
+      -32.0,
+      -0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APNutOutL": [
+    "M14 x 1.5 locknut Out L",
+    "P242-17",
+    "#be9757",
+    [
+      -0.0,
+      -98.0,
+      -0.0
+    ],
+    "Rear pivot fit"
+  ],
+  "APRingOutL": [
+    "Locking insert, displaced bore Out L",
+    "P242-17",
+    "#437f9e",
+    [
+      -0.0,
+      -118.0,
+      -0.0
+    ],
+    "Rear pivot fit"
+  ]
+}

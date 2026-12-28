@@ -1,0 +1,200 @@
+{
+  "BSPlateR": [
+    "Formed rear disc shield R",
+    "P258-10",
+    "#626b70",
+    [
+      0.0,
+      42.0,
+      0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSPlateL": [
+    "Formed rear disc shield L",
+    "P258-10",
+    "#626b70",
+    [
+      -0.0,
+      -42.0,
+      -0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSStrapR": [
+    "Shield retaining bar R",
+    "P258-12",
+    "#98998e",
+    [
+      0.0,
+      70.0,
+      0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSStrapL": [
+    "Shield retaining bar L",
+    "P258-12",
+    "#98998e",
+    [
+      -0.0,
+      -70.0,
+      -0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSCarrierR": [
+    "Bearing carrier with shield bosses R",
+    "P242-05",
+    "#565d61",
+    [
+      -0.0,
+      -65.0,
+      -0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSCarrierL": [
+    "Bearing carrier with shield bosses L",
+    "P242-02",
+    "#565d61",
+    [
+      0.0,
+      65.0,
+      0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSLock1R": [
+    "B8 shield washer 1 R",
+    "P258-15",
+    "#bd995c",
+    [
+      0.0,
+      92.0,
+      0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSLock1L": [
+    "B8 shield washer 1 L",
+    "P258-15",
+    "#bd995c",
+    [
+      -0.0,
+      -92.0,
+      -0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSBolt1R": [
+    "M8 x 10 shield screw 1 R",
+    "P258-13",
+    "#abb6b8",
+    [
+      0.0,
+      118.0,
+      0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSBolt1L": [
+    "M8 x 10 shield screw 1 L",
+    "P258-13",
+    "#abb6b8",
+    [
+      -0.0,
+      -118.0,
+      -0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSLock2R": [
+    "B8 shield washer 2 R",
+    "P258-15",
+    "#bd995c",
+    [
+      0.0,
+      92.0,
+      0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSLock2L": [
+    "B8 shield washer 2 L",
+    "P258-15",
+    "#bd995c",
+    [
+      -0.0,
+      -92.0,
+      -0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSBolt2R": [
+    "M8 x 10 shield screw 2 R",
+    "P258-13",
+    "#abb6b8",
+    [
+      0.0,
+      118.0,
+      0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSBolt2L": [
+    "M8 x 10 shield screw 2 L",
+    "P258-13",
+    "#abb6b8",
+    [
+      -0.0,
+      -118.0,
+      -0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSLock3R": [
+    "B8 shield washer 3 R",
+    "P258-15",
+    "#bd995c",
+    [
+      0.0,
+      92.0,
+      0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSLock3L": [
+    "B8 shield washer 3 L",
+    "P258-15",
+    "#bd995c",
+    [
+      -0.0,
+      -92.0,
+      -0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSBolt3R": [
+    "M8 x 10 shield screw 3 R",
+    "P258-13",
+    "#abb6b8",
+    [
+      0.0,
+      118.0,
+      0.0
+    ],
+    "Rear brake shield"
+  ],
+  "BSBolt3L": [
+    "M8 x 10 shield screw 3 L",
+    "P258-13",
+    "#abb6b8",
+    [
+      -0.0,
+      -118.0,
+      -0.0
+    ],
+    "Rear brake shield"
+  ]
+}

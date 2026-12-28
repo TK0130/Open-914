@@ -1,0 +1,98 @@
+{
+  "PET111105213": {
+    "journal": [
+      -164,
+      -134
+    ],
+    "radius": 20,
+    "seatDepth": 10.2,
+    "flatRadius": 22.8,
+    "contactChord": 29.8234806821739,
+    "trial": [
+      {
+        "station": -149.08825965891305,
+        "overlap": {
+          "GACrank": 1733.830836,
+          "GATimingPinion": 186.536008,
+          "GAMain4": 280.855358,
+          "GAMain3": 0.0,
+          "GAOffsetCrank": 1733.830836,
+          "GAFanHub": 0.0,
+          "GAFanSeal": 0.0
+        }
+      },
+      {
+        "station": -149.0,
+        "overlap": {
+          "GACrank": 1735.03852,
+          "GATimingPinion": 186.536008,
+          "GAMain4": 280.855358,
+          "GAMain3": 0.0,
+          "GAOffsetCrank": 1735.03852,
+          "GAFanHub": 0.0,
+          "GAFanSeal": 0.0
+        }
+      },
+      {
+        "station": -148.91174034108695,
+        "overlap": {
+          "GACrank": 1736.722751,
+          "GATimingPinion": 186.536008,
+          "GAMain4": 280.855358,
+          "GAMain3": 0.0,
+          "GAOffsetCrank": 1736.722751,
+          "GAFanHub": 0.0,
+          "GAFanSeal": 0.0
+        }
+      }
+    ]
+  },
+  "PETN0127082": {
+    "journal": [
+      -178,
+      -166
+    ],
+    "radius": 16,
+    "seatDepth": 3.5,
+    "flatRadius": 17.5,
+    "contactChord": 11.532562594670797,
+    "trial": [
+      {
+        "station": -172.2337187026646,
+        "overlap": {
+          "GACrank": 113.275054,
+          "GATimingPinion": 0.0,
+          "GAMain4": 0.0,
+          "GAMain3": 0.0,
+          "GAOffsetCrank": 113.275054,
+          "GAFanHub": 24.680795,
+          "GAFanSeal": 9.714864
+        }
+      },
+      {
+        "station": -172.0,
+        "overlap": {
+          "GACrank": 113.275054,
+          "GATimingPinion": 0.0,
+          "GAMain4": 0.0,
+          "GAMain3": 0.0,
+          "GAOffsetCrank": 113.275054,
+          "GAFanHub": 23.333169,
+          "GAFanSeal": 9.714864
+        }
+      },
+      {
+        "station": -171.7662812973354,
+        "overlap": {
+          "GACrank": 113.275096,
+          "GATimingPinion": 0.0,
+          "GAMain4": 0.0,
+          "GAMain3": 0.0,
+          "GAOffsetCrank": 113.275096,
+          "GAFanHub": 21.985543,
+          "GAFanSeal": 9.714864
+        }
+      }
+    ]
+  }
+}

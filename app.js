@@ -124,6 +124,7 @@ const hardwareViews=['rearhardware','shockpin','pinball','shocknut','pivotlocks'
 const hardwarePart=o=>['Lower shock hardware','Pivot hardware'].includes(o.group);
 const jigViews=['mountcheck','mountleft','mountprofile','mountpad','mountboss','mountpair'];
 const mountStudy=o=>o.group==='Rear mount trial';
+const koni=o=>['Koni front inserts','Koni rear dampers'].includes(o.group);
 const pressureStudy=o=>['Brake pressure regulator','Brake tunnel line','Front distribution','Rear distribution','Front L brake hose','Front R brake hose','Rear L brake hose','Rear R brake hose'].includes(o.group);
 const regulatorBody=o=>o.group==='Brake pressure regulator';
 const banjoSet=o=>['HPMaster','HPBanjo','HPSeal10','HPSeal12','HPEye','HPLeftA','HPRightA'].includes(o.key);
@@ -340,6 +341,7 @@ const breatherExtras=new Set(('AuxGAHookA AuxGAHookF AuxGAPin AuxGAPlug AuxGASpr
  'InBootAL InBootAR InBootFL InBootFR TBCoil TBDisc TBLever TBScrewL TBScrewR TBSeal TBSpindle TBSwitch').split(' '));
 const breatherFit=o=>breatherGroups.includes(o.group)||breatherExtras.has(o.key)||(plugReview(o)&&!['VacPlenum','VacLine10'].includes(o.key));
 const serviceStudies={
+ ...Object.fromEntries(['koni','konifront','konirear'].map(k=>[k,['Koni','Koni','koni-dampers']])),
  ...Object.fromEntries(['brakecircuit','proportioning','banjo','frontlines','rearlines','tunnelpipe','fronthose','frontbrakehoser','rearhose','rearbrakehoser','brakeunion','hoseend'].map(k=>[k,['BrakeCircuit','BrakeCircuit','brake-circuit']])),
  ...Object.fromEntries(['brakesupply','brakemaster','warningcontact','pushrod','brakejar','fillerbasket','jarstrap','brakefeed','inletseats'].map(k=>[k,['BrakeHydraulics','BrakeHydraulics','brake-hydraulics']])),
  ...Object.fromEntries(['handrelease','ratchet','pushbutton'].map(k=>[k,['HandRelease','HandRelease','rear-brake-installation']])),
@@ -473,6 +475,9 @@ function cabinPrints(gl,prints){
 const movingUnit=o=>gaPart(o)||airPart(o)||gearbox(o)||o.group==='Clutch';
 const views={
  service:['Complete car',assembled,'Choose Entire vehicle or a subassembly beside Explode. Reassemble resets the slider. Pick a part to inspect below. FreeCAD includes the GA induction and fuel system. STEP contains the fuel loop.'],
+ koni:['Matched Koni dampers',koni,'PET specifies these front and rear replacements together. Maximum extension shown on the bench. Verify lengths against the PCG parts.'],
+ konifront:['Front Koni inserts',byGroup('Koni front inserts'),'Pilot, gland, wiper, stop and adjustable stems. The 446–622 mm Sport comparison is provisional.'],
+ konirear:['Rear Koni dampers',byGroup('Koni rear dampers'),'Lower eye, sleeve, split seat ring and dished spring support. The 335–545 mm Sport comparison is provisional.'],
  brakecircuit:['Brake lines · late 1974',pressureStudy,'Bench layout from chassis 47429 15752. Estimated routing and hose pose. Caliper connections are free ends.'],
  proportioning:['Rear pressure regulator',regulatorBody,'Three-port 914 355 065 01, external parts and mounting hardware. No pressure calibration or internal valve.'],
  banjo:['Master cylinder · front outlet',banjoSet,'Distribution eye, cross-drilled bolt, metal seals and two captive nuts. Explode to see the passages.'],
@@ -989,7 +994,7 @@ const views={
 };
 for(const n of [38,40])views['seal'+n]=['Seal · '+n+' mm',o=>o.group==='Seal'+n+' option'&&o.key.endsWith('L'),'Competing contact diameter assumptions. Verify the shaft and seal before choosing a profile.'];
 catalog.forEach((r,i)=>{r.i=i;r.rgb=[1,3,5].map(j=>parseInt(r.color.slice(j,j+2),16)/255)});
-for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study','GA cable trial','GA inclined rockers','GA revised rocker boxes','GA barrel rockers','GA heat exchanger trial','GA exhaust sections','GA pivot study','GA tube sections','GA retaining wires','GA slotted bearings',...slopeGroups,...gridGroups,'GA service bores','GA shaft fixture',...formedGroups,...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Brake pressure regulator','Brake tunnel line','Front distribution','Rear distribution','Front L brake hose','Front R brake hose','Rear L brake hose','Rear R brake hose','Brake master cylinder','Brake fluid reservoir','Reservoir connecting lines','Handbrake release','Parking brake cables','Rear wheel pressing','Rear brake shield','Rear brake controls','Rear caliper trial','Rear brake hardware','Rear brake comparison','Rear crown fit','Outer mount fit','Rear pivot fit','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
+for(const key of new Set(catalog.map(r=>r.group)))if(!['Lower windshield trim','GA cam timing study','GA cable trial','GA inclined rockers','GA revised rocker boxes','GA barrel rockers','GA heat exchanger trial','GA exhaust sections','GA pivot study','GA tube sections','GA retaining wires','GA slotted bearings',...slopeGroups,...gridGroups,'GA service bores','GA shaft fixture',...formedGroups,...bankServiceGroups,...bankGroups,...breatherGroups,...seatingGroups,...ventGroups,...emissionGroups,...sparkGroups,...loopGroups,...controlGroups,'GA air cleaner',...flowGroups,...inletGroups,'GA throttle',jetGroup,regulatorGroup,'Heater branch L','Heater branch R',railGroup,...hangerGroups,...fittingGroups,...connectionGroups,...exhaustGroups,...rearGroups,...detailGroups,...circuitGroups,...serviceGroups,...fuelGroups,...liftGroups,...spareGroups,...bayGroups,'Nose pressing','Nose plugs','Lock saddle','Lock screws','Hinge profile trial','Lower hood lock','Front release cable','Front hood assistance','Hood pressing','Front lid hinges','Front lid latch','Headlamp drains','Front rain gutter','Front lid seal','Front bulkhead seal','Boge dampers','Rear stabilizer','Sway links','Sway supports','Sway pin comparison','Lower shock hardware','Pivot hardware','Koni front inserts','Koni rear dampers','Brake pressure regulator','Brake tunnel line','Front distribution','Rear distribution','Front L brake hose','Front R brake hose','Rear L brake hose','Rear R brake hose','Brake master cylinder','Brake fluid reservoir','Reservoir connecting lines','Handbrake release','Parking brake cables','Rear wheel pressing','Rear brake shield','Rear brake controls','Rear caliper trial','Rear brake hardware','Rear brake comparison','Rear crown fit','Outer mount fit','Rear pivot fit','Rear mount trial','Arm structure','Arm pivot','Arm mounts','Bearing carriers','Bearing retainers','Bearing hardware','Camber shims','Trailing arm fasteners','Body station trial','Rear body trial','Rear wheelhouse trial','Rear spring','Rear damper mount'].includes(key)&&!key.startsWith('Cabin fit ')&&!key.startsWith('Registered ')&&!['Curved skins','Stock roller','Seat scans','GA cooler','Engine carrier','Engine isolators','Carrier ends','Firewall trial','Transmission mounts','Gearbox fork','Rear floor support'].includes(key))views[key]=[key,byGroup(key),'Component group in the review frame. Click a part to identify or isolate it.'];
 for(const [k,[name]] of Object.entries(views))G.add(new Option(name,k));
 const gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
 let program,az,el,zoom=1,pan=[0,0],active=[],pick=null,solo=false,hidden=new Set(),seq=0,ready=false;
@@ -1606,6 +1611,7 @@ function viewFor(o){
  if(bogePart(o))return 'boge';
  if(swayPart(o))return 'sway';
  if(crownFit(o))return 'rearmodule';
+ if(koni(o))return o.group==='Koni front inserts'?'konifront':'konirear';
  if(pressureStudy(o))return ({'Brake pressure regulator':'proportioning','Front distribution':'frontlines','Rear distribution':'rearlines','Brake tunnel line':'tunnelpipe','Front L brake hose':'fronthose','Front R brake hose':'frontbrakehoser','Rear L brake hose':'rearhose','Rear R brake hose':'rearbrakehoser'})[o.group];
  if(brakeMaster(o))return 'brakemaster';
  if(brakeTank(o))return 'brakejar';
@@ -1787,6 +1793,7 @@ function change(){
  else if(G.value==='outerbolt')pose(.46,-.24);
  else if(['brakefit','brakemodule','shields','steelrear'].includes(G.value))pose(-.66,-.29);
  else if(G.value==='brakeleft')pose(-2.48,-.29);
+ else if(['koni','konifront','konirear'].includes(G.value))pose(-1.36,.19);
  else if(['brakecircuit','tunnelpipe'].includes(G.value))pose(-1.22,.88);
  else if(['proportioning','banjo','hoseend','brakeunion'].includes(G.value))pose(1.02,.43);
  else if(['frontlines','rearlines'].includes(G.value))pose(-.39,.72);

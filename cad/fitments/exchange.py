@@ -56,7 +56,7 @@ def check_seam(path,key,a,b,dv,dc,adaptive=False):
     return False
 
 def check_fit(path,key,a,b,dv,dc):
-    engine=(path.stem=='RearCalipers' and key.startswith('RCBody')) or (path.stem=='OuterMounts' and key in ('OCPadL','OCPadR')) or key in ('VacPlenum','VacNeck','AuxGADistributor','AuxGASpring','AuxGAPin','TBHousing','InRunnerL','InRunnerR','InPlenum','FlowReturn','HungCover','SilencerCan','HeatTunnel','HeatBoxL','HeatBoxR','AirScroll','FuelCell','FuelCap','StowRim','ForkCover','TubC03','StrutCoil','ShockPinR','ShockPinL','SwayBar','BogeRodR','BogeRodL','HoodWeb','AssistCoilR','AssistCoilL') or key.startswith('GA') and (dv>.1 or dc>.001)
+    engine=(path.stem in ('RimTrial','BrakeControls','BrakeShields') and key.startswith(('BWCenter','BCInside','BSPlate','BSCarrier','BCSpring'))) or (path.stem=='RearCalipers' and key.startswith('RCBody')) or (path.stem=='OuterMounts' and key in ('OCPadL','OCPadR')) or key in ('VacPlenum','VacNeck','AuxGADistributor','AuxGASpring','AuxGAPin','TBHousing','InRunnerL','InRunnerR','InPlenum','FlowReturn','HungCover','SilencerCan','HeatTunnel','HeatBoxL','HeatBoxR','AirScroll','FuelCell','FuelCap','StowRim','ForkCover','TubC03','StrutCoil','ShockPinR','ShockPinL','SwayBar','BogeRodR','BogeRodL','HoodWeb','AssistCoilR','AssistCoilL') or key.startswith('GA') and (dv>.1 or dc>.001)
     if key in drive_keys or engine:
         # STEP can split a periodic edge on the bell. Probe both trimmed
         # boundaries and send both solids to the independent OCP integrator.
@@ -103,7 +103,7 @@ if __name__=='__main__':
     tail='Hatch' in sys.argv or 'Bumper' in sys.argv
     axle='FrontAxle' in sys.argv
     drive='Drivetrain' in sys.argv
-    ga=any(k in sys.argv for k in ('RearCalipers','OuterMounts','PortJoints','HeatShell','PivotBox','RailBox','RailArms','InclinedHeads','InclinedCase','InclinedGear','InclinedTubes','GridBarrels','GridCase','GridHeads','HeadFix','PortHeads','ShaftBench','RimHeads','CupArms','PressedBox','BankCooling','BankRods','BankLeads','BankFuel','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','PlugSeats','VacuumLines','AirControls','Throttle','Induction','HeaterFlow','HungExhaust','GAExhaust','EngineServices','GA20','Cooling','Transmission','Tub','Strut','RearHardware','RearSway','Boge','HoodDetail','Release','SpareFit','FuelTank','CowlServices'))
+    ga=any(k in sys.argv for k in ('RimTrial','BrakeControls','BrakeShields','RearCalipers','OuterMounts','PortJoints','HeatShell','PivotBox','RailBox','RailArms','InclinedHeads','InclinedCase','InclinedGear','InclinedTubes','GridBarrels','GridCase','GridHeads','HeadFix','PortHeads','ShaftBench','RimHeads','CupArms','PressedBox','BankCooling','BankRods','BankLeads','BankFuel','BankCore','BankHeads','BankIntake','BankExhaust','BankCylinders','PlugSeats','VacuumLines','AirControls','Throttle','Induction','HeaterFlow','HungExhaust','GAExhaust','EngineServices','GA20','Cooling','Transmission','Tub','Strut','RearHardware','RearSway','Boge','HoodDetail','Release','SpareFit','FuelTank','CowlServices'))
     pattern='-*.ga' if ga else '-*.drive' if drive else '-*.axle' if axle else '-*.glass' if glazing else '-*.tail' if tail else '-*.fit'
     for name in sys.argv[1:]:
         for src in sorted(build.glob(name+pattern)):
@@ -213,6 +213,10 @@ if __name__=='__main__':
     if sys.argv[1:]==['RearSway']:
         assert set(report)=={'RearSway-SwayBar'}
         (here.parent/'ga/sway-exchange.json').write_text(json.dumps(report,indent=2)+'\n')
+    if len(sys.argv)==2 and sys.argv[1] in ('RimTrial','BrakeControls','BrakeShields'):
+        name=sys.argv[1]
+        assert report
+        (here.parent/'ga'/(name.lower()+'-exchange.json')).write_text(json.dumps(report,indent=2)+'\n')
     if sys.argv[1:]==['RearCalipers']:
         assert set(report)=={'RearCalipers-RCBody'+end+s for end in ('In','Out') for s in 'RL'}
         (here.parent/'ga/rearcalipers-exchange.json').write_text(json.dumps(report,indent=2)+'\n')

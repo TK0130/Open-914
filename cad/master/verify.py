@@ -689,8 +689,10 @@ for a,blob in zip(pivot_rows,pivot_blobs):
 # separately from the published alternatives in the browser catalog.
 rear_new={}
 brake_pet={r['id']:r for r in map(json.loads,(root/'bom/6.jsonl').read_text(encoding='utf8').splitlines())}
-for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23),('RearCalipers',24)]:
-    pet_index=brake_pet if title in ('RearBrakes','RearCalipers') else jig_pet
+corner_meta={}
+corner_counts={'RimTrial':2,'BrakeShields':18,'BrakeControls':70,'ParkingCables':36,'HandRelease':6}
+pet_index={**jig_pet,**brake_pet,**{r['id']:r for r in map(json.loads,(root/'bom/7.jsonl').read_text(encoding='utf8').splitlines())}}
+for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23),('RearCalipers',24),*corner_counts.items()]:
     stem=title.lower()
     meta=read(ga_folder/(stem+'.json'))
     assert len(meta)==total and features(ga_folder/(title+'.FCStd'))=={k:'Part::Feature' for k in meta}
@@ -706,9 +708,44 @@ for title,total in [('OuterMounts',17),('CrownEnds',2),('RearBrakes',23),('RearC
         raw=zlib.decompress(base64.b64decode(blob,validate=True))
         assert len(raw)==6*a['count']+a['faces']*(12 if a['wide'] else 6)
         assert max(memoryview(raw)[6*a['count']:].cast('I' if a['wide'] else 'H'))<a['count']
-    if title=='RearCalipers':calipers=meta
+    if title in corner_counts:
+        corner_meta.update(meta)
+        if title not in ('ParkingCables','HandRelease'):
+            exchange=read(ga_folder/(stem+'-exchange.json'))
+            assert set(exchange)=={title+'-'+k for k in meta if k.startswith(('BWCenter','BCInside','BCSpring','BSCarrier','BSPlate'))}
+            for row in exchange.values():
+                assert row['boundary_mm']<.001 and row['adaptive_delta_mm3']<.1 and row['centroid_delta_mm']<.001
+    elif title=='RearCalipers':calipers=meta
     elif title=='RearBrakes':brakes=meta
     else:rear_new.update(meta)
+assert read(ga_folder/'parkingcables-fit.json')['PKTab PKReturn']==0
+release_fit=read(ga_folder/'handrelease-lever.json')
+assert len(release_fit)==13 and max(release_fit.values())<.001
+assert {'HRPawl ParkSector','HRRod ParkLever','HRBolt ParkLever'}<=set(release_fit)
+# The straight cable layout shares the rear fork geometry. Only the seated
+# terminals belong in the car. Exclude the original carriers and inner halves.
+expected={k for k in [*corner_meta,*brakes,*calipers,'RearDiscR','RearDiscL']
+          if not k.startswith(('PK','HR','RCBodyIn','RBEqual'))}
+assert len(expected)==136 and {k for k,t in features(ga_folder/'BrakeCorner.FCStd').items() if t=='Part::Feature'}==expected
+park=read(ga_folder/'brakecorner-check.json')
+assert park['parked_count']==1990 and park['retained']==1856 and park['new_parts']==90
+assert len(park['common_mm3'])>=578 and not park['conflicts_mm3'] and max(park['common_mm3'].values())<.001
+sweep=read(ga_folder/'brakecorner-sweep.json')
+assert len(sweep)>=108 and all(len(v)==2 and max(v)<.001 for v in sweep.values())
+for side in 'RL':
+    assert all(key+side in sweep for key in ['BCInside','BCCap','RCPistonOut','RCBodyOut','BSPlate'])
+    assert all('BSCarrier'+side+' '+key+side in park['common_mm3'] for key in ['RearStub','CVDowel1Out','CVScrew2Out','CVScrew3Out'])
+    for a,b in [('BCFork','PKFork'),('BCBolt','PKBolt'),('BCKL','PKClip')]:
+        assert corner_meta[a+side][1]==corner_meta[b+side][1]
+samples_new=read(ga_folder/'brakecorner-rays.json')
+for k,radius,gap in [('RCBodyOutR',129.7,16.64091),('RCPistonOutR',135,23.16364),('BCCapR',119.7,6.01875)]:
+    readings=[s for s in samples_new if s['key']==k]
+    assert [s['degrees'] for s in readings]==list(range(0,360,15))
+    for s in readings:
+        assert s['radius_mm']==radius and abs(s['axial_gap_mm']-gap)<.001
+        assert abs(s['wheel_inside_y_mm']-s['part_outside_y_mm']-s['axial_gap_mm'])<.00002
+mesh_roll=read(ga_folder/'brakecorner-gears.json')
+assert len(mesh_roll)==13 and max(mesh_roll)<.001
 # The wheel overlap is a measured failure of the static comparison.
 # Do not admit this study to the assembled car or drop other conflicts.
 cal_test=read(ga_folder/'rearcalipers-check.json')
@@ -2517,7 +2554,7 @@ for script in re.findall(r'<script src="([^"?]+)',(viewer/'index.html').read_tex
     entries,_=json.JSONDecoder().raw_decode(header[len(prefix):])
     browser_keys.extend(entry['key'] for entry in entries)
 assert len(browser_keys)==len(set(browser_keys))
-assert set(brakes)|set(calipers)<=set(browser_keys)
+assert set(brakes)|set(calipers)|set(corner_meta)<=set(browser_keys)
 assert f'{len(browser_keys):,} entries' in (here/'README.md').read_text(encoding='utf8')
 print(f"Master passed for {len(active)} STEP solids, {total:,} STL triangles, "
       f"{len(browser_keys)} browser entries, {len(ga_pairs)} GA engine pairs, {len(drive_tests)} drivetrain pairs, {len(mechanical_tests)} mechanical pairs, {len(cabin_tests)} cabin pairs, {len(stations)} gap samples, {len(seam_tests)} unibody, {len(intersections)} nose, {len(rear_fit)} rear body, {len(roof_fit)} roof, {len(glass_fit)} windshield, {tail_pairs} hatch and bumper, {len(contacts)} rocker, {len(axle_fit)} front suspension and steering, and {len(tests)} brake interference checks.")

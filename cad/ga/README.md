@@ -1430,13 +1430,56 @@ The pivot nut sections reproduce the earlier 0.5 inner allowance and 2 mm outer 
 2. Use FreeCAD Python for [rear_hardware.py](rear_hardware.py) and [hardware_check.py](hardware_check.py) after building the arms and mount study. [Bench interferences](rearhardware-fit.json) are checked on reopened solids. The thread checks compare successive flank locations in FreeCAD and STEP and test one indexed M18 pair per side.
 3. Run `python cad/fitments/exchange.py RearHardware` with OCP. Direct volume integration differed by 0.535 mm³ per pin. The [independent audit](hardware-exchange.json) checks trimmed boundaries and reduces the volume difference to 0.0053 mm³ or less. Run [hardware_sheet.py](hardware_sheet.py) with Pillow and publish rearhardware using [cooler_web.py](cooler_web.py).
 
+## Rear brake installation
+
+[Right rear corner](https://tk0130.github.io/Open-914/#brakefit) · [Left](https://tk0130.github.io/Open-914/#brakeleft) · [Wheel removed](https://tk0130.github.io/Open-914/#brakemodule) · [Parked car](https://tk0130.github.io/Open-914/#fittedcar) · [Both corners in FreeCAD](BrakeCorner.FCStd)
+
+**Image reference CAD pending physical verification.** The revised wheel clears the rear caliper in this static installation. The [earlier recessed wheel](#rear-caliper-trial) still fails and remains available for comparison. Use the dedicated parked-car view to inspect the revised pair. The baseline car and the earlier comparison views retain their original parts.
+
+![Section through the right rear pistons, parking shaft, adjusters, pads and crowned wheel](brake-section.svg)
+
+### Wheel and disc
+
+The [US PET wheel plate](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=251) and [wheel study](../fitments/README.md) identify the 5½J × 15 ET40 wheel, 914 361 016 00. The [mounted wheel photograph](https://forums.pelicanparts.com/uploads22/20131029_1241001383164904.jpg) and [loose wheel photograph](https://i.ebayimg.com/images/g/9z8AAOSwFHNlLdmc/s-l960.jpg) show the raised center, four reinforcing ribs and eight openings. The new section rises from the bolt land to a crown and returns to the vent band. The tooling radii, thickness and depth are estimates. The wheel center planes remain at ±691.5 mm and the mounting planes at ±731.5 mm. The barrel, bolt seats, 1,383 mm track, [282 × 9.5 mm rotor with 72.5 mm overall height](../discs/README.md), caliper ears, pad faces and piston positions retain their earlier datums.
+
+| Right-hand axial probe | Radius from axle | Recessed center | Crowned center |
+|---|---:|---:|---:|
+| Outer casting | 129.7 mm | −11.20 mm | +16.64 mm |
+| Outer piston | 135.0 mm | −3.00 mm | +23.16 mm |
+| Adjuster cover | 119.7 mm | Absent | +6.02 mm |
+
+These [axial readings](brakecorner-rays.json) cover 24 wheel angles at 15° increments. They do not establish minimum clearance. A separate [rotation check](brakecorner-sweep.json) tests a solid web with the cutouts filled and a second revolved envelope that bounds all four trimmed ribs against nearby brake parts on both sides. The [parked comparison](brakecorner-check.json) screens 1,990 occurrences and records 578 solid intersection tests. It checks new components against adjacent brake groups and the remaining vehicle using bounding boxes followed by solid intersections. It excludes superseded variants, the alternative pad and the straight cable layout. The pass limit is 0.001 mm³ of common volume. Existing vehicle-to-vehicle conflicts outside this comparison remain open.
+
+### Inspect the operating parts
+
+| Group | Geometry and checks |
+|---|---|
+| [Rear wheel](https://tk0130.github.io/Open-914/#steelrear) | [FreeCAD](RimTrial.FCStd) · [STEP](RimTrial.step) · [Exchange](rimtrial-exchange.json) |
+| [Complete caliper](https://tk0130.github.io/Open-914/#newcal) · [Parking lever](https://tk0130.github.io/Open-914/#parkbrake) · [Adjusters](https://tk0130.github.io/Open-914/#adjusters) · [Bleeders](https://tk0130.github.io/Open-914/#bleeders) | [Controls in FreeCAD](BrakeControls.FCStd) · [Controls STEP](BrakeControls.step) · [Internal fits](brakecontrols-fit.json) · [Exchange](brakecontrols-exchange.json) |
+| [Shield and carrier](https://tk0130.github.io/Open-914/#shields) | [FreeCAD](BrakeShields.FCStd) · [STEP](BrakeShields.step) · [Fits](brakeshields-fit.json) · [Exchange](brakeshields-exchange.json) |
+| [Cabin lever](https://tk0130.github.io/Open-914/#handrelease) · [Pawl](https://tk0130.github.io/Open-914/#ratchet) · [Button](https://tk0130.github.io/Open-914/#pushbutton) | [FreeCAD](HandRelease.FCStd) · [STEP](HandRelease.step) · [Internal fits](handrelease-fit.json) · [Lever checks](handrelease-lever.json) |
+| [Cables](https://tk0130.github.io/Open-914/#parkcables) · [Equalizer](https://tk0130.github.io/Open-914/#parkyoke) · [Front boots](https://tk0130.github.io/Open-914/#parkboots) · [Rear fork](https://tk0130.github.io/Open-914/#parkfork) | [Straight layout in FreeCAD](ParkingCables.FCStd) · [STEP](ParkingCables.step) · [Fits](parkingcables-fit.json) |
+
+* **Operating mechanism.** The [Porsche brake plate and parts list](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=257) and [PMB teardown photographs](https://pmbperformance.com/pages/diy-guide-rebuilding-your-porsche-914s-rear-brake-calipers) guide the shaft, seal, retainer, end closure, lever, stop, spring, cam flat and thrust button. The terminal fork straddles the 4.8 mm lever in a 5.4 mm slot. A nominal 6 mm grooved pin passes through the 6.2 mm holes. Orientation is provisional. The original caliper halves, pads and pins are shared where unchanged.
+* **Adjusters.** The [late 10 mm screw](https://www.autoatlanta.com/collections/brakes-wheels/products/rear-caliper-large-10mm-outer-brake-adjuster-914-late-cars) and PMB guide inform the shaft, 4 mm socket, outer M8 stem and 13 mm locknut. Each piston has an insert, coil, pressure cup and clip. The offset inner pinion, access plug, [10 × 14 × 1 mm copper washer](https://shop.wm.de/de/artikel/dichtringe-kupfer-10-x-14-x-1-f-s-kp10-din-7603-100625331) and outer cover are separate. The estimated 20/12 tooth pair on 11 mm centers has [13 interference samples](brakecorner-gears.json) through one tooth pitch. The stopper kit shares the existing four pad-pin clips.
+* **Bleeders.** [Late M7 × 1 application](https://pmbperformance.com/products/m7x1-bleeder-valves-for-late-porsche-914-73-76-quad-front-or-rear) gives two valves per rear caliper. The [dimensional comparator](https://partworks.de/Brake-caliper-bleed-screw-for-PORSCHE-911-F-G-930-914-944-924-928-90135297710) supplies the 7 mm wrench size, 16.5 mm reach and 33 mm overall trial length. The late four-cylinder rows have no printed number. The earlier comparator number is excluded. Cross drillings, cone seats, housing passages and rubber caps are visible in isolation.
+* **Shields.** Porsche lists two 914 352 801 00 plates, two bars, six M8 × 10 screws and six B8 × 15 washers. The 1 mm section, 84° caliper opening, 146 mm outer radius, rolled edge, twelve drawn pockets and three fastening locations per side approximate the illustration. The bosses end outside the bearing throat. The initial webs extended into the stub axle, dowel and CV screws. The corrected model preserves the original bore.
+* **Cabin release.** [PET 701-10](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=276) shows the late bent rod 3/1 with pawl 5, bolt 6, washer 10, spring 11 and ring 12. The new rod replaces the straight section in the dedicated lever view. Its hook passes through the pawl between the cheeks. The pawl uses the existing forward cheek hole. Seat spacing, spring turns, hook bend and tooth clearance remain estimates. The parked car retains its earlier cabin lever.
+* **Cable linkage.** The [Porsche controls plate](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=276), [914Rubber kit](https://914rubber.com/parking-brake-cable-kit-for-914) and [PMB clevis set](https://pmbperformance.com/products/handbrake-cable-grooved-clevis-pin-and-clip-for-porsche-914-4-914-6) guide the equalizer, forward pull, two sheaths, ferrules, nuts, bellows, clevises and locks. [Gemo replacement lengths](https://www.mhteile.com/p/6400-bremsanlage-gemo-handbremsseil-set-links-rechts-passend-fuer-alle-porsche-914-914650010s) of approximately 910 mm left and 1,770 mm right are assumed to be pin spans for this layout. The 168 mm forward pull is estimated. PET alternatives at positions 23 and 35 remain separate. Only the rear forks, pins and locks appear on the installed levers. The layout reuses these parts for inspection.
+
+**Physical checks still needed.** Measure the inner wheel face at the three probe radii, installed cap projection, disc offset, shield bolt pattern, lever clocking, cable reference lengths, bulkhead exits and spring anchors. The yoke pivots use concentric envelopes. One spring hook passes through the clip. The body-side anchor, cable route, clamp locations and preload remain unresolved. The CAD covers a static pose. It does not establish actuation, braking force, fluid sealing, thermal clearance, thread engagement, suspension travel or safe service fit.
+
+### Reproduce the comparison
+
+Run the generators in `cad/ga` with the project FreeCAD Python environment after generating the preceding rear brake and vehicle studies. Use `rim_trial.py`, `brake_shields.py`, `brake_controls.py`, `parking_cables.py` and `hand_release.py`. Run `cad/fitments/exchange.py` separately with each of `RimTrial`, `BrakeShields` and `BrakeControls` in the OCP environment. Refresh the registered service list with `node cad/ga/rear_car.cjs`. Run `brake_assembly.py`, `brake_corner.py`, `brake_rays.py` and `brake_section.py` with FreeCAD. The five new lowercase study names are registered in `cooler_web.py` for the browser export.
+
 ## Rear caliper trial
 
 [Right caliper and pads](https://tk0130.github.io/Open-914/#rearcaliper) · [Left caliper](https://tk0130.github.io/Open-914/#calleft) · [Castings](https://tk0130.github.io/Open-914/#calbody) · [Piston and seals](https://tk0130.github.io/Open-914/#calpiston) · [Inside half](https://tk0130.github.io/Open-914/#calbore) · [Carrier and disc](https://tk0130.github.io/Open-914/#caldisc) · [Wheel interference](https://tk0130.github.io/Open-914/#calrim)
 
 [FreeCAD](RearCalipers.FCStd) · [STEP](RearCalipers.step) · [24 solids](rearcalipers.json) · [Internal pairs](rearcalipers-fit.json) · [STEP comparison](rearcalipers-exchange.json) · [Vehicle checks](rearcalipers-check.json)
 
-**Both sides fail wheel clearance.** The outboard casting and piston overlap the center of the current steel wheel. The browser keeps the calipers separate from the car and shows the rim translucent in the interference view. The section below uses the intersection of the actual solids. No wheel, pad, disc or carrier dimensions were changed to clear the overlap.
+**Earlier comparison.** Both sides fail with the original wheel. See the [revised installation](#rear-brake-installation) for the crowned pressing. The outboard casting and piston overlap the center of the current steel wheel. The original interference view shows the rim translucent. The section below uses the intersection of the actual solids. No wheel, pad, disc or carrier dimensions were changed to clear the overlap.
 
 ![Right caliper, piston, pad, disc and wheel with overlapping material shaded red](caliper-section.svg)
 

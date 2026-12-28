@@ -25,6 +25,11 @@ viewer/outermounts.js binary
 viewer/crownends.js binary
 viewer/rearbrakes.js binary
 viewer/rearcalipers.js binary
+viewer/brakecontrols.js binary
+viewer/parkingcables.js binary
+viewer/handrelease.js binary
+viewer/brakeshields.js binary
+viewer/rimtrial.js binary
 viewer/rearhardware.js binary
 viewer/rearsway.js binary
 viewer/gutter.js binary

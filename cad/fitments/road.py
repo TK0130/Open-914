@@ -24,7 +24,7 @@ def tire(envelope=False):
         tool=spun(box(312,-1.35,-22,20,2.7,44),X,13*s)
         tools.extend(polar(at(tool,z=60*s),6*i+(1.5 if s>0 else 0)) for i in range(60))
     return q.cut(Part.makeCompound(tools))
-def rim():
+def rim(crowned=False,swept=False):
     # Dish drawn into a double-hump drop-center barrel. Recesses in the
     # pressing alternate with the four raised ribs around the wheel mounting pad.
     p=[(40,36.25),(40,86),(38,92),(31,101),(21,115),(19,134),(21,158),(24,168),
@@ -36,16 +36,32 @@ def rim():
        (23,134),(25,117),(36,102),(44,90),(45,84),(45,42),(49,40),(49,36.25)]
     r={1:4,2:7,4:11,5:45,6:24,7:5,8:2,9:4,10:5,12:1,14:1.2,15:1,18:2,19:2,21:2,
        23:5,24:6,25:5,26:4,27:1.4,29:2,30:2,33:1,34:2,36:2,38:4,39:5,40:20,41:35,42:9,43:10,44:7,45:4,46:1.6}
+    if crowned:
+        # Rear brake comparison. Preserve the mounting pad, ET40 and the
+        # entire barrel. The pressing rises from the bolt circle, then
+        # returns to the vent band. The original recessed study stays available.
+        p[2:8]=[(40,91),(43,98),(48,109),(49,125),(41,147),(24,168)]
+        p[40:46]=[(46,148),(53,126),(52,108),(46,96),(45,90),(45,84)]
+        r.update({1:0,2:7,3:16,4:12,5:18,6:26,7:5,40:28,41:21,42:14,43:13,44:5,45:0})
     q=turn(p,r)
+    if crowned:
+        limit=turn([(44,34),(44,89),(52,108),(53,126),(46,148),(32,167),(74,167),(74,34)],{1:5,2:14,3:20,4:22})
+        # Both pieces are surfaces of revolution. The full web contains
+        # all vent and bolt cuts and the limit encloses every trimmed rib.
+        if swept:return q,limit
     for i in range(4):
         # Radiused raised ribs, elongated tooling holes and ball-seat reliefs.
         rib=Part.makeLoft([rect(40,91,13,22,0,103),rect(37,82,13,34,0,100),
                 rect(32,69,12,45,0,86),rect(23,57,9,51,0,80)],True,True)
+        if crowned:
+            rib=Part.makeLoft([rect(42,111,13,41,0,100),rect(36,98,12,50,0,96),
+                    rect(28,86,10,58,0,92),rect(20,60,8,62,0,85)],True,True)
+            rib=rib.common(limit)
         rib=rib.cut(box(-40,20,-3,80,72,43))
         q=q.fuse(polar(rib,45+90*i))
         tool=cyl(65,0,38,7.8,12).fuse(Part.makeCone(7.8,12,3.6,V(65,0,41.5)))
         q=q.cut(polar(tool,90*i))
-        q=q.cut(polar(slab(7,15,3.35,30,26,0,55),45+90*i))
+        q=q.cut(polar(slab(7,15,3.35,30,36 if crowned else 26,0,55),45+90*i))
     # Punch eight curved ventilation openings.
     def end(r,a):return V(r*math.cos(math.radians(a)),r*math.sin(math.radians(a)),0)
     t=12.8

@@ -1,0 +1,772 @@
+{
+  "BCInsideR": [
+    "Late inner half with valve seats R",
+    "P258-30",
+    "#ba955b",
+    [
+      0.0,
+      -113.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCInsideL": [
+    "Late inner half with valve seats L",
+    "P258-27",
+    "#ba955b",
+    [
+      0.0,
+      113.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCBleedTopR": [
+    "M7 x 1 bleeder Top R",
+    "P258-42",
+    "#a2a9aa",
+    [
+      -0.0,
+      -79.0,
+      48.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCBleedTopL": [
+    "M7 x 1 bleeder Top L",
+    "P258-42",
+    "#a2a9aa",
+    [
+      -0.0,
+      79.0,
+      48.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCDustTopR": [
+    "Bleeder dust cap Top R",
+    "P258-45",
+    "#25282c",
+    [
+      -0.0,
+      -79.0,
+      79.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCDustTopL": [
+    "Bleeder dust cap Top L",
+    "P258-45",
+    "#25282c",
+    [
+      -0.0,
+      79.0,
+      79.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCBleedBottomR": [
+    "M7 x 1 bleeder Bottom R",
+    "P258-42",
+    "#a2a9aa",
+    [
+      0.0,
+      -79.0,
+      -48.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCBleedBottomL": [
+    "M7 x 1 bleeder Bottom L",
+    "P258-42",
+    "#a2a9aa",
+    [
+      0.0,
+      79.0,
+      -48.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCDustBottomR": [
+    "Bleeder dust cap Bottom R",
+    "P258-45",
+    "#25282c",
+    [
+      0.0,
+      -79.0,
+      -79.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCDustBottomL": [
+    "Bleeder dust cap Bottom L",
+    "P258-45",
+    "#25282c",
+    [
+      0.0,
+      79.0,
+      -79.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCScrollR": [
+    "Inner 10 mm adjuster and gear R",
+    "P258-30",
+    "#444b50",
+    [
+      0.0,
+      -60.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCScrollL": [
+    "Inner 10 mm adjuster and gear L",
+    "P258-27",
+    "#444b50",
+    [
+      0.0,
+      60.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCPinionR": [
+    "Offset adjuster pinion, 4 mm hex R",
+    "P258-30",
+    "#b9a16c",
+    [
+      -24.0,
+      -95.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCPinionL": [
+    "Offset adjuster pinion, 4 mm hex L",
+    "P258-27",
+    "#b9a16c",
+    [
+      -24.0,
+      95.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCOuterR": [
+    "Outer 10 mm adjuster and M8 stem R",
+    "P258-30",
+    "#444b50",
+    [
+      -0.0,
+      68.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCOuterL": [
+    "Outer 10 mm adjuster and M8 stem L",
+    "P258-27",
+    "#444b50",
+    [
+      -0.0,
+      -68.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCNutInR": [
+    "Piston adjuster insert In R",
+    "P258-30",
+    "#b9a16c",
+    [
+      0.0,
+      -26.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCNutInL": [
+    "Piston adjuster insert In L",
+    "P258-27",
+    "#b9a16c",
+    [
+      0.0,
+      26.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCSpringInR": [
+    "Adjuster return spring In R",
+    "P258-30",
+    "#666b6c",
+    [
+      0.0,
+      -36.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCSpringInL": [
+    "Adjuster return spring In L",
+    "P258-27",
+    "#666b6c",
+    [
+      0.0,
+      36.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCHatInR": [
+    "Spring pressure cup In R",
+    "P258-30",
+    "#a2a9aa",
+    [
+      0.0,
+      -44.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCHatInL": [
+    "Spring pressure cup In L",
+    "P258-27",
+    "#a2a9aa",
+    [
+      0.0,
+      44.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCCirclipInR": [
+    "Cup retaining clip In R",
+    "P258-30",
+    "#444b50",
+    [
+      0.0,
+      -50.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCCirclipInL": [
+    "Cup retaining clip In L",
+    "P258-27",
+    "#444b50",
+    [
+      0.0,
+      50.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCOSealInR": [
+    "Adjuster shaft seal In R",
+    "P258-30",
+    "#25282c",
+    [
+      0.0,
+      -78.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCOSealInL": [
+    "Adjuster shaft seal In L",
+    "P258-27",
+    "#25282c",
+    [
+      0.0,
+      78.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCNutOutR": [
+    "Piston adjuster insert Out R",
+    "P258-30",
+    "#b9a16c",
+    [
+      -0.0,
+      26.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCNutOutL": [
+    "Piston adjuster insert Out L",
+    "P258-27",
+    "#b9a16c",
+    [
+      -0.0,
+      -26.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCSpringOutR": [
+    "Adjuster return spring Out R",
+    "P258-30",
+    "#666b6c",
+    [
+      -0.0,
+      36.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCSpringOutL": [
+    "Adjuster return spring Out L",
+    "P258-27",
+    "#666b6c",
+    [
+      -0.0,
+      -36.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCHatOutR": [
+    "Spring pressure cup Out R",
+    "P258-30",
+    "#a2a9aa",
+    [
+      -0.0,
+      44.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCHatOutL": [
+    "Spring pressure cup Out L",
+    "P258-27",
+    "#a2a9aa",
+    [
+      -0.0,
+      -44.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCCirclipOutR": [
+    "Cup retaining clip Out R",
+    "P258-30",
+    "#444b50",
+    [
+      -0.0,
+      50.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCCirclipOutL": [
+    "Cup retaining clip Out L",
+    "P258-27",
+    "#444b50",
+    [
+      -0.0,
+      -50.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCOSealOutR": [
+    "Adjuster shaft seal Out R",
+    "P258-30",
+    "#25282c",
+    [
+      -0.0,
+      78.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCOSealOutL": [
+    "Adjuster shaft seal Out L",
+    "P258-27",
+    "#25282c",
+    [
+      -0.0,
+      -78.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCPlugR": [
+    "Inner access plug, 4 mm hex R",
+    "P259-05",
+    "#b9a16c",
+    [
+      0.0,
+      -161.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCPlugL": [
+    "Inner access plug, 4 mm hex L",
+    "P259-05",
+    "#b9a16c",
+    [
+      0.0,
+      161.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCCopperR": [
+    "10 x 14 x 1 sealing ring R",
+    "P259-08",
+    "#bb7248",
+    [
+      0.0,
+      -137.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCCopperL": [
+    "10 x 14 x 1 sealing ring L",
+    "P259-08",
+    "#bb7248",
+    [
+      0.0,
+      137.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCLockR": [
+    "Outer adjuster locknut AF13 R",
+    "P258-30",
+    "#b9a16c",
+    [
+      -0.0,
+      139.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCLockL": [
+    "Outer adjuster locknut AF13 L",
+    "P258-27",
+    "#b9a16c",
+    [
+      -0.0,
+      -139.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCClipR": [
+    "Outer adjuster stop clip R",
+    "P258-30",
+    "#444b50",
+    [
+      -0.0,
+      151.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCClipL": [
+    "Outer adjuster stop clip L",
+    "P258-27",
+    "#444b50",
+    [
+      -0.0,
+      -151.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCCapR": [
+    "Outer adjuster cover R",
+    "P259-07",
+    "#25282c",
+    [
+      -0.0,
+      179.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCCapL": [
+    "Outer adjuster cover L",
+    "P259-07",
+    "#25282c",
+    [
+      -0.0,
+      -179.0,
+      0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCShaftR": [
+    "Handbrake shaft with cam flat R",
+    "P258-30",
+    "#666b6c",
+    [
+      -0.0,
+      -53.0,
+      57.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCShaftL": [
+    "Handbrake shaft with cam flat L",
+    "P258-27",
+    "#666b6c",
+    [
+      -0.0,
+      53.0,
+      57.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCShaftSealR": [
+    "Handbrake spindle seal R",
+    "P258-30",
+    "#25282c",
+    [
+      -0.0,
+      -93.0,
+      19.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCShaftSealL": [
+    "Handbrake spindle seal L",
+    "P258-27",
+    "#25282c",
+    [
+      -0.0,
+      93.0,
+      19.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCRetainerR": [
+    "Spindle retaining clip R",
+    "P258-30",
+    "#444b50",
+    [
+      0.0,
+      -72.0,
+      -40.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCRetainerL": [
+    "Spindle retaining clip L",
+    "P258-27",
+    "#444b50",
+    [
+      0.0,
+      72.0,
+      -40.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCWelchR": [
+    "Shaft end closure R",
+    "P258-30",
+    "#a2a9aa",
+    [
+      0.0,
+      -72.0,
+      -72.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCWelchL": [
+    "Shaft end closure L",
+    "P258-27",
+    "#a2a9aa",
+    [
+      0.0,
+      72.0,
+      -72.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCSeatR": [
+    "Return spring seat R",
+    "P258-30",
+    "#b9a16c",
+    [
+      -0.0,
+      -92.0,
+      32.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCSeatL": [
+    "Return spring seat L",
+    "P258-27",
+    "#b9a16c",
+    [
+      -0.0,
+      92.0,
+      32.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCSpringLeverR": [
+    "Parking lever return spring R",
+    "P258-30",
+    "#b09a60",
+    [
+      -0.0,
+      -93.0,
+      62.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCSpringLeverL": [
+    "Parking lever return spring L",
+    "P258-27",
+    "#b09a60",
+    [
+      -0.0,
+      93.0,
+      62.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCLeverR": [
+    "Parking brake cable lever R",
+    "P258-30",
+    "#baa16c",
+    [
+      -0.0,
+      -93.0,
+      90.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCLeverL": [
+    "Parking brake cable lever L",
+    "P258-27",
+    "#baa16c",
+    [
+      -0.0,
+      93.0,
+      90.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCForkR": [
+    "Caliper clevis R",
+    "P277-55",
+    "#b9a16c",
+    [
+      0.0,
+      -144.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCForkL": [
+    "Caliper clevis L",
+    "P277-54",
+    "#b9a16c",
+    [
+      0.0,
+      144.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCBoltR": [
+    "A6 x 15 x 12 clevis pin R",
+    "P277-56",
+    "#a2a9aa",
+    [
+      0.0,
+      0.0,
+      61.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCBoltL": [
+    "A6 x 15 x 12 clevis pin L",
+    "P277-56",
+    "#a2a9aa",
+    [
+      0.0,
+      -0.0,
+      61.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCKLR": [
+    "KL clevis lock R",
+    "P277-60",
+    "#444b50",
+    [
+      0.0,
+      -0.0,
+      -51.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCKLL": [
+    "KL clevis lock L",
+    "P277-60",
+    "#444b50",
+    [
+      0.0,
+      0.0,
+      -51.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCStopR": [
+    "Lever stop pin R",
+    "P258-30",
+    "#666b6c",
+    [
+      -0.0,
+      -110.0,
+      45.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCStopL": [
+    "Lever stop pin L",
+    "P258-27",
+    "#666b6c",
+    [
+      -0.0,
+      110.0,
+      45.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCPusherR": [
+    "Cam thrust button R",
+    "P258-30",
+    "#a2a9aa",
+    [
+      0.0,
+      -88.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ],
+  "BCPusherL": [
+    "Cam thrust button L",
+    "P258-27",
+    "#a2a9aa",
+    [
+      0.0,
+      88.0,
+      -0.0
+    ],
+    "Rear brake controls"
+  ]
+}

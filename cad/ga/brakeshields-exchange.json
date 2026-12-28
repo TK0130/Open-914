@@ -1,0 +1,54 @@
+{
+  "BrakeShields-BSCarrierL": {
+    "faces": 205,
+    "edges": [
+      523,
+      523
+    ],
+    "boundary_mm": 3.6257260132850402e-06,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.07263834981131367,
+    "centroid_delta_mm": 1.1703137663286028e-05,
+    "volume_mm3": 208649.31028828316,
+    "adaptive_delta_mm3": 0.06714045023545623
+  },
+  "BrakeShields-BSCarrierR": {
+    "faces": 205,
+    "edges": [
+      523,
+      523
+    ],
+    "boundary_mm": 3.625725999565468e-06,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.07263834896730259,
+    "centroid_delta_mm": 1.1703136978902677e-05,
+    "volume_mm3": 208649.31028828316,
+    "adaptive_delta_mm3": 0.06714045014814474
+  },
+  "BrakeShields-BSPlateL": {
+    "faces": 343,
+    "edges": [
+      857,
+      857
+    ],
+    "boundary_mm": 9.850186366399808e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.00017388528067385778,
+    "centroid_delta_mm": 3.88339902327969e-09,
+    "volume_mm3": 47032.01300296918,
+    "adaptive_delta_mm3": 8.099654223769903e-06
+  },
+  "BrakeShields-BSPlateR": {
+    "faces": 343,
+    "edges": [
+      857,
+      857
+    ],
+    "boundary_mm": 5.3929757393527464e-11,
+    "face_probes": 0,
+    "volume_delta_mm3": 0.00017428107094019651,
+    "centroid_delta_mm": 3.815655678576892e-09,
+    "volume_mm3": 47032.0130029692,
+    "adaptive_delta_mm3": 8.493720088154078e-06
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "HRRing": [
+    "Button end ring",
+    "P277-27",
+    "#c49a5d",
+    [
+      -55.0,
+      -0.0,
+      -0.0
+    ],
+    "Handbrake release"
+  ],
+  "HRCoil": [
+    "Push button compression spring",
+    "P277-26",
+    "#62717b",
+    [
+      -26.0,
+      -0.0,
+      -0.0
+    ],
+    "Handbrake release"
+  ],
+  "HRWasher": [
+    "Release spring washer",
+    "P277-25",
+    "#b0aea3",
+    [
+      22.0,
+      0.0,
+      0.0
+    ],
+    "Handbrake release"
+  ],
+  "HRRod": [
+    "Bent late release rod and hook",
+    "P277-13",
+    "#b0aea3",
+    [
+      -0.0,
+      -38.0,
+      -0.0
+    ],
+    "Handbrake release"
+  ],
+  "HRPawl": [
+    "Handbrake ratchet pawl",
+    "P277-16",
+    "#bc955a",
+    [
+      -0.0,
+      -0.0,
+      -23.0
+    ],
+    "Handbrake release"
+  ],
+  "HRBolt": [
+    "Pawl shoulder pin",
+    "P277-17",
+    "#b0aea3",
+    [
+      0.0,
+      43.0,
+      0.0
+    ],
+    "Handbrake release"
+  ]
+}

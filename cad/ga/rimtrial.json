@@ -1,0 +1,24 @@
+{
+  "BWCenterR": [
+    "Crowned sport steel 5.5J x 15 ET40 R",
+    "P251-29",
+    "#b5bbbe",
+    [
+      0.0,
+      164.0,
+      0.0
+    ],
+    "Rear wheel pressing"
+  ],
+  "BWCenterL": [
+    "Crowned sport steel 5.5J x 15 ET40 L",
+    "P251-29",
+    "#b5bbbe",
+    [
+      -0.0,
+      -164.0,
+      -0.0
+    ],
+    "Rear wheel pressing"
+  ]
+}

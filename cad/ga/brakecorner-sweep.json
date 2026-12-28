@@ -1,0 +1,434 @@
+{
+  "BCInsideR": [
+    0,
+    0
+  ],
+  "BCBleedTopR": [
+    0,
+    0
+  ],
+  "BCDustTopR": [
+    0,
+    0
+  ],
+  "BCBleedBottomR": [
+    0,
+    0
+  ],
+  "BCDustBottomR": [
+    0,
+    0
+  ],
+  "BCScrollR": [
+    0,
+    0
+  ],
+  "BCPinionR": [
+    0,
+    0
+  ],
+  "BCOuterR": [
+    0,
+    0
+  ],
+  "BCNutInR": [
+    0,
+    0
+  ],
+  "BCSpringInR": [
+    0,
+    0
+  ],
+  "BCHatInR": [
+    0,
+    0
+  ],
+  "BCCirclipInR": [
+    0,
+    0
+  ],
+  "BCNutOutR": [
+    0,
+    0
+  ],
+  "BCSpringOutR": [
+    0,
+    0
+  ],
+  "BCHatOutR": [
+    0,
+    0
+  ],
+  "BCCirclipOutR": [
+    0,
+    0
+  ],
+  "BCOSealOutR": [
+    0,
+    0
+  ],
+  "BCLockR": [
+    0,
+    0
+  ],
+  "BCClipR": [
+    0,
+    0
+  ],
+  "BCCapR": [
+    0,
+    0
+  ],
+  "BCSeatR": [
+    0,
+    0
+  ],
+  "BCSpringLeverR": [
+    0,
+    0
+  ],
+  "BCStopR": [
+    0,
+    0
+  ],
+  "BSPlateR": [
+    0,
+    0
+  ],
+  "BSStrapR": [
+    0,
+    0
+  ],
+  "BSCarrierR": [
+    0,
+    0
+  ],
+  "BSLock1R": [
+    0,
+    0
+  ],
+  "BSBolt1R": [
+    0,
+    0
+  ],
+  "BSLock2R": [
+    0,
+    0
+  ],
+  "BSBolt2R": [
+    0,
+    0
+  ],
+  "BSLock3R": [
+    0,
+    0
+  ],
+  "BSBolt3R": [
+    0,
+    0
+  ],
+  "RCPistonInR": [
+    0,
+    0
+  ],
+  "RCSealInR": [
+    0,
+    0
+  ],
+  "RCBootInR": [
+    0,
+    0
+  ],
+  "RCRingInR": [
+    0,
+    0
+  ],
+  "RCBodyOutR": [
+    0,
+    0
+  ],
+  "RCPistonOutR": [
+    0,
+    0
+  ],
+  "RCSealOutR": [
+    0,
+    0
+  ],
+  "RCBootOutR": [
+    0,
+    0
+  ],
+  "RCRingOutR": [
+    0,
+    0
+  ],
+  "RCPortHighR": [
+    0,
+    0
+  ],
+  "RCPortLowR": [
+    0,
+    0
+  ],
+  "RBPlateInR": [
+    0,
+    0
+  ],
+  "RBPadInR": [
+    0,
+    0
+  ],
+  "RBPlateOutR": [
+    0,
+    0
+  ],
+  "RBPadOutR": [
+    0,
+    0
+  ],
+  "RBHeavyR": [
+    0,
+    0
+  ],
+  "RBClipHeavyR": [
+    0,
+    0
+  ],
+  "RBSlimR": [
+    0,
+    0
+  ],
+  "RBClipSlimR": [
+    0,
+    0
+  ],
+  "RBLeafR": [
+    0,
+    0
+  ],
+  "RBSaddleR": [
+    0,
+    0
+  ],
+  "RBRivetR": [
+    0,
+    0
+  ],
+  "BCInsideL": [
+    0,
+    0
+  ],
+  "BCBleedTopL": [
+    0,
+    0
+  ],
+  "BCDustTopL": [
+    0,
+    0
+  ],
+  "BCBleedBottomL": [
+    0,
+    0
+  ],
+  "BCDustBottomL": [
+    0,
+    0
+  ],
+  "BCScrollL": [
+    0,
+    0
+  ],
+  "BCPinionL": [
+    0,
+    0
+  ],
+  "BCOuterL": [
+    0,
+    0
+  ],
+  "BCNutInL": [
+    0,
+    0
+  ],
+  "BCSpringInL": [
+    0,
+    0
+  ],
+  "BCHatInL": [
+    0,
+    0
+  ],
+  "BCCirclipInL": [
+    0,
+    0
+  ],
+  "BCNutOutL": [
+    0,
+    0
+  ],
+  "BCSpringOutL": [
+    0,
+    0
+  ],
+  "BCHatOutL": [
+    0,
+    0
+  ],
+  "BCCirclipOutL": [
+    0,
+    0
+  ],
+  "BCOSealOutL": [
+    0,
+    0
+  ],
+  "BCLockL": [
+    0,
+    0
+  ],
+  "BCClipL": [
+    0,
+    0
+  ],
+  "BCCapL": [
+    0,
+    0
+  ],
+  "BCSeatL": [
+    0,
+    0
+  ],
+  "BCSpringLeverL": [
+    0,
+    0
+  ],
+  "BCStopL": [
+    0,
+    0
+  ],
+  "BSPlateL": [
+    0,
+    0
+  ],
+  "BSStrapL": [
+    0,
+    0
+  ],
+  "BSCarrierL": [
+    0,
+    0
+  ],
+  "BSLock1L": [
+    0,
+    0
+  ],
+  "BSBolt1L": [
+    0,
+    0
+  ],
+  "BSLock2L": [
+    0,
+    0
+  ],
+  "BSBolt2L": [
+    0,
+    0
+  ],
+  "BSLock3L": [
+    0,
+    0
+  ],
+  "BSBolt3L": [
+    0,
+    0
+  ],
+  "RCPistonInL": [
+    0,
+    0
+  ],
+  "RCSealInL": [
+    0,
+    0
+  ],
+  "RCBootInL": [
+    0,
+    0
+  ],
+  "RCRingInL": [
+    0,
+    0
+  ],
+  "RCBodyOutL": [
+    0,
+    0
+  ],
+  "RCPistonOutL": [
+    0,
+    0
+  ],
+  "RCSealOutL": [
+    0,
+    0
+  ],
+  "RCBootOutL": [
+    0,
+    0
+  ],
+  "RCRingOutL": [
+    0,
+    0
+  ],
+  "RCPortHighL": [
+    0,
+    0
+  ],
+  "RCPortLowL": [
+    0,
+    0
+  ],
+  "RBPlateInL": [
+    0,
+    0
+  ],
+  "RBPadInL": [
+    0,
+    0
+  ],
+  "RBPlateOutL": [
+    0,
+    0
+  ],
+  "RBPadOutL": [
+    0,
+    0
+  ],
+  "RBHeavyL": [
+    0,
+    0
+  ],
+  "RBClipHeavyL": [
+    0,
+    0
+  ],
+  "RBSlimL": [
+    0,
+    0
+  ],
+  "RBClipSlimL": [
+    0,
+    0
+  ],
+  "RBLeafL": [
+    0,
+    0
+  ],
+  "RBSaddleL": [
+    0,
+    0
+  ],
+  "RBRivetL": [
+    0,
+    0
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "RimTrial-BWCenterL": {
+    "faces": 357,
+    "edges": [
+      1016,
+      1016
+    ],
+    "boundary_mm": 1.0571730191374838e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.4164170066360384,
+    "centroid_delta_mm": 7.526524457660667e-09,
+    "volume_mm3": 1363330.7679263726,
+    "adaptive_delta_mm3": 3.871973603963852e-05
+  },
+  "RimTrial-BWCenterR": {
+    "faces": 357,
+    "edges": [
+      1016,
+      1016
+    ],
+    "boundary_mm": 1.0573273193358584e-10,
+    "face_probes": 0,
+    "volume_delta_mm3": 1.4164170045405626,
+    "centroid_delta_mm": 7.526572062707629e-09,
+    "volume_mm3": 1363330.7679263682,
+    "adaptive_delta_mm3": 3.871787339448929e-05
+  }
+}

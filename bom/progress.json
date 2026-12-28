@@ -262,7 +262,7 @@
   "P251-29": {
     "state": "Study",
     "path": "cad/fitments/Road.step",
-    "note": "1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four road positions. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. See cad/ga/SpareFit.step for StowRim. Fifth ET40 sport wheel, face down."
+    "note": "1974 sport steel wheel. 5.5J x 15 H2 ET40, 4 x 130. Four road positions. See cad/ga/wheel-audit.json for rear tire interference checks at zero and nominal camber. See cad/ga/SpareFit.step for StowRim. Fifth ET40 sport wheel, face down. See cad/ga/RimTrial.step for BWCenterR BWCenterL. Crowned rear center study. ET40 and the mounting plane retained. Image reference CAD."
   },
   "P251-31": {
     "state": "Study",
@@ -1097,7 +1097,7 @@
   "P277-13": {
     "state": "Study",
     "path": "cad/controls/Controls.step",
-    "note": "ParkRod. Release pushrod, straight section. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits."
+    "note": "ParkRod. Release pushrod, straight section. Image reference study. Shared rows include assembly details. See cad/controls for sources and limits. See cad/ga/HandRelease.step for HRRod. Bent late release rod and hook. Static late hand lever, PET 701-10. Image reference CAD."
   },
   "P277-24": {
     "state": "Study",
@@ -2332,12 +2332,12 @@
   "P242-02": {
     "state": "Study",
     "path": "cad/ga/TrailingArms.FCStd",
-    "note": "WESeatL TATubeL TAShaftL TAEndInL TABushInL TAEndOutL TABushOutL TAInnerL TAOuterL TAThroatL TAPassageL TAEyeL TABraceL TAStay1L TAStay2L TAStay3L Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md. APEndInL APEndOutL Trial 26 mm threaded ends in PivotAssembly.FCStd."
+    "note": "WESeatL TATubeL TAShaftL TAEndInL TABushInL TAEndOutL TABushOutL TAInnerL TAOuterL TAThroatL TAPassageL TAEyeL TABraceL TAStay1L TAStay2L TAStay3L Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md. APEndInL APEndOutL Trial 26 mm threaded ends in PivotAssembly.FCStd. See cad/ga/BrakeShields.step for BSCarrierL. Shield, three mounting seats and retaining hardware. Profile and bolt pattern estimated. Image reference CAD."
   },
   "P242-05": {
     "state": "Study",
     "path": "cad/ga/TrailingArms.FCStd",
-    "note": "WESeatR TATubeR TAShaftR TAEndInR TABushInR TAEndOutR TABushOutR TAInnerR TAOuterR TAThroatR TAPassageR TAEyeR TABraceR TAStay1R TAStay2R TAStay3R Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md. APEndInR APEndOutR Trial 26 mm threaded ends in PivotAssembly.FCStd."
+    "note": "WESeatR TATubeR TAShaftR TAEndInR TABushInR TAEndOutR TABushOutR TAInnerR TAOuterR TAThroatR TAPassageR TAEyeR TABraceR TAStay1R TAStay2R TAStay3R Trailing arm with bearing seat, hollow pressings, sleeves, stays, pivot shaft and bushes. Line tabs inferred. Static console conflicts remain. See cad/ga/README.md. APEndInR APEndOutR Trial 26 mm threaded ends in PivotAssembly.FCStd. See cad/ga/BrakeShields.step for BSCarrierR. Shield, three mounting seats and retaining hardware. Profile and bolt pattern estimated. Image reference CAD."
   },
   "P242-31": {
     "state": "Study",
@@ -7392,12 +7392,12 @@
   "P258-27": {
     "state": "Study",
     "path": "cad/ga/RearCalipers.step",
-    "note": "RCBodyInL RCPistonInL RCSealInL RCBodyOutL RCPistonOutL RCSealOutL RCPortHighL RCPortLowL. Partial left 914-4 fixed caliper. Split body, 33 x 30 replacement cups, bore and transfer seals. Missing adjusters, lever and fluid hardware. Outer piston and casting intersect the modeled wheel. See cad/ga/README.md."
+    "note": "RCBodyInL RCPistonInL RCSealInL RCBodyOutL RCPistonOutL RCSealOutL RCPortHighL RCPortLowL. Partial left 914-4 fixed caliper. Split body, 33 x 30 replacement cups, bore and transfer seals. Missing adjusters, lever and fluid hardware. Outer piston and casting intersect the modeled wheel. See cad/ga/README.md. See cad/ga/BrakeControls.step for BCInsideL BCScrollL BCPinionL BCOuterL BCNutInL BCSpringInL BCHatInL BCCirclipInL BCOSealInL BCNutOutL BCSpringOutL BCHatOutL BCCirclipOutL BCOSealOutL BCLockL BCClipL BCShaftL BCShaftSealL BCRetainerL BCWelchL BCSeatL BCSpringLeverL BCLeverL BCStopL BCPusherL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD."
   },
   "P258-30": {
     "state": "Study",
     "path": "cad/ga/RearCalipers.step",
-    "note": "RCBodyInR RCPistonInR RCSealInR RCBodyOutR RCPistonOutR RCSealOutR RCPortHighR RCPortLowR. Partial right 914-4 fixed caliper. Split body, 33 x 30 replacement cups, bore and transfer seals. Missing adjusters, lever and fluid hardware. Outer piston and casting intersect the modeled wheel. See cad/ga/README.md."
+    "note": "RCBodyInR RCPistonInR RCSealInR RCBodyOutR RCPistonOutR RCSealOutR RCPortHighR RCPortLowR. Partial right 914-4 fixed caliper. Split body, 33 x 30 replacement cups, bore and transfer seals. Missing adjusters, lever and fluid hardware. Outer piston and casting intersect the modeled wheel. See cad/ga/README.md. See cad/ga/BrakeControls.step for BCInsideR BCScrollR BCPinionR BCOuterR BCNutInR BCSpringInR BCHatInR BCCirclipInR BCOSealInR BCNutOutR BCSpringOutR BCHatOutR BCCirclipOutR BCOSealOutR BCLockR BCClipR BCShaftR BCShaftSealR BCRetainerR BCWelchR BCSeatR BCSpringLeverR BCLeverR BCStopR BCPusherR. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD."
   },
   "P258-38": {
     "state": "Study",
@@ -7408,5 +7408,150 @@
     "state": "Study",
     "path": "cad/ga/RearCalipers.step",
     "note": "RCRingInR RCRingInL RCRingOutR RCRingOutL. Four rear dust boot retaining wires, open ends and circular section. Trial installed shape from ATE kit photos. Free diameter and wire gauge need measurement. See cad/ga/README.md."
+  },
+  "P258-10": {
+    "state": "Study",
+    "path": "cad/ga/BrakeShields.step",
+    "note": "BSPlateR BSPlateL. Shield, three mounting seats and retaining hardware. Profile and bolt pattern estimated. Image reference CAD."
+  },
+  "P258-12": {
+    "state": "Study",
+    "path": "cad/ga/BrakeShields.step",
+    "note": "BSStrapR BSStrapL. Shield, three mounting seats and retaining hardware. Profile and bolt pattern estimated. Image reference CAD."
+  },
+  "P258-13": {
+    "state": "Study",
+    "path": "cad/ga/BrakeShields.step",
+    "note": "BSBolt1R BSBolt1L BSBolt2R BSBolt2L BSBolt3R BSBolt3L. Shield, three mounting seats and retaining hardware. Profile and bolt pattern estimated. Image reference CAD."
+  },
+  "P258-15": {
+    "state": "Study",
+    "path": "cad/ga/BrakeShields.step",
+    "note": "BSLock1R BSLock1L BSLock2R BSLock2L BSLock3R BSLock3L. Shield, three mounting seats and retaining hardware. Profile and bolt pattern estimated. Image reference CAD."
+  },
+  "P258-42": {
+    "state": "Study",
+    "path": "cad/ga/BrakeControls.step",
+    "note": "BCBleedTopR BCBleedTopL BCBleedBottomR BCBleedBottomL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD."
+  },
+  "P258-45": {
+    "state": "Study",
+    "path": "cad/ga/BrakeControls.step",
+    "note": "BCDustTopR BCDustTopL BCDustBottomR BCDustBottomL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD."
+  },
+  "P259-05": {
+    "state": "Study",
+    "path": "cad/ga/BrakeControls.step",
+    "note": "BCPlugR BCPlugL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD."
+  },
+  "P259-07": {
+    "state": "Study",
+    "path": "cad/ga/BrakeControls.step",
+    "note": "BCCapR BCCapL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD."
+  },
+  "P259-08": {
+    "state": "Study",
+    "path": "cad/ga/BrakeControls.step",
+    "note": "BCCopperR BCCopperL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD."
+  },
+  "P277-54": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "In cad/ga/BrakeControls.step, BCForkL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD. Straight layout includes PKEyeL PKPinL PKWireL PKFerruleL PKNut1L PKNut2L PKSheathL PKTailL PKForkL. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-55": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "In cad/ga/BrakeControls.step, BCForkR. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD. Straight layout includes PKEyeR PKPinR PKWireR PKFerruleR PKNut1R PKNut2R PKSheathR PKTailR PKForkR. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-56": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "In cad/ga/BrakeControls.step, BCBoltR BCBoltL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD. Straight layout includes PKBoltL PKBoltR. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-60": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "In cad/ga/BrakeControls.step, BCKLR BCKLL. Late four-cylinder brake controls. Thread envelopes and static operating parts. Image reference CAD. Straight layout includes PKClipL PKClipR. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-47": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "PKPull. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-48": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "PKFrontPin. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-49": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "PKYoke. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-50": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "PKLinkPin. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-51": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "PKLinkLock PKFrontLock PKLockL PKLockR. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-52": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "PKTab. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-53": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "PKReturn. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-58": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "PKBootL PKBootR. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P277-59": {
+    "state": "Study",
+    "path": "cad/ga/ParkingCables.step",
+    "note": "PKBellowsL PKBellowsR. Straight bench layout only. Unverified eye spacing and end details. Image reference CAD."
+  },
+  "P259-02": {
+    "state": "Study",
+    "path": "cad/ga/BrakeControls.step",
+    "note": "Stopper kit. See P259-05, P259-07 and P259-08 here and P259-06 clips in RearBrakes.step. Image reference CAD."
+  },
+  "P259-06": {
+    "state": "Study",
+    "path": "cad/ga/RearBrakes.step",
+    "note": "P259-01 uses the same 901 351 955 10 clips. Shared four occurrences in stopper kit P259-02. Image reference CAD."
+  },
+  "P277-27": {
+    "state": "Study",
+    "path": "cad/ga/HandRelease.step",
+    "note": "HRRing. Button end ring. Static late hand lever, PET 701-10. Image reference CAD."
+  },
+  "P277-26": {
+    "state": "Study",
+    "path": "cad/ga/HandRelease.step",
+    "note": "HRCoil. Push button compression spring. Static late hand lever, PET 701-10. Image reference CAD."
+  },
+  "P277-25": {
+    "state": "Study",
+    "path": "cad/ga/HandRelease.step",
+    "note": "HRWasher. Release spring washer. Static late hand lever, PET 701-10. Image reference CAD."
+  },
+  "P277-16": {
+    "state": "Study",
+    "path": "cad/ga/HandRelease.step",
+    "note": "HRPawl. Handbrake ratchet pawl. Static late hand lever, PET 701-10. Image reference CAD."
+  },
+  "P277-17": {
+    "state": "Study",
+    "path": "cad/ga/HandRelease.step",
+    "note": "HRBolt. Pawl shoulder pin. Static late hand lever, PET 701-10. Image reference CAD."
   }
 }

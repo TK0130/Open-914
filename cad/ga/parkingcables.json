@@ -1,0 +1,398 @@
+{
+  "PKYoke": [
+    "Twin cable equalizer",
+    "P277-49",
+    "#c59e5f",
+    [
+      -0.0,
+      -0.0,
+      -30.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKPull": [
+    "Forward cable, estimated eye spacing",
+    "P277-47",
+    "#aab7bd",
+    [
+      -44.0,
+      -0.0,
+      -0.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKLinkPin": [
+    "Pull pivot Link",
+    "P277-50",
+    "#aab7bd",
+    [
+      0.0,
+      0.0,
+      32.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKLinkLock": [
+    "External lock Link",
+    "P277-51",
+    "#3a4248",
+    [
+      -0.0,
+      -0.0,
+      -43.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKFrontPin": [
+    "Pull pivot Front",
+    "P277-48",
+    "#aab7bd",
+    [
+      -0.0,
+      -23.0,
+      -0.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKFrontLock": [
+    "External lock Front",
+    "P277-51",
+    "#3a4248",
+    [
+      0.0,
+      25.0,
+      0.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKTab": [
+    "Return spring clip",
+    "P277-52",
+    "#aab7bd",
+    [
+      0.0,
+      0.0,
+      51.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKReturn": [
+    "Equalizer spring with formed hooks",
+    "P277-53",
+    "#c59e5f",
+    [
+      0.0,
+      0.0,
+      45.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKEyeL": [
+    "Front cable eye L",
+    "P277-54",
+    "#aab7bd",
+    [
+      0.0,
+      -12.0,
+      16.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKPinL": [
+    "Equalizer eye pin L",
+    "P277-54",
+    "#c59e5f",
+    [
+      0.0,
+      -12.0,
+      32.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKLockL": [
+    "Eye pin lock L",
+    "P277-51",
+    "#3a4248",
+    [
+      -0.0,
+      -12.0,
+      -42.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKWireL": [
+    "Inner cable 910 mm trial L",
+    "P277-54",
+    "#aab7bd",
+    [
+      0.0,
+      -12.0,
+      15.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKBellowsL": [
+    "Forward bellows L",
+    "P277-59",
+    "#272c30",
+    [
+      0.0,
+      -12.0,
+      35.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKFerruleL": [
+    "Forward adjusting ferrule L",
+    "P277-54",
+    "#aab7bd",
+    [
+      -0.0,
+      -12.0,
+      -25.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKNut1L": [
+    "Cable jam nut 1 L",
+    "P277-54",
+    "#c59e5f",
+    [
+      -32.0,
+      -12.0,
+      -36.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKNut2L": [
+    "Cable jam nut 2 L",
+    "P277-54",
+    "#c59e5f",
+    [
+      -16.0,
+      -12.0,
+      -36.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKSheathL": [
+    "Flexible outer casing L",
+    "P277-54",
+    "#3a4248",
+    [
+      -0.0,
+      -12.0,
+      -14.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKTailL": [
+    "Rear housing stop L",
+    "P277-54",
+    "#aab7bd",
+    [
+      -0.0,
+      -12.0,
+      -25.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKBootL": [
+    "Rear sleeve L",
+    "P277-58",
+    "#272c30",
+    [
+      0.0,
+      -12.0,
+      32.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKForkL": [
+    "Caliper clevis L",
+    "P277-54",
+    "#c59e5f",
+    [
+      24.0,
+      -12.0,
+      0.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKBoltL": [
+    "A6 x 15 x 12 clevis pin L",
+    "P277-56",
+    "#aab7bd",
+    [
+      0.0,
+      -12.0,
+      30.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKClipL": [
+    "KL clevis lock L",
+    "P277-60",
+    "#3a4248",
+    [
+      -0.0,
+      -12.0,
+      -30.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKEyeR": [
+    "Front cable eye R",
+    "P277-55",
+    "#aab7bd",
+    [
+      0.0,
+      12.0,
+      16.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKPinR": [
+    "Equalizer eye pin R",
+    "P277-55",
+    "#c59e5f",
+    [
+      0.0,
+      12.0,
+      32.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKLockR": [
+    "Eye pin lock R",
+    "P277-51",
+    "#3a4248",
+    [
+      0.0,
+      12.0,
+      -42.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKWireR": [
+    "Inner cable 1770 mm trial R",
+    "P277-55",
+    "#aab7bd",
+    [
+      0.0,
+      12.0,
+      15.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKBellowsR": [
+    "Forward bellows R",
+    "P277-59",
+    "#272c30",
+    [
+      0.0,
+      12.0,
+      35.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKFerruleR": [
+    "Forward adjusting ferrule R",
+    "P277-55",
+    "#aab7bd",
+    [
+      0.0,
+      12.0,
+      -25.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKNut1R": [
+    "Cable jam nut 1 R",
+    "P277-55",
+    "#c59e5f",
+    [
+      -32.0,
+      12.0,
+      -36.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKNut2R": [
+    "Cable jam nut 2 R",
+    "P277-55",
+    "#c59e5f",
+    [
+      -16.0,
+      12.0,
+      -36.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKSheathR": [
+    "Flexible outer casing R",
+    "P277-55",
+    "#3a4248",
+    [
+      0.0,
+      12.0,
+      -14.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKTailR": [
+    "Rear housing stop R",
+    "P277-55",
+    "#aab7bd",
+    [
+      0.0,
+      12.0,
+      -25.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKBootR": [
+    "Rear sleeve R",
+    "P277-58",
+    "#272c30",
+    [
+      0.0,
+      12.0,
+      32.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKForkR": [
+    "Caliper clevis R",
+    "P277-55",
+    "#c59e5f",
+    [
+      24.0,
+      12.0,
+      0.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKBoltR": [
+    "A6 x 15 x 12 clevis pin R",
+    "P277-56",
+    "#aab7bd",
+    [
+      0.0,
+      12.0,
+      30.0
+    ],
+    "Parking brake cables"
+  ],
+  "PKClipR": [
+    "KL clevis lock R",
+    "P277-60",
+    "#3a4248",
+    [
+      0.0,
+      12.0,
+      -30.0
+    ],
+    "Parking brake cables"
+  ]
+}

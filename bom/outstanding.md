@@ -2,9 +2,9 @@
 
 [BOM summary](README.md) · [New part studies](../cad/catalog/index.md) · [Catalog method](../docs/method.md)
 
-**1,409 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
+**1,386 numbers have no CAD study.** Each appears once under its first working group, with all open positions shown. Repeated uses come first. Select a row ID for its Porsche source page. The descriptions and dimensions are catalog callouts awaiting review.
 
-Of 2,047 open rows, 1,608 belong to these numbers, 299 [share a number with existing CAD](#shared-numbers), and 140 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
+Of 2,018 open rows, 1,585 belong to these numbers, 296 [share a number with existing CAD](#shared-numbers), and 137 [lack a number](#unnumbered-positions). Check the drawing, engine and option limits for each occurrence before assigning a study.
 
 | First PET group | Distinct numbers without CAD | Open rows for those numbers |
 | --- | ---: | ---: |
@@ -14,8 +14,8 @@ Of 2,047 open rows, 1,608 belong to these numbers, 299 [share a number with exis
 | [3 · Clutch & transaxle](#group-3) | 152 | 172 |
 | [4 · Front axle & steering](#group-4) | 78 | 80 |
 | [5 · Rear axle](#group-5) | 3 | 3 |
-| [6 · Wheels & brakes](#group-6) | 87 | 94 |
-| [7 · Controls & pedals](#group-7) | 81 | 97 |
+| [6 · Wheels & brakes](#group-6) | 82 | 89 |
+| [7 · Controls & pedals](#group-7) | 63 | 79 |
 | [8 · Body, trim & ventilation](#group-8) | 374 | 421 |
 | [9 · Electrical & accessories](#group-9) | 347 | 377 |
 
@@ -619,14 +619,9 @@ Wheels & brakes
 | 901 361 417 00 | 1 | 601-05 · Balance stick-on weight · 80 GR. · [P252-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=252) |
 | 311 615 277 | 1 | 602-00 · Sealing ring · [P255-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=255) |
 | 911 352 950 06 | 1 | 602-00 · Brake pad repair set · without asbestos without Installation parts F 47229 19033&gt;&gt; · [P256-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=256) |
-| 914 352 801 00 | 1 | 603-00 · Protective plate · [P258-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 901 351 916 16 | 1 | 603-00 · Expanding spring · [P258-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 914 352 921 00 | 1 | 603-00 · Retaining pin · [P258-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 914 352 922 00 | 1 | 603-00 · Retaining pin · [P258-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
-| 914 352 900 00 | 1 | 603-00 · Repair kit · Stopper Comprising: · [P259-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=259) |
-| 914 352 918 00 | 1 | 603-00 · Screw plug · [P259-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=259) |
-| 914 352 919 00 | 1 | 603-00 · Screw-on cap · [P259-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=259) |
-| 900 123 003 20 | 1 | 603-00 · Sealing ring · [P259-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=259) |
 | 911 355 013 13 | 1 | 604-00 · Brake fluid reservoir · [P261-03](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
 | 477 611 361 | 1 | 604-00 · Lid · [P261-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
 | 901 355 908 00 | 1 | 604-00 · Gasket · [P261-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261) |
@@ -710,26 +705,8 @@ Controls & pedals
 | PCG 424 501 02 | 1 | 701-05 · Cover · [P275-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=275) |
 | 914 424 503 01 | 1 | 701-05 · Hose clip · [P275-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=275) |
 | N 014 059 1 | 1 | 701-05 · Lock · [P275-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=275) |
-| 901 424 508 00 | 1 | 701-10 · Pawl · [P277-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 901 424 511 00 | 1 | 701-10 · Bolt · for Pawl · [P277-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 900 089 001 02 | 1 | 701-10 · Washer · [P277-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 901 424 543 00 | 1 | 701-10 · Compression spring · [P277-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 901 424 593 01 | 1 | 701-10 · Ring · [P277-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
 | 113 947 561 D | 1 | 701-10 · Contact switch · [P277-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
 | 914 424 256 00 | 1 | 701-10 · Bowden control · [P277-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 914 424 256 01 | 1 | 701-10 · Parking-brake cable · [P277-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 914 424 571 01 | 1 | 701-10 · Eccentric bolt · [P277-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 914 424 568 00 | 1 | 701-10 · Turnbuckle · [P277-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 914 424 571 00 | 1 | 701-10 · Eccentric bolt · [P277-50](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| N 012 645 2 | 1 | 701-10 · Lock washer · [P277-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 914 424 567 00 | 1 | 701-10 · Fastening clip · [P277-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 914 424 545 00 | 1 | 701-10 · Return spring · [P277-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 914 424 551 01 | 1 | 701-10 · Parking-brake cable · [P277-54](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 914 424 552 01 | 1 | 701-10 · Parking-brake cable · [P277-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 999 166 055 02 | 1 | 701-10 · Bolt · A 6 X 15 X 12 · [P277-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 914 424 591 00 | 1 | 701-10 · Sleeve · [P277-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 914 424 592 00 | 1 | 701-10 · Sleeve · [P277-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
-| 999 166 017 02 | 1 | 701-10 · Kl-lock · [P277-60](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
 | 999 166 017 01 | 1 | 701-10 · Kl-lock · [P277-61](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
 | 999 511 072 02 | 1 | 701-10 · Pipe clamp · with Tread · [P277-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277) |
 | 999 591 349 02 | 1 | 701-10 · Speed nut · B 3,5 · [P278-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=278) |
@@ -1512,7 +1489,7 @@ A different occurrence has a model. Check conflicting sizes, variants and scope 
 | 900 027 015 03 | 16 | 301-05 · Lock ring · B 8 · [P176-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=176)<br>401-00 · Lock ring · B 8 · [P224-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=224)<br>602-00 · Lock ring · B 8 · [P254-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=254)<br>604-00 · Lock ring · B 8 · [P261-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=261)<br>604-05 · Lock ring · A 8 · [P265-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=265)<br>701-05 · Lock ring · B 8 · [P274-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=274), [P274-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=274)<br>701-10 · Lock ring · B 8 · [P277-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=277), [P279-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=279)<br>702-00 · Lock ring · B 8 · [P282-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=282)<br>803-10 · Lock ring · B 8 · [P321-47](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321), [P322-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=322)<br>804-00 · Lock ring · B 8 · [P327-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=327)<br>901-00 · Lock ring · B 8 · [P384-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=384), [P384-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=384)<br>902-00 · Lock ring · B 8 · [P399-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=399) |
 | 900 025 003 02 | 12 | 115-05 · Washer · A 5,3 · [P107-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=107)<br>801-05 · Washer · B 5,3 · [P292-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=292)<br>803-00 · Washer · 5,3 · [P315-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=315)<br>807-05 · Washer · [P343-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=343)<br>807-05 · Washer · 5,3 · [P343-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=343)<br>810-00 · Washer · 5,3 · [P364-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=364)<br>813-00 · Washer · 5,3 · [P376-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=376), [P377-02](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=377)<br>901-00 · Washer · 5,3 · [P383-10](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383)<br>901-00 · Washer · 5,3 F &gt;&gt;47529 00924 · [P383-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=383)<br>902-05 · Washer · A 5,3 · [P404-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=404)<br>998-00 · Washer · A 5,3 · [P459-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=459) |
 | 900 151 006 09 | 10 | 702-00 · Washer · B 6,4 · [P281-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281)<br>802-00 · Washer · A 6,4 · [P304-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=304), [P304-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=304)<br>803-05 · Washer · A 6,4 · [P317-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=317)<br>803-10 · Washer · A 6,4 · [P321-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321)<br>808-00 · Washer · 6,4 · [P356-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=356)<br>809-00 · Washer · B 6,4 · [P359-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359), [P359-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=359)<br>813-00 · Washer · B 6,4 · [P376-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=376)<br>904-15 · Washer · A 6,4 · [P440-08](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=440) |
-| N 012 241 11 | 9 | 111-05 · Spring washer · B 8 X 15 · [P077-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77)<br>113-00 · Spring washer · B 8 X 15 · [P089-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89)<br>115-00 · Spring washer · B 8 X 15 · [P104-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=104)<br>117-10 · Spring washer · B 8 X 15 · [P121-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121), [P121-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121)<br>401-00 · Spring washer · B 8 X 15 · [P223-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=223)<br>603-00 · Spring washer · B 8 X 15 · [P258-15](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258)<br>901-15 · Spring washer · B 8 X 15 · [P395-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=395)<br>902-05 · Spring washer · B 8 · [P403-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
+| N 012 241 11 | 8 | 111-05 · Spring washer · B 8 X 15 · [P077-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=77)<br>113-00 · Spring washer · B 8 X 15 · [P089-59](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89)<br>115-00 · Spring washer · B 8 X 15 · [P104-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=104)<br>117-10 · Spring washer · B 8 X 15 · [P121-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121), [P121-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=121)<br>401-00 · Spring washer · B 8 X 15 · [P223-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=223)<br>901-15 · Spring washer · B 8 X 15 · [P395-55](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=395)<br>902-05 · Spring washer · B 8 · [P403-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403) |
 | 900 027 014 01 | 8 | 301-10 · Lock ring · B 6 · [P178-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=178)<br>701-10 · Lock ring · B 6 · [P279-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=279)<br>803-05 · Lock ring · B 6,4 · [P318-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318)<br>803-10 · Lock ring · B 6 · [P321-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321)<br>804-00 · Lock ring · B 6 · [P324-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324), [P325-33](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=325)<br>804-10 · Lock ring · B 6 · [P331-14](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=331)<br>901-05 · Lock ring · B 6 · [P389-46](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=389) |
 | N 010 212 14 | 8 | 701-10 · Hexagon-head bolt · M 6 X 12 · [P279-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=279)<br>803-10 · Hexagon-head bolt · M 6 X 12 · [P321-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=321)<br>804-00 · Hexagon-head bolt · M 6 X 12 · [P324-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324)<br>804-00 · Hexagon-head bolt · M 6 X 15 · [P324-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=324)<br>804-10 · Hexagon-head bolt · M 6 X 12 · [P331-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=331)<br>811-00 · Hexagon-head bolt · M 6 X 12 · [P369-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=369)<br>813-05 · Hexagon-head bolt · M 6 X 12 · [P379-23](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=379)<br>904-05 · Hexagon-head bolt · M 6 X 12 · [P435-58](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=435) |
 | N 012 228 3 | 7 | 114-10 · Spring washer · B 8 · [P102-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=102)<br>116-05 · Spring washer · B 8 · [P115-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=115)<br>117-10 · Spring washer · B 8 · [P122-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=122)<br>902-00 · Spring washer · B 8 · [P399-25](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=399)<br>902-05 · Spring washer · B 8 · [P403-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=403), [P404-28](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=404)<br>902-10 · Spring washer · B8 · [P408-26](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=408) |
@@ -1528,16 +1505,15 @@ A different occurrence has a model. Check conflicting sizes, variants and scope 
 | N 015 375 1 | 3 | 302-00 · Lock washer · M 10 · [P182-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=182)<br>402-00 · Lock washer · [P226-44](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=226)<br>403-00 · Lock washer · M 10 · [P230-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=230) |
 | 900 025 008 02 | 3 | 401-00 · Washer · 10,5 · [P223-22](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=223)<br>702-00 · Washer · 10,5 · [P281-57](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=281)<br>905-00 · Washer · A 10,5 · [P448-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=448) |
 | N 010 127 4 | 3 | 603-00 · Hexagon-head bolt · M 12 X 1,5 X 30 · [P258-17](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258)<br>698-00 · Hexagon-head bolt · [P268-30](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268), [P268-48](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268) |
-| 901 351 955 10 | 3 | 603-00 · Safety clip · [P258-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258), [P259-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=259)<br>698-00 · Safety clip · [P268-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268) |
 | PCG 571 900 00 | 3 | 803-05 · Water drain hose · [P318-36](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=318)<br>813-00 · Water drain hose · [P376-19](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=376), [P376-24](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=376) |
 | N 012 007 2 | 3 | 803-10 · Lock ring · A 6 · [P320-18](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320), [P320-34](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=320)<br>905-00 · Lock ring · A 6 · [P446-01](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=446) |
 | N 011 524 27 | 3 | 808-00 · Washer · B 6,4 · [P354-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=354)<br>810-00 · Washer · 5,3 · [P365-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=365)<br>905-00 · Washer · B 6,4 · [P445-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=445) |
 | N 020 361 2 | 2 | 116-05 · Hose · 4 X 2,5 · [P117-06](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=117)<br>201-05 · Hose · 4 X 2,5 · [P149-37](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=149) |
 | 900 123 007 30 | 2 | 198-00 · Sealing ring · A 14 X 18 · [P136-27](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=136)<br>398-00 · Sealing ring · 14 X 18 · [P220-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
 | 900 025 007 03 | 2 | 202-15 · Washer · B 8,4 · [P168-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=168)<br>604-05 · Washer · 8,4 F &gt;&gt;47429 15751 · [P265-32](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=265) |
-| N 010 235 3 | 2 | 302-00 · Hexagon-head bolt · M 8 X 10 · [P182-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=182)<br>603-00 · Hexagon-head bolt · M 8 X 10 · [P258-13](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258) |
 | 999 090 101 02 | 2 | 302-05 · Mid-grip nut · [P185-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=185)<br>304-05 · Mid-grip nut · [P194-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=194) |
 | 999 701 084 50 | 2 | 398-00 · O-ring · 25,3 X 24,4 · [P221-20](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=221)<br>402-00 · O-ring · [P227-62](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=227) |
+| 901 351 955 10 | 2 | 603-00 · Safety clip · [P258-56](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258)<br>698-00 · Safety clip · [P268-11](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268) |
 | 411 615 291 | 2 | 698-00 · Tab washer · [P268-31](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268)<br>698-00 · Tab washer · without · [P268-49](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=268) |
 | N 010 207 6 | 2 | 801-05 · Hexagon-head bolt · M 5 X 12 · [P292-16](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=292)<br>810-00 · Hexagon-head bolt · M 5 X 12 · [P365-29](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=365) |
 | N 014 400 3 | 1 | 113-00 · Stud · AM 8 A X 35 for Intake manifold · [P089-51](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=89) |
@@ -1568,6 +1544,7 @@ A different occurrence has a model. Check conflicting sizes, variants and scope 
 | 021 105 561 A | 1 | 198-00 · Crankshaft bearing · 3 · [P141-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 | 021 105 591 | 1 | 198-00 · Crankshaft bearing · 4 · [P141-09](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=141) |
 | 311 101 463 | 1 | 202-15 · Hexagon nut · M 8 · [P167-41](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=167) |
+| N 010 235 3 | 1 | 302-00 · Hexagon-head bolt · M 8 X 10 · [P182-05](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=182) |
 | 914 332 261 00 | 1 | 305-05 · Washer · [P200-52](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
 | 901 332 275 12 | 1 | 305-05 · Elastic bolt · [P200-53](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=200) |
 | 999 113 183 40 | 1 | 398-00 · Radial shaft seal · 45 X 68 X 10 · [P220-07](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=220) |
@@ -1651,9 +1628,6 @@ Inspect parent assemblies and kit contents before assigning an identity.
 * 403-10 · Steering column switch · See group 9/03/20 9/03/25 · [P238-35](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=238)
 * 403-10 · Lock cylinder · See group 9/03/20 9/03/25 · [P238-39](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=238)
 * 502-00 · Fastening clip · [P245-63](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=245)
-* 603-00 · Retaining bar · [P258-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258)
-* 603-00 · Bleeder valve · [P258-42](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258)
-* 603-00 · Dust boot · [P258-45](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=258)
 * 604-05 · Ring fitting · [P264-04](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=264)
 * 604-05 · Gasket · Metal $ 10 MM · [P264-12](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=264)
 * 604-05 · Gasket · Metal $ 12 MM · [P264-21](../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=264)

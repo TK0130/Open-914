@@ -1,0 +1,24 @@
+{
+  "OCCrownR": [
+    "Rear wheelhouse crown and arch lip R with sill return",
+    "P298-08",
+    "#b6bfc1",
+    [
+      0.0,
+      182.4,
+      177.6
+    ],
+    "Rear crown fit"
+  ],
+  "OCCrownL": [
+    "Rear wheelhouse crown and arch lip L with sill return",
+    "P297-60",
+    "#b6bfc1",
+    [
+      0.0,
+      -182.4,
+      177.6
+    ],
+    "Rear crown fit"
+  ]
+}

@@ -247,6 +247,8 @@ if __name__=='__main__':
     publish('arms')
     publish('mounts')
     publish('axlepivots')
+    publish('outermounts')
+    publish('crownends')
     publish('rearhardware')
     publish('rearsway')
     publish('gutter')

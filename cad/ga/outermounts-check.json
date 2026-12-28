@@ -1,0 +1,272 @@
+{
+  "bolts": {
+    "1R": {
+      "native": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "step": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "axis_mm": [
+        1499.54256,
+        706.07351
+      ],
+      "seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "head_to_tube_mm": 19.10623,
+      "tip_above_boss_mm": 24.6
+    },
+    "2R": {
+      "native": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "step": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "axis_mm": [
+        1562.18128,
+        647.28857
+      ],
+      "seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "head_to_tube_mm": 1.06137,
+      "tip_above_boss_mm": 24.6
+    },
+    "3R": {
+      "native": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "step": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "axis_mm": [
+        1570.20612,
+        684.82156
+      ],
+      "seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "head_to_tube_mm": 12.15494,
+      "tip_above_boss_mm": 24.6
+    },
+    "1L": {
+      "native": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "step": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "axis_mm": [
+        1499.54256,
+        -706.07351
+      ],
+      "seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "head_to_tube_mm": 19.10623,
+      "tip_above_boss_mm": 24.6
+    },
+    "2L": {
+      "native": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "step": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "axis_mm": [
+        1562.18128,
+        -647.28857
+      ],
+      "seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "head_to_tube_mm": 1.06137,
+      "tip_above_boss_mm": 24.6
+    },
+    "3L": {
+      "native": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "step": {
+        "samples": 130,
+        "axial_mm": [
+          0.04021,
+          0.04027
+        ]
+      },
+      "axis_mm": [
+        1570.20612,
+        -684.82156
+      ],
+      "seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "head_to_tube_mm": 12.15494,
+      "tip_above_boss_mm": 24.6
+    }
+  },
+  "internal_neighbors_mm3": {
+    "OCCarrierR JigR06R": 0,
+    "OCCarrierR JigShimR": 0,
+    "OCCarrierR TATubeR": 0,
+    "OCCarrierR TAShaftR": 0,
+    "OCCarrierR TABushOutR": 0,
+    "OCCarrierR TABraceR": 0,
+    "OCCarrierR TAPlateR": 0,
+    "OCCarrierR APEndOutR": 0,
+    "OCCarrierR APNutOutR": 0,
+    "OCBolt1R JigR06R": 0,
+    "OCBolt1R JigShimR": 0,
+    "OCBolt1R TAPlateR": 0,
+    "OCBolt1R FitU15R": 0,
+    "OCLock1R JigR06R": 0,
+    "OCLock1R TAPlateR": 0,
+    "OCBolt2R JigR06R": 0,
+    "OCBolt2R JigShimR": 0,
+    "OCBolt2R TATubeR": 0,
+    "OCBolt2R TAPlateR": 0,
+    "OCBolt2R FitU15R": 0,
+    "OCLock2R JigR06R": 0,
+    "OCLock2R TAPlateR": 0,
+    "OCBolt3R JigR06R": 0,
+    "OCBolt3R JigShimR": 0,
+    "OCBolt3R TATubeR": 0,
+    "OCBolt3R TAPlateR": 0,
+    "OCBolt3R FitU15R": 0,
+    "OCLock3R JigR06R": 0,
+    "OCLock3R TAPlateR": 0,
+    "OCInnerR JigR06R": 0,
+    "OCInnerR TATubeR": 0,
+    "OCInnerR TAShaftR": 0,
+    "OCInnerR TABushInR": 0,
+    "OCInnerR APEndInR": 0,
+    "OCInnerR APNutInR": 0,
+    "OCInnerR APRingInR": 0,
+    "OCInnerR APFlatInR": 0,
+    "OCPadR JigR06R": 0,
+    "OCPadR JigShimR": 0,
+    "OCPadR FitU14R": 0,
+    "OCPadR FitU15R": 0,
+    "OCCarrierL JigR06L": 0,
+    "OCCarrierL JigShimL": 0,
+    "OCCarrierL TATubeL": 0,
+    "OCCarrierL TAShaftL": 0,
+    "OCCarrierL TABushOutL": 0,
+    "OCCarrierL TABraceL": 0,
+    "OCCarrierL TAPlateL": 0,
+    "OCCarrierL APEndOutL": 0,
+    "OCCarrierL APNutOutL": 0,
+    "OCBolt1L JigR06L": 0,
+    "OCBolt1L JigShimL": 0,
+    "OCBolt1L TAPlateL": 0,
+    "OCBolt1L FitU15L": 0,
+    "OCLock1L JigR06L": 0,
+    "OCLock1L TAPlateL": 0,
+    "OCBolt2L JigR06L": 0,
+    "OCBolt2L JigShimL": 0,
+    "OCBolt2L TATubeL": 0,
+    "OCBolt2L TAPlateL": 0,
+    "OCBolt2L FitU15L": 0,
+    "OCLock2L JigR06L": 0,
+    "OCLock2L TAPlateL": 0,
+    "OCBolt3L JigR06L": 0,
+    "OCBolt3L JigShimL": 0,
+    "OCBolt3L TATubeL": 0,
+    "OCBolt3L TAPlateL": 0,
+    "OCBolt3L FitU15L": 0,
+    "OCLock3L JigR06L": 0,
+    "OCLock3L TAPlateL": 0,
+    "OCPadL JigR06L": 0,
+    "OCPadL JigShimL": 0,
+    "OCPadL FitU14L": 0,
+    "OCPadL FitU15L": 0
+  },
+  "pump": {
+    "PumpCan": {
+      "prior_mm3": 1086.25397,
+      "gap_mm": 9.3893
+    },
+    "PumpBand1": {
+      "prior_mm3": 181.49536,
+      "gap_mm": 6.08375
+    },
+    "StrapScrew1": {
+      "prior_mm3": 0,
+      "gap_mm": 2.20147
+    },
+    "StrapSquare1": {
+      "prior_mm3": 0,
+      "gap_mm": 8.90006
+    }
+  }
+}

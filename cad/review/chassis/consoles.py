@@ -27,7 +27,7 @@ def outer():
     cheek=profile([V(45,y,z) for y,z in [(-33,-42),(-33,-1),(10,-1),(1,-14)]],2,2.2*X)
     s=s.fuse(cheek)
     return s.removeSplitter()
-def inner(short_land=False):
+def inner(short_land=False,pump_relief=False):
     # View from the drivetrain. Local X aft, Y up and Z toward the drivetrain.
     edge=[(-31,-7),(-53,92),(-60,173),(59,184),(52,88),(33,-7),
           (24,-23),(10,-32),(-10,-32),(-23,-25)]
@@ -47,7 +47,13 @@ def inner(short_land=False):
     # Two side cheeks fan back from the pivot toward the longitudinal. Folded back edge at the sill.
     def rib(sign):
         p=[(-2,1.8),(166,1.8),(166,-reach),(61,-reach),(-2,-12)]
-        return profile([V(sign*(28+.163*(y+2)-.1*(z-1.8)),y,z) for y,z in p],[2,2,2,5,3],-2.4*sign*X)
+        if pump_relief and sign<0:
+            # Upper front cheek only. Keep both returns and the web in place.
+            p=[p[0],(166,1.8),(166,-3),(131,-7),(131,-67),
+               (166,-73),*p[2:]]
+            radii=[2,2,2,6,6,2,2,5,3]
+        else:radii=[2,2,2,5,3]
+        return profile([V(sign*(28+.163*(y+2)-.1*(z-1.8)),y,z) for y,z in p],radii,-2.4*sign*X)
     for k in [-1,1]:
         web=web.fuse(rib(k))
         gusset=profile([V(k*x,y,-reach) for x,y in [(44,57),(65,46),(71,166),(63,166),(45,80)]],2,2.4*Z)

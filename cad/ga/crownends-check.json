@@ -1,0 +1,22 @@
+{
+  "R": {
+    "rocker_gap_mm": 2.0,
+    "new_material_mm3": 0,
+    "removed_mm3": 1294.57175,
+    "common_mm3": {
+      "B11R": 0,
+      "RubberRR": 0,
+      "SportRR": 0
+    }
+  },
+  "L": {
+    "rocker_gap_mm": 2.0,
+    "new_material_mm3": 0,
+    "removed_mm3": 1294.57175,
+    "common_mm3": {
+      "B11L": 0,
+      "RubberRL": 0,
+      "SportRL": 0
+    }
+  }
+}

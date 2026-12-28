@@ -1430,6 +1430,32 @@ The pivot nut sections reproduce the earlier 0.5 inner allowance and 2 mm outer 
 2. Use FreeCAD Python for [rear_hardware.py](rear_hardware.py) and [hardware_check.py](hardware_check.py) after building the arms and mount study. [Bench interferences](rearhardware-fit.json) are checked on reopened solids. The thread checks compare successive flank locations in FreeCAD and STEP and test one indexed M18 pair per side.
 3. Run `python cad/fitments/exchange.py RearHardware` with OCP. Direct volume integration differed by 0.535 mm³ per pin. The [independent audit](hardware-exchange.json) checks trimmed boundaries and reduces the volume difference to 0.0053 mm³ or less. Run [hardware_sheet.py](hardware_sheet.py) with Pillow and publish rearhardware using [cooler_web.py](cooler_web.py).
 
+## Outer mount fit
+
+[Complete car with revised rear suspension](https://tk0130.github.io/Open-914/#rearcar) · [Rear module](https://tk0130.github.io/Open-914/#rearmodule) · [Right mount](https://tk0130.github.io/Open-914/#outerstack) · [Left mount](https://tk0130.github.io/Open-914/#outerleft) · [Pump clearance](https://tk0130.github.io/Open-914/#pumpclear)
+
+[94-part FreeCAD assembly](RearModule.FCStd) · [17 mount solids](OuterMounts.FCStd) · [Mount STEP](OuterMounts.step) · [Crown ends](CrownEnds.FCStd) · [Crown STEP](CrownEnds.step)
+
+**Image reference CAD.** The vehicle view substitutes 94 components for 16 earlier parts in the parked car, giving 1,860 visible occurrences. It combines the existing rails, pivot brackets, threaded ends, arms, bearing carriers, wheelhouse and rear structure studies with the 19 changed pieces. The default complete car remains available as the comparison. The native download covers the rear module. Do not use the trial as a drilling, welding or suspension repair specification.
+
+![Right outer mount section showing the plate, carrier, camber shim and fully threaded bolt](outer-stack.svg)
+
+### Why the fastener changed
+
+[US PET 501-00](../../Stock%20parts/KAT570_USA_914_76_KATALOG.pdf#page=241) gives six 900 074 192 01 screws, M10 × 55, and six N 015 375 1 washers. The [replacement kit](https://914rubber.com/914-trailing-arm-shim-hw-kit) shows split washers and the open shim pattern. [PP318IL](https://www.restoration-design.com/store/product/PP318IL) and [PP318IR](https://www.restoration-design.com/store/product/PP318IR) show three raised circular seats on a drawn tray. Neither the catalog nor those photos establishes the internal thread length.
+
+The 2.2 mm seated washer, 3 mm plate, 6 mm carrier and example 3 mm shim give 14.2 mm from the underside of the head to the console. The [earlier DIN 931 comparison](#rear-alignment-hardware) has a nominal 29 mm plain grip. That shank would enter the Ø8.5 pilot by 14.8 mm. The [DIN 933 full-thread comparison](https://eshop.wuerth.de/-/009110%2055.sku/en/US/EUR/) retains 55 mm under the head, 17 across flats and a 6.4 mm head. Both sides use right-hand 1.5 mm pitch. The modeled tip projects **24.6 mm above the 16.2 mm boss**. Verify the actual bolt, thread start, any counterbore, washer, installed shim stack, upper cavity and plug location on a car. The plugs are excluded.
+
+The forward carrier rib originally intercepted the rotating hex corners. Its estimated longitudinal offset from the pivot changes from 31 to 24 mm. The closest circular head sweep to the pivot tube is 1.06 mm. This measures the seated head. Socket access, installation path, strength and suspension travel remain open. [Native and STEP checks](outermounts-check.json) sample 130 opposing flanks at four angles and two radii per screw in each format. Approximately 0.04 mm axial flank clearance is a modeling allowance. [Independent STEP integration](outermounts-exchange.json) checks both tapped pads. The section drawing uses the construction solids before fusion, so the thin line through the boss is a construction boundary.
+
+### Fit in the car
+
+* The right inner console previously crossed the pump and first strap by 1,086.25 and 181.50 mm³. A rounded recess in the forward cheek leaves 9.39 mm to the pump, 6.08 mm to the band and 2.20 mm to its screw. Pump, pivot, mounting web and rail returns stay fixed. The relief follows the CAD envelopes and needs verification against the original pressing.
+* The [initial 166,004 module-to-car comparisons](rear-car.json) produced two conflicts in 659 overlapping bounding boxes. The revised wheelhouse crowns crossed the rocker covers by 59.61 mm³ each. The 372 mm arch stays centred at Z150. Restoring its front edge to the earlier Z160 station leaves 2 mm to the modeled Z158 rocker tops. [Reopened crown checks](crownends-check.json) verify that the trims add no material and repeat the rocker, tire and rim tests. The original comparison report retains the two positive volumes for traceability.
+* The [module audit](rear-module-fit.json) covers the parked rear assembly. The vehicle check uses the native unflexed driveline and the service assembly membership. The browser-only dash strip is excluded by its forward position. This comparison does not retest pairs wholly within the unchanged car, simulate a compressed suspension or certify original tolerances.
+
+Rebuild the prior body, pivot, arm, wheel end and service studies first. Run [console_bolts.py](console_bolts.py), [console_check.py](console_check.py), [outer_section.py](outer_section.py) and [crown_ends.py](crown_ends.py) in FreeCAD Python. Run `python cad/fitments/exchange.py OuterMounts` with the OCP environment. Publish outermounts and crownends with [cooler_web.py](cooler_web.py). Run `node cad/ga/rear_car.cjs` at the root. Then run [rear_car.py](rear_car.py), `crown_ends.py assemble` and [rear_module_check.py](rear_module_check.py) in FreeCAD Python.
+
 ## Rear pivot fit
 
 [Right arm](https://tk0130.github.io/Open-914/#axlepivots) · [Left arm](https://tk0130.github.io/Open-914/#axlepivotleft) · [Inner hardware](https://tk0130.github.io/Open-914/#axleinner) · [Outer hardware](https://tk0130.github.io/Open-914/#axleouter) · [Carrier and nut](https://tk0130.github.io/Open-914/#pivotthreads) · [52-part FreeCAD assembly](PivotAssembly.FCStd) · [14 hardware solids](AxlePivots.FCStd) · [Hardware STEP](AxlePivots.step)

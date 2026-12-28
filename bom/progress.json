@@ -2267,12 +2267,12 @@
   "P294-19": {
     "state": "Study",
     "path": "cad/rear.step",
-    "note": "R07R Inner trailing-arm console R · PP318 form, mirror provisional | R08R Outer console mounting pad R · Body-side three-hole support, PET 501-00/2 interface FitR07R FitR08R in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR08R JigR07R in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
+    "note": "R07R Inner trailing-arm console R · PP318 form, mirror provisional | R08R Outer console mounting pad R · Body-side three-hole support, PET 501-00/2 interface FitR07R FitR08R in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR08R JigR07R in cad/ga/Mounts.step for static comparison only. Factory gauge pending. OCInnerR OCPadR Three tapped seats and a pump clearance trial in OuterMounts.step."
   },
   "P294-23": {
     "state": "Study",
     "path": "cad/rear.step",
-    "note": "R07L Inner trailing-arm console L · PP318 form, mirror provisional | R08L Outer console mounting pad L · Body-side three-hole support, PET 501-00/2 interface FitR07L FitR08L in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR08L JigR07L in cad/ga/Mounts.step for static comparison only. Factory gauge pending."
+    "note": "R07L Inner trailing-arm console L · PP318 form, mirror provisional | R08L Outer console mounting pad L · Body-side three-hole support, PET 501-00/2 interface FitR07L FitR08L in cad/ga/Returns.step belongs to the provisional BodyFit study. JigR08L JigR07L in cad/ga/Mounts.step for static comparison only. Factory gauge pending. OCPadL Three tapped seats in OuterMounts.step."
   },
   "P295-01": {
     "state": "Study",
@@ -2287,12 +2287,12 @@
   "P298-08": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "R13R Luggage side wall and gutter R · 801-15/13, aft return | R14R Engine bay side closing panel R · PP331 region / 801-15/13 | U14R Rear wheelhouse crown and arch lip R · 801-15/13, estimated wheel envelope | U15R Rear inner arch cheek and tie flanges R · 801-15/13, forward ports and aft return | U16R Sail base closing return R · 801-15/13, estimated wheelhouse to sail joint FitR13R FitR14R in cad/ga/Returns.step belongs to the provisional BodyFit study. FitU14R FitU15R in cad/ga/Arches.step belongs to the provisional BodyFit study."
+    "note": "R13R Luggage side wall and gutter R · 801-15/13, aft return | R14R Engine bay side closing panel R · PP331 region / 801-15/13 | U14R Rear wheelhouse crown and arch lip R · 801-15/13, estimated wheel envelope | U15R Rear inner arch cheek and tie flanges R · 801-15/13, forward ports and aft return | U16R Sail base closing return R · 801-15/13, estimated wheelhouse to sail joint FitR13R FitR14R in cad/ga/Returns.step belongs to the provisional BodyFit study. FitU14R FitU15R in cad/ga/Arches.step belongs to the provisional BodyFit study. OCCrownR Front crown edges end at Z160 in CrownEnds.step to clear the rocker covers."
   },
   "P297-60": {
     "state": "Study",
     "path": "cad/chassis.step",
-    "note": "R13L Luggage side wall and gutter L · 801-15/13, aft return | R14L Engine bay side closing panel L · PP331 region / 801-15/13 | U14L Rear wheelhouse crown and arch lip L · 801-15/13, estimated wheel envelope | U15L Rear inner arch cheek and tie flanges L · 801-15/13, forward ports and aft return | U16L Sail base closing return L · 801-15/13, estimated wheelhouse to sail joint FitR13L FitR14L in cad/ga/Returns.step belongs to the provisional BodyFit study. FitU14L FitU15L in cad/ga/Arches.step belongs to the provisional BodyFit study."
+    "note": "R13L Luggage side wall and gutter L · 801-15/13, aft return | R14L Engine bay side closing panel L · PP331 region / 801-15/13 | U14L Rear wheelhouse crown and arch lip L · 801-15/13, estimated wheel envelope | U15L Rear inner arch cheek and tie flanges L · 801-15/13, forward ports and aft return | U16L Sail base closing return L · 801-15/13, estimated wheelhouse to sail joint FitR13L FitR14L in cad/ga/Returns.step belongs to the provisional BodyFit study. FitU14L FitU15L in cad/ga/Arches.step belongs to the provisional BodyFit study. OCCrownL Front crown edge ends at Z160 in CrownEnds.step to clear the rocker cover."
   },
   "P324-08": {
     "state": "Study",
@@ -2302,12 +2302,12 @@
   "P242-08": {
     "state": "Study",
     "path": "cad/ga/ShimKit.step",
-    "note": "CamBoltR1 CamBoltR2 CamBoltR3 CamBoltL1 CamBoltL2 CamBoltL3 Six M10 x 55 bolts. The partial thread and hex head follow a DIN 931 comparator. Bench layout only."
+    "note": "CamBoltR1 CamBoltR2 CamBoltR3 CamBoltL1 CamBoltL2 CamBoltL3 Six M10 x 55 bolts. The partial thread and hex head follow a DIN 931 comparator. Bench layout only. OCBolt1R OCBolt2R OCBolt3R OCBolt1L OCBolt2L OCBolt3L DIN 933 full-thread comparison in OuterMounts.step. Original threaded length unknown."
   },
   "P242-10": {
     "state": "Study",
     "path": "cad/ga/ShimKit.step",
-    "note": "CamLockR1 CamLockR2 CamLockR3 CamLockL1 CamLockL2 CamLockL3 Six M10 lock washers. Free split form follows the replacement kit. Bench layout only."
+    "note": "CamLockR1 CamLockR2 CamLockR3 CamLockL1 CamLockL2 CamLockL3 Six M10 lock washers. Free split form follows the replacement kit. Bench layout only. OCLock1R OCLock2R OCLock3R OCLock1L OCLock2L OCLock3L Seated 2.2 mm washer comparison in OuterMounts.step."
   },
   "P242-12": {
     "state": "Study",
@@ -2357,12 +2357,12 @@
   "P242-13": {
     "state": "Study",
     "path": "cad/ga/Arms.step",
-    "note": "TALinkL Outer pivot carrier with three slots. Shim-based pattern hypothesis. Does not register with the trial chassis."
+    "note": "TALinkL Outer pivot carrier with three slots. Shim-based pattern hypothesis. Does not register with the trial chassis. OCCarrierL Carrier trial with the front rib set back for bolt rotation in OuterMounts.step."
   },
   "P242-14": {
     "state": "Study",
     "path": "cad/ga/Arms.step",
-    "note": "TALinkR Outer pivot carrier with three slots. Shim-based pattern hypothesis. Does not register with the trial chassis."
+    "note": "TALinkR Outer pivot carrier with three slots. Shim-based pattern hypothesis. Does not register with the trial chassis. OCCarrierR Carrier trial with the front rib set back for bolt rotation in OuterMounts.step."
   },
   "P242-15": {
     "state": "Study",
